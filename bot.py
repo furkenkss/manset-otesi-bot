@@ -23,9 +23,9 @@ TR_TZ = timezone(timedelta(hours=3))
 # ==========================================================
 # SEÇENEK A (1.5x REELS): 5 GÖNDERİ + 6 REELS + 8 STORY + MAX 3 SON DAKİKA
 # ==========================================================
-MAX_DAILY_REELS = 6
+MAX_DAILY_REELS = 8
 MAX_DAILY_POSTS = 5
-MAX_DAILY_STORIES = 8
+MAX_DAILY_STORIES = 12
 MAX_DAILY_BREAKING = 3
 MIN_HOURS_BETWEEN_POSTS = 0
 MIN_MINUTES_BETWEEN_BREAKING = 60
@@ -34,25 +34,67 @@ BREAKING_MAX_AGE_MINUTES = 25
 REEL_DURATION_SEC = 10.0
 
 RSS_SOURCES = [
-    {"source": "Anadolu Ajansı", "category": "GÜNDEM", "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel"},
-    {"source": "Anadolu Ajansı", "category": "EKONOMİ", "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi"},
-    {"source": "Anadolu Ajansı", "category": "DÜNYA", "url": "https://www.aa.com.tr/tr/rss/default?cat=dunya"},
-    {"source": "Anadolu Ajansı", "category": "SPOR", "url": "https://www.aa.com.tr/tr/rss/default?cat=spor"},
-    {"source": "TRT Haber", "category": "GÜNDEM", "url": "https://www.trthaber.com/manset_articles.rss"},
-    {"source": "TRT Haber", "category": "EKONOMİ", "url": "https://www.trthaber.com/ekonomi_articles.rss"},
-    {"source": "TRT Haber", "category": "TEKNOLOJİ", "url": "https://www.trthaber.com/bilim_teknoloji_articles.rss"},
-    {"source": "TRT Haber", "category": "SPOR", "url": "https://www.trthaber.com/spor_articles.rss"},
-    {"source": "TRT Haber", "category": "DÜNYA", "url": "https://www.trthaber.com/dunya_articles.rss"},
-    {"source": "Bloomberg HT", "category": "EKONOMİ", "url": "https://www.bloomberght.com/rss/tum-haberler.xml"},
-    {"source": "NTV", "category": "GÜNDEM", "url": "https://www.ntv.com.tr/gundem.rss"},
-    {"source": "NTV", "category": "EKONOMİ", "url": "https://www.ntv.com.tr/ekonomi.rss"},
-    {"source": "NTV", "category": "SPOR", "url": "https://www.ntv.com.tr/spor.rss"},
-    {"source": "Habertürk", "category": "GÜNDEM", "url": "https://www.haberturk.com/rss/anasayfa"},
-    {"source": "Habertürk", "category": "EKONOMİ", "url": "https://www.haberturk.com/rss/ekonomi.xml"},
-    {"source": "BBC Türkçe", "category": "DÜNYA", "url": "https://feeds.bbci.co.uk/turkce/rss.xml"},
-    {"source": "DW Türkçe", "category": "DÜNYA", "url": "https://rss.dw.com/rdf/rss-tur-all"},
-    {"source": "Webtekno", "category": "TEKNOLOJİ", "url": "https://www.webtekno.com/rss.xml"},
+    # 1. KADEME: Güvenilir ajans & TV akışları (öncelikli, spor yok)
+    {"source": "Anadolu Ajansı", "category": "GÜNDEM", "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel", "tier": 1},
+    {"source": "Anadolu Ajansı", "category": "EKONOMİ", "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi", "tier": 1},
+    {"source": "Anadolu Ajansı", "category": "DÜNYA", "url": "https://www.aa.com.tr/tr/rss/default?cat=dunya", "tier": 1},
+    {"source": "TRT Haber", "category": "GÜNDEM", "url": "https://www.trthaber.com/manset_articles.rss", "tier": 1},
+    {"source": "TRT Haber", "category": "EKONOMİ", "url": "https://www.trthaber.com/ekonomi_articles.rss", "tier": 1},
+    {"source": "TRT Haber", "category": "TEKNOLOJİ", "url": "https://www.trthaber.com/bilim_teknoloji_articles.rss", "tier": 1},
+    {"source": "TRT Haber", "category": "DÜNYA", "url": "https://www.trthaber.com/dunya_articles.rss", "tier": 1},
+    {"source": "NTV", "category": "GÜNDEM", "url": "https://www.ntv.com.tr/gundem.rss", "tier": 1},
+    {"source": "NTV", "category": "EKONOMİ", "url": "https://www.ntv.com.tr/ekonomi.rss", "tier": 1},
+    {"source": "NTV", "category": "TEKNOLOJİ", "url": "https://www.ntv.com.tr/teknoloji.rss", "tier": 1},
+    {"source": "NTV", "category": "DÜNYA", "url": "https://www.ntv.com.tr/dunya.rss", "tier": 1},
+    {"source": "Bloomberg HT", "category": "EKONOMİ", "url": "https://www.bloomberght.com/rss", "tier": 1},
+    {"source": "CNN Türk", "category": "GÜNDEM", "url": "https://www.cnnturk.com/feed/rss/turkiye/news", "tier": 1},
+    {"source": "CNN Türk", "category": "EKONOMİ", "url": "https://www.cnnturk.com/feed/rss/ekonomi/news", "tier": 1},
+    {"source": "CNN Türk", "category": "TEKNOLOJİ", "url": "https://www.cnnturk.com/feed/rss/teknoloji/news", "tier": 1},
+    {"source": "CNN Türk", "category": "DÜNYA", "url": "https://www.cnnturk.com/feed/rss/dunya/news", "tier": 1},
+    {"source": "DW Türkçe", "category": "DÜNYA", "url": "https://rss.dw.com/rdf/rss-tur-all", "tier": 1},
+    {"source": "Euronews Türkçe", "category": "DÜNYA", "url": "https://tr.euronews.com/rss", "tier": 1},
+    {"source": "Dünya", "category": "EKONOMİ", "url": "https://www.dunya.com/rss?dunya", "tier": 1},
+    # 2. KADEME: Çeşitlilik ve sıcak gündem (sadece 2+ kaynak doğrulamalı ve sıkı anti-tuzak filtreli)
+    {"source": "Sözcü", "category": "GÜNDEM", "url": "https://www.sozcu.com.tr/rss/gundem.xml", "tier": 2},
+    {"source": "Sözcü", "category": "EKONOMİ", "url": "https://www.sozcu.com.tr/rss/ekonomi.xml", "tier": 2},
+    {"source": "Sözcü", "category": "TEKNOLOJİ", "url": "https://www.sozcu.com.tr/rss/teknoloji.xml", "tier": 2},
+    {"source": "Sözcü", "category": "DÜNYA", "url": "https://www.sozcu.com.tr/rss/dunya.xml", "tier": 2},
+    {"source": "Hürriyet", "category": "GÜNDEM", "url": "https://www.hurriyet.com.tr/rss/gundem", "tier": 2},
+    {"source": "Hürriyet", "category": "EKONOMİ", "url": "https://www.hurriyet.com.tr/rss/ekonomi", "tier": 2},
+    {"source": "Hürriyet", "category": "TEKNOLOJİ", "url": "https://www.hurriyet.com.tr/rss/teknoloji", "tier": 2},
+    {"source": "Hürriyet", "category": "DÜNYA", "url": "https://www.hurriyet.com.tr/rss/dunya", "tier": 2},
+    {"source": "Cumhuriyet", "category": "GÜNDEM", "url": "https://www.cumhuriyet.com.tr/rss/turkiye", "tier": 2},
+    {"source": "Cumhuriyet", "category": "EKONOMİ", "url": "https://www.cumhuriyet.com.tr/rss/ekonomi", "tier": 2},
+    {"source": "Cumhuriyet", "category": "TEKNOLOJİ", "url": "https://www.cumhuriyet.com.tr/rss/bilim-teknoloji", "tier": 2},
+    {"source": "Cumhuriyet", "category": "DÜNYA", "url": "https://www.cumhuriyet.com.tr/rss/dunya", "tier": 2},
+    {"source": "Milliyet", "category": "GÜNDEM", "url": "https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml", "tier": 2},
+    {"source": "Milliyet", "category": "EKONOMİ", "url": "https://www.milliyet.com.tr/rss/rssnew/ekonomirss.xml", "tier": 2},
+    {"source": "Milliyet", "category": "TEKNOLOJİ", "url": "https://www.milliyet.com.tr/rss/rssnew/teknolojirss.xml", "tier": 2},
+    {"source": "Milliyet", "category": "DÜNYA", "url": "https://www.milliyet.com.tr/rss/rssnew/dunyarss.xml", "tier": 2},
+    {"source": "Sabah", "category": "GÜNDEM", "url": "https://www.sabah.com.tr/rss/gundem.xml", "tier": 2},
+    {"source": "Sabah", "category": "EKONOMİ", "url": "https://www.sabah.com.tr/rss/ekonomi.xml", "tier": 2},
+    {"source": "Sabah", "category": "TEKNOLOJİ", "url": "https://www.sabah.com.tr/rss/teknoloji.xml", "tier": 2},
+    {"source": "Sabah", "category": "DÜNYA", "url": "https://www.sabah.com.tr/rss/dunya.xml", "tier": 2},
+    {"source": "Yeni Şafak", "category": "GÜNDEM", "url": "https://www.yenisafak.com/rss?xml=gundem", "tier": 2},
+    {"source": "Yeni Şafak", "category": "EKONOMİ", "url": "https://www.yenisafak.com/rss?xml=ekonomi", "tier": 2},
+    {"source": "Yeni Şafak", "category": "TEKNOLOJİ", "url": "https://www.yenisafak.com/rss?xml=teknoloji", "tier": 2},
+    {"source": "Yeni Şafak", "category": "DÜNYA", "url": "https://www.yenisafak.com/rss?xml=dunya", "tier": 2},
+    {"source": "Diken", "category": "GÜNDEM", "url": "https://www.diken.com.tr/feed/", "tier": 2},
+    {"source": "Medyascope", "category": "GÜNDEM", "url": "https://medyascope.tv/feed/", "tier": 2},
+    {"source": "Ekonomim", "category": "EKONOMİ", "url": "https://www.ekonomim.com/rss?kripto", "tier": 2},
+    {"source": "Webrazzi", "category": "TEKNOLOJİ", "url": "https://webrazzi.com/feed", "tier": 2},
+    {"source": "ShiftDelete", "category": "TEKNOLOJİ", "url": "https://shiftdelete.net/feed", "tier": 2},
+    {"source": "DonanımHaber", "category": "TEKNOLOJİ", "url": "https://www.donanimhaber.com/rss/tum/", "tier": 2},
 ]
+
+# Ana haber sayfasinda spor haberleri engellenir (spor icerikleri @mansetotesispor sayfasindan repost edilir)
+SPORTS_EXCLUDE_KEYWORDS = (
+    "süper lig", "galatasaray", "fenerbahçe", "beşiktaş", "trabzonspor",
+    "şampiyonlar ligi", "avrupa ligi", "konferans ligi", "euroleague",
+    "nba", "teknik direktör", "derbi", "maç sonucu", "puan durumu",
+    "futbolcu", "basketbolcu", "voleybol", "formula 1", "tff", "pfdk",
+    "transfer", "bonservis", "premier lig", "la liga", "serie a", "bundesliga",
+)
 
 # Tıklama tuzağı, magazin, köşe yazısı ve tarafgir ifadeleri ele
 SKIP_KEYWORDS = [
@@ -245,19 +287,86 @@ def sanitize_and_validate_caption(caption: str) -> str:
     return cleaned
 
 
+
+SENSITIVE_TONE_KEYWORDS = (
+    "saygı duruşu", "vefat", "hayatını kaybetti", "başsağlığı", "taziye",
+    "cenaze", "şehit", "ölüm", "öldü", "deprem", "felaket", "yas", "anma",
+    "yitirdi", "acı kayb", "katliam", "intihar", "patlama", "sel", "yangın",
+)
+
+def detect_article_tone(article: dict) -> str:
+    text_l = f"{article.get('title', '')} {article.get('summary', '')}".lower()
+    if any(k in text_l for k in SENSITIVE_TONE_KEYWORDS):
+        return "sensitive"
+    cat = article.get("category", "")
+    if cat == "EKONOMİ":
+        return "economy"
+    if cat == "TEKNOLOJİ":
+        return "tech"
+    if cat == "DÜNYA":
+        return "world"
+    return "general"
+
+def build_contextual_cta(article: dict, tone: str) -> str:
+    if tone == "sensitive":
+        return ""
+    if tone == "economy":
+        return "Bu gelişme ekonomiyi ve bütçenizi nasıl etkiler?"
+    if tone == "tech":
+        return "Bu teknoloji gelişmesi hakkında ne düşünüyorsunuz?"
+    if tone == "world":
+        return "Bu küresel gelişmeyi nasıl değerlendiriyorsunuz?"
+    return ""
+
+def editorial_review_before_publish(article: dict, caption: str, is_breaking: bool = False) -> tuple[bool, str, str]:
+    full_l = f"{article.get('title', '')} {article.get('summary', '')}".lower()
+    if any(k in full_l for k in SPORTS_EXCLUDE_KEYWORDS):
+        return False, caption, "Spor haberi (ana sayfada kapalı)"
+    if len(article.get("title", "").strip()) < 20 or not article.get("summary", "").strip():
+        return False, caption, "Başlık veya özet eksik"
+    if article.get("tier", 2) == 2 and article.get("corroborations", 1) < 2:
+        return False, caption, "2. kademe tek kaynak"
+    if is_breaking and (article.get("corroborations", 1) < 2 or article.get("trusted_corroborations", 0) < 1):
+        return False, caption, "Son dakika yetersiz teyit"
+    tone = detect_article_tone(article)
+    cleaned = caption
+    if tone == "sensitive":
+        for bad in ("arkadaşına gönder", "Yorumlarda paylaşın", "Sizce", "nasıl etkiler", "ne düşünüyorsunuz"):
+            cleaned = "\n".join(ln for ln in cleaned.splitlines() if bad.lower() not in ln.lower())
+    cleaned = "\n".join(ln for ln in cleaned.splitlines() if "arkadaşına gönder" not in ln.lower())
+    cleaned = re.sub(r"\n{3,}", "\n\n", cleaned).strip()
+    return True, cleaned, f"OK (ton={tone})"
+
+def is_valid_article_photo(img_path: Path) -> bool:
+    try:
+        from PIL import ImageStat
+        with Image.open(img_path) as im:
+            w, h = im.size
+            if w < 500 or h < 280:
+                return False
+            ratio = w / max(h, 1)
+            if ratio < 0.50 or ratio > 2.60:
+                return False
+            stat = ImageStat.Stat(im.convert("L"))
+            if stat.stddev[0] < 16.0:
+                return False
+            return True
+    except Exception:
+        return False
+
 def build_caption(article: dict, is_breaking: bool = False) -> str:
     prefix = "SON DAKİKA" if is_breaking else article["category"]
-    question = CATEGORY_QUESTIONS.get(article["category"], "Siz bu gelişme hakkında ne düşünüyorsunuz?")
-    cta = random.choice(SHARE_CTAS)
+    tone = detect_article_tone(article)
+    question = build_contextual_cta(article, tone)
     hashtags = build_dynamic_hashtags(article["category"], article["title"], is_breaking=is_breaking)
-    raw = (
-        f"[{prefix}] {article['title']}\n\n"
-        f"{fit_clean_summary(article['summary'], max_chars=1100, wrap_width=120, max_lines=20)}\n\n"
-        f"{question}\n"
-        f"{cta}\n\n"
-        f"Kaynak: {article['source']}\n"
-        f"{hashtags}"
-    )
+    tags_list = [t for t in hashtags.split() if t.startswith("#")][:7]
+    hashtags_clean = " ".join(tags_list)
+    body_summary = fit_clean_summary(article["summary"], max_chars=1100, wrap_width=120, max_lines=20)
+    parts = [f"[{prefix}] {article['title']}", body_summary]
+    if question:
+        parts.append(question)
+    parts.append(f"Kaynak: {article['source']}\n{hashtags_clean}")
+    raw = "\n\n".join(parts)
     return sanitize_and_validate_caption(raw)
 
 
@@ -619,6 +728,7 @@ def fetch_candidate_news(posted_urls: set):
 
                 raw_items.append({
                     "source": src["source"],
+                    "tier": src.get("tier", 2),
                     "category": src["category"],
                     "title": title,
                     "summary": summary,
@@ -639,6 +749,9 @@ def fetch_candidate_news(posted_urls: set):
             if other["source"] != item["source"] and len(item["kw"] & other["kw"]) >= 2:
                 other_sources.add(other["source"])
         item["corroborations"] = 1 + len(other_sources)
+        item["trusted_corroborations"] = (1 if item.get("tier") == 1 else 0) + sum(
+            1 for other in raw_items if other["source"] in other_sources and other.get("tier") == 1
+        )
         item["score"] = score_article(item, now_ts)
 
     raw_items.sort(key=lambda x: x["score"], reverse=True)
@@ -648,6 +761,12 @@ def fetch_candidate_news(posted_urls: set):
 def verify_news_relevance(article: dict) -> bool:
     """Paylaşımdan hemen önce haberin tam metniyle ana haber sayfasına uygunluğunu doğrular."""
     full_l = f"{article['title']} {article.get('summary', '')}".lower()
+    if any(kw in full_l for kw in SPORTS_EXCLUDE_KEYWORDS):
+        print(f"Doğrulama reddi [Spor - @mansetotesispor]: {article['title']}")
+        return False
+    if article.get("tier", 2) == 2 and article.get("corroborations", 1) < 2:
+        print(f"Doğrulama reddi [2. Kademe Tek Kaynak]: {article['title']}")
+        return False
     if any(kw in full_l for kw in NON_NEWS_BLOCKLIST):
         print(f"Doğrulama reddi [Haber Dışı/Magazin]: {article['title']}")
         return False
@@ -832,7 +951,7 @@ def fetch_article_image(article: dict, out_img: Path) -> bool:
                 out_img.write_bytes(resp.content)
                 with Image.open(out_img) as im:
                     w, h = im.size
-                    if w >= 500 and h >= 300:
+                    if w >= 500 and h >= 280 and is_valid_article_photo(out_img):
                         im.convert("RGB").save(out_img, format="JPEG", quality=92)
                         print(f"Haberin kendi görseli kullanılıyor ({w}x{h}): {img_url}")
                         return True
@@ -1281,7 +1400,7 @@ def main():
         return
 
     if not SKIP_JITTER and mode != "breaking":
-        delay = random.randint(60, 600)
+        delay = random.randint(120, 540)
         print(f"Doğal zamanlama gecikmesi: {delay} saniye bekleniyor...")
         time.sleep(delay)
 
@@ -1361,6 +1480,10 @@ def main():
         build_feed_post_image(article["category"], article["title"], article["summary"], article["source"], date_str, bg_image=art_bg)
         img_url = upload_to_imgbb(POST_IMAGE)
         caption = build_caption(article)
+        ok_ed, caption, ed_reason = editorial_review_before_publish(article, caption, is_breaking=False)
+        if not ok_ed:
+            print(f"Editör reddi [POST]: {ed_reason}")
+            return
         publish_feed_post(img_url, caption)
         data["urls"].append(article["link"])
         data["today_items"].append({
@@ -1385,6 +1508,10 @@ def main():
 
     video_url = f"https://raw.githubusercontent.com/{GITHUB_REPOSITORY}/main/{OUTPUT_REEL.name}?t={int(time.time())}"
     caption = build_caption(article)
+    ok_ed, caption, ed_reason = editorial_review_before_publish(article, caption, is_breaking=False)
+    if not ok_ed:
+        print(f"Editör reddi [REEL]: {ed_reason}")
+        return
 
     publish_reel(video_url, caption)
 
