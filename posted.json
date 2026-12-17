@@ -1,27 +1,34 @@
 {
   "urls": [
-    "https://www.trthaber.com/haber/ekonomi/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme-967000.html"
+    "https://www.trthaber.com/haber/ekonomi/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme-967000.html",
+    "https://www.dw.com/tr/ab-den-tiktok-a-bağımlılık-yaratma-gerekçesiyle-rekor-ceza/a-80258206?maca=tur-rss-tur-all-1495-rdf"
   ],
   "today_items": [
     {
       "category": "EKONOMİ",
       "source": "TRT Haber",
       "title": "Kredi kartı ve ihtiyaç kredisi borçlularına yönelik yeni düzenleme"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "DW Türkçe",
+      "title": "AB'den TikTok'a \"bağımlılık yaratma\" gerekçesiyle rekor ceza"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
-      "reels": 0,
+      "reels": 1,
       "posts": 1,
       "stories": 0,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-18T00:38:38.769623+03:00",
+  "last_post_iso": "2026-12-18T00:48:16.074024+03:00",
   "last_breaking_iso": "",
-  "last_source": "TRT Haber",
-  "last_category": "EKONOMİ",
+  "last_source": "DW Türkçe",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "EKONOMİ"
+    "EKONOMİ",
+    "DÜNYA"
   ]
 }
