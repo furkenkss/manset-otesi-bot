@@ -384,7 +384,10 @@ def load_font(size: int, bold: bool = False):
 def clean_html(raw: str) -> str:
     text = re.sub(r"<[^>]+>", " ", raw or "")
     text = html.unescape(text)
-    return re.sub(r"\s+", " ", text).strip()
+    text = re.sub(r"\s+", " ", text).strip()
+    text = re.sub(r"\s+([,.;:!?)\]])", r"\1", text)
+    text = re.sub(r"\s+(['’])(nin|nın|nun|nün|in|ın|un|ün|de|da|te|ta|den|dan|ten|tan|e|a|ye|ya|i|ı|u|ü|yi|yı|yu|yü|le|la|yle|yla)\b", r"\1\2", text, flags=re.IGNORECASE)
+    return text
 
 
 TR_ABBR_RE = re.compile(
@@ -1009,9 +1012,9 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
     font_sum = load_font(34, bold=False)
     font_credit = load_font(28, bold=True)
 
-    draw.rounded_rectangle([(70, 110), (410, 178)], radius=10, fill=(*ACCENT_RED, 255))
-    draw.text((95, 125), "MANŞET ÖTESİ", font=font_brand, fill=(*TEXT_WHITE, 255))
-    draw.text((435, 130), date_str, font=font_meta, fill=(*TEXT_MUTED, 255))
+    draw.rounded_rectangle([(70, 250), (410, 318)], radius=10, fill=(*ACCENT_RED, 255))
+    draw.text((95, 265), "MANŞET ÖTESİ", font=font_brand, fill=(*TEXT_WHITE, 255))
+    draw.text((435, 270), date_str, font=font_meta, fill=(*TEXT_MUTED, 255))
 
     y_cursor = 890
     draw.rectangle([(70, y_cursor), (82, y_cursor + 46)], fill=(*ACCENT_RED, 255))
