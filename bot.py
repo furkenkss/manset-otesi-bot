@@ -21,12 +21,32 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 TR_TZ = timezone(timedelta(hours=3))
 
 # ==========================================================
-# SEÇENEK A (1.5x REELS): 5 GÖNDERİ + 6 REELS + 8 STORY + MAX 3 SON DAKİKA
+# YÜKSEK TEMPO (OTOMATİK, ONAYSIZ): 12 REELS + 7 POST + 16 STORY + MAX 4 SON DAKİKA
 # ==========================================================
-MAX_DAILY_REELS = 8
-MAX_DAILY_POSTS = 5
-MAX_DAILY_STORIES = 12
-MAX_DAILY_BREAKING = 3
+MAX_DAILY_REELS = 12
+MAX_DAILY_POSTS = 7
+MAX_DAILY_STORIES = 16
+MAX_DAILY_BREAKING = 4
+MAX_DAILY_AI = 1
+MAX_DAILY_TECH = 3
+MIN_HOURS_BETWEEN_AI = 12
+
+AI_KEYWORDS = (
+    "yapay zeka", "openai", "chatgpt", "gemini", "claude", "copilot",
+    "llm", "grok", "deepseek", "midjourney", "sora", "yapay zekâ",
+)
+HIGH_BAR_TECH_SOURCES = ("Webrazzi", "ShiftDelete", "DonanımHaber")
+OFFICIAL_NOTICE_KEYWORDS = (
+    "resmi gazete", "tcmb", "merkez bankası", "faiz kararı", "tüik",
+    "enflasyon açıklandı", "afad", "valilik", "bakanlık açıklaması", "cumhurbaşkanlığı kararı",
+)
+CATEGORY_ACCENT_COLORS = {
+    "GÜNDEM": (214, 31, 38),      # Kırmızı
+    "EKONOMİ": (245, 158, 11),    # Altın
+    "TEKNOLOJİ": (56, 189, 248),  # Elektrik Mavi
+    "DÜNYA": (129, 140, 248),     # İndigo / Dünya Mavisi
+    "RESMİ DUYURU": (16, 185, 129),  # Zümrüt Resmi
+}
 MIN_HOURS_BETWEEN_POSTS = 0
 MIN_MINUTES_BETWEEN_BREAKING = 60
 MAX_ARTICLE_AGE_HOURS = 12
@@ -318,24 +338,151 @@ def build_contextual_cta(article: dict, tone: str) -> str:
         return "Bu küresel gelişmeyi nasıl değerlendiriyorsunuz?"
     return ""
 
-def editorial_review_before_publish(article: dict, caption: str, is_breaking: bool = False) -> tuple[bool, str, str]:
-    full_l = f"{article.get('title', '')} {article.get('summary', '')}".lower()
+def write_step_summary(kind: str, title: str, detail: str = ""):
+    summary_path = os.environ.get("GITHUB_STEP_SUMMARY", "").strip()
+    if not summary_path:
+        return
+    try:
+        with open(summary_path, "a", encoding="utf-8") as f:
+            f.write(f"### [{kind}] {title}\n")
+            if detail:
+                f.write(f"- {detail}\n")
+    except Exception:
+        pass
+
+
+def is_ai_article(article: dict) -> bool:
+    if not article:
+        return False
+    t = f"{article.get('title', '')} {article.get('summary', '')}".lower()
+    return any(k in t for k in AI_KEYWORDS)
+
+
+def detect_official_notice(article: dict) -> bool:
+    if not article or article.get("tier", 2) != 1:
+        return False
+    t = f"{article.get('title', '')} {article.get('summary', '')}".lower()
+    return any(k in t for k in OFFICIAL_NOTICE_KEYWORDS)
+
+
+def get_news_accent(category: str = "GÜNDEM", is_breaking: bool = False, article: dict | None = None) -> tuple:
+    if is_breaking:
+        return ACCENT_RED
+    if article and detect_official_notice(article):
+        return CATEGORY_ACCENT_COLORS["RESMİ DUYURU"]
+    return CATEGORY_ACCENT_COLORS.get(category, ACCENT_RED)
+
+
+def rgb_to_ffmpeg_hex(rgb: tuple) -> str:
+    return f"0x{rgb[0]:02X}{rgb[1]:02X}{rgb[2]:02X}"
+
+
+def should_show_source(content_kind: str = "news", article: dict | None = None) -> bool:
+    """Özgün/marka kartlarında gereksiz 'Kaynak:' satırını kaldırır; dış haberlerde temiz kaynak atfı korur."""
+    if content_kind in ("original", "briefing", "markets", "history_today", "weekly_top5", "summary"):
+        return False
+    if not article:
+        return False
+    src = (article.get("source") or "").strip().lower()
+    if not src or "manşet ötesi" in src or "manset" in src:
+        return False
+    return True
+
+
+def research_assistant_verify_and_enrich(article: dict, all_candidates: list) -> tuple[bool, str]:
+    """Araştırma Asistanı: anonim/2. kademe ve teknoloji blogu haberlerini 1. kademe kaynaklarla çapraz doğrular,
+    yapay zeka ve spor dışı kurallarını kontrol eder."""
+    title = article.get("title", "")
+    full_l = f"{title} {article.get('summary', '')}".lower()
     if any(k in full_l for k in SPORTS_EXCLUDE_KEYWORDS):
-        return False, caption, "Spor haberi (ana sayfada kapalı)"
-    if len(article.get("title", "").strip()) < 20 or not article.get("summary", "").strip():
-        return False, caption, "Başlık veya özet eksik"
+        return False, "Spor haberi (@mansetotesispor alanına ait)"
+    if article.get("source") in HIGH_BAR_TECH_SOURCES and article.get("trusted_corroborations", 0) < 1:
+        return False, "Teknoloji blogu 1. kademe kaynakla doğrulanmadı"
     if article.get("tier", 2) == 2 and article.get("corroborations", 1) < 2:
-        return False, caption, "2. kademe tek kaynak"
+        # Çapraz kaynak taraması (araştırma asistanı aynı konuyu 1. kademede arar)
+        art_kw = article.get("kw") or extract_keywords(title)
+        matched = [
+            o for o in all_candidates
+            if o.get("source") != article.get("source") and len((o.get("kw") or set()) & art_kw) >= 2
+        ]
+        if matched:
+            article["corroborations"] = 1 + len({m["source"] for m in matched})
+            article["trusted_corroborations"] = len({m["source"] for m in matched if m.get("tier") == 1})
+        if article.get("corroborations", 1) < 2:
+            return False, "Anonim/2. kademe haber doğrulanamadı"
+    return True, "Doğrulandı"
+
+
+def editor_assistant_fix_caption(article: dict, caption: str, is_breaking: bool = False, content_kind: str = "news") -> tuple[str, list[str]]:
+    """Editör Yardımcısı: unutulan @manset.otesi imzasını, hashtagleri, noktalamayı ve ton uyumunu otomatik düzeltir."""
+    fixes = []
+    cleaned = sanitize_and_validate_caption(caption)
+    tone = detect_article_tone(article)
+
+    fixed_punct = re.sub(r"\s+([,.;:!?\)\]])", r"\1", cleaned)
+    fixed_punct = re.sub(
+        r"\s+(['’])(nin|nın|nun|nün|in|ın|un|ün|de|da|te|ta|den|dan|ten|tan|e|a|ye|ya|i|ı|u|ü|yi|yı|yu|yü|le|la|yle|yla)\b",
+        r"\1\2",
+        fixed_punct,
+        flags=re.IGNORECASE,
+    )
+    if fixed_punct != cleaned:
+        cleaned = fixed_punct
+        fixes.append("noktalama/kesme düzeltildi")
+
+    if tone == "sensitive":
+        before = cleaned
+        for bad_line in ("Sizce ne", "Yorumlarda paylaşın", "arkadaşına gönder", "Sizce bu adım", "nasıl değerlendiriyorsunuz"):
+            cleaned = "\n".join(ln for ln in cleaned.splitlines() if bad_line.lower() not in ln.lower())
+        if cleaned != before:
+            fixes.append("hassas ton için CTA temizlendi")
+
+    before_spam = cleaned
+    cleaned = "\n".join(ln for ln in cleaned.splitlines() if "arkadaşına gönder" not in ln.lower())
+    if cleaned != before_spam:
+        fixes.append("spam CTA kaldırıldı")
+
+    if not should_show_source(content_kind, article):
+        before_src = cleaned
+        cleaned = "\n".join(ln for ln in cleaned.splitlines() if not ln.strip().lower().startswith("kaynak:"))
+        if cleaned != before_src:
+            fixes.append("özgün kart için kaynak satırı temizlendi")
+
+    if "@manset.otesi" not in cleaned.lower():
+        cleaned = cleaned.rstrip() + "\n@manset.otesi"
+        fixes.append("@manset.otesi imzası eklendi")
+
+    existing_tags = re.findall(r"#[\wçğıöşüÇĞİÖŞÜ]+", cleaned)
+    if len(existing_tags) < 3:
+        cleaned = cleaned.rstrip() + "\n" + build_dynamic_hashtags(article.get("category", "GÜNDEM"), article.get("title", ""), is_breaking=is_breaking)
+        fixes.append("eksik hashtagler tamamlandı")
+
+    cleaned = re.sub(r"\n{3,}", "\n\n", cleaned).strip()
+    if len(cleaned) > 2100:
+        cleaned = cleaned[:2100].rsplit("\n", 1)[0].strip()
+        fixes.append("2100 karakter sınırına kırpıldı")
+    return cleaned, fixes
+
+
+def editorial_review_before_publish(article: dict, caption: str, is_breaking: bool = False, content_kind: str = "news") -> tuple[bool, str, str]:
+    """Otonom Editör Yardımcısı son kapısı: spor yasağı, ton/CTA uyumu, teyit ve otomatik düzeltmeler."""
+    tone = detect_article_tone(article)
+    title = article.get("title", "").strip()
+    summary = article.get("summary", "").strip()
+    full_l = f"{title} {summary}".lower()
+    if len(title) < 20 or not summary:
+        return False, caption, "Başlık veya özet eksik"
+    if any(k in full_l for k in SPORTS_EXCLUDE_KEYWORDS):
+        return False, caption, "Spor haberi engellendi"
     if is_breaking and (article.get("corroborations", 1) < 2 or article.get("trusted_corroborations", 0) < 1):
         return False, caption, "Son dakika yetersiz teyit"
-    tone = detect_article_tone(article)
-    cleaned = caption
-    if tone == "sensitive":
-        for bad in ("arkadaşına gönder", "Yorumlarda paylaşın", "Sizce", "nasıl etkiler", "ne düşünüyorsunuz"):
-            cleaned = "\n".join(ln for ln in cleaned.splitlines() if bad.lower() not in ln.lower())
-    cleaned = "\n".join(ln for ln in cleaned.splitlines() if "arkadaşına gönder" not in ln.lower())
-    cleaned = re.sub(r"\n{3,}", "\n\n", cleaned).strip()
-    return True, cleaned, f"OK (ton={tone})"
+
+    cleaned, fixes = editor_assistant_fix_caption(article, caption, is_breaking=is_breaking, content_kind=content_kind)
+    fix_note = f", düzeltmeler: {', '.join(fixes)}" if fixes else ""
+    if fixes:
+        write_step_summary("EDİTÖR DÜZELTMESİ", title[:60], ", ".join(fixes))
+    return True, cleaned, f"OK (ton={tone}{fix_note})"
+
 
 def is_valid_article_photo(img_path: Path) -> bool:
     try:
@@ -510,6 +657,12 @@ def save_posted(data: dict):
     data["today_items"] = data["today_items"][-20:]
     dates = sorted(data.get("daily_counts", {}).keys())[-14:]
     data["daily_counts"] = {d: data["daily_counts"][d] for d in dates}
+    cutoff_24 = time.time() - 86400
+    data["recent_topics"] = [t for t in data.get("recent_topics", []) if t.get("ts", 0) >= cutoff_24][-60:]
+    data["ai_timestamps"] = [ts for ts in data.get("ai_timestamps", []) if ts >= cutoff_24][-10:]
+    data["recent_categories"] = data.get("recent_categories", [])[-6:]
+    s_days = sorted(data.get("special_days", {}).keys())[-14:]
+    data["special_days"] = {d: data["special_days"][d] for d in s_days}
     POSTED_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
@@ -865,16 +1018,25 @@ def pick_pixabay_queries(article: dict) -> list:
     return CATEGORY_PIXABAY_QUERIES.get(article["category"], ["breaking news city"])
 
 
-def generate_news_music(out_wav: Path, duration_sec: float = REEL_DURATION_SEC, sample_rate: int = 22050):
-    total_samples = int(duration_sec * sample_rate)
-    bpm = 100.0
+MUSIC_STYLES = ["breaking_pulse", "economy_clean", "tech_synth", "world_ambient", "night_news", "morning_bright"]
+
+
+def generate_news_music(out_wav: Path, duration_sec: float = REEL_DURATION_SEC, sample_rate: int = 22050, last_style: str = "") -> str:
+    pool = [s for s in MUSIC_STYLES if s != last_style] or MUSIC_STYLES
+    style = random.choice(pool)
+    rng = random.Random(int(time.time()) + hash(style) % 997)
+    cfg = {
+        "breaking_pulse": (124.0, [(220.0, 261.63, 329.63), (196.0, 246.94, 293.66), (174.61, 220.0, 261.63), (164.81, 196.0, 246.94)]),
+        "economy_clean":  (108.0, [(146.83, 185.0, 220.0), (164.81, 196.0, 246.94), (196.0, 246.94, 293.66), (146.83, 220.0, 293.66)]),
+        "tech_synth":     (120.0, [(130.81, 155.56, 196.0), (174.61, 207.65, 261.63), (155.56, 196.0, 233.08), (196.0, 233.08, 293.66)]),
+        "world_ambient":  (94.0,  [(110.0, 164.81, 220.0), (130.81, 164.81, 196.0), (146.83, 174.61, 220.0), (123.47, 164.81, 196.0)]),
+        "night_news":     (102.0, [(116.54, 146.83, 174.61), (130.81, 155.56, 196.0), (110.0, 130.81, 164.81), (98.0, 123.47, 146.83)]),
+        "morning_bright": (116.0, [(261.63, 329.63, 392.0), (220.0, 261.63, 329.63), (174.61, 220.0, 261.63), (196.0, 246.94, 293.66)]),
+    }
+    bpm, chords = cfg[style]
     beat_len = 60.0 / bpm
-    chords = [
-        (220.00, 261.63, 329.63),
-        (174.61, 220.00, 261.63),
-        (130.81, 196.00, 261.63),
-        (196.00, 246.94, 293.66),
-    ]
+    sixteenth = beat_len / 4.0
+    total_samples = int(duration_sec * sample_rate)
     with wave.open(str(out_wav), "w") as wf:
         wf.setnchannels(1)
         wf.setsampwidth(2)
@@ -882,19 +1044,19 @@ def generate_news_music(out_wav: Path, duration_sec: float = REEL_DURATION_SEC, 
         frames = bytearray()
         for i in range(total_samples):
             t = i / sample_rate
-            chord_idx = int((t / 2.5) % len(chords))
-            f1, f2, f3 = chords[chord_idx]
-            beat_pos = (t % beat_len) / beat_len
-            pulse = math.exp(-beat_pos * 6.5) * math.sin(2 * math.pi * (f1 * 0.5) * t) * 0.24
-            pad = (
-                math.sin(2 * math.pi * f1 * t) * 0.14
-                + math.sin(2 * math.pi * f2 * t) * 0.10
-                + math.sin(2 * math.pi * f3 * t) * 0.08
-            )
-            val = max(-0.95, min(0.95, pulse + pad))
-            frames.extend(struct.pack("<h", int(val * 14000)))
+            c_idx = int((t / 2.5) % len(chords))
+            f1, f2, f3 = chords[c_idx]
+            step_idx = int(t / sixteenth) % 16
+            step_t = t % sixteenth
+            kick = math.sin(2 * math.pi * (120.0 * math.exp(-step_t * 25.0) + 46.0) * step_t) * math.exp(-step_t * 15.0) * 0.28 if step_idx % 4 == 0 else 0.0
+            hat = rng.uniform(-1.0, 1.0) * math.exp(-step_t * 60.0) * 0.07 if (style in ("breaking_pulse", "tech_synth") and step_idx % 2 == 1) else 0.0
+            pad = math.sin(2 * math.pi * f1 * t) * 0.13 + math.sin(2 * math.pi * f2 * t) * 0.09 + math.sin(2 * math.pi * f3 * t) * 0.06
+            arp = math.sin(2 * math.pi * (f3 * 2.0) * t) * math.exp(-step_t * 10.0) * 0.08 if step_idx % 2 == 0 else 0.0
+            val = max(-0.95, min(0.95, kick + hat + pad + arp))
+            frames.extend(struct.pack("<h", int(val * 14500)))
         wf.writeframes(bytes(frames))
-
+    print(f"Reels müzik stili: {style} ({bpm:.0f} BPM)")
+    return style
 
 
 ARTICLE_BG_IMG = Path("article_bg.jpg")
@@ -963,6 +1125,54 @@ def fetch_article_image(article: dict, out_img: Path) -> bool:
     return False
 
 
+ARTICLE_VIDEO_MP4 = Path("article_bg.mp4")
+MOTION_STYLES = ["zoom_in", "zoom_out", "pan_left", "pan_right"]
+
+
+def extract_article_direct_video(article: dict, out_mp4: Path) -> bool:
+    """Haber sayfasında yayıncının doğrudan verdiği telifsiz/açık .mp4 video varsa indirir (m3u8/TV yayını atlanır)."""
+    link = article.get("link", "")
+    if not link:
+        return False
+    try:
+        headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0"}
+        r = requests.get(link, timeout=8, headers=headers)
+        if r.status_code != 200:
+            return False
+        candidates = re.findall(r'https?://[^"\'\s<>]+\.mp4(?:\?[^"\'\s<>]*)?', r.text, flags=re.IGNORECASE)
+        for v_url in candidates[:3]:
+            vl = v_url.lower()
+            if any(b in vl for b in ("reklam", "promo", "ads", "logo", "intro", "m3u8")):
+                continue
+            vr = requests.get(v_url, timeout=20, headers=headers, stream=True)
+            if vr.status_code == 200:
+                buf = bytearray()
+                for chunk in vr.iter_content(chunk_size=65536):
+                    buf.extend(chunk)
+                    if len(buf) > 15_000_000:
+                        break
+                if 150_000 <= len(buf) <= 15_000_000:
+                    out_mp4.write_bytes(bytes(buf))
+                    print(f"Haberin orijinal doğrudan videosu bulundu ({len(buf)//1024} KB): {v_url}")
+                    return True
+    except Exception:
+        pass
+    return False
+
+
+def fetch_article_image_with_backup(article: dict, out_img: Path, backup_articles: list | None = None) -> bool:
+    if fetch_article_image(article, out_img):
+        return True
+    if not backup_articles:
+        return False
+    art_kw = article.get("kw") or extract_keywords(article.get("title", ""))
+    for b in backup_articles:
+        if b.get("link") != article.get("link") and len((b.get("kw") or set()) & art_kw) >= 2:
+            if fetch_article_image(b, out_img):
+                return True
+    return False
+
+
 def download_pixabay_video(article: dict, out_mp4: Path) -> bool:
     if not PIXABAY_API_KEY:
         return False
@@ -993,7 +1203,7 @@ def download_pixabay_video(article: dict, out_mp4: Path) -> bool:
     return False
 
 
-def create_reel_overlay_png(category: str, title: str, summary: str, source: str, date_str: str, out_png: Path):
+def create_reel_overlay_png(category: str, title: str, summary: str, source: str, date_str: str, out_png: Path, accent: tuple = ACCENT_RED, show_src: bool = True):
     W, H = 1080, 1920
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(img)
@@ -1012,13 +1222,13 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
     font_sum = load_font(34, bold=False)
     font_credit = load_font(28, bold=True)
 
-    draw.rounded_rectangle([(70, 250), (410, 318)], radius=10, fill=(*ACCENT_RED, 255))
+    draw.rounded_rectangle([(70, 250), (410, 318)], radius=10, fill=(*accent, 255))
     draw.text((95, 265), "MANŞET ÖTESİ", font=font_brand, fill=(*TEXT_WHITE, 255))
     draw.text((435, 270), date_str, font=font_meta, fill=(*TEXT_MUTED, 255))
 
     y_cursor = 890
-    draw.rectangle([(70, y_cursor), (82, y_cursor + 46)], fill=(*ACCENT_RED, 255))
-    draw.text((100, y_cursor + 4), category, font=font_cat, fill=(*ACCENT_RED, 255))
+    draw.rectangle([(70, y_cursor), (82, y_cursor + 46)], fill=(*accent, 255))
+    draw.text((100, y_cursor + 4), category, font=font_cat, fill=(*accent, 255))
     y_cursor += 68
 
     for line in textwrap.wrap(title, width=25)[:5]:
@@ -1032,49 +1242,41 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
             draw.text((70, y_cursor), line, font=font_sum, fill=(*TEXT_MUTED, 255))
             y_cursor += 44
 
-    draw.text((70, 1720), f"Kaynak: {source}  •  @manset.otesi", font=font_credit, fill=(*TEXT_WHITE, 235))
+    footer_txt = f"Kaynak: {source}  •  @manset.otesi" if show_src else "@manset.otesi"
+    draw.text((70, 1720), footer_txt, font=font_credit, fill=(*TEXT_WHITE, 235))
     img.save(out_png, format="PNG")
 
 
-def build_reel_video(article: dict, date_str: str):
-    generate_news_music(BED_WAV, duration_sec=REEL_DURATION_SEC)
+def build_reel_video(article: dict, date_str: str, backup_articles: list | None = None, data: dict | None = None):
+    last_music = data.get("last_music_style", "") if data is not None else ""
+    chosen_music = generate_news_music(BED_WAV, duration_sec=REEL_DURATION_SEC, last_style=last_music)
+    if data is not None:
+        data["last_music_style"] = chosen_music
+
     fade_out_start = max(1.0, REEL_DURATION_SEC - 1.2)
     subprocess.run([
         "ffmpeg", "-y",
         "-i", str(BED_WAV),
-        "-af", f"lowpass=f=1300,volume=0.85,afade=t=in:ss=0:d=0.6,afade=t=out:st={fade_out_start:.2f}:d=1.2",
+        "-af", f"lowpass=f=2200,volume=0.88,afade=t=in:ss=0:d=0.5,afade=t=out:st={fade_out_start:.2f}:d=1.2",
         "-c:a", "aac", "-b:a", "128k",
         str(MUSIC_M4A),
     ], check=True)
 
+    accent = get_news_accent(article["category"], article=article)
+    accent_hex = rgb_to_ffmpeg_hex(accent)
+    show_src = should_show_source("news", article)
     create_reel_overlay_png(
-        article["category"], article["title"], article["summary"], article["source"], date_str, OVERLAY_PNG
+        article["category"], article["title"], article["summary"], article["source"], date_str, OVERLAY_PNG, accent=accent, show_src=show_src
     )
 
-    has_article_img = fetch_article_image(article, ARTICLE_BG_IMG)
-    if has_article_img:
-        frames_cnt = int(REEL_DURATION_SEC * 25)
+    # 1. Öncelik: Haberin doğrudan gömülü telifsiz/açık MP4 videosu
+    if extract_article_direct_video(article, ARTICLE_VIDEO_MP4):
         subprocess.run([
             "ffmpeg", "-y",
-            "-loop", "1", "-i", str(ARTICLE_BG_IMG),
+            "-stream_loop", "-1", "-i", str(ARTICLE_VIDEO_MP4),
             "-i", str(OVERLAY_PNG),
             "-i", str(MUSIC_M4A),
-            "-f", "lavfi", "-i", f"color=c=0xD61F26:s=1080x10:d={REEL_DURATION_SEC:.2f}",
-            "-t", f"{REEL_DURATION_SEC:.2f}",
-            "-filter_complex",
-            f"[0:v]scale=1280:2276:force_original_aspect_ratio=increase,crop=1280:2276,zoompan=z='min(zoom+0.0012,1.12)':d={frames_cnt}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=25,setsar=1[bg];[bg][1:v]overlay=0:0[v1];[v1][3:v]overlay=x='-W+(W*t/{REEL_DURATION_SEC:.2f})':y=H-10:shortest=1[v]",
-            "-map", "[v]", "-map", "2:a",
-            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-shortest", "-movflags", "+faststart",
-            str(OUTPUT_REEL),
-        ], check=True)
-    elif False:
-        subprocess.run([
-            "ffmpeg", "-y",
-            "-stream_loop", "-1", "-i", str(STOCK_MP4),
-            "-i", str(OVERLAY_PNG),
-            "-i", str(MUSIC_M4A),
-            "-f", "lavfi", "-i", f"color=c=0xD61F26:s=1080x10:d={REEL_DURATION_SEC:.2f}",
+            "-f", "lavfi", "-i", f"color=c={accent_hex}:s=1080x10:d={REEL_DURATION_SEC:.2f}",
             "-t", f"{REEL_DURATION_SEC:.2f}",
             "-filter_complex",
             f"[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1[bg];[bg][1:v]overlay=0:0[v1];[v1][3:v]overlay=x='-W+(W*t/{REEL_DURATION_SEC:.2f})':y=H-10:shortest=1[v]",
@@ -1083,21 +1285,54 @@ def build_reel_video(article: dict, date_str: str):
             "-c:a", "aac", "-shortest", "-movflags", "+faststart",
             str(OUTPUT_REEL),
         ], check=True)
-    else:
+        return
+
+    # 2. Öncelik: Haberin veya yedek haberin fotoğrafı + dönüşümlü kamera hareketi (sürekli zoom değil!)
+    if fetch_article_image_with_backup(article, ARTICLE_BG_IMG, backup_articles):
+        last_motion = data.get("last_motion_style", "") if data is not None else ""
+        motion = random.choice([m for m in MOTION_STYLES if m != last_motion] or MOTION_STYLES)
+        if data is not None:
+            data["last_motion_style"] = motion
+        frames_cnt = int(REEL_DURATION_SEC * 25)
+        if motion == "zoom_out":
+            zp = f"zoompan=z='if(lte(on,1),1.16,max(zoom-0.0007,1.0))':d={frames_cnt}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=25"
+        elif motion == "pan_left":
+            zp = f"zoompan=z='1.12':d={frames_cnt}:x='max(0,(iw-iw/zoom)*(1-on/{frames_cnt}))':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=25"
+        elif motion == "pan_right":
+            zp = f"zoompan=z='1.12':d={frames_cnt}:x='min(iw-iw/zoom,(iw-iw/zoom)*(on/{frames_cnt}))':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=25"
+        else:
+            zp = f"zoompan=z='min(zoom+0.0008,1.12)':d={frames_cnt}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=25"
+        print(f"Reels kamera hareketi: {motion}")
         subprocess.run([
             "ffmpeg", "-y",
-            "-f", "lavfi", "-i", f"color=c=0x0F172A:s=1080x1920:d={REEL_DURATION_SEC:.2f}",
+            "-loop", "1", "-i", str(ARTICLE_BG_IMG),
             "-i", str(OVERLAY_PNG),
             "-i", str(MUSIC_M4A),
-            "-f", "lavfi", "-i", f"color=c=0xD61F26:s=1080x10:d={REEL_DURATION_SEC:.2f}",
+            "-f", "lavfi", "-i", f"color=c={accent_hex}:s=1080x10:d={REEL_DURATION_SEC:.2f}",
+            "-t", f"{REEL_DURATION_SEC:.2f}",
             "-filter_complex",
-            f"[0:v][1:v]overlay=0:0[v1];[v1][3:v]overlay=x='-W+(W*t/{REEL_DURATION_SEC:.2f})':y=H-10:shortest=1[v]",
+            f"[0:v]scale=1280:2276:force_original_aspect_ratio=increase,crop=1280:2276,{zp},setsar=1[bg];[bg][1:v]overlay=0:0[v1];[v1][3:v]overlay=x='-W+(W*t/{REEL_DURATION_SEC:.2f})':y=H-10:shortest=1[v]",
             "-map", "[v]", "-map", "2:a",
             "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-shortest", "-movflags", "+faststart",
             str(OUTPUT_REEL),
         ], check=True)
+        return
 
+    # 3. Yedek: Modern kinetik koyu kart arka planı
+    subprocess.run([
+        "ffmpeg", "-y",
+        "-f", "lavfi", "-i", f"color=c=0x0F172A:s=1080x1920:d={REEL_DURATION_SEC:.2f}",
+        "-i", str(OVERLAY_PNG),
+        "-i", str(MUSIC_M4A),
+        "-f", "lavfi", "-i", f"color=c={accent_hex}:s=1080x10:d={REEL_DURATION_SEC:.2f}",
+        "-filter_complex",
+        f"[0:v][1:v]overlay=0:0[v1];[v1][3:v]overlay=x='-W+(W*t/{REEL_DURATION_SEC:.2f})':y=H-10:shortest=1[v]",
+        "-map", "[v]", "-map", "2:a",
+        "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-shortest", "-movflags", "+faststart",
+        str(OUTPUT_REEL),
+    ], check=True)
 
 
 def compose_photo_background(W: int, H: int, bg_image: Path | None, photo_window_end: float = 0.36) -> Image.Image:
@@ -1355,6 +1590,7 @@ def publish_reel(video_url: str, caption: str):
             "video_url": video_url,
             "caption": caption,
             "share_to_feed": "true",
+            "thumb_offset": "500",
             "access_token": IG_ACCESS_TOKEN,
         },
         timeout=30,
@@ -1380,6 +1616,97 @@ def push_reel_to_github():
         subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=False)
         subprocess.run(["git", "push"], check=True)
         time.sleep(15)
+
+
+def build_house_card_image(badge: str, title: str, subtitle: str, rows: list[str], date_str: str, out_path: Path, is_story: bool = False, accent: tuple = ACCENT_RED):
+    W, H = (1080, 1920) if is_story else (1080, 1350)
+    img = Image.new("RGB", (W, H), BG_DARK)
+    draw = ImageDraw.Draw(img)
+    for x in range(0, W, 90):
+        draw.line([(x, 0), (x, H)], fill=(24, 34, 54), width=1)
+    for y in range(0, H, 90):
+        draw.line([(0, y), (W, y)], fill=(24, 34, 54), width=1)
+    fb = load_font(30, bold=True)
+    fm = load_font(26, bold=False)
+    ft = load_font(52, bold=True)
+    fs = load_font(30, bold=True)
+    fr = load_font(32, bold=True)
+    top_y = 140 if is_story else 85
+    draw.rounded_rectangle([(80, top_y), (430, top_y + 64)], radius=10, fill=accent)
+    draw.text((255, top_y + 32), badge, font=fb, fill=TEXT_WHITE, anchor="mm")
+    draw.text((455, top_y + 18), date_str, font=fm, fill=TEXT_MUTED)
+    y = top_y + 125
+    draw.text((80, y), title, font=ft, fill=TEXT_WHITE)
+    y += 70
+    draw.text((80, y), subtitle, font=fs, fill=accent)
+    y += 70
+    ch = 112 if is_story else 94
+    gap = 20 if is_story else 16
+    for r in rows[:7]:
+        draw.rounded_rectangle([(80, y), (W - 80, y + ch)], radius=14, fill=CARD_DARK)
+        draw.rectangle([(80, y + 14), (90, y + ch - 14)], fill=accent)
+        draw.text((116, y + ch // 2), r[:48], font=fr, fill=TEXT_WHITE, anchor="lm")
+        y += ch + gap
+    fy = 1700 if is_story else 1210
+    draw.line([(80, fy), (W - 80, fy)], fill=(51, 65, 85), width=2)
+    draw.text((80, fy + 35), "@manset.otesi", font=fm, fill=TEXT_WHITE)
+    img.save(out_path, format="JPEG", quality=94)
+
+
+def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: str) -> bool:
+    """Özgün @manset.otesi kartları: Sabah Brifingi, Piyasalar Açılış/Kapanış, Günün Özeti (Kaynak satırı yok)."""
+    today_key = now_tr.strftime("%Y-%m-%d")
+    done = data.setdefault("special_days", {}).setdefault(today_key, [])
+
+    # 1. Sabah Brifingi Story (08 TSİ)
+    if mode == "story" and now_tr.hour == 8 and "morning_brief" not in done:
+        rows = [
+            "Gündem • Öne çıkan sıcak başlıklar gün boyu burada",
+            "Ekonomi • Piyasa açılış özeti saat 10:30 TSİ'de",
+            "Dünya • Küresel gelişmeler ve teyitli haber akışı",
+            "Teknoloji • Seçili bilim ve dijital gelişmeler",
+        ]
+        build_house_card_image("SABAH BRİFİNGİ", "GÜNAYDIN, GÜNE BAŞLARKEN", now_tr.strftime("%d.%m.%Y • MÖ"), rows, date_str, STORY_IMAGE, is_story=True, accent=CATEGORY_ACCENT_COLORS["GÜNDEM"])
+        publish_story(upload_to_imgbb(STORY_IMAGE))
+        done.append("morning_brief")
+        data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
+        save_posted(data)
+        write_step_summary("STORY - SABAH BRİFİNGİ", "Sabah Brifingi", "@manset.otesi özgün kart")
+        return True
+
+    # 2. Piyasalar Açılış (10 TSİ) & Kapanış (18 TSİ)
+    if mode == "post" and now_tr.hour in (10, 18):
+        slot = "markets_open" if now_tr.hour == 10 else "markets_close"
+        if slot not in done:
+            snap = fetch_live_market_snapshot()
+            if snap:
+                prev = data.get("prev_markets", {})
+                rows = []
+                new_prev = dict(prev)
+                for key, label in [("USD", "Dolar/TL"), ("EUR", "Euro/TL"), ("GOLD", "Altın"), ("BIST", "BIST 100")]:
+                    val = snap.get(key)
+                    if val is None:
+                        continue
+                    old_v = prev.get(key)
+                    arrow = "—" if old_v is None or val == old_v else ("▲" if val > old_v else "▼")
+                    new_prev[key] = val
+                    rows.append(f"{arrow} {label:<10} : {val:,.2f}".replace(",", "X").replace(".", ",").replace("X", "."))
+                if rows:
+                    data["prev_markets"] = new_prev
+                    head = "PİYASALAR AÇILIŞ ÖZETİ" if slot == "markets_open" else "PİYASALAR KAPANIŞ ÖZETİ"
+                    build_house_card_image("EKONOMİ ÖZETİ", head, now_tr.strftime("%d.%m.%Y • Güncel Rakamlar"), rows, date_str, POST_IMAGE, is_story=False, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"])
+                    cap = sanitize_and_validate_caption(f"[{head}]\n\n" + "\n".join(rows) + "\n\n@manset.otesi\n#ekonomi #piyasalar #döviz #altın #bist100")
+                    publish_feed_post(upload_to_imgbb(POST_IMAGE), cap)
+                    if slot == "markets_open" and data["daily_counts"][today_key].get("stories", 0) < MAX_DAILY_STORIES:
+                        build_house_card_image("PİYASALAR", head, "Yeni post yayında!", rows, date_str, STORY_IMAGE, is_story=True, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"])
+                        publish_story(upload_to_imgbb(STORY_IMAGE))
+                        data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
+                    done.append(slot)
+                    data["daily_counts"][today_key]["posts"] = data["daily_counts"][today_key].get("posts", 0) + 1
+                    save_posted(data)
+                    write_step_summary("POST - PİYASALAR", head, f"{len(rows)} veri")
+                    return True
+    return False
 
 
 def main():
@@ -1408,12 +1735,31 @@ def main():
         time.sleep(delay)
 
     candidates = fetch_candidate_news(set(data["urls"]))
+    # Araştırma Asistanı + AI/Teknoloji dengesi filtresi
+    ai_recent = [ts for ts in data.get("ai_timestamps", []) if ts >= time.time() - 86400]
+    last_ai_ts = max(ai_recent) if ai_recent else 0
+    tech_today = sum(1 for it in data.get("today_items", []) if it.get("category") == "TEKNOLOJİ")
+    filtered_cands = []
+    for c in candidates:
+        ok_r, _ = research_assistant_verify_and_enrich(c, candidates)
+        if not ok_r:
+            continue
+        if is_ai_article(c):
+            if len(ai_recent) >= MAX_DAILY_AI or (time.time() - last_ai_ts) < MIN_HOURS_BETWEEN_AI * 3600:
+                continue
+        if c.get("category") == "TEKNOLOJİ" and tech_today >= MAX_DAILY_TECH:
+            continue
+        filtered_cands.append(c)
+    if filtered_cands:
+        candidates = filtered_cands
     if not candidates:
         print("Paylaşılacak yeni ve doğrulanmış haber bulunamadı.")
         return
 
     today_key = now_tr.strftime("%Y-%m-%d")
     data["daily_counts"].setdefault(today_key, {"reels": 0, "posts": 0, "stories": 0, "breaking": 0})
+    if mode in ("post", "story") and try_house_special_card(mode, now_tr, data, date_str):
+        return
 
     if mode == "breaking":
         b_article, is_major = pick_breaking_article(candidates)
@@ -1506,7 +1852,7 @@ def main():
         print("GITHUB_REPOSITORY tanımlı değil.")
         sys.exit(1)
 
-    build_reel_video(article, date_str)
+    build_reel_video(article, date_str, backup_articles=candidates, data=data)
     push_reel_to_github()
 
     video_url = f"https://raw.githubusercontent.com/{GITHUB_REPOSITORY}/main/{OUTPUT_REEL.name}?t={int(time.time())}"
