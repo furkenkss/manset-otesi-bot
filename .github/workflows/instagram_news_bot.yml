@@ -1,54 +1,59 @@
-name: Manset Otesi Haber Bot
-
-run-name: >-
-  ${{ github.event_name == 'workflow_dispatch' && format('MANUEL [{0}]', github.event.inputs.mode) ||
-      (github.event.schedule == '0 */2 * * *' && 'SON DAKİKA TARAMASI' ||
-      ((github.event.schedule == '20 4 * * *' || github.event.schedule == '20 8 * * *' || github.event.schedule == '20 10 * * *' || github.event.schedule == '20 14 * * *' || github.event.schedule == '20 17 * * *') && 'POST' ||
-      ((github.event.schedule == '20 6 * * *' || github.event.schedule == '20 9 * * *' || github.event.schedule == '20 12 * * *' || github.event.schedule == '50 15 * * *' || github.event.schedule == '20 18 * * *' || github.event.schedule == '20 19 * * *') && 'REEL' || 'STORY'))) }}
+name: Manşet Ötesi Haber Bot
 
 on:
+  schedule:
+    # REELS (8/gun, peak TSI saatleri +2/+9 dk rastgele sapma)
+    - cron: '30 5 * * *'   # 08:30 TSI
+    - cron: '30 7 * * *'   # 10:30 TSI
+    - cron: '30 9 * * *'   # 12:30 TSI
+    - cron: '30 11 * * *'  # 14:30 TSI
+    - cron: '30 13 * * *'  # 16:30 TSI
+    - cron: '30 15 * * *'  # 18:30 TSI
+    - cron: '30 17 * * *'  # 20:30 TSI
+    - cron: '0 19 * * *'   # 22:00 TSI
+    # POST (3-4 odakli buyuk baslik / ozet kart)
+    - cron: '30 6 * * *'   # 09:30 TSI
+    - cron: '0 10 * * *'   # 13:00 TSI
+    - cron: '0 14 * * *'   # 17:00 TSI
+    - cron: '45 19 * * *'  # 22:45 TSI
+    # STORY (Reels aralarini ~30-40 dk doldurur)
+    - cron: '45 4 * * *'   # 07:45 TSI
+    - cron: '0 6 * * *'    # 09:00 TSI
+    - cron: '15 8 * * *'   # 11:15 TSI
+    - cron: '30 10 * * *'  # 13:30 TSI
+    - cron: '15 12 * * *'  # 15:15 TSI
+    - cron: '30 14 * * *'  # 17:30 TSI
+    - cron: '0 16 * * *'   # 19:00 TSI
+    - cron: '15 18 * * *'  # 21:15 TSI
+    - cron: '15 20 * * *'  # 23:15 TSI
+    - cron: '15 21 * * *'  # 00:15 TSI
+    # SON DAKIKA TARAMASI (2 saatte bir, filtre guvenli)
+    - cron: '0 */2 * * *'
+
   workflow_dispatch:
     inputs:
       mode:
-        description: "Paylaşım türü (auto, post, story, reel, breaking)"
-        required: false
-        default: "auto"
-  schedule:
-    # NORMAL GÖNDERİLER (Günde 5 kez: 07:20, 11:20, 13:20, 17:20, 20:20 TSİ)
-    - cron: '20 4 * * *'
-    - cron: '20 8 * * *'
-    - cron: '20 10 * * *'
-    - cron: '20 14 * * *'
-    - cron: '20 17 * * *'
-    # STORY'LER (Günde 8 kez: 08:20, 10:20, 14:20, 16:20, 18:10, 19:20, 21:50, 23:15 TSİ)
-    - cron: '20 5 * * *'
-    - cron: '20 7 * * *'
-    - cron: '20 11 * * *'
-    - cron: '20 13 * * *'
-    - cron: '10 15 * * *'
-    - cron: '20 16 * * *'
-    - cron: '50 18 * * *'
-    - cron: '15 20 * * *'
-    # MÜZİKLİ REELS (1.5x -> Günde 6 kez: 09:20, 12:20, 15:20, 18:50, 21:20, 22:20 TSİ)
-    - cron: '20 6 * * *'
-    - cron: '20 9 * * *'
-    - cron: '20 12 * * *'
-    - cron: '50 15 * * *'
-    - cron: '20 18 * * *'
-    - cron: '20 19 * * *'
-    # SON DAKİKA TARAMASI (Her 20 dakikada bir)
-    - cron: '0 */2 * * *'
-
-concurrency:
-  group: haber-bot-${{ github.event_name == 'workflow_dispatch' && format('manual-{0}-{1}', github.event.inputs.mode, github.run_id) || github.event.schedule }}
-  cancel-in-progress: false
+        description: 'Çalıştırma modu'
+        required: true
+        default: 'reel'
+        type: choice
+        options:
+          - reel
+          - post
+          - story
+          - breaking
 
 permissions:
   contents: write
 
+concurrency:
+  group: ${{ github.event_name == 'workflow_dispatch' && format('haber-bot-manual-{0}', github.run_id) || 'manset-otesi-haber-bot' }}
+  cancel-in-progress: false
+
 jobs:
   run-bot:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -60,23 +65,30 @@ jobs:
 
       - name: Install dependencies
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core
-          pip install feedparser requests pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-liberation
+          pip install -q requests feedparser pillow
 
       - name: Determine mode
-        id: mode_step
+        id: meta
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "MODE=${{ github.event.inputs.mode }}" >> $GITHUB_OUTPUT
-          elif [ "${{ github.event.schedule }}" = "0 */2 * * *" ]; then
-            echo "MODE=breaking" >> $GITHUB_OUTPUT
-          elif [ "${{ github.event.schedule }}" = "20 4 * * *" ] || [ "${{ github.event.schedule }}" = "20 8 * * *" ] || [ "${{ github.event.schedule }}" = "20 10 * * *" ] || [ "${{ github.event.schedule }}" = "20 14 * * *" ] || [ "${{ github.event.schedule }}" = "20 17 * * *" ]; then
-            echo "MODE=post" >> $GITHUB_OUTPUT
-          elif [ "${{ github.event.schedule }}" = "20 6 * * *" ] || [ "${{ github.event.schedule }}" = "20 9 * * *" ] || [ "${{ github.event.schedule }}" = "20 12 * * *" ] || [ "${{ github.event.schedule }}" = "50 15 * * *" ] || [ "${{ github.event.schedule }}" = "20 18 * * *" ] || [ "${{ github.event.schedule }}" = "20 19 * * *" ]; then
-            echo "MODE=reel" >> $GITHUB_OUTPUT
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+            echo "skip_jitter=1" >> "$GITHUB_OUTPUT"
+            echo "title=MANUEL [${{ inputs.mode }}]" >> "$GITHUB_OUTPUT"
           else
-            echo "MODE=story" >> $GITHUB_OUTPUT
+            C="${{ github.event.schedule }}"
+            case "$C" in
+              '30 5 * * *'|'30 7 * * *'|'30 9 * * *'|'30 11 * * *'|'30 13 * * *'|'30 15 * * *'|'30 17 * * *'|'0 19 * * *')
+                echo "mode=reel" >> "$GITHUB_OUTPUT"; echo "title=REEL" >> "$GITHUB_OUTPUT" ;;
+              '30 6 * * *'|'0 10 * * *'|'0 14 * * *'|'45 19 * * *')
+                echo "mode=post" >> "$GITHUB_OUTPUT"; echo "title=POST" >> "$GITHUB_OUTPUT" ;;
+              '0 */2 * * *')
+                echo "mode=breaking" >> "$GITHUB_OUTPUT"; echo "title=SON DAKİKA TARAMASI" >> "$GITHUB_OUTPUT" ;;
+              *)
+                echo "mode=story" >> "$GITHUB_OUTPUT"; echo "title=STORY" >> "$GITHUB_OUTPUT" ;;
+            esac
+            echo "skip_jitter=0" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Run News Bot
@@ -85,11 +97,13 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IMGBB_API_KEY: ${{ secrets.IMGBB_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-          FORCE_MODE: ${{ steps.mode_step.outputs.MODE }}
-          SKIP_JITTER: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+          FORCE_MODE: ${{ steps.meta.outputs.mode }}
+          SKIP_JITTER: ${{ steps.meta.outputs.skip_jitter }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: python bot.py
 
       - name: Commit posted.json
+        if: success()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
