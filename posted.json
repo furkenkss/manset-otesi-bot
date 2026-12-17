@@ -2,7 +2,8 @@
   "urls": [
     "https://www.trthaber.com/haber/ekonomi/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme-967000.html",
     "https://www.dw.com/tr/ab-den-tiktok-a-bağımlılık-yaratma-gerekçesiyle-rekor-ceza/a-80258206?maca=tur-rss-tur-all-1495-rdf",
-    "https://www.milliyet.com.tr/dunya/israilde-netanyahu-yanlilari-cesitli-kentlerde-filistinlilere-saldirdi-7723996"
+    "https://www.milliyet.com.tr/dunya/israilde-netanyahu-yanlilari-cesitli-kentlerde-filistinlilere-saldirdi-7723996",
+    "https://www.cnnturk.com/dunya/putinden-natoya-sert-mesaj-askeri-birlikler-konuslandiracagiz-3508626"
   ],
   "today_items": [
     {
@@ -19,23 +20,34 @@
       "category": "GÜNDEM",
       "source": "Milliyet",
       "title": "İsrail'de Netanyahu yanlıları çeşitli kentlerde Filistinlilere saldırdı"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "CNN Türk",
+      "title": "Putin’den NATO’ya sert mesaj: Askeri birlikler konuşlandıracağız"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
-      "reels": 2,
+      "reels": 3,
       "posts": 1,
       "stories": 0,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-18T01:07:07.398503+03:00",
+  "last_post_iso": "2026-12-18T01:44:45.067757+03:00",
   "last_breaking_iso": "",
-  "last_source": "Milliyet",
-  "last_category": "GÜNDEM",
+  "last_source": "CNN Türk",
+  "last_category": "DÜNYA",
   "recent_categories": [
     "EKONOMİ",
     "DÜNYA",
-    "GÜNDEM"
-  ]
+    "GÜNDEM",
+    "DÜNYA"
+  ],
+  "last_music_style": "economy_clean",
+  "last_motion_style": "zoom_out",
+  "recent_topics": [],
+  "ai_timestamps": [],
+  "special_days": {}
 }
