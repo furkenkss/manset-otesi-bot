@@ -1,0 +1,113 @@
+name: Manset Otesi Haber Bot
+
+run-name: >-
+  ${{ github.event_name == 'workflow_dispatch' && format('MANUEL [{0}]', github.event.inputs.mode) ||
+      (github.event.schedule == '0 */2 * * *' && 'SON DAKİKA TARAMASI' ||
+      ((github.event.schedule == '20 4 * * *' || github.event.schedule == '20 8 * * *' || github.event.schedule == '20 10 * * *' || github.event.schedule == '20 14 * * *' || github.event.schedule == '20 17 * * *') && 'POST' ||
+      ((github.event.schedule == '20 6 * * *' || github.event.schedule == '20 9 * * *' || github.event.schedule == '20 12 * * *' || github.event.schedule == '50 15 * * *' || github.event.schedule == '20 18 * * *' || github.event.schedule == '20 19 * * *') && 'REEL' || 'STORY'))) }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Paylaşım türü (auto, post, story, reel, breaking)"
+        required: false
+        default: "auto"
+  schedule:
+    # NORMAL GÖNDERİLER (Günde 5 kez: 07:20, 11:20, 13:20, 17:20, 20:20 TSİ)
+    - cron: '20 4 * * *'
+    - cron: '20 8 * * *'
+    - cron: '20 10 * * *'
+    - cron: '20 14 * * *'
+    - cron: '20 17 * * *'
+    # STORY'LER (Günde 8 kez: 08:20, 10:20, 14:20, 16:20, 18:10, 19:20, 21:50, 23:15 TSİ)
+    - cron: '20 5 * * *'
+    - cron: '20 7 * * *'
+    - cron: '20 11 * * *'
+    - cron: '20 13 * * *'
+    - cron: '10 15 * * *'
+    - cron: '20 16 * * *'
+    - cron: '50 18 * * *'
+    - cron: '15 20 * * *'
+    # MÜZİKLİ REELS (1.5x -> Günde 6 kez: 09:20, 12:20, 15:20, 18:50, 21:20, 22:20 TSİ)
+    - cron: '20 6 * * *'
+    - cron: '20 9 * * *'
+    - cron: '20 12 * * *'
+    - cron: '50 15 * * *'
+    - cron: '20 18 * * *'
+    - cron: '20 19 * * *'
+    # SON DAKİKA TARAMASI (Her 20 dakikada bir)
+    - cron: '0 */2 * * *'
+
+concurrency:
+  group: haber-bot-${{ github.event_name == 'workflow_dispatch' && format('manual-{0}-{1}', github.event.inputs.mode, github.run_id) || github.event.schedule }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          pip install feedparser requests pillow
+
+      - name: Determine mode
+        id: mode_step
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "MODE=${{ github.event.inputs.mode }}" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "0 */2 * * *" ]; then
+            echo "MODE=breaking" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "20 4 * * *" ] || [ "${{ github.event.schedule }}" = "20 8 * * *" ] || [ "${{ github.event.schedule }}" = "20 10 * * *" ] || [ "${{ github.event.schedule }}" = "20 14 * * *" ] || [ "${{ github.event.schedule }}" = "20 17 * * *" ]; then
+            echo "MODE=post" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "20 6 * * *" ] || [ "${{ github.event.schedule }}" = "20 9 * * *" ] || [ "${{ github.event.schedule }}" = "20 12 * * *" ] || [ "${{ github.event.schedule }}" = "50 15 * * *" ] || [ "${{ github.event.schedule }}" = "20 18 * * *" ] || [ "${{ github.event.schedule }}" = "20 19 * * *" ]; then
+            echo "MODE=reel" >> $GITHUB_OUTPUT
+          else
+            echo "MODE=story" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Run News Bot
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IMGBB_API_KEY: ${{ secrets.IMGBB_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          FORCE_MODE: ${{ steps.mode_step.outputs.MODE }}
+          SKIP_JITTER: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+        run: python bot.py
+
+      - name: Commit posted.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3; do
+            git add posted.json
+            if git diff --staged --quiet; then
+              exit 0
+            fi
+            git commit -m "chore: update posted.json" || true
+            if git pull --rebase origin main; then
+              if git push; then
+                exit 0
+              fi
+            else
+              git rebase --abort || true
+              git pull -X ours --no-edit origin main || true
+              git push || true
+              exit 0
+            fi
+            sleep 3
+          done
