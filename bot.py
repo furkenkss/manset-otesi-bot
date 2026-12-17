@@ -1,0 +1,1406 @@
+import html
+import json
+import math
+import os
+import random
+import re
+import struct
+import subprocess
+import sys
+import textwrap
+import time
+import wave
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import feedparser
+import requests
+from PIL import Image, ImageDraw, ImageFont, ImageOps
+
+# Türkiye saati (UTC+3)
+TR_TZ = timezone(timedelta(hours=3))
+
+# ==========================================================
+# SEÇENEK A (1.5x REELS): 5 GÖNDERİ + 6 REELS + 8 STORY + MAX 3 SON DAKİKA
+# ==========================================================
+MAX_DAILY_REELS = 6
+MAX_DAILY_POSTS = 5
+MAX_DAILY_STORIES = 8
+MAX_DAILY_BREAKING = 3
+MIN_HOURS_BETWEEN_POSTS = 0
+MIN_MINUTES_BETWEEN_BREAKING = 60
+MAX_ARTICLE_AGE_HOURS = 12
+BREAKING_MAX_AGE_MINUTES = 25
+REEL_DURATION_SEC = 10.0
+
+RSS_SOURCES = [
+    {"source": "Anadolu Ajansı", "category": "GÜNDEM", "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel"},
+    {"source": "Anadolu Ajansı", "category": "EKONOMİ", "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi"},
+    {"source": "Anadolu Ajansı", "category": "DÜNYA", "url": "https://www.aa.com.tr/tr/rss/default?cat=dunya"},
+    {"source": "Anadolu Ajansı", "category": "SPOR", "url": "https://www.aa.com.tr/tr/rss/default?cat=spor"},
+    {"source": "TRT Haber", "category": "GÜNDEM", "url": "https://www.trthaber.com/manset_articles.rss"},
+    {"source": "TRT Haber", "category": "EKONOMİ", "url": "https://www.trthaber.com/ekonomi_articles.rss"},
+    {"source": "TRT Haber", "category": "TEKNOLOJİ", "url": "https://www.trthaber.com/bilim_teknoloji_articles.rss"},
+    {"source": "TRT Haber", "category": "SPOR", "url": "https://www.trthaber.com/spor_articles.rss"},
+    {"source": "TRT Haber", "category": "DÜNYA", "url": "https://www.trthaber.com/dunya_articles.rss"},
+    {"source": "Bloomberg HT", "category": "EKONOMİ", "url": "https://www.bloomberght.com/rss/tum-haberler.xml"},
+    {"source": "NTV", "category": "GÜNDEM", "url": "https://www.ntv.com.tr/gundem.rss"},
+    {"source": "NTV", "category": "EKONOMİ", "url": "https://www.ntv.com.tr/ekonomi.rss"},
+    {"source": "NTV", "category": "SPOR", "url": "https://www.ntv.com.tr/spor.rss"},
+    {"source": "Habertürk", "category": "GÜNDEM", "url": "https://www.haberturk.com/rss/anasayfa"},
+    {"source": "Habertürk", "category": "EKONOMİ", "url": "https://www.haberturk.com/rss/ekonomi.xml"},
+    {"source": "BBC Türkçe", "category": "DÜNYA", "url": "https://feeds.bbci.co.uk/turkce/rss.xml"},
+    {"source": "DW Türkçe", "category": "DÜNYA", "url": "https://rss.dw.com/rdf/rss-tur-all"},
+    {"source": "Webtekno", "category": "TEKNOLOJİ", "url": "https://www.webtekno.com/rss.xml"},
+]
+
+# Tıklama tuzağı, magazin, köşe yazısı ve tarafgir ifadeleri ele
+SKIP_KEYWORDS = [
+    "sen seç", "oy ver", "anket", "çekiliş", "canlı izle",
+    "sponsorlu", "reklam", "tanıtım", "bültene abone",
+    "kimdir", "kaç yaşında", "nereli", "saat kaçta", "hangi kanalda",
+    "burç", "astroloji", "survivor", "magazin", "gelin", "damat",
+    "köşe yazısı", "analiz:", "yorum:", "şok", "skandal",
+    "inanılmaz", "bakın ne dedi", "ortalığı karıştıran", "bombası",
+    "ağızları açık bıraktı", "yürekleri ağza getirdi", "flaş iddia",
+    "tarif", "yemek tarifi", "nasıl yapılır", "masterchef", "fragman",
+    "bölüm izle", "aktüel", "indirim kataloğu", "bim ", "a101", "şok market",
+    "deprem mi oldu", "deprem mi", "nerede deprem", "az önce deprem",
+    "sallandı mı", "hissedildi mi", "son depremler", "kandilli son depremler",
+    "afad son depremler", "tatil mi", "okullar tatil mi", "kar tatili mi",
+    "belli oldu mu", "açıklandı mı", "merak ediliyor", "ne zaman yatacak",
+    "mi oldu", "mı oldu", "mu oldu", "mü oldu",
+]
+
+QUESTION_CLICKBAIT_RE = re.compile(
+    r"\?\s*$|\b(?:mi|mı|mu|mü)\s+(?:oldu|var|yok|tatil|belli|açıklandı|hissedildi|sallandı)\b",
+    re.IGNORECASE,
+)
+
+NON_NEWS_BLOCKLIST = [
+    "curling", "okçuluk", "bocce", "eskrim", "taslak faaliyet", "faaliyet takvimi",
+    "burç yorumu", "günlük burç", "yemek tarifi", "püf noktası",
+    "çekiliş sonuçları", "magazin bombası", "survivor", "gelin adayı",
+]
+
+CATEGORY_PIXABAY_QUERIES = {
+    "GÜNDEM": ["breaking news city", "istanbul turkey skyline", "press conference"],
+    "EKONOMİ": ["stock market finance", "turkish lira money", "business office"],
+    "TEKNOLOJİ": ["technology server", "artificial intelligence code", "futuristic screen"],
+    "SPOR": ["football stadium", "soccer match", "sports arena"],
+    "DÜNYA": ["earth globe space", "diplomacy flags", "world map news"],
+}
+
+CATEGORY_QUESTIONS = {
+    "GÜNDEM": "Siz bu gelişme hakkında ne düşünüyorsunuz? Yorumlarda paylaşın.",
+    "EKONOMİ": "Bu gelişme piyasaları nasıl etkiler? Görüşünüzü yazın.",
+    "TEKNOLOJİ": "Teknolojideki bu adımı nasıl değerlendiriyorsunuz?",
+    "SPOR": "Sizce bu sonucun ardından dengeler nasıl değişir?",
+    "DÜNYA": "Küresel gündemdeki bu gelişmeyi nasıl yorumluyorsunuz?",
+}
+
+CATEGORY_HASHTAGS = {
+    "GÜNDEM": ["#gündem", "#haber", "#sondakika", "#türkiye"],
+    "EKONOMİ": ["#ekonomi", "#finans", "#piyasa", "#haber"],
+    "TEKNOLOJİ": ["#teknoloji", "#bilim", "#dijital", "#haber"],
+    "SPOR": ["#spor", "#futbol", "#sondakika", "#haber"],
+    "DÜNYA": ["#dünya", "#dışhaber", "#gündem", "#haber"],
+}
+
+TOPIC_HASHTAGS = {
+    "asgari ücret": "#asgariücret",
+    "emekli": "#emekli",
+    "zam": "#zam",
+    "faiz": "#faiz",
+    "merkez bankası": "#merkezbankası",
+    "dolar": "#dolar",
+    "euro": "#euro",
+    "altın": "#altın",
+    "borsa": "#borsa",
+    "bist": "#bist100",
+    "enflasyon": "#enflasyon",
+    "vergi": "#vergi",
+    "kredi": "#kredi",
+    "kira": "#emlak",
+    "konut": "#konut",
+    "bitcoin": "#bitcoin",
+    "yapay zeka": "#yapayzeka",
+    "iphone": "#iphone",
+    "apple": "#apple",
+    "samsung": "#samsung",
+    "google": "#google",
+    "openai": "#openai",
+    "chatgpt": "#chatgpt",
+    "whatsapp": "#whatsapp",
+    "instagram": "#instagram",
+    "tesla": "#tesla",
+    "togg": "#togg",
+    "uzay": "#uzay",
+    "siber": "#sibergüvenlik",
+    "deprem": "#deprem",
+    "meteoroloji": "#havadurumu",
+    "resmi gazete": "#resmigazete",
+    "sınav": "#sınav",
+    "galatasaray": "#galatasaray",
+    "fenerbahçe": "#fenerbahçe",
+    "beşiktaş": "#beşiktaş",
+    "trabzonspor": "#trabzonspor",
+    "derbi": "#derbi",
+    "şampiyonlar ligi": "#şampiyonlarligi",
+    "milli takım": "#millitakım",
+    "arda güler": "#ardagüler",
+    "osimhen": "#osimhen",
+}
+
+SHARE_CTAS = [
+    "Bu haberi görmesi gereken arkadaşına gönder.",
+    "Önemli gelişmeleri kaçırmamak için gönderiyi kaydet ve @manset.otesi'ni takip et.",
+    "Gündemden haberdar kalmak için kaydetmeyi unutma.",
+]
+
+BREAKING_KEYWORDS = [
+    "son dakika", "acil", "resmi gazete", "deprem", "merkez bankası",
+    "asgari ücret", "olağanüstü", "tatil edildi", "okullar tatil",
+    "yasaklandı", "imzalandı", "faiz kararı", "enflasyon açıklandı",
+]
+
+MAJOR_BREAKING_KEYWORDS = [
+    "deprem", "olağanüstü", "savaş", "ateşkes", "merkez bankası",
+    "faiz kararı", "asgari ücret", "okullar tatil", "resmi gazete",
+]
+
+TURKISH_STOPWORDS = {
+    "ve", "ile", "için", "bir", "bu", "da", "de", "mi", "mu", "mı", "mü",
+    "son", "dakika", "yeni", "göre", "kadar", "olan", "oldu", "olarak",
+    "açıkladı", "açıklandı", "duyurdu", "geldi", "dedi", "yaptı", "üzerine",
+    "hakkında", "sonra", "önce", "karar", "haber", "türkiye", "nasıl", "neden",
+}
+
+POSTED_FILE = Path("posted.json")
+STORY_IMAGE = Path("latest_story.jpg")
+POST_IMAGE = Path("latest_post.jpg")
+OVERLAY_PNG = Path("reel_overlay.png")
+BED_WAV = Path("news_bed.wav")
+MUSIC_M4A = Path("news_music.m4a")
+STOCK_MP4 = Path("stock_bg.mp4")
+OUTPUT_REEL = Path("latest_reel.mp4")
+
+IG_USER_ID = os.environ.get("IG_USER_ID", "").strip()
+IG_ACCESS_TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+IMGBB_API_KEY = os.environ.get("IMGBB_API_KEY", "").strip()
+PIXABAY_API_KEY = os.environ.get("PIXABAY_API_KEY", "").strip()
+GITHUB_REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "").strip()
+FORCE_MODE = os.environ.get("FORCE_MODE", "auto").strip().lower()
+SKIP_JITTER = os.environ.get("SKIP_JITTER", "0").strip() == "1"
+
+BG_DARK = (15, 23, 42)
+CARD_DARK = (20, 28, 46)
+ACCENT_RED = (214, 31, 38)
+TEXT_WHITE = (248, 250, 252)
+TEXT_MUTED = (180, 192, 210)
+
+
+def build_dynamic_hashtags(category: str, title: str, is_breaking: bool = False) -> str:
+    lower_title = title.lower()
+    tags = ["#sondakika"] if is_breaking else []
+    for kw, tag in TOPIC_HASHTAGS.items():
+        if kw in lower_title and tag not in tags:
+            tags.append(tag)
+        if len(tags) >= 3:
+            break
+    for base_tag in CATEGORY_HASHTAGS.get(category, ["#gündem", "#haber"]):
+        if base_tag not in tags:
+            tags.append(base_tag)
+    return " ".join(tags[:7])
+
+
+
+UI_JUNK_RE = re.compile(
+    r"(?:Bunlar da İlginizi Çekebilir|İlginizi Çekebilir|İçerikten Görseller|Bunlar da|İlgili Haberler|Okumak için tıklayın|Abone ol(?:mak)?|Yorum yap(?:mak)?|Fotoğraf:\s*[^.]+|Haberin devamı[^.]+|(?<!\S)[×+\-<>‹›]+(?!\S))",
+    re.IGNORECASE,
+)
+
+
+def strip_ui_junk(text: str) -> str:
+    t = UI_JUNK_RE.sub(" ", text or "")
+    t = re.sub(r"[ \t]+", " ", t).strip()
+    return t
+
+CAPTION_BOILERPLATE_RE = re.compile(
+    r"(?:Abone ol(?:mak)?|İlginizi çekebilir|Okumak için tıklayın|Yorum yap(?:mak)?|Fotoğraf:\s*[^.]+|Haberin devamı[^.]+)\.?",
+    re.IGNORECASE,
+)
+
+
+def sanitize_and_validate_caption(caption: str) -> str:
+    """Caption metnini yazım/HTML artıkları, yarım cümle ve alakasız kalıplardan temizler."""
+    text = strip_ui_junk(html.unescape(caption or ""))
+    text = CAPTION_BOILERPLATE_RE.sub("", text)
+    text = re.sub(r"\((?:AA|İHA|DHA)\)", "", text)
+    lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in text.splitlines()]
+    cleaned = "\n".join(lines)
+    cleaned = re.sub(r"\n{3,}", "\n\n", cleaned).strip()
+    if len(cleaned) > 2100:
+        cleaned = cleaned[:2100].rsplit("\n", 1)[0].strip()
+    return cleaned
+
+
+def build_caption(article: dict, is_breaking: bool = False) -> str:
+    prefix = "SON DAKİKA" if is_breaking else article["category"]
+    question = CATEGORY_QUESTIONS.get(article["category"], "Siz bu gelişme hakkında ne düşünüyorsunuz?")
+    cta = random.choice(SHARE_CTAS)
+    hashtags = build_dynamic_hashtags(article["category"], article["title"], is_breaking=is_breaking)
+    raw = (
+        f"[{prefix}] {article['title']}\n\n"
+        f"{fit_clean_summary(article['summary'], max_chars=1100, wrap_width=120, max_lines=20)}\n\n"
+        f"{question}\n"
+        f"{cta}\n\n"
+        f"Kaynak: {article['source']}\n"
+        f"{hashtags}"
+    )
+    return sanitize_and_validate_caption(raw)
+
+
+def load_font(size: int, bold: bool = False):
+    candidates = [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+    ]
+    for path in candidates:
+        if os.path.exists(path):
+            return ImageFont.truetype(path, size=size)
+    return ImageFont.load_default()
+
+
+def clean_html(raw: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", raw or "")
+    text = html.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+TR_ABBR_RE = re.compile(
+    r"\b(Prof|Dr|Doç|Yrd|Av|Alb|Gen|Bşk|vb|vs|vd|bkz|örn|yy|sa|dk|sn|kr|TL|Ltd|Şti|T\.C|A\.Ş|M\.Ö|M\.S)\.",
+    re.IGNORECASE,
+)
+
+
+def split_turkish_sentences(text: str) -> list[str]:
+    """Türkçe sıra sayıları (16.) ve kısaltmaları (Prof., A.Ş.) bölmeden tam cümlelere ayırır."""
+    protected = re.sub(r"\b(\d+)\.", r"\1__DOT__", text)
+    protected = TR_ABBR_RE.sub(lambda m: m.group(0)[:-1] + "__DOT__", protected)
+    parts = re.split(r"(?<=[.!?])\s+", protected)
+    return [p.replace("__DOT__", ".").strip() for p in parts if p.strip()]
+
+
+def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 900) -> str:
+    """Caption için detaylı metin ve görsel için temiz cümleler sağlamak üzere haber sayfasından tam paragrafları çeker."""
+    clean = (current_summary or "").strip()
+    has_complete = bool(re.search(r"[^.][.!?](\s|$)", clean)) and not clean.endswith(("...", "…"))
+    if has_complete and len(clean) >= 550:
+        return clean
+    if not link:
+        return clean
+    try:
+        headers = {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+            "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.8",
+        }
+        r = requests.get(link, timeout=8, headers=headers)
+        if r.status_code == 200:
+            art_match = re.search(r"<article[^>]*>(.*?)</article>", r.text, flags=re.IGNORECASE | re.DOTALL)
+            scan_html = art_match.group(1) if art_match else r.text
+            paras = re.findall(r"<p[^>]*>(.*?)</p>", scan_html, flags=re.IGNORECASE | re.DOTALL)
+            collected = []
+            for raw_p in paras:
+                txt = strip_ui_junk(clean_html(raw_p))
+                if len(txt) >= 45 and not any(x in txt.lower() for x in ("abone ol", "çerez", "cookie", "reklam", "gizlilik", "tüm hakları", "ilginizi çekebilir", "içerikten görseller")):
+                    collected.append(txt)
+                    if len(" ".join(collected)) >= min_target:
+                        break
+            if collected:
+                return " ".join(collected)
+            # <p> bulunamazsa meta description / og:description dene
+            for pat in (
+                r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\'](.*?)["\']',
+                r'<meta[^>]+name=["\']description["\'][^>]+content=["\'](.*?)["\']',
+            ):
+                m = re.search(pat, r.text, flags=re.IGNORECASE | re.DOTALL)
+                if m:
+                    meta_txt = strip_ui_junk(clean_html(m.group(1)))
+                    if len(meta_txt) >= 45:
+                        return meta_txt
+    except Exception:
+        pass
+    return clean
+
+
+def fit_clean_summary(text: str, max_chars: int = 240, wrap_width: int = 42, max_lines: int = 5) -> str:
+    """Özeti asla kelime/cümle ortasında '...' ile kesmez; her zaman tam cümle ile bitirir."""
+    if not text:
+        return ""
+    cleaned = re.sub(r"\s+", " ", text).strip()
+    if cleaned.endswith(("...", "…")):
+        m = re.match(r"^(.*[.!?])\s+[^.!?]+(?:\.{3}|…)$", cleaned)
+        if m:
+            cleaned = m.group(1).strip()
+
+    raw_sentences = split_turkish_sentences(cleaned)
+    complete_sentences = [
+        s for s in raw_sentences
+        if len(s) >= 20 and s[-1] in ".!?" and not s.endswith(("...", "…"))
+    ]
+
+    selected = []
+    for s in complete_sentences:
+        candidate = " ".join(selected + [s])
+        lines = textwrap.wrap(candidate, width=wrap_width)
+        if len(candidate) <= max_chars and len(lines) <= max_lines:
+            selected.append(s)
+        elif not selected and len(lines) <= max(max_lines + 3, 6) and len(candidate) <= max_chars + 140:
+            selected.append(s)
+            break
+        else:
+            break
+
+    if selected:
+        return " ".join(selected)
+    return ""
+
+def load_posted() -> dict:
+    if POSTED_FILE.exists():
+        try:
+            data = json.loads(POSTED_FILE.read_text(encoding="utf-8"))
+            data.setdefault("urls", [])
+            data.setdefault("today_items", [])
+            data.setdefault("daily_counts", {})
+            data.setdefault("last_post_iso", "")
+            data.setdefault("last_breaking_iso", "")
+            data.setdefault("last_source", "")
+            data.setdefault("last_category", "")
+            data.setdefault("recent_categories", [])
+            return data
+        except Exception:
+            pass
+    return {
+        "urls": [],
+        "today_items": [],
+        "daily_counts": {},
+        "last_post_iso": "",
+        "last_breaking_iso": "",
+        "last_source": "",
+        "last_category": "",
+        "recent_categories": [],
+    }
+
+
+def save_posted(data: dict):
+    data["urls"] = data["urls"][-500:]
+    data["today_items"] = data["today_items"][-20:]
+    dates = sorted(data.get("daily_counts", {}).keys())[-14:]
+    data["daily_counts"] = {d: data["daily_counts"][d] for d in dates}
+    POSTED_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def check_safety_limits(data: dict, mode: str, now_tr: datetime) -> bool:
+    today_key = now_tr.strftime("%Y-%m-%d")
+    counts = data["daily_counts"].get(today_key, {"reels": 0, "posts": 0, "stories": 0, "breaking": 0})
+
+    if mode == "breaking":
+        if counts.get("breaking", 0) >= MAX_DAILY_BREAKING:
+            print(f"Son Dakika limiti doldu ({counts['breaking']}/{MAX_DAILY_BREAKING}). Atlanıyor.")
+            return False
+        last_b = data.get("last_breaking_iso", "")
+        if last_b:
+            try:
+                diff_min = (now_tr - datetime.fromisoformat(last_b)).total_seconds() / 60.0
+                if diff_min < MIN_MINUTES_BETWEEN_BREAKING:
+                    print(f"Son Dakika beklemesi: {diff_min:.0f} dk geçti (min {MIN_MINUTES_BETWEEN_BREAKING} dk). Atlanıyor.")
+                    return False
+            except Exception:
+                pass
+        return True
+
+    if mode == "story" and counts.get("stories", 0) >= MAX_DAILY_STORIES:
+        print(f"Güvenlik limiti: Bugün zaten {counts['stories']} story paylaşıldı (limit: {MAX_DAILY_STORIES}). Atlanıyor.")
+        return False
+
+    if mode == "post" and counts.get("posts", 0) >= MAX_DAILY_POSTS:
+        print(f"Güvenlik limiti: Bugün zaten {counts['posts']} gönderi paylaşıldı (limit: {MAX_DAILY_POSTS}). Atlanıyor.")
+        return False
+
+    if mode == "reel" and counts.get("reels", 0) >= MAX_DAILY_REELS:
+        print(f"Güvenlik limiti: Bugün zaten {counts['reels']} reels paylaşıldı (limit: {MAX_DAILY_REELS}). Atlanıyor.")
+        return False
+
+    if MIN_HOURS_BETWEEN_POSTS > 0 and mode in ("reel", "post"):
+        last_iso = data.get("last_post_iso", "")
+        if last_iso:
+            try:
+                diff_hours = (now_tr - datetime.fromisoformat(last_iso)).total_seconds() / 3600.0
+                if diff_hours < MIN_HOURS_BETWEEN_POSTS:
+                    print(f"Güvenlik limiti: Son paylaşımdan bu yana {diff_hours:.1f} saat geçti. Atlanıyor.")
+                    return False
+            except Exception:
+                pass
+
+    return True
+
+
+def fetch_live_market_snapshot() -> dict:
+    """Canlı BTC, USD/TRY ve EUR/TRY fiyatlarını alır (yanlış/eski piyasa haberlerini elemek için)."""
+    snap = {}
+    try:
+        r = requests.get("https://api.binance.com/api/v3/ticker/price", params={"symbol": "BTCUSDT"}, timeout=6)
+        if r.status_code == 200:
+            snap["btc_usd"] = float(r.json()["price"])
+    except Exception:
+        pass
+    try:
+        r = requests.get("https://open.er-api.com/v6/latest/USD", timeout=6)
+        if r.status_code == 200:
+            rates = r.json().get("rates", {})
+            if rates.get("TRY"):
+                snap["usd_try"] = float(rates["TRY"])
+            if rates.get("TRY") and rates.get("EUR"):
+                snap["eur_try"] = float(rates["TRY"]) / float(rates["EUR"])
+    except Exception:
+        pass
+    return snap
+
+
+def verify_market_claim(title: str, market: dict) -> bool:
+    """Başlıktaki Bitcoin/Dolar/Euro fiyat iddiası canlı piyasadan %18'den fazla sapıyorsa False döner."""
+    lower = title.lower()
+    if "bitcoin" in lower or "btc" in lower:
+        live_btc = market.get("btc_usd")
+        if live_btc:
+            m = re.search(r"(\d+(?:[.,]\d+)?)\s*bin\s*dolar", lower)
+            if m:
+                claimed = float(m.group(1).replace(",", ".")) * 1000.0
+                if abs(claimed - live_btc) / live_btc > 0.18:
+                    print(f"Doğrulama reddi [BTC]: Başlık '{claimed:.0f}$' diyor ama canlı BTC {live_btc:.0f}$ -> ELENDİ: {title}")
+                    return False
+            m2 = re.search(r"(\d{2})[.,](\d{3})\s*dolar", lower)
+            if m2:
+                claimed = float(f"{m2.group(1)}{m2.group(2)}")
+                if abs(claimed - live_btc) / live_btc > 0.18:
+                    print(f"Doğrulama reddi [BTC]: Başlık '{claimed:.0f}$' diyor ama canlı BTC {live_btc:.0f}$ -> ELENDİ: {title}")
+                    return False
+
+    if "dolar" in lower:
+        live_usd = market.get("usd_try")
+        if live_usd:
+            m = re.search(r"dolar[^\d]{0,12}(\d{2}(?:[.,]\d{1,2})?)\s*(?:tl|lira)", lower)
+            if m:
+                claimed = float(m.group(1).replace(",", "."))
+                if abs(claimed - live_usd) / live_usd > 0.15:
+                    print(f"Doğrulama reddi [USD]: Başlık '{claimed} TL' diyor ama canlı kur {live_usd:.2f} TL -> ELENDİ: {title}")
+                    return False
+
+    if "euro" in lower:
+        live_eur = market.get("eur_try")
+        if live_eur:
+            m = re.search(r"euro[^\d]{0,12}(\d{2}(?:[.,]\d{1,2})?)\s*(?:tl|lira)", lower)
+            if m:
+                claimed = float(m.group(1).replace(",", "."))
+                if abs(claimed - live_eur) / live_eur > 0.15:
+                    print(f"Doğrulama reddi [EUR]: Başlık '{claimed} TL' diyor ama canlı kur {live_eur:.2f} TL -> ELENDİ: {title}")
+                    return False
+
+    return True
+
+
+def extract_keywords(title: str) -> set:
+    words = re.findall(r"[a-zçğıöşü0-9]{4,}", title.lower())
+    return {w for w in words if w not in TURKISH_STOPWORDS}
+
+
+CATEGORY_PRIORITY_BONUS = {
+    "GÜNDEM": 22,
+    "EKONOMİ": 18,
+    "DÜNYA": 10,
+    "SPOR": 8,
+    "TEKNOLOJİ": 0,
+}
+
+HIGH_INTEREST_KEYWORDS = [
+    "asgari ücret", "emekli", "memur", "zam", "faiz", "merkez bankası", "dolar",
+    "euro", "altın", "borsa", "bist", "enflasyon", "vergi", "kredi", "konut",
+    "kira", "elektrik", "doğalgaz", "akaryakıt", "benzin", "motorin", "maaş",
+    "tbmm", "meclis", "bakanlık", "cumhurbaşkanı", "yargı", "mahkeme",
+    "belediye", "istanbul", "ankara", "izmir", "savunma", "enerji",
+    "togg", "siber", "yasak",
+    "son dakika", "resmi gazete", "yeni karar", "düzenleme", "meteoroloji",
+    "kar", "deprem", "tatil", "sınav", "yks", "kpss", "ehliyet", "ceza", "uyarı",
+    "galatasaray", "fenerbahçe", "beşiktaş", "trabzonspor", "derbi",
+    "şampiyonlar ligi", "milli takım", "arda güler", "osimhen", "mourinho",
+]
+
+LOW_INTEREST_KEYWORDS = [
+    "ziyaret etti", "kabul etti", "bir araya geldi", "plaket", "sempozyum",
+    "çalıştay", "tebrik etti", "mesaj yayımladı", "başsağlığı", "hayırsever",
+    "açılışını yaptı", "incelemelerde bulundu", "toplantısı düzenlendi",
+]
+
+
+def score_article(article: dict, now_ts: float) -> int:
+    score = CATEGORY_PRIORITY_BONUS.get(article.get("category", ""), 0)
+    text = f"{article['title']} {article['summary']}".lower()
+
+    rank = article.get("rank", 5)
+    score += max(0, 35 - rank * 6)
+
+    pub_ts = article.get("pub_ts", 0)
+    if pub_ts:
+        age_hours = max(0.0, (now_ts - pub_ts) / 3600.0)
+        if age_hours <= 1.0:
+            score += 35
+        elif age_hours <= 3.0:
+            score += 24
+        elif age_hours <= 6.0:
+            score += 14
+        elif age_hours <= 12.0:
+            score += 6
+
+    hits = sum(1 for kw in HIGH_INTEREST_KEYWORDS if kw in text)
+    score += min(45, hits * 18)
+
+    if re.search(r"(\d+|[%₺$€])", article["title"]):
+        score += 12
+
+    if len(article.get("summary", "")) >= 80:
+        score += 10
+
+    if article.get("corroborations", 1) >= 2:
+        score += 25
+
+    low_hits = sum(1 for kw in LOW_INTEREST_KEYWORDS if kw in text)
+    score -= low_hits * 28
+
+    return score
+
+
+def fetch_candidate_news(posted_urls: set):
+    raw_items = []
+    now_ts = time.time()
+    market = fetch_live_market_snapshot()
+
+    for src in RSS_SOURCES:
+        try:
+            feed = feedparser.parse(src["url"])
+            for idx, entry in enumerate(feed.entries[:8]):
+                link = (entry.get("link") or "").strip()
+                title = clean_html(entry.get("title", ""))
+                summary = clean_html(entry.get("summary") or entry.get("description") or "")
+                if not link or not title or link in posted_urls:
+                    continue
+                lower_title = title.lower()
+                if any(kw in lower_title for kw in SKIP_KEYWORDS) or QUESTION_CLICKBAIT_RE.search(title):
+                    continue
+                if len(title) < 20:
+                    continue
+
+                # Katı tarih ve tazelik kontrolü (eski arşiv haberlerini paylaşma)
+                pub_ts = 0.0
+                parsed_time = entry.get("published_parsed") or entry.get("updated_parsed")
+                if parsed_time:
+                    try:
+                        pub_ts = time.mktime(parsed_time)
+                    except Exception:
+                        pub_ts = 0.0
+                if not pub_ts:
+                    continue
+                age_hours = (now_ts - pub_ts) / 3600.0
+                if age_hours > MAX_ARTICLE_AGE_HOURS or age_hours < -0.5:
+                    continue
+
+                if not verify_market_claim(title, market):
+                    continue
+
+                raw_items.append({
+                    "source": src["source"],
+                    "category": src["category"],
+                    "title": title,
+                    "summary": summary,
+                    "link": link,
+                    "image_url": extract_rss_image_url(entry),
+                    "rank": idx,
+                    "pub_ts": pub_ts,
+                    "age_minutes": max(0.0, (now_ts - pub_ts) / 60.0),
+                    "kw": extract_keywords(title),
+                })
+        except Exception as exc:
+            print(f"RSS hatası ({src['source']} - {src['category']}): {exc}")
+
+    # Çoklu kaynak çapraz doğrulaması
+    for item in raw_items:
+        other_sources = set()
+        for other in raw_items:
+            if other["source"] != item["source"] and len(item["kw"] & other["kw"]) >= 2:
+                other_sources.add(other["source"])
+        item["corroborations"] = 1 + len(other_sources)
+        item["score"] = score_article(item, now_ts)
+
+    raw_items.sort(key=lambda x: x["score"], reverse=True)
+    return raw_items
+
+
+def verify_news_relevance(article: dict) -> bool:
+    """Paylaşımdan hemen önce haberin tam metniyle ana haber sayfasına uygunluğunu doğrular."""
+    full_l = f"{article['title']} {article.get('summary', '')}".lower()
+    if any(kw in full_l for kw in NON_NEWS_BLOCKLIST):
+        print(f"Doğrulama reddi [Haber Dışı/Magazin]: {article['title']}")
+        return False
+    if any(kw in full_l for kw in SKIP_KEYWORDS) or QUESTION_CLICKBAIT_RE.search(article["title"]):
+        print(f"Doğrulama reddi [Tıklama Tuzağı / Soru Başlık]: {article['title']}")
+        return False
+    if len(article["title"].strip()) < 20:
+        return False
+    if not fit_clean_summary(article.get("summary", ""), max_chars=180, wrap_width=38, max_lines=5):
+        print(f"Doğrulama reddi [Açıklama Eksik/Yarım]: {article['title']}")
+        return False
+    return True
+
+
+def pick_verified_article(candidates: list, last_source: str, last_category: str, recent_categories: list | None = None, today_items: list | None = None) -> dict | None:
+    posted_kws = [extract_keywords(it.get("title", "")) for it in (today_items or [])]
+    remaining = [
+        c for c in candidates
+        if not any(len(c.get("kw", set()) & pk) >= 2 for pk in posted_kws if pk)
+    ] or list(candidates)
+    while remaining:
+        chosen = pick_next_article(remaining, last_source, last_category, recent_categories)
+        remaining.remove(chosen)
+        chosen["summary"] = enrich_summary_from_url(chosen["link"], chosen["summary"])
+        if verify_news_relevance(chosen):
+            return chosen
+    return None
+
+
+def pick_next_article(candidates: list, last_source: str, last_category: str, recent_categories: list | None = None) -> dict:
+    recent = (recent_categories or [])[-4:]
+    pool = candidates
+    if "TEKNOLOJİ" in recent:
+        non_tech = [c for c in candidates if c["category"] != "TEKNOLOJİ"]
+        if non_tech:
+            pool = non_tech
+
+    diff_both = [c for c in pool if c["source"] != last_source and c["category"] != last_category]
+    if diff_both:
+        chosen = diff_both[0]
+    else:
+        diff_src = [c for c in pool if c["source"] != last_source]
+        chosen = diff_src[0] if diff_src else pool[0]
+    print(
+        f"Seçilen haber [Puan: {chosen.get('score', 0)}, Doğrulama: {chosen.get('corroborations', 1)} kaynak] "
+        f"({chosen['source']} - {chosen['category']}): {chosen['title']}"
+    )
+    return chosen
+
+
+def is_confirmed_earthquake_news(text: str) -> bool:
+    if any(x in text for x in ("deprem mi", "son depremler", "nerede deprem", "sallandı mı", "hissedildi mi")):
+        return False
+    return any(x in text for x in ("büyüklüğünde", "şiddetinde", "meydana geldi", "merkez üssü", "afad", "kandilli", "can kaybı", "yaralı"))
+
+
+def pick_breaking_article(candidates: list) -> tuple[dict | None, bool]:
+    """Son 25 dk içinde çıkan acil haberleri tarar. (article, is_major) döner."""
+    fresh = [c for c in candidates if c.get("age_minutes", 999) <= BREAKING_MAX_AGE_MINUTES]
+    for c in fresh:
+        if QUESTION_CLICKBAIT_RE.search(c["title"]):
+            continue
+        text = f"{c['title']} {c['summary']}".lower()
+        if "deprem" in text and not is_confirmed_earthquake_news(text):
+            continue
+        has_major_kw = any(kw in text for kw in MAJOR_BREAKING_KEYWORDS)
+        has_break_kw = any(kw in text for kw in BREAKING_KEYWORDS)
+        corr = c.get("corroborations", 1)
+
+        # Çok büyük son dakika: en az 2 kaynak doğrulaması + büyük etki -> hem Story hem Post
+        if corr >= 2 and (has_major_kw or c["score"] >= 110):
+            print(f"ÇOK BÜYÜK SON DAKİKA ({corr} kaynak): {c['title']}")
+            return c, True
+
+        # Normal son dakika -> yalnızca Story
+        if has_break_kw or (corr >= 2 and c["score"] >= 80):
+            print(f"SON DAKİKA ({corr} kaynak): {c['title']}")
+            return c, False
+
+    return None, False
+
+
+def pick_pixabay_queries(article: dict) -> list:
+    lower = article["title"].lower()
+    if any(k in lower for k in ("bitcoin", "kripto", "borsa", "dolar", "euro", "altın", "faiz", "enflasyon")):
+        return ["stock market chart", "gold coins money", "finance trading"]
+    if any(k in lower for k in ("yapay zeka", "openai", "chatgpt", "iphone", "apple", "samsung", "uygulama")):
+        return ["artificial intelligence technology", "smartphone screen", "futuristic data"]
+    if any(k in lower for k in ("deprem", "kar", "fırtına", "yağmur", "meteoroloji")):
+        return ["storm clouds weather", "city winter snow", "emergency lights"]
+    if any(k in lower for k in ("galatasaray", "fenerbahçe", "beşiktaş", "trabzonspor", "derbi", "şampiyonlar ligi")):
+        return ["football stadium crowd", "soccer pitch lights", "sports arena"]
+    return CATEGORY_PIXABAY_QUERIES.get(article["category"], ["breaking news city"])
+
+
+def generate_news_music(out_wav: Path, duration_sec: float = REEL_DURATION_SEC, sample_rate: int = 22050):
+    total_samples = int(duration_sec * sample_rate)
+    bpm = 100.0
+    beat_len = 60.0 / bpm
+    chords = [
+        (220.00, 261.63, 329.63),
+        (174.61, 220.00, 261.63),
+        (130.81, 196.00, 261.63),
+        (196.00, 246.94, 293.66),
+    ]
+    with wave.open(str(out_wav), "w") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(sample_rate)
+        frames = bytearray()
+        for i in range(total_samples):
+            t = i / sample_rate
+            chord_idx = int((t / 2.5) % len(chords))
+            f1, f2, f3 = chords[chord_idx]
+            beat_pos = (t % beat_len) / beat_len
+            pulse = math.exp(-beat_pos * 6.5) * math.sin(2 * math.pi * (f1 * 0.5) * t) * 0.24
+            pad = (
+                math.sin(2 * math.pi * f1 * t) * 0.14
+                + math.sin(2 * math.pi * f2 * t) * 0.10
+                + math.sin(2 * math.pi * f3 * t) * 0.08
+            )
+            val = max(-0.95, min(0.95, pulse + pad))
+            frames.extend(struct.pack("<h", int(val * 14000)))
+        wf.writeframes(bytes(frames))
+
+
+
+ARTICLE_BG_IMG = Path("article_bg.jpg")
+
+
+def extract_rss_image_url(entry) -> str:
+    for key in ("media_content", "media_thumbnail"):
+        items = entry.get(key) or []
+        if isinstance(items, list) and items:
+            u = (items[0].get("url") or "").strip()
+            if u.startswith("http"):
+                return u
+    for enc in entry.get("enclosures") or []:
+        u = (enc.get("href") or enc.get("url") or "").strip()
+        if u.startswith("http") and any(ext in u.lower() for ext in (".jpg", ".jpeg", ".png", ".webp", "image")):
+            return u
+    return ""
+
+
+def fetch_article_image(article: dict, out_img: Path) -> bool:
+    """Haberin kendi fotoğrafını (RSS veya og:image) indirir ve çözünürlüğünü doğrular."""
+    candidates = []
+    if article.get("image_url"):
+        candidates.append(article["image_url"])
+
+    link = article.get("link", "")
+    if link:
+        try:
+            headers = {
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+                "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.8",
+            }
+            r = requests.get(link, timeout=8, headers=headers)
+            if r.status_code == 200:
+                for pat in (
+                    r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\'](.*?)["\']',
+                    r'<meta[^>]+content=["\'](.*?)["\'][^>]+property=["\']og:image["\']',
+                    r'<meta[^>]+property=["\']og:image:secure_url["\'][^>]+content=["\'](.*?)["\']',
+                    r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\'](.*?)["\']',
+                    r'<link[^>]+rel=["\']image_src["\'][^>]+href=["\'](.*?)["\']',
+                ):
+                    m = re.search(pat, r.text, flags=re.IGNORECASE | re.DOTALL)
+                    if m:
+                        u = html.unescape(m.group(1).strip())
+                        if u.startswith("http") and u not in candidates:
+                            candidates.append(u)
+        except Exception:
+            pass
+
+    for img_url in candidates:
+        lower_u = img_url.lower()
+        if any(bad in lower_u for bad in ("logo", "favicon", "default", "placeholder", "avatar")):
+            continue
+        try:
+            resp = requests.get(img_url, timeout=12, headers={"User-Agent": "Mozilla/5.0"})
+            if resp.status_code == 200 and len(resp.content) > 20_000:
+                out_img.write_bytes(resp.content)
+                with Image.open(out_img) as im:
+                    w, h = im.size
+                    if w >= 500 and h >= 300:
+                        im.convert("RGB").save(out_img, format="JPEG", quality=92)
+                        print(f"Haberin kendi görseli kullanılıyor ({w}x{h}): {img_url}")
+                        return True
+        except Exception:
+            pass
+    return False
+
+
+def download_pixabay_video(article: dict, out_mp4: Path) -> bool:
+    if not PIXABAY_API_KEY:
+        return False
+    queries = pick_pixabay_queries(article)
+    for q in queries:
+        try:
+            r = requests.get(
+                "https://pixabay.com/api/videos/",
+                params={"key": PIXABAY_API_KEY, "q": q, "per_page": 5, "safesearch": "true"},
+                timeout=20,
+            )
+            if r.status_code != 200:
+                continue
+            hits = r.json().get("hits", [])
+            if not hits:
+                continue
+            hit = random.choice(hits)
+            videos = hit.get("videos", {})
+            vid_url = (videos.get("medium") or videos.get("small") or {}).get("url")
+            if not vid_url:
+                continue
+            vid_resp = requests.get(vid_url, timeout=45)
+            if vid_resp.status_code == 200 and len(vid_resp.content) > 50_000:
+                out_mp4.write_bytes(vid_resp.content)
+                return True
+        except Exception as exc:
+            print(f"Pixabay video indirme uyarısı ({q}): {exc}")
+    return False
+
+
+def create_reel_overlay_png(category: str, title: str, summary: str, source: str, date_str: str, out_png: Path):
+    W, H = 1080, 1920
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(img)
+
+    for y in range(0, 420):
+        alpha = int(210 * (1 - y / 420))
+        draw.line([(0, y), (W, y)], fill=(15, 23, 42, alpha))
+    for y in range(780, H):
+        alpha = min(240, int(245 * ((y - 780) / (H - 780)) ** 0.75))
+        draw.line([(0, y), (W, y)], fill=(15, 23, 42, alpha))
+
+    font_brand = load_font(34, bold=True)
+    font_meta = load_font(28, bold=False)
+    font_cat = load_font(32, bold=True)
+    font_title = load_font(56, bold=True)
+    font_sum = load_font(34, bold=False)
+    font_credit = load_font(28, bold=True)
+
+    draw.rounded_rectangle([(70, 110), (410, 178)], radius=10, fill=(*ACCENT_RED, 255))
+    draw.text((95, 125), "MANŞET ÖTESİ", font=font_brand, fill=(*TEXT_WHITE, 255))
+    draw.text((435, 130), date_str, font=font_meta, fill=(*TEXT_MUTED, 255))
+
+    y_cursor = 890
+    draw.rectangle([(70, y_cursor), (82, y_cursor + 46)], fill=(*ACCENT_RED, 255))
+    draw.text((100, y_cursor + 4), category, font=font_cat, fill=(*ACCENT_RED, 255))
+    y_cursor += 68
+
+    for line in textwrap.wrap(title, width=25)[:5]:
+        draw.text((70, y_cursor), line, font=font_title, fill=(*TEXT_WHITE, 255))
+        y_cursor += 68
+
+    clean_sum = fit_clean_summary(summary, max_chars=180, wrap_width=42, max_lines=5)
+    if clean_sum:
+        y_cursor += 18
+        for line in textwrap.wrap(clean_sum, width=42):
+            draw.text((70, y_cursor), line, font=font_sum, fill=(*TEXT_MUTED, 255))
+            y_cursor += 44
+
+    draw.text((70, 1720), f"Kaynak: {source}  •  @manset.otesi", font=font_credit, fill=(*TEXT_WHITE, 235))
+    img.save(out_png, format="PNG")
+
+
+def build_reel_video(article: dict, date_str: str):
+    generate_news_music(BED_WAV, duration_sec=REEL_DURATION_SEC)
+    fade_out_start = max(1.0, REEL_DURATION_SEC - 1.2)
+    subprocess.run([
+        "ffmpeg", "-y",
+        "-i", str(BED_WAV),
+        "-af", f"lowpass=f=1300,volume=0.85,afade=t=in:ss=0:d=0.6,afade=t=out:st={fade_out_start:.2f}:d=1.2",
+        "-c:a", "aac", "-b:a", "128k",
+        str(MUSIC_M4A),
+    ], check=True)
+
+    create_reel_overlay_png(
+        article["category"], article["title"], article["summary"], article["source"], date_str, OVERLAY_PNG
+    )
+
+    has_article_img = fetch_article_image(article, ARTICLE_BG_IMG)
+    if has_article_img:
+        frames_cnt = int(REEL_DURATION_SEC * 25)
+        subprocess.run([
+            "ffmpeg", "-y",
+            "-loop", "1", "-i", str(ARTICLE_BG_IMG),
+            "-i", str(OVERLAY_PNG),
+            "-i", str(MUSIC_M4A),
+            "-f", "lavfi", "-i", f"color=c=0xD61F26:s=1080x10:d={REEL_DURATION_SEC:.2f}",
+            "-t", f"{REEL_DURATION_SEC:.2f}",
+            "-filter_complex",
+            f"[0:v]scale=1280:2276:force_original_aspect_ratio=increase,crop=1280:2276,zoompan=z='min(zoom+0.0012,1.12)':d={frames_cnt}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=25,setsar=1[bg];[bg][1:v]overlay=0:0[v1];[v1][3:v]overlay=x='-W+(W*t/{REEL_DURATION_SEC:.2f})':y=H-10:shortest=1[v]",
+            "-map", "[v]", "-map", "2:a",
+            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-shortest", "-movflags", "+faststart",
+            str(OUTPUT_REEL),
+        ], check=True)
+    elif False:
+        subprocess.run([
+            "ffmpeg", "-y",
+            "-stream_loop", "-1", "-i", str(STOCK_MP4),
+            "-i", str(OVERLAY_PNG),
+            "-i", str(MUSIC_M4A),
+            "-f", "lavfi", "-i", f"color=c=0xD61F26:s=1080x10:d={REEL_DURATION_SEC:.2f}",
+            "-t", f"{REEL_DURATION_SEC:.2f}",
+            "-filter_complex",
+            f"[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1[bg];[bg][1:v]overlay=0:0[v1];[v1][3:v]overlay=x='-W+(W*t/{REEL_DURATION_SEC:.2f})':y=H-10:shortest=1[v]",
+            "-map", "[v]", "-map", "2:a",
+            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-shortest", "-movflags", "+faststart",
+            str(OUTPUT_REEL),
+        ], check=True)
+    else:
+        subprocess.run([
+            "ffmpeg", "-y",
+            "-f", "lavfi", "-i", f"color=c=0x0F172A:s=1080x1920:d={REEL_DURATION_SEC:.2f}",
+            "-i", str(OVERLAY_PNG),
+            "-i", str(MUSIC_M4A),
+            "-f", "lavfi", "-i", f"color=c=0xD61F26:s=1080x10:d={REEL_DURATION_SEC:.2f}",
+            "-filter_complex",
+            f"[0:v][1:v]overlay=0:0[v1];[v1][3:v]overlay=x='-W+(W*t/{REEL_DURATION_SEC:.2f})':y=H-10:shortest=1[v]",
+            "-map", "[v]", "-map", "2:a",
+            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-shortest", "-movflags", "+faststart",
+            str(OUTPUT_REEL),
+        ], check=True)
+
+
+
+def compose_photo_background(W: int, H: int, bg_image: Path | None, photo_window_end: float = 0.36) -> Image.Image:
+    """Haber fotoğrafını arka plana yerleştirir; üst ve alt yazı alanlarına okunaklı koyu degrade uygular."""
+    if bg_image and bg_image.exists():
+        try:
+            with Image.open(bg_image) as im:
+                base = ImageOps.fit(im.convert("RGB"), (W, H), method=Image.Resampling.LANCZOS).convert("RGBA")
+            overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            ov_draw = ImageDraw.Draw(overlay)
+            top_end = int(H * 0.18)
+            grad_start = int(H * photo_window_end)
+            grad_full = int(H * (photo_window_end + 0.18))
+            for y in range(H):
+                if y < top_end:
+                    alpha = int(185 - (y / max(1, top_end)) * 135)
+                elif y < grad_start:
+                    alpha = 50
+                elif y < grad_full:
+                    t = (y - grad_start) / max(1, grad_full - grad_start)
+                    alpha = int(50 + t * 195)
+                else:
+                    alpha = 245
+                ov_draw.line([(0, y), (W, y)], fill=(15, 23, 42, alpha))
+            return Image.alpha_composite(base, overlay).convert("RGB")
+        except Exception as exc:
+            print(f"Arka plan görsel uyarısı: {exc}")
+
+    img = Image.new("RGB", (W, H), BG_DARK)
+    draw = ImageDraw.Draw(img)
+    for x in range(0, W, 90):
+        draw.line([(x, 0), (x, H)], fill=(24, 34, 54), width=1)
+    for y in range(0, H, 90):
+        draw.line([(0, y), (W, y)], fill=(24, 34, 54), width=1)
+    return img
+
+
+def build_feed_post_image(category: str, title: str, summary: str, source: str, date_str: str, is_breaking: bool = False, bg_image: Path | None = None):
+    W, H = 1080, 1350
+    img = compose_photo_background(W, H, bg_image, photo_window_end=0.28)
+    draw = ImageDraw.Draw(img)
+
+    font_brand = load_font(30, bold=True)
+    font_meta = load_font(26, bold=False)
+    font_cat = load_font(30, bold=True)
+    font_title = load_font(56, bold=True)
+    font_sum = load_font(32, bold=False)
+    font_credit = load_font(26, bold=True)
+
+    badge_text = "SON DAKİKA" if is_breaking else "MANŞET ÖTESİ"
+    draw.rounded_rectangle([(80, 90), (390, 152)], radius=8, fill=ACCENT_RED)
+    draw.text((235, 121), badge_text, font=font_brand, fill=TEXT_WHITE, anchor="mm")
+    draw.text((415, 108), date_str, font=font_meta, fill=TEXT_MUTED)
+
+    y = 415 if (bg_image and bg_image.exists()) else 240
+    draw.rectangle([(80, y), (92, y + 42)], fill=ACCENT_RED)
+    draw.text((110, y + 4), category, font=font_cat, fill=ACCENT_RED)
+    y += 68
+
+    for line in textwrap.wrap(title, width=25)[:5]:
+        draw.text((80, y), line, font=font_title, fill=TEXT_WHITE)
+        y += 68
+
+    clean_sum = fit_clean_summary(summary, max_chars=180, wrap_width=42, max_lines=5)
+    if clean_sum:
+        sum_lines = textwrap.wrap(clean_sum, width=42)
+        card_h = max(170, 64 + len(sum_lines) * 46)
+        y += 28
+        draw.rounded_rectangle([(80, y), (W - 80, y + card_h)], radius=14, fill=CARD_DARK)
+        sy = y + 32
+        for line in sum_lines:
+            draw.text((112, sy), line, font=font_sum, fill=TEXT_MUTED)
+            sy += 46
+
+    draw.line([(80, 1210), (W - 80, 1210)], fill=(51, 65, 85), width=2)
+    draw.text((80, 1245), f"Kaynak: {source}  •  @manset.otesi", font=font_credit, fill=TEXT_WHITE)
+    img.save(POST_IMAGE, format="JPEG", quality=94)
+
+
+def build_single_story_image(article: dict, date_str: str, is_breaking: bool = False, bg_image: Path | None = None):
+    W, H = 1080, 1920
+    img = compose_photo_background(W, H, bg_image, photo_window_end=0.35)
+    draw = ImageDraw.Draw(img)
+
+    font_brand = load_font(34, bold=True)
+    font_meta = load_font(28, bold=False)
+    font_cat = load_font(34, bold=True)
+    font_title = load_font(62, bold=True)
+    font_sum = load_font(36, bold=False)
+    font_credit = load_font(28, bold=True)
+
+    badge_text = "SON DAKİKA" if is_breaking else "MANŞET ÖTESİ"
+    draw.rounded_rectangle([(80, 140), (420, 212)], radius=10, fill=ACCENT_RED)
+    draw.text((250, 176), badge_text, font=font_brand, fill=TEXT_WHITE, anchor="mm")
+    draw.text((80, 245), date_str, font=font_meta, fill=TEXT_MUTED)
+
+    y = 740 if (bg_image and bg_image.exists()) else 480
+    draw.rectangle([(80, y), (94, y + 48)], fill=ACCENT_RED)
+    draw.text((116, y + 4), article["category"], font=font_cat, fill=ACCENT_RED)
+    y += 80
+
+    for line in textwrap.wrap(article["title"], width=23)[:6]:
+        draw.text((80, y), line, font=font_title, fill=TEXT_WHITE)
+        y += 78
+
+    clean_sum = fit_clean_summary(article["summary"], max_chars=180, wrap_width=38, max_lines=5)
+    if clean_sum:
+        sum_lines = textwrap.wrap(clean_sum, width=38)
+        card_h = max(340, 76 + len(sum_lines) * 52)
+        y += 36
+        draw.rounded_rectangle([(80, y), (W - 80, y + card_h)], radius=16, fill=CARD_DARK)
+        sy = y + 38
+        for line in sum_lines:
+            draw.text((116, sy), line, font=font_sum, fill=TEXT_MUTED)
+            sy += 52
+
+    draw.line([(80, 1700), (W - 80, 1700)], fill=(51, 65, 85), width=2)
+    draw.text((80, 1740), f"Kaynak: {article['source']}  •  @manset.otesi", font=font_credit, fill=TEXT_WHITE)
+    img.save(STORY_IMAGE, format="JPEG", quality=92)
+
+
+def build_story_image(today_items: list, fallback_article: dict, date_str: str):
+    W, H = 1080, 1920
+    img = Image.new("RGB", (W, H), BG_DARK)
+    draw = ImageDraw.Draw(img)
+
+    font_brand = load_font(36, bold=True)
+    font_head = load_font(58, bold=True)
+    font_item = load_font(38, bold=True)
+    font_src = load_font(26, bold=False)
+
+    draw.rounded_rectangle([(80, 140), (440, 212)], radius=12, fill=ACCENT_RED)
+    draw.text((108, 156), "MANŞET ÖTESİ", font=font_brand, fill=TEXT_WHITE)
+    draw.text((80, 260), "GÜNÜN ÖNE ÇIKANLARI", font=font_head, fill=TEXT_WHITE)
+    draw.text((80, 340), date_str, font=font_src, fill=TEXT_MUTED)
+
+    items = today_items[-4:] if today_items else [fallback_article]
+    y = 440
+    for idx, item in enumerate(items, start=1):
+        draw.rounded_rectangle([(80, y), (1000, y + 260)], radius=18, fill=CARD_DARK)
+        draw.text((115, y + 28), f"{idx}. {item['category']}  •  {item['source']}", font=font_src, fill=ACCENT_RED)
+        line_y = y + 76
+        for line in textwrap.wrap(item["title"], width=34)[:3]:
+            draw.text((115, line_y), line, font=font_item, fill=TEXT_WHITE)
+            line_y += 50
+        y += 295
+
+    draw.text((80, 1760), "@manset.otesi  •  Güvenilir Haber Ağı", font=font_src, fill=TEXT_MUTED)
+    img.save(STORY_IMAGE, format="JPEG", quality=92)
+
+
+def upload_to_imgbb(image_path: Path) -> str:
+    if IMGBB_API_KEY:
+        last_exc = None
+        for attempt in range(1, 4):
+            try:
+                with image_path.open("rb") as f:
+                    r = requests.post(
+                        "https://api.imgbb.com/1/upload",
+                        data={"key": IMGBB_API_KEY, "expiration": 3600},
+                        files={"image": f},
+                        timeout=60,
+                    )
+                r.raise_for_status()
+                return r.json()["data"]["url"]
+            except Exception as exc:
+                last_exc = exc
+                print(f"ImgBB yükleme denemesi {attempt}/3 başarısız: {exc}")
+                time.sleep(5)
+        print(f"ImgBB geçici olarak yanıt vermiyor, GitHub yedek barındırmaya geçiliyor: {last_exc}")
+
+    if GITHUB_REPOSITORY:
+        subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+        subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
+        subprocess.run(["git", "add", str(image_path)], check=True)
+        diff = subprocess.run(["git", "diff", "--staged", "--quiet"])
+        if diff.returncode != 0:
+            subprocess.run(["git", "commit", "-m", f"chore: update {image_path.name}"], check=True)
+            subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=False)
+            subprocess.run(["git", "push"], check=True)
+            time.sleep(10)
+        return f"https://raw.githubusercontent.com/{GITHUB_REPOSITORY}/main/{image_path.name}?t={int(time.time())}"
+
+    raise RuntimeError("IMGBB_API_KEY tanımlı değil ve ImgBB erişilemiyor.")
+
+
+def ig_check_response(resp: requests.Response, step: str):
+    if resp.status_code >= 400:
+        print(f"Instagram API Hatası [{step}] HTTP {resp.status_code}: {resp.text}")
+        print("Güvenlik amacıyla işlem hemen durduruluyor (tekrar deneme yapılmayacak).")
+        sys.exit(1)
+    payload = resp.json()
+    if "error" in payload:
+        print(f"Instagram API Hatası [{step}]: {payload['error']}")
+        sys.exit(1)
+    return payload
+
+
+def wait_for_container(creation_id: str):
+    url = f"https://graph.facebook.com/v21.0/{creation_id}"
+    for _ in range(24):
+        r = requests.get(url, params={"fields": "status_code", "access_token": IG_ACCESS_TOKEN}, timeout=20)
+        data = ig_check_response(r, "status_check")
+        status = data.get("status_code", "")
+        print(f"Medya işleme durumu: {status}")
+        if status == "FINISHED":
+            return
+        if status in ("ERROR", "EXPIRED"):
+            print(f"Instagram medya işleme başarısız: {status}")
+            sys.exit(1)
+        time.sleep(5)
+    print("Medya işleme zaman aşımına uğradı.")
+    sys.exit(1)
+
+
+def publish_feed_post(image_url: str, caption: str):
+    c_resp = requests.post(
+        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+        data={"image_url": image_url, "caption": caption, "access_token": IG_ACCESS_TOKEN},
+        timeout=30,
+    )
+    creation_id = ig_check_response(c_resp, "post_create")["id"]
+    wait_for_container(creation_id)
+    p_resp = requests.post(
+        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media_publish",
+        data={"creation_id": creation_id, "access_token": IG_ACCESS_TOKEN},
+        timeout=30,
+    )
+    ig_check_response(p_resp, "post_publish")
+    print("Normal haber gönderisi başarıyla yayınlandı.")
+
+
+def publish_story(image_url: str):
+    c_resp = requests.post(
+        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+        data={"image_url": image_url, "media_type": "STORIES", "access_token": IG_ACCESS_TOKEN},
+        timeout=30,
+    )
+    creation_id = ig_check_response(c_resp, "story_create")["id"]
+    wait_for_container(creation_id)
+    p_resp = requests.post(
+        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media_publish",
+        data={"creation_id": creation_id, "access_token": IG_ACCESS_TOKEN},
+        timeout=30,
+    )
+    ig_check_response(p_resp, "story_publish")
+    print("Story başarıyla yayınlandı.")
+
+
+def publish_reel(video_url: str, caption: str):
+    c_resp = requests.post(
+        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+        data={
+            "media_type": "REELS",
+            "video_url": video_url,
+            "caption": caption,
+            "share_to_feed": "true",
+            "access_token": IG_ACCESS_TOKEN,
+        },
+        timeout=30,
+    )
+    creation_id = ig_check_response(c_resp, "reel_create")["id"]
+    wait_for_container(creation_id)
+    p_resp = requests.post(
+        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media_publish",
+        data={"creation_id": creation_id, "access_token": IG_ACCESS_TOKEN},
+        timeout=30,
+    )
+    ig_check_response(p_resp, "reel_publish")
+    print("Müzikli Reels başarıyla yayınlandı.")
+
+
+def push_reel_to_github():
+    subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+    subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
+    subprocess.run(["git", "add", str(OUTPUT_REEL)], check=True)
+    diff = subprocess.run(["git", "diff", "--staged", "--quiet"])
+    if diff.returncode != 0:
+        subprocess.run(["git", "commit", "-m", "chore: update latest reel video"], check=True)
+        subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=False)
+        subprocess.run(["git", "push"], check=True)
+        time.sleep(15)
+
+
+def main():
+    if not IG_USER_ID or not IG_ACCESS_TOKEN:
+        print("IG_USER_ID veya IG_ACCESS_TOKEN eksik.")
+        sys.exit(1)
+
+    now_tr = datetime.now(TR_TZ)
+    date_str = now_tr.strftime("%d.%m.%Y • %H:%M TSİ")
+    if FORCE_MODE in ("reel", "post", "story", "breaking"):
+        mode = FORCE_MODE
+    elif now_tr.hour in (8, 10, 11, 14, 16, 18, 19, 23):
+        mode = "story"
+    elif now_tr.hour in (7, 13, 17, 20):
+        mode = "post"
+    else:
+        mode = "reel"
+
+    data = load_posted()
+    if not SKIP_JITTER and not check_safety_limits(data, mode, now_tr):
+        return
+
+    if not SKIP_JITTER and mode != "breaking":
+        delay = random.randint(60, 600)
+        print(f"Doğal zamanlama gecikmesi: {delay} saniye bekleniyor...")
+        time.sleep(delay)
+
+    candidates = fetch_candidate_news(set(data["urls"]))
+    if not candidates:
+        print("Paylaşılacak yeni ve doğrulanmış haber bulunamadı.")
+        return
+
+    today_key = now_tr.strftime("%Y-%m-%d")
+    data["daily_counts"].setdefault(today_key, {"reels": 0, "posts": 0, "stories": 0, "breaking": 0})
+
+    if mode == "breaking":
+        b_article, is_major = pick_breaking_article(candidates)
+        if b_article:
+            b_article["summary"] = enrich_summary_from_url(b_article["link"], b_article["summary"])
+            if not verify_news_relevance(b_article):
+                b_article = None
+        if not b_article:
+            print("Son 25 dakikada kritik Son Dakika haberi yok. Sessizce çıkılıyor.")
+            return
+        # Story her Son Dakika'da yayınlanır
+        b_bg = ARTICLE_BG_IMG if fetch_article_image(b_article, ARTICLE_BG_IMG) else None
+        build_single_story_image(b_article, date_str, is_breaking=True, bg_image=b_bg)
+        s_url = upload_to_imgbb(STORY_IMAGE)
+        publish_story(s_url)
+
+        # Çok büyük Son Dakika ise ayrıca Normal Gönderi olarak da paylaş
+        if is_major:
+            build_feed_post_image(
+                b_article["category"], b_article["title"], b_article["summary"], b_article["source"], date_str, is_breaking=True, bg_image=b_bg
+            )
+            p_url = upload_to_imgbb(POST_IMAGE)
+            publish_feed_post(p_url, build_caption(b_article, is_breaking=True))
+
+        data["urls"].append(b_article["link"])
+        data["today_items"].append({
+            "category": b_article["category"],
+            "source": b_article["source"],
+            "title": b_article["title"],
+        })
+        data["daily_counts"][today_key]["breaking"] = data["daily_counts"][today_key].get("breaking", 0) + 1
+        data["last_breaking_iso"] = now_tr.isoformat()
+        data["last_source"] = b_article["source"]
+        data["last_category"] = b_article["category"]
+        data["recent_categories"] = (data.get("recent_categories", []) + [b_article["category"]])[-6:]
+        save_posted(data)
+        return
+
+    article = pick_verified_article(candidates, data.get("last_source", ""), data.get("last_category", ""), data.get("recent_categories", []), data.get("today_items", []))
+    if not article:
+        print("Doğrulamadan geçen uygun haber bulunamadı.")
+        return
+
+    if mode == "story":
+        if now_tr.hour == 23 and data["today_items"]:
+            build_story_image(data["today_items"], article, date_str)
+        else:
+            art_bg = ARTICLE_BG_IMG if fetch_article_image(article, ARTICLE_BG_IMG) else None
+            build_single_story_image(article, date_str, bg_image=art_bg)
+            data["urls"].append(article["link"])
+            data["today_items"].append({
+                "category": article["category"],
+                "source": article["source"],
+                "title": article["title"],
+            })
+            data["last_source"] = article["source"]
+            data["last_category"] = article["category"]
+        data["recent_categories"] = (data.get("recent_categories", []) + [article["category"]])[-6:]
+        img_url = upload_to_imgbb(STORY_IMAGE)
+        publish_story(img_url)
+        data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
+        save_posted(data)
+        return
+
+    if mode == "post":
+        art_bg = ARTICLE_BG_IMG if fetch_article_image(article, ARTICLE_BG_IMG) else None
+        build_feed_post_image(article["category"], article["title"], article["summary"], article["source"], date_str, bg_image=art_bg)
+        img_url = upload_to_imgbb(POST_IMAGE)
+        caption = build_caption(article)
+        publish_feed_post(img_url, caption)
+        data["urls"].append(article["link"])
+        data["today_items"].append({
+            "category": article["category"],
+            "source": article["source"],
+            "title": article["title"],
+        })
+        data["daily_counts"][today_key]["posts"] = data["daily_counts"][today_key].get("posts", 0) + 1
+        data["last_post_iso"] = now_tr.isoformat()
+        data["last_source"] = article["source"]
+        data["last_category"] = article["category"]
+        data["recent_categories"] = (data.get("recent_categories", []) + [article["category"]])[-6:]
+        save_posted(data)
+        return
+
+    if not GITHUB_REPOSITORY:
+        print("GITHUB_REPOSITORY tanımlı değil.")
+        sys.exit(1)
+
+    build_reel_video(article, date_str)
+    push_reel_to_github()
+
+    video_url = f"https://raw.githubusercontent.com/{GITHUB_REPOSITORY}/main/{OUTPUT_REEL.name}?t={int(time.time())}"
+    caption = build_caption(article)
+
+    publish_reel(video_url, caption)
+
+    data["urls"].append(article["link"])
+    data["today_items"].append({
+        "category": article["category"],
+        "source": article["source"],
+        "title": article["title"],
+    })
+    data["daily_counts"][today_key]["reels"] = data["daily_counts"][today_key].get("reels", 0) + 1
+    data["last_post_iso"] = now_tr.isoformat()
+    data["last_source"] = article["source"]
+    data["last_category"] = article["category"]
+    data["recent_categories"] = (data.get("recent_categories", []) + [article["category"]])[-6:]
+    save_posted(data)
+
+
+if __name__ == "__main__":
+    main()
