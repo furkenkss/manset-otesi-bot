@@ -1,18 +1,21 @@
 # -*- coding: utf-8 -*-
 """
-telegram_sync.py — Telegram'dan GitHub repolarına güvenli kod güncelleme köprüsü.
+telegram_sync.py — Telegram'dan GitHub kod güncelleme + workflow kontrol köprüsü.
 
-Kullanım (Telegram'dan sadece izinli TELEGRAM_CHAT_ID hesabından):
-  - Bir .py veya .yml dosyasını açıklama (caption) ile gönder:
-      /haber  -> furkenkss/manset-otesi-bot reposunu günceller
-      /spor   -> furkenkss/manset-otesi-spor-bot reposunu günceller
-      /ikisi  -> Her iki repoyu da aynı anda günceller
-  - Mesaj olarak '/durum' yaz -> Köprünün aktif olduğunu doğrular.
+Desteklenen komutlar (sadece izinli TELEGRAM_CHAT_ID hesabından):
+  - /durum                                -> Köprü durumunu ve komut listesini gösterir
+  - /yardim                               -> Kısa yardım metni
+  - /son                                  -> Her iki botun son Action çalışma durumunu getirir
+  - /calistir haber <reel|post|story|breaking>
+  - /calistir spor  <reel|post|story|breaking>
+  - /calistir ikisi <reel|post|story|breaking>
+  - /durdur haber | /durdur spor          -> Çalışan son workflow'u durdurur (cancel)
+  - Dosya + açıklama (/haber | /spor | /ikisi) -> İzinli .py/.yml dosyasını syntax testinden geçirip commit eder
 
-Güvenlik:
-  - Yalnızca TELEGRAM_CHAT_ID ortam değişkenindeki kullanıcı kabul edilir.
-  - Yalnızca izinli dosya adları (.py / .yml) kabul edilir.
-  - .py dosyaları commit edilmeden önce Python compile kontrolünden geçirilir.
+Gerekli GitHub Secrets (manset-otesi-bot reposunda):
+  - TELEGRAM_BOT_TOKEN
+  - TELEGRAM_CHAT_ID
+  - GH_SYNC_PAT  (Fine-grained token: Contents = Read & write, Actions = Read & write)
 """
 
 from __future__ import annotations
@@ -35,7 +38,24 @@ ALLOWED_FILES = {
     "spor_bot.yml": ".github/workflows/spor_bot.yml",
 }
 
+ALLOWED_MODES = ("reel", "post", "story", "breaking")
+WORKFLOW_FILES = {
+    "haber": "instagram_news_bot.yml",
+    "spor": "spor_bot.yml",
+}
+
 STATE_FILE = Path(".telegram_sync_state.json")
+
+HELP_TEXT = (
+    "Komutlar:\n"
+    "• /durum — Köprü durumunu gösterir\n"
+    "• /son — İki botun son çalışma sonucunu gösterir\n"
+    "• /calistir haber <reel|post|story|breaking>\n"
+    "• /calistir spor <reel|post|story|breaking>\n"
+    "• /calistir ikisi <reel|post|story|breaking>\n"
+    "• /durdur haber | /durdur spor — Çalışan turu iptal eder\n"
+    "• Dosya + açıklama (/haber | /spor | /ikisi) — Kod günceller"
+)
 
 
 def _load_state() -> dict:
@@ -49,6 +69,13 @@ def _load_state() -> dict:
 
 def _save_state(state: dict) -> None:
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def _gh_headers(gh_token: str) -> dict:
+    return {
+        "Authorization": f"Bearer {gh_token}",
+        "Accept": "application/vnd.github+json",
+    }
 
 
 def _tg_send(token: str, chat_id: str, text: str, req=requests) -> None:
@@ -107,10 +134,7 @@ def _github_put_file(
     req=requests,
 ) -> tuple[bool, str]:
     url = f"https://api.github.com/repos/{repo}/contents/{repo_path}"
-    headers = {
-        "Authorization": f"Bearer {gh_token}",
-        "Accept": "application/vnd.github+json",
-    }
+    headers = _gh_headers(gh_token)
     sha: Optional[str] = None
     get_r = req.get(url, headers=headers, params={"ref": branch}, timeout=20)
     if get_r.status_code == 200:
@@ -130,6 +154,75 @@ def _github_put_file(
     if put_r.status_code in (200, 201):
         return True, "OK"
     return False, f"GitHub PUT HTTP {put_r.status_code}: {put_r.text[:160]}"
+
+
+def _github_dispatch_workflow(
+    repo: str,
+    workflow_file: str,
+    mode: str,
+    gh_token: str,
+    branch: str = "main",
+    req=requests,
+) -> tuple[bool, str]:
+    url = f"https://api.github.com/repos/{repo}/actions/workflows/{workflow_file}/dispatches"
+    r = req.post(
+        url,
+        headers=_gh_headers(gh_token),
+        json={"ref": branch, "inputs": {"mode": mode}},
+        timeout=20,
+    )
+    if r.status_code in (200, 204):
+        return True, f"Başlatıldı ({mode})"
+    return False, f"HTTP {r.status_code}: {r.text[:140]}"
+
+
+def _github_latest_runs_summary(news_repo: str, sports_repo: str, gh_token: str, req=requests) -> str:
+    lines = ["Son GitHub Actions Durumları:"]
+    for label, repo in [("Haber", news_repo), ("Spor", sports_repo)]:
+        try:
+            r = req.get(
+                f"https://api.github.com/repos/{repo}/actions/runs",
+                headers=_gh_headers(gh_token),
+                params={"per_page": 1},
+                timeout=15,
+            )
+            if r.status_code != 200:
+                lines.append(f"• {label}: okunamadı (HTTP {r.status_code})")
+                continue
+            runs = r.json().get("workflow_runs", [])
+            if not runs:
+                lines.append(f"• {label}: henüz çalışma yok")
+                continue
+            run = runs[0]
+            st = run.get("conclusion") or run.get("status") or "?"
+            name = run.get("name", "workflow")
+            lines.append(f"• {label} ({name}): {st}")
+        except Exception as e:
+            lines.append(f"• {label}: hata ({e})")
+    return "\n".join(lines)
+
+
+def _github_cancel_active_run(repo: str, gh_token: str, req=requests) -> tuple[bool, str]:
+    r = req.get(
+        f"https://api.github.com/repos/{repo}/actions/runs",
+        headers=_gh_headers(gh_token),
+        params={"status": "in_progress", "per_page": 3},
+        timeout=15,
+    )
+    if r.status_code != 200:
+        return False, f"HTTP {r.status_code}"
+    runs = r.json().get("workflow_runs", [])
+    if not runs:
+        return True, "Çalışan aktif tur yok."
+    run_id = runs[0].get("id")
+    cr = req.post(
+        f"https://api.github.com/repos/{repo}/actions/runs/{run_id}/cancel",
+        headers=_gh_headers(gh_token),
+        timeout=15,
+    )
+    if cr.status_code in (200, 202):
+        return True, f"Aktif tur iptal edildi (run #{run_id})."
+    return False, f"İptal başarısız (HTTP {cr.status_code})."
 
 
 def process_updates(
@@ -155,11 +248,12 @@ def process_updates(
         )
         if r.status_code != 200:
             print(f"Telegram getUpdates HTTP {r.status_code}: {r.text[:200]}")
-            return {"processed": 0, "updated": 0}
+            return {"processed": 0, "updated": 0, "triggered": 0}
         updates = r.json().get("result", [])
 
     processed = 0
     updated = 0
+    triggered = 0
     max_id = last_id
 
     for upd in updates:
@@ -173,14 +267,53 @@ def process_updates(
 
         processed += 1
         text = (msg.get("text") or "").strip()
-        if text.lower().startswith("/durum"):
-            _tg_send(
-                tg_token,
-                chat_id,
-                "✅ Telegram → GitHub köprüsü aktif.\n"
-                "Dosya gönderirken açıklamaya /haber, /spor veya /ikisi yaz.",
-                req=req,
-            )
+        low = text.lower()
+
+        if low.startswith("/durum") or low.startswith("/yardim"):
+            _tg_send(tg_token, chat_id, f"✅ Telegram → GitHub köprüsü aktif.\n\n{HELP_TEXT}", req=req)
+            continue
+
+        if low.startswith("/son"):
+            summary = _github_latest_runs_summary(news_repo, sports_repo, gh_token, req=req)
+            _tg_send(tg_token, chat_id, summary, req=req)
+            continue
+
+        if low.startswith("/calistir"):
+            parts = low.split()
+            if len(parts) < 3 or parts[1] not in ("haber", "spor", "ikisi") or parts[2] not in ALLOWED_MODES:
+                _tg_send(
+                    tg_token,
+                    chat_id,
+                    "⚠️ Kullanım: /calistir <haber|spor|ikisi> <reel|post|story|breaking>",
+                    req=req,
+                )
+                continue
+            target_key, mode = parts[1], parts[2]
+            jobs = []
+            if target_key in ("haber", "ikisi"):
+                jobs.append(("Haber", news_repo, WORKFLOW_FILES["haber"]))
+            if target_key in ("spor", "ikisi"):
+                jobs.append(("Spor", sports_repo, WORKFLOW_FILES["spor"]))
+            lines = []
+            for label, repo, wf in jobs:
+                ok_d, detail = _github_dispatch_workflow(repo, wf, mode, gh_token, branch=branch, req=req)
+                if ok_d:
+                    triggered += 1
+                    lines.append(f"🚀 {label}: {detail}")
+                else:
+                    lines.append(f"❌ {label}: {detail}")
+            _tg_send(tg_token, chat_id, "\n".join(lines), req=req)
+            continue
+
+        if low.startswith("/durdur"):
+            parts = low.split()
+            if len(parts) < 2 or parts[1] not in ("haber", "spor"):
+                _tg_send(tg_token, chat_id, "⚠️ Kullanım: /durdur <haber|spor>", req=req)
+                continue
+            repo = news_repo if parts[1] == "haber" else sports_repo
+            ok_c, detail = _github_cancel_active_run(repo, gh_token, req=req)
+            prefix = "🛑" if ok_c else "❌"
+            _tg_send(tg_token, chat_id, f"{prefix} {parts[1].upper()}: {detail}", req=req)
             continue
 
         doc = msg.get("document")
@@ -250,7 +383,7 @@ def process_updates(
         state["last_update_id"] = max_id
         _save_state(state)
 
-    return {"processed": processed, "updated": updated, "last_update_id": max_id}
+    return {"processed": processed, "updated": updated, "triggered": triggered, "last_update_id": max_id}
 
 
 def main() -> None:
