@@ -12,7 +12,8 @@
     "https://www.milliyet.com.tr/dunya/son-dakika-disisleri-bakani-hakan-fidan-almanyada-r4-disisleri-bakanlari-toplantisina-ev-sahipligi-yapti-7724451",
     "https://www.dunya.com/ekonomi/yabanci-bankalarin-2027-euro-ve-dolar-tahminleri-aciklandi-haberi-851499",
     "https://www.milliyet.com.tr/dunya/son-dakika-sahildeki-kaya-oyugunda-bulundu-300-yillik-sir-cozuldu-daha-once-boylesini-gormedik-7724507",
-    "https://www.trthaber.com/haber/dunya/ingiltere-disisleri-bakani-iranla-savasin-2027nin-basinda-sona-ermesi-gerekiyor-967103.html"
+    "https://www.trthaber.com/haber/dunya/ingiltere-disisleri-bakani-iranla-savasin-2027nin-basinda-sona-ermesi-gerekiyor-967103.html",
+    "https://www.yenisafak.com/gundem/piyasa-degeri-115-milyon-lira-kacak-kozmetik-urun-ele-gecirildi-4883985"
   ],
   "today_items": [
     {
@@ -79,27 +80,32 @@
       "category": "DÜNYA",
       "source": "TRT Haber",
       "title": "İngiltere Dışişleri Bakanı: İran'la savaşın 2027'nin başında sona ermesi gerekiyor"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Piyasa değeri: 11,5 milyon lira: Kaçak kozmetik ürün ele geçirildi"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
       "reels": 7,
       "posts": 2,
-      "stories": 2,
+      "stories": 3,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-18T17:10:56.214139+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "DÜNYA",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_out",
