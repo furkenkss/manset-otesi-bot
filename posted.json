@@ -16,7 +16,8 @@
     "https://www.yenisafak.com/gundem/piyasa-degeri-115-milyon-lira-kacak-kozmetik-urun-ele-gecirildi-4883985",
     "https://www.ekonomim.com/sirketler/fitch-vestelin-kredi-notunu-yukseltti-haberi-938476",
     "https://medyascope.tv/2026/12/18/tayfun-kahraman-hakkindaki-aym-kararlarina-ragmen-savcilik-infazin-devamini-istedi/",
-    "https://www.ekonomim.com/gundem/milli-savunma-bakani-gulerden-s-400-aciklamasi-haberi-938480"
+    "https://www.ekonomim.com/gundem/milli-savunma-bakani-gulerden-s-400-aciklamasi-haberi-938480",
+    "https://www.yenisafak.com/gundem/bakan-ciftciden-kayyum-goc-ve-terorle-mucadele-aciklamalari-yeni-iadeler-olabilir-4883990"
   ],
   "today_items": [
     {
@@ -103,27 +104,32 @@
       "category": "EKONOMİ",
       "source": "Ekonomim",
       "title": "Milli Savunma Bakanı Güler'den 'S-400' açıklaması"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Bakan Çiftçi'den kayyum, göç ve terörle mücadele açıklamaları: Yeni iadeler olabilir"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
       "reels": 9,
       "posts": 3,
-      "stories": 3,
+      "stories": 4,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-18T19:02:12.509655+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
