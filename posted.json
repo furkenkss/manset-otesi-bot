@@ -16,7 +16,7 @@
     "https://www.yenisafak.com/gundem/piyasa-degeri-115-milyon-lira-kacak-kozmetik-urun-ele-gecirildi-4883985",
     "https://www.ekonomim.com/sirketler/fitch-vestelin-kredi-notunu-yukseltti-haberi-938476",
     "https://medyascope.tv/2026/12/18/tayfun-kahraman-hakkindaki-aym-kararlarina-ragmen-savcilik-infazin-devamini-istedi/",
-    "https://www.dunya.com/finans/borsa/borsa-istanbul-haftayi-yukselisle-kapatti-bist-100-yeniden-11-bin-puanin-uzerinde-haberi-851510"
+    "https://www.ekonomim.com/gundem/milli-savunma-bakani-gulerden-s-400-aciklamasi-haberi-938480"
   ],
   "today_items": [
     {
@@ -101,21 +101,21 @@
     },
     {
       "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Borsa İstanbul haftayı yükselişle kapattı: BIST 100 yeniden 11 bin puanın üzerinde"
+      "source": "Ekonomim",
+      "title": "Milli Savunma Bakanı Güler'den 'S-400' açıklaması"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
-      "reels": 8,
+      "reels": 9,
       "posts": 3,
-      "stories": 4,
+      "stories": 3,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-18T18:29:36.098466+03:00",
+  "last_post_iso": "2026-12-18T19:02:12.509655+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Dünya",
+  "last_source": "Ekonomim",
   "last_category": "EKONOMİ",
   "recent_categories": [
     "GÜNDEM",
@@ -125,8 +125,8 @@
     "GÜNDEM",
     "EKONOMİ"
   ],
-  "last_music_style": "morning_bright",
-  "last_motion_style": "pan_left",
+  "last_music_style": "night_news",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
