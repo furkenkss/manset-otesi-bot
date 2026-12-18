@@ -20,14 +20,10 @@
     "https://www.yenisafak.com/gundem/bakan-ciftciden-kayyum-goc-ve-terorle-mucadele-aciklamalari-yeni-iadeler-olabilir-4883990",
     "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html",
     "https://www.hurriyet.com.tr/gundem/tekirdagda-yasa-disi-bahis-operasyonunda-9-zanli-tutuklandi-43419193",
-    "https://www.bloomberght.com/tcmb-2027-para-politikasi-metni-ni-yayimladi-3798289"
+    "https://www.bloomberght.com/tcmb-2027-para-politikasi-metni-ni-yayimladi-3798289",
+    "https://www.yenisafak.com/dunya/turkiyenin-de-yer-aldigi-r4e4-ulkelerinden-ortak-bildiri-israil-ve-husilere-uyari-4884007"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "DW Türkçe",
-      "title": "AB'den TikTok'a \"bağımlılık yaratma\" gerekçesiyle rekor ceza"
-    },
     {
       "category": "GÜNDEM",
       "source": "Milliyet",
@@ -122,27 +118,32 @@
       "category": "EKONOMİ",
       "source": "Bloomberg HT",
       "title": "TCMB, 2027 Para Politikası Metni'ni yayımladı"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Türkiye'nin de yer aldığı R4+E4 ülkelerinden ortak bildiri: İsrail ve Husilere uyarı"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
       "reels": 11,
       "posts": 3,
-      "stories": 5,
+      "stories": 6,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-18T20:47:53.300149+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Bloomberg HT",
-  "last_category": "EKONOMİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
