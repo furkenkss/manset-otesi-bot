@@ -283,6 +283,52 @@ UI_JUNK_RE = re.compile(
 )
 
 
+AGENCY_BOILERPLATE_RE = re.compile(
+    r"(?:"
+    r"Haberi\s+Paylaş[^\n]*|"
+    r"Anadolu\s+Ajansı\s+web\s+sitesinde[^\n]*|"
+    r"AA\s+Haber\s+Akış\s+Sistemi[^\n]*|"
+    r"\(HAS\)\s*üzerinden[^\n]*|"
+    r"Abonelik\s+için\s+lütfen\s+iletişime\s+geçiniz\.?|"
+    r"Bu\s+haberde\s+bir\s+hata\s+mı\s+var\??[^\n]*|"
+    r"Her\s+türlü\s+talep,?\s*şik[aâ]yet\s+ve\s+görüş\s+için[^\n]*|"
+    r"okur\s+temsilcimize\s+ulaşabilirsiniz\.?|"
+    r"Bu\s+içerik\s+(?:AA|İHA|DHA)\s+abonelik[^\n]*|"
+    r"Tüm\s+hakları\s+saklıdır\.?"
+    r")",
+    re.IGNORECASE,
+)
+
+
+def strip_agency_boilerplate(text: str) -> str:
+    if not text:
+        return ""
+    # AA'nın metin sonu reklam/abonelik bloklarını ilk tetiklendikleri yerden kes
+    cut_markers = (
+        "haberi paylaş",
+        "anadolu ajansı web sitesinde",
+        "aa haber akış sistemi",
+        "haber akış sistemi (has)",
+        "abonelik için lütfen iletişime",
+        "bu haberde bir hata mı var",
+        "okur temsilcimize ulaşabilirsiniz",
+        "her türlü talep, şikâyet",
+        "her türlü talep, şikayet",
+    )
+    out = text
+    low = out.lower()
+    cut_idx = -1
+    for m in cut_markers:
+        pos = low.find(m)
+        if pos != -1 and (cut_idx == -1 or pos < cut_idx):
+            cut_idx = pos
+    if cut_idx != -1:
+        out = out[:cut_idx].strip()
+    out = AGENCY_BOILERPLATE_RE.sub("", out)
+    out = re.sub(r"[ \t]+", " ", out).strip()
+    return out
+
+
 def strip_ui_junk(text: str) -> str:
     t = UI_JUNK_RE.sub(" ", text or "")
     t = re.sub(r"[ \t]+", " ", t).strip()
@@ -296,7 +342,7 @@ CAPTION_BOILERPLATE_RE = re.compile(
 
 def sanitize_and_validate_caption(caption: str) -> str:
     """Caption metnini yazım/HTML artıkları, yarım cümle ve alakasız kalıplardan temizler."""
-    text = strip_ui_junk(html.unescape(caption or ""))
+    text = strip_agency_boilerplate(strip_ui_junk(html.unescape(caption or "")))
     text = CAPTION_BOILERPLATE_RE.sub("", text)
     text = re.sub(r"\((?:AA|İHA|DHA)\)", "", text)
     lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in text.splitlines()]
@@ -571,7 +617,7 @@ def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 9
             paras = re.findall(r"<p[^>]*>(.*?)</p>", scan_html, flags=re.IGNORECASE | re.DOTALL)
             collected = []
             for raw_p in paras:
-                txt = strip_ui_junk(clean_html(raw_p))
+                txt = strip_agency_boilerplate(strip_ui_junk(clean_html(raw_p)))
                 if len(txt) >= 45 and not any(x in txt.lower() for x in ("abone ol", "çerez", "cookie", "reklam", "gizlilik", "tüm hakları", "ilginizi çekebilir", "içerikten görseller")):
                     collected.append(txt)
                     if len(" ".join(collected)) >= min_target:
