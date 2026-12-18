@@ -4,7 +4,8 @@
     "https://www.dw.com/tr/ab-den-tiktok-a-bağımlılık-yaratma-gerekçesiyle-rekor-ceza/a-80258206?maca=tur-rss-tur-all-1495-rdf",
     "https://www.milliyet.com.tr/dunya/israilde-netanyahu-yanlilari-cesitli-kentlerde-filistinlilere-saldirdi-7723996",
     "https://www.cnnturk.com/dunya/putinden-natoya-sert-mesaj-askeri-birlikler-konuslandiracagiz-3508626",
-    "https://www.aa.com.tr/tr/dunya/japonya-merkez-bankasi-politika-faizini-31-yilin-en-yuksek-seviyesine-cikardi/4163308"
+    "https://www.aa.com.tr/tr/dunya/japonya-merkez-bankasi-politika-faizini-31-yilin-en-yuksek-seviyesine-cikardi/4163308",
+    "https://www.yenisafak.com/gundem/adina-kredi-karti-cikardilar-ssk-primlerini-odeyip-dolandirdilar-4883867"
   ],
   "today_items": [
     {
@@ -31,6 +32,11 @@
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
       "title": "Japonya merkez bankası politika faizini 31 yılın en yüksek seviyesine çıkardı"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Adına kredi kartı çıkardılar: SSK primlerini ödeyip dolandırdılar"
     }
   ],
   "daily_counts": {
@@ -38,18 +44,19 @@
       "reels": 3,
       "posts": 1,
       "stories": 1,
-      "breaking": 0
+      "breaking": 1
     }
   },
   "last_post_iso": "2026-12-18T01:44:45.067757+03:00",
-  "last_breaking_iso": "",
-  "last_source": "Anadolu Ajansı",
+  "last_breaking_iso": "2026-12-18T10:30:39.823658+03:00",
+  "last_source": "Yeni Şafak",
   "last_category": "GÜNDEM",
   "recent_categories": [
     "EKONOMİ",
     "DÜNYA",
     "GÜNDEM",
     "DÜNYA",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
