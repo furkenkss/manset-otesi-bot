@@ -15,7 +15,8 @@
     "https://www.trthaber.com/haber/dunya/ingiltere-disisleri-bakani-iranla-savasin-2027nin-basinda-sona-ermesi-gerekiyor-967103.html",
     "https://www.yenisafak.com/gundem/piyasa-degeri-115-milyon-lira-kacak-kozmetik-urun-ele-gecirildi-4883985",
     "https://www.ekonomim.com/sirketler/fitch-vestelin-kredi-notunu-yukseltti-haberi-938476",
-    "https://medyascope.tv/2026/12/18/tayfun-kahraman-hakkindaki-aym-kararlarina-ragmen-savcilik-infazin-devamini-istedi/"
+    "https://medyascope.tv/2026/12/18/tayfun-kahraman-hakkindaki-aym-kararlarina-ragmen-savcilik-infazin-devamini-istedi/",
+    "https://www.dunya.com/finans/borsa/borsa-istanbul-haftayi-yukselisle-kapatti-bist-100-yeniden-11-bin-puanin-uzerinde-haberi-851510"
   ],
   "today_items": [
     {
@@ -97,27 +98,32 @@
       "category": "GÜNDEM",
       "source": "Medyascope",
       "title": "Tayfun Kahraman hakkındaki AYM kararlarına rağmen savcılık infazın devamını istedi"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Borsa İstanbul haftayı yükselişle kapattı: BIST 100 yeniden 11 bin puanın üzerinde"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
       "reels": 8,
       "posts": 3,
-      "stories": 3,
+      "stories": 4,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-18T18:29:36.098466+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Medyascope",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_left",
