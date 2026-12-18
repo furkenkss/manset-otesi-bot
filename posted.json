@@ -9,7 +9,8 @@
     "https://www.dunya.com/gundem/avrupanin-en-yogun-10-havalimani-aciklandi-zirve-turkiyenin-haberi-851452",
     "https://www.sozcu.com.tr/ulkenin-dogal-altini-artik-ucuza-gitmeyecek-uretimin-yuzde-43-unu-tek-basina-karsiliyor-p390742",
     "https://www.sabah.com.tr/ekonomi/bakanliktan-yeni-yil-oncesi-siki-denetim-marketlere-asgari-ucret-uyarisi-haksiz-fiyat-artislarina-gecit-yok-7724680",
-    "https://www.milliyet.com.tr/dunya/son-dakika-disisleri-bakani-hakan-fidan-almanyada-r4-disisleri-bakanlari-toplantisina-ev-sahipligi-yapti-7724451"
+    "https://www.milliyet.com.tr/dunya/son-dakika-disisleri-bakani-hakan-fidan-almanyada-r4-disisleri-bakanlari-toplantisina-ev-sahipligi-yapti-7724451",
+    "https://www.dunya.com/ekonomi/yabanci-bankalarin-2027-euro-ve-dolar-tahminleri-aciklandi-haberi-851499"
   ],
   "today_items": [
     {
@@ -61,30 +62,35 @@
       "category": "GÜNDEM",
       "source": "Milliyet",
       "title": "Dışişleri Bakanı Hakan Fidan Almanya'da R4 Dışişleri Bakanları Toplantısı’na ev sahipliği yaptı"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Yabancı bankaların 2027 euro ve dolar tahminleri açıklandı"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
-      "reels": 6,
+      "reels": 7,
       "posts": 1,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-18T16:01:18.885933+03:00",
+  "last_post_iso": "2026-12-18T16:35:05.322561+03:00",
   "last_breaking_iso": "2026-12-18T10:30:39.823658+03:00",
-  "last_source": "Milliyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
     "GÜNDEM",
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "night_news",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
