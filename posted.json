@@ -5,7 +5,8 @@
     "https://www.milliyet.com.tr/dunya/israilde-netanyahu-yanlilari-cesitli-kentlerde-filistinlilere-saldirdi-7723996",
     "https://www.cnnturk.com/dunya/putinden-natoya-sert-mesaj-askeri-birlikler-konuslandiracagiz-3508626",
     "https://www.aa.com.tr/tr/dunya/japonya-merkez-bankasi-politika-faizini-31-yilin-en-yuksek-seviyesine-cikardi/4163308",
-    "https://www.yenisafak.com/gundem/adina-kredi-karti-cikardilar-ssk-primlerini-odeyip-dolandirdilar-4883867"
+    "https://www.yenisafak.com/gundem/adina-kredi-karti-cikardilar-ssk-primlerini-odeyip-dolandirdilar-4883867",
+    "https://www.dunya.com/gundem/avrupanin-en-yogun-10-havalimani-aciklandi-zirve-turkiyenin-haberi-851452"
   ],
   "today_items": [
     {
@@ -37,30 +38,35 @@
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
       "title": "Adına kredi kartı çıkardılar: SSK primlerini ödeyip dolandırdılar"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Avrupa'nın en yoğun 10 havalimanı açıklandı: Zirve Türkiye'nin"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
-      "reels": 3,
+      "reels": 4,
       "posts": 1,
       "stories": 1,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-18T01:44:45.067757+03:00",
+  "last_post_iso": "2026-12-18T10:52:11.314221+03:00",
   "last_breaking_iso": "2026-12-18T10:30:39.823658+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "DÜNYA",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
