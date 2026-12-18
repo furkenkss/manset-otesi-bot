@@ -12,6 +12,30 @@ import time
 import wave
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+# --- Modüler Mimari: HD Görsel & Editör Ekibi Ayrı Dosyalarda ---
+from ops_plus import (
+    send_ops_notification, notify_weekly_top3,
+    build_interactive_poll_story_spec, render_interactive_poll_story,
+    detect_official_priority_source, detect_transfer_kap_card,
+    generate_reels_cover_image, build_title_and_relegation_chart,
+    filter_toxic_or_spam_comment, hide_spam_comments_via_api, post_first_summary_comment,
+)
+
+from growth_and_ops import (
+    check_token_expiry_warning, is_duplicate_image_dhash, record_image_dhash,
+    fetch_weekly_insights_summary, format_official_decision_summary,
+    build_daily_top5_carousel_spec, build_weekly_economy_card_spec,
+    detect_turkish_star_series, fetch_espn_match_stats_rows, check_3h_match_reminder,
+)
+from media_hd import measure_image_sharpness, enhance_image_to_hd, compose_framed_reel_bg
+from editorial_team import (
+    is_live_match_junk, sanitize_match_result_rows, strict_pre_publish_audit,
+    FORBIDDEN_CARD_ARTIFACTS, UI_JUNK_RE, AGENCY_BOILERPLATE_RE,
+    LEAGUE_TV_CHANNELS_TR, get_league_tv_channel, append_tv_channel_to_row,
+    deep_unescape_html, strip_agency_boilerplate, strip_ui_junk,
+    run_publishing_specialist,
+)
+
 
 import feedparser
 import requests
@@ -278,8 +302,42 @@ def build_dynamic_hashtags(category: str, title: str, is_breaking: bool = False)
 
 
 UI_JUNK_RE = re.compile(
-    r"(?:Bunlar da İlginizi Çekebilir|İlginizi Çekebilir|İçerikten Görseller|Bunlar da|İlgili Haberler|Okumak için tıklayın|Abone ol(?:mak)?|Yorum yap(?:mak)?|Fotoğraf:\s*[^.]+|Haberin devamı[^.]+|(?<!\S)[×+\-<>‹›]+(?!\S))",
+    r"(?:"
+    r"Bunlar da İlginizi Çekebilir|İlginizi Çekebilir|İçerikten Görseller|Bunlar da|İlgili Haberler|"
+    r"Okumak için tıklayın|Abone ol(?:mak)?|Yorum yap(?:mak)?|Fotoğraf:\s*[^.]+|Haberin devamı[^.]+|"
+    r"Font\s+Boyutu|Yazıyı\s+Büyüt|Yazıyı\s+Küçült|Yazı\s+Boyutu|"
+    r"Linki\s+Kopyala|Bağlantıyı\s+Kopyala|Şurada\s+Paylaş!?|Okuma\s+süresi\s*:\s*\d+\s*(?:dk|dakika)|"
+    r"(?:NSosyal|Flipboard)|"
+    r"(?:AA|İHA|DHA)?\s*Oluşturulma\s+Tarihi\s*:\s*(?:[A-Za-zÇĞİÖŞÜçğıöşü]+\s+\d{1,2},?\s+\d{4}|\d{1,2}[./-]\d{1,2}[./-]\d{2,4})(?:\s+\d{1,2}:\d{2})?|"
+    r"Güncelleme\s+Tarihi\s*:\s*(?:[A-Za-zÇĞİÖŞÜçğıöşü]+\s+\d{1,2},?\s+\d{4}|\d{1,2}[./-]\d{1,2}[./-]\d{2,4})(?:\s+\d{1,2}:\d{2})?|"
+    r"Giriş\s*:\s*\d{1,2}[./-]\d{1,2}[./-]\d{4}\s*[-–]?\s*\d{1,2}:\d{2}|"
+    r"Paylaş(?:\s+(?:NSosyal|Twitter|X|Facebook|Linked[Ii]n|Whats[Aa]pp|Flipboard|Telegram|Instagram|Linki\s+Kopyala))+|"
+    r"(?:\b(?:Twitter|Facebook|Linked[Ii]n|Whats[Aa]pp|Telegram)\b\s*){2,}|"
+    r"(?<!\S)[×+\-<>‹›]+(?!\S)"
+    r")",
     re.IGNORECASE,
+)
+
+FORBIDDEN_CARD_ARTIFACTS = (
+    "font boyutu",
+    "yazıyı büyüt",
+    "yazıyı küçült",
+    "yazı boyutu",
+    "linki kopyala",
+    "bağlantıyı kopyala",
+    "nsosyal",
+    "flipboard",
+    "oluşturulma tarihi",
+    "güncelleme tarihi",
+    "haberi paylaş",
+    "anadolu ajansı web sitesinde",
+    "aa haber akış sistemi",
+    "haber akış sistemi (has)",
+    "okur temsilcimize ulaşabilirsiniz",
+    "&#039;",
+    "&apos;",
+    "&quot;",
+    "&amp;",
 )
 
 
@@ -330,7 +388,17 @@ def strip_agency_boilerplate(text: str) -> str:
 
 
 def strip_ui_junk(text: str) -> str:
-    t = UI_JUNK_RE.sub(" ", text or "")
+    t = deep_unescape_html(text or "")
+    # Hürriyet / Demirören / haber sitesi paylaşım çubuğu ve başlangıç zaman damgası temizliği
+    t = re.sub(
+        r"^.*?(?:Linki\s+Kopyala|Bağlantıyı\s+Kopyala|Flipboard|NSosyal)\s*(?:(?:AA|İHA|DHA)\b)?\s*"
+        r"(?:Oluşturulma\s+Tarihi\s*:\s*[^\n]{0,36}?\d{1,2}:\d{2})?\s*",
+        "",
+        t,
+        flags=re.IGNORECASE,
+    )
+    t = UI_JUNK_RE.sub(" ", t)
+    t = re.sub(r"^(?:AA|İHA|DHA)\s+(?=\S)", "", t)
     t = re.sub(r"[ \t]+", " ", t).strip()
     return t
 
@@ -513,11 +581,17 @@ def editor_assistant_fix_caption(article: dict, caption: str, is_breaking: bool 
 def editorial_review_before_publish(article: dict, caption: str, is_breaking: bool = False, content_kind: str = "news") -> tuple[bool, str, str]:
     """Otonom Editör Yardımcısı son kapısı: spor yasağı, ton/CTA uyumu, teyit ve otomatik düzeltmeler."""
     tone = detect_article_tone(article)
-    title = article.get("title", "").strip()
-    summary = article.get("summary", "").strip()
+    title = strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(article.get("title", "")))).strip()
+    summary = strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(article.get("summary", "")))).strip()
+    article["title"] = title
+    article["summary"] = summary
     full_l = f"{title} {summary}".lower()
-    if len(title) < 20 or not summary:
+    cap_l = (caption or "").lower()
+    if len(title) < 20 or len(summary) < 25:
         return False, caption, "Başlık veya özet eksik"
+    bad_art = next((a for a in FORBIDDEN_CARD_ARTIFACTS if a in full_l or a in cap_l), None)
+    if bad_art:
+        return False, caption, f"Artık UI/ajans/HTML kalıntısı engellendi: {bad_art}"
     if any(k in full_l for k in SPORTS_EXCLUDE_KEYWORDS):
         return False, caption, "Spor haberi engellendi"
     if is_breaking and (article.get("corroborations", 1) < 2 or article.get("trusted_corroborations", 0) < 1):
@@ -527,25 +601,73 @@ def editorial_review_before_publish(article: dict, caption: str, is_breaking: bo
     fix_note = f", düzeltmeler: {', '.join(fixes)}" if fixes else ""
     if fixes:
         write_step_summary("EDİTÖR DÜZELTMESİ", title[:60], ", ".join(fixes))
-    return True, cleaned, f"OK (ton={tone}{fix_note})"
+    qa_ok, qa_data, qa_reason = qa_auditor_assistant(
+        title[:40], title=title, summary=summary, caption=cleaned, is_house_card=(content_kind != "news")
+    )
+    if not qa_ok:
+        return False, cleaned, qa_reason
+    pub_ok, pub_data, pub_reason = publishing_specialist_gate(
+        title[:40], article=article, caption=qa_data["caption"],
+        is_breaking=is_breaking, is_house_card=(content_kind != "news"),
+    )
+    if not pub_ok:
+        return False, qa_data["caption"], pub_reason
+    return True, pub_data["caption"], f"OK (ton={tone}{fix_note}, {pub_reason})"
+
+
+# ==========================================================
+# 3. BAĞIMSIZ ASİSTAN: GÖRSEL & VERİ QA DENETÇİSİ
+# ==========================================================
+def qa_auditor_assistant(
+    context_label: str,
+    title: str = "",
+    summary: str = "",
+    caption: str = "",
+    rows: list[str] | None = None,
+    is_house_card: bool = False,
+) -> tuple[bool, dict, str]:
+    """3. Bağımsız Asistan: Editör'ün kaçırdığı UI/HTML kalıntılarını, spor sızıntısını ve özgün kart kurallarını denetler."""
+    fixes = []
+    t = strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(title or ""))).strip()
+    s = strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(summary or ""))).strip()
+    c = strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(caption or ""))).strip()
+    clean_rows = [strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(str(r)))) for r in (rows or [])] if rows is not None else None
+
+    if is_house_card:
+        cleaned_lines = [ln for ln in c.splitlines() if not ln.strip().lower().startswith(("kaynak:", "fikstür:"))]
+        if len(cleaned_lines) != len(c.splitlines()):
+            c = "\n".join(cleaned_lines).strip()
+            fixes.append("özgün kart caption'ından Kaynak satırı temizlendi")
+
+    blob = " ".join([t, s, c, " ".join(clean_rows or [])]).lower()
+    bad_art = next((a for a in FORBIDDEN_CARD_ARTIFACTS if a in blob), None)
+    if bad_art:
+        write_step_summary("QA ASİSTANI - RED", context_label, f"Kalıntı engellendi: {bad_art}")
+        return False, {}, f"QA RED: artık kalıntı ({bad_art})"
+
+    if re.search(r"&(?:#\d+|#x[0-9a-fA-F]+|amp|apos|quot);", blob):
+        write_step_summary("QA ASİSTANI - RED", context_label, "HTML entity kalıntısı")
+        return False, {}, "QA RED: HTML entity kalıntısı"
+
+    if not is_house_card and any(k in f"{t} {s}".lower() for k in SPORTS_EXCLUDE_KEYWORDS):
+        write_step_summary("QA ASİSTANI - RED", context_label, "Spor haberi sızıntısı engellendi")
+        return False, {}, "QA RED: spor sızıntısı"
+
+    if fixes:
+        write_step_summary("QA ASİSTANI - DÜZELTME", context_label, ", ".join(fixes))
+    else:
+        write_step_summary("QA ASİSTANI - ONAY", context_label, "Tüm kontroller temiz")
+
+    return True, {"title": t, "summary": s, "caption": c, "rows": clean_rows}, "QA OK"
 
 
 def is_valid_article_photo(img_path: Path) -> bool:
-    try:
-        from PIL import ImageStat
-        with Image.open(img_path) as im:
-            w, h = im.size
-            if w < 500 or h < 280:
-                return False
-            ratio = w / max(h, 1)
-            if ratio < 0.50 or ratio > 2.60:
-                return False
-            stat = ImageStat.Stat(im.convert("L"))
-            if stat.stddev[0] < 16.0:
-                return False
-            return True
-    except Exception:
-        return False
+    ok, detail = enhance_image_to_hd(img_path, min_w=1280, min_h=720)
+    if not ok:
+        print(f"Görsel kalite filtresi reddetti: {detail}")
+    else:
+        print(f"Görsel kalite onayı: {detail}")
+    return ok
 
 def build_caption(article: dict, is_breaking: bool = False) -> str:
     prefix = "SON DAKİKA" if is_breaking else article["category"]
@@ -654,7 +776,7 @@ def fit_clean_summary(text: str, max_chars: int = 240, wrap_width: int = 42, max
     """Özeti asla kelime/cümle ortasında '...' ile kesmez; her zaman tam cümle ile bitirir."""
     if not text:
         return ""
-    cleaned = re.sub(r"\s+", " ", deep_unescape_html(text)).strip()
+    cleaned = re.sub(r"\s+", " ", strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(text)))).strip()
     if cleaned.endswith(("...", "…")):
         m = re.match(r"^(.*[.!?])\s+[^.!?]+(?:\.{3}|…)$", cleaned)
         if m:
@@ -1274,17 +1396,65 @@ def download_pixabay_video(article: dict, out_mp4: Path) -> bool:
     return False
 
 
+
+def compose_framed_reel_bg(src_img_path: Path, out_bg_path: Path, accent: tuple = (214, 31, 38)) -> bool:
+    """Modern dergi/haber sayfası (BBC Türkçe / Bloomberg / Pusholder tarzı) tam genişlikli Reels/Story arka planı:
+    üstte tam enli, yüz-duyarlı (üst odaklı) keskin fotoğraf, altta pürüzsüz geçişle koyu editoryal panel."""
+    try:
+        from PIL import ImageOps, ImageEnhance, ImageFilter
+        W, H = 1080, 1920
+        hero_h = 980  # Üst %51 temiz tam genişlik fotoğraf
+
+        base = Image.new("RGBA", (W, H), (7, 11, 20, 255))
+
+        enhance_image_to_hd(src_img_path, min_w=1280, min_h=720)
+        with Image.open(src_img_path) as raw:
+            im = ImageOps.exif_transpose(raw).convert("RGB")
+        # Tam genişlikte, kafa/yüz kesmeyen üst-orta odaklı (0.5, 0.25) keskin kırpma
+        hero = ImageOps.fit(im, (W, hero_h), method=Image.Resampling.LANCZOS, centering=(0.5, 0.25))
+        hero = ImageEnhance.Sharpness(hero).enhance(1.15)
+        hero = ImageEnhance.Contrast(hero).enhance(1.06)
+        base.paste(hero.convert("RGBA"), (0, 0))
+
+        # Üstte hafif rozet okunurluk gölgesi + fotoğrafın altından koyu panele kusursuz yumuşak geçiş
+        scrim = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(scrim)
+        for y in range(0, 290):
+            a = int(175 * (1 - y / 290) ** 1.1)
+            sd.line([(0, y), (W, y)], fill=(7, 11, 20, a))
+        fade_start = 600
+        for y in range(fade_start, hero_h + 2):
+            t = (y - fade_start) / max((hero_h - fade_start), 1)
+            a = int(255 * (t ** 1.55))
+            sd.line([(0, y), (W, y)], fill=(7, 11, 20, min(255, a)))
+        base = Image.alpha_composite(base, scrim)
+
+        # Alt panelde çok hafif renkli ambiyans parlaması (modern derinlik)
+        glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        gd = ImageDraw.Draw(glow)
+        gd.ellipse([(W - 480, H - 460), (W + 240, H + 260)], fill=(*accent, 38))
+        gd.ellipse([(-260, 900), (360, 1480)], fill=(30, 58, 138, 28))
+        glow = glow.filter(ImageFilter.GaussianBlur(105))
+        base = Image.alpha_composite(base, glow)
+
+        # Üstte ince marka vurgu şeridi
+        ImageDraw.Draw(base).rectangle([(0, 0), (W, 9)], fill=(*accent, 255))
+
+        base.convert("RGB").save(out_bg_path, format="JPEG", quality=95)
+        return True
+    except Exception as exc:
+        print(f"compose_framed_reel_bg uyarısı: {exc}")
+        return False
+
+
 def create_reel_overlay_png(category: str, title: str, summary: str, source: str, date_str: str, out_png: Path, accent: tuple = ACCENT_RED, show_src: bool = True):
     W, H = 1080, 1920
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(img)
 
-    for y in range(0, 420):
-        alpha = int(210 * (1 - y / 420))
-        draw.line([(0, y), (W, y)], fill=(15, 23, 42, alpha))
-    for y in range(780, H):
-        alpha = min(240, int(245 * ((y - 780) / (H - 780)) ** 0.75))
-        draw.line([(0, y), (W, y)], fill=(15, 23, 42, alpha))
+    for y in range(0, 320):
+        alpha = int(170 * (1 - y / 320))
+        draw.line([(0, y), (W, y)], fill=(7, 11, 22, alpha))
 
     font_brand = load_font(34, bold=True)
     font_meta = load_font(28, bold=False)
@@ -1294,10 +1464,12 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
     font_credit = load_font(28, bold=True)
 
     draw.rounded_rectangle([(70, 250), (410, 318)], radius=10, fill=(*accent, 255))
-    draw.text((95, 265), "MANŞET ÖTESİ", font=font_brand, fill=(*TEXT_WHITE, 255))
-    draw.text((435, 270), date_str, font=font_meta, fill=(*TEXT_MUTED, 255))
+    _blum = 0.299 * accent[0] + 0.587 * accent[1] + 0.114 * accent[2]
+    _bfg = (7, 11, 20, 255) if _blum > 150 else (*TEXT_WHITE, 255)
+    draw.text((95, 265), "MANŞET ÖTESİ", font=font_brand, fill=_bfg)
+    draw.text((435, 284), date_str, font=font_meta, fill=(226, 232, 240, 255), anchor="lm")
 
-    y_cursor = 890
+    y_cursor = 985
     draw.rectangle([(70, y_cursor), (82, y_cursor + 46)], fill=(*accent, 255))
     draw.text((100, y_cursor + 4), category, font=font_cat, fill=(*accent, 255))
     y_cursor += 68
@@ -1313,8 +1485,14 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
             draw.text((70, y_cursor), line, font=font_sum, fill=(*TEXT_MUTED, 255))
             y_cursor += 44
 
-    footer_txt = f"Kaynak: {source}  •  @manset.otesi" if show_src else "@manset.otesi"
-    draw.text((70, 1720), footer_txt, font=font_credit, fill=(*TEXT_WHITE, 235))
+    draw.line([(70, 1690), (W - 70, 1690)], fill=(255, 255, 255, 36), width=1)
+    draw.rounded_rectangle([(70, 1712), (120, 1762)], radius=12, fill=(*accent, 255))
+    _lum = 0.299 * accent[0] + 0.587 * accent[1] + 0.114 * accent[2]
+    _fg = (7, 11, 20, 255) if _lum > 150 else (*TEXT_WHITE, 255)
+    draw.text((95, 1737), "MÖ", font=load_font(26, bold=True), fill=_fg, anchor="mm")
+    draw.text((138, 1737), "@manset.otesi", font=font_credit, fill=(*TEXT_WHITE, 245), anchor="lm")
+    if show_src and source:
+        draw.text((W - 70, 1737), f"Kaynak: {source}", font=load_font(24, bold=False), fill=(180, 194, 214, 255), anchor="rm")
     img.save(out_png, format="PNG")
 
 
@@ -1373,16 +1551,18 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
             zp = f"zoompan=z='1.12':d={frames_cnt}:x='min(iw-iw/zoom,(iw-iw/zoom)*(on/{frames_cnt}))':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=25"
         else:
             zp = f"zoompan=z='min(zoom+0.0008,1.12)':d={frames_cnt}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=25"
-        print(f"Reels kamera hareketi: {motion}")
+        framed_bg = ARTICLE_BG_IMG.with_name("reel_framed_bg.jpg")
+        use_bg = framed_bg if compose_framed_reel_bg(ARTICLE_BG_IMG, framed_bg, accent=accent) else ARTICLE_BG_IMG
+        print("Reels tasarımı: sıfır kırpma çerçeveli net fotoğraf + bulanık ambiyans fon")
         subprocess.run([
             "ffmpeg", "-y",
-            "-loop", "1", "-i", str(ARTICLE_BG_IMG),
+            "-loop", "1", "-i", str(use_bg),
             "-i", str(OVERLAY_PNG),
             "-i", str(MUSIC_M4A),
             "-f", "lavfi", "-i", f"color=c={accent_hex}:s=1080x10:d={REEL_DURATION_SEC:.2f}",
             "-t", f"{REEL_DURATION_SEC:.2f}",
             "-filter_complex",
-            f"[0:v]scale=1280:2276:force_original_aspect_ratio=increase,crop=1280:2276,{zp},setsar=1[bg];[bg][1:v]overlay=0:0[v1];[v1][3:v]overlay=x='-W+(W*t/{REEL_DURATION_SEC:.2f})':y=H-10:shortest=1[v]",
+            f"[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1[bg];[bg][1:v]overlay=0:0[v1];[v1][3:v]overlay=x='-W+(W*t/{REEL_DURATION_SEC:.2f})':y=H-10:shortest=1[v]",
             "-map", "[v]", "-map", "2:a",
             "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-shortest", "-movflags", "+faststart",
@@ -1592,14 +1772,35 @@ def upload_to_imgbb(image_path: Path) -> str:
 
 def ig_check_response(resp: requests.Response, step: str):
     if resp.status_code >= 400:
-        print(f"Instagram API Hatası [{step}] HTTP {resp.status_code}: {resp.text}")
+        body = resp.text or ""
+        is_rate_limit = (
+            resp.status_code in (403, 429)
+            and any(k in body for k in ("2207051", "Application request limit reached", '"code":4', '"code":17', '"code":32', '"code":613'))
+        )
+        print(f"Instagram API Hatası [{step}] HTTP {resp.status_code}: {body}")
+        if is_rate_limit:
+            print("::warning::Meta geçici istek/eylem sınırı (rate-limit). Kırmızı hata maili yerine bu tur güvenli şekilde atlanıyor.")
+            try:
+                send_ops_notification(
+                    "Instagram Rate Limit / Eylem Kısıtı",
+                    f"Adım: {step} | HTTP {resp.status_code} | Bu tur güvenli olarak atlandı.",
+                    level="warn",
+                )
+            except Exception:
+                pass
+            sys.exit(0)
         print("Güvenlik amacıyla işlem hemen durduruluyor (tekrar deneme yapılmayacak).")
         sys.exit(1)
     payload = resp.json()
     if "error" in payload:
-        print(f"Instagram API Hatası [{step}]: {payload['error']}")
+        err = payload["error"]
+        print(f"Instagram API Hatası [{step}]: {err}")
+        if str(err.get("code", "")) in ("4", "17", "32", "613") or str(err.get("error_subcode", "")) == "2207051":
+            print("::warning::Meta geçici rate-limit tespit edildi; bu tur güvenli şekilde atlanıyor.")
+            sys.exit(0)
         sys.exit(1)
     return payload
+
 
 
 def wait_for_container(creation_id: str):
@@ -1689,39 +1890,98 @@ def push_reel_to_github():
         time.sleep(15)
 
 
+def _render_news_backdrop(W: int, H: int, accent: tuple) -> Image.Image:
+    """Modern haber kartı arka planı: koyu lacivert degrade + yumuşak köşe spot ışığı."""
+    from PIL import ImageFilter
+    grad = Image.new("RGB", (1, H))
+    for y in range(H):
+        t = y / max(H - 1, 1)
+        r = int(8 + (18 - 8) * (1 - abs(t - 0.35)))
+        g = int(12 + (24 - 12) * (1 - abs(t - 0.35)))
+        b = int(22 + (42 - 22) * (1 - abs(t - 0.35)))
+        grad.putpixel((0, y), (max(0, min(255, r)), max(0, min(255, g)), max(0, min(255, b))))
+    base = grad.resize((W, H), Image.Resampling.BILINEAR).convert("RGBA")
+
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(glow)
+    gd.ellipse([(W - 560, -260), (W + 260, 560)], fill=(*accent, 52))
+    gd.ellipse([(-320, H - 520), (420, H + 260)], fill=(30, 64, 175, 36))
+    glow = glow.filter(ImageFilter.GaussianBlur(110))
+    base = Image.alpha_composite(base, glow)
+
+    tex = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    td = ImageDraw.Draw(tex)
+    for off in range(-H, W + H, 120):
+        td.line([(off, 0), (off - H // 2, H)], fill=(255, 255, 255, 6), width=1)
+    return Image.alpha_composite(base, tex)
+
+
 def build_house_card_image(badge: str, title: str, subtitle: str, rows: list[str], date_str: str, out_path: Path, is_story: bool = False, accent: tuple = ACCENT_RED):
     W, H = (1080, 1920) if is_story else (1080, 1350)
-    img = Image.new("RGB", (W, H), BG_DARK)
-    draw = ImageDraw.Draw(img)
-    for x in range(0, W, 90):
-        draw.line([(x, 0), (x, H)], fill=(24, 34, 54), width=1)
-    for y in range(0, H, 90):
-        draw.line([(0, y), (W, y)], fill=(24, 34, 54), width=1)
-    fb = load_font(30, bold=True)
-    fm = load_font(26, bold=False)
-    ft = load_font(52, bold=True)
-    fs = load_font(30, bold=True)
-    fr = load_font(32, bold=True)
-    top_y = 140 if is_story else 85
-    draw.rounded_rectangle([(80, top_y), (430, top_y + 64)], radius=10, fill=accent)
-    draw.text((255, top_y + 32), badge, font=fb, fill=TEXT_WHITE, anchor="mm")
-    draw.text((455, top_y + 18), date_str, font=fm, fill=TEXT_MUTED)
-    y = top_y + 125
-    draw.text((80, y), title, font=ft, fill=TEXT_WHITE)
-    y += 70
-    draw.text((80, y), subtitle, font=fs, fill=accent)
-    y += 70
-    ch = 112 if is_story else 94
-    gap = 20 if is_story else 16
-    for r in rows[:7]:
-        draw.rounded_rectangle([(80, y), (W - 80, y + ch)], radius=14, fill=CARD_DARK)
-        draw.rectangle([(80, y + 14), (90, y + ch - 14)], fill=accent)
-        draw.text((116, y + ch // 2), r[:48], font=fr, fill=TEXT_WHITE, anchor="lm")
+    canvas = _render_news_backdrop(W, H, accent)
+    draw = ImageDraw.Draw(canvas)
+
+    draw.rectangle([(0, 0), (W, 10)], fill=(*accent, 255))
+
+    fb = load_font(28, bold=True)
+    fm = load_font(25, bold=False)
+    ft = load_font(56 if is_story else 50, bold=True)
+    fs = load_font(29, bold=True)
+    fr = load_font(31, bold=True)
+    font_mono = load_font(26, bold=True)
+    font_tag = load_font(22, bold=True)
+
+    top_y = 128 if is_story else 76
+    bbox = draw.textbbox((0, 0), badge, font=fb)
+    badge_tw = bbox[2] - bbox[0]
+    badge_x2 = min(W - 300, max(340, 76 + badge_tw + 62))
+    draw.rounded_rectangle([(76, top_y), (badge_x2, top_y + 58)], radius=29, fill=(*accent, 255))
+    _lum = 0.299 * accent[0] + 0.587 * accent[1] + 0.114 * accent[2]
+    _badge_fg = (7, 11, 22) if _lum > 150 else TEXT_WHITE
+    draw.text(((76 + badge_x2) // 2, top_y + 29), badge, font=fb, fill=_badge_fg, anchor="mm")
+    draw.text((badge_x2 + 24, top_y + 29), date_str, font=fm, fill=(186, 200, 220), anchor="lm")
+
+    y = top_y + 110
+    title_f = ft
+    for _tsz in (54 if is_story else 50, 48, 44, 40, 36):
+        _cf = load_font(_tsz, bold=True)
+        if (draw.textbbox((0, 0), title, font=_cf)[2]) <= (W - 152):
+            title_f = _cf
+            break
+    draw.text((76, y), title, font=title_f, fill=TEXT_WHITE)
+    y += 74 if is_story else 66
+    draw.text((76, y), subtitle, font=fs, fill=(*accent, 255))
+    y += 48
+    draw.rectangle([(76, y), (200, y + 5)], fill=(*accent, 255))
+    draw.rectangle([(200, y + 2), (W - 76, y + 3)], fill=(255, 255, 255, 28))
+    y += 44 if is_story else 32
+
+    ch = 116 if is_story else 96
+    gap = 18 if is_story else 14
+    for idx, r in enumerate(rows[:7]):
+        fill_col = (18, 28, 48, 215) if idx % 2 == 0 else (14, 22, 39, 200)
+        draw.rounded_rectangle([(76, y), (W - 76, y + ch)], radius=18, fill=fill_col, outline=(255, 255, 255, 26), width=1)
+        draw.rounded_rectangle([(76, y + 18), (85, y + ch - 18)], radius=4, fill=(*accent, 255))
+        row_txt = str(r)[:56]
+        row_f = fr
+        max_rw = (W - 76) - 134
+        for sz in (31, 29, 27, 25, 23):
+            cand_f = load_font(sz, bold=True)
+            bb = draw.textbbox((0, 0), row_txt, font=cand_f)
+            if (bb[2] - bb[0]) <= max_rw:
+                row_f = cand_f
+                break
+            row_f = cand_f
+        draw.text((112, y + ch // 2), row_txt, font=row_f, fill=TEXT_WHITE, anchor="lm")
         y += ch + gap
-    fy = 1700 if is_story else 1210
-    draw.line([(80, fy), (W - 80, fy)], fill=(51, 65, 85), width=2)
-    draw.text((80, fy + 35), "@manset.otesi", font=fm, fill=TEXT_WHITE)
-    img.save(out_path, format="JPEG", quality=94)
+
+    fy = 1715 if is_story else 1218
+    draw.line([(76, fy), (W - 76, fy)], fill=(255, 255, 255, 36), width=1)
+    draw.rounded_rectangle([(76, fy + 24), (126, fy + 74)], radius=12, fill=(*accent, 255))
+    draw.text((101, fy + 49), "MÖ", font=font_mono, fill=_badge_fg, anchor="mm")
+    draw.text((144, fy + 49), "@manset.otesi", font=load_font(26, bold=True), fill=TEXT_WHITE, anchor="lm")
+    draw.text((W - 76, fy + 49), "MANŞET ÖTESİ", font=font_tag, fill=(148, 163, 184), anchor="rm")
+    canvas.convert("RGB").save(out_path, format="JPEG", quality=95)
 
 
 def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: str) -> bool:
@@ -1947,6 +2207,254 @@ def main():
     data["last_category"] = article["category"]
     data["recent_categories"] = (data.get("recent_categories", []) + [article["category"]])[-6:]
     save_posted(data)
+
+
+
+
+# ==========================================================
+# HD GÖRSEL DENETİMİ & OTOMATİK KALİTE ARTIRICI (MIN HD)
+# ==========================================================
+def measure_image_sharpness(img_path: Path) -> float:
+    """Görselin kenar netliğini (0-100+) ölçer; bulanık/çamur görselleri ayırır."""
+    try:
+        from PIL import ImageFilter, ImageStat
+        with Image.open(img_path) as im:
+            gray = im.convert("L").resize((640, 360), Image.Resampling.BILINEAR)
+            edges = gray.filter(ImageFilter.FIND_EDGES)
+            return float(ImageStat.Stat(edges).stddev[0])
+    except Exception:
+        return 0.0
+
+
+def enhance_image_to_hd(img_path: Path, min_w: int = 1280, min_h: int = 720) -> tuple[bool, str]:
+    """Görsel 1280x720 HD altındaysa Lanczos büyütme + UnsharpMask netleştirme + kontrast/renk iyileştirme uygular.
+    Çok düşük çözünürlüklü (< 800x450) veya aşırı bulanık görselleri reddeder."""
+    try:
+        from PIL import ImageFilter, ImageEnhance, ImageOps, ImageStat
+        if not img_path or not img_path.exists():
+            return False, "Görsel dosyası yok"
+        with Image.open(img_path) as raw:
+            im = ImageOps.exif_transpose(raw).convert("RGB")
+            w, h = im.size
+            if w < 800 or h < 450:
+                return False, f"Çözünürlük çok düşük ({w}x{h} < 800x450)"
+            ratio = w / max(h, 1)
+            if ratio < 0.50 or ratio > 2.60:
+                return False, f"Oran uygunsuz ({ratio:.2f})"
+            lum_std = ImageStat.Stat(im.convert("L")).stddev[0]
+            if lum_std < 16.0:
+                return False, f"Düz/boş görsel (std={lum_std:.1f})"
+
+            upgraded = False
+            if w < min_w or h < min_h:
+                scale = max(min_w / max(w, 1), min_h / max(h, 1))
+                nw, nh = int(round(w * scale)), int(round(h * scale))
+                im = im.resize((nw, nh), Image.Resampling.LANCZOS)
+                upgraded = True
+            else:
+                nw, nh = w, h
+
+            # Kontrollü keskinlik, kontrast ve renk iyileştirmesi (HD canlı görünüm)
+            im = im.filter(ImageFilter.UnsharpMask(radius=1.35, percent=128 if upgraded else 90, threshold=3))
+            im = ImageEnhance.Contrast(im).enhance(1.06)
+            im = ImageEnhance.Color(im).enhance(1.05)
+            im.save(img_path, format="JPEG", quality=95, optimize=True)
+
+        sharp = measure_image_sharpness(img_path)
+        if sharp < 8.5:
+            return False, f"Aşırı bulanık görsel (netlik={sharp:.1f})"
+        status = f"HD İYİLEŞTİRİLDİ ({w}x{h}→{nw}x{nh}, netlik={sharp:.1f})" if upgraded else f"HD ONAY ({nw}x{nh}, netlik={sharp:.1f})"
+        return True, status
+    except Exception as exc:
+        return False, f"Görsel işleme hatası: {exc}"
+
+
+# ==========================================================
+# 5 EDİTÖR/ASİSTAN + PAYLAŞIM UZMANI (TAM OTONOM EKİP)
+# ==========================================================
+def assistant_1_research(article: dict, is_breaking: bool, is_sports_bot: bool) -> tuple[bool, list[str], str]:
+    """1. Araştırma Asistanı: kaynak teyidi, kategori doğruluğu, son dakika eşiği ve sayfa sınırı."""
+    notes = []
+    title = str(article.get("title", "")).strip()
+    summary = str(article.get("summary", "")).strip()
+    full_l = f"{title} {summary}".lower()
+    if not is_sports_bot and "SPORTS_EXCLUDE_KEYWORDS" in globals():
+        if any(k in full_l for k in SPORTS_EXCLUDE_KEYWORDS):
+            return False, notes, "Araştırma RED: Spor haberi @manset.otesi sayfasında yasak"
+    if is_breaking:
+        corr = article.get("corroborations", 1)
+        trusted = article.get("trusted_corroborations", 0)
+        if corr < 2 or trusted < 1:
+            return False, notes, f"Araştırma RED: Son dakika yetersiz teyit (çapraz={corr}, güvenilir={trusted})"
+        notes.append(f"Son dakika teyit OK ({corr} kaynak, {trusted} güvenilir)")
+    else:
+        notes.append("Kaynak/kategori sınırı OK")
+    return True, notes, "OK"
+
+
+def assistant_2_language_editor(article: dict, caption: str, rows: list[str] | None, is_sports_bot: bool) -> tuple[bool, dict, list[str], str]:
+    """2. Dil & İçerik Editörü: çift HTML çözme, Hürriyet/AA UI temizliği ve Türkçe takım/metin normalizasyonu."""
+    fixes = []
+    def _clean(txt: str) -> str:
+        out = strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(txt or ""))).strip()
+        if is_sports_bot and "normalize_tr_sports_name" in globals():
+            out = normalize_tr_sports_name(out)
+        return out
+
+    raw_t, raw_s, raw_c = article.get("title", ""), article.get("summary", ""), caption or ""
+    t, s, c = _clean(raw_t), _clean(raw_s), _clean(raw_c)
+    if t != raw_t:
+        fixes.append("başlık temizlendi/normalize edildi")
+    if s != raw_s:
+        fixes.append("özet temizlendi")
+    if c != raw_c:
+        fixes.append("caption temizlendi")
+
+    clean_rows = None
+    if rows is not None:
+        clean_rows = [_clean(str(r)) for r in rows]
+        if clean_rows != list(rows):
+            fixes.append("satır metinleri/Türkçe adlar düzeltildi")
+
+    article["title"] = t
+    article["summary"] = s
+    if len(t) < 18:
+        return False, {}, fixes, "Dil Editörü RED: Başlık çok kısa"
+    return True, {"title": t, "summary": s, "caption": c, "rows": clean_rows}, fixes, "OK"
+
+
+def assistant_3_visual_hd(image_path: Path | None) -> tuple[bool, list[str], str]:
+    """3. Görsel & HD Kalite Asistanı: min HD çözünürlük, bulanıklık filtresi ve otomatik kalite artırma."""
+    if image_path is None:
+        return True, ["Grafik/metin kartı (fotoğraf gerekmiyor)"], "OK"
+    ok, detail = enhance_image_to_hd(image_path, min_w=1280, min_h=720)
+    if not ok:
+        return False, [detail], f"Görsel HD RED: {detail}"
+    return True, [detail], "OK"
+
+
+def assistant_4_layout_and_order(
+    caption: str,
+    rows: list[str] | None,
+    footer_note: str,
+    is_house_card: bool,
+    is_sports_bot: bool,
+) -> tuple[bool, dict, list[str], str]:
+    """4. Tasarım & Sıralama Editörü: Cmt→Paz kronolojik sıra, yayıncı kanalı ve özgün kart kaynak temizliği."""
+    fixes = []
+    c = caption or ""
+    f = (footer_note or "").strip()
+    out_rows = rows
+
+    if is_house_card:
+        if any(k in f.lower() for k in ("fikstür:", "espn", "kaynak:", "veri:")):
+            f = ""
+            fixes.append("özgün kart altındaki kaynak/ESPN satırı silindi")
+        lines = [ln for ln in c.splitlines() if not ln.strip().lower().startswith(("kaynak:", "fikstür:"))]
+        if len(lines) != len(c.splitlines()):
+            c = "\n".join(lines).strip()
+            fixes.append("özgün kart caption Kaynak satırı temizlendi")
+
+    if is_sports_bot and out_rows is not None and "sort_and_validate_schedule_rows" in globals():
+        out_rows, r_fixes = sort_and_validate_schedule_rows(out_rows)
+        fixes.extend(r_fixes)
+
+    return True, {"caption": c, "rows": out_rows, "footer_note": f}, fixes, "OK"
+
+
+def assistant_5_cross_checker(
+    title: str,
+    summary: str,
+    caption: str,
+    rows: list[str] | None,
+    is_sports_bot: bool,
+) -> tuple[bool, list[str], str]:
+    """5. Çapraz Kontrol Asistanı: ilk 4 asistanın çıktısında kalan herhangi bir UI, HTML veya imza eksiğini yakalar."""
+    issues = []
+    blob = " ".join([title, summary, caption, " ".join(rows or [])]).lower()
+    bad_art = next((a for a in FORBIDDEN_CARD_ARTIFACTS if a in blob), None)
+    if bad_art:
+        return False, issues, f"Çapraz Kontrol RED: artık kalıntı ({bad_art})"
+    if re.search(r"&(?:#\d+|#x[0-9a-fA-F]+|amp|apos|quot);", blob):
+        return False, issues, "Çapraz Kontrol RED: HTML entity kalıntısı"
+    handle = "@mansetotesispor" if is_sports_bot else "@manset.otesi"
+    if handle not in (caption or "").lower():
+        issues.append(f"eksik {handle} imzası işaretlendi")
+    return True, issues, "OK"
+
+
+def publishing_specialist_gate(
+    context_label: str,
+    article: dict,
+    caption: str,
+    image_path: Path | None = None,
+    rows: list[str] | None = None,
+    footer_note: str = "",
+    is_breaking: bool = False,
+    is_house_card: bool = False,
+) -> tuple[bool, dict, str]:
+    """PAYLAŞIM UZMANI (Son Onay & Yeniden Düzenleme Kapısı):
+    5 asistanı sırayla çalıştırır; hata/eksik bulursa 2 tura kadar otomatik yeniden düzenler, kritik hatayı reddeder."""
+    is_sports_bot = ("SPORTS_EXCLUDE_KEYWORDS" not in globals())
+    handle = "@mansetotesispor" if is_sports_bot else "@manset.otesi"
+    all_notes = []
+    cur_cap = caption or ""
+    cur_rows = rows
+    cur_footer = footer_note
+
+    for attempt in range(1, 3):
+        # 1. Araştırma
+        ok1, n1, r1 = assistant_1_research(article, is_breaking=is_breaking, is_sports_bot=is_sports_bot)
+        if not ok1:
+            write_step_summary("PAYLAŞIM UZMANI - RED", context_label, r1)
+            return False, {}, r1
+
+        # 2. Dil & İçerik Editörü
+        ok2, d2, f2, r2 = assistant_2_language_editor(article, cur_cap, cur_rows, is_sports_bot=is_sports_bot)
+        if not ok2:
+            write_step_summary("PAYLAŞIM UZMANI - RED", context_label, r2)
+            return False, {}, r2
+        cur_cap, cur_rows = d2["caption"], d2["rows"]
+
+        # 3. Görsel & HD Kalite Asistanı
+        ok3, n3, r3 = assistant_3_visual_hd(image_path)
+        if not ok3:
+            write_step_summary("PAYLAŞIM UZMANI - RED", context_label, r3)
+            return False, {}, r3
+
+        # 4. Tasarım & Sıralama Editörü
+        ok4, d4, f4, r4 = assistant_4_layout_and_order(cur_cap, cur_rows, cur_footer, is_house_card=is_house_card, is_sports_bot=is_sports_bot)
+        cur_cap, cur_rows, cur_footer = d4["caption"], d4["rows"], d4["footer_note"]
+
+        # 5. Çapraz Kontrol Asistanı
+        ok5, i5, r5 = assistant_5_cross_checker(article.get("title", ""), article.get("summary", ""), cur_cap, cur_rows, is_sports_bot=is_sports_bot)
+        if not ok5:
+            if attempt == 1:
+                # 1. turda yakalandıysa yeniden temizleyip 2. tura sok
+                cur_cap = strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(cur_cap)))
+                all_notes.append(f"Yeniden düzenleme turu #2 ({r5})")
+                continue
+            write_step_summary("PAYLAŞIM UZMANI - RED", context_label, r5)
+            return False, {}, r5
+
+        # Paylaşım Uzmanı eksik marka imzasını veya hashtagleri son kez tamamlar
+        if handle not in cur_cap.lower():
+            cur_cap = cur_cap.rstrip() + f"\n{handle}"
+            all_notes.append(f"{handle} imzası eklendi")
+
+        all_notes.extend(n1 + f2 + n3 + f4 + i5)
+        summary_note = f"6/6 ONAY (tur={attempt}): " + ", ".join(dict.fromkeys(all_notes))[:180]
+        write_step_summary("PAYLAŞIM UZMANI - ONAY", context_label, summary_note)
+        return True, {
+            "title": article["title"],
+            "summary": article["summary"],
+            "caption": cur_cap,
+            "rows": cur_rows,
+            "footer_note": cur_footer,
+        }, summary_note
+
+    write_step_summary("PAYLAŞIM UZMANI - RED", context_label, "Yeniden düzenleme sonrası onaylanamadı")
+    return False, {}, "PAYLAŞIM UZMANI RED"
 
 
 if __name__ == "__main__":
