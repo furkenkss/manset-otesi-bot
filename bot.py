@@ -1735,6 +1735,40 @@ def build_story_image(today_items: list, fallback_article: dict, date_str: str):
     img.save(STORY_IMAGE, format="JPEG", quality=92)
 
 
+
+def upload_image_to_github_raw(image_path: Path) -> str:
+    """ImgBB reddedilirse (Instagram 2207052) görseli doğrudan GitHub Raw üzerinden sunar."""
+    if not GITHUB_REPOSITORY:
+        raise RuntimeError("GITHUB_REPOSITORY tanimli degil")
+    subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+    subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
+    subprocess.run(["git", "add", str(image_path)], check=True)
+    diff = subprocess.run(["git", "diff", "--staged", "--quiet"])
+    if diff.returncode != 0:
+        subprocess.run(["git", "commit", "-m", f"chore: update {image_path.name}"], check=True)
+        subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=False)
+        subprocess.run(["git", "push"], check=True)
+    ts = int(time.time())
+    return f"https://raw.githubusercontent.com/{GITHUB_REPOSITORY}/main/{image_path.name}?v={ts}"
+
+
+def _is_media_fetch_error(resp) -> bool:
+    if resp.status_code < 400:
+        return False
+    body = resp.text or ""
+    return ("2207052" in body) or ('"code":9004' in body) or ("Only photo or video can be accepted" in body)
+
+
+def _ensure_public_image_ok(url: str, wait_sec: int = 3) -> bool:
+    time.sleep(wait_sec)
+    try:
+        r = requests.get(url, timeout=15, stream=True)
+        ct = (r.headers.get("Content-Type") or "").lower()
+        return r.status_code == 200 and ct.startswith("image/")
+    except Exception:
+        return False
+
+
 def upload_to_imgbb(image_path: Path) -> str:
     if IMGBB_API_KEY:
         last_exc = None
@@ -1826,6 +1860,11 @@ def publish_feed_post(image_url: str, caption: str):
         data={"image_url": image_url, "caption": caption, "access_token": IG_ACCESS_TOKEN},
         timeout=30,
     )
+    if _is_media_fetch_error(c_resp) and POST_IMAGE.exists() and GITHUB_REPOSITORY:
+        print("Instagram 2207052 (Post) — GitHub Raw ile tekrar deneniyor...")
+        fb_url = upload_image_to_github_raw(POST_IMAGE)
+        time.sleep(6)
+        c_resp = requests.post(f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media", data={"image_url": fb_url, "caption": caption, "access_token": IG_ACCESS_TOKEN}, timeout=30)
     creation_id = ig_check_response(c_resp, "post_create")["id"]
     wait_for_container(creation_id)
     p_resp = requests.post(
@@ -1838,11 +1877,38 @@ def publish_feed_post(image_url: str, caption: str):
 
 
 def publish_story(image_url: str):
+    target_url = image_url
+    if not _ensure_public_image_ok(target_url, wait_sec=3) and STORY_IMAGE.exists() and GITHUB_REPOSITORY:
+        print("ImgBB URL dogrulamasi basarisiz, GitHub Raw URL deneniyor...")
+        target_url = upload_image_to_github_raw(STORY_IMAGE)
+        time.sleep(4)
+
     c_resp = requests.post(
         f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
-        data={"image_url": image_url, "media_type": "STORIES", "access_token": IG_ACCESS_TOKEN},
+        data={"image_url": target_url, "media_type": "STORIES", "access_token": IG_ACCESS_TOKEN},
         timeout=30,
     )
+    if _is_media_fetch_error(c_resp) and STORY_IMAGE.exists() and GITHUB_REPOSITORY:
+        print("Instagram 2207052 (ImgBB cekemedi) — GitHub Raw ile tekrar deneniyor...")
+        try:
+            fallback_url = upload_image_to_github_raw(STORY_IMAGE)
+        except Exception as e:
+            print(f"GitHub Raw yedek hatasi: {e}")
+            fallback_url = target_url
+        time.sleep(6)
+        c_resp = requests.post(
+            f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+            data={"image_url": fallback_url, "media_type": "STORIES", "access_token": IG_ACCESS_TOKEN},
+            timeout=30,
+        )
+        if _is_media_fetch_error(c_resp):
+            print(f"::warning::Story medya indirme hatasi (2207052) tekrar denemede de surdu: {c_resp.text[:220]}")
+            try:
+                send_ops_notification("Story Yayınlanamadı (2207052)", f"Instagram görseli indiremedi: {fallback_url}", level="warn")
+            except Exception:
+                pass
+            return
+
     creation_id = ig_check_response(c_resp, "story_create")["id"]
     wait_for_container(creation_id)
     p_resp = requests.post(
@@ -1852,6 +1918,7 @@ def publish_story(image_url: str):
     )
     ig_check_response(p_resp, "story_publish")
     print("Story başarıyla yayınlandı.")
+
 
 
 def publish_reel(video_url: str, caption: str):
@@ -2135,8 +2202,10 @@ def main():
         return
 
     if mode == "story":
-        if now_tr.hour == 23 and data["today_items"]:
+        summary_done = set(data.get("daily_summary_posted_dates", []))
+        if now_tr.hour == 23 and data["today_items"] and today_key not in summary_done:
             build_story_image(data["today_items"], article, date_str)
+            data["daily_summary_posted_dates"] = (data.get("daily_summary_posted_dates", []) + [today_key])[-14:]
         else:
             art_bg = ARTICLE_BG_IMG if fetch_article_image(article, ARTICLE_BG_IMG) else None
             build_single_story_image(article, date_str, bg_image=art_bg)
