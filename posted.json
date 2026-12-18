@@ -131,7 +131,7 @@
     "2026-12-18": {
       "reels": 12,
       "posts": 3,
-      "stories": 7,
+      "stories": 8,
       "breaking": 2
     }
   },
@@ -140,12 +140,12 @@
   "last_source": "Anadolu Ajansı",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_left",
