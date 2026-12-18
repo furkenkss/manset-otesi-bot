@@ -24,14 +24,10 @@
     "https://www.yenisafak.com/dunya/turkiyenin-de-yer-aldigi-r4e4-ulkelerinden-ortak-bildiri-israil-ve-husilere-uyari-4884007",
     "https://www.bloomberght.com/fransa-nin-kamu-borcu-rekor-kirdi-3798296",
     "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husiler-suudi-arabistanin-cazan-bolgesindeki-elektrik-dagitim-istasyonunu-hedef-aldi/4164199",
-    "https://www.sozcu.com.tr/ekonomist-ozel-den-altin-ve-dolar-uyarisi-iki-kritik-senaryoya-dikkat-cekti-p390873"
+    "https://www.sozcu.com.tr/ekonomist-ozel-den-altin-ve-dolar-uyarisi-iki-kritik-senaryoya-dikkat-cekti-p390873",
+    "https://www.yenisafak.com/video/gundem/bakan-bolattan-made-in-europe-aciklamasi-avrupada-250-bin-istihdam-kaybolabilir-4884033"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Adına kredi kartı çıkardılar: SSK primlerini ödeyip dolandırdılar"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -126,6 +122,11 @@
       "category": "EKONOMİ",
       "source": "Sözcü",
       "title": "Ekonomist Özel'den altın ve dolar uyarısı: İki kritik senaryoya dikkat çekti"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Bakan Bolat'tan 'Made in Europe' açıklaması: Avrupa’da 250 bin istihdam kaybolabilir"
     }
   ],
   "daily_counts": {
@@ -136,26 +137,26 @@
       "breaking": 2
     },
     "2026-12-19": {
-      "reels": 1,
+      "reels": 2,
       "posts": 0,
       "stories": 0,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T00:19:12.428937+03:00",
+  "last_post_iso": "2026-12-19T01:40:31.700538+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Sözcü",
-  "last_category": "EKONOMİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "tech_synth",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "night_news",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
