@@ -17,7 +17,8 @@
     "https://www.ekonomim.com/sirketler/fitch-vestelin-kredi-notunu-yukseltti-haberi-938476",
     "https://medyascope.tv/2026/12/18/tayfun-kahraman-hakkindaki-aym-kararlarina-ragmen-savcilik-infazin-devamini-istedi/",
     "https://www.ekonomim.com/gundem/milli-savunma-bakani-gulerden-s-400-aciklamasi-haberi-938480",
-    "https://www.yenisafak.com/gundem/bakan-ciftciden-kayyum-goc-ve-terorle-mucadele-aciklamalari-yeni-iadeler-olabilir-4883990"
+    "https://www.yenisafak.com/gundem/bakan-ciftciden-kayyum-goc-ve-terorle-mucadele-aciklamalari-yeni-iadeler-olabilir-4883990",
+    "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html"
   ],
   "today_items": [
     {
@@ -109,30 +110,35 @@
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
       "title": "Bakan Çiftçi'den kayyum, göç ve terörle mücadele açıklamaları: Yeni iadeler olabilir"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "TRT Haber",
+      "title": "Yatırım araçlarında haftanın kazandıranı Borsa İstanbul oldu"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
-      "reels": 9,
+      "reels": 10,
       "posts": 3,
       "stories": 4,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-18T19:02:12.509655+03:00",
+  "last_post_iso": "2026-12-18T19:45:18.778586+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "TRT Haber",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "night_news",
-  "last_motion_style": "pan_right",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
