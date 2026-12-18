@@ -25,14 +25,10 @@
     "https://www.bloomberght.com/fransa-nin-kamu-borcu-rekor-kirdi-3798296",
     "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husiler-suudi-arabistanin-cazan-bolgesindeki-elektrik-dagitim-istasyonunu-hedef-aldi/4164199",
     "https://www.sozcu.com.tr/ekonomist-ozel-den-altin-ve-dolar-uyarisi-iki-kritik-senaryoya-dikkat-cekti-p390873",
-    "https://www.yenisafak.com/video/gundem/bakan-bolattan-made-in-europe-aciklamasi-avrupada-250-bin-istihdam-kaybolabilir-4884033"
+    "https://www.yenisafak.com/video/gundem/bakan-bolattan-made-in-europe-aciklamasi-avrupada-250-bin-istihdam-kaybolabilir-4884033",
+    "https://www.milliyet.com.tr/dunya/zelenskiyden-uclu-muzakere-ve-ateskes-aciklamasi-yeni-tur-tatilden-sonra-olabilir-7724622"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Avrupa'nın en yoğun 10 havalimanı açıklandı: Zirve Türkiye'nin"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sözcü",
@@ -127,6 +123,11 @@
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
       "title": "Bakan Bolat'tan 'Made in Europe' açıklaması: Avrupa’da 250 bin istihdam kaybolabilir"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Milliyet",
+      "title": "Zelenskiy'den üçlü müzakere ve ateşkes açıklaması: Yeni tur tatilden sonra olabilir"
     }
   ],
   "daily_counts": {
@@ -139,27 +140,28 @@
     "2026-12-19": {
       "reels": 2,
       "posts": 0,
-      "stories": 0,
+      "stories": 1,
       "breaking": 0
     }
   },
   "last_post_iso": "2026-12-19T01:40:31.700538+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Milliyet",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
-    "2026-12-18": []
+    "2026-12-18": [],
+    "2026-12-19": []
   }
 }
