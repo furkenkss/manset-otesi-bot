@@ -6,7 +6,8 @@
     "https://www.cnnturk.com/dunya/putinden-natoya-sert-mesaj-askeri-birlikler-konuslandiracagiz-3508626",
     "https://www.aa.com.tr/tr/dunya/japonya-merkez-bankasi-politika-faizini-31-yilin-en-yuksek-seviyesine-cikardi/4163308",
     "https://www.yenisafak.com/gundem/adina-kredi-karti-cikardilar-ssk-primlerini-odeyip-dolandirdilar-4883867",
-    "https://www.dunya.com/gundem/avrupanin-en-yogun-10-havalimani-aciklandi-zirve-turkiyenin-haberi-851452"
+    "https://www.dunya.com/gundem/avrupanin-en-yogun-10-havalimani-aciklandi-zirve-turkiyenin-haberi-851452",
+    "https://www.sozcu.com.tr/ulkenin-dogal-altini-artik-ucuza-gitmeyecek-uretimin-yuzde-43-unu-tek-basina-karsiliyor-p390742"
   ],
   "today_items": [
     {
@@ -43,27 +44,32 @@
       "category": "EKONOMİ",
       "source": "Dünya",
       "title": "Avrupa'nın en yoğun 10 havalimanı açıklandı: Zirve Türkiye'nin"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sözcü",
+      "title": "Ülkenin 'doğal altını' artık ucuza gitmeyecek: Üretimin yüzde 43'ünü tek başına karşılıyor"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
       "reels": 4,
       "posts": 1,
-      "stories": 1,
+      "stories": 2,
       "breaking": 1
     }
   },
   "last_post_iso": "2026-12-18T10:52:11.314221+03:00",
   "last_breaking_iso": "2026-12-18T10:30:39.823658+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Sözcü",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "zoom_in",
