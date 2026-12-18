@@ -22,14 +22,10 @@
     "https://www.hurriyet.com.tr/gundem/tekirdagda-yasa-disi-bahis-operasyonunda-9-zanli-tutuklandi-43419193",
     "https://www.bloomberght.com/tcmb-2027-para-politikasi-metni-ni-yayimladi-3798289",
     "https://www.yenisafak.com/dunya/turkiyenin-de-yer-aldigi-r4e4-ulkelerinden-ortak-bildiri-israil-ve-husilere-uyari-4884007",
-    "https://www.bloomberght.com/fransa-nin-kamu-borcu-rekor-kirdi-3798296"
+    "https://www.bloomberght.com/fransa-nin-kamu-borcu-rekor-kirdi-3798296",
+    "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husiler-suudi-arabistanin-cazan-bolgesindeki-elektrik-dagitim-istasyonunu-hedef-aldi/4164199"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "CNN Türk",
-      "title": "Putin’den NATO’ya sert mesaj: Askeri birlikler konuşlandıracağız"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -124,27 +120,32 @@
       "category": "EKONOMİ",
       "source": "Bloomberg HT",
       "title": "Fransa'nın kamu borcu rekor kırdı"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Arap Koalisyonu: Husiler, Suudi Arabistan'ın Cazan bölgesindeki elektrik dağıtım istasyonunu hedef aldı"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
       "reels": 12,
       "posts": 3,
-      "stories": 6,
+      "stories": 7,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-18T21:24:53.993611+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Bloomberg HT",
-  "last_category": "EKONOMİ",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_left",
