@@ -3,7 +3,8 @@
     "https://www.trthaber.com/haber/ekonomi/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme-967000.html",
     "https://www.dw.com/tr/ab-den-tiktok-a-bağımlılık-yaratma-gerekçesiyle-rekor-ceza/a-80258206?maca=tur-rss-tur-all-1495-rdf",
     "https://www.milliyet.com.tr/dunya/israilde-netanyahu-yanlilari-cesitli-kentlerde-filistinlilere-saldirdi-7723996",
-    "https://www.cnnturk.com/dunya/putinden-natoya-sert-mesaj-askeri-birlikler-konuslandiracagiz-3508626"
+    "https://www.cnnturk.com/dunya/putinden-natoya-sert-mesaj-askeri-birlikler-konuslandiracagiz-3508626",
+    "https://www.aa.com.tr/tr/dunya/japonya-merkez-bankasi-politika-faizini-31-yilin-en-yuksek-seviyesine-cikardi/4163308"
   ],
   "today_items": [
     {
@@ -25,29 +26,37 @@
       "category": "DÜNYA",
       "source": "CNN Türk",
       "title": "Putin’den NATO’ya sert mesaj: Askeri birlikler konuşlandıracağız"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Japonya merkez bankası politika faizini 31 yılın en yüksek seviyesine çıkardı"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
       "reels": 3,
       "posts": 1,
-      "stories": 0,
+      "stories": 1,
       "breaking": 0
     }
   },
   "last_post_iso": "2026-12-18T01:44:45.067757+03:00",
   "last_breaking_iso": "",
-  "last_source": "CNN Türk",
-  "last_category": "DÜNYA",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "GÜNDEM",
   "recent_categories": [
     "EKONOMİ",
     "DÜNYA",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
-  "special_days": {}
+  "special_days": {
+    "2026-12-18": []
+  }
 }
