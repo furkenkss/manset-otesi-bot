@@ -11,7 +11,8 @@
     "https://www.sabah.com.tr/ekonomi/bakanliktan-yeni-yil-oncesi-siki-denetim-marketlere-asgari-ucret-uyarisi-haksiz-fiyat-artislarina-gecit-yok-7724680",
     "https://www.milliyet.com.tr/dunya/son-dakika-disisleri-bakani-hakan-fidan-almanyada-r4-disisleri-bakanlari-toplantisina-ev-sahipligi-yapti-7724451",
     "https://www.dunya.com/ekonomi/yabanci-bankalarin-2027-euro-ve-dolar-tahminleri-aciklandi-haberi-851499",
-    "https://www.milliyet.com.tr/dunya/son-dakika-sahildeki-kaya-oyugunda-bulundu-300-yillik-sir-cozuldu-daha-once-boylesini-gormedik-7724507"
+    "https://www.milliyet.com.tr/dunya/son-dakika-sahildeki-kaya-oyugunda-bulundu-300-yillik-sir-cozuldu-daha-once-boylesini-gormedik-7724507",
+    "https://www.trthaber.com/haber/dunya/ingiltere-disisleri-bakani-iranla-savasin-2027nin-basinda-sona-ermesi-gerekiyor-967103.html"
   ],
   "today_items": [
     {
@@ -73,6 +74,11 @@
       "category": "GÜNDEM",
       "source": "Milliyet",
       "title": "Sahildeki kaya oyuğunda bulundu! 300 yıllık sır çözüldü: 'Daha önce böylesini görmedik'"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "TRT Haber",
+      "title": "İngiltere Dışişleri Bakanı: İran'la savaşın 2027'nin başında sona ermesi gerekiyor"
     }
   ],
   "daily_counts": {
@@ -80,20 +86,20 @@
       "reels": 7,
       "posts": 2,
       "stories": 2,
-      "breaking": 1
+      "breaking": 2
     }
   },
   "last_post_iso": "2026-12-18T17:10:56.214139+03:00",
-  "last_breaking_iso": "2026-12-18T10:30:39.823658+03:00",
-  "last_source": "Milliyet",
-  "last_category": "GÜNDEM",
+  "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
+  "last_source": "TRT Haber",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_out",
