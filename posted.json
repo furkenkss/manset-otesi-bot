@@ -8,7 +8,8 @@
     "https://www.yenisafak.com/gundem/adina-kredi-karti-cikardilar-ssk-primlerini-odeyip-dolandirdilar-4883867",
     "https://www.dunya.com/gundem/avrupanin-en-yogun-10-havalimani-aciklandi-zirve-turkiyenin-haberi-851452",
     "https://www.sozcu.com.tr/ulkenin-dogal-altini-artik-ucuza-gitmeyecek-uretimin-yuzde-43-unu-tek-basina-karsiliyor-p390742",
-    "https://www.sabah.com.tr/ekonomi/bakanliktan-yeni-yil-oncesi-siki-denetim-marketlere-asgari-ucret-uyarisi-haksiz-fiyat-artislarina-gecit-yok-7724680"
+    "https://www.sabah.com.tr/ekonomi/bakanliktan-yeni-yil-oncesi-siki-denetim-marketlere-asgari-ucret-uyarisi-haksiz-fiyat-artislarina-gecit-yok-7724680",
+    "https://www.milliyet.com.tr/dunya/son-dakika-disisleri-bakani-hakan-fidan-almanyada-r4-disisleri-bakanlari-toplantisina-ev-sahipligi-yapti-7724451"
   ],
   "today_items": [
     {
@@ -55,30 +56,35 @@
       "category": "EKONOMİ",
       "source": "Sabah",
       "title": "Bakanlıktan yeni yıl öncesi sıkı denetim: Marketlere asgari ücret uyarısı! Haksız fiyat artışlarına geçit yok"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Milliyet",
+      "title": "Dışişleri Bakanı Hakan Fidan Almanya'da R4 Dışişleri Bakanları Toplantısı’na ev sahipliği yaptı"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
-      "reels": 5,
+      "reels": 6,
       "posts": 1,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-18T14:30:21.539306+03:00",
+  "last_post_iso": "2026-12-18T16:01:18.885933+03:00",
   "last_breaking_iso": "2026-12-18T10:30:39.823658+03:00",
-  "last_source": "Sabah",
-  "last_category": "EKONOMİ",
+  "last_source": "Milliyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "pan_right",
+  "last_music_style": "night_news",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
