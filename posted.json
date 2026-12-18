@@ -13,7 +13,8 @@
     "https://www.dunya.com/ekonomi/yabanci-bankalarin-2027-euro-ve-dolar-tahminleri-aciklandi-haberi-851499",
     "https://www.milliyet.com.tr/dunya/son-dakika-sahildeki-kaya-oyugunda-bulundu-300-yillik-sir-cozuldu-daha-once-boylesini-gormedik-7724507",
     "https://www.trthaber.com/haber/dunya/ingiltere-disisleri-bakani-iranla-savasin-2027nin-basinda-sona-ermesi-gerekiyor-967103.html",
-    "https://www.yenisafak.com/gundem/piyasa-degeri-115-milyon-lira-kacak-kozmetik-urun-ele-gecirildi-4883985"
+    "https://www.yenisafak.com/gundem/piyasa-degeri-115-milyon-lira-kacak-kozmetik-urun-ele-gecirildi-4883985",
+    "https://www.ekonomim.com/sirketler/fitch-vestelin-kredi-notunu-yukseltti-haberi-938476"
   ],
   "today_items": [
     {
@@ -85,30 +86,35 @@
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
       "title": "Piyasa değeri: 11,5 milyon lira: Kaçak kozmetik ürün ele geçirildi"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Fitch, Vestel’in kredi notunu yükseltti"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
-      "reels": 7,
+      "reels": 8,
       "posts": 2,
       "stories": 3,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-18T17:10:56.214139+03:00",
+  "last_post_iso": "2026-12-18T18:14:06.146717+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "morning_bright",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
