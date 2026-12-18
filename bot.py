@@ -13,6 +13,16 @@ import wave
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 # --- Modüler Mimari: HD Görsel & Editör Ekibi Ayrı Dosyalarda ---
+from ai_editor_agent import (
+    gemini_vision_review,
+    pick_grid_rhythm_accent, get_match_dual_accent,
+    balance_headline_lines, apply_subtle_vignette,
+    build_highlight_cover, build_h2h_derby_card,
+    rotate_hashtags, verify_published_media,
+    is_cross_page_duplicate, update_rss_source_health,
+    is_stale_archive_article, format_daily_ops_digest,
+)
+
 from ops_plus import (
     send_ops_notification, notify_weekly_top3,
     build_interactive_poll_story_spec, render_interactive_poll_story,
@@ -27,9 +37,9 @@ from growth_and_ops import (
     build_daily_top5_carousel_spec, build_weekly_economy_card_spec,
     detect_turkish_star_series, fetch_espn_match_stats_rows, check_3h_match_reminder,
 )
-from media_hd import measure_image_sharpness, enhance_image_to_hd, compose_framed_reel_bg
+from media_hd import measure_image_sharpness, enhance_image_to_hd, compose_framed_reel_bg, detect_image_corruption_or_glitch
 from editorial_team import (
-    is_live_match_junk, sanitize_match_result_rows, strict_pre_publish_audit,
+    is_live_match_junk, sanitize_match_result_rows, strict_pre_publish_audit, is_same_topic_within_24h,
     FORBIDDEN_CARD_ARTIFACTS, UI_JUNK_RE, AGENCY_BOILERPLATE_RE,
     LEAGUE_TV_CHANNELS_TR, get_league_tv_channel, append_tv_channel_to_row,
     deep_unescape_html, strip_agency_boilerplate, strip_ui_junk,
@@ -1874,6 +1884,42 @@ def publish_feed_post(image_url: str, caption: str):
     )
     ig_check_response(p_resp, "post_publish")
     print("Normal haber gönderisi başarıyla yayınlandı.")
+
+
+
+
+def publish_carousel_post(image_urls: list[str], caption: str) -> str:
+    """Birden fazla görseli Instagram Carousel (çoklu slayt) gönderisi olarak yayınlar."""
+    child_ids = []
+    for url in image_urls[:10]:
+        c_resp = requests.post(
+            f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+            data={"image_url": url, "is_carousel_item": "true", "access_token": IG_ACCESS_TOKEN},
+            timeout=30,
+        )
+        child_ids.append(ig_check_response(c_resp, "carousel_item")["id"])
+    if not child_ids:
+        return ""
+    p_create = requests.post(
+        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+        data={
+            "media_type": "CAROUSEL",
+            "children": ",".join(child_ids),
+            "caption": caption,
+            "access_token": IG_ACCESS_TOKEN,
+        },
+        timeout=30,
+    )
+    parent_id = ig_check_response(p_create, "carousel_create")["id"]
+    wait_for_container(parent_id)
+    p_pub = requests.post(
+        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media_publish",
+        data={"creation_id": parent_id, "access_token": IG_ACCESS_TOKEN},
+        timeout=30,
+    )
+    pub_id = ig_check_response(p_pub, "carousel_publish").get("id", "")
+    print(f"Carousel ({len(child_ids)} slayt) başarıyla yayınlandı.")
+    return pub_id
 
 
 def publish_story(image_url: str):
