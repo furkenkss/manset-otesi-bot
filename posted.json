@@ -18,7 +18,8 @@
     "https://medyascope.tv/2026/12/18/tayfun-kahraman-hakkindaki-aym-kararlarina-ragmen-savcilik-infazin-devamini-istedi/",
     "https://www.ekonomim.com/gundem/milli-savunma-bakani-gulerden-s-400-aciklamasi-haberi-938480",
     "https://www.yenisafak.com/gundem/bakan-ciftciden-kayyum-goc-ve-terorle-mucadele-aciklamalari-yeni-iadeler-olabilir-4883990",
-    "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html"
+    "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html",
+    "https://www.hurriyet.com.tr/gundem/tekirdagda-yasa-disi-bahis-operasyonunda-9-zanli-tutuklandi-43419193"
   ],
   "today_items": [
     {
@@ -115,27 +116,32 @@
       "category": "EKONOMİ",
       "source": "TRT Haber",
       "title": "Yatırım araçlarında haftanın kazandıranı Borsa İstanbul oldu"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "Tekirdağ'da yasa dışı bahis operasyonunda 9 zanlı tutuklandı"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
       "reels": 10,
       "posts": 3,
-      "stories": 4,
+      "stories": 5,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-18T19:45:18.778586+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "EKONOMİ",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_left",
