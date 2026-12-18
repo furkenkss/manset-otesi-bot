@@ -14,7 +14,8 @@
     "https://www.milliyet.com.tr/dunya/son-dakika-sahildeki-kaya-oyugunda-bulundu-300-yillik-sir-cozuldu-daha-once-boylesini-gormedik-7724507",
     "https://www.trthaber.com/haber/dunya/ingiltere-disisleri-bakani-iranla-savasin-2027nin-basinda-sona-ermesi-gerekiyor-967103.html",
     "https://www.yenisafak.com/gundem/piyasa-degeri-115-milyon-lira-kacak-kozmetik-urun-ele-gecirildi-4883985",
-    "https://www.ekonomim.com/sirketler/fitch-vestelin-kredi-notunu-yukseltti-haberi-938476"
+    "https://www.ekonomim.com/sirketler/fitch-vestelin-kredi-notunu-yukseltti-haberi-938476",
+    "https://medyascope.tv/2026/12/18/tayfun-kahraman-hakkindaki-aym-kararlarina-ragmen-savcilik-infazin-devamini-istedi/"
   ],
   "today_items": [
     {
@@ -91,27 +92,32 @@
       "category": "EKONOMİ",
       "source": "Ekonomim",
       "title": "Fitch, Vestel’in kredi notunu yükseltti"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Medyascope",
+      "title": "Tayfun Kahraman hakkındaki AYM kararlarına rağmen savcılık infazın devamını istedi"
     }
   ],
   "daily_counts": {
     "2026-12-18": {
       "reels": 8,
-      "posts": 2,
+      "posts": 3,
       "stories": 3,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-18T18:14:06.146717+03:00",
+  "last_post_iso": "2026-12-18T18:29:36.098466+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "Medyascope",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_left",
