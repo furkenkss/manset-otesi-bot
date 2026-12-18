@@ -979,27 +979,41 @@ def is_confirmed_earthquake_news(text: str) -> bool:
     return any(x in text for x in ("büyüklüğünde", "şiddetinde", "meydana geldi", "merkez üssü", "afad", "kandilli", "can kaybı", "yaralı"))
 
 
+LOW_IMPACT_BREAKING_BLOCKLIST = (
+    "dolandırıldı", "dolandırdılar", "şikayetçi oldu", "iddiasıyla", "kredi kartı",
+    "bireysel", "evinde", "mahallede", "apartmanda", "kavgada", "tartıştığı",
+    "husumet", "bıçakladı", "darbetti", "hırsızlık", "gasp", "taciz", "trafik kazası",
+    "otomobil", "kamyonet", "motosiklet", "şarampole", "emekli", "vatandaş", "dava açtı",
+)
+
+
 def pick_breaking_article(candidates: list) -> tuple[dict | None, bool]:
-    """Son 25 dk içinde çıkan acil haberleri tarar. (article, is_major) döner."""
+    """Son 25 dk içinde çıkan GERÇEKTEN kritik ulusal/küresel haberleri tarar.
+    Bireysel asayiş/dolandırıcılık haberleri asla SON DAKİKA etiketi alamaz."""
     fresh = [c for c in candidates if c.get("age_minutes", 999) <= BREAKING_MAX_AGE_MINUTES]
     for c in fresh:
         if QUESTION_CLICKBAIT_RE.search(c["title"]):
             continue
         text = f"{c['title']} {c['summary']}".lower()
+        if any(bad in text for bad in LOW_IMPACT_BREAKING_BLOCKLIST):
+            continue
         if "deprem" in text and not is_confirmed_earthquake_news(text):
             continue
         has_major_kw = any(kw in text for kw in MAJOR_BREAKING_KEYWORDS)
         has_break_kw = any(kw in text for kw in BREAKING_KEYWORDS)
         corr = c.get("corroborations", 1)
+        trusted = c.get("trusted_corroborations", 0)
+        if c.get("tier") == 1 and trusted == 0:
+            trusted = 1
 
-        # Çok büyük son dakika: en az 2 kaynak doğrulaması + büyük etki -> hem Story hem Post
-        if corr >= 2 and (has_major_kw or c["score"] >= 110):
-            print(f"ÇOK BÜYÜK SON DAKİKA ({corr} kaynak): {c['title']}")
+        # Çok büyük son dakika: sadece GERÇEK büyük anahtar kelime + en az 2 kaynak + en az 1 adet 1. kademe teyit
+        if has_major_kw and corr >= 2 and trusted >= 1:
+            print(f"ÇOK BÜYÜK SON DAKİKA ({corr} kaynak, {trusted} üst kademe): {c['title']}")
             return c, True
 
-        # Normal son dakika -> yalnızca Story
-        if has_break_kw or (corr >= 2 and c["score"] >= 80):
-            print(f"SON DAKİKA ({corr} kaynak): {c['title']}")
+        # Normal son dakika -> yalnızca Story (mutlaka son dakika anahtar kelimesi + 1. kademe teyit)
+        if has_break_kw and corr >= 2 and trusted >= 1:
+            print(f"SON DAKİKA ({corr} kaynak, {trusted} üst kademe): {c['title']}")
             return c, False
 
     return None, False
