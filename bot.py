@@ -38,19 +38,21 @@ from growth_and_ops import (
     build_daily_top5_carousel_spec, build_weekly_economy_card_spec,
     detect_turkish_star_series, fetch_espn_match_stats_rows, check_3h_match_reminder,
 )
-from media_hd import measure_image_sharpness, enhance_image_to_hd, compose_framed_reel_bg, detect_image_corruption_or_glitch
+from media_hd import (
+    detect_image_corruption_or_glitch,
+)
 from editorial_team import (
     is_live_match_junk, sanitize_match_result_rows, strict_pre_publish_audit, is_same_topic_within_24h,
-    FORBIDDEN_CARD_ARTIFACTS, UI_JUNK_RE, AGENCY_BOILERPLATE_RE,
-    LEAGUE_TV_CHANNELS_TR, get_league_tv_channel, append_tv_channel_to_row,
-    deep_unescape_html, strip_agency_boilerplate, strip_ui_junk,
-    run_publishing_specialist,
+    LEAGUE_TV_CHANNELS_TR, get_league_tv_channel, append_tv_channel_to_row, run_publishing_specialist,
 )
 
 
 import feedparser
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
+from graph_config import GRAPH_BASE
+from gemini_client import generate_content
+from media_host import publish_media
 
 # Türkiye saati (UTC+3)
 TR_TZ = timezone(timedelta(hours=3))
@@ -983,13 +985,12 @@ def build_direct_card_summary(
                 f"Başlık: {(title or '')[:180]}\n"
                 f"Metin: {cleaned[:1100]}"
             )
-            url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
             payload = {
                 "contents": [{"parts": [{"text": prompt}]}],
                 "generationConfig": {"temperature": 0.1, "maxOutputTokens": 120},
             }
-            resp = requests.post(url, json=payload, headers={"x-goog-api-key": gemini_key}, timeout=8)
-            if resp.status_code == 200:
+            resp, _gm = generate_content(payload, timeout=8)
+            if resp is not None and resp.status_code == 200:
                 data = resp.json()
                 cands = data.get("candidates") or []
                 if cands:
@@ -1589,8 +1590,19 @@ def extract_rss_image_url(entry) -> str:
     return ""
 
 
+def _media_blocked_for_source(article: dict) -> bool:
+    """MEDIA_BLOCKLIST_SOURCES (virgüllü kaynak adları, örn. "Sözcü,Hürriyet") listesindeki yayıncıların
+    fotoğraf/videosu kullanılmaz; bot yedek görsele (Pixabay / marka arka planı) düşer. Varsayılan: boş."""
+    raw = os.environ.get("MEDIA_BLOCKLIST_SOURCES", "")
+    blocked = {s.strip().lower() for s in raw.split(",") if s.strip()}
+    return bool(blocked) and str(article.get("source", "")).strip().lower() in blocked
+
+
 def fetch_article_image(article: dict, out_img: Path) -> bool:
     """Haberin kendi fotoğrafını (RSS veya og:image) indirir ve çözünürlüğünü doğrular."""
+    if _media_blocked_for_source(article):
+        print(f"Medya engel listesi: {article.get('source')} fotoğrafı kullanılmıyor.")
+        return False
     candidates = []
     if article.get("image_url"):
         candidates.append(article["image_url"])
@@ -1648,6 +1660,8 @@ MOTION_STYLES = ["zoom_in", "zoom_out", "pan_left", "pan_right"]
 
 def extract_article_direct_video(article: dict, out_mp4: Path) -> bool:
     """Haber sayfasında yayıncının doğrudan verdiği telifsiz/açık .mp4 video varsa indirir (m3u8/TV yayını atlanır)."""
+    if _media_blocked_for_source(article):
+        return False
     link = article.get("link", "")
     if not link:
         return False
@@ -2061,19 +2075,11 @@ def build_story_image(today_items: list, fallback_article: dict, date_str: str):
 
 
 def upload_image_to_github_raw(image_path: Path) -> str:
-    """ImgBB reddedilirse (Instagram 2207052) görseli doğrudan GitHub Raw üzerinden sunar."""
+    """ImgBB reddedilirse (Instagram 2207052) görseli GitHub Raw üzerinden sunar.
+    Dosya `main` dalına değil, geçmişsiz `media` dalına yayınlanır (bkz. media_host.py)."""
     if not GITHUB_REPOSITORY:
         raise RuntimeError("GITHUB_REPOSITORY tanimli degil")
-    subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
-    subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
-    subprocess.run(["git", "add", str(image_path)], check=True)
-    diff = subprocess.run(["git", "diff", "--staged", "--quiet"])
-    if diff.returncode != 0:
-        subprocess.run(["git", "commit", "-m", f"chore: update {image_path.name}"], check=True)
-        subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=False)
-        subprocess.run(["git", "push"], check=True)
-    ts = int(time.time())
-    return f"https://raw.githubusercontent.com/{GITHUB_REPOSITORY}/main/{image_path.name}?v={ts}"
+    return publish_media(image_path, GITHUB_REPOSITORY)
 
 
 def _is_media_fetch_error(resp) -> bool:
@@ -2114,16 +2120,9 @@ def upload_to_imgbb(image_path: Path) -> str:
         print(f"ImgBB geçici olarak yanıt vermiyor, GitHub yedek barındırmaya geçiliyor: {last_exc}")
 
     if GITHUB_REPOSITORY:
-        subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
-        subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
-        subprocess.run(["git", "add", str(image_path)], check=True)
-        diff = subprocess.run(["git", "diff", "--staged", "--quiet"])
-        if diff.returncode != 0:
-            subprocess.run(["git", "commit", "-m", f"chore: update {image_path.name}"], check=True)
-            subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=False)
-            subprocess.run(["git", "push"], check=True)
-            time.sleep(10)
-        return f"https://raw.githubusercontent.com/{GITHUB_REPOSITORY}/main/{image_path.name}?t={int(time.time())}"
+        url = upload_image_to_github_raw(image_path)
+        time.sleep(10)
+        return url
 
     raise RuntimeError("IMGBB_API_KEY tanımlı değil ve ImgBB erişilemiyor.")
 
@@ -2162,7 +2161,7 @@ def ig_check_response(resp: requests.Response, step: str):
 
 
 def wait_for_container(creation_id: str):
-    url = f"https://graph.facebook.com/v21.0/{creation_id}"
+    url = f"{GRAPH_BASE}/{creation_id}"
     for _ in range(24):
         r = requests.get(url, params={"fields": "status_code", "access_token": IG_ACCESS_TOKEN}, timeout=20)
         data = ig_check_response(r, "status_check")
@@ -2199,7 +2198,7 @@ def publish_feed_post(image_url: str, caption: str):
     except Exception as _be:
         print(f"Yönetim Kurulu (Post) yedek geçiş: {_be}")
     c_resp = requests.post(
-        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+        f"{GRAPH_BASE}/{IG_USER_ID}/media",
         data={"image_url": image_url, "caption": caption, "access_token": IG_ACCESS_TOKEN},
         timeout=30,
     )
@@ -2207,11 +2206,11 @@ def publish_feed_post(image_url: str, caption: str):
         print("Instagram 2207052 (Post) — GitHub Raw ile tekrar deneniyor...")
         fb_url = upload_image_to_github_raw(POST_IMAGE)
         time.sleep(6)
-        c_resp = requests.post(f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media", data={"image_url": fb_url, "caption": caption, "access_token": IG_ACCESS_TOKEN}, timeout=30)
+        c_resp = requests.post(f"{GRAPH_BASE}/{IG_USER_ID}/media", data={"image_url": fb_url, "caption": caption, "access_token": IG_ACCESS_TOKEN}, timeout=30)
     creation_id = ig_check_response(c_resp, "post_create")["id"]
     wait_for_container(creation_id)
     p_resp = requests.post(
-        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media_publish",
+        f"{GRAPH_BASE}/{IG_USER_ID}/media_publish",
         data={"creation_id": creation_id, "access_token": IG_ACCESS_TOKEN},
         timeout=30,
     )
@@ -2239,7 +2238,7 @@ def publish_carousel_post(image_urls: list[str], caption: str) -> str:
     child_ids = []
     for url in image_urls[:10]:
         c_resp = requests.post(
-            f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+            f"{GRAPH_BASE}/{IG_USER_ID}/media",
             data={"image_url": url, "is_carousel_item": "true", "access_token": IG_ACCESS_TOKEN},
             timeout=30,
         )
@@ -2247,7 +2246,7 @@ def publish_carousel_post(image_urls: list[str], caption: str) -> str:
     if not child_ids:
         return ""
     p_create = requests.post(
-        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+        f"{GRAPH_BASE}/{IG_USER_ID}/media",
         data={
             "media_type": "CAROUSEL",
             "children": ",".join(child_ids),
@@ -2259,7 +2258,7 @@ def publish_carousel_post(image_urls: list[str], caption: str) -> str:
     parent_id = ig_check_response(p_create, "carousel_create")["id"]
     wait_for_container(parent_id)
     p_pub = requests.post(
-        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media_publish",
+        f"{GRAPH_BASE}/{IG_USER_ID}/media_publish",
         data={"creation_id": parent_id, "access_token": IG_ACCESS_TOKEN},
         timeout=30,
     )
@@ -2291,7 +2290,7 @@ def publish_story(image_url: str):
         time.sleep(4)
 
     c_resp = requests.post(
-        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+        f"{GRAPH_BASE}/{IG_USER_ID}/media",
         data={"image_url": target_url, "media_type": "STORIES", "access_token": IG_ACCESS_TOKEN},
         timeout=30,
     )
@@ -2304,7 +2303,7 @@ def publish_story(image_url: str):
             fallback_url = target_url
         time.sleep(6)
         c_resp = requests.post(
-            f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+            f"{GRAPH_BASE}/{IG_USER_ID}/media",
             data={"image_url": fallback_url, "media_type": "STORIES", "access_token": IG_ACCESS_TOKEN},
             timeout=30,
         )
@@ -2319,7 +2318,7 @@ def publish_story(image_url: str):
     creation_id = ig_check_response(c_resp, "story_create")["id"]
     wait_for_container(creation_id)
     p_resp = requests.post(
-        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media_publish",
+        f"{GRAPH_BASE}/{IG_USER_ID}/media_publish",
         data={"creation_id": creation_id, "access_token": IG_ACCESS_TOKEN},
         timeout=30,
     )
@@ -2330,7 +2329,7 @@ def publish_story(image_url: str):
 
 def publish_reel(video_url: str, caption: str):
     c_resp = requests.post(
-        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+        f"{GRAPH_BASE}/{IG_USER_ID}/media",
         data={
             "media_type": "REELS",
             "video_url": video_url,
@@ -2344,7 +2343,7 @@ def publish_reel(video_url: str, caption: str):
     creation_id = ig_check_response(c_resp, "reel_create")["id"]
     wait_for_container(creation_id)
     p_resp = requests.post(
-        f"https://graph.facebook.com/v21.0/{IG_USER_ID}/media_publish",
+        f"{GRAPH_BASE}/{IG_USER_ID}/media_publish",
         data={"creation_id": creation_id, "access_token": IG_ACCESS_TOKEN},
         timeout=30,
     )
@@ -2352,16 +2351,11 @@ def publish_reel(video_url: str, caption: str):
     print("Müzikli Reels başarıyla yayınlandı.")
 
 
-def push_reel_to_github():
-    subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
-    subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
-    subprocess.run(["git", "add", str(OUTPUT_REEL)], check=True)
-    diff = subprocess.run(["git", "diff", "--staged", "--quiet"])
-    if diff.returncode != 0:
-        subprocess.run(["git", "commit", "-m", "chore: update latest reel video"], check=True)
-        subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=False)
-        subprocess.run(["git", "push"], check=True)
-        time.sleep(15)
+def push_reel_to_github() -> str:
+    """Reels videosunu `media` dalına yayınlar ve Instagram'ın indireceği raw URL'yi döner."""
+    url = publish_media(OUTPUT_REEL, GITHUB_REPOSITORY)
+    time.sleep(15)
+    return url
 
 
 def _render_news_backdrop(W: int, H: int, accent: tuple) -> Image.Image:
@@ -2531,6 +2525,24 @@ def main():
         mode = "reel"
 
     data = load_posted()
+
+    # Instagram token süresi: günde bir kez kontrol, <=7 gün kaldıysa Telegram/Discord bildirimi.
+    try:
+        _tok_day = now_tr.strftime("%Y-%m-%d")
+        if data.get("token_check_date") != _tok_day:
+            _rem, _tmsg = check_token_expiry_warning(IG_ACCESS_TOKEN, requests_mod=requests)
+            print(_tmsg)
+            data["token_check_date"] = _tok_day
+            if _rem is not None and 0 <= _rem <= 7:
+                send_ops_notification(
+                    "Instagram token bitiyor",
+                    f"Kalan süre: {_rem} gün. IG_ACCESS_TOKEN secret'ını yenile, aksi halde paylaşımlar durur.",
+                    level="warn",
+                )
+            save_posted(data)
+    except Exception as _te:
+        print(f"Token kontrolü atlandı: {_te}")
+
     if not SKIP_JITTER and not check_safety_limits(data, mode, now_tr):
         return
 
@@ -2660,9 +2672,8 @@ def main():
         sys.exit(1)
 
     build_reel_video(article, date_str, backup_articles=candidates, data=data)
-    push_reel_to_github()
+    video_url = push_reel_to_github()
 
-    video_url = f"https://raw.githubusercontent.com/{GITHUB_REPOSITORY}/main/{OUTPUT_REEL.name}?t={int(time.time())}"
     caption = build_caption(article)
     ok_ed, caption, ed_reason = editorial_review_before_publish(article, caption, is_breaking=False)
     if not ok_ed:
