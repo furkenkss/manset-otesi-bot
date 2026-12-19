@@ -43,14 +43,10 @@
     "https://www.ekonomim.com/dunya/japonyada-74luk-deprem-8-buyuklugunde-deprem-olasiligini-10la-carpti-haberi-938627",
     "https://www.yenisafak.com/gundem/seccade-yakma-goruntulerini-paylasmisti-alcakca-saldiriya-mahkemeden-30-saatlik-egitim-karari-4884208",
     "https://www.milliyet.com.tr/dunya/trumpin-eisenkot-plani-israil-basini-yazdi-masada-iran-var-7725100",
-    "https://www.hurriyet.com.tr/gundem/istanbulda-sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-43420232"
+    "https://www.hurriyet.com.tr/gundem/istanbulda-sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-43420232",
+    "https://www.dunya.com/ekonomi/iraktan-abdli-petrol-devlerine-cazip-teklif-hedef-gunluk-10-milyon-varil-haberi-851579"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Sözcü",
-      "title": "Ekonomist Özel'den altın ve dolar uyarısı: İki kritik senaryoya dikkat çekti"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -145,6 +141,11 @@
       "category": "GÜNDEM",
       "source": "Hürriyet",
       "title": "İstanbul'da sahte evrak düzenlediği belirlenen 2 polis görevden uzaklaştırıldı"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Irak'tan ABD'li petrol devlerine cazip teklif: Hedef günlük 10 milyon varil"
     }
   ],
   "daily_counts": {
@@ -155,26 +156,26 @@
       "breaking": 2
     },
     "2026-12-19": {
-      "reels": 11,
+      "reels": 12,
       "posts": 0,
       "stories": 9,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T20:56:17.298539+03:00",
+  "last_post_iso": "2026-12-19T21:28:36.940041+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "pan_left",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
