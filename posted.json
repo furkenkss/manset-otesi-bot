@@ -36,14 +36,10 @@
     "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu/4164647",
     "https://www.cnnturk.com/ekonomi/asgari-ucret-2027-son-dakika-asgari-ucret-ne-zaman-aciklanacak-2027-asgari-ucret-zammi-ne-kadar-olacak-asgari-ucret-tespit-komisyonu-3509283",
     "https://www.milliyet.com.tr/dunya/rusyada-askeri-hastanede-yangin-7-asker-hayatini-kaybetti-7725081",
-    "https://www.dunya.com/ekonomi/170-yillik-perakende-devi-iflasin-esiginde-yuzlerce-calisanin-gelecegi-belirsiz-haberi-851574"
+    "https://www.dunya.com/ekonomi/170-yillik-perakende-devi-iflasin-esiginde-yuzlerce-calisanin-gelecegi-belirsiz-haberi-851574",
+    "https://www.diken.com.tr/abdden-israile-7-milyar-dolarlik-silah-satisi-iste-bildiklerimiz/?utm_source=rss&utm_medium=rss&utm_campaign=abdden-israile-7-milyar-dolarlik-silah-satisi-iste-bildiklerimiz"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Bakan Çiftçi'den kayyum, göç ve terörle mücadele açıklamaları: Yeni iadeler olabilir"
-    },
     {
       "category": "EKONOMİ",
       "source": "TRT Haber",
@@ -138,6 +134,11 @@
       "category": "EKONOMİ",
       "source": "Dünya",
       "title": "170 yıllık perakende devi iflasın eşiğinde! Yüzlerce çalışanın geleceği belirsiz"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Diken",
+      "title": "ABD'den İsrail'e 7 milyar dolarlık silah satışı: İşte bildiklerimiz"
     }
   ],
   "daily_counts": {
@@ -150,21 +151,21 @@
     "2026-12-19": {
       "reels": 8,
       "posts": 0,
-      "stories": 5,
+      "stories": 6,
       "breaking": 0
     }
   },
   "last_post_iso": "2026-12-19T18:13:14.058001+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Diken",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "zoom_out",
