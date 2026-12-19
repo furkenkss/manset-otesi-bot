@@ -31,14 +31,10 @@
     "https://www.yenisafak.com/video/teknoloji/bugattinin-18-milyon-tllik-televizyonu-sosyal-medyada-gundem-oldu-gorenler-hem-tasarimina-hem-fiyatina-sasirdi-4883991",
     "https://medyascope.tv/2026/12/19/haftanin-lgbti-gundemi-13-yargi-paketi-iddiasi-tutsak-aktivistlerden-dayanisma-cagrisi-avrupa-yesiller-partisinden-yaptirim-talebi/",
     "https://www.dunya.com/foto-galeri/ekonomi/ev-almak-mi-kirada-oturup-parayi-degerlendirmek-mi-2023ten-bugune-12-milyon-liralik-fark-olustu-galeri-851566",
-    "https://www.cumhuriyet.com.tr/turkiye/basin-ilan-kurumu-yonetmeligi-degisti-yapay-zeka-yasagi-gazetecilere-yeni-calisma-ve-ikamet-sartlari-2566318"
+    "https://www.cumhuriyet.com.tr/turkiye/basin-ilan-kurumu-yonetmeligi-degisti-yapay-zeka-yasagi-gazetecilere-yeni-calisma-ve-ikamet-sartlari-2566318",
+    "https://www.dunya.com/ekonomi/tusiaddan-abye-made-in-eu-uyarisi-diger-is-birligi-alanlarina-da-olumsuz-yansiyabilir-haberi-851567"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "TRT Haber",
-      "title": "İngiltere Dışişleri Bakanı: İran'la savaşın 2027'nin başında sona ermesi gerekiyor"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -133,6 +129,11 @@
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
       "title": "Basın İlan Kurumu yönetmeliği değişti: Yapay zekâ yasağı, gazetecilere yeni çalışma ve ikamet şartları!"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "TÜSİAD'dan AB'ye 'Made in EU' uyarısı: Diğer iş birliği alanlarına da olumsuz yansıyabilir"
     }
   ],
   "daily_counts": {
@@ -143,26 +144,26 @@
       "breaking": 2
     },
     "2026-12-19": {
-      "reels": 5,
+      "reels": 6,
       "posts": 0,
       "stories": 3,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T15:25:37.118854+03:00",
+  "last_post_iso": "2026-12-19T15:54:53.548370+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "morning_bright",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
