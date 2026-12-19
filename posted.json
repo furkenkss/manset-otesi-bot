@@ -26,14 +26,10 @@
     "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husiler-suudi-arabistanin-cazan-bolgesindeki-elektrik-dagitim-istasyonunu-hedef-aldi/4164199",
     "https://www.sozcu.com.tr/ekonomist-ozel-den-altin-ve-dolar-uyarisi-iki-kritik-senaryoya-dikkat-cekti-p390873",
     "https://www.yenisafak.com/video/gundem/bakan-bolattan-made-in-europe-aciklamasi-avrupada-250-bin-istihdam-kaybolabilir-4884033",
-    "https://www.milliyet.com.tr/dunya/zelenskiyden-uclu-muzakere-ve-ateskes-aciklamasi-yeni-tur-tatilden-sonra-olabilir-7724622"
+    "https://www.milliyet.com.tr/dunya/zelenskiyden-uclu-muzakere-ve-ateskes-aciklamasi-yeni-tur-tatilden-sonra-olabilir-7724622",
+    "https://www.cnnturk.com/turkiye/19-aralik-hava-durumu-yarin-havalar-nasil-olacak-istanbulda-yagmur-var-mi-meteorolojiden-son-dakika-ruzgar-uyarisi-3509120"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sözcü",
-      "title": "Ülkenin 'doğal altını' artık ucuza gitmeyecek: Üretimin yüzde 43'ünü tek başına karşılıyor"
-    },
     {
       "category": "EKONOMİ",
       "source": "Sabah",
@@ -128,6 +124,11 @@
       "category": "EKONOMİ",
       "source": "Milliyet",
       "title": "Zelenskiy'den üçlü müzakere ve ateşkes açıklaması: Yeni tur tatilden sonra olabilir"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "CNN Türk",
+      "title": "19 ARALIK HAVA DURUMU: Yarın havalar nasıl olacak? İstanbul'da yağmur var mı? Meteoroloji'den son dakika rüzgar uyarısı!"
     }
   ],
   "daily_counts": {
@@ -138,26 +139,26 @@
       "breaking": 2
     },
     "2026-12-19": {
-      "reels": 2,
+      "reels": 3,
       "posts": 0,
       "stories": 1,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T01:40:31.700538+03:00",
+  "last_post_iso": "2026-12-19T02:54:21.885890+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Milliyet",
-  "last_category": "EKONOMİ",
+  "last_source": "CNN Türk",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "night_news",
-  "last_motion_style": "pan_right",
+  "last_music_style": "morning_bright",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
