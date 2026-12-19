@@ -6,9 +6,9 @@ Desteklenen komutlar (sadece izinli TELEGRAM_CHAT_ID hesabından, ozel sohbette)
   - /durum                                -> Köprü durumunu ve komut listesini gösterir
   - /yardim                               -> Kısa yardım metni
   - /son                                  -> Her iki botun son Action çalışma durumunu getirir
-  - /calistir haber <reel|post|story|breaking>
-  - /calistir spor  <reel|post|story|breaking>
-  - /calistir ikisi <reel|post|story|breaking>
+  - /calistir haber <reel|post|story|breaking|original>
+  - /calistir spor  <reel|post|story|breaking|original>
+  - /calistir ikisi <reel|post|story|breaking|original>
   - /durdur haber | /durdur spor          -> Çalışan son workflow'u durdurur (cancel)
   - Dosya + açıklama (/haber | /spor | /ikisi) -> İzinli .py/.yml dosyasını syntax testinden geçirip commit eder
 
@@ -44,7 +44,7 @@ ALLOWED_FILES = {
     "spor_bot.yml": ".github/workflows/spor_bot.yml",
 }
 
-ALLOWED_MODES = ("reel", "post", "story", "breaking")
+ALLOWED_MODES = ("reel", "post", "story", "breaking", "original")
 WORKFLOW_FILES = {
     "haber": "instagram_news_bot.yml",
     "spor": "spor_bot.yml",
@@ -56,9 +56,9 @@ HELP_TEXT = (
     "Komutlar:\n"
     "• /durum — Köprü durumunu gösterir\n"
     "• /son — İki botun son çalışma sonucunu gösterir\n"
-    "• /calistir haber <reel|post|story|breaking>\n"
-    "• /calistir spor <reel|post|story|breaking>\n"
-    "• /calistir ikisi <reel|post|story|breaking>\n"
+    "• /calistir haber <reel|post|story|breaking|original>\n"
+    "• /calistir spor <reel|post|story|breaking|original>\n"
+    "• /calistir ikisi <reel|post|story|breaking|original>\n"
     "• /durdur haber | /durdur spor — Çalışan turu iptal eder\n"
     "• Dosya + açıklama (/haber | /spor | /ikisi) — Kod günceller"
 )
@@ -298,7 +298,7 @@ def process_updates(
                 _tg_send(
                     tg_token,
                     chat_id,
-                    "⚠️ Kullanım: /calistir <haber|spor|ikisi> <reel|post|story|breaking>",
+                    "⚠️ Kullanım: /calistir <haber|spor|ikisi> <reel|post|story|breaking|original>",
                     req=req,
                 )
                 continue

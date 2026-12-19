@@ -1,0 +1,1924 @@
+{
+ "items": [
+  {
+   "id": "eko-enflasyon",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Enflasyon cebinizden neyi alıyor?",
+   "title": "Enflasyon nedir?",
+   "slides": [
+    {
+     "head": "Genel fiyat artışı",
+     "body": "Enflasyon, mal ve hizmet fiyatlarının genel düzeyinin zaman içinde sürekli yükselmesidir. Tek bir ürünün zamlanması değil, geniş bir sepetin pahalanmasıdır."
+    },
+    {
+     "head": "Satın alma gücü",
+     "body": "Fiyatlar artarken gelir aynı kalırsa aynı parayla daha az şey alırsınız. Yani paranın alım gücü düşer ve tasarruf değeri eriyebilir."
+    },
+    {
+     "head": "Nasıl ölçülür?",
+     "body": "İstatistik kurumları, hanelerin düzenli aldığı ürünlerden oluşan bir sepetin fiyatını dönem dönem izler. Sepetteki değişim enflasyon olarak hesaplanır."
+    },
+    {
+     "head": "Neden olur?",
+     "body": "Talebin arzdan hızlı artması, maliyetlerin yükselmesi veya beklentilerin fiyatlamaya yansıması gibi birçok etken enflasyonu besleyebilir."
+    }
+   ],
+   "takeaway": "Enflasyon, aynı paranın zamanla daha az şey almasıdır.",
+   "question": "Maaşını harcamak mı, birikim yapmak mı daha zor geliyor?",
+   "hashtags": [
+    "#ekonomi",
+    "#enflasyon",
+    "#finans"
+   ]
+  },
+  {
+   "id": "eko-faiz",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Faiz paranın fiyatıysa kim öder?",
+   "title": "Faiz nedir?",
+   "slides": [
+    {
+     "head": "Paranın bedeli",
+     "body": "Faiz, bir miktar parayı belli süre kullanmanın bedelidir. Borç alan kişi bu bedeli öder, parasını bekleten ise karşılığında getiri kazanır."
+    },
+    {
+     "head": "İki yüzü var",
+     "body": "Mevduatta faiz kazanç, kredide faiz maliyettir. Aynı oran, parayı veren için gelir; parayı kullanan için gider anlamına gelir."
+    },
+    {
+     "head": "Neleri etkiler?",
+     "body": "Faiz yükselince borçlanmak pahalanır, harcamalar yavaşlayabilir. Düşünce kredi ucuzlar ve talep canlanabilir. Bu yüzden ekonominin hızını etkiler."
+    },
+    {
+     "head": "Risk ve süre",
+     "body": "Genelde borç verenin üstlendiği risk ve para bağlı kaldığı süre uzadıkça istenen faiz de artar. Faiz, riskin ve zamanın fiyatıdır."
+    }
+   ],
+   "takeaway": "Faiz, paranın zamandaki ve risktaki bedelidir.",
+   "question": "Parayı vadeli hesapta bekletmek mi, harcamak mı?",
+   "hashtags": [
+    "#faiz",
+    "#ekonomi",
+    "#kredi"
+   ]
+  },
+  {
+   "id": "eko-politika-faizi",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Merkez bankasının tek düğmesi ne yapar?",
+   "title": "Politika faizi nedir?",
+   "slides": [
+    {
+     "head": "Merkez bankasının faizi",
+     "body": "Politika faizi, merkez bankasının bankalara borç verirken veya onlardan para çekerken esas aldığı temel orandır. Piyasadaki faizlerin çıpasıdır."
+    },
+    {
+     "head": "Zincirleme etki",
+     "body": "Bu oran değişince bankaların kredi ve mevduat faizleri de zamanla değişir. Etki, ekonominin birçok kanalından yavaş yavaş yayılır."
+    },
+    {
+     "head": "Amaç ne?",
+     "body": "Genellikle fiyat istikrarını sağlamak için kullanılır. Enflasyon yüksekse sıkılaştırıcı, ekonomi zayıfsa gevşetici bir tutum izlenebilir."
+    },
+    {
+     "head": "Anında sonuç vermez",
+     "body": "Faiz kararlarının fiyatlara ve büyümeye etkisi aylar sürebilir. Bu gecikme yüzünden kararlar ileriye dönük beklentilerle alınır."
+    }
+   ],
+   "takeaway": "Politika faizi, ekonominin hızını ayarlayan ana kumandadır.",
+   "question": "Faiz kararı için beklemek mi, hemen tepki vermek mi?",
+   "hashtags": [
+    "#merkezbankası",
+    "#politikafaizi",
+    "#ekonomi"
+   ]
+  },
+  {
+   "id": "eko-cari-acik",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Ülke dışarıya neden borçlanır?",
+   "title": "Cari açık nedir?",
+   "slides": [
+    {
+     "head": "Kısa tanım",
+     "body": "Cari açık, bir ülkenin dış dünyaya yaptığı ödemelerin, dış dünyadan elde ettiği gelirlerden fazla olması durumudur. Bu fark dış kaynakla kapatılır."
+    },
+    {
+     "head": "Neleri kapsar?",
+     "body": "Mal ve hizmet ticareti, yurt dışından gelen turizm geliri, yatırım gelirleri ve karşılıklı transferler cari işlemler hesabında toplanır."
+    },
+    {
+     "head": "Nasıl finanse edilir?",
+     "body": "Açığı kapatmak için ülkeye yabancı yatırım, borçlanma veya rezerv kullanımı gibi dış kaynaklar gerekir. Yani açık, bir finansman ihtiyacıdır."
+    },
+    {
+     "head": "Her açık kötü mü?",
+     "body": "Üretimi artıracak yatırımlar için olan açık verimli olabilir. Sorun, açığın sürekli ve kolay kesilen kaynaklarla finanse edilmesidir."
+    }
+   ],
+   "takeaway": "Cari açık, ülkenin dışarıdan sağladığı finansmana ihtiyacıdır.",
+   "question": "Üretip ihraç etmek mi, ithal edip tüketmek mi?",
+   "hashtags": [
+    "#cariaçık",
+    "#ekonomi",
+    "#dışticaret"
+   ]
+  },
+  {
+   "id": "eko-butce-acigi",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Devlet de gelirinden fazla harcar mı?",
+   "title": "Bütçe açığı nedir?",
+   "slides": [
+    {
+     "head": "Gelir ve gider farkı",
+     "body": "Bütçe açığı, devletin belli bir dönemde yaptığı harcamaların topladığı gelirlerden büyük olmasıdır. Fark başka kaynaklarla kapatılır."
+    },
+    {
+     "head": "Gelir kalemleri",
+     "body": "Devlet gelirinin büyük bölümü vergilerden gelir. Bunun yanında harç, kamu işletmelerinin gelirleri ve diğer kaynaklar da bulunur."
+    },
+    {
+     "head": "Açık nasıl kapanır?",
+     "body": "Fark genellikle borçlanma ile finanse edilir. Borç zamanla faiziyle birlikte geri ödendiği için gelecekteki bütçeyi de etkiler."
+    },
+    {
+     "head": "Bakmak gereken oran",
+     "body": "Açığın tek başına büyüklüğünden çok, ülkenin ekonomisine oranı önemlidir. Aynı rakam büyük ve küçük ekonomide farklı anlam taşır."
+    }
+   ],
+   "takeaway": "Bütçe açığı, devletin gelirinden fazla harcamasıdır.",
+   "question": "Vergiyi artırmak mı, harcamayı kısmak mı?",
+   "hashtags": [
+    "#bütçe",
+    "#ekonomi",
+    "#maliye"
+   ]
+  },
+  {
+   "id": "eko-cds",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Bir ülkenin risk puanı nasıl okunur?",
+   "title": "CDS nedir?",
+   "slides": [
+    {
+     "head": "Borç sigortası",
+     "body": "CDS, kredi temerrüt takasının kısaltmasıdır. Bir borcun ödenmemesi riskine karşı alınan sigorta benzeri bir finansal sözleşmedir."
+    },
+    {
+     "head": "Primin anlamı",
+     "body": "Sigortanın maliyeti yükseldiyse piyasa o ülkenin veya şirketin borcunu ödeyememe riskini daha yüksek görüyor demektir. Bu yüzden CDS sık izlenir."
+    },
+    {
+     "head": "Neden izlenir?",
+     "body": "Yatırımcılar CDS primini ülke riskinin hızlı bir göstergesi olarak takip eder. Düşük prim daha güvenli, yüksek prim daha riskli algıya işaret eder."
+    },
+    {
+     "head": "Sınırları",
+     "body": "CDS tek başına kesin bir hüküm vermez. Piyasa havası ve likidite de primi etkileyebilir; diğer göstergelerle birlikte okunmalıdır."
+    }
+   ],
+   "takeaway": "CDS primi, piyasanın bir borcu ne kadar riskli bulduğunu gösterir.",
+   "question": "Riski ölçmek için CDS mi, kredi notu mu?",
+   "hashtags": [
+    "#cds",
+    "#ekonomi",
+    "#risk"
+   ]
+  },
+  {
+   "id": "eko-tahvil",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Devlete borç vermek mümkün mü?",
+   "title": "Tahvil nedir?",
+   "slides": [
+    {
+     "head": "Borç senedi",
+     "body": "Tahvil, devletin veya bir şirketin yatırımcıdan borç alırken çıkardığı borçlanma belgesidir. Alan kişi, ihraç edene borç vermiş olur."
+    },
+    {
+     "head": "Nasıl kazandırır?",
+     "body": "İhraç eden taraf vade sonunda anaparayı öder; çoğu tahvilde ayrıca belli aralıklarla faiz niteliğinde kupon ödemesi yapar."
+    },
+    {
+     "head": "Fiyat ve faiz",
+     "body": "Piyasa faizleri yükselince eski tahvillerin fiyatı genelde düşer, faizler inince yükselir. Bu yüzden tahvil fiyatı da dalgalanabilir."
+    },
+    {
+     "head": "Risk nerede?",
+     "body": "Çıkaran tarafın borcu ödeyememe riski vardır. Güçlü kuruluşların tahvilleri genelde daha düşük riskli kabul edilir. Bu risk getiriyi de belirler."
+    }
+   ],
+   "takeaway": "Tahvil, karşılığında faiz aldığınız bir borç verme belgesidir.",
+   "question": "Tahvil sahibi borç veren mi, şirkete ortak mı olur?",
+   "hashtags": [
+    "#tahvil",
+    "#ekonomi",
+    "#yatırım"
+   ]
+  },
+  {
+   "id": "eko-borsa-endeksi",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Borsa endeksi neyin ortalaması?",
+   "title": "Borsa endeksi nedir?",
+   "slides": [
+    {
+     "head": "Hisse sepeti",
+     "body": "Borsa endeksi, seçilmiş şirket hisselerinin fiyat hareketlerini tek bir sayıda özetleyen göstergedir. Piyasanın genel yönünü gösterir."
+    },
+    {
+     "head": "Neden gerekli?",
+     "body": "Yüzlerce hissenin tek tek takibi zordur. Endeks, piyasanın o gün yükseldiğini mi düştüğünü mü hızlıca görmeyi sağlar."
+    },
+    {
+     "head": "Ağırlık farkı",
+     "body": "Çoğu endekste büyük şirketlerin etkisi daha fazladır. Bu nedenle büyük bir şirketin hareketi endeksi daha çok oynatabilir."
+    },
+    {
+     "head": "Yanılgı payı",
+     "body": "Endeks yükselirken tek tek hisselerin hepsi yükselmeyebilir. Endeks bir ortalama görünümüdür, her hissenin kaderi değildir."
+    }
+   ],
+   "takeaway": "Endeks, piyasanın nabzını tek sayıyla özetler.",
+   "question": "Tek tek hisse takibi mi, endeks takibi mi?",
+   "hashtags": [
+    "#borsa",
+    "#endeks",
+    "#ekonomi"
+   ]
+  },
+  {
+   "id": "eko-kur",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Kur değişince market fiyatı neden oynar?",
+   "title": "Döviz kuru nedir?",
+   "slides": [
+    {
+     "head": "Para birimlerinin oranı",
+     "body": "Döviz kuru, bir ülkenin parasının başka bir ülkenin parasına göre değeridir. Yani bir para biriminin diğeriyle kaç birimden değiştiğini gösterir."
+    },
+    {
+     "head": "Neyle belirlenir?",
+     "body": "Serbest piyasada kur, arz ve talebe göre oluşur. Ticaret, yatırım akışları ve beklentiler kuru etkileyen başlıca unsurlardır."
+    },
+    {
+     "head": "İthalatla bağı",
+     "body": "Yerli para değer kaybedince ithal ürünler ve hammaddeler pahalanır. Bu maliyet zamanla iç piyasa fiyatlarına yansıyabilir."
+    },
+    {
+     "head": "İhracata etkisi",
+     "body": "Yerli paranın değer kaybı ihracatçıya fiyat avantajı sağlayabilir. Ancak ithal girdiye bağımlıysa maliyet artışı bu avantajı azaltabilir."
+    }
+   ],
+   "takeaway": "Kur, paranın başka paralar karşısındaki fiyatıdır.",
+   "question": "Kur yükselince ithal ürün mü, yerli ürün mü daha çok pahalanır?",
+   "hashtags": [
+    "#kur",
+    "#döviz",
+    "#ekonomi"
+   ]
+  },
+  {
+   "id": "eko-rezerv",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Merkez bankasının kasasında ne var?",
+   "title": "Rezerv nedir?",
+   "slides": [
+    {
+     "head": "Dış ödeme gücü",
+     "body": "Rezerv, merkez bankasının elinde tuttuğu döviz ve altın gibi likit varlıklardır. Ülkenin dış ödeme yapabilme gücünü gösterir."
+    },
+    {
+     "head": "Ne işe yarar?",
+     "body": "Dış borç ödemeleri, ithalat ihtiyacı ve piyasada ani dalgalanma anlarında merkez bankası bu stoğu kullanabilir."
+    },
+    {
+     "head": "Güven unsuru",
+     "body": "Yeterli rezerv, yatırımcıya ülkenin şoklara dayanabileceği mesajını verir. Düşük rezerv ise kırılganlık algısı yaratabilir."
+    },
+    {
+     "head": "Brüt ve net",
+     "body": "Brüt rezerv toplam varlıkları gösterir. Net rezerv ise yükümlülükler düşüldükten sonra gerçekte elde kalan gücü anlatmaya çalışır."
+    }
+   ],
+   "takeaway": "Rezerv, bir ülkenin ani şoklara karşı tuttuğu tampondur.",
+   "question": "Gücü rezervde mi, üretimde mi aramalı?",
+   "hashtags": [
+    "#rezerv",
+    "#merkezbankası",
+    "#ekonomi"
+   ]
+  },
+  {
+   "id": "eko-dezenflasyon",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Fiyatlar düşmüyorsa ne yavaşlıyor?",
+   "title": "Dezenflasyon nedir?",
+   "slides": [
+    {
+     "head": "Yavaşlayan artış",
+     "body": "Dezenflasyon, enflasyonun düşmesidir ama fiyatların kendisi düşmez. Fiyatlar artmaya devam eder, sadece daha yavaş artar."
+    },
+    {
+     "head": "Deflasyondan farkı",
+     "body": "Deflasyon, fiyatların genel olarak gerilemesidir. Dezenflasyonda ise fiyatlar artmaya devam eder, yalnızca artış hızı azalır."
+    },
+    {
+     "head": "Neden hissedilmez?",
+     "body": "Fiyat seviyesi yüksek kaldığı için market ve kira gibi harcamalarda hemen rahatlama görmek zordur. Etki zamanla ortaya çıkar."
+    },
+    {
+     "head": "Nasıl sağlanır?",
+     "body": "Genelde sıkı para politikası, mali disiplin ve düşen enflasyon beklentisi birlikte çalışır. Sürece güven önemli rol oynar."
+    }
+   ],
+   "takeaway": "Dezenflasyonda fiyatlar artar ama eskisinden daha yavaş artar.",
+   "question": "Enflasyon düşünce fiyatlar geriler mi, yalnızca daha yavaş mı artar?",
+   "hashtags": [
+    "#dezenflasyon",
+    "#enflasyon",
+    "#ekonomi"
+   ]
+  },
+  {
+   "id": "eko-resesyon",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Ekonomi küçülürse ne olur?",
+   "title": "Resesyon nedir?",
+   "slides": [
+    {
+     "head": "Ekonomik daralma",
+     "body": "Resesyon, ekonomik faaliyetin belirgin ve yaygın biçimde gerilemesidir. Üretim, gelir ve harcamalar bir süre boyunca zayıflar."
+    },
+    {
+     "head": "Genel kural",
+     "body": "Ekonomistler sıkça arka arkaya iki çeyrek küçülmeyi resesyon işareti sayar. Resmi tanım ve ölçüt ülkeden ülkeye farklılaşabilir."
+    },
+    {
+     "head": "Günlük hayata etkisi",
+     "body": "Şirketler yatırımı ve işe alımı yavaşlatabilir, işsizlik artabilir. Tüketici de harcamaları kısınca talep daha da zayıflayabilir."
+    },
+    {
+     "head": "Çıkış yolları",
+     "body": "Para ve maliye politikalarıyla talebi canlandırmak, yatırımı teşvik etmek ve güveni artırmak toparlanmayı hızlandırabilir."
+    }
+   ],
+   "takeaway": "Resesyon, ekonominin bir süre küçülmesidir.",
+   "question": "Kriz döneminde harcamak mı, biriktirmek mi?",
+   "hashtags": [
+    "#resesyon",
+    "#ekonomi",
+    "#kriz"
+   ]
+  },
+  {
+   "id": "eko-gsyh",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Bir ülkenin zenginliği tek rakama sığar mı?",
+   "title": "GSYH nedir?",
+   "slides": [
+    {
+     "head": "Üretimin toplamı",
+     "body": "Gayrisafi yurt içi hasıla, bir ülkede belli bir dönemde üretilen tüm nihai mal ve hizmetlerin toplam değeridir. Kısaca GSYH olarak anılır."
+    },
+    {
+     "head": "Büyüme ne demek?",
+     "body": "Ekonomik büyüme, GSYH'nin fiyat etkisinden arındırılmış hâlde artmasıdır. Yani gerçekten daha fazla üretildiği anlamına gelir."
+    },
+    {
+     "head": "Kişi başına gelir",
+     "body": "GSYH'yi nüfusa bölmek ortalama refahı anlamaya yardım eder. Yine de gelirin kimlere ne kadar dağıldığını göstermez."
+    },
+    {
+     "head": "Eksik kalan yönler",
+     "body": "Gönüllü işler, ev içi emek ve çevre zararı gibi unsurlar GSYH'ye tam yansımaz. Bu yüzden tek başına refah ölçüsü değildir."
+    }
+   ],
+   "takeaway": "GSYH, ekonominin büyüklüğünü ölçer; refahı tek başına ölçmez.",
+   "question": "GSYH'ye mi, kişi başına gelire mi bakmak refahı daha iyi anlatır?",
+   "hashtags": [
+    "#gsyh",
+    "#büyüme",
+    "#ekonomi"
+   ]
+  },
+  {
+   "id": "eko-issizlik",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "İşsizlik oranı kimleri sayar?",
+   "title": "İşsizlik oranı nedir?",
+   "slides": [
+    {
+     "head": "Temel tanım",
+     "body": "İşsizlik oranı, işgücü içinde iş arayan ve çalışmaya hazır olan ama iş bulamayanların payını gösterir. Yüzde olarak ifade edilir ve düzenli olarak yayımlanır."
+    },
+    {
+     "head": "İşgücü kimdir?",
+     "body": "İşgücü; çalışanlar ile iş arayanlardan oluşur. Öğrenciler, ev işlerine bakanlar ve iş aramayı bırakanlar işgücüne dahil edilmez."
+    },
+    {
+     "head": "Gizli işsizlik",
+     "body": "İş aramayı bırakanlar resmi oranda görünmeyebilir. Bu yüzden resmi oranın yanında geniş tanımlı göstergeler de izlenir."
+    },
+    {
+     "head": "Neden önemli?",
+     "body": "İşsizlik hem hanelerin geliri hem de ekonominin sağlığı hakkında ipucu verir. Ekonomi zayıfladığında genelde yükselme eğilimi gösterir."
+    }
+   ],
+   "takeaway": "İşsizlik oranı, iş arayıp bulamayanların işgücündeki payıdır.",
+   "question": "Resmi işsizlik oranına mı, geniş tanımlı göstergelere mi bakmak daha bütüncüldür?",
+   "hashtags": [
+    "#işsizlik",
+    "#istihdam",
+    "#ekonomi"
+   ]
+  },
+  {
+   "id": "eko-vadeli-islem",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Gelecekteki fiyatı bugün sabitlemek mümkün mü?",
+   "title": "Vadeli işlem nedir?",
+   "slides": [
+    {
+     "head": "İleri tarihli anlaşma",
+     "body": "Vadeli işlem, bir varlığın bugünden belirlenen fiyatla gelecekteki bir tarihte alınıp satılmasına dair yapılan sözleşmedir."
+    },
+    {
+     "head": "Korunma amacı",
+     "body": "Üretici veya ithalatçı fiyat dalgalanmasına karşı bu araçla maliyetini sabitleyebilir. Buna riskten korunma denir. Böylece bütçesini daha rahat planlar."
+    },
+    {
+     "head": "Spekülatif kullanım",
+     "body": "Bazı yatırımcılar fiyat yönü tahminine dayanarak bu sözleşmelere girer. Kaldıraç nedeniyle kazanç da kayıp da büyüyebilir."
+    },
+    {
+     "head": "Dikkat edilecekler",
+     "body": "Karmaşık bir araçtır; nasıl çalıştığını tam bilmeden kullanmak ciddi zarara yol açabilir. Genel bilgi, tavsiye yerine geçmez."
+    }
+   ],
+   "takeaway": "Vadeli işlem, gelecekteki fiyatı bugünden kilitleme sözleşmesidir.",
+   "question": "Fiyatı sabitlemek mi, piyasaya bırakmak mı?",
+   "hashtags": [
+    "#vadeliişlem",
+    "#türev",
+    "#finans"
+   ]
+  },
+  {
+   "id": "eko-temettu",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Hisse sahibi şirketten ne alır?",
+   "title": "Temettü nedir?",
+   "slides": [
+    {
+     "head": "Kâr payı",
+     "body": "Temettü, bir şirketin elde ettiği kârın bir bölümünü hissedarlarına dağıtmasıdır. Hisse sahiplerinin şirket ortaklığından aldığı paydır."
+    },
+    {
+     "head": "Karar kimde?",
+     "body": "Dağıtılıp dağıtılmayacağına şirketin yönetimi ve genel kurulu karar verir. Her şirket kâr dağıtmak zorunda değildir. Karar her yıl yeniden alınabilir."
+    },
+    {
+     "head": "Neden dağıtılmaz?",
+     "body": "Bazı şirketler kârı büyüme yatırımlarında kullanmayı tercih eder. Bu durumda değer artışı hisse fiyatına yansıyabilir."
+    },
+    {
+     "head": "Fiyata etkisi",
+     "body": "Kâr payı ödendiğinde şirketten para çıktığı için hisse fiyatı genelde bu miktar kadar ayarlanır. Yani temettü bedava para değildir."
+    }
+   ],
+   "takeaway": "Temettü, şirket kârından hissedara düşen paydır.",
+   "question": "Şirket kârını dağıtmalı mı, yatırıma mı çevirmeli?",
+   "hashtags": [
+    "#temettü",
+    "#borsa",
+    "#yatırım"
+   ]
+  },
+  {
+   "id": "eko-stopaj",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Vergi gelirinizden kaynağında kesilir mi?",
+   "title": "Stopaj nedir?",
+   "slides": [
+    {
+     "head": "Kaynakta kesinti",
+     "body": "Stopaj, vergi tutarının ödemeyi yapan tarafından kaynağında kesilip devlete aktarılması yöntemidir. Gelir eline geçmeden vergi ayrılır."
+    },
+    {
+     "head": "Hangi gelirlerde?",
+     "body": "Kira, serbest meslek ödemesi veya bazı yatırım gelirlerinde uygulanabilir. Kapsam ve oranlar mevzuata göre değişir. Bu kesinti, gelirin çeşidine göre farklılaşabilir."
+    },
+    {
+     "head": "Neden var?",
+     "body": "Vergi tahsilatını kolaylaştırır ve kaçağı azaltır. Ödemeyi yapan taraf vergiyi doğrudan devlete aktardığı için süreç hızlı işler."
+    },
+    {
+     "head": "Yurttaşa etkisi",
+     "body": "Net eline geçen tutar, brüt tutardan stopaj düşüldükten sonra kalan miktardır. Sözleşme ve makbuzda hangisinin yazdığına bakmak gerekir."
+    }
+   ],
+   "takeaway": "Stopaj, verginin gelir elinize geçmeden önce kesilmesidir.",
+   "question": "Brüt rakama mı, net tutara mı bakarsınız?",
+   "hashtags": [
+    "#stopaj",
+    "#vergi",
+    "#ekonomi"
+   ]
+  },
+  {
+   "id": "eko-likidite",
+   "series": "EKONOMİ SÖZLÜĞÜ",
+   "category": "EKONOMİ",
+   "hook": "Varlığınız ne kadar çabuk nakde döner?",
+   "title": "Likidite nedir?",
+   "slides": [
+    {
+     "head": "Nakde dönüşebilme",
+     "body": "Likidite, bir varlığın değer kaybetmeden ne kadar hızlı nakde çevrilebildiğini anlatır. Nakit en likit varlıktır."
+    },
+    {
+     "head": "Örnekler",
+     "body": "Vadesiz hesaptaki para çok likittir. Ev veya arsa satmak ise zaman alır, bu nedenle daha az likit kabul edilir."
+    },
+    {
+     "head": "Piyasada likidite",
+     "body": "Çok alıcı ve satıcının olduğu piyasada fiyatı bozmadan işlem yapmak kolaydır. Likidite azalınca fiyat sıçramaları artabilir."
+    },
+    {
+     "head": "Neden önemli?",
+     "body": "Beklenmedik bir gider çıktığında hızlı ulaşılabilir paraya ihtiyaç duyarsınız. Bu yüzden birikimin bir bölümü likit tutulur."
+    }
+   ],
+   "takeaway": "Likidite, varlığınızı ne kadar hızlı paraya çevirebildiğinizdir.",
+   "question": "Acil durumda likit varlık mı, bağlı varlık mı daha işe yarar?",
+   "hashtags": [
+    "#likidite",
+    "#finans",
+    "#ekonomi"
+   ]
+  },
+  {
+   "id": "pk-butce-yapma",
+   "series": "PARANI KORU",
+   "category": "EKONOMİ",
+   "hook": "Paranız nereye gidiyor, biliyor musunuz?",
+   "title": "Bütçe nasıl yapılır?",
+   "slides": [
+    {
+     "head": "Gelirleri yaz",
+     "body": "Önce aylık net gelirinizi yazın. Düzenli gelirle düzensiz gelirleri ayırmak, ayın gerçek bütçesini görmenizi kolaylaştırır."
+    },
+    {
+     "head": "Giderleri grupla",
+     "body": "Giderleri sabit ve değişken olarak ayırın. Kira, fatura gibi sabitler; market, ulaşım gibi değişkenler olarak listelenir."
+    },
+    {
+     "head": "Önce kendine öde",
+     "body": "Ay sonunda kalanı biriktirmek yerine, gelir geldiğinde bir tutarı hemen kenara ayırın. Tasarruf böylece alışkanlığa dönüşür."
+    },
+    {
+     "head": "Düzenli gözden geçir",
+     "body": "Bütçe bir kez yapılıp bırakılmaz. Ay sonunda planla gerçeği karşılaştırıp bir sonraki ayı buna göre düzeltin."
+    }
+   ],
+   "takeaway": "Bütçe, paranıza nereye gideceğini siz söylemenizdir.",
+   "question": "Harcamayı kâğıtta mı, uygulamada mı takip edersiniz?",
+   "hashtags": [
+    "#bütçe",
+    "#tasarruf",
+    "#parayönetimi"
+   ]
+  },
+  {
+   "id": "pk-acil-fon",
+   "series": "PARANI KORU",
+   "category": "EKONOMİ",
+   "hook": "Ya yarın beklenmedik bir gider çıkarsa?",
+   "title": "Acil durum fonu nedir?",
+   "slides": [
+    {
+     "head": "Güvenlik yastığı",
+     "body": "Acil durum fonu; iş kaybı, sağlık gideri veya ev arızası gibi beklenmedik durumlar için ayrılan, ellenmeyen bir birikimdir."
+    },
+    {
+     "head": "Ne kadar olmalı?",
+     "body": "Genel kural, birkaç aylık zorunlu giderinizi karşılayacak tutardır. Kişinin durumuna göre bu süre kısalıp uzayabilir. Düzenli geliriniz yoksa süre daha uzun olabilir."
+    },
+    {
+     "head": "Nerede tutulur?",
+     "body": "Gerektiğinde hızlı çekilebilmesi için likit ve riski düşük bir yerde tutulmalıdır. Ulaşması kolay, değer kaybı riski az seçenekler uygundur."
+    },
+    {
+     "head": "Küçük başla",
+     "body": "İlk hedef küçük olabilir. Düzenli ve küçük katkılar zamanla büyür. Fon kullanıldığında yeniden doldurmak önemlidir."
+    }
+   ],
+   "takeaway": "Acil durum fonu, krizi borçlanmadan atlatmanızı sağlar.",
+   "question": "Önce borç kapatmak mı, acil fon kurmak mı?",
+   "hashtags": [
+    "#acildurumfonu",
+    "#tasarruf",
+    "#finansaleğitim"
+   ]
+  },
+  {
+   "id": "pk-bilesik-faiz",
+   "series": "PARANI KORU",
+   "category": "EKONOMİ",
+   "hook": "Faizin faizi nasıl kartopu gibi büyür?",
+   "title": "Bileşik faiz mantığı",
+   "slides": [
+    {
+     "head": "Faizin faizi",
+     "body": "Bileşik faizde kazanılan getiri anaparaya eklenir ve sonraki dönemde getiri artık daha büyük bir tutar üzerinden hesaplanır."
+    },
+    {
+     "head": "Zaman en büyük etken",
+     "body": "Aynı oranda bile olsa süre uzadıkça büyüme hızlanır. Erken başlamak, geç başlayıp daha çok yatırmaktan çoğu zaman avantaj sağlar."
+    },
+    {
+     "head": "Borçta ters çalışır",
+     "body": "Kredi kartı gibi borçlarda da faiz üzerine faiz işleyebilir. Aynı mekanizma, borçlunun aleyhine büyüyen bir yük yaratır."
+    },
+    {
+     "head": "Sabır ve düzen",
+     "body": "Düzenli katkı ve bekleme süresi bileşik etkiyi büyütür. Banka ve kurumların hesaplama araçlarıyla farklı süreleri karşılaştırabilirsiniz."
+    }
+   ],
+   "takeaway": "Bileşik faiz, zamanı müttefik de düşman da yapabilir.",
+   "question": "Erken başlayıp az mı, geç başlayıp çok mu yatırmalı?",
+   "hashtags": [
+    "#bileşikfaiz",
+    "#tasarruf",
+    "#finansokuryazarlığı"
+   ]
+  },
+  {
+   "id": "pk-asgari-odeme",
+   "series": "PARANI KORU",
+   "category": "EKONOMİ",
+   "hook": "Asgari ödeme neden tuzak olabilir?",
+   "title": "Asgari ödeme tuzağı",
+   "slides": [
+    {
+     "head": "Asgari ne demek?",
+     "body": "Kredi kartında asgari ödeme, son ödeme gününe kadar yatırılması gereken en düşük tutardır. Borcun tamamı ödenmiş sayılmaz, kalan kısma faiz uygulanır."
+    },
+    {
+     "head": "Kalan borç büyür",
+     "body": "Ödenmeyen kısma faiz işler ve borç bir sonraki döneme taşınır. Sadece asgariyi ödeyince anapara çok yavaş azalır. Böylece toplam maliyet zamanla artar."
+    },
+    {
+     "head": "Yeni harcama binince",
+     "body": "Taşınan borcun üstüne yeni alışveriş eklenince borç büyür. Fark edilmeden uzun süreli bir yük oluşabilir."
+    },
+    {
+     "head": "Ne yapmalı?",
+     "body": "Mümkünse dönem borcunun tamamını ödemek en doğrusudur. Ödeyemiyorsanız asgariden fazlasını yatırmak faiz maliyetini düşürür."
+    }
+   ],
+   "takeaway": "Asgari ödeme borcu bitirmez, yalnızca erteler.",
+   "question": "Kart borcunu tam mı, kısmen mi ödemelisiniz?",
+   "hashtags": [
+    "#kredikartı",
+    "#borç",
+    "#parayönetimi"
+   ]
+  },
+  {
+   "id": "pk-sahte-sms",
+   "series": "PARANI KORU",
+   "category": "EKONOMİ",
+   "hook": "Bu SMS gerçekten bankanızdan mı geliyor?",
+   "title": "Sahte SMS ve link işaretleri",
+   "slides": [
+    {
+     "head": "Aciliyet baskısı",
+     "body": "Hesabınız kapanacak, paranız bloke olacak gibi mesajlar sizi düşünmeden harekete geçirmek ister. Acele ettiren mesaja şüpheyle yaklaşın."
+    },
+    {
+     "head": "Tuhaf bağlantılar",
+     "body": "Linkin adresi kuruma benzese de harf değişikliği veya garip uzantı içerebilir. Mesajdaki linke tıklamak yerine resmi uygulamaya girin."
+    },
+    {
+     "head": "Gizli bilgi istenir",
+     "body": "Gerçek kurumlar şifre, tek kullanımlık kod veya kart bilgisini mesajla ya da telefonda istemez. Bu bilgileri kimseyle paylaşmayın."
+    },
+    {
+     "head": "Şüphede ne yapılır?",
+     "body": "Mesajı yanıtlamayın, kurumu kendi bildiğiniz resmi numaradan arayın. Dolandırıcılık denemesini ilgili kuruma bildirin. Bu basit adım sizi koruyabilir."
+    }
+   ],
+   "takeaway": "Acele ettiren, bilgi isteyen mesaj büyük ihtimalle tuzaktır.",
+   "question": "Linke tıklamak mı, doğrudan kurumu aramak mı?",
+   "hashtags": [
+    "#dolandırıcılık",
+    "#güvenlik",
+    "#sahtesms"
+   ]
+  },
+  {
+   "id": "pk-cesitlendirme",
+   "series": "PARANI KORU",
+   "category": "EKONOMİ",
+   "hook": "Yumurtaları tek sepete koymamak ne demek?",
+   "title": "Çeşitlendirme nedir?",
+   "slides": [
+    {
+     "head": "Riski dağıtmak",
+     "body": "Çeşitlendirme, birikimi tek bir varlığa bağlamak yerine farklı türlere yaymaktır. Bir alandaki kayıp, diğerleriyle dengelenebilir."
+    },
+    {
+     "head": "Neden işe yarar?",
+     "body": "Farklı varlıklar aynı anda aynı yönde hareket etmeyebilir. Biri düşerken diğeri sabit kalabilir veya yükselebilir. Dalgalanma bu sayede yumuşar."
+    },
+    {
+     "head": "Sınırı da var",
+     "body": "Çeşitlendirme kaybı tamamen önlemez, yalnızca belirli riskleri azaltır. Genel piyasa düşüşleri çoğu varlığı etkileyebilir."
+    },
+    {
+     "head": "Kişiye göre",
+     "body": "Vade, risk toleransı ve hedefler herkeste farklıdır. Bu içerik genel finansal okuryazarlık bilgisidir, bireysel yatırım tavsiyesi değildir."
+    }
+   ],
+   "takeaway": "Çeşitlendirme, tek bir hataya bağımlı kalmamaktır.",
+   "question": "Çeşitlendirme riski tamamen siler mi, yalnızca azaltır mı?",
+   "hashtags": [
+    "#çeşitlendirme",
+    "#risk",
+    "#finansokuryazarlığı"
+   ]
+  },
+  {
+   "id": "pk-reel-getiri",
+   "series": "PARANI KORU",
+   "category": "EKONOMİ",
+   "hook": "Parayı bankada tutmak ne zaman kaybettirir?",
+   "title": "Reel getiri hesabı",
+   "slides": [
+    {
+     "head": "Enflasyonu çıkar",
+     "body": "Reel getiriyi kabaca bulmak için nominal getiriden enflasyonu çıkarırsınız. Sonuç artıdaysa alım gücü korunmuş demektir."
+    },
+    {
+     "head": "Küçük örnek",
+     "body": "Getiri yüzde 10, enflasyon yüzde 12 ise reel getiri eksidir. Hesaptaki tutar büyür ama alabildiğiniz ürün miktarı azalır."
+    },
+    {
+     "head": "Vergi ve masraf",
+     "body": "Stopaj, komisyon ve işlem ücretleri net getiriyi düşürür. Karşılaştırma yaparken bunları da hesaba katmak gerekir. Bu yüzden net rakama bakın."
+    },
+    {
+     "head": "Ne zaman bakılır?",
+     "body": "Yatırım ya da mevduat seçeneklerini karşılaştırırken yalnızca faize değil, enflasyonu aşıp aşmadığına da bakın. Örnek rakamlar varsayımdır."
+    }
+   ],
+   "takeaway": "Önemli olan kaç lira kazandığınız değil, ne alabildiğinizdir.",
+   "question": "Faiz oranına mı, reel getiriye mi bakmalı?",
+   "hashtags": [
+    "#reelgetiri",
+    "#enflasyon",
+    "#parayönetimi"
+   ]
+  },
+  {
+   "id": "pk-borc-yonetimi",
+   "series": "PARANI KORU",
+   "category": "EKONOMİ",
+   "hook": "Borçlar birikmeden nasıl yönetilir?",
+   "title": "Borç yönetimi mantığı",
+   "slides": [
+    {
+     "head": "Hepsini listele",
+     "body": "Tüm borçlarınızı tutar, faiz ve vade bilgisiyle yazın. Neyi ne kadar ödediğinizi bilmek kontrol hissini geri getirir. Bu liste yol haritanız olur."
+    },
+    {
+     "head": "Pahalı borca öncelik",
+     "body": "Faizi en yüksek borcu önce kapatmak toplam maliyeti düşürür. Diğerlerinde ise en az ödeme düzenini aksatmayın. Buna çığ yöntemi denir."
+    },
+    {
+     "head": "Küçükten başlamak",
+     "body": "Alternatif yöntem, küçük borçları önce kapatıp motivasyon kazanmaktır. Hangisi sizi sürdürülebilir kılıyorsa onu seçin. Buna kartopu yöntemi denir."
+    },
+    {
+     "head": "Yeni borçtan kaçın",
+     "body": "Plan sürerken yeni borç almamak çok önemlidir. Gerekirse kurumunuzla yeniden yapılandırma seçeneklerini görüşün."
+    }
+   ],
+   "takeaway": "Borcu yönetmek, önce onu net olarak görmekle başlar.",
+   "question": "Pahalı borcu mu, küçük borcu mu önce kapatmalı?",
+   "hashtags": [
+    "#borç",
+    "#finans",
+    "#parayönetimi"
+   ]
+  },
+  {
+   "id": "pk-emeklilik-birikimi",
+   "series": "PARANI KORU",
+   "category": "EKONOMİ",
+   "hook": "Bugünün küçük birikimi yarını nasıl etkiler?",
+   "title": "Uzun vadeli birikim",
+   "slides": [
+    {
+     "head": "Hedefi belirle",
+     "body": "Uzun vadeli birikimde önce amacı netleştirin: emeklilik, ev veya eğitim. Hedefin süresi, tercih edilecek araçları etkiler."
+    },
+    {
+     "head": "Düzenli katkı",
+     "body": "Küçük ama düzenli ödemeler, büyük ve düzensiz birikimlerden daha sürdürülebilir olabilir. Otomatik talimat disiplini kolaylaştırır."
+    },
+    {
+     "head": "Maliyetlere dikkat",
+     "body": "Yönetim ücretleri ve komisyonlar uzun yıllar içinde getiriyi önemli ölçüde azaltabilir. Sözleşme koşullarını okumak gerekir."
+    },
+    {
+     "head": "Gözden geçirme",
+     "body": "Hayat koşulları değiştikçe hedefler de değişir. Yılda bir planı kontrol edip gerekirse güncellemek iyi bir alışkanlıktır."
+    }
+   ],
+   "takeaway": "Uzun vadede küçük ama düzenli adımlar büyük fark yaratır.",
+   "question": "Birikimi otomatik talimatla mı, elle mi yapmalı?",
+   "hashtags": [
+    "#birikim",
+    "#emeklilik",
+    "#finansaleğitim"
+   ]
+  },
+  {
+   "id": "pk-sahte-yatirim",
+   "series": "PARANI KORU",
+   "category": "EKONOMİ",
+   "hook": "Garanti getiri vaadi neden alarm işaretidir?",
+   "title": "Sahte yatırım vaatleri",
+   "slides": [
+    {
+     "head": "Aşırı getiri sözü",
+     "body": "Kısa sürede çok yüksek ve kesin kazanç vaat eden teklifler ciddi uyarı işaretidir. Yatırımda yüksek getiri yüksek risk demektir."
+    },
+    {
+     "head": "Baskı ve aciliyet",
+     "body": "Fırsat bugün bitiyor, hemen yatır gibi baskılar düşünme süresini keser. Güvenilir kurumlar karar için size zaman tanır. Bu, sık görülen bir dolandırıcılık yöntemidir."
+    },
+    {
+     "head": "Yetki kontrolü",
+     "body": "Teklif yapan kurumun gerekli izne sahip olup olmadığını resmi düzenleyici kurumun kayıtlarından kontrol edin. Kayıt bulunamıyorsa uzak durun."
+    },
+    {
+     "head": "Kural basit",
+     "body": "Anlamadığınız, sorgulayamadığınız bir ürüne para yatırmayın. Tanıdık biri önerse bile bağımsız şekilde doğrulayın."
+    }
+   ],
+   "takeaway": "Kesin ve yüksek getiri vaadi, genellikle tuzak habercisidir.",
+   "question": "Kazanç vaadini mi, kurumun resmi kaydını mı önce kontrol etmeli?",
+   "hashtags": [
+    "#dolandırıcılık",
+    "#yatırım",
+    "#finansaleğitim"
+   ]
+  },
+  {
+   "id": "tek-yapay-zeka",
+   "series": "NASIL ÇALIŞIR?",
+   "category": "TEKNOLOJİ",
+   "hook": "Yapay zeka cümleyi nasıl kuruyor?",
+   "title": "Dil modelleri nasıl çalışır?",
+   "slides": [
+    {
+     "head": "Metinle eğitilir",
+     "body": "Dil modelleri, çok büyük miktarda metinden örüntüleri öğrenen yapay zeka sistemleridir. Kelimelerin birlikte kullanım biçimlerini istatistiksel olarak yakalar."
+    },
+    {
+     "head": "Sıradaki parçayı tahmin",
+     "body": "Model, yazılan metne bakarak bir sonraki kelime parçasının ne olabileceğini olasılıklarla tahmin eder. Bunu tekrarlayarak cümle üretir."
+    },
+    {
+     "head": "Anlayış mı, örüntü mü?",
+     "body": "Model insan gibi yaşantıdan değil, verideki ilişkilerden öğrenir. Bu yüzden akıcı ama yanlış bilgi de üretebilir. Bu sınır, çıktıları değerlendirirken akılda tutulmalıdır."
+    },
+    {
+     "head": "Doğrulama şart",
+     "body": "Önemli bilgileri güvenilir kaynaklarla kontrol etmek gerekir. Model bir yardımcıdır, tek başına kesin bilgi kaynağı değildir."
+    }
+   ],
+   "takeaway": "Dil modeli, anlamdan çok olasılıkla çalışan güçlü bir tahmin motorudur.",
+   "question": "Yapay zekaya soru sormak mı, kaynağa bakmak mı?",
+   "hashtags": [
+    "#yapayzeka",
+    "#teknoloji",
+    "#dilmodeli"
+   ]
+  },
+  {
+   "id": "tek-5g",
+   "series": "NASIL ÇALIŞIR?",
+   "category": "TEKNOLOJİ",
+   "hook": "5G sadece daha hızlı internet mi?",
+   "title": "5G nasıl çalışır?",
+   "slides": [
+    {
+     "head": "Beşinci nesil",
+     "body": "5G, mobil iletişim teknolojisinin beşinci neslidir. Önceki nesillere göre daha yüksek hız, düşük gecikme ve çok sayıda cihaz bağlantısı hedefler."
+    },
+    {
+     "head": "Farklı frekanslar",
+     "body": "Daha geniş frekans bantları kullanarak çok veri taşır. Yüksek frekanslar hızlıdır ama menzili kısadır, bu yüzden daha çok baz istasyonu gerekir."
+    },
+    {
+     "head": "Düşük gecikme",
+     "body": "Gecikme, verinin gidip gelme süresidir. 5G bu süreyi azaltarak uzaktan kontrol ve gerçek zamanlı uygulamaları mümkün kılmayı amaçlar."
+    },
+    {
+     "head": "Kullanım alanları",
+     "body": "Akıllı şehirler, bağlı cihazlar ve fabrika otomasyonu gibi alanlar 5G'den yararlanabilir. Etki, altyapının yaygınlığına bağlıdır."
+    }
+   ],
+   "takeaway": "5G, yalnızca hız değil, gecikme ve cihaz kapasitesi demektir.",
+   "question": "5G'nin asıl farkı hız mı, düşük gecikme mi?",
+   "hashtags": [
+    "#5g",
+    "#teknoloji",
+    "#mobil"
+   ]
+  },
+  {
+   "id": "tek-gps",
+   "series": "NASIL ÇALIŞIR?",
+   "category": "TEKNOLOJİ",
+   "hook": "Telefonunuz yerinizi uzaydan nasıl bulur?",
+   "title": "GPS nasıl çalışır?",
+   "slides": [
+    {
+     "head": "Uydu ağı",
+     "body": "GPS, Dünya çevresinde dönen uydulara dayanır. Her uydu, kendi konumunu ve zamanı belirten sinyalleri sürekli yayar."
+    },
+    {
+     "head": "Süre farkı",
+     "body": "Telefon, sinyalin uydudan kendisine ulaşma süresini ölçer. Işık hızı bilindiği için bu süre uzaklığa çevrilebilir. Saniyenin çok küçük kesirleri bile hesaba girer."
+    },
+    {
+     "head": "Kesişim noktası",
+     "body": "Birden fazla uydudan alınan uzaklıklar birleştirilince konum hesaplanır. Doğru sonuç için genelde en az dört uydudan sinyal gerekir."
+    },
+    {
+     "head": "Neden bozulur?",
+     "body": "Yüksek binalar, kapalı alanlar ve zayıf sinyal doğruluğu düşürebilir. Telefonlar bu yüzden baz istasyonu ve Wi-Fi verisini de kullanır."
+    }
+   ],
+   "takeaway": "GPS, uydulardan gelen sinyalin süresini ölçerek konum bulur.",
+   "question": "Telefon konumu yalnızca uydudan mı, ağ verisinden de mi bulur?",
+   "hashtags": [
+    "#gps",
+    "#teknoloji",
+    "#uydu"
+   ]
+  },
+  {
+   "id": "tek-bulut",
+   "series": "NASIL ÇALIŞIR?",
+   "category": "TEKNOLOJİ",
+   "hook": "Bulutta saklanan dosyalar aslında nerede?",
+   "title": "Bulut bilişim nedir?",
+   "slides": [
+    {
+     "head": "Başkasının sunucusu",
+     "body": "Bulut, verilerin ve uygulamaların kendi cihazınız yerine internet üzerinden erişilen uzak sunucularda çalışması demektir."
+    },
+    {
+     "head": "Veri merkezleri",
+     "body": "Bu sunucular, veri merkezi adı verilen büyük tesislerde bulunur. Yedekleme ve güvenlik önlemleri sağlayıcı tarafından yönetilir."
+    },
+    {
+     "head": "Avantajları",
+     "body": "Dosyalara her cihazdan ulaşılır, kapasite ihtiyaca göre büyütülür. Donanım almak ve bakımını yapmak gerekmez. Yedekleme çoğu zaman otomatiktir."
+    },
+    {
+     "head": "Dikkat noktaları",
+     "body": "İnternet bağlantısı gerekir ve veri güvenliği sağlayıcıya güvenmeyi içerir. Güçlü şifre ve iki adımlı doğrulama kullanmak önemlidir."
+    }
+   ],
+   "takeaway": "Bulut, verinin cihazınızda değil uzak sunucularda durmasıdır.",
+   "question": "Dosyaları bulutta mı, cihazda mı saklarsınız?",
+   "hashtags": [
+    "#bulut",
+    "#teknoloji",
+    "#veri"
+   ]
+  },
+  {
+   "id": "tek-sifreleme",
+   "series": "NASIL ÇALIŞIR?",
+   "category": "TEKNOLOJİ",
+   "hook": "Mesajınızı yolda kimse okuyamasın diye ne yapılır?",
+   "title": "Şifreleme nasıl çalışır?",
+   "slides": [
+    {
+     "head": "Veriyi karıştırmak",
+     "body": "Şifreleme, okunabilir bir veriyi matematiksel yöntemle anlaşılmaz hâle getirir. Doğru anahtarı olmayan kişi içeriği çözemez."
+    },
+    {
+     "head": "Anahtar önemlidir",
+     "body": "Güvenlik, algoritmanın gizliliğinden çok anahtarın korunmasına dayanır. Anahtar ele geçerse şifreleme de işe yaramaz."
+    },
+    {
+     "head": "Uçtan uca",
+     "body": "Uçtan uca şifrelemede mesaj yalnızca gönderen ve alıcı tarafında çözülebilir. Aradaki sunucu içeriği okuyamaz. Bu, mesajlaşma uygulamalarında yaygın bir korumadır."
+    },
+    {
+     "head": "Günlük hayatta",
+     "body": "Adres çubuğundaki kilit simgesi, bağlantının şifrelendiğini gösterir. Bu, sitenin güvenilir olduğu anlamına gelmez, sadece bağlantı korunur."
+    }
+   ],
+   "takeaway": "Şifreleme, veriyi yalnızca anahtarı olanın okuyabileceği hâle getirir.",
+   "question": "Gizlilik için şifreleme mi, güçlü parola mı daha kritik?",
+   "hashtags": [
+    "#şifreleme",
+    "#güvenlik",
+    "#siber"
+   ]
+  },
+  {
+   "id": "tek-iki-adim",
+   "series": "NASIL ÇALIŞIR?",
+   "category": "TEKNOLOJİ",
+   "hook": "Şifreniz çalınsa bile hesabınızı ne korur?",
+   "title": "İki adımlı doğrulama",
+   "slides": [
+    {
+     "head": "İkinci kanıt",
+     "body": "İki adımlı doğrulama, şifrenin yanında ikinci bir doğrulama ister. Böylece şifreyi bilen biri bile tek başına giriş yapamaz."
+    },
+    {
+     "head": "Hangi yöntemler?",
+     "body": "Doğrulama uygulaması kodu, fiziksel güvenlik anahtarı veya SMS ile gelen kod kullanılabilir. Uygulama ve anahtar genelde daha güvenlidir."
+    },
+    {
+     "head": "Neden etkili?",
+     "body": "Hesap ele geçirmelerin önemli bölümü çalınan ya da tahmin edilen şifreyle olur. İkinci adım bu saldırıları belirgin biçimde zorlaştırır."
+    },
+    {
+     "head": "Kodu paylaşma",
+     "body": "Doğrulama kodlarını kimseyle paylaşmayın. Kurum çalışanı gibi görünen biri kodu isterse bu bir dolandırıcılık işaretidir."
+    }
+   ],
+   "takeaway": "İkinci adım, hesabınıza ikinci bir kilit takar.",
+   "question": "Doğrulama için SMS mi, uygulama mı?",
+   "hashtags": [
+    "#güvenlik",
+    "#ikiadımdoğrulama",
+    "#siber"
+   ]
+  },
+  {
+   "id": "tek-phishing",
+   "series": "NASIL ÇALIŞIR?",
+   "category": "TEKNOLOJİ",
+   "hook": "Oltalama e-postasını nasıl tanırsınız?",
+   "title": "Phishing nedir?",
+   "slides": [
+    {
+     "head": "Sahte kimlik",
+     "body": "Phishing, saldırganın güvendiğiniz bir kurum gibi davranarak şifre veya kart bilgisi çalmaya çalışmasıdır. Türkçesi oltalamadır."
+    },
+    {
+     "head": "Yaygın işaretler",
+     "body": "Yazım hataları, acele ettiren dil, beklenmeyen ekler ve tanıdık olmayan gönderen adresi sık görülen işaretlerdir. Bunlardan biri bile dikkat için yeterlidir."
+    },
+    {
+     "head": "Sahte sayfalar",
+     "body": "Linke tıklayınca gerçeğine çok benzeyen sahte bir giriş sayfası açılabilir. Burada girilen bilgiler doğrudan saldırgana gider."
+    },
+    {
+     "head": "Korunma yolları",
+     "body": "Bilinmeyen linke tıklamayın, adresi elle yazın ve iki adımlı doğrulama kullanın. Şüpheli iletiyi ilgili kuruma bildirin."
+    }
+   ],
+   "takeaway": "Phishing, güveninizi taklit ederek bilginizi çalmaya çalışır.",
+   "question": "Şüpheli iletiyi silmek mi, bildirmek mi?",
+   "hashtags": [
+    "#phishing",
+    "#güvenlik",
+    "#siber"
+   ]
+  },
+  {
+   "id": "tek-vpn",
+   "series": "NASIL ÇALIŞIR?",
+   "category": "TEKNOLOJİ",
+   "hook": "VPN sizi gerçekten görünmez yapar mı?",
+   "title": "VPN nasıl çalışır?",
+   "slides": [
+    {
+     "head": "Şifreli tünel",
+     "body": "VPN, cihazınız ile bir sunucu arasında şifreli bir bağlantı kurar. Trafiğiniz bu tünelden geçer ve ağdaki başkaları içeriğini göremez."
+    },
+    {
+     "head": "IP adresi değişir",
+     "body": "Siteler sizin gerçek IP adresinizi değil, VPN sunucusunun adresini görür. Bu, konumunuzun dolaylı olarak gizlenmesini sağlar."
+    },
+    {
+     "head": "Güven kayması",
+     "body": "VPN sağlayıcısı artık trafiğinizi görebilecek konumdadır. Bu yüzden güvenilir ve gizlilik politikası açık bir sağlayıcı seçmek önemlidir."
+    },
+    {
+     "head": "Sınırları",
+     "body": "VPN, virüsten korumaz ve sizi tamamen anonim yapmaz. Hesaplara giriş yaptığınızda siteler sizi yine tanıyabilir."
+    }
+   ],
+   "takeaway": "VPN, bağlantıyı şifreler ama sizi görünmez yapmaz.",
+   "question": "Halka açık Wi-Fi'da VPN mi, mobil veri mi?",
+   "hashtags": [
+    "#vpn",
+    "#gizlilik",
+    "#teknoloji"
+   ]
+  },
+  {
+   "id": "tek-cerezler",
+   "series": "NASIL ÇALIŞIR?",
+   "category": "TEKNOLOJİ",
+   "hook": "Siteler sizi nasıl hatırlıyor?",
+   "title": "Çerezler nedir?",
+   "slides": [
+    {
+     "head": "Küçük metin dosyaları",
+     "body": "Çerez, ziyaret ettiğiniz sitenin tarayıcınıza bıraktığı küçük bir veri parçasıdır. Siteler sizi hatırlamak için bunu kullanır."
+    },
+    {
+     "head": "Yararlı kullanımlar",
+     "body": "Oturumun açık kalması, sepetteki ürünlerin korunması ve dil tercihi gibi kolaylıklar çerezlerle sağlanır. Bunlar kullanımı pratik hâle getirir."
+    },
+    {
+     "head": "Takip çerezleri",
+     "body": "Bazı çerezler farklı sitelerdeki gezinmenizi izleyerek reklam profili oluşturabilir. Bu nedenle çerez onay pencereleri vardır."
+    },
+    {
+     "head": "Kontrol sizde",
+     "body": "Tarayıcı ayarlarından çerezleri silebilir veya engelleyebilirsiniz. Ancak bazı sitelerin işlevleri bundan etkilenebilir."
+    }
+   ],
+   "takeaway": "Çerez, sitenin sizi hatırlamasını sağlayan küçük bir not defteridir.",
+   "question": "Çerezleri kabul mü etmeli, reddetmeli mi?",
+   "hashtags": [
+    "#çerezler",
+    "#gizlilik",
+    "#internet"
+   ]
+  },
+  {
+   "id": "tek-blokzincir",
+   "series": "NASIL ÇALIŞIR?",
+   "category": "TEKNOLOJİ",
+   "hook": "Blokzincir neden değiştirilemez deniyor?",
+   "title": "Blokzincir nasıl çalışır?",
+   "slides": [
+    {
+     "head": "Ortak defter",
+     "body": "Blokzincir, kayıtların birçok bilgisayarda aynı anda tutulduğu dağıtık bir defterdir. Merkezi tek bir sahip yoktur. Herkes aynı kaydın bir kopyasına sahiptir."
+    },
+    {
+     "head": "Bloklar ve zincir",
+     "body": "İşlemler bloklar hâlinde gruplanır. Her blok bir önceki bloğun özetini içerir, böylece bloklar zincir gibi birbirine bağlanır."
+    },
+    {
+     "head": "Değiştirmesi zor",
+     "body": "Eski bir kaydı değiştirmek sonraki tüm blokları bozar. Ağın çoğunluğunu ikna etmeden bunu yapmak çok zordur. Bu özellik güveni sağlar."
+    },
+    {
+     "head": "Her yerde mi?",
+     "body": "Güvenlik ve şeffaflık sağlar ama yavaş ve maliyetli olabilir. Her problem için en uygun çözüm olmayabilir. Kullanım amacına göre seçilmelidir."
+    }
+   ],
+   "takeaway": "Blokzincir, birbirine bağlı ve ortaklaşa tutulan bir kayıt defteridir.",
+   "question": "Merkezi kayıt mı, dağıtık kayıt mı daha güvenilir?",
+   "hashtags": [
+    "#blokzincir",
+    "#teknoloji",
+    "#kripto"
+   ]
+  },
+  {
+   "id": "tek-yari-iletken",
+   "series": "NASIL ÇALIŞIR?",
+   "category": "TEKNOLOJİ",
+   "hook": "Telefonunuzdaki çip neden bu kadar kritik?",
+   "title": "Yarı iletken çip nedir?",
+   "slides": [
+    {
+     "head": "Yarı iletken",
+     "body": "Yarı iletken, belli koşullarda elektriği ileten, belli koşullarda iletmeyen malzemedir. Silikon en bilinen örneğidir. Bu esneklik, elektronik devrelerin temelidir."
+    },
+    {
+     "head": "Transistör",
+     "body": "Çipin içindeki milyarlarca küçük transistör, elektrik akışını açıp kapatarak 0 ve 1 mantığıyla hesap yapar. Bu işlem saniyede milyarlarca kez tekrarlanır."
+    },
+    {
+     "head": "Üretim zorluğu",
+     "body": "Çipler çok hassas koşullarda, karmaşık adımlarla üretilir. Üretim, az sayıda tesiste yoğunlaştığı için tedarik zinciri kırılgan olabilir."
+    },
+    {
+     "head": "Her yerde",
+     "body": "Telefon, araç, çamaşır makinesi ve sunucularda çip bulunur. Bu yüzden çip arzı ekonomileri ve teknoloji sektörünü etkiler."
+    }
+   ],
+   "takeaway": "Çip, modern cihazların beynidir; arzı küresel ekonomiyi etkiler.",
+   "question": "Çip tedarikinde tek merkeze mi, birçok üreticiye mi dayanmak daha güvenli?",
+   "hashtags": [
+    "#çip",
+    "#yarıiletken",
+    "#teknoloji"
+   ]
+  },
+  {
+   "id": "tek-ev-batarya",
+   "series": "NASIL ÇALIŞIR?",
+   "category": "TEKNOLOJİ",
+   "hook": "Elektrikli aracın bataryası enerjiyi nasıl saklar?",
+   "title": "Elektrikli araç bataryası",
+   "slides": [
+    {
+     "head": "Lityum iyon",
+     "body": "Çoğu elektrikli araç lityum iyon batarya kullanır. Bataryada iki elektrot ve aralarında iyonların hareket ettiği bir elektrolit bulunur."
+    },
+    {
+     "head": "Şarj ve deşarj",
+     "body": "Şarj olurken iyonlar bir elektroda gider ve enerji depolanır. Kullanımda iyonlar geri döner ve elektrik akımı oluşur. Bu geçiş tersine çevrilebilir bir süreçtir."
+    },
+    {
+     "head": "Yaşlanma",
+     "body": "Batarya zamanla ve çok sayıda şarj döngüsüyle kapasite kaybeder. Aşırı sıcak ve sık hızlı şarj bu yıpranmayı artırabilir."
+    },
+    {
+     "head": "Geri dönüşüm",
+     "body": "Bataryalardaki metallerin geri kazanımı hem çevre hem de hammadde ihtiyacı açısından önemlidir."
+    }
+   ],
+   "takeaway": "Batarya, iyonların gidip gelmesiyle enerjiyi saklar ve geri verir.",
+   "question": "Hızlı şarj mı, uzun batarya ömrü mü önemli?",
+   "hashtags": [
+    "#elektrikliaraç",
+    "#batarya",
+    "#teknoloji"
+   ]
+  },
+  {
+   "id": "tek-gunes-paneli",
+   "series": "NASIL ÇALIŞIR?",
+   "category": "TEKNOLOJİ",
+   "hook": "Güneş ışığı elektriğe nasıl dönüşür?",
+   "title": "Güneş paneli nasıl çalışır?",
+   "slides": [
+    {
+     "head": "Fotovoltaik etki",
+     "body": "Güneş panelindeki hücreler, ışık çarptığında elektron hareketi başlatır. Bu olaya fotovoltaik etki denir. Bu hareket elektrik akımını doğurur."
+    },
+    {
+     "head": "Yarı iletken katmanlar",
+     "body": "Hücreler genellikle silikondan yapılmış iki katmandan oluşur. Katmanlar arasındaki yapı, elektronların tek yönde akmasını sağlar."
+    },
+    {
+     "head": "Doğru akımdan şebekeye",
+     "body": "Panel doğru akım üretir. Evde kullanılan alternatif akıma ise evirici adı verilen cihaz çevirir; şebekeye bağlı sistemlerde bu gerekir."
+    },
+    {
+     "head": "Verimi etkileyenler",
+     "body": "Güneşlenme süresi, panelin açısı, gölge ve sıcaklık verimi etkiler. Toz ve kirlilik de üretimi bir miktar azaltabilir."
+    }
+   ],
+   "takeaway": "Güneş paneli, ışığı yarı iletken katmanlarla elektriğe çevirir.",
+   "question": "Çatıya güneş paneli mi, şebeke elektriği mi?",
+   "hashtags": [
+    "#güneşenerjisi",
+    "#yenilenebilir",
+    "#teknoloji"
+   ]
+  },
+  {
+   "id": "tek-deepfake",
+   "series": "NASIL ÇALIŞIR?",
+   "category": "TEKNOLOJİ",
+   "hook": "Gördüğünüz videonun sahte olduğunu nasıl anlarsınız?",
+   "title": "Deepfake nasıl fark edilir?",
+   "slides": [
+    {
+     "head": "Deepfake nedir?",
+     "body": "Deepfake, yapay zekayla bir kişinin yüzünü veya sesini taklit eden sahte görüntü ya da ses kaydıdır. Gerçek gibi görünen ama tamamen kurgudur."
+    },
+    {
+     "head": "Görsel ipuçları",
+     "body": "Göz kırpma, dudak uyumu, gölge ve cilt dokusunda tutarsızlıklar olabilir. Ancak teknoloji geliştikçe bu ipuçları azalıyor."
+    },
+    {
+     "head": "Bağlama bakın",
+     "body": "İçeriği ilk kim paylaştı, güvenilir kaynaklar da aynı görüntüyü doğruluyor mu? Bağlam, görüntüden daha güçlü bir ipucudur."
+    },
+    {
+     "head": "Doğrulama araçları",
+     "body": "Ters görsel arama ve doğrulama platformları kontrol için kullanılabilir. Duygusal tepki uyandıran içeriği paylaşmadan önce bekleyin."
+    }
+   ],
+   "takeaway": "Şüpheli videoyu paylaşmadan önce kaynağını doğrulayın.",
+   "question": "Videoya inanmak mı, önce doğrulamak mı?",
+   "hashtags": [
+    "#deepfake",
+    "#dezenformasyon",
+    "#teknoloji"
+   ]
+  },
+  {
+   "id": "dun-bm-veto",
+   "series": "DÜNYAYI ANLA",
+   "category": "DÜNYA",
+   "hook": "Tek bir ülke kararı nasıl durdurabilir?",
+   "title": "BM Güvenlik Konseyi vetosu",
+   "slides": [
+    {
+     "head": "Beş daimi üye",
+     "body": "BM Güvenlik Konseyi'nde beş daimi üye bulunur. Bu ülkeler, konseyin diğer üyelerinden farklı olarak veto hakkına sahiptir."
+    },
+    {
+     "head": "Veto ne demek?",
+     "body": "Daimi üyelerden biri bir karar tasarısına karşı oy kullanırsa, diğer üyelerin çoğunluğu olsa bile tasarı kabul edilmez. Bu hak yalnızca beş ülkeye aittir."
+    },
+    {
+     "head": "Neden var?",
+     "body": "Veto, büyük güçlerin kendi çıkarlarına aykırı kararlara karşı sistemin dışına çıkmasını önlemek için konsey düzenine konuldu. Usul kararlarında veto uygulanmaz."
+    },
+    {
+     "head": "Tartışmalı yönü",
+     "body": "Eleştirenler, vetonun kritik krizlerde konseyi felç edebildiğini söyler. Savunanlar ise büyük güç uzlaşısının gerekli olduğunu belirtir."
+    }
+   ],
+   "takeaway": "Veto, tek bir daimi üyenin bir kararı durdurabilmesidir.",
+   "question": "Karar için veto hakkı mı, salt çoğunluk mu?",
+   "hashtags": [
+    "#bm",
+    "#güvenlikkonseyi",
+    "#dünya"
+   ]
+  },
+  {
+   "id": "dun-nato-5",
+   "series": "DÜNYAYI ANLA",
+   "category": "DÜNYA",
+   "hook": "Bir üyeye saldırı herkese saldırı sayılır mı?",
+   "title": "NATO 5. madde mantığı",
+   "slides": [
+    {
+     "head": "Ortak savunma",
+     "body": "NATO'nun kuruluş antlaşması olan Washington Antlaşması'nın 5. maddesi, bir üyeye yönelik silahlı saldırının tüm üyelere yönelik sayılacağını belirtir."
+    },
+    {
+     "head": "Yanıt şekli üyeye bağlı",
+     "body": "Madde, her üyenin gerekli gördüğü eylemi yapacağını söyler; bu askeri güç de olabilir. Ne yapılacağı tek tek yazılmaz, otomatik bir müdahale öngörülmez."
+    },
+    {
+     "head": "Caydırıcılık",
+     "body": "Maddenin temel amacı caydırıcılıktır. Saldırgan, tek bir ülkeyle değil ittifakın tamamıyla karşılaşabileceğini hesaba katar."
+    },
+    {
+     "head": "Siyasi irade belirleyici",
+     "body": "Madde bir saldırının ittifaka yönelik sayılmasını sağlar. Somut yanıtın biçimi ise üyelerin kendi kararına ve ittifak içindeki istişareye dayanır."
+    }
+   ],
+   "takeaway": "5. madde, ittifakın bir üye için ortak durma taahhüdüdür.",
+   "question": "Caydırıcılık için ittifak mı, bağımsız savunma mı?",
+   "hashtags": [
+    "#nato",
+    "#dünya",
+    "#savunma"
+   ]
+  },
+  {
+   "id": "dun-ab-karar",
+   "series": "DÜNYAYI ANLA",
+   "category": "DÜNYA",
+   "hook": "Avrupa Birliği kararları kim veriyor?",
+   "title": "AB nasıl karar alır?",
+   "slides": [
+    {
+     "head": "Üç ana kurum",
+     "body": "AB kararlarında Avrupa Komisyonu öneri hazırlar, Avrupa Parlamentosu ve üye devletleri temsil eden Konsey ise bu öneriyi görüşüp karara bağlar."
+    },
+    {
+     "head": "Komisyonun rolü",
+     "body": "Komisyon yasa önerme yetkisine sahiptir ve kabul edilen kuralların uygulanmasını izler. Birliğin yürütme kolu gibi çalışır."
+    },
+    {
+     "head": "Parlament ve Konsey",
+     "body": "Halkın seçtiği milletvekillerinden oluşan Parlament ile üye hükümetleri temsil eden Konsey, çoğu alanda birlikte karar verir."
+    },
+    {
+     "head": "Yavaş ama geniş uzlaşı",
+     "body": "Çok sayıda ülkeyi ikna etmek zaman alır. Konular, oy çokluğu veya oybirliği gibi farklı kurallarla karara bağlanır. Bu yavaşlık, uzlaşının bedelidir."
+    }
+   ],
+   "takeaway": "AB'de kararlar, öneren ve onaylayan kurumların ortak işidir.",
+   "question": "Hızlı karar mı, geniş uzlaşı mı daha değerli?",
+   "hashtags": [
+    "#ab",
+    "#avrupa",
+    "#dünya"
+   ]
+  },
+  {
+   "id": "dun-g20",
+   "series": "DÜNYAYI ANLA",
+   "category": "DÜNYA",
+   "hook": "Dünya ekonomisinin büyükleri neden toplanır?",
+   "title": "G20 nedir?",
+   "slides": [
+    {
+     "head": "Büyük ekonomiler",
+     "body": "G20, dünyanın büyük ekonomilerini bir araya getiren bir forumdur. Gelişmiş ve gelişmekte olan ülkeler bir arada yer alır."
+    },
+    {
+     "head": "Amaç",
+     "body": "Küresel ekonomik istikrar, finansal düzenleme ve kalkınma gibi konularda ortak tutum geliştirmeye çalışır."
+    },
+    {
+     "head": "Bağlayıcı mı?",
+     "body": "G20 bir kurum gibi bağlayıcı karar almaz. Alınan taahhütler, üyelerin kendi iradesiyle uygulanır. Etkisi daha çok siyasi ve ekonomik sinyalden gelir."
+    },
+    {
+     "head": "Neden önemli?",
+     "body": "Üyeler dünya üretiminin ve ticaretinin büyük bölümünü temsil eder. Bu yüzden zirve mesajları piyasalar ve diplomasi için takip edilir."
+    }
+   ],
+   "takeaway": "G20, büyük ekonomilerin koordinasyon masasıdır.",
+   "question": "Küresel sorunlarda forum mu, bağlayıcı kural mı?",
+   "hashtags": [
+    "#g20",
+    "#dünyaekonomisi",
+    "#dünya"
+   ]
+  },
+  {
+   "id": "dun-opec",
+   "series": "DÜNYAYI ANLA",
+   "category": "DÜNYA",
+   "hook": "Petrol fiyatını kimler etkiler?",
+   "title": "OPEC nedir?",
+   "slides": [
+    {
+     "head": "Üretici ülkeler",
+     "body": "OPEC, petrol üreten ülkelerin kurduğu bir örgüttür. Üyeler üretim politikalarını koordine etmeyi amaçlar."
+    },
+    {
+     "head": "Arzı ayarlamak",
+     "body": "Üretimi artırmak veya azaltmak piyasadaki petrol arzını değiştirir. Arz ve talep dengesi fiyatı etkileyen temel unsurdur."
+    },
+    {
+     "head": "Tek belirleyici değil",
+     "body": "Fiyatı yalnızca OPEC belirlemez. OPEC dışı üreticiler, küresel talep ve ekonomik gelişmeler de belirleyici rol oynar."
+    },
+    {
+     "head": "Neden izlenir?",
+     "body": "Petrol, ulaşım ve üretim maliyetlerini etkiler. Bu yüzden OPEC toplantıları enerji ve ekonomi gündeminin yakından takip edilen başlığıdır."
+    }
+   ],
+   "takeaway": "OPEC, üretim kararlarıyla petrol arzını yönlendirmeye çalışır.",
+   "question": "Petrol fiyatını OPEC mi, küresel talep mi daha çok belirler?",
+   "hashtags": [
+    "#opec",
+    "#petrol",
+    "#enerji"
+   ]
+  },
+  {
+   "id": "dun-imf",
+   "series": "DÜNYAYI ANLA",
+   "category": "DÜNYA",
+   "hook": "IMF kimlere, neden kredi verir?",
+   "title": "IMF ne yapar?",
+   "slides": [
+    {
+     "head": "Küresel kurum",
+     "body": "Uluslararası Para Fonu, üye ülkelerin ekonomik istikrarını desteklemek için kurulmuş bir uluslararası finans kurumudur. Merkezi Washington'dadır."
+    },
+    {
+     "head": "Üç ana iş",
+     "body": "Ekonomileri izler, ihtiyaç duyan üyelere finansman sağlar ve ülkelere teknik destek ile eğitim verir."
+    },
+    {
+     "head": "Şartlı destek",
+     "body": "Finansman genellikle ekonomik program ve reform taahhütleriyle birlikte verilir. Bu şartlar zaman zaman tartışma konusu olur."
+    },
+    {
+     "head": "Kaynağı kim?",
+     "body": "Fonun kaynağı üyelerin katkı paylarıdır. Her ülkenin payı, ekonomik büyüklüğüne göre belirlenir. Oy gücü de bu paya göre değişir."
+    }
+   ],
+   "takeaway": "IMF, ekonomik sıkıntıdaki üyelere şartlı finansman ve tavsiye sunar.",
+   "question": "IMF finansmanı genellikle şartlı mı, şartsız mı verilir?",
+   "hashtags": [
+    "#imf",
+    "#dünyaekonomisi",
+    "#dünya"
+   ]
+  },
+  {
+   "id": "dun-merkez-bankasi-bagimsizlik",
+   "series": "DÜNYAYI ANLA",
+   "category": "DÜNYA",
+   "hook": "Merkez bankası bağımsızlığı neden tartışılır?",
+   "title": "Merkez bankası bağımsızlığı",
+   "slides": [
+    {
+     "head": "Savunanların gerekçesi",
+     "body": "Savunanlara göre seçim dönemlerinde faizi düşürüp talebi canlandırmak cazip olabilir, ancak bu uzun vadede enflasyon riskini artırabilir."
+    },
+    {
+     "head": "Bağımsızlığın amacı",
+     "body": "Merkez bankasının siyasi baskıdan uzak, uzun vadeli hedeflere göre karar vermesi amaçlanır. Hedef genellikle fiyat istikrarıdır."
+    },
+    {
+     "head": "Hesap verebilirlik",
+     "body": "Bağımsızlık sınırsız yetki demek değildir. Banka hedeflerini kamuoyuna açıklar ve kararlarının gerekçesini şeffaf biçimde paylaşır."
+    },
+    {
+     "head": "İki farklı bakış",
+     "body": "Savunanlar güvenin ve beklentilerin böylece çıpalandığını söyler. Eleştirenler ise seçilmişlerin ekonomi politikasındaki sorumluluğunun azalabileceğini belirtir."
+    }
+   ],
+   "takeaway": "Bağımsızlık, para politikasını kısa vadeli siyasi baskıdan korumayı hedefler.",
+   "question": "Para politikasında bağımsızlık mı, hükümetle koordinasyon mu?",
+   "hashtags": [
+    "#merkezbankası",
+    "#ekonomi",
+    "#dünya"
+   ]
+  },
+  {
+   "id": "dun-yaptirim",
+   "series": "DÜNYAYI ANLA",
+   "category": "DÜNYA",
+   "hook": "Yaptırımlar bir ülkeyi nasıl etkiler?",
+   "title": "Yaptırım nasıl işler?",
+   "slides": [
+    {
+     "head": "Baskı aracı",
+     "body": "Yaptırım, bir ülkenin veya kişinin davranışını değiştirmek için uygulanan ekonomik veya siyasi kısıtlamalardır. Güç kullanmadan baskı kurmanın bir yoludur."
+    },
+    {
+     "head": "Türleri",
+     "body": "Ticaret kısıtlamaları, finansal sistemden dışlama, varlık dondurma ve seyahat yasakları sık görülen yaptırım türleridir."
+    },
+    {
+     "head": "Etki alanı",
+     "body": "Yaptırımlar hedef ülkenin gelirini ve finansmana erişimini daraltabilir. Etkisi, ülkenin ekonomik yapısına ve alternatif ortaklarına bağlıdır."
+    },
+    {
+     "head": "Tartışmalı sonuçlar",
+     "body": "Bazen hedeflenenden çok sıradan halkı etkileyebilir. Bu yüzden etkinliği ve insani sonuçları sık sık tartışılır."
+    }
+   ],
+   "takeaway": "Yaptırım, ekonomik baskıyla davranış değiştirmeyi hedefler.",
+   "question": "Baskı için yaptırım mı, diplomasi mi?",
+   "hashtags": [
+    "#yaptırım",
+    "#diplomasi",
+    "#dünya"
+   ]
+  },
+  {
+   "id": "dun-secim-sistemleri",
+   "series": "DÜNYAYI ANLA",
+   "category": "DÜNYA",
+   "hook": "Oylar sandalyeye nasıl dönüşür?",
+   "title": "Dar bölge ve nispi sistem",
+   "slides": [
+    {
+     "head": "Dar bölge",
+     "body": "Dar bölge sisteminde her seçim çevresinden en çok oy alan aday kazanır. Sonuç, bölgesel temsile dayanır ve genelde iki büyük tarafı öne çıkarır."
+    },
+    {
+     "head": "Nispi temsil",
+     "body": "Nispi sistemde partiler aldıkları oy oranına yakın sayıda temsilci kazanır. Küçük partilerin meclise girme şansı artar. Ancak ülkelerdeki baraj kuralları bu oranı değiştirebilir."
+    },
+    {
+     "head": "Güçlü ve zayıf yönler",
+     "body": "Dar bölge istikrarlı çoğunluk üretebilir ama oyların bir kısmı karşılıksız kalabilir. Nispi sistem çeşitliliği yansıtır ama koalisyon gerektirebilir."
+    },
+    {
+     "head": "Karma modeller",
+     "body": "Bazı ülkeler iki sistemin unsurlarını birleştirir. Baraj ve seçim çevresi büyüklüğü sonucu önemli ölçüde değiştirir."
+    }
+   ],
+   "takeaway": "Seçim sistemi, aynı oyların farklı sandalye sonuçları doğurmasını sağlar.",
+   "question": "İstikrar için dar bölge mi, temsil için nispi mi?",
+   "hashtags": [
+    "#seçim",
+    "#demokrasi",
+    "#dünya"
+   ]
+  },
+  {
+   "id": "dun-bogazlar",
+   "series": "DÜNYAYI ANLA",
+   "category": "DÜNYA",
+   "hook": "Boğazlardan geçiş kurallara neden bağlıdır?",
+   "title": "Boğazlar ve Montrö mantığı",
+   "slides": [
+    {
+     "head": "Stratejik geçit",
+     "body": "Boğazlar, iki denizi birbirine bağlayan dar su yollarıdır. Ticaret ve deniz hareketliliği açısından büyük öneme sahiptir."
+    },
+    {
+     "head": "Montrö'nün amacı",
+     "body": "Montrö Sözleşmesi, Türk Boğazları'ndan gemi geçişlerini düzenleyen uluslararası bir anlaşmadır. Barış zamanında ticaret gemilerine geçiş serbestliği tanır."
+    },
+    {
+     "head": "Savaş gemileri",
+     "body": "Savaş gemileri için tonaj ve süre gibi sınırlamalar bulunur. Amaç, bölgede dengeyi korumaktır. Karadeniz'e kıyısı olmayan ülkeler için kurallar daha da sıkıdır."
+    },
+    {
+     "head": "Neden önemli?",
+     "body": "Sözleşme, hem seyrüsefer serbestliği hem de kıyı devletinin güvenliği arasında bir denge kurmaya çalışır. Bu denge, sözleşmenin ana fikridir."
+    }
+   ],
+   "takeaway": "Boğaz rejimleri, serbest ticaret ile güvenlik arasında denge kurar.",
+   "question": "Geçiş serbestliği mi, kıyı güvenliği mi öncelikli?",
+   "hashtags": [
+    "#boğazlar",
+    "#montrö",
+    "#dünya"
+   ]
+  },
+  {
+   "id": "dun-tedarik-zinciri",
+   "series": "DÜNYAYI ANLA",
+   "category": "DÜNYA",
+   "hook": "Bir ürün sofranıza gelene dek kaç ülke dolaşır?",
+   "title": "Küresel tedarik zinciri",
+   "slides": [
+    {
+     "head": "Üretim parçalanır",
+     "body": "Bir ürünün hammaddesi, parçaları ve montajı farklı ülkelerde yapılabilir. Şirketler maliyet ve uzmanlık için bu yolu seçer."
+    },
+    {
+     "head": "Verimlilik kazancı",
+     "body": "Her ülke avantajlı olduğu alanda üretince maliyetler düşer ve ürünler daha ucuza ulaşır. Bu, küresel ticaretin temel mantığıdır ve tüketiciye de yansır."
+    },
+    {
+     "head": "Kırılganlık",
+     "body": "Bir halkadaki aksama bütün zinciri yavaşlatabilir. Liman tıkanıklığı, savaş veya doğal afet fiyat ve stokları etkileyebilir."
+    },
+    {
+     "head": "Yeni eğilim",
+     "body": "Şirketler riski azaltmak için tedarikçilerini çeşitlendiriyor veya üretimi yakına taşıyor. Bu da maliyet ve güvenlik arasında bir denge kurar."
+    }
+   ],
+   "takeaway": "Tedarik zinciri verimlilik sağlar, ama kırılganlık da yaratır.",
+   "question": "Ucuz küresel zincir mi, güvenli yerel üretim mi?",
+   "hashtags": [
+    "#tedarikzinciri",
+    "#küreselleşme",
+    "#dünya"
+   ]
+  },
+  {
+   "id": "dun-cop",
+   "series": "DÜNYAYI ANLA",
+   "category": "DÜNYA",
+   "hook": "İklim zirveleri gerçekte ne karara bağlar?",
+   "title": "COP iklim zirveleri",
+   "slides": [
+    {
+     "head": "COP ne demek?",
+     "body": "COP, taraflar konferansı demektir. BM İklim Değişikliği Çerçeve Sözleşmesi'ne taraf ülkeler düzenli olarak bir araya gelir."
+    },
+    {
+     "head": "Neler konuşulur?",
+     "body": "Sera gazı salımlarının azaltılması, iklime uyum ve gelişmekte olan ülkelere finansman gibi konular gündemdedir."
+    },
+    {
+     "head": "Karar süreci",
+     "body": "Kararlar genellikle tüm tarafların uzlaşısıyla alınır. Bu nedenle metinler uzun pazarlıklarla şekillenir."
+    },
+    {
+     "head": "Uygulama sorunu",
+     "body": "Taahhütlerin uygulanması ülkelerin kendi politikalarına bağlıdır. Bu yüzden zirvelerin etkisi, sonraki adımlarla ölçülür."
+    }
+   ],
+   "takeaway": "İklim zirveleri, ortak hedefler için yapılan uzun bir pazarlıktır.",
+   "question": "İklim için yaptırım mı, teşvik mi daha etkili?",
+   "hashtags": [
+    "#cop",
+    "#iklim",
+    "#dünya"
+   ]
+  },
+  {
+   "id": "gun-deprem-cantasi",
+   "series": "GÜNDEM REHBERİ",
+   "category": "GÜNDEM",
+   "hook": "Deprem çantasında neler bulunmalı?",
+   "title": "Deprem çantası rehberi",
+   "slides": [
+    {
+     "head": "Temel malzemeler",
+     "body": "Su, uzun ömürlü yiyecek, el feneri, yedek pil ve düdük çantanın temelidir. Hafif ve kolay taşınır bir çanta seçin. Çanta ailedeki herkesin ihtiyacına göre hazırlanmalıdır."
+    },
+    {
+     "head": "Sağlık ve belgeler",
+     "body": "İlk yardım malzemesi, düzenli kullanılan ilaçlar ve kimlik fotokopileri eklenmelidir. Belgeleri su geçirmez bir kılıfta saklayın."
+    },
+    {
+     "head": "İletişim araçları",
+     "body": "Şarj cihazı, yedek güç bankası ve pilli bir radyo haberleşme için önemlidir. Acil durum telefon numaralarını kâğıda da yazın."
+    },
+    {
+     "head": "Kolay ulaşılır olsun",
+     "body": "Çantayı çıkışa yakın, kolay ulaşılan bir yerde tutun. Yiyecek ve ilaçların son kullanma tarihini düzenli olarak kontrol edin."
+    }
+   ],
+   "takeaway": "Hazır bir çanta, kritik ilk saatlerde zaman kazandırır.",
+   "question": "Çantayı kapı yanında mı, yatak odasında mı tutmak daha pratik?",
+   "hashtags": [
+    "#depremçantası",
+    "#afet",
+    "#hazırlık"
+   ]
+  },
+  {
+   "id": "gun-deprem-aninda",
+   "series": "GÜNDEM REHBERİ",
+   "category": "GÜNDEM",
+   "hook": "Sarsıntı başladığında ilk ne yapılmalı?",
+   "title": "Deprem anında ne yapmalı?",
+   "slides": [
+    {
+     "head": "Çök, kapan, tutun",
+     "body": "Sarsıntı sırasında yere çökün, başınızı ve boynunuzu koruyun ve sağlam bir mobilyanın yanında beklemeye çalışın. Amaç, düşen nesnelerden korunmaktır."
+    },
+    {
+     "head": "Tehlikelerden uzak",
+     "body": "Cam, ayna, devrilebilecek eşya ve pencerelerden uzak durun. Asansörü kullanmayın ve sarsıntı bitmeden dışarı koşmaya çalışmayın."
+    },
+    {
+     "head": "Sarsıntı sonrası",
+     "body": "Sarsıntı durunca etrafı kontrol edin, gaz kokusu varsa açık alana çıkın. Artçı sarsıntılara karşı hazırlıklı olun."
+    },
+    {
+     "head": "Açık alanda",
+     "body": "Dışarıdaysanız binalardan, elektrik direklerinden ve duvarlardan uzak, açık bir alana geçin. Resmi duyuruları takip edin."
+    }
+   ],
+   "takeaway": "Sakin kalmak ve doğru hareket etmek hayat kurtarabilir.",
+   "question": "Sarsıntıda dışarı koşmak mı, çök-kapan-tutun mu doğrudur?",
+   "hashtags": [
+    "#deprem",
+    "#afet",
+    "#güvenlik"
+   ]
+  },
+  {
+   "id": "gun-bilgi-teyit",
+   "series": "GÜNDEM REHBERİ",
+   "category": "GÜNDEM",
+   "hook": "Gördüğünüz haber gerçek mi, nasıl anlarsınız?",
+   "title": "Haber nasıl teyit edilir?",
+   "slides": [
+    {
+     "head": "Kaynağa bak",
+     "body": "Haberi ilk kimin yayımladığını bulun. Kaynağı belirsiz, imzasız veya tanınmayan hesaplardan gelen iddialara temkinli yaklaşın."
+    },
+    {
+     "head": "Birden çok kaynak",
+     "body": "Aynı bilgiyi birbirinden bağımsız birden çok güvenilir kaynak veriyor mu, kontrol edin. Tek kaynaklı iddialar yanıltıcı olabilir."
+    },
+    {
+     "head": "Görseli sorgula",
+     "body": "Fotoğraf ve videolar farklı bir olaydan veya eski bir tarihten olabilir. Ters görsel arama bu kontrolde işe yarar. Bağlamdan koparılmış görüntü yanıltıcıdır."
+    },
+    {
+     "head": "Duyguya dikkat",
+     "body": "Öfke ya da korku uyandıran içerikler hızla yayılır. Paylaşmadan önce durup doğrulamak yanlış bilginin yayılmasını azaltır."
+    }
+   ],
+   "takeaway": "Paylaşmadan önce kaynağa ve tarihe bakın.",
+   "question": "Önce paylaşmak mı, önce doğrulamak mı?",
+   "hashtags": [
+    "#dezenformasyon",
+    "#teyit",
+    "#medyaokuryazarlığı"
+   ]
+  },
+  {
+   "id": "gun-resmi-kaynak",
+   "series": "GÜNDEM REHBERİ",
+   "category": "GÜNDEM",
+   "hook": "Resmi kaynağı taklitlerinden nasıl ayırırsınız?",
+   "title": "Resmi kaynak nasıl ayırt edilir?",
+   "slides": [
+    {
+     "head": "Alan adı kontrolü",
+     "body": "Türkiye'de kamu kurumlarının web siteleri genellikle gov.tr uzantısıyla biter. Adreste yazım hatası veya fazladan eklenti varsa dikkatli olun."
+    },
+    {
+     "head": "Doğrulanmış hesap",
+     "body": "Sosyal medyada kurumların hesaplarına resmi sitelerindeki bağlantıdan ulaşın. İsmi benzeyen sahte hesaplar çok yaygındır."
+    },
+    {
+     "head": "Tutarlı duyuru",
+     "body": "Önemli bir duyuru, kurumun diğer resmi kanallarında da yer alır. Tek yerde görünen sansasyonel bir duyuru şüphe uyandırmalıdır."
+    },
+    {
+     "head": "Kişisel veri istemez",
+     "body": "Resmi kurumlar mesaj yoluyla şifre veya kart bilgisi istemez. Şüphe duyarsanız kurumu resmi numarasından arayın."
+    }
+   ],
+   "takeaway": "Resmi bilgiyi doğrudan kurumun kendi kanalından teyit edin.",
+   "question": "Haberi aracıdan mı, doğrudan kurumdan mı okumalı?",
+   "hashtags": [
+    "#resmikaynak",
+    "#doğrulama",
+    "#medyaokuryazarlığı"
+   ]
+  },
+  {
+   "id": "gun-kisisel-veri",
+   "series": "GÜNDEM REHBERİ",
+   "category": "GÜNDEM",
+   "hook": "Kişisel verileriniz kimin elinde?",
+   "title": "Kişisel verilerin korunması",
+   "slides": [
+    {
+     "head": "Kişisel veri nedir?",
+     "body": "Ad, telefon, adres, kimlik numarası ve konum gibi sizi belirleyebilen her bilgi kişisel veridir. Yanlış ellerde kötüye kullanılabilir."
+    },
+    {
+     "head": "İzin ve amaç",
+     "body": "Verinizi toplayan kuruluş, bunu hangi amaçla kullandığını açıklamalıdır. Genel mantık, verinin yalnızca belirtilen amaçla işlenmesidir."
+    },
+    {
+     "head": "Haklarınız",
+     "body": "Bir kuruluşun hakkınızda hangi verileri tuttuğunu öğrenme ve yanlış verilerin düzeltilmesini isteme gibi haklarınız bulunur."
+    },
+    {
+     "head": "Kendiniz koruyun",
+     "body": "Gereksiz yere bilgi paylaşmayın, uygulama izinlerini gözden geçirin ve güçlü parolalar kullanın."
+    }
+   ],
+   "takeaway": "Verinizi kime ve neden verdiğinizi bilmek ilk korumadır.",
+   "question": "Uygulama izinlerini okumak mı, hızlıca geçmek mi?",
+   "hashtags": [
+    "#kişiselveri",
+    "#gizlilik",
+    "#güvenlik"
+   ]
+  },
+  {
+   "id": "gun-oy-kullanma",
+   "series": "GÜNDEM REHBERİ",
+   "category": "GÜNDEM",
+   "hook": "Sandıkta oy verme süreci nasıl işler?",
+   "title": "Oy kullanma süreci",
+   "slides": [
+    {
+     "head": "Seçmen listesi",
+     "body": "Oy kullanabilmek için seçmen listesinde kayıtlı olmak gerekir. Listeleri ve sandık yerinizi resmi kanallardan önceden kontrol edin."
+    },
+    {
+     "head": "Sandık başında",
+     "body": "Sandık görevlileri kimliğinizi doğrular ve listede adınızı kontrol eder. Ardından oy pusulası ve mühür size verilir."
+    },
+    {
+     "head": "Gizli oy",
+     "body": "Oy, perde arkasında gizlice kullanılır. Kimse sizi yönlendiremez veya tercihinizi öğrenmeye zorlayamaz. Gizlilik, serbest iradenin teminatıdır."
+    },
+    {
+     "head": "Sayım ve tutanak",
+     "body": "Oylar sandık kurulunda, gözlemcilerin de görebileceği şekilde sayılır ve tutanakla kayıt altına alınır. Bu şeffaflık sonuca güveni artırır."
+    }
+   ],
+   "takeaway": "Oy gizli, sayım açık, süreç tutanakla kayıt altındadır.",
+   "question": "Sandık yerinizi mi, seçmen listesindeki kaydınızı mı önce kontrol etmelisiniz?",
+   "hashtags": [
+    "#seçim",
+    "#oy",
+    "#demokrasi"
+   ]
+  }
+ ]
+}

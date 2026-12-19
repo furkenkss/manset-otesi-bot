@@ -23,6 +23,9 @@ on:
     - cron: '30 15 * * *'  # 18:30 TSI Piyasalar Kapanış
     - cron: '15 17 * * *'  # 20:15 TSI Haber Post
     - cron: '10 20 * * *'  # 23:10 TSI Haber Post
+    # ÖZGÜN BİLGİ CAROUSEL'I (2/gün, telifsiz, original_content.py) — mevcut paylaşımlara EK
+    - cron: '20 6 * * *'   # 09:20 TSI Özgün carousel (sabah)
+    - cron: '40 18 * * *'  # 21:40 TSI Özgün carousel (akşam)
     # STORY (12 zamanlı + ayna Story'ler, max 16/gün)
     - cron: '37 4 * * *'   # 07:37 TSI Günün Manşetleri carousel'ı (post; eski statik Sabah Brifingi kaldırıldı)
     - cron: '15 8 * * *'   # 11:15 TSI
@@ -51,6 +54,12 @@ on:
           - post
           - story
           - breaking
+          - original
+      slot:
+        description: 'Zamanlı tetikleme slotu (cron-job.org doldurur; elle çalıştırırken BOŞ bırak)'
+        required: false
+        default: ''
+        type: string
       dry_run:
         description: 'Deneme modu: her şeyi üret ama Instagram''a GÖNDERME'
         required: false
@@ -86,10 +95,20 @@ jobs:
 
       - name: Determine mode
         id: meta
+        env:
+          IN_SLOT: ${{ inputs.slot }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          case "$IN_SLOT" in ''|auto|[0-9][0-9][0-9][0-9]) ;; *) echo "::error::Geçersiz slot: $IN_SLOT"; exit 1 ;; esac
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "$IN_SLOT" ]; then
+            # cron-job.org zamanlı tetikleme: zamanlanmış tur gibi davran (limitler + doğal gecikme + slot kilidi)
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+            echo "skip_jitter=0" >> "$GITHUB_OUTPUT"
+            echo "slot=$IN_SLOT" >> "$GITHUB_OUTPUT"
+            echo "title=ZAMANLI [${{ inputs.mode }}]" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
             echo "skip_jitter=1" >> "$GITHUB_OUTPUT"
+            echo "slot=" >> "$GITHUB_OUTPUT"
             echo "title=MANUEL [${{ inputs.mode }}]" >> "$GITHUB_OUTPUT"
           else
             C="${{ github.event.schedule }}"
@@ -98,12 +117,21 @@ jobs:
                 echo "mode=reel" >> "$GITHUB_OUTPUT"; echo "title=REEL" >> "$GITHUB_OUTPUT" ;;
               '37 4 * * *'|'30 7 * * *'|'0 9 * * *'|'0 11 * * *'|'30 13 * * *'|'30 15 * * *'|'15 17 * * *'|'10 20 * * *')
                 echo "mode=post" >> "$GITHUB_OUTPUT"; echo "title=POST" >> "$GITHUB_OUTPUT" ;;
+              '20 6 * * *'|'40 18 * * *')
+                echo "mode=original" >> "$GITHUB_OUTPUT"; echo "title=ÖZGÜN CAROUSEL" >> "$GITHUB_OUTPUT" ;;
               '0 */2 * * *')
                 echo "mode=breaking" >> "$GITHUB_OUTPUT"; echo "title=SON DAKİKA TARAMASI" >> "$GITHUB_OUTPUT" ;;
               *)
                 echo "mode=story" >> "$GITHUB_OUTPUT"; echo "title=STORY" >> "$GITHUB_OUTPUT" ;;
             esac
             echo "skip_jitter=0" >> "$GITHUB_OUTPUT"
+            # Slot kimliği = cron'un UTC saat+dakikası (cron-job.org işleri aynı kimliği gönderir; ilk gelen çalışır)
+            if [ "$C" = '0 */2 * * *' ]; then
+              echo "slot=auto" >> "$GITHUB_OUTPUT"
+            else
+              set -f; set -- $C; set +f
+              printf 'slot=%02d%02d\n' "$2" "$1" >> "$GITHUB_OUTPUT"
+            fi
           fi
 
       - name: Run News Bot
@@ -118,6 +146,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           FORCE_MODE: ${{ steps.meta.outputs.mode }}
           SKIP_JITTER: ${{ steps.meta.outputs.skip_jitter }}
+          RUN_SLOT: ${{ steps.meta.outputs.slot }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           # Opsiyonel repo degiskenleri (Settings > Variables > Actions); bos ise kod varsayilani kullanilir
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
