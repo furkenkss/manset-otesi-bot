@@ -2,7 +2,7 @@
 """
 telegram_sync.py — Telegram'dan GitHub kod güncelleme + workflow kontrol köprüsü.
 
-Desteklenen komutlar (sadece izinli TELEGRAM_CHAT_ID hesabından):
+Desteklenen komutlar (sadece izinli TELEGRAM_CHAT_ID hesabından, ozel sohbette):
   - /durum                                -> Köprü durumunu ve komut listesini gösterir
   - /yardim                               -> Kısa yardım metni
   - /son                                  -> Her iki botun son Action çalışma durumunu getirir
@@ -261,8 +261,16 @@ def process_updates(
         if uid > max_id:
             max_id = uid
         msg = upd.get("message") or {}
-        chat_id = str((msg.get("chat") or {}).get("id", ""))
-        if chat_id != str(allowed_chat_id):
+        chat = msg.get("chat") or {}
+        chat_id = str(chat.get("id", ""))
+        sender_id = str((msg.get("from") or {}).get("id", ""))
+        # Yalnizca ozel sohbet (private) ve gonderen == izinli hesap. Grup/kanal id'si
+        # verilmis olsa bile uyelerden biri kod commit edemez veya workflow tetikleyemez.
+        if (
+            chat.get("type") != "private"
+            or chat_id != str(allowed_chat_id)
+            or sender_id != str(allowed_chat_id)
+        ):
             continue  # Yetkisiz kullanıcı -> sessizce atla
 
         processed += 1
