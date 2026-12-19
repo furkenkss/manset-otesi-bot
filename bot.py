@@ -2027,12 +2027,40 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
     ], check=True)
 
 
+def _photo_base_layer(im, W: int, H: int, photo_window_end: float = 0.36) -> Image.Image:
+    """Fotoğraf katmanı. Fotoğraf tam ekrana sığdırılırken çok büyütülecekse (yatay 620x350 haber fotoğrafını
+    dikey Story'ye doldurmak ~5x büyütme demek, sonuç bulanık) bunun yerine fotoğrafı üstte kendi oranında tam
+    genişlikte gösterir; arkasına aynı fotoğrafın bulanık ve koyulaştırılmış hâlini koyar (Reels düzeni)."""
+    from PIL import ImageFilter, ImageEnhance
+    rgb = ImageOps.exif_transpose(im).convert("RGB")
+    w, h = rgb.size
+    full_scale = max(W / max(w, 1), H / max(h, 1))
+    if full_scale <= 1.6:
+        return ImageOps.fit(rgb, (W, H), method=Image.Resampling.LANCZOS)
+    backdrop = ImageOps.fit(rgb, (W // 4, H // 4), method=Image.Resampling.BILINEAR)
+    backdrop = backdrop.filter(ImageFilter.GaussianBlur(10)).resize((W, H), Image.Resampling.BICUBIC)
+    backdrop = ImageEnhance.Brightness(backdrop).enhance(0.45)
+    target_h = int(H * (photo_window_end + 0.08))
+    native_h = int(W * h / max(w, 1))
+    hero_h = max(int(H * 0.28), min(target_h, native_h))
+    hero = ImageOps.fit(rgb, (W, hero_h), method=Image.Resampling.LANCZOS, centering=(0.5, 0.3))
+    hero = ImageEnhance.Sharpness(hero).enhance(1.12)
+    # Fotoğrafın alt kenarı bulanık fona yumuşak geçsin
+    mask = Image.new("L", (W, hero_h), 255)
+    fade = max(1, int(hero_h * 0.22))
+    md = ImageDraw.Draw(mask)
+    for i in range(fade):
+        md.line([(0, hero_h - fade + i), (W, hero_h - fade + i)], fill=int(255 * (1 - (i + 1) / fade)))
+    backdrop.paste(hero, (0, 0), mask)
+    return backdrop
+
+
 def compose_photo_background(W: int, H: int, bg_image: Path | None, photo_window_end: float = 0.36) -> Image.Image:
     """Haber fotoğrafını arka plana yerleştirir; üst ve alt yazı alanlarına okunaklı koyu degrade uygular."""
     if bg_image and bg_image.exists():
         try:
             with Image.open(bg_image) as im:
-                base = ImageOps.fit(im.convert("RGB"), (W, H), method=Image.Resampling.LANCZOS).convert("RGBA")
+                base = _photo_base_layer(im, W, H, photo_window_end).convert("RGBA")
             overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ov_draw = ImageDraw.Draw(overlay)
             top_end = int(H * 0.18)
