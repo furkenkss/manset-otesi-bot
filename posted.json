@@ -159,13 +159,13 @@
       "breaking": 2
     },
     "2026-12-19": {
-      "reels": 12,
+      "reels": 13,
       "posts": 2,
       "stories": 10,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T22:26:54.339167+03:00",
+  "last_post_iso": "2026-12-19T22:26:46.506124+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
   "last_source": "Diken",
   "last_category": "GÜNDEM",
@@ -177,8 +177,8 @@
     "DÜNYA",
     "GÜNDEM"
   ],
-  "last_music_style": "breaking_pulse",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "night_news",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
