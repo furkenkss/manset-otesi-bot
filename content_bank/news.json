@@ -1919,6 +1919,806 @@
     "#oy",
     "#demokrasi"
    ]
+  },
+  {
+   "id": "dy-sarj-pil",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "TEKNOLOJİ",
+   "hook": "Telefon gece şarjda kalırsa pil bozulur mu?",
+   "title": "Gece boyu şarj efsanesi",
+   "slides": [
+    {
+     "head": "Kısa cevap: Yanlış",
+     "body": "Modern telefonlar pil dolunca şarj akımını keser. Gece boyunca şarjda kalmak tek başına pili hemen öldürmez, asıl sorun uzun süren ısınmadır."
+    },
+    {
+     "head": "Isı asıl düşmandır",
+     "body": "Lityum pillerde yüksek sıcaklık ve uzun süre tam dolu bekleme pil sağlığını zamanla azaltır. Yastık altı ya da battaniye içi gibi havasız yerler bu etkiyi büyütür."
+    },
+    {
+     "head": "Pratik çözüm",
+     "body": "Telefonu sert bir yüzeyde ve havalandırılan bir yerde şarj edin. Pil koruma ya da optimize şarj özelliği varsa açmak, dolu bekleme süresini kısaltmaya yardımcı olur."
+    },
+    {
+     "head": "Özet",
+     "body": "Gece şarjı çoğu zaman sorun değildir; önemli olan telefonun aşırı ısınmamasıdır. Isıyı kontrol eden küçük bir düzen pil ömrünü korumanın en kolay yoludur."
+    }
+   ],
+   "takeaway": "Gece şarjı kabul edilebilir; sıcaklığı düşük tutmak asıl kuraldır.",
+   "question": "Gece şarjı yastık altında mı, masa üstünde mı?",
+   "hashtags": [
+    "#teknoloji",
+    "#pil",
+    "#bilgi"
+   ]
+  },
+  {
+   "id": "dy-ucak-modu",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "TEKNOLOJİ",
+   "hook": "Uçak modu telefonun pilini gerçekten korur mu?",
+   "title": "Uçak modunun pil sırrı",
+   "slides": [
+    {
+     "head": "Kısa cevap: Kısmen doğru",
+     "body": "Uçak modu, hücresel ağ ve kablosuz bağlantı aramalarını durdurur. Zayıf sinyalli yerlerde bu aramalar sürekli enerji harcadığı için pil daha az tükenebilir."
+    },
+    {
+     "head": "Her durumda işe yaramaz",
+     "body": "Sinyal kapalıyken de ekran, arka plan uygulamaları ve konum servisleri çalışmaya devam edebilir. Bu yüzden uçak modu tek başına büyük bir tasarruf sağlamayabilir."
+    },
+    {
+     "head": "Asıl etki nerede?",
+     "body": "Sinyalin zayıf olduğu bölgelerde ya da uyku sırasında uçak modu bekleme tüketimini belirgin biçimde azaltabilir. Gündelik kullanımda parlaklık ve arka plan uygulamaları daha büyük fark yaratır."
+    },
+    {
+     "head": "Pratik not",
+     "body": "Uzun süre şarj olamayacağın bir yerdeysen uçak modu iyi bir seçenektir. Kısa molalarda bildirimleri ve arka plan yenilemeyi kısıtlamak ise daha kalıcı sonuç verir."
+    }
+   ],
+   "takeaway": "Uçak modu bazı durumlarda işe yarar, ama tek başına mucize değildir.",
+   "question": "Pil tasarrufunda uçak modu mu, düşük parlaklık mı?",
+   "hashtags": [
+    "#teknoloji",
+    "#telefon",
+    "#ipucu"
+   ]
+  },
+  {
+   "id": "dy-gizli-sekme",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "TEKNOLOJİ",
+   "hook": "Gizli sekme seni internette tamamen görünmez mi yapar?",
+   "title": "Gizli sekmenin gerçek sınırı",
+   "slides": [
+    {
+     "head": "Kısa cevap: Yanlış",
+     "body": "Gizli sekme, tarayıcının bu oturumdaki geçmişi, çerezleri ve bazı form bilgilerini oturum bitince saklamamasını sağlar. Cihazındaki gezinme izini sınırlar, ama hepsini silmez."
+    },
+    {
+     "head": "Kimler hâlâ görebilir?",
+     "body": "İnternet sağlayıcın, işyerinin veya okulun ağı, ziyaret ettiğin sitelerin kendisi ve giriş yaptığın hesabın platformu bağlantını görmeye devam edebilir."
+    },
+    {
+     "head": "Oturum açarsan iz kalır",
+     "body": "Gizli sekmede bir hesaba giriş yaparsan o hesabın etkinlik kayıtları tutulur. Tarayıcı dışındaki uygulamalar ve indirilen dosyalar da gizli modun kapsamında değildir."
+    },
+    {
+     "head": "Ne zaman işe yarar?",
+     "body": "Ortak bilgisayarda başkasının hesabını açık bırakmamak ya da cihazda gezinme izini azaltmak için pratiktir. Ağ düzeyinde gizlilik için ayrıca ek önlemler gerekir."
+    }
+   ],
+   "takeaway": "Gizli sekme cihazdaki izi azaltır, ama internet üzerindeki izi tamamen silmez.",
+   "question": "Ağdaki izi azaltmak için gizli sekme mi, VPN mi?",
+   "hashtags": [
+    "#teknoloji",
+    "#gizlilik",
+    "#bilgi"
+   ]
+  },
+  {
+   "id": "dy-hizli-sarj",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "TEKNOLOJİ",
+   "hook": "Hızlı şarj cihazı pili hemen bozar mı?",
+   "title": "Hızlı şarjın ısı etkisi",
+   "slides": [
+    {
+     "head": "Kısa cevap: Kısmen doğru",
+     "body": "Hızlı şarj daha fazla ısı üretir ve sıcaklık pil ömrünü zamanla etkileyebilir. Telefonlar sıcaklığı yönettiği için tek bir hızlı şarjın pili anında bozması beklenmez."
+    },
+    {
+     "head": "Sıcaklık asıl risk",
+     "body": "Telefon oyun oynarken ya da kalın bir kılıfın içinde şarj olurken ısınırsa pil daha çok yorulur. Bu durumda zararı hızlı şarj değil, birleşen sıcaklık koşulları artırır."
+    },
+    {
+     "head": "Ne yapmalı?",
+     "body": "Şarj sırasında telefonu kalın kılıftan ve yastıktan çıkarın. Isınan telefonu şarjdan ayırıp soğumasını beklemek, ısının birikmesini önler."
+    },
+    {
+     "head": "Özet",
+     "body": "Hızlı şarj tek başına bir felaket değildir. Sürekli aşırı ısıya maruz kalan pil ise yavaş yavaş yıpranır; sıcaklığa dikkat etmek kolay bir alışkanlıktır."
+    }
+   ],
+   "takeaway": "Hızlı şarj serbest, ama ısıyı düşük tutmak pil ömrünü korur.",
+   "question": "Pil için hızlı şarj mı, yavaş şarj mı?",
+   "hashtags": [
+    "#teknoloji",
+    "#pil",
+    "#ipucu"
+   ]
+  },
+  {
+   "id": "dy-parlaklik",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "TEKNOLOJİ",
+   "hook": "Ekran parlaklığını düşürmek pil tasarrufu sağlar mı?",
+   "title": "Ekran en büyük tüketici",
+   "slides": [
+    {
+     "head": "Kısa cevap: Doğru",
+     "body": "Ekran, çoğu akıllı telefonda en çok enerji harcayan bileşenlerden biridir. Parlaklığı düşürmek ya da otomatik parlaklığı açmak, aynı kullanımda pili daha uzun tutmaya yardımcı olur."
+    },
+    {
+     "head": "Koyu tema da yardımcı olabilir",
+     "body": "OLED ekranlarda siyah pikseller kapalı kaldığı için koyu renkler daha az enerji harcar. Bu etki her ekran tipinde aynı değildir, ama sistem ayarlarında kolayca denenebilir."
+    },
+    {
+     "head": "Öteki büyük tüketiciler",
+     "body": "Konum servisleri, sürekli arka plan yenileme ve yoğun ağ kullanımı da pil tüketimini artırır. Ekran ayarı tek başına yetmeyebilir, birkaç ayar birlikte daha çok fark yaratır."
+    },
+    {
+     "head": "Pratik başlangıç",
+     "body": "Pil bölümünden en çok enerji harcayan uygulamaları görebilirsin. Gerekmeyen uygulamaların arka plan erişimini kısıtlamak, ekran ayarından sonra en etkili adımdır."
+    }
+   ],
+   "takeaway": "Ekran parlaklığı pil için en hızlı kazanılan ayarlardan biridir.",
+   "question": "Pilde parlaklık mı, arka plan uygulaması mı?",
+   "hashtags": [
+    "#teknoloji",
+    "#pil",
+    "#telefon"
+   ]
+  },
+  {
+   "id": "dy-wifi-sifre",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "TEKNOLOJİ",
+   "hook": "Wi-Fi şifresi tek başına ağı güvende tutar mı?",
+   "title": "Şifre tek başına yetmez",
+   "slides": [
+    {
+     "head": "Kısa cevap: Yanlış",
+     "body": "Güçlü bir Wi-Fi şifresi iyi bir başlangıçtır, ama tek koruma yeterli değildir. Eski cihazlar ve güncel olmayan yönlendirici yazılımı riski sürdürebilir."
+    },
+    {
+     "head": "Yönetici paneli ayrıdır",
+     "body": "Yönlendiricinin yönetim paneline giriş şifresi, Wi-Fi şifresinden ayrıdır ve çoğu zaman varsayılan olarak kalır. Bu şifreyi değiştirmek, ayarlara yetkisiz erişimi zorlaştırır."
+    },
+    {
+     "head": "Şifreleme türü",
+     "body": "Yönlendirici ayarlarında WPA ailesinin en yeni ve güçlü sürümü seçili olmalıdır. Eski ve zayıf şifreleme seçenekleri ağa girişi kolaylaştırabilir."
+    },
+    {
+     "head": "Misafir ağı",
+     "body": "Misafirler için ayrı bir ağ açmak, ev cihazlarını ana ağdan ayırır. Güvenliği zayıf olabilecek akıllı ev ürünleri de bu misafir ağa alınabilir."
+    }
+   ],
+   "takeaway": "Güçlü Wi-Fi şifresi önemlidir, ama yönlendiricinin diğer ayarları da korunmalıdır.",
+   "question": "Akıllı cihazlar misafir ağında mı, ana ağda mı?",
+   "hashtags": [
+    "#teknoloji",
+    "#wifi",
+    "#guvenlik"
+   ]
+  },
+  {
+   "id": "dy-para-basmak",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "EKONOMİ",
+   "hook": "Para basılınca herkes daha zengin olur mu?",
+   "title": "Para basmanın bedeli",
+   "slides": [
+    {
+     "head": "Kısa cevap: Yanlış",
+     "body": "Para arzı artınca fiyatlar da yükselebilir. Herkesin cebindeki para çoğalsa bile mal ve hizmet üretimi aynı kalırsa, gerçek alım gücü değişmeyebilir."
+    },
+    {
+     "head": "Enflasyon nasıl çalışır?",
+     "body": "Para miktarı üretimden hızlı arttığında birim para daha az şey satın alır hale gelir. Nominal tutar yükselse de reel değer düşebilir ve birikim erir."
+    },
+    {
+     "head": "Kimler daha çok etkilenir?",
+     "body": "Sabit gelirli kişiler ve birikimini nakit olarak tutanlar genellikle en çok kayba uğrar. Fiyat artışlarına hızla uyum sağlayabilenler bu süreçten daha az etkilenebilir."
+    },
+    {
+     "head": "Özet",
+     "body": "Para basmak tek başına refah yaratmaz. Alım gücünü belirleyen asıl etkenler üretim, verimlilik ve fiyat istikrarıdır."
+    }
+   ],
+   "takeaway": "Para miktarı artınca fiyat ve alım gücü dengesi bozulabilir.",
+   "question": "Para arzı artınca fiyatlar mı, üretim mi?",
+   "hashtags": [
+    "#ekonomi",
+    "#enflasyon",
+    "#bilgi"
+   ]
+  },
+  {
+   "id": "dy-altin",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "EKONOMİ",
+   "hook": "Altın hiç değer kaybetmez mi?",
+   "title": "Altının değer koruma mitosu",
+   "slides": [
+    {
+     "head": "Kısa cevap: Yanlış",
+     "body": "Altın uzun vadede değer koruma aracı olarak görülür, ancak fiyatı dönemsel olarak düşebilir. Alım satım fiyatı döviz kuru ve küresel talebe göre sürekli değişir."
+    },
+    {
+     "head": "Kısa vadede dalgalanır",
+     "body": "Altın alan kişi uzun süre beklemek zorunda kalabilir ya da satış anında beklediğinden düşük fiyat alabilir. Fiyat her dönemde yükselmez, geriler de."
+    },
+    {
+     "head": "Maliyetleri unutma",
+     "body": "Gram altın, ziynet ya da saklama için alım satım fiyatları arasında fark olabilir. Bu farklar ve saklama güvenliği hesaba katılmadan kazancı değerlendirmek yanıltıcı olabilir."
+    },
+    {
+     "head": "Genel bilgi notu",
+     "body": "Bu içerik yatırım tavsiyesi değildir. Hangi varlığın uygun olduğu kişisel durum ve risk tercihine bağlıdır; karar vermeden önce bağımsız bir uzmandan destek almak iyi olur."
+    }
+   ],
+   "takeaway": "Altın değer koruyabilir, ama değer kaybetmez diye bir kural yoktur.",
+   "question": "Altın fiyatı hep yükselir mi, dalgalanır mı?",
+   "hashtags": [
+    "#ekonomi",
+    "#altin",
+    "#bilgi"
+   ]
+  },
+  {
+   "id": "dy-asgari-odeme",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "EKONOMİ",
+   "hook": "Kart borcunda asgari ödeme yapmak yeterli mi?",
+   "title": "Asgari ödeme tuzağı",
+   "slides": [
+    {
+     "head": "Kısa cevap: Yanlış",
+     "body": "Asgari ödeme, kart borcunun yalnızca küçük bir bölümünü kapatır. Kalan tutara faiz işlemeye devam eder, bu yüzden borç ödemeler yapılsa da uzayabilir."
+    },
+    {
+     "head": "Faiz birikir",
+     "body": "Ödenmeyen tutar bir sonraki dönemde faiz hesabına dahil olabilir. Asgari ödemeyle sürdürülen bir borç, ilk bakışta makul görünen toplam maliyeti ciddi biçimde artırabilir."
+    },
+    {
+     "head": "Tam ödemenin avantajı",
+     "body": "Dönem sonunda tutarın tamamını ödemek, faiz yükünü çoğu zaman tamamen ortadan kaldırır. Son ödeme tarihini takvime işlemek bu alışkanlığı kolaylaştırır."
+    },
+    {
+     "head": "Ne zaman zorunlu?",
+     "body": "Zor bir dönemde asgari ödeme acil bir çözüm olabilir, ama bu geçici bir önlem olmalıdır. Uzun süre asgari ödemeyle ilerlemek bütçeyi zorlayan bir döngü yaratabilir."
+    }
+   ],
+   "takeaway": "Asgari ödeme acil bir çıkış olabilir, ama borcu kapatmaz.",
+   "question": "Kart borcunda tam ödeme mi, asgari ödeme mi?",
+   "hashtags": [
+    "#ekonomi",
+    "#borc",
+    "#finans"
+   ]
+  },
+  {
+   "id": "dy-maas-zammi",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "EKONOMİ",
+   "hook": "Yüksek maaş zammı her zaman alım gücünü artırır mı?",
+   "title": "Zam ve alım gücü",
+   "slides": [
+    {
+     "head": "Kısa cevap: Yanlış",
+     "body": "Maaş artışı, fiyatlar aynı hızda ya da daha hızlı yükseliyorsa alım gücünü artırmaz. Önemli olan nominal artış değil, zam oranı ile enflasyon arasındaki farktır."
+    },
+    {
+     "head": "Nominal ve reel fark",
+     "body": "Maaşın yüksek görünmesi tek başına yeterli değildir. Aynı tutarla alınabilen mal ve hizmet miktarı düşüyorsa kişi daha az şey satın alabilir hale gelir."
+    },
+    {
+     "head": "Fiyatlar farklı hızlarda değişir",
+     "body": "Kira, gıda ve ulaşım gibi temel harcamalar genel ortalamadan farklı artabilir. Bu yüzden bütçe kalemlerini ayrı ayrı izlemek, gerçek durumu daha iyi gösterir."
+    },
+    {
+     "head": "Pratik bakış",
+     "body": "Zam aldığında gelirini son dönemdeki harcama tutarlarınla karşılaştır. Reel kazancı görmek, planlamanı daha gerçekçi yapar ve borç kararlarını sağlıklı kılar."
+    }
+   ],
+   "takeaway": "Zam, enflasyondan hızlı değilse gerçek alım gücünü büyütmeyebilir.",
+   "question": "Ekranda görülen tutar mı, reel alım gücü mü?",
+   "hashtags": [
+    "#ekonomi",
+    "#maas",
+    "#bilgi"
+   ]
+  },
+  {
+   "id": "dy-enflasyon-fiyat",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "EKONOMİ",
+   "hook": "Enflasyon olunca tüm fiyatlar aynı oranda artar mı?",
+   "title": "Her ürün aynı hızda artmaz",
+   "slides": [
+    {
+     "head": "Kısa cevap: Yanlış",
+     "body": "Genel enflasyon, sepetteki çok sayıda ürünün ortalama fiyat değişimini gösterir. Her ürün aynı oranda artmaz; bazıları hızla zamlanırken bazıları sabit kalabilir."
+    },
+    {
+     "head": "Arz ve talep farkı",
+     "body": "Bir ürünün kıtlığı, üretim maliyeti ya da mevsimsel talebi fiyatını diğerlerinden farklı etkileyebilir. Bu yüzden tek bir ürünün zammı genel ortalamayla tam örtüşmeyebilir."
+    },
+    {
+     "head": "Göreli fiyat değişimi",
+     "body": "Ekonomistler bu farkı göreli fiyatlar üzerinden inceler. Bir kalemin pahalanması, başka bir kalemin daha az artması anlamına gelebilir ve tercihleri değiştirir."
+    },
+    {
+     "head": "Kendi sepetini izle",
+     "body": "Kendi harcama kalemlerinin fiyatını takip etmek, genel oranın sana ne kadar yansıdığını görmeni sağlar. Bu takip indirim ve alternatif ürün kararlarını da kolaylaştırır."
+    }
+   ],
+   "takeaway": "Genel enflasyon bir ortalamadır; senin sepetin farklı hareket edebilir.",
+   "question": "Genel oran mı, kendi harcama kalemin mi?",
+   "hashtags": [
+    "#ekonomi",
+    "#enflasyon",
+    "#butce"
+   ]
+  },
+  {
+   "id": "dy-kucuk-birikim",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "EKONOMİ",
+   "hook": "Küçük ama düzenli birikim zamanla fark yaratır mı?",
+   "title": "Küçük tutarların gücü",
+   "slides": [
+    {
+     "head": "Kısa cevap: Doğru",
+     "body": "Düzenli ve küçük birikimler, uzun süre bırakıldığında ciddi bir toplama dönüşebilir. Sonucu etkileyen en önemli unsur ise çoğu zaman tutarlı bir alışkanlıktır."
+    },
+    {
+     "head": "Zaman en önemli etken",
+     "body": "Birikim ne kadar erken başlarsa getirinin üst üste birikme süresi o kadar uzar. Bu yüzden büyük bir miktarı beklemek yerine düzenli küçük tutarlarla başlamak mantıklıdır."
+    },
+    {
+     "head": "Bütçe takibi şart",
+     "body": "Küçük birikim için önce gelir ve giderlerini net bir liste halinde görmek gerekir. Kullanmadığın abonelikleri gözden geçirmek, birikime aktarılacak tutarı ortaya çıkarabilir."
+    },
+    {
+     "head": "Tutarlılık kazandırır",
+     "body": "Her ay sabit bir tutarı ayırmak, harcamaların kendiliğinden dengelenmesine yardımcı olur. Hedefin yüksek olması şart değildir, düzenli olmak çoğu zaman yeterlidir."
+    }
+   ],
+   "takeaway": "Küçük ama düzenli birikim, plansız büyük tasarruflardan genelde daha sürdürülebilirdir.",
+   "question": "Düzenli küçük birikim mi, ara sıra büyük tutar mı?",
+   "hashtags": [
+    "#ekonomi",
+    "#birikim",
+    "#butce"
+   ]
+  },
+  {
+   "id": "dy-deprem-kapi",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "GÜNDEM",
+   "hook": "Depremde kapı altına koşmak en güvenli yol mu?",
+   "title": "Eski bir deprem inancı",
+   "slides": [
+    {
+     "head": "Kısa cevap: Yanlış",
+     "body": "Kapı altının güvenli olduğu eski bir inançtır. Güncel deprem rehberleri bu tavsiyeyi genel olarak önermez, çünkü güvenlik yapıya ve kapı tipine göre değişebilir."
+    },
+    {
+     "head": "Önerilen temel hareket",
+     "body": "Çök, kapan, tutun ilkesi uygulanır: yere çök, sağlam bir masanın altına gir ve başını ile boynunu koru. Sarsıntı bitene kadar bu konumda kalmak en önemli adımdır."
+    },
+    {
+     "head": "Sarsıntı sırasında dışarı?",
+     "body": "Sarsıntı sırasında merdivene ya da dışarıya koşmak, düşen parçalar ve camlar nedeniyle tehlikeli olabilir. Sarsıntı bittikten sonra dikkatli biçimde çıkmak daha güvenlidir."
+    },
+    {
+     "head": "Hazırlık da önemli",
+     "body": "Yatağın yanında ayakkabı, el feneri ve önemli belgelerin bir kopyası bulunsun. Ağır eşyaları duvara sabitlemek ve kaçış yollarını önceden konuşmak riski azaltır."
+    }
+   ],
+   "takeaway": "Kapı altı değil, Çök-Kapan-Tutun ilkesi genel güvenlik önerisidir.",
+   "question": "Sağlam masa altı mı, kapı girişi mi?",
+   "hashtags": [
+    "#guvenlik",
+    "#afet",
+    "#bilgi"
+   ]
+  },
+  {
+   "id": "dy-sel-araba",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "GÜNDEM",
+   "hook": "Sel suyu sığ görünüyorsa araçla geçmek güvenli mi?",
+   "title": "Sel sularında araç riski",
+   "slides": [
+    {
+     "head": "Kısa cevap: Yanlış",
+     "body": "Su sığ görünse bile akıntı aracı sürükleyebilir. Su yüksekliği tahmin edilemez; altta çukur, rögar ya da kayan zemin olabilir ve araç kontrolü hızla kaybolabilir."
+    },
+    {
+     "head": "Araç suya kapanabilir",
+     "body": "Motora su kaçarsa araç durabilir ve sürücü içeride mahsur kalabilir. Bu yüzden suyla kaplı yola girmek yerine geri dönmek gerekir."
+    },
+    {
+     "head": "Ne yapılmalı?",
+     "body": "Su birikintisi olan yolda ilerlemek yerine geri dönmek ya da daha yüksek bir yol aramak en güvenli tercihtir. Sel uyarısı olan bölgede yol durumunu resmi kaynaklardan takip et."
+    },
+    {
+     "head": "Yolda kalınırsa",
+     "body": "Araç içinde su yükselirse panikle kapıya asılmadan, mümkünse pencereyi açıp yüksek bir noktaya çıkmak öncelik olmalıdır. Ardından acil yardım çağırmak gerekir."
+    }
+   ],
+   "takeaway": "Sığ görünen sel suyu bile aracı ve sürücüyü ciddi tehlikeye atabilir.",
+   "question": "Sel suyuna girmek mi, geri dönüp yüksek yol mu?",
+   "hashtags": [
+    "#guvenlik",
+    "#afet",
+    "#surucu"
+   ]
+  },
+  {
+   "id": "dy-yangin-pencere",
+   "series": "DOĞRU MU YANLIŞ MI?",
+   "category": "GÜNDEM",
+   "hook": "Yangında pencereden atlamak en iyi kaçış yolu mu?",
+   "title": "Yangında doğru hareket",
+   "slides": [
+    {
+     "head": "Kısa cevap: Yanlış",
+     "body": "Yüksekten atlamak ciddi yaralanmalara ve ölüme yol açabilir. Önce kapıdan ya da merdivenden güvenli bir çıkış aranmalı, mümkün değilse yardım çağrısı yapılmalıdır."
+    },
+    {
+     "head": "Duman en büyük tehlike",
+     "body": "Yangınlarda ölümlerin önemli bir kısmı dumandan kaynaklanır. Duman yukarı yükseldiği için yere yakın ve eğilerek hareket etmek solunumu daha güvenli hale getirir."
+    },
+    {
+     "head": "Kapıya dokun",
+     "body": "Kapı kolunu açmadan önce elinin tersiyle ya da dokunarak sıcaklığını kontrol et. Kapı sıcaksa arkasında yangın olabilir; bu durumda açmadan başka bir çıkış aramak gerekir."
+    },
+    {
+     "head": "Hazırlık",
+     "body": "Evde duman dedektörü bulundurmak, çıkış yollarını önceden planlamak ve toplanma noktasını aileyle konuşmak hazırlıktır. Önceden pratik yapmak panikte yardımcı olur."
+    }
+   ],
+   "takeaway": "Yangında atlamak değil, duman bilinci ve güvenli çıkış planı kurtarır.",
+   "question": "Merdivenden inmek mi, pencereden atlamak mı?",
+   "hashtags": [
+    "#guvenlik",
+    "#afet",
+    "#bilgi"
+   ]
+  },
+  {
+   "id": "dg-guclu-parola",
+   "series": "DİJİTAL GÜVENLİK",
+   "category": "TEKNOLOJİ",
+   "hook": "Kısa ve karmaşık bir parola yeterince güvenli mi?",
+   "title": "Güçlü parola nasıl kurulur",
+   "slides": [
+    {
+     "head": "Uzunluk, karmaşıklıktan önemli",
+     "body": "Uzun bir parola, kısa ve karmaşık bir diziden çoğu zaman daha güçlüdür. Birkaç kelimeden oluşan, akılda kalan ama tahmin edilmesi zor bir cümle iyi bir başlangıçtır."
+    },
+    {
+     "head": "Kişisel bilgi kullanma",
+     "body": "Doğum yılı, ev adresi, evcil hayvan adı ve sevilen takım gibi bilgiler sosyal medyadan kolayca öğrenilebilir. Bu bilgilerle kurulan parolalar ilk denenen kalıplardandır."
+    },
+    {
+     "head": "Her hesapta farklı parola",
+     "body": "Aynı parolayı birden çok sitede kullanmak, bir sitedeki sızıntının diğer hesapları da tehlikeye atmasına yol açar. Önemli hesaplar için ayrı parola belirlemek riski azaltır."
+    },
+    {
+     "head": "Ek katman: iki adım",
+     "body": "Mümkün olan hesaplarda iki adımlı doğrulamayı açmak, parola ele geçse bile girişi zorlaştırır. Kod uygulaması veya güvenlik anahtarı, SMS'ten daha güçlü koruma sağlayabilir."
+    }
+   ],
+   "takeaway": "Uzun, benzersiz parola ve iki adımlı doğrulama birlikte en iyi korumadır.",
+   "question": "Tek parola mı, her hesaba ayrı parola mı?",
+   "hashtags": [
+    "#guvenlik",
+    "#parola",
+    "#teknoloji"
+   ]
+  },
+  {
+   "id": "dg-parola-yoneticisi",
+   "series": "DİJİTAL GÜVENLİK",
+   "category": "TEKNOLOJİ",
+   "hook": "Onlarca parolayı akılda tutmak gerçekçi mi?",
+   "title": "Parola yöneticisi neden işe yarar",
+   "slides": [
+    {
+     "head": "Her parola benzersiz olabilir",
+     "body": "Parola yöneticisi, her hesap için uzun ve rastgele parolalar üretip güvenli biçimde saklar. Böylece tüm parolaları akılda tutma zorunluluğu ortadan kalkar."
+    },
+    {
+     "head": "Sahte site uyarısı",
+     "body": "Yöneticiler genellikle yalnızca gerçek adresteki siteye parola doldurur. Otomatik doldurma bir sitede çalışmıyorsa, bu sahte bir sayfa olabileceğinin işareti olabilir."
+    },
+    {
+     "head": "Ana parola kritik",
+     "body": "Yöneticinin ana parolası tüm kasanın anahtarıdır. Bu parola uzun ve yalnızca sana ait olmalı; mümkünse yöneticinin kendi iki adımlı doğrulaması da açık tutulmalıdır."
+    },
+    {
+     "head": "Kurtarma yolunu düşün",
+     "body": "Ana parolayı unutursan kasaya erişmek zorlaşabilir. Kurtarma seçeneklerini ve kodlarını güvenli bir yerde saklamak, ileride yaşanacak kayıpları önler."
+    }
+   ],
+   "takeaway": "Parola yöneticisi, benzersiz parolanın pratik ve güvenli yoludur.",
+   "question": "Parolaları kağıda mı, güvenilir bir yöneticiye mi?",
+   "hashtags": [
+    "#guvenlik",
+    "#parola",
+    "#ipucu"
+   ]
+  },
+  {
+   "id": "dg-yedek-321",
+   "series": "DİJİTAL GÜVENLİK",
+   "category": "TEKNOLOJİ",
+   "hook": "Fotoğrafların tek diskte duruyorsa gerçekten güvende misin?",
+   "title": "3-2-1 yedekleme kuralı",
+   "slides": [
+    {
+     "head": "Üç kopya, iki ortam",
+     "body": "Üç kopya tutmak, veriyi tek bir arızadan korumanın en pratik yoludur. İki farklı ortam kullanmak, örneğin cihaz ve harici disk, aynı anda kaybı zorlaştırır."
+    },
+    {
+     "head": "Bir kopya uzakta olsun",
+     "body": "Yedeklerden birinin evin dışında ya da güvenilir bir bulut ortamında tutulması, yangın, hırsızlık ya da su baskınına karşı koruma sağlar. Bulut seçerken gizlilik ayarları kontrol edilmelidir."
+    },
+    {
+     "head": "Yedek test edilmeli",
+     "body": "Yedeğin düzgün çalışıp çalışmadığını ara sıra geri yükleme deneyerek kontrol et. Hiç denenmemiş bir yedek, ihtiyaç anında beklenen korumayı sağlamayabilir."
+    },
+    {
+     "head": "Otomatik yedek kur",
+     "body": "Telefon ve bilgisayarda otomatik yedeklemeyi açmak, unutulan düzenli yedeklemeyi kolaylaştırır. Önemli belgeler ve fotoğraflar için en az bir kopya ayrı tutulmalıdır."
+    }
+   ],
+   "takeaway": "Üç kopya, iki farklı ortam ve bir tanesi uzakta: bu kuralın özeti budur.",
+   "question": "Yedek tek diskte mi, farklı bir yerde de mi?",
+   "hashtags": [
+    "#guvenlik",
+    "#yedekleme",
+    "#ipucu"
+   ]
+  },
+  {
+   "id": "dg-uygulama-izin",
+   "series": "DİJİTAL GÜVENLİK",
+   "category": "TEKNOLOJİ",
+   "hook": "Bir fener uygulamasının rehberine neden erişmesi gerekir?",
+   "title": "Uygulama izinleri neden önemli",
+   "slides": [
+    {
+     "head": "İzin, veri kapısıdır",
+     "body": "Uygulamaya verilen her izin, o uygulamanın belirli bir veriye erişebilmesi demektir. Kamera, konum, mikrofon ve kişiler gerekmiyorsa açık bırakılmamalıdır."
+    },
+    {
+     "head": "Gereksiz izni fark et",
+     "body": "Bir uygulama işlevi için gerekmeyen izin istiyorsa bu bir uyarı işaretidir. Basit bir not uygulaması rehbere ihtiyaç duymayabilir, bu nedenle izni reddetmek mantıklıdır."
+    },
+    {
+     "head": "Konum izni seçenekleri",
+     "body": "Çoğu telefonda konum izni yalnızca uygulama kullanılırken, her zaman ya da hiç olarak ayarlanabilir. Gerekmiyorsa her zaman seçeneği yerine kullanım sırasında seçeneğini tercih et."
+    },
+    {
+     "head": "Düzenli kontrol",
+     "body": "Ayarlardan hangi uygulamanın hangi izne sahip olduğunu ara sıra gözden geçir. Kullanmadığın uygulamaları silmek ve izinlerini kapatmak riski azaltmanın kolay bir yoludur."
+    }
+   ],
+   "takeaway": "Her izin bir kapıdır; yalnızca gerçekten ihtiyaç duyduğun kapıları açık bırak.",
+   "question": "Konum izni her zaman mı, yalnızca kullanırken mi?",
+   "hashtags": [
+    "#guvenlik",
+    "#gizlilik",
+    "#telefon"
+   ]
+  },
+  {
+   "id": "dg-acik-wifi",
+   "series": "DİJİTAL GÜVENLİK",
+   "category": "TEKNOLOJİ",
+   "hook": "Kafedeki ücretsiz ağda bankacılık yapmak sorun olur mu?",
+   "title": "Halka açık Wi-Fi riskleri",
+   "slides": [
+    {
+     "head": "Ağı herkes görebilir",
+     "body": "Ortak ağlarda aynı ağa bağlı kişiler, yanlış yapılandırılmış ya da sahte bir erişim noktası trafiği izleyebilir. Açık ağda hassas işlemler riskli hale gelir."
+    },
+    {
+     "head": "HTTPS ve güvenli uygulamalar",
+     "body": "Adres çubuğunda kilit simgesi olan siteler ve resmi banka uygulamaları verileri şifreli taşır. Bu, her şeyin tamamen güvende olduğu anlamına gelmez, ama riski önemli ölçüde azaltır."
+    },
+    {
+     "head": "Sahte ağ adı tuzağı",
+     "body": "Saldırganlar kafe ya da havalimanı adını taklit eden sahte ağlar kurabilir. Bağlanmadan önce resmi ağ adını personele sormak ve benzer adlara dikkat etmek gerekir."
+    },
+    {
+     "head": "Pratik önlem",
+     "body": "Hassas işlemler için mobil veriyi tercih et ya da güvenilir bir VPN kullan. Telefonun tanımadığın ağlara kendiliğinden bağlanmasını kapatmak da riski azaltır."
+    }
+   ],
+   "takeaway": "Açık ağda bankacılık için mobil veri genelde daha güvenli bir tercihtir.",
+   "question": "Ücretsiz ağda bankacılık mı, yalnızca haber okumak mı?",
+   "hashtags": [
+    "#guvenlik",
+    "#wifi",
+    "#ipucu"
+   ]
+  },
+  {
+   "id": "dg-sim-dolandirici",
+   "series": "DİJİTAL GÜVENLİK",
+   "category": "TEKNOLOJİ",
+   "hook": "Hattın aniden kapanması neyin işareti olabilir?",
+   "title": "SIM değiştirme dolandırıcılığı",
+   "slides": [
+    {
+     "head": "Hat kapanırsa dikkat",
+     "body": "Telefon hattının aniden çalışmaz hale gelmesi, bir başkasının numarasını kendi SIM kartına taşıdığının işareti olabilir. Bu tür dolandırıcılar SMS doğrulama kodlarını hedefler."
+    },
+    {
+     "head": "Doğrulama kodu hedef",
+     "body": "Bankacılık ve sosyal medya hesaplarında SMS ile gelen kodlar sık kullanılır. Hattını ele geçiren biri bu kodları alarak hesaplara girmeye çalışabilir."
+    },
+    {
+     "head": "Hemen ne yapılmalı?",
+     "body": "Sorun fark edildiğinde önce operatörünü başka bir hattan ara ve hattın durumunu sor. Ardından bankanı ve önemli hesapların güvenlik ayarlarını hemen değiştir."
+    },
+    {
+     "head": "Önlem olarak",
+     "body": "Bankacılık ve e-posta hesaplarında SMS yerine uygulama tabanlı doğrulama kullanmak riski azaltır. Kurtarma e-postası ve telefon bilgilerini güncel tutmak da önemlidir."
+    }
+   ],
+   "takeaway": "SMS kodu tek koruma değildir; hattın kapanması acil bir uyarıdır.",
+   "question": "Hat aniden kapanınca önce operatör mü, banka mı?",
+   "hashtags": [
+    "#guvenlik",
+    "#dolandiricilik",
+    "#ipucu"
+   ]
+  },
+  {
+   "id": "dg-sahte-kargo",
+   "series": "DİJİTAL GÜVENLİK",
+   "category": "TEKNOLOJİ",
+   "hook": "Kargon beklemede, linke tıkla mesajı gerçek mi?",
+   "title": "Sahte kargo mesajları",
+   "slides": [
+    {
+     "head": "Aciliyet bir tuzaktır",
+     "body": "Sahte kargo mesajları genelde ücret ödemen ya da adresini doğrulaman için acele ettirir. Baskı kurmak, düşünmeden linke tıklatmanın en bilinen yoludur."
+    },
+    {
+     "head": "Linke değil, resmi kanala git",
+     "body": "Kargonu takip etmek için resmi uygulamayı ya da kargo şirketinin resmi sitesini kendin aç. Kargo kodunu oradan sorgulamak, mesajdaki bağlantıdan daha güvenlidir."
+    },
+    {
+     "head": "Ödeme isteyene şüphe",
+     "body": "Banka şifresi ya da doğrulama kodu isteyen kargo mesajları şüphelidir. Kart bilgisi hiçbir zaman mesajla istenmemelidir."
+    },
+    {
+     "head": "Yanlış tıkladıysan",
+     "body": "Bağlantıya girip bilgi girdiysen hemen bankanla iletişime geç ve kart işlemlerini kontrol et. Şifreni değiştirmek ve cihazda güvenlik taraması yapmak da gerekir."
+    }
+   ],
+   "takeaway": "Kargo bilgisi için mesajdaki bağlantı değil, kendi açtığın resmi kanal kullanılmalıdır.",
+   "question": "Kargo linki SMS'te mi, uygulamanın resmi ekranında mı?",
+   "hashtags": [
+    "#guvenlik",
+    "#dolandiricilik",
+    "#ipucu"
+   ]
+  },
+  {
+   "id": "dg-qr-dolandirici",
+   "series": "DİJİTAL GÜVENLİK",
+   "category": "TEKNOLOJİ",
+   "hook": "Kapıdaki QR kodu okutmak ne kadar güvenli?",
+   "title": "QR kod dolandırıcılığı",
+   "slides": [
+    {
+     "head": "QR da bir bağlantıdır",
+     "body": "QR kod, içinde bağlantı ya da bilgi saklayan bir görseldir. Üzerine yapıştırılmış sahte bir kod, okutulduğunda seni tamamen farklı bir siteye yönlendirebilir."
+    },
+    {
+     "head": "Üstüne yapıştırılmış kod",
+     "body": "Otopark, restoran ya da bağış standı gibi yerlerde kodun üstüne başka bir kodun yapıştırıldığı görülebilir. Okutmadan önce kodun bir çıkartma olup olmadığına bakmak iyi bir alışkanlıktır."
+    },
+    {
+     "head": "Ödeme ve giriş ekranları",
+     "body": "QR ile açılan sayfa ödeme istiyorsa ya da kişisel bilgi formu sunuyorsa dikkatli ol. Adresin resmi bir alan adı olup olmadığını kontrol etmek tuzakları ayırt etmeye yardımcı olur."
+    },
+    {
+     "head": "Adresi önce görmek",
+     "body": "Telefonun kamera uygulaması bağlantıyı açmadan önce adresi gösteriyorsa bu büyük bir avantajdır. Bu özelliği açık tutmak, beklenmeyen sayfaya kendiliğinden girmeyi azaltır."
+    }
+   ],
+   "takeaway": "QR kodu okutmadan önce bağlantının nereye gittiğini görmek şarttır.",
+   "question": "Ödeme ekranı mı, kişisel bilgi formu mu?",
+   "hashtags": [
+    "#guvenlik",
+    "#dolandiricilik",
+    "#telefon"
+   ]
+  },
+  {
+   "id": "dg-guncelleme",
+   "series": "DİJİTAL GÜVENLİK",
+   "category": "TEKNOLOJİ",
+   "hook": "Güncelleme bildirimini hep erteliyor musun?",
+   "title": "Güncellemeler neden önemli",
+   "slides": [
+    {
+     "head": "Güncelleme açığı kapatır",
+     "body": "Yazılım güncellemeleri, keşfedilmiş güvenlik açıklarını kapatmak için yayınlanır. Eski sürümde kalmak, bu açıkları bilen saldırganlara kapı bırakabilir."
+    },
+    {
+     "head": "Erteleme neden cazip?",
+     "body": "Güncelleme sırasında cihazın yavaşlaması ya da uzun süre meşgul olması can sıkabilir. Bu yüzden insanlar kolayca erteliyor, ama güvenlik yamaları çoğu zaman ertelemeye değmez."
+    },
+    {
+     "head": "Otomatik güncellemeyi aç",
+     "body": "Telefon ve bilgisayarda otomatik güncellemeyi açmak, güvenlik yamalarının gecikmesini azaltır. Güncellemeleri kullanmadığın bir saate planlamak rahatsızlığı da azaltır."
+    },
+    {
+     "head": "Uygulamalar da güncellensin",
+     "body": "Sadece işletim sistemi değil, bankacılık, mesajlaşma ve tarayıcı gibi sık kullanılan uygulamalar da güncel tutulmalıdır. Eski uygulamalar bilinen açıklar nedeniyle risk taşır."
+    }
+   ],
+   "takeaway": "Güncelleme, en ucuz ve en etkili güvenlik önlemlerinden biridir.",
+   "question": "Güncelleme hemen mi, bir hafta sonra mı?",
+   "hashtags": [
+    "#guvenlik",
+    "#guncelleme",
+    "#teknoloji"
+   ]
+  },
+  {
+   "id": "dg-ebeveyn-denetimi",
+   "series": "DİJİTAL GÜVENLİK",
+   "category": "TEKNOLOJİ",
+   "hook": "Çocuğun tableti tamamen kontrolsüz olmalı mı?",
+   "title": "Çocuklar için ebeveyn denetimi",
+   "slides": [
+    {
+     "head": "Yaşa uygun ayar",
+     "body": "Cihazların ebeveyn denetimi özelliği, uygulama indirme, içerik ve harcama sınırlarını ayarlamaya izin verir. Çocuğun yaşına göre bu sınırları düzenlemek kolay bir ilk adımdır."
+    },
+    {
+     "head": "Satın alma onayı",
+     "body": "Uygulama içi satın almaları engellemek için onay şifresi ya da kimlik doğrulaması açılabilir. Böylece kartın habersizce kullanılması zorlaşır."
+    },
+    {
+     "head": "Konuşmak da denetimdir",
+     "body": "Teknik ayarlar tek başına yeterli değildir. Çocuğa hangi uygulamayı neden kullandığını ve tanımadığı kişilere yanıt vermemesi gerektiğini açıkça anlatmak daha kalıcı koruma sağlar."
+    },
+    {
+     "head": "Düzenli gözden geçir",
+     "body": "Kullanılan uygulamaları ve zaman sınırlarını ara sıra birlikte gözden geçirmek, ihtiyaçlar değiştikçe ayarları güncellemeyi kolaylaştırır. Açık bir düzen daha sağlıklıdır."
+    }
+   ],
+   "takeaway": "Teknik ayar ile açık iletişim birlikte, çocuğu korumanın en dengeli yoludur.",
+   "question": "Tablet gece kapalı mı, yalnızca belirli saatlerde mi?",
+   "hashtags": [
+    "#guvenlik",
+    "#aile",
+    "#ipucu"
+   ]
   }
  ]
 }
