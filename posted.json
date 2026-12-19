@@ -34,14 +34,10 @@
     "https://www.cumhuriyet.com.tr/turkiye/basin-ilan-kurumu-yonetmeligi-degisti-yapay-zeka-yasagi-gazetecilere-yeni-calisma-ve-ikamet-sartlari-2566318",
     "https://www.dunya.com/ekonomi/tusiaddan-abye-made-in-eu-uyarisi-diger-is-birligi-alanlarina-da-olumsuz-yansiyabilir-haberi-851567",
     "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu/4164647",
-    "https://www.cnnturk.com/ekonomi/asgari-ucret-2027-son-dakika-asgari-ucret-ne-zaman-aciklanacak-2027-asgari-ucret-zammi-ne-kadar-olacak-asgari-ucret-tespit-komisyonu-3509283"
+    "https://www.cnnturk.com/ekonomi/asgari-ucret-2027-son-dakika-asgari-ucret-ne-zaman-aciklanacak-2027-asgari-ucret-zammi-ne-kadar-olacak-asgari-ucret-tespit-komisyonu-3509283",
+    "https://www.milliyet.com.tr/dunya/rusyada-askeri-hastanede-yangin-7-asker-hayatini-kaybetti-7725081"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Medyascope",
-      "title": "Tayfun Kahraman hakkındaki AYM kararlarına rağmen savcılık infazın devamını istedi"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -136,6 +132,11 @@
       "category": "EKONOMİ",
       "source": "CNN Türk",
       "title": "ASGARİ ÜCRET 2027 SON DAKİKA | Asgari Ücret Ne Zaman Açıklanacak? 2027 Asgari Ücret Zammı Ne Kadar Olacak? Asgari Ücret Tespit Komisyonu Toplanıyor!"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Milliyet",
+      "title": "Rusya'da askeri hastanede yangın! 7 asker hayatını kaybetti"
     }
   ],
   "daily_counts": {
@@ -148,21 +149,21 @@
     "2026-12-19": {
       "reels": 7,
       "posts": 0,
-      "stories": 4,
+      "stories": 5,
       "breaking": 0
     }
   },
   "last_post_iso": "2026-12-19T17:29:12.296810+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "CNN Türk",
-  "last_category": "EKONOMİ",
+  "last_source": "Milliyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
