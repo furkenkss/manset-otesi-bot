@@ -42,14 +42,10 @@
     "https://www.milliyet.com.tr/dunya/son-dakika-irandan-abdye-uyari-cocuklarinizin-hayati-tehlikeye-girer-7725058",
     "https://www.ekonomim.com/dunya/japonyada-74luk-deprem-8-buyuklugunde-deprem-olasiligini-10la-carpti-haberi-938627",
     "https://www.yenisafak.com/gundem/seccade-yakma-goruntulerini-paylasmisti-alcakca-saldiriya-mahkemeden-30-saatlik-egitim-karari-4884208",
-    "https://www.milliyet.com.tr/dunya/trumpin-eisenkot-plani-israil-basini-yazdi-masada-iran-var-7725100"
+    "https://www.milliyet.com.tr/dunya/trumpin-eisenkot-plani-israil-basini-yazdi-masada-iran-var-7725100",
+    "https://www.hurriyet.com.tr/gundem/istanbulda-sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-43420232"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Arap Koalisyonu: Husiler, Suudi Arabistan'ın Cazan bölgesindeki elektrik dağıtım istasyonunu hedef aldı"
-    },
     {
       "category": "EKONOMİ",
       "source": "Sözcü",
@@ -144,6 +140,11 @@
       "category": "EKONOMİ",
       "source": "Milliyet",
       "title": "Trump'ın Eisenkot planı! İsrail basını yazdı: Masada 'İran' var"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "İstanbul'da sahte evrak düzenlediği belirlenen 2 polis görevden uzaklaştırıldı"
     }
   ],
   "daily_counts": {
@@ -156,21 +157,21 @@
     "2026-12-19": {
       "reels": 11,
       "posts": 0,
-      "stories": 8,
+      "stories": 9,
       "breaking": 0
     }
   },
   "last_post_iso": "2026-12-19T20:56:17.298539+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Milliyet",
-  "last_category": "EKONOMİ",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_left",
