@@ -44,14 +44,10 @@
     "https://www.yenisafak.com/gundem/seccade-yakma-goruntulerini-paylasmisti-alcakca-saldiriya-mahkemeden-30-saatlik-egitim-karari-4884208",
     "https://www.milliyet.com.tr/dunya/trumpin-eisenkot-plani-israil-basini-yazdi-masada-iran-var-7725100",
     "https://www.hurriyet.com.tr/gundem/istanbulda-sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-43420232",
-    "https://www.dunya.com/ekonomi/iraktan-abdli-petrol-devlerine-cazip-teklif-hedef-gunluk-10-milyon-varil-haberi-851579"
+    "https://www.dunya.com/ekonomi/iraktan-abdli-petrol-devlerine-cazip-teklif-hedef-gunluk-10-milyon-varil-haberi-851579",
+    "https://www.hurriyet.com.tr/gundem/icisleri-bakanligindan-deprem-bolgesinde-tamamlanan-yollara-iliskin-paylasim-vatandaslarimizin-guvenli-yuvalarina-erisimini-sagliyoruz-43420269"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Bakan Bolat'tan 'Made in Europe' açıklaması: Avrupa’da 250 bin istihdam kaybolabilir"
-    },
     {
       "category": "EKONOMİ",
       "source": "Milliyet",
@@ -146,6 +142,11 @@
       "category": "EKONOMİ",
       "source": "Dünya",
       "title": "Irak'tan ABD'li petrol devlerine cazip teklif: Hedef günlük 10 milyon varil"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "İçişleri Bakanlığından deprem bölgesinde tamamlanan yollara ilişkin paylaşım: Vatandaşlarımızın güvenli yuvalarına erişimini sağlıyoruz"
     }
   ],
   "daily_counts": {
@@ -157,22 +158,22 @@
     },
     "2026-12-19": {
       "reels": 12,
-      "posts": 0,
+      "posts": 1,
       "stories": 9,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T21:28:36.940041+03:00",
+  "last_post_iso": "2026-12-19T22:14:12.176926+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "zoom_out",
