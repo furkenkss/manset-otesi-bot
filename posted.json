@@ -51,14 +51,10 @@
     "https://www.cnnturk.com/dunya/fransada-sular-durulmuyor-sari-yelekliler-yeniden-sokaklarda-370-gozalti-3509354",
     "https://www.sozcu.com.tr/abd-li-meclis-uyesinden-cok-konusulacak-iddia-israil-lobisi-30-milyon-dolar-harcadi-p392066",
     "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html",
-    "https://www.yenisafak.com/video/gundem/vanda-57lik-deprem-sonrasi-vatandaslar-kendini-disari-atti-o-anlar-kamerada-4884277"
+    "https://www.yenisafak.com/video/gundem/vanda-57lik-deprem-sonrasi-vatandaslar-kendini-disari-atti-o-anlar-kamerada-4884277",
+    "https://www.bloomberght.com/yapay-zeka-sirketi-ajanlarini-anlamakta-zorlaniyor-3798322"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "TÜSİAD'dan AB'ye 'Made in EU' uyarısı: Diğer iş birliği alanlarına da olumsuz yansıyabilir"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -153,6 +149,11 @@
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
       "title": "Van'da 5.7'lik deprem sonrası vatandaşlar kendini dışarı attı: O anlar kamerada"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Bloomberg HT",
+      "title": "Yapay zeka şirketi ajanlarını anlamakta zorlanıyor"
     }
   ],
   "daily_counts": {
@@ -171,21 +172,21 @@
     "2026-12-20": {
       "reels": 2,
       "posts": 0,
-      "stories": 2,
+      "stories": 3,
       "breaking": 0
     }
   },
   "last_post_iso": "2026-12-20T02:30:30.884515+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Bloomberg HT",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
     "GÜNDEM",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_left",
@@ -205,6 +206,7 @@
     "1900": 1797717445.0802674,
     "1930": 1797719076.796409,
     "2010": 1797721139.8278148,
-    "2045": 1797723030.8846948
+    "2045": 1797723030.8846948,
+    "2105": 1797723886.8257842
   }
 }
