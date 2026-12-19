@@ -183,9 +183,10 @@ def _tr_lower(s: str) -> str:
     return (s or "").replace("İ", "i").replace("I", "ı").lower()
 
 
-_FOREIGN_RE = re.compile(r"\b(?:japonya|abd|amerika|rusya|çin|ukrayna|israil|gazze|filistin|iran|irak|suriye|lübnan|almanya|fransa|ingiltere|italya|ispanya|yunanistan|hindistan|pakistan|afganistan|mısır|venezuela|kanada|meksika|brezilya|güney kore|kuzey kore|tayvan|endonezya|filipinler|nato|beyaz saray|kremlin|trump|putin)")
+_FOREIGN_RE = re.compile(r"\b(?:japonya|abd\b|amerika|rusya|çin|ukrayna|israil|gazze|filistin|iran|irak|suriye|lübnan|almanya|fransa|ingiltere|italya|ispanya|yunanistan|hindistan|pakistan|afganistan|mısır|venezuela|kanada|meksika|brezilya|güney kore|kuzey kore|tayvan|endonezya|filipinler|nato|beyaz saray|kremlin|trump|putin)")
 _ECON_RE = re.compile(r"\b(?:ekonomi|faiz|enflasyon|borsa|bist|dolar|euro|altın|petrol|ihracat|ithalat|ticaret|piyasa|yatırım|gümrük|vergi|zam|fiyat|kur\b|kurlar|milyar|şirket|banka|merkez bankası|büyüme|resesyon|tarife|maaş|asgari|emekli|kredi|bütçe|varil|doğalgaz|enerji|hisse|tahvil|ihale|üretim|istihdam|işsizlik)")
-_EVENT_RE = re.compile(r"\b(?:deprem|sel\b|seller|yangın|patlama|saldırı|kaza|tsunami|fırtına|kasırga|öldü|hayatını kaybetti|yaralandı|gözaltı|tutuklandı|cinayet)")
+_TECH_RE = re.compile(r"\b(?:teknoloji|yapay zek|apple|google|microsoft|samsung|iphone|android|uygulama|yazılım|5g\b|internet|siber|robot|elektrikli|uzay|nasa|bilim|çip|işlemci|telefon|sosyal medya|meta\b|openai|tesla|macbook|bilgisayar|oyun|dijital|veri)")
+_EVENT_RE = re.compile(r"\b(?:deprem|sel\b|seller|yangın|patlama|saldırı|kaza\b|kazada|kazası|kazasında|tsunami|fırtına|kasırga|öldü|hayatını kaybetti|yaralandı|gözaltı|tutuklandı|cinayet)")
 
 
 def refine_news_category(category: str, title: str, summary: str = "") -> str:
@@ -195,6 +196,8 @@ def refine_news_category(category: str, title: str, summary: str = "") -> str:
         return category
     tl = _tr_lower(title)
     if _ECON_RE.search(tl):
+        return category
+    if category == "TEKNOLOJİ" and _TECH_RE.search(tl):
         return category
     if _FOREIGN_RE.search(tl):
         return "DÜNYA"
@@ -348,6 +351,12 @@ PIXABAY_API_KEY = os.environ.get("PIXABAY_API_KEY", "").strip()
 GITHUB_REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "").strip()
 FORCE_MODE = os.environ.get("FORCE_MODE", "auto").strip().lower()
 SKIP_JITTER = os.environ.get("SKIP_JITTER", "0").strip() == "1"
+# DRY_RUN=1: deneme modu. Instagram/ImgBB/Telegram/Discord sahte, hiçbir şey yayınlanmaz (bkz. dry_run.py).
+DRY_RUN = os.environ.get("DRY_RUN", "0").strip() == "1"
+if DRY_RUN:
+    import dry_run as _dry_run
+    _dry_run.install(requests)
+    SKIP_JITTER = True
 
 BG_DARK = (15, 23, 42)
 CARD_DARK = (20, 28, 46)
@@ -383,7 +392,7 @@ UI_JUNK_RE = re.compile(
     r"Giriş\s*:\s*\d{1,2}[./-]\d{1,2}[./-]\d{4}\s*[-–]?\s*\d{1,2}:\d{2}|"
     r"Paylaş(?:\s+(?:NSosyal|Twitter|X|Facebook|Linked[Ii]n|Whats[Aa]pp|Flipboard|Telegram|Instagram|Linki\s+Kopyala))+|"
     r"(?:\b(?:Twitter|Facebook|Linked[Ii]n|Whats[Aa]pp|Telegram)\b\s*){2,}|"
-    r"(?<!\S)[×+\-<>‹›]+(?!\S)"
+    r"(?<!\S)[×+<>‹›]+(?!\S)"
     r")",
     re.IGNORECASE,
 )
@@ -493,6 +502,13 @@ def sanitize_and_validate_caption(caption: str) -> str:
     cleaned = re.sub(r"\n{3,}", "\n\n", cleaned).strip()
     if len(cleaned) > 2100:
         cleaned = cleaned[:2100].rsplit("\n", 1)[0].strip()
+    # Sayfa imzası yoksa hashtag satırının önüne ekle (editör denetimi imzasız açıklamayı uyarıyordu)
+    if cleaned and "@manset.otesi" not in cleaned:
+        parts = cleaned.rsplit("\n", 1)
+        if len(parts) == 2 and parts[1].lstrip().startswith("#"):
+            cleaned = f"{parts[0]}\n@manset.otesi\n{parts[1]}"
+        else:
+            cleaned = f"{cleaned}\n\n@manset.otesi"
     return cleaned
 
 
@@ -2343,7 +2359,7 @@ def publish_feed_post(image_url: str, caption: str):
             _why = ", ".join(_board.get("issues", [])) or _board.get("rejected_by", "RED")
             print(f"::warning::Post Yönetim Kurulu tarafından durduruldu: {_why}")
             send_ops_notification("Manşet Ötesi • Post Durduruldu", f"Başlık: {_title_hint}\nSebep: {_why}", level="warn")
-            return
+            return False
         if _board.get("caption"):
             caption = _board["caption"]
     except Exception as _be:
@@ -2376,12 +2392,31 @@ def publish_feed_post(image_url: str, caption: str):
         print("Yayın Sonrası Ekip (Mert/Selin/Barış):", _pp.get("mert", {}).get("ok"), "kritik=", len(_pp.get("critical_issues", [])))
     except Exception as _ppe:
         print(f"Yayın sonrası ekip uyarısı: {_ppe}")
+    return True
 
 
 
 
-def publish_carousel_post(image_urls: list[str], caption: str) -> str:
+def publish_carousel_post(image_urls: list[str], caption: str, review_image: Path | None = None) -> str:
     """Birden fazla görseli Instagram Carousel (çoklu slayt) gönderisi olarak yayınlar."""
+    # Yönetim Kurulu carousel'ı da denetler (ilk slayt + açıklama); reddederse yayın yapılmaz
+    try:
+        _cboard = run_management_board_review(
+            image_path=review_image if review_image and Path(review_image).exists() else "",
+            title=(caption or "").splitlines()[0][:120],
+            caption=caption,
+            page_handle="@manset.otesi",
+        )
+        print("Yönetim Kurulu (Carousel):", " | ".join(_cboard.get("log", [])))
+        if not _cboard.get("approved", True):
+            _cwhy = ", ".join(_cboard.get("issues", [])) or _cboard.get("rejected_by", "RED")
+            print(f"::warning::Carousel Yönetim Kurulu tarafından durduruldu: {_cwhy}")
+            send_ops_notification("Manşet Ötesi • Carousel Durduruldu", f"Sebep: {_cwhy}", level="warn")
+            return ""
+        if _cboard.get("caption"):
+            caption = _cboard["caption"]
+    except Exception as _cbe:
+        print(f"Yönetim Kurulu (Carousel) yedek geçiş: {_cbe}")
     child_ids = []
     for url in image_urls[:10]:
         c_resp = requests.post(
@@ -2423,7 +2458,7 @@ def publish_story(image_url: str):
             _swhy = ", ".join(_sboard.get("issues", [])) or _sboard.get("rejected_by", "RED")
             print(f"::warning::Story Yönetim Kurulu tarafından durduruldu: {_swhy}")
             send_ops_notification("Manşet Ötesi • Story Durduruldu", f"Sebep: {_swhy}", level="warn")
-            return
+            return False
     except Exception as _sbe:
         print(f"Yönetim Kurulu (Story) yedek geçiş: {_sbe}")
     target_url = image_url
@@ -2456,13 +2491,13 @@ def publish_story(image_url: str):
                 send_ops_notification("Story Yayınlanamadı (2207052)", f"Instagram görseli indiremedi: {fallback_url}", level="warn")
             except Exception:
                 pass
-            return
-
+            return False
     creation_id = ig_check_response(c_resp, "story_create")["id"]
     wait_for_container(creation_id)
     p_resp = _post_media_publish(creation_id)
     ig_check_response(p_resp, "story_publish")
     print("Story başarıyla yayınlandı.")
+    return True
 
 
 
@@ -2484,6 +2519,7 @@ def publish_reel(video_url: str, caption: str):
     p_resp = _post_media_publish(creation_id)
     ig_check_response(p_resp, "reel_publish")
     print("Müzikli Reels başarıyla yayınlandı.")
+    return True
 
 
 def push_reel_to_github() -> str:
@@ -2592,25 +2628,52 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
     today_key = now_tr.strftime("%Y-%m-%d")
     done = data.setdefault("special_days", {}).setdefault(today_key, [])
 
-    # 1. Sabah Brifingi Story (08 TSİ)
-    if mode == "story" and now_tr.hour == 8 and "morning_brief" not in done:
-        rows = [
-            "Gündem • Öne çıkan sıcak başlıklar gün boyu burada",
-            "Ekonomi • Piyasa açılış özeti saat 10:30 TSİ'de",
-            "Dünya • Küresel gelişmeler ve teyitli haber akışı",
-            "Teknoloji • Seçili bilim ve dijital gelişmeler",
-        ]
-        build_house_card_image("SABAH BRİFİNGİ", "GÜNAYDIN, GÜNE BAŞLARKEN", now_tr.strftime("%d.%m.%Y • MÖ"), rows, date_str, STORY_IMAGE, is_story=True, accent=CATEGORY_ACCENT_COLORS["GÜNDEM"])
-        publish_story(upload_to_imgbb(STORY_IMAGE))
-        done.append("morning_brief")
-        data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
-        save_posted(data)
-        write_step_summary("STORY - SABAH BRİFİNGİ", "Sabah Brifingi", "@manset.otesi özgün kart")
-        return True
+    # 1. Sabah "Günün 5 Manşeti" carousel'ı (07-11 TSİ penceresi; kapak + 5 haber kartı) + Story ayna.
+    #    Eski statik "Sabah Brifingi" Story'si (her gün aynı genel metin) kaldırıldı.
+    markets_pending = 9 <= now_tr.hour <= 12 and "markets_open" not in done
+    if mode == "post" and 7 <= now_tr.hour <= 10 and "top5_morning" not in done and not markets_pending:
+        cands = [c for c in fetch_candidate_news(set()) if verify_news_relevance(c)]
+        picked = []
+        for c in cands:
+            if any(is_same_topic_within_24h(c["title"], [p["title"]])[0] for p in picked):
+                continue
+            picked.append(c)
+            if len(picked) == 5:
+                break
+        if len(picked) >= 3:
+            rows = [f"{n}. {wrap_title_lines(p['title'], 52, 1)[0]}" for n, p in enumerate(picked, 1)]
+            cover = Path("top5_cover.jpg")
+            build_house_card_image("GÜNÜN MANŞETLERİ", f"GÜNÜN {len(picked)} MANŞETİ", now_tr.strftime("%d.%m.%Y • Sabah özeti"),
+                                   rows, date_str, cover, is_story=False, accent=CATEGORY_ACCENT_COLORS["GÜNDEM"])
+            slides = [cover]
+            for n, p in enumerate(picked, 1):
+                bg = ARTICLE_BG_IMG if fetch_article_image(p, ARTICLE_BG_IMG) else None
+                build_feed_post_image(p["category"], p["title"], p.get("summary", ""), p["source"], date_str, bg_image=bg)
+                sp = Path(f"top5_slide_{n}.jpg")
+                sp.write_bytes(POST_IMAGE.read_bytes())
+                slides.append(sp)
+            cap = sanitize_and_validate_caption(
+                f"[GÜNÜN MANŞETLERİ] {now_tr.strftime('%d.%m.%Y')}\n\n"
+                + "\n".join(f"{n}. {p['title']} ({p['source']})" for n, p in enumerate(picked, 1))
+                + "\n\nHangisi sizin için günün en önemli haberi? Numarasını yorumlara yazın.\n\n"
+                "@manset.otesi\n#gündem #haber #sondakika #ekonomi #türkiye"
+            )
+            if publish_carousel_post([upload_to_imgbb(s) for s in slides], cap, review_image=slides[0]):
+                if data["daily_counts"][today_key].get("stories", 0) < MAX_DAILY_STORIES:
+                    build_house_card_image("YENİ POST YAYINDA", f"GÜNÜN {len(picked)} MANŞETİ", "Kaydır, hepsini oku", rows,
+                                           date_str, STORY_IMAGE, is_story=True, accent=CATEGORY_ACCENT_COLORS["GÜNDEM"])
+                    if publish_story(upload_to_imgbb(STORY_IMAGE)):
+                        data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
+                data["daily_counts"][today_key]["posts"] = data["daily_counts"][today_key].get("posts", 0) + 1
+            done.append("top5_morning")
+            save_posted(data)
+            write_step_summary("CAROUSEL - GÜNÜN MANŞETLERİ", f"{len(picked)} manşet", "Kapak + haber kartları")
+            return True
 
     # 2. Piyasalar Açılış (10 TSİ) & Kapanış (18 TSİ)
-    if mode == "post" and now_tr.hour in (10, 18):
-        slot = "markets_open" if now_tr.hour == 10 else "markets_close"
+    # Zaman penceresi: açılış 09-12, kapanış 17-21 (GitHub gecikmelerine dayanıklı)
+    slot = "markets_open" if 9 <= now_tr.hour <= 12 else ("markets_close" if 17 <= now_tr.hour <= 21 else "")
+    if mode == "post" and slot:
         if slot not in done:
             snap = fetch_live_market_snapshot()
             if snap:
@@ -2643,6 +2706,41 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
     return False
 
 
+
+DAILY_EXPECTED_SPECIALS = ("top5_morning", "markets_open", "markets_close")
+
+
+def maybe_send_daily_report(data: dict, now_tr: datetime) -> None:
+    """Her sabah (07:00 sonrası ilk tur) dünün özetini Telegram/Discord'a yollar: paylaşım sayıları, yapılan ve
+    kaçan özel paylaşımlar, yayınlanamayıp tekrar denenen maç sonuçları. Günde bir kez."""
+    if now_tr.hour < 7:
+        return
+    y_key = (now_tr - timedelta(days=1)).strftime("%Y-%m-%d")
+    if data.get("daily_report_sent") == y_key:
+        return
+    counts = (data.get("daily_counts") or {}).get(y_key)
+    if not counts:
+        data["daily_report_sent"] = y_key
+        return
+    done = (data.get("special_days") or {}).get(y_key, [])
+    missed = [s for s in DAILY_EXPECTED_SPECIALS if s not in done]
+    lines = [
+        f"Tarih: {y_key}",
+        f"Reels: {counts.get('reels', 0)} • Post: {counts.get('posts', 0)} • Story: {counts.get('stories', 0)} • Son dakika: {counts.get('breaking', 0)}",
+        "Özel paylaşımlar: " + (", ".join(done) if done else "yok"),
+    ]
+    if missed:
+        lines.append("Kaçan özel paylaşımlar: " + ", ".join(missed))
+    retries = {k: v for k, v in (data.get("score_retries") or {}).items() if k.startswith(y_key)}
+    if retries:
+        lines.append("Yayınlanamayan maç sonuçları: " + ", ".join(k.split("|", 2)[-1].replace("|", " - ") for k in retries))
+    try:
+        send_ops_notification("Manşet Ötesi Haber • Günlük Rapor", "\n".join(lines), level="warn" if missed else "info")
+    except Exception as exc:
+        print(f"Günlük rapor gönderilemedi: {exc}")
+    data["daily_report_sent"] = y_key
+
+
 def main():
     if not IG_USER_ID or not IG_ACCESS_TOKEN:
         print("IG_USER_ID veya IG_ACCESS_TOKEN eksik.")
@@ -2660,6 +2758,10 @@ def main():
         mode = "reel"
 
     data = load_posted()
+    _report_before = data.get("daily_report_sent")
+    maybe_send_daily_report(data, now_tr)
+    if data.get("daily_report_sent") != _report_before:
+        save_posted(data)
 
     # Instagram token süresi: günde bir kez kontrol, <=7 gün kaldıysa Telegram/Discord bildirimi.
     try:
@@ -2726,7 +2828,7 @@ def main():
         b_bg = ARTICLE_BG_IMG if fetch_article_image(b_article, ARTICLE_BG_IMG) else None
         build_single_story_image(b_article, date_str, is_breaking=True, bg_image=b_bg)
         s_url = upload_to_imgbb(STORY_IMAGE)
-        publish_story(s_url)
+        b_ok = publish_story(s_url)
 
         # Çok büyük Son Dakika ise ayrıca Normal Gönderi olarak da paylaş
         if is_major:
@@ -2734,9 +2836,14 @@ def main():
                 b_article["category"], b_article["title"], b_article["summary"], b_article["source"], date_str, is_breaking=True, bg_image=b_bg
             )
             p_url = upload_to_imgbb(POST_IMAGE)
-            publish_feed_post(p_url, build_caption(b_article, is_breaking=True))
+            b_ok = publish_feed_post(p_url, build_caption(b_article, is_breaking=True)) or b_ok
 
+        # Kurul reddetse de link işaretlenir (her turda aynı habere takılmasın); sayaç yalnızca yayında artar
         data["urls"].append(b_article["link"])
+        if not b_ok:
+            print("Son dakika yayınlanamadı (kurul reddi); sayaçlar artırılmadı.")
+            save_posted(data)
+            return
         data["today_items"].append({
             "category": b_article["category"],
             "source": b_article["source"],
@@ -2773,8 +2880,8 @@ def main():
             data["last_category"] = article["category"]
         data["recent_categories"] = (data.get("recent_categories", []) + [article["category"]])[-6:]
         img_url = upload_to_imgbb(STORY_IMAGE)
-        publish_story(img_url)
-        data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
+        if publish_story(img_url):
+            data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
         save_posted(data)
         return
 
@@ -2787,8 +2894,12 @@ def main():
         if not ok_ed:
             print(f"Editör reddi [POST]: {ed_reason}")
             return
-        publish_feed_post(img_url, caption)
+        post_ok = publish_feed_post(img_url, caption)
         data["urls"].append(article["link"])
+        if not post_ok:
+            print("Post yayınlanamadı (kurul reddi); link işaretlendi, sayaç artırılmadı.")
+            save_posted(data)
+            return
         data["today_items"].append({
             "category": article["category"],
             "source": article["source"],
