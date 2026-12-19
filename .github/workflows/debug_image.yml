@@ -1,0 +1,59 @@
+name: Debug Image (yayın yapmaz)
+# Yalnızca tanı: verilen görsel URL'sini Actions ortamında indirip çözücü çıktılarını debug-src dalına koyar.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'Görsel URL'
+        required: true
+permissions:
+  contents: write
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Install
+        run: |
+          pip install -q requests pillow
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Analyze
+        env:
+          IMG_URL: ${{ github.event.inputs.url }}
+        run: |
+          mkdir -p out
+          python - <<'PY'
+          import os, requests, PIL
+          from PIL import Image, ImageChops, ImageStat, JpegImagePlugin
+          u = os.environ["IMG_URL"]
+          r = requests.get(u, timeout=20, headers={"User-Agent": "Mozilla/5.0"})
+          open("out/raw.bin", "wb").write(r.content)
+          lines = [f"pillow={PIL.__version__}", f"status={r.status_code}", f"len={len(r.content)}", f"head={r.content[:16].hex()}",
+                   f"ctype={r.headers.get('content-type')}", f"cenc={r.headers.get('content-encoding')}"]
+          try:
+              im = Image.open("out/raw.bin"); lines += [f"format={im.format}", f"mode={im.mode}", f"size={im.size}",
+                  f"progressive={im.info.get('progressive')}", f"info_keys={sorted(im.info.keys())}"]
+              try: lines.append(f"sampling={JpegImagePlugin.get_sampling(im)}")
+              except Exception as e: lines.append(f"sampling_err={e}")
+              im.convert("RGB").save("out/pillow.png")
+          except Exception as e:
+              lines.append(f"pillow_err={e}")
+          open("out/info.txt", "w").write("\n".join(lines))
+          print("\n".join(lines))
+          PY
+          ffmpeg -v error -y -i out/raw.bin -frames:v 1 out/ffmpeg.png || echo "ffmpeg decode hata"
+          python - <<'PY'
+          from PIL import Image, ImageChops, ImageStat
+          try:
+              a = Image.open("out/pillow.png").convert("RGB"); b = Image.open("out/ffmpeg.png").convert("RGB")
+              d = ImageChops.difference(a, b.resize(a.size)); print("pillow_vs_ffmpeg_fark", sum(ImageStat.Stat(d).mean)/3)
+          except Exception as e: print("kiyas yapilamadi", e)
+          PY
+      - name: Publish
+        run: |
+          git config user.name "debug-bot"; git config user.email "debug@users.noreply.github.com"
+          git checkout --orphan debug-src && git rm -rf -q . 2>/dev/null || true
+          git add -f out && git commit -q -m "debug görsel çıktıları" && git push -f origin debug-src
