@@ -48,14 +48,10 @@
     "https://www.hurriyet.com.tr/gundem/icisleri-bakanligindan-deprem-bolgesinde-tamamlanan-yollara-iliskin-paylasim-vatandaslarimizin-guvenli-yuvalarina-erisimini-sagliyoruz-43420269",
     "https://www.hurriyet.com.tr/dunya/nato-yetkilisinden-uye-ulkelerdeki-sirketlere-savas-uyarisi-hazirlikli-olun-43420276",
     "https://www.diken.com.tr/israil-bati-seriada-bir-haftada-230u-askin-filistinliyi-gozaltina-aldi/?utm_source=rss&utm_medium=rss&utm_campaign=israil-bati-seriada-bir-haftada-230u-askin-filistinliyi-gozaltina-aldi",
-    "https://www.cnnturk.com/dunya/fransada-sular-durulmuyor-sari-yelekliler-yeniden-sokaklarda-370-gozalti-3509354"
+    "https://www.cnnturk.com/dunya/fransada-sular-durulmuyor-sari-yelekliler-yeniden-sokaklarda-370-gozalti-3509354",
+    "https://www.sozcu.com.tr/abd-li-meclis-uyesinden-cok-konusulacak-iddia-israil-lobisi-30-milyon-dolar-harcadi-p392066"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Medyascope",
-      "title": "Haftanın LGBTİ+ gündemi: 13. Yargı Paketi iddiası, tutsak aktivistlerden dayanışma çağrısı, Avrupa Yeşiller Partisi’nden yaptırım talebi…"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -150,6 +146,11 @@
       "category": "DÜNYA",
       "source": "CNN Türk",
       "title": "Fransa'da sular durulmuyor! Sarı Yelekliler yeniden sokaklarda: 370 gözaltı"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sözcü",
+      "title": "ABD’li meclis üyesinden çok konuşulacak iddia: İsrail lobisi 30 milyon dolar harcadı"
     }
   ],
   "daily_counts": {
@@ -166,26 +167,26 @@
       "breaking": 0
     },
     "2026-12-20": {
-      "reels": 0,
+      "reels": 1,
       "posts": 0,
       "stories": 1,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T22:26:46.506124+03:00",
+  "last_post_iso": "2026-12-20T00:57:25.080121+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "CNN Türk",
-  "last_category": "DÜNYA",
+  "last_source": "Sözcü",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
-  "last_music_style": "night_news",
-  "last_motion_style": "pan_right",
+  "last_music_style": "morning_bright",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -197,5 +198,8 @@
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
-  "daily_report_sent": "2026-12-18"
+  "daily_report_sent": "2026-12-18",
+  "run_slots": {
+    "1900": 1797717445.0802674
+  }
 }
