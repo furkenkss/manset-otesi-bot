@@ -183,9 +183,10 @@ def _tr_lower(s: str) -> str:
     return (s or "").replace("İ", "i").replace("I", "ı").lower()
 
 
-_FOREIGN_RE = re.compile(r"\b(?:japonya|abd|amerika|rusya|çin|ukrayna|israil|gazze|filistin|iran|irak|suriye|lübnan|almanya|fransa|ingiltere|italya|ispanya|yunanistan|hindistan|pakistan|afganistan|mısır|venezuela|kanada|meksika|brezilya|güney kore|kuzey kore|tayvan|endonezya|filipinler|nato|beyaz saray|kremlin|trump|putin)")
+_FOREIGN_RE = re.compile(r"\b(?:japonya|abd\b|amerika|rusya|çin|ukrayna|israil|gazze|filistin|iran|irak|suriye|lübnan|almanya|fransa|ingiltere|italya|ispanya|yunanistan|hindistan|pakistan|afganistan|mısır|venezuela|kanada|meksika|brezilya|güney kore|kuzey kore|tayvan|endonezya|filipinler|nato|beyaz saray|kremlin|trump|putin)")
 _ECON_RE = re.compile(r"\b(?:ekonomi|faiz|enflasyon|borsa|bist|dolar|euro|altın|petrol|ihracat|ithalat|ticaret|piyasa|yatırım|gümrük|vergi|zam|fiyat|kur\b|kurlar|milyar|şirket|banka|merkez bankası|büyüme|resesyon|tarife|maaş|asgari|emekli|kredi|bütçe|varil|doğalgaz|enerji|hisse|tahvil|ihale|üretim|istihdam|işsizlik)")
-_EVENT_RE = re.compile(r"\b(?:deprem|sel\b|seller|yangın|patlama|saldırı|kaza|tsunami|fırtına|kasırga|öldü|hayatını kaybetti|yaralandı|gözaltı|tutuklandı|cinayet)")
+_TECH_RE = re.compile(r"\b(?:teknoloji|yapay zek|apple|google|microsoft|samsung|iphone|android|uygulama|yazılım|5g\b|internet|siber|robot|elektrikli|uzay|nasa|bilim|çip|işlemci|telefon|sosyal medya|meta\b|openai|tesla|macbook|bilgisayar|oyun|dijital|veri)")
+_EVENT_RE = re.compile(r"\b(?:deprem|sel\b|seller|yangın|patlama|saldırı|kaza\b|kazada|kazası|kazasında|tsunami|fırtına|kasırga|öldü|hayatını kaybetti|yaralandı|gözaltı|tutuklandı|cinayet)")
 
 
 def refine_news_category(category: str, title: str, summary: str = "") -> str:
@@ -195,6 +196,8 @@ def refine_news_category(category: str, title: str, summary: str = "") -> str:
         return category
     tl = _tr_lower(title)
     if _ECON_RE.search(tl):
+        return category
+    if category == "TEKNOLOJİ" and _TECH_RE.search(tl):
         return category
     if _FOREIGN_RE.search(tl):
         return "DÜNYA"
@@ -2394,8 +2397,26 @@ def publish_feed_post(image_url: str, caption: str):
 
 
 
-def publish_carousel_post(image_urls: list[str], caption: str) -> str:
+def publish_carousel_post(image_urls: list[str], caption: str, review_image: Path | None = None) -> str:
     """Birden fazla görseli Instagram Carousel (çoklu slayt) gönderisi olarak yayınlar."""
+    # Yönetim Kurulu carousel'ı da denetler (ilk slayt + açıklama); reddederse yayın yapılmaz
+    try:
+        _cboard = run_management_board_review(
+            image_path=review_image if review_image and Path(review_image).exists() else "",
+            title=(caption or "").splitlines()[0][:120],
+            caption=caption,
+            page_handle="@manset.otesi",
+        )
+        print("Yönetim Kurulu (Carousel):", " | ".join(_cboard.get("log", [])))
+        if not _cboard.get("approved", True):
+            _cwhy = ", ".join(_cboard.get("issues", [])) or _cboard.get("rejected_by", "RED")
+            print(f"::warning::Carousel Yönetim Kurulu tarafından durduruldu: {_cwhy}")
+            send_ops_notification("Manşet Ötesi • Carousel Durduruldu", f"Sebep: {_cwhy}", level="warn")
+            return ""
+        if _cboard.get("caption"):
+            caption = _cboard["caption"]
+    except Exception as _cbe:
+        print(f"Yönetim Kurulu (Carousel) yedek geçiş: {_cbe}")
     child_ids = []
     for url in image_urls[:10]:
         c_resp = requests.post(
@@ -2609,7 +2630,8 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
 
     # 1. Sabah "Günün 5 Manşeti" carousel'ı (07-11 TSİ penceresi; kapak + 5 haber kartı) + Story ayna.
     #    Eski statik "Sabah Brifingi" Story'si (her gün aynı genel metin) kaldırıldı.
-    if mode == "post" and 7 <= now_tr.hour <= 11 and "top5_morning" not in done:
+    markets_pending = 9 <= now_tr.hour <= 12 and "markets_open" not in done
+    if mode == "post" and 7 <= now_tr.hour <= 10 and "top5_morning" not in done and not markets_pending:
         cands = [c for c in fetch_candidate_news(set()) if verify_news_relevance(c)]
         picked = []
         for c in cands:
@@ -2636,12 +2658,12 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
                 + "\n\nHangisi sizin için günün en önemli haberi? Numarasını yorumlara yazın.\n\n"
                 "@manset.otesi\n#gündem #haber #sondakika #ekonomi #türkiye"
             )
-            if publish_carousel_post([upload_to_imgbb(s) for s in slides], cap):
+            if publish_carousel_post([upload_to_imgbb(s) for s in slides], cap, review_image=slides[0]):
                 if data["daily_counts"][today_key].get("stories", 0) < MAX_DAILY_STORIES:
                     build_house_card_image("YENİ POST YAYINDA", f"GÜNÜN {len(picked)} MANŞETİ", "Kaydır, hepsini oku", rows,
                                            date_str, STORY_IMAGE, is_story=True, accent=CATEGORY_ACCENT_COLORS["GÜNDEM"])
-                    publish_story(upload_to_imgbb(STORY_IMAGE))
-                    data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
+                    if publish_story(upload_to_imgbb(STORY_IMAGE)):
+                        data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
                 data["daily_counts"][today_key]["posts"] = data["daily_counts"][today_key].get("posts", 0) + 1
             done.append("top5_morning")
             save_posted(data)
@@ -2806,7 +2828,7 @@ def main():
         b_bg = ARTICLE_BG_IMG if fetch_article_image(b_article, ARTICLE_BG_IMG) else None
         build_single_story_image(b_article, date_str, is_breaking=True, bg_image=b_bg)
         s_url = upload_to_imgbb(STORY_IMAGE)
-        publish_story(s_url)
+        b_ok = publish_story(s_url)
 
         # Çok büyük Son Dakika ise ayrıca Normal Gönderi olarak da paylaş
         if is_major:
@@ -2814,9 +2836,14 @@ def main():
                 b_article["category"], b_article["title"], b_article["summary"], b_article["source"], date_str, is_breaking=True, bg_image=b_bg
             )
             p_url = upload_to_imgbb(POST_IMAGE)
-            publish_feed_post(p_url, build_caption(b_article, is_breaking=True))
+            b_ok = publish_feed_post(p_url, build_caption(b_article, is_breaking=True)) or b_ok
 
+        # Kurul reddetse de link işaretlenir (her turda aynı habere takılmasın); sayaç yalnızca yayında artar
         data["urls"].append(b_article["link"])
+        if not b_ok:
+            print("Son dakika yayınlanamadı (kurul reddi); sayaçlar artırılmadı.")
+            save_posted(data)
+            return
         data["today_items"].append({
             "category": b_article["category"],
             "source": b_article["source"],
@@ -2853,8 +2880,8 @@ def main():
             data["last_category"] = article["category"]
         data["recent_categories"] = (data.get("recent_categories", []) + [article["category"]])[-6:]
         img_url = upload_to_imgbb(STORY_IMAGE)
-        publish_story(img_url)
-        data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
+        if publish_story(img_url):
+            data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
         save_posted(data)
         return
 
@@ -2867,8 +2894,12 @@ def main():
         if not ok_ed:
             print(f"Editör reddi [POST]: {ed_reason}")
             return
-        publish_feed_post(img_url, caption)
+        post_ok = publish_feed_post(img_url, caption)
         data["urls"].append(article["link"])
+        if not post_ok:
+            print("Post yayınlanamadı (kurul reddi); link işaretlendi, sayaç artırılmadı.")
+            save_posted(data)
+            return
         data["today_items"].append({
             "category": article["category"],
             "source": article["source"],

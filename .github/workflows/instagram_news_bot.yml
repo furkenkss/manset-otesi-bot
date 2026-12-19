@@ -24,7 +24,7 @@ on:
     - cron: '15 17 * * *'  # 20:15 TSI Haber Post
     - cron: '10 20 * * *'  # 23:10 TSI Haber Post
     # STORY (12 zamanlı + ayna Story'ler, max 16/gün)
-    - cron: '0 5 * * *'    # 08:00 TSI Sabah Brifingi
+    - cron: '37 4 * * *'   # 07:37 TSI Günün Manşetleri carousel'ı (post; eski statik Sabah Brifingi kaldırıldı)
     - cron: '15 8 * * *'   # 11:15 TSI
     - cron: '30 9 * * *'   # 12:30 TSI
     - cron: '45 10 * * *'  # 13:45 TSI
@@ -62,7 +62,7 @@ permissions:
 
 concurrency:
   # Elle ve zamanlanmış çalıştırmalar aynı sırada: paralel çalışıp aynı haberi iki kez paylaşmasınlar.
-  group: manset-otesi-haber-bot
+  group: ${{ inputs.dry_run && format('haber-dry-{0}', github.run_id) || 'manset-otesi-haber-bot' }}
   cancel-in-progress: false
 
 jobs:
@@ -96,7 +96,7 @@ jobs:
             case "$C" in
               '30 5 * * *'|'0 7 * * *'|'30 8 * * *'|'45 9 * * *'|'15 11 * * *'|'30 12 * * *'|'45 13 * * *'|'0 15 * * *'|'30 16 * * *'|'45 17 * * *'|'0 19 * * *'|'45 20 * * *')
                 echo "mode=reel" >> "$GITHUB_OUTPUT"; echo "title=REEL" >> "$GITHUB_OUTPUT" ;;
-              '30 7 * * *'|'0 9 * * *'|'0 11 * * *'|'30 13 * * *'|'30 15 * * *'|'15 17 * * *'|'10 20 * * *')
+              '37 4 * * *'|'30 7 * * *'|'0 9 * * *'|'0 11 * * *'|'30 13 * * *'|'30 15 * * *'|'15 17 * * *'|'10 20 * * *')
                 echo "mode=post" >> "$GITHUB_OUTPUT"; echo "title=POST" >> "$GITHUB_OUTPUT" ;;
               '0 */2 * * *')
                 echo "mode=breaking" >> "$GITHUB_OUTPUT"; echo "title=SON DAKİKA TARAMASI" >> "$GITHUB_OUTPUT" ;;
