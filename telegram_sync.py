@@ -30,6 +30,10 @@ import requests
 
 ALLOWED_FILES = {
     "bot.py": "bot.py",
+    "ai_editor_agent.py": "ai_editor_agent.py",
+    "gemini_client.py": "gemini_client.py",
+    "graph_config.py": "graph_config.py",
+    "media_host.py": "media_host.py",
     "media_hd.py": "media_hd.py",
     "editorial_team.py": "editorial_team.py",
     "growth_and_ops.py": "growth_and_ops.py",
