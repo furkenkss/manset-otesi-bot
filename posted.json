@@ -49,14 +49,10 @@
     "https://www.hurriyet.com.tr/dunya/nato-yetkilisinden-uye-ulkelerdeki-sirketlere-savas-uyarisi-hazirlikli-olun-43420276",
     "https://www.diken.com.tr/israil-bati-seriada-bir-haftada-230u-askin-filistinliyi-gozaltina-aldi/?utm_source=rss&utm_medium=rss&utm_campaign=israil-bati-seriada-bir-haftada-230u-askin-filistinliyi-gozaltina-aldi",
     "https://www.cnnturk.com/dunya/fransada-sular-durulmuyor-sari-yelekliler-yeniden-sokaklarda-370-gozalti-3509354",
-    "https://www.sozcu.com.tr/abd-li-meclis-uyesinden-cok-konusulacak-iddia-israil-lobisi-30-milyon-dolar-harcadi-p392066"
+    "https://www.sozcu.com.tr/abd-li-meclis-uyesinden-cok-konusulacak-iddia-israil-lobisi-30-milyon-dolar-harcadi-p392066",
+    "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Ev almak mı, kirada oturup parayı değerlendirmek mi? 2023'ten bugüne 1,2 milyon liralık fark oluştu"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -151,6 +147,11 @@
       "category": "GÜNDEM",
       "source": "Sözcü",
       "title": "ABD’li meclis üyesinden çok konuşulacak iddia: İsrail lobisi 30 milyon dolar harcadı"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "TRT Haber",
+      "title": "Eli kanlı Netanyahu'nun siyasi enkazında protesto nöbeti"
     }
   ],
   "daily_counts": {
@@ -169,21 +170,21 @@
     "2026-12-20": {
       "reels": 1,
       "posts": 0,
-      "stories": 1,
+      "stories": 2,
       "breaking": 0
     }
   },
   "last_post_iso": "2026-12-20T00:57:25.080121+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Sözcü",
-  "last_category": "GÜNDEM",
+  "last_source": "TRT Haber",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "zoom_in",
@@ -200,6 +201,7 @@
   ],
   "daily_report_sent": "2026-12-18",
   "run_slots": {
-    "1900": 1797717445.0802674
+    "1900": 1797717445.0802674,
+    "1930": 1797719076.796409
   }
 }
