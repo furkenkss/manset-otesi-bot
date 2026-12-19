@@ -161,7 +161,7 @@
     "2026-12-19": {
       "reels": 13,
       "posts": 2,
-      "stories": 10,
+      "stories": 11,
       "breaking": 0
     }
   },
@@ -170,12 +170,12 @@
   "last_source": "Diken",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -185,5 +185,8 @@
     "2026-12-18": [],
     "2026-12-19": []
   },
-  "token_check_date": "2026-12-19"
+  "token_check_date": "2026-12-19",
+  "daily_summary_posted_dates": [
+    "2026-12-19"
+  ]
 }
