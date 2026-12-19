@@ -39,14 +39,10 @@
     "https://www.dunya.com/ekonomi/170-yillik-perakende-devi-iflasin-esiginde-yuzlerce-calisanin-gelecegi-belirsiz-haberi-851574",
     "https://www.diken.com.tr/abdden-israile-7-milyar-dolarlik-silah-satisi-iste-bildiklerimiz/?utm_source=rss&utm_medium=rss&utm_campaign=abdden-israile-7-milyar-dolarlik-silah-satisi-iste-bildiklerimiz",
     "https://www.ekonomim.com/gundem/ureme-hucreleri-ticareti-operasyonu-4-tutuklama-haberi-938619",
-    "https://www.milliyet.com.tr/dunya/son-dakika-irandan-abdye-uyari-cocuklarinizin-hayati-tehlikeye-girer-7725058"
+    "https://www.milliyet.com.tr/dunya/son-dakika-irandan-abdye-uyari-cocuklarinizin-hayati-tehlikeye-girer-7725058",
+    "https://www.ekonomim.com/dunya/japonyada-74luk-deprem-8-buyuklugunde-deprem-olasiligini-10la-carpti-haberi-938627"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Bloomberg HT",
-      "title": "TCMB, 2027 Para Politikası Metni'ni yayımladı"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -141,6 +137,11 @@
       "category": "GÜNDEM",
       "source": "Milliyet",
       "title": "İran'dan ABD'ye uyarı! 'Çocuklarınızın hayatı tehlikeye girer'"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Japonya'da 7,4'lük deprem, 8 büyüklüğünde deprem olasılığını 10'la çarptı"
     }
   ],
   "daily_counts": {
@@ -151,26 +152,26 @@
       "breaking": 2
     },
     "2026-12-19": {
-      "reels": 9,
+      "reels": 10,
       "posts": 0,
       "stories": 7,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T18:52:24.967370+03:00",
+  "last_post_iso": "2026-12-19T20:20:07.252360+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Milliyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "breaking_pulse",
-  "last_motion_style": "pan_left",
+  "last_music_style": "tech_synth",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
