@@ -40,14 +40,10 @@
     "https://www.diken.com.tr/abdden-israile-7-milyar-dolarlik-silah-satisi-iste-bildiklerimiz/?utm_source=rss&utm_medium=rss&utm_campaign=abdden-israile-7-milyar-dolarlik-silah-satisi-iste-bildiklerimiz",
     "https://www.ekonomim.com/gundem/ureme-hucreleri-ticareti-operasyonu-4-tutuklama-haberi-938619",
     "https://www.milliyet.com.tr/dunya/son-dakika-irandan-abdye-uyari-cocuklarinizin-hayati-tehlikeye-girer-7725058",
-    "https://www.ekonomim.com/dunya/japonyada-74luk-deprem-8-buyuklugunde-deprem-olasiligini-10la-carpti-haberi-938627"
+    "https://www.ekonomim.com/dunya/japonyada-74luk-deprem-8-buyuklugunde-deprem-olasiligini-10la-carpti-haberi-938627",
+    "https://www.yenisafak.com/gundem/seccade-yakma-goruntulerini-paylasmisti-alcakca-saldiriya-mahkemeden-30-saatlik-egitim-karari-4884208"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Türkiye'nin de yer aldığı R4+E4 ülkelerinden ortak bildiri: İsrail ve Husilere uyarı"
-    },
     {
       "category": "EKONOMİ",
       "source": "Bloomberg HT",
@@ -142,6 +138,11 @@
       "category": "EKONOMİ",
       "source": "Ekonomim",
       "title": "Japonya'da 7,4'lük deprem, 8 büyüklüğünde deprem olasılığını 10'la çarptı"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Seccade yakma görüntülerini paylaşmıştı: Alçakça saldırıya mahkemeden 30 saatlik eğitim kararı"
     }
   ],
   "daily_counts": {
@@ -154,21 +155,21 @@
     "2026-12-19": {
       "reels": 10,
       "posts": 0,
-      "stories": 7,
+      "stories": 8,
       "breaking": 0
     }
   },
   "last_post_iso": "2026-12-19T20:14:50.758106+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "zoom_out",
