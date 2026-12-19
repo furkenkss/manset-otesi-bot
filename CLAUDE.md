@@ -19,6 +19,7 @@ Pillow/ffmpeg ile kart, Story, Reels üret → medyayı herkese açık URL'ye ko
 | `editorial_team.py` | Metin/UI temizliği, editör ajanları, paylaşım uzmanı |
 | `board_upgrades.py`, `growth_engine_v2.py`, `growth_and_ops.py`, `ops_plus.py`, `media_hd.py` | Büyüme, operasyon, bildirim, HD görsel modülleri |
 | `telegram_sync.py` | Telegram'dan komutla workflow tetikleme / dosya güncelleme köprüsü (yalnızca bu repoda; iki repoyu yönetir) |
+| `dry_run.py` | `DRY_RUN=1` deneme modu: Instagram/ImgBB/Telegram/Discord sahte, çıktılar `dryrun_out/` → `media` dalı |
 | `posted.json` | Paylaşılanlar, günlük sayaçlar, token kontrol tarihi. **Botlar `main`'e yazar.** |
 | `.telegram_sync_state.json` | Telegram köprüsünün son işlenen update id'si. Botlar `main`'e yazar. |
 
@@ -28,6 +29,17 @@ Pillow/ffmpeg ile kart, Story, Reels üret → medyayı herkese açık URL'ye ko
   Elle ve zamanlanmış çalıştırmalar tek `concurrency` grubunda sıralanır (`cancel-in-progress: false`; GitHub grupta yalnızca 1 bekleyen çalıştırma tutar). Paralel çalışma aynı haberi iki kez paylaştırıyordu.
 - `telegram_sync.yml`: 15 dakikada bir. Yalnızca özel sohbetten ve `TELEGRAM_CHAT_ID` hesabından komut kabul eder.
 - Her ikisinde de `posted.json` commit adımı `if: always()` ve çakışmada uzak sürümle birleştirip yeniden dener. Bu, yayın sonrası hata olsa bile tekrar paylaşımı önler; bozma.
+
+## Deneme modu (DRY_RUN) ve zamanlama
+- Actions > workflow > Run workflow > `dry_run` kutusu: bot gerçek RSS/ESPN/Gemini ile her şeyi üretir ama hiçbir şey yayınlamaz,
+  `posted.json` commit edilmez; görseller ve açıklamalar (`log.jsonl`) `media` dalına `dryrun-*` adıyla konur (2 saat kalır).
+  Her değişiklikten sonra önce deneme modunda çalıştırıp çıktıları gözle kontrol et.
+- Yayın fonksiyonları (`publish_feed_post`, `publish_story`, `publish_reel`, carousel) yayınlarsa doğru (truthy), kurul reddederse False döner.
+  Durum ("paylaşıldı") yalnızca yayın başarılıysa işaretlenmeli.
+  Carousel da kuruldan geçer (ilk slayt + açıklama). Reddedilen haberin linki işaretlenir (her turda takılmasın) ama sayaç artmaz.
+- Özel paylaşımlar tam saat yerine zaman penceresinde çalışır (GitHub cron'u saatlerce gecikebiliyor). Spor botunda "yayın günü"
+  04:00 TSİ'de başlar (`special_days` anahtarı); günlük sayaçlar (`daily_counts`) takvim gününe göredir.
+- Her sabah 07:00 sonrası ilk tur dünün raporunu Telegram'a yollar (`maybe_send_daily_report`).
 
 ## Secret'lar ve değişkenler
 Secret: `IG_USER_ID`, `IG_ACCESS_TOKEN`, `GEMINI_API_KEY`, `IMGBB_API_KEY`, `PIXABAY_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `DISCORD_WEBHOOK_URL`, `GH_SYNC_PAT`.
