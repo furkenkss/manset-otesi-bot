@@ -25,7 +25,7 @@ Pillow/ffmpeg ile kart, Story, Reels üret → medyayı herkese açık URL'ye ko
 ## Workflow'lar (`.github/workflows/`)
 - `instagram_news_bot.yml`: 12 Reels, 7 Post/özgün kart, 12 Story, 2 saatte bir son dakika taraması (en çok 4/gün). Saatler TSİ = UTC+3.
   Bot kendi içinde 2–9 dk rastgele bekler (`SKIP_JITTER` ile atlanır); `timeout-minutes: 20`.
-  Elle tetiklemede `concurrency` grubu run başına ayrıdır, zamanlanmışlar tek grupta sıralanır (`cancel-in-progress: false`; GitHub grupta yalnızca 1 bekleyen çalıştırma tutar).
+  Elle ve zamanlanmış çalıştırmalar tek `concurrency` grubunda sıralanır (`cancel-in-progress: false`; GitHub grupta yalnızca 1 bekleyen çalıştırma tutar). Paralel çalışma aynı haberi iki kez paylaştırıyordu.
 - `telegram_sync.yml`: 15 dakikada bir. Yalnızca özel sohbetten ve `TELEGRAM_CHAT_ID` hesabından komut kabul eder.
 - Her ikisinde de `posted.json` commit adımı `if: always()` ve çakışmada uzak sürümle birleştirip yeniden dener. Bu, yayın sonrası hata olsa bile tekrar paylaşımı önler; bozma.
 
