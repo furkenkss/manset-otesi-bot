@@ -37,14 +37,10 @@
     "https://www.cnnturk.com/ekonomi/asgari-ucret-2027-son-dakika-asgari-ucret-ne-zaman-aciklanacak-2027-asgari-ucret-zammi-ne-kadar-olacak-asgari-ucret-tespit-komisyonu-3509283",
     "https://www.milliyet.com.tr/dunya/rusyada-askeri-hastanede-yangin-7-asker-hayatini-kaybetti-7725081",
     "https://www.dunya.com/ekonomi/170-yillik-perakende-devi-iflasin-esiginde-yuzlerce-calisanin-gelecegi-belirsiz-haberi-851574",
-    "https://www.diken.com.tr/abdden-israile-7-milyar-dolarlik-silah-satisi-iste-bildiklerimiz/?utm_source=rss&utm_medium=rss&utm_campaign=abdden-israile-7-milyar-dolarlik-silah-satisi-iste-bildiklerimiz"
+    "https://www.diken.com.tr/abdden-israile-7-milyar-dolarlik-silah-satisi-iste-bildiklerimiz/?utm_source=rss&utm_medium=rss&utm_campaign=abdden-israile-7-milyar-dolarlik-silah-satisi-iste-bildiklerimiz",
+    "https://www.ekonomim.com/gundem/ureme-hucreleri-ticareti-operasyonu-4-tutuklama-haberi-938619"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "TRT Haber",
-      "title": "Yatırım araçlarında haftanın kazandıranı Borsa İstanbul oldu"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -139,6 +135,11 @@
       "category": "GÜNDEM",
       "source": "Diken",
       "title": "ABD'den İsrail'e 7 milyar dolarlık silah satışı: İşte bildiklerimiz"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Üreme hücreleri ticareti operasyonu: 4 tutuklama"
     }
   ],
   "daily_counts": {
@@ -149,26 +150,26 @@
       "breaking": 2
     },
     "2026-12-19": {
-      "reels": 8,
+      "reels": 9,
       "posts": 0,
       "stories": 6,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T18:13:14.058001+03:00",
+  "last_post_iso": "2026-12-19T18:52:24.967370+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Diken",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "night_news",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
