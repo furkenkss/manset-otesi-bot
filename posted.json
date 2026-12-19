@@ -33,14 +33,10 @@
     "https://www.dunya.com/foto-galeri/ekonomi/ev-almak-mi-kirada-oturup-parayi-degerlendirmek-mi-2023ten-bugune-12-milyon-liralik-fark-olustu-galeri-851566",
     "https://www.cumhuriyet.com.tr/turkiye/basin-ilan-kurumu-yonetmeligi-degisti-yapay-zeka-yasagi-gazetecilere-yeni-calisma-ve-ikamet-sartlari-2566318",
     "https://www.dunya.com/ekonomi/tusiaddan-abye-made-in-eu-uyarisi-diger-is-birligi-alanlarina-da-olumsuz-yansiyabilir-haberi-851567",
-    "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu/4164647"
+    "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu/4164647",
+    "https://www.cnnturk.com/ekonomi/asgari-ucret-2027-son-dakika-asgari-ucret-ne-zaman-aciklanacak-2027-asgari-ucret-zammi-ne-kadar-olacak-asgari-ucret-tespit-komisyonu-3509283"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Fitch, Vestel’in kredi notunu yükseltti"
-    },
     {
       "category": "GÜNDEM",
       "source": "Medyascope",
@@ -135,6 +131,11 @@
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
       "title": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "CNN Türk",
+      "title": "ASGARİ ÜCRET 2027 SON DAKİKA | Asgari Ücret Ne Zaman Açıklanacak? 2027 Asgari Ücret Zammı Ne Kadar Olacak? Asgari Ücret Tespit Komisyonu Toplanıyor!"
     }
   ],
   "daily_counts": {
@@ -145,26 +146,26 @@
       "breaking": 2
     },
     "2026-12-19": {
-      "reels": 6,
+      "reels": 7,
       "posts": 0,
       "stories": 4,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T15:54:53.548370+03:00",
+  "last_post_iso": "2026-12-19T17:29:12.296810+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "GÜNDEM",
+  "last_source": "CNN Türk",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "world_ambient",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
