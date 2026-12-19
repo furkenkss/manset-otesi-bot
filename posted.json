@@ -46,19 +46,10 @@
     "https://www.hurriyet.com.tr/gundem/istanbulda-sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-43420232",
     "https://www.dunya.com/ekonomi/iraktan-abdli-petrol-devlerine-cazip-teklif-hedef-gunluk-10-milyon-varil-haberi-851579",
     "https://www.hurriyet.com.tr/gundem/icisleri-bakanligindan-deprem-bolgesinde-tamamlanan-yollara-iliskin-paylasim-vatandaslarimizin-guvenli-yuvalarina-erisimini-sagliyoruz-43420269",
-    "https://www.hurriyet.com.tr/dunya/nato-yetkilisinden-uye-ulkelerdeki-sirketlere-savas-uyarisi-hazirlikli-olun-43420276"
+    "https://www.hurriyet.com.tr/dunya/nato-yetkilisinden-uye-ulkelerdeki-sirketlere-savas-uyarisi-hazirlikli-olun-43420276",
+    "https://www.diken.com.tr/israil-bati-seriada-bir-haftada-230u-askin-filistinliyi-gozaltina-aldi/?utm_source=rss&utm_medium=rss&utm_campaign=israil-bati-seriada-bir-haftada-230u-askin-filistinliyi-gozaltina-aldi"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Milliyet",
-      "title": "Zelenskiy'den üçlü müzakere ve ateşkes açıklaması: Yeni tur tatilden sonra olabilir"
-    },
-    {
-      "category": "GÜNDEM",
-      "source": "CNN Türk",
-      "title": "19 ARALIK HAVA DURUMU: Yarın havalar nasıl olacak? İstanbul'da yağmur var mı? Meteoroloji'den son dakika rüzgar uyarısı!"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "Yeni Şafak",
@@ -153,6 +144,11 @@
       "category": "DÜNYA",
       "source": "Hürriyet",
       "title": "NATO yetkilisinden üye ülkelerdeki şirketlere savaş uyarısı: Hazırlıklı olun"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Diken",
+      "title": "İsrail Batı Şeria'da bir haftada 230'u aşkın Filistinliyi gözaltına aldı"
     }
   ],
   "daily_counts": {
@@ -164,23 +160,22 @@
     },
     "2026-12-19": {
       "reels": 12,
-      "posts": 1,
+      "posts": 2,
       "stories": 10,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T21:28:36.940041+03:00",
+  "last_post_iso": "2026-12-19T22:26:54.339167+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "DÜNYA",
+  "last_source": "Diken",
+  "last_category": "GÜNDEM",
   "recent_categories": [
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ",
-    "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "zoom_out",
