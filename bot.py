@@ -174,6 +174,28 @@ SKIP_KEYWORDS = [
     "mi oldu", "mı oldu", "mu oldu", "mü oldu",
 ]
 
+
+_KW_RE_CACHE: dict[str, re.Pattern] = {}
+# Ekli hâlleri sık sık masum kelimelere dönüşen kısa anahtarlar: yalnızca tam kelime eşleşir
+# (gelin/gelinen, tarif/tarife, anket/anketlere, şok/şoke, bim/bimodal, burç/burçak, damat/damatlık, aktüel/aktüerya).
+_WHOLE_WORD_KWS = {"gelin", "tarif", "anket", "şok", "bim", "burç", "damat", "aktüel", "nereli"}
+
+
+def has_keyword(text: str, keywords) -> bool:
+    """Anahtar kelimeyi alt dize yerine kelime sınırıyla arar. _WHOLE_WORD_KWS'deki kısa anahtarlar ("gelin", "tarif",
+    "anket", "şok") tam kelime olmalı: "gelinen", "tarifeleri", "anketlere" haberleri yanlışlıkla elenmesin."""
+    low = text or ""
+    for kw in keywords:
+        pat = _KW_RE_CACHE.get(kw)
+        if pat is None:
+            core = kw.strip()
+            whole = core in _WHOLE_WORD_KWS
+            pat = re.compile(r"(?<!\w)" + re.escape(core) + (r"(?!\w)" if whole else ""))
+            _KW_RE_CACHE[kw] = pat
+        if pat.search(low):
+            return True
+    return False
+
 QUESTION_CLICKBAIT_RE = re.compile(
     r"\?\s*$|\b(?:mi|mı|mu|mü)\s+(?:oldu|var|yok|tatil|belli|açıklandı|hissedildi|sallandı)\b",
     re.IGNORECASE,
@@ -778,6 +800,35 @@ def build_caption(article: dict, is_breaking: bool = False) -> str:
     parts.append(f"Kaynak: {article['source']}\n{hashtags_clean}")
     raw = "\n\n".join(parts)
     return sanitize_and_validate_caption(raw)
+
+
+
+def pixel_wrap(draw, text: str, font, max_w: int) -> list[str]:
+    """Metni karakter sayısına göre değil gerçek piksel genişliğine göre böler (özet kutusunun tamamını kullanır)."""
+    lines, cur = [], ""
+    for w in (text or "").split():
+        trial = f"{cur} {w}".strip()
+        if draw.textlength(trial, font=font) <= max_w:
+            cur = trial
+            continue
+        if cur:
+            lines.append(cur)
+        cur = w
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def draw_follow_pill(draw, right_x: int, center_y: int, left_limit: int, accent=None) -> None:
+    """Alt bilgi satırının sağına küçük "TAKİP ET" hapı. Sol taraftaki kaynak yazısına değecekse çizilmez."""
+    f = load_font(24, bold=True)
+    label = "+ TAKİP ET"
+    w = int(draw.textlength(label, font=f)) + 44
+    x1 = right_x - w
+    if x1 <= left_limit + 24:
+        return
+    draw.rounded_rectangle([(x1, center_y - 24), (right_x, center_y + 24)], radius=24, fill=accent or ACCENT_RED)
+    draw.text(((x1 + right_x) // 2, center_y), label, font=f, fill=TEXT_WHITE, anchor="mm")
 
 
 def load_font(size: int, bold: bool = False):
@@ -1385,7 +1436,7 @@ def fetch_candidate_news(posted_urls: set):
                 if not link or not title or link in posted_urls:
                     continue
                 lower_title = title.lower()
-                if any(kw in lower_title for kw in SKIP_KEYWORDS) or QUESTION_CLICKBAIT_RE.search(title):
+                if has_keyword(lower_title, SKIP_KEYWORDS) or QUESTION_CLICKBAIT_RE.search(title):
                     continue
                 if len(title) < 20:
                     continue
@@ -1454,7 +1505,7 @@ def verify_news_relevance(article: dict) -> bool:
     if any(kw in full_l for kw in NON_NEWS_BLOCKLIST):
         print(f"Doğrulama reddi [Haber Dışı/Magazin]: {article['title']}")
         return False
-    if any(kw in full_l for kw in SKIP_KEYWORDS) or QUESTION_CLICKBAIT_RE.search(article["title"]):
+    if has_keyword(full_l, SKIP_KEYWORDS) or QUESTION_CLICKBAIT_RE.search(article["title"]):
         print(f"Doğrulama reddi [Tıklama Tuzağı / Soru Başlık]: {article['title']}")
         return False
     if len(article["title"].strip()) < 20:
@@ -2138,7 +2189,7 @@ def build_feed_post_image(category: str, title: str, summary: str, source: str, 
 
     clean_sum = build_direct_card_summary(title, summary, max_chars=210, wrap_width=42, max_lines=5)
     if clean_sum:
-        sum_lines = textwrap.wrap(clean_sum, width=42)
+        sum_lines = pixel_wrap(draw, clean_sum, font_sum, W - 80 - 112 - 32)
         card_h = max(170, 64 + len(sum_lines) * 46)
         y += 28
         draw.rounded_rectangle([(80, y), (W - 80, y + card_h)], radius=14, fill=CARD_DARK)
@@ -2148,7 +2199,9 @@ def build_feed_post_image(category: str, title: str, summary: str, source: str, 
             sy += 46
 
     draw.line([(80, 1210), (W - 80, 1210)], fill=(51, 65, 85), width=2)
-    draw.text((80, 1245), f"Kaynak: {source}  •  @manset.otesi", font=font_credit, fill=TEXT_WHITE)
+    _ft = f"Kaynak: {source}  •  @manset.otesi"
+    draw.text((80, 1245), _ft, font=font_credit, fill=TEXT_WHITE)
+    draw_follow_pill(draw, W - 80, 1262, 80 + int(draw.textlength(_ft, font=font_credit)))
     img.save(POST_IMAGE, format="JPEG", quality=94)
 
 
@@ -2180,7 +2233,7 @@ def build_single_story_image(article: dict, date_str: str, is_breaking: bool = F
 
     clean_sum = build_direct_card_summary(article["title"], article["summary"], max_chars=210, wrap_width=38, max_lines=5)
     if clean_sum:
-        sum_lines = textwrap.wrap(clean_sum, width=38)
+        sum_lines = pixel_wrap(draw, clean_sum, font_sum, W - 80 - 116 - 32)
         card_h = max(340, 76 + len(sum_lines) * 52)
         y += 36
         draw.rounded_rectangle([(80, y), (W - 80, y + card_h)], radius=16, fill=CARD_DARK)
@@ -2190,7 +2243,9 @@ def build_single_story_image(article: dict, date_str: str, is_breaking: bool = F
             sy += 52
 
     draw.line([(80, 1700), (W - 80, 1700)], fill=(51, 65, 85), width=2)
-    draw.text((80, 1740), f"Kaynak: {article['source']}  •  @manset.otesi", font=font_credit, fill=TEXT_WHITE)
+    _ft = f"Kaynak: {article['source']}  •  @manset.otesi"
+    draw.text((80, 1740), _ft, font=font_credit, fill=TEXT_WHITE)
+    draw_follow_pill(draw, W - 80, 1757, 80 + int(draw.textlength(_ft, font=font_credit)))
     img.save(STORY_IMAGE, format="JPEG", quality=92)
 
 
@@ -2294,6 +2349,14 @@ def ig_check_response(resp: requests.Response, step: str):
                     f"Adım: {step} | HTTP {resp.status_code} | Bu tur güvenli olarak atlandı.",
                     level="warn",
                 )
+            except Exception:
+                pass
+            sys.exit(0)
+        if resp.status_code == 400 and ("2207027" in body or '"code":9007' in body):
+            # Yeniden denemelere rağmen "Media ID is not available": Instagram tarafında geçici; botu kırmızıya düşürme
+            print("::warning::Instagram medyayı yeniden denemelerden sonra da hazırlamadı (9007). Bu tur güvenli şekilde atlanıyor.")
+            try:
+                send_ops_notification("Instagram medya hazır değil (9007)", f"Adım: {step} | Bu tur atlandı, sonraki turda devam eder.", level="warn")
             except Exception:
                 pass
             sys.exit(0)
