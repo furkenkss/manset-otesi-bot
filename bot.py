@@ -178,6 +178,61 @@ QUESTION_CLICKBAIT_RE = re.compile(
     re.IGNORECASE,
 )
 
+
+def _tr_lower(s: str) -> str:
+    return (s or "").replace("İ", "i").replace("I", "ı").lower()
+
+
+_FOREIGN_RE = re.compile(r"\b(?:japonya|abd|amerika|rusya|çin|ukrayna|israil|gazze|filistin|iran|irak|suriye|lübnan|almanya|fransa|ingiltere|italya|ispanya|yunanistan|hindistan|pakistan|afganistan|mısır|venezuela|kanada|meksika|brezilya|güney kore|kuzey kore|tayvan|endonezya|filipinler|nato|beyaz saray|kremlin|trump|putin)")
+_ECON_RE = re.compile(r"\b(?:ekonomi|faiz|enflasyon|borsa|bist|dolar|euro|altın|petrol|ihracat|ithalat|ticaret|piyasa|yatırım|gümrük|vergi|zam|fiyat|kur\b|kurlar|milyar|şirket|banka|merkez bankası|büyüme|resesyon|tarife|maaş|asgari|emekli|kredi|bütçe|varil|doğalgaz|enerji|hisse|tahvil|ihale|üretim|istihdam|işsizlik)")
+_EVENT_RE = re.compile(r"\b(?:deprem|sel\b|seller|yangın|patlama|saldırı|kaza|tsunami|fırtına|kasırga|öldü|hayatını kaybetti|yaralandı|gözaltı|tutuklandı|cinayet)")
+
+
+def refine_news_category(category: str, title: str, summary: str = "") -> str:
+    """Kategori RSS akışından gelir (ör. Ekonomim → EKONOMİ). Başlık ekonomi/teknoloji içermiyor ve
+    yabancı ülke ya da olay (deprem, kaza...) haberiyse DÜNYA/GÜNDEM'e taşır."""
+    if category not in ("EKONOMİ", "TEKNOLOJİ"):
+        return category
+    tl = _tr_lower(title)
+    if _ECON_RE.search(tl):
+        return category
+    if _FOREIGN_RE.search(tl):
+        return "DÜNYA"
+    if _EVENT_RE.search(tl):
+        return "GÜNDEM"
+    return category
+
+
+def clean_seo_title(title: str) -> str:
+    """'ASGARİ ÜCRET 2027 SON DAKİKA | X Ne Zaman? Y Ne Kadar?' gibi SEO başlıklarını temizler.
+    Haber cümlesi bulunamazsa (yalnızca etiket/soru zinciri) boş döner; o haber atlanır."""
+    t = re.sub(r"\s+", " ", title or "").strip()
+    if "|" in t:
+        def _is_tag(p: str) -> bool:
+            letters = [c for c in p if c.isalpha()]
+            upper_ratio = sum(1 for c in letters if c.isupper()) / max(1, len(letters))
+            return upper_ratio > 0.8 or "son dakika" in _tr_lower(p)
+        parts = [p.strip() for p in t.split("|") if p.strip()]
+        good = [p for p in parts if not _is_tag(p) and "?" not in p and len(p) >= 20]
+        t = good[0] if good else ""
+    t = re.sub(r"^(?:son dakika|flaş haber|flaş|sıcak gelişme)\s*[:|\-–!]*\s*", "", t, flags=re.IGNORECASE).strip()
+    if t.count("?") >= 2:
+        return ""
+    return t
+
+
+def wrap_title_lines(title: str, width: int, max_lines: int) -> list[str]:
+    """Başlığı satırlara böler; sığmazsa son satırı kelime sınırında '…' ile bitirir (yarım kelime kalmaz)."""
+    lines = textwrap.wrap(title or "", width=width)
+    if len(lines) <= max_lines:
+        return lines
+    kept = lines[:max_lines]
+    last = kept[-1]
+    while len(last) > width - 1 and " " in last:
+        last = last.rsplit(" ", 1)[0]
+    kept[-1] = last.rstrip(" ,;:-–") + "…"
+    return kept
+
 NON_NEWS_BLOCKLIST = [
     "curling", "okçuluk", "bocce", "eskrim", "taslak faaliyet", "faaliyet takvimi",
     "burç yorumu", "günlük burç", "yemek tarifi", "püf noktası",
@@ -1329,13 +1384,16 @@ def fetch_candidate_news(posted_urls: set):
                 if age_hours > MAX_ARTICLE_AGE_HOURS or age_hours < -0.5:
                     continue
 
+                title = clean_seo_title(title)
+                if not title:
+                    continue
                 if not verify_market_claim(title, market):
                     continue
 
                 raw_items.append({
                     "source": src["source"],
                     "tier": src.get("tier", 2),
-                    "category": src["category"],
+                    "category": refine_news_category(src["category"], title, summary),
                     "title": title,
                     "summary": summary,
                     "link": link,
@@ -1853,7 +1911,7 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
     draw.text((100, y_cursor + 4), category, font=font_cat, fill=(*accent, 255))
     y_cursor += 68
 
-    for line in textwrap.wrap(title, width=25)[:5]:
+    for line in wrap_title_lines(title, 25, 5):
         draw.text((70, y_cursor), line, font=font_title, fill=(*TEXT_WHITE, 255))
         y_cursor += 68
 
@@ -1969,12 +2027,40 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
     ], check=True)
 
 
+def _photo_base_layer(im, W: int, H: int, photo_window_end: float = 0.36) -> Image.Image:
+    """Fotoğraf katmanı. Fotoğraf tam ekrana sığdırılırken çok büyütülecekse (yatay 620x350 haber fotoğrafını
+    dikey Story'ye doldurmak ~5x büyütme demek, sonuç bulanık) bunun yerine fotoğrafı üstte kendi oranında tam
+    genişlikte gösterir; arkasına aynı fotoğrafın bulanık ve koyulaştırılmış hâlini koyar (Reels düzeni)."""
+    from PIL import ImageFilter, ImageEnhance
+    rgb = ImageOps.exif_transpose(im).convert("RGB")
+    w, h = rgb.size
+    full_scale = max(W / max(w, 1), H / max(h, 1))
+    if full_scale <= 1.6:
+        return ImageOps.fit(rgb, (W, H), method=Image.Resampling.LANCZOS)
+    backdrop = ImageOps.fit(rgb, (W // 4, H // 4), method=Image.Resampling.BILINEAR)
+    backdrop = backdrop.filter(ImageFilter.GaussianBlur(10)).resize((W, H), Image.Resampling.BICUBIC)
+    backdrop = ImageEnhance.Brightness(backdrop).enhance(0.45)
+    target_h = int(H * (photo_window_end + 0.08))
+    native_h = int(W * h / max(w, 1))
+    hero_h = max(int(H * 0.28), min(target_h, native_h))
+    hero = ImageOps.fit(rgb, (W, hero_h), method=Image.Resampling.LANCZOS, centering=(0.5, 0.3))
+    hero = ImageEnhance.Sharpness(hero).enhance(1.12)
+    # Fotoğrafın alt kenarı bulanık fona yumuşak geçsin
+    mask = Image.new("L", (W, hero_h), 255)
+    fade = max(1, int(hero_h * 0.22))
+    md = ImageDraw.Draw(mask)
+    for i in range(fade):
+        md.line([(0, hero_h - fade + i), (W, hero_h - fade + i)], fill=int(255 * (1 - (i + 1) / fade)))
+    backdrop.paste(hero, (0, 0), mask)
+    return backdrop
+
+
 def compose_photo_background(W: int, H: int, bg_image: Path | None, photo_window_end: float = 0.36) -> Image.Image:
     """Haber fotoğrafını arka plana yerleştirir; üst ve alt yazı alanlarına okunaklı koyu degrade uygular."""
     if bg_image and bg_image.exists():
         try:
             with Image.open(bg_image) as im:
-                base = ImageOps.fit(im.convert("RGB"), (W, H), method=Image.Resampling.LANCZOS).convert("RGBA")
+                base = _photo_base_layer(im, W, H, photo_window_end).convert("RGBA")
             overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             ov_draw = ImageDraw.Draw(overlay)
             top_end = int(H * 0.18)
@@ -2026,7 +2112,7 @@ def build_feed_post_image(category: str, title: str, summary: str, source: str, 
     draw.text((110, y + 4), category, font=font_cat, fill=ACCENT_RED)
     y += 68
 
-    for line in textwrap.wrap(title, width=25)[:5]:
+    for line in wrap_title_lines(title, 25, 5):
         draw.text((80, y), line, font=font_title, fill=TEXT_WHITE)
         y += 68
 
