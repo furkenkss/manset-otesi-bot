@@ -41,14 +41,10 @@
     "https://www.ekonomim.com/gundem/ureme-hucreleri-ticareti-operasyonu-4-tutuklama-haberi-938619",
     "https://www.milliyet.com.tr/dunya/son-dakika-irandan-abdye-uyari-cocuklarinizin-hayati-tehlikeye-girer-7725058",
     "https://www.ekonomim.com/dunya/japonyada-74luk-deprem-8-buyuklugunde-deprem-olasiligini-10la-carpti-haberi-938627",
-    "https://www.yenisafak.com/gundem/seccade-yakma-goruntulerini-paylasmisti-alcakca-saldiriya-mahkemeden-30-saatlik-egitim-karari-4884208"
+    "https://www.yenisafak.com/gundem/seccade-yakma-goruntulerini-paylasmisti-alcakca-saldiriya-mahkemeden-30-saatlik-egitim-karari-4884208",
+    "https://www.milliyet.com.tr/dunya/trumpin-eisenkot-plani-israil-basini-yazdi-masada-iran-var-7725100"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Bloomberg HT",
-      "title": "Fransa'nın kamu borcu rekor kırdı"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -143,6 +139,11 @@
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
       "title": "Seccade yakma görüntülerini paylaşmıştı: Alçakça saldırıya mahkemeden 30 saatlik eğitim kararı"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Milliyet",
+      "title": "Trump'ın Eisenkot planı! İsrail basını yazdı: Masada 'İran' var"
     }
   ],
   "daily_counts": {
@@ -153,26 +154,26 @@
       "breaking": 2
     },
     "2026-12-19": {
-      "reels": 10,
+      "reels": 11,
       "posts": 0,
       "stories": 8,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T20:14:50.758106+03:00",
+  "last_post_iso": "2026-12-19T20:56:17.298539+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Milliyet",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "morning_bright",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "world_ambient",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
