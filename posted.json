@@ -48,24 +48,12 @@
     "https://www.hurriyet.com.tr/gundem/icisleri-bakanligindan-deprem-bolgesinde-tamamlanan-yollara-iliskin-paylasim-vatandaslarimizin-guvenli-yuvalarina-erisimini-sagliyoruz-43420269",
     "https://www.hurriyet.com.tr/dunya/nato-yetkilisinden-uye-ulkelerdeki-sirketlere-savas-uyarisi-hazirlikli-olun-43420276",
     "https://www.diken.com.tr/israil-bati-seriada-bir-haftada-230u-askin-filistinliyi-gozaltina-aldi/?utm_source=rss&utm_medium=rss&utm_campaign=israil-bati-seriada-bir-haftada-230u-askin-filistinliyi-gozaltina-aldi",
-    "https://www.cnnturk.com/dunya/fransada-sular-durulmuyor-sari-yelekliler-yeniden-sokaklarda-370-gozalti-3509354"
+    "https://www.cnnturk.com/dunya/fransada-sular-durulmuyor-sari-yelekliler-yeniden-sokaklarda-370-gozalti-3509354",
+    "https://www.sozcu.com.tr/abd-li-meclis-uyesinden-cok-konusulacak-iddia-israil-lobisi-30-milyon-dolar-harcadi-p392066",
+    "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html",
+    "https://www.yenisafak.com/video/gundem/vanda-57lik-deprem-sonrasi-vatandaslar-kendini-disari-atti-o-anlar-kamerada-4884277"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Medyascope",
-      "title": "Haftanın LGBTİ+ gündemi: 13. Yargı Paketi iddiası, tutsak aktivistlerden dayanışma çağrısı, Avrupa Yeşiller Partisi’nden yaptırım talebi…"
-    },
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Ev almak mı, kirada oturup parayı değerlendirmek mi? 2023'ten bugüne 1,2 milyon liralık fark oluştu"
-    },
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "Basın İlan Kurumu yönetmeliği değişti: Yapay zekâ yasağı, gazetecilere yeni çalışma ve ikamet şartları!"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -150,6 +138,21 @@
       "category": "DÜNYA",
       "source": "CNN Türk",
       "title": "Fransa'da sular durulmuyor! Sarı Yelekliler yeniden sokaklarda: 370 gözaltı"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sözcü",
+      "title": "ABD’li meclis üyesinden çok konuşulacak iddia: İsrail lobisi 30 milyon dolar harcadı"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "TRT Haber",
+      "title": "Eli kanlı Netanyahu'nun siyasi enkazında protesto nöbeti"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Van'da 5.7'lik deprem sonrası vatandaşlar kendini dışarı attı: O anlar kamerada"
     }
   ],
   "daily_counts": {
@@ -166,26 +169,26 @@
       "breaking": 0
     },
     "2026-12-20": {
-      "reels": 0,
+      "reels": 2,
       "posts": 0,
-      "stories": 1,
+      "stories": 2,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T22:26:46.506124+03:00",
+  "last_post_iso": "2026-12-20T02:30:30.884515+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "CNN Türk",
-  "last_category": "DÜNYA",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
+    "EKONOMİ",
     "DÜNYA",
     "GÜNDEM",
-    "EKONOMİ",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
-  "last_music_style": "night_news",
-  "last_motion_style": "pan_right",
+  "last_music_style": "world_ambient",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -197,5 +200,11 @@
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
-  "daily_report_sent": "2026-12-18"
+  "daily_report_sent": "2026-12-18",
+  "run_slots": {
+    "1900": 1797717445.0802674,
+    "1930": 1797719076.796409,
+    "2010": 1797721139.8278148,
+    "2045": 1797723030.8846948
+  }
 }
