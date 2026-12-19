@@ -1591,8 +1591,19 @@ def extract_rss_image_url(entry) -> str:
     return ""
 
 
+def _media_blocked_for_source(article: dict) -> bool:
+    """MEDIA_BLOCKLIST_SOURCES (virgüllü kaynak adları, örn. "Sözcü,Hürriyet") listesindeki yayıncıların
+    fotoğraf/videosu kullanılmaz; bot yedek görsele (Pixabay / marka arka planı) düşer. Varsayılan: boş."""
+    raw = os.environ.get("MEDIA_BLOCKLIST_SOURCES", "")
+    blocked = {s.strip().lower() for s in raw.split(",") if s.strip()}
+    return bool(blocked) and str(article.get("source", "")).strip().lower() in blocked
+
+
 def fetch_article_image(article: dict, out_img: Path) -> bool:
     """Haberin kendi fotoğrafını (RSS veya og:image) indirir ve çözünürlüğünü doğrular."""
+    if _media_blocked_for_source(article):
+        print(f"Medya engel listesi: {article.get('source')} fotoğrafı kullanılmıyor.")
+        return False
     candidates = []
     if article.get("image_url"):
         candidates.append(article["image_url"])
@@ -1650,6 +1661,8 @@ MOTION_STYLES = ["zoom_in", "zoom_out", "pan_left", "pan_right"]
 
 def extract_article_direct_video(article: dict, out_mp4: Path) -> bool:
     """Haber sayfasında yayıncının doğrudan verdiği telifsiz/açık .mp4 video varsa indirir (m3u8/TV yayını atlanır)."""
+    if _media_blocked_for_source(article):
+        return False
     link = article.get("link", "")
     if not link:
         return False
