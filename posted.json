@@ -30,14 +30,10 @@
     "https://www.cnnturk.com/turkiye/19-aralik-hava-durumu-yarin-havalar-nasil-olacak-istanbulda-yagmur-var-mi-meteorolojiden-son-dakika-ruzgar-uyarisi-3509120",
     "https://www.yenisafak.com/video/teknoloji/bugattinin-18-milyon-tllik-televizyonu-sosyal-medyada-gundem-oldu-gorenler-hem-tasarimina-hem-fiyatina-sasirdi-4883991",
     "https://medyascope.tv/2026/12/19/haftanin-lgbti-gundemi-13-yargi-paketi-iddiasi-tutsak-aktivistlerden-dayanisma-cagrisi-avrupa-yesiller-partisinden-yaptirim-talebi/",
-    "https://www.dunya.com/foto-galeri/ekonomi/ev-almak-mi-kirada-oturup-parayi-degerlendirmek-mi-2023ten-bugune-12-milyon-liralik-fark-olustu-galeri-851566"
+    "https://www.dunya.com/foto-galeri/ekonomi/ev-almak-mi-kirada-oturup-parayi-degerlendirmek-mi-2023ten-bugune-12-milyon-liralik-fark-olustu-galeri-851566",
+    "https://www.cumhuriyet.com.tr/turkiye/basin-ilan-kurumu-yonetmeligi-degisti-yapay-zeka-yasagi-gazetecilere-yeni-calisma-ve-ikamet-sartlari-2566318"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Milliyet",
-      "title": "Sahildeki kaya oyuğunda bulundu! 300 yıllık sır çözüldü: 'Daha önce böylesini görmedik'"
-    },
     {
       "category": "DÜNYA",
       "source": "TRT Haber",
@@ -132,6 +128,11 @@
       "category": "EKONOMİ",
       "source": "Dünya",
       "title": "Ev almak mı, kirada oturup parayı değerlendirmek mi? 2023'ten bugüne 1,2 milyon liralık fark oluştu"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "Basın İlan Kurumu yönetmeliği değişti: Yapay zekâ yasağı, gazetecilere yeni çalışma ve ikamet şartları!"
     }
   ],
   "daily_counts": {
@@ -142,26 +143,26 @@
       "breaking": 2
     },
     "2026-12-19": {
-      "reels": 4,
+      "reels": 5,
       "posts": 0,
       "stories": 3,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T15:21:15.857945+03:00",
+  "last_post_iso": "2026-12-19T15:25:37.118854+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Cumhuriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "morning_bright",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
