@@ -414,7 +414,11 @@ def strip_ui_junk(text: str) -> str:
     return t
 
 CAPTION_BOILERPLATE_RE = re.compile(
-    r"(?:Abone ol(?:mak)?|İlginizi çekebilir|Okumak için tıklayın|Yorum yap(?:mak)?|Fotoğraf:\s*[^.]+|Haberin devamı[^.]+)\.?",
+    r"(?:(?:Sonraki|Önceki|İlgili|Benzer|Önerilen)\s+haber[^\n]*|"
+    r"Devamını\s+oku[^\n]*|Bunu\s+da\s+okuyabilirsiniz[^\n]*|"
+    r"Günün\s+öne\s+çıkanları[^\n]*|"
+    r"Abone ol(?:mak)?|İlginizi çekebilir|Okumak için tıklayın|"
+    r"Yorum yap(?:mak)?|Fotoğraf:\s*[^.]+|Haberin devamı[^.]+)\.?",
     re.IGNORECASE,
 )
 
@@ -687,7 +691,7 @@ def build_caption(article: dict, is_breaking: bool = False) -> str:
     hashtags = build_dynamic_hashtags(article["category"], article["title"], is_breaking=is_breaking)
     tags_list = [t for t in hashtags.split() if t.startswith("#")][:7]
     hashtags_clean = " ".join(tags_list)
-    body_summary = fit_clean_summary(article["summary"], max_chars=1100, wrap_width=120, max_lines=20)
+    body_summary = fit_clean_summary(article["summary"], max_chars=1100, wrap_width=120, max_lines=20, prefer_facts=True)
     parts = [f"[{prefix}] {article['title']}", body_summary]
     if question:
         parts.append(question)
@@ -783,10 +787,163 @@ def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 9
     return clean
 
 
-def fit_clean_summary(text: str, max_chars: int = 240, wrap_width: int = 42, max_lines: int = 5) -> str:
+_DIRECT_CARD_CACHE: dict[str, str] = {}
+
+_TEASER_NO_FACT_RE = re.compile(
+    r"(?:kazanan taraf\s+(?:ev sahibi|konuk takım)|dikkat çeken(?:\s+açıklama|\s+karar)?|"
+    r"belli oldu|ortaya çıktı|sürpriz gelişme|kritik gelişme|merak konusu|"
+    r"işte\s+detaylar|detaylar\s+belli\s+oldu|gündem\s+oldu|damga\s+vurdu|"
+    r"açıklama\s+geldi|yanıt\s+geldi|karar\s+verildi|harekete\s+geçti|"
+    r"yıldız\s+futbolcusuna\s+ağır\s+eleştirilerde|sert\s+eleştirilerde\s+bulundu|"
+    r"daha\s+önce\s+böylesini\s+görmedim\s+diyerek)",
+    re.IGNORECASE,
+)
+
+_FACT_VERB_RE = re.compile(
+    r"(?:kaydetti|havalandırdı|fileleri|yükseltti|açıkladı|açıklandı|yendi|mağlup|"
+    r"berabere|yüzde|puan|milyar|milyon|TL|dolar|euro|fiyat|faiz|zam|indirim|"
+    r"dakika|gol(?:leri|ü|ünü)|atandı|onaylandı|kabul edildi|reddedildi|imza)",
+    re.IGNORECASE,
+)
+
+
+def _sentence_fact_score(sentence: str) -> int:
+    s = sentence.strip()
+    if not s:
+        return -10
+    score = 0
+    # Skor kalıbı (ör. 1-5, 2-1, 0:0)
+    if re.search(r"\b\d{1,2}\s*[-:]\s*\d{1,2}\b", s):
+        score += 8
+    digits = len(re.findall(r"\d+", s))
+    score += min(digits * 2, 10)
+    if re.search(r"(?:%|\bTL\b|dolar|euro|\bpuan\b|\bdakika|\d+')", s, re.IGNORECASE):
+        score += 4
+    if _FACT_VERB_RE.search(s):
+        score += 3
+    # Doğrudan alıntı / somut eleştiri cümlelerini öne çıkar
+    if re.search(r"[“\"']", s):
+        score += 4
+    if re.search(r":\s+[A-ZÇĞİÖŞÜ][a-zçğıöşü]{2,}", s):
+        score += 4
+    if _TEASER_NO_FACT_RE.search(s) and digits == 0:
+        score -= 7
+    if digits == 0 and len(s) < 70:
+        score -= 2
+    return score
+
+
+def _prioritize_fact_sentences(sentences: list[str]) -> list[str]:
+    if len(sentences) <= 1:
+        return sentences
+    scored = [(_sentence_fact_score(s), i, s) for i, s in enumerate(sentences)]
+    first_score = scored[0][0]
+    best_score = max(x[0] for x in scored)
+    if first_score <= 0 and best_score >= 3:
+        high = [x for x in scored if x[0] >= 3]
+        rest = [x for x in scored if x[0] < 3 and x[1] != 0]
+        return [x[2] for x in high + rest]
+    return sentences
+
+
+def _strip_all_boilerplate(text: str) -> str:
+    t = strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(text or "")))
+    t = CAPTION_BOILERPLATE_RE.sub("", t)
+    t = re.sub(r"\s+", " ", t).strip()
+    return t
+
+
+def build_direct_card_summary(
+    title: str,
+    summary: str,
+    max_chars: int = 210,
+    wrap_width: int = 42,
+    max_lines: int = 5,
+) -> str:
+    """Kart üzerinde okuyucuyu açıklamaya göndermeden skoru, ismi ve net sebebi gösterir."""
+    cleaned = _strip_all_boilerplate(summary)
+    if not cleaned:
+        return ""
+    cache_key = f"{(title or '')[:100]}||{cleaned[:240]}||{max_chars}"
+    cached = _DIRECT_CARD_CACHE.get(cache_key)
+    if cached is not None:
+        return cached
+
+    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if gemini_key:
+        try:
+            prompt = (
+                "Türkçe haber/spor kartı için okuyucunun AÇIKLAMAYI AÇMADAN olayı tam anlayacağı net bir özet yaz. "
+                f"En fazla {max_chars} karakter, 1-2 kısa cümle olsun. Kurallar: "
+                "1) Maç haberi ise skoru (metindeki gollerden net hesaplanabiliyorsa ör. 'Lecce 1-5 Inter') ve öne çıkan golcü/dakikayı DOĞRUDAN İLK KELİMELERDE yaz. "
+                "2) Açıklama/eleştiri/transfer/gündem haberi ise 'Fenerbahçeli yıldız', 'ünlü isim', 'konuk takım', 'sert eleştiri' gibi gizleyici ifadeler KULLANMA; "
+                "metindeki gerçek İSMİ ve NEDEN öyle dendiğini açık yaz (ör. 'Guendouzi ağır oynuyor, top ayağına geldiğinde hiçbir şey yapmıyor dedi'). "
+                "3) Rakam, oran, fiyat, tarih veya karar varsa doğrudan öne al. "
+                "4) 'detaylar belli oldu', 'kazanan taraf konuk takım oldu', 'böylesini görmedim diyerek' gibi boş girişler YAZMA. "
+                "5) Metinde olmayan skor, isim veya bilgi UYDURMA. 'Sonraki haber' gibi site metinlerini yok say. "
+                "Sadece final kart metnini döndür, tırnak veya başlık ekleme.\n\n"
+                f"Başlık: {(title or '')[:180]}\n"
+                f"Metin: {cleaned[:1100]}"
+            )
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={gemini_key}"
+            payload = {
+                "contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {"temperature": 0.1, "maxOutputTokens": 120},
+            }
+            resp = requests.post(url, json=payload, timeout=8)
+            if resp.status_code == 200:
+                data = resp.json()
+                cands = data.get("candidates") or []
+                if cands:
+                    parts = (cands[0].get("content") or {}).get("parts") or []
+                    ai_txt = "".join(p.get("text", "") for p in parts).strip().strip('"').strip("'")
+                    ai_txt = _strip_all_boilerplate(ai_txt)
+                    if 18 <= len(ai_txt) <= max_chars + 45:
+                        fitted = fit_clean_summary(ai_txt, max_chars=max_chars + 35, wrap_width=wrap_width, max_lines=max_lines)
+                        if fitted:
+                            _DIRECT_CARD_CACHE[cache_key] = fitted
+                            return fitted
+        except Exception:
+            pass
+
+    fallback = fit_clean_summary(cleaned, max_chars=max_chars, wrap_width=wrap_width, max_lines=max_lines, prefer_facts=True)
+    _DIRECT_CARD_CACHE[cache_key] = fallback
+    return fallback
+
+
+def fit_clean_summary(text: str, max_chars: int = 240, wrap_width: int = 42, max_lines: int = 5, prefer_facts: bool = False) -> str:
     """Özeti asla kelime/cümle ortasında '...' ile kesmez; her zaman tam cümle ile bitirir."""
     if not text:
         return ""
+    cleaned = re.sub(r"\s+", " ", CAPTION_BOILERPLATE_RE.sub("", strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(text))))).strip()
+    if cleaned.endswith(("...", "…")):
+        m = re.match(r"^(.*[.!?])\s+[^.!?]+(?:\.{3}|…)$", cleaned)
+        if m:
+            cleaned = m.group(1).strip()
+
+    raw_sentences = split_turkish_sentences(cleaned)
+    complete_sentences = [
+        s for s in raw_sentences
+        if len(s) >= 20 and s[-1] in ".!?" and not s.endswith(("...", "…"))
+    ]
+    if prefer_facts and complete_sentences:
+        complete_sentences = _prioritize_fact_sentences(complete_sentences)
+
+    selected = []
+    for s in complete_sentences:
+        candidate = " ".join(selected + [s])
+        lines = textwrap.wrap(candidate, width=wrap_width)
+        if len(candidate) <= max_chars and len(lines) <= max_lines:
+            selected.append(s)
+        elif not selected and len(lines) <= max(max_lines + 3, 6) and len(candidate) <= max_chars + 140:
+            selected.append(s)
+            break
+        else:
+            break
+
+    if selected:
+        return " ".join(selected)
+    return ""
     cleaned = re.sub(r"\s+", " ", strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(text)))).strip()
     if cleaned.endswith(("...", "…")):
         m = re.match(r"^(.*[.!?])\s+[^.!?]+(?:\.{3}|…)$", cleaned)
@@ -1495,7 +1652,7 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
         draw.text((70, y_cursor), line, font=font_title, fill=(*TEXT_WHITE, 255))
         y_cursor += 68
 
-    clean_sum = fit_clean_summary(summary, max_chars=180, wrap_width=42, max_lines=5)
+    clean_sum = build_direct_card_summary(title, summary, max_chars=210, wrap_width=42, max_lines=5)
     if clean_sum:
         y_cursor += 18
         for line in textwrap.wrap(clean_sum, width=42):
@@ -1664,7 +1821,7 @@ def build_feed_post_image(category: str, title: str, summary: str, source: str, 
         draw.text((80, y), line, font=font_title, fill=TEXT_WHITE)
         y += 68
 
-    clean_sum = fit_clean_summary(summary, max_chars=180, wrap_width=42, max_lines=5)
+    clean_sum = build_direct_card_summary(title, summary, max_chars=210, wrap_width=42, max_lines=5)
     if clean_sum:
         sum_lines = textwrap.wrap(clean_sum, width=42)
         card_h = max(170, 64 + len(sum_lines) * 46)
@@ -1706,7 +1863,7 @@ def build_single_story_image(article: dict, date_str: str, is_breaking: bool = F
         draw.text((80, y), line, font=font_title, fill=TEXT_WHITE)
         y += 78
 
-    clean_sum = fit_clean_summary(article["summary"], max_chars=180, wrap_width=38, max_lines=5)
+    clean_sum = build_direct_card_summary(article["title"], article["summary"], max_chars=210, wrap_width=38, max_lines=5)
     if clean_sum:
         sum_lines = textwrap.wrap(clean_sum, width=38)
         card_h = max(340, 76 + len(sum_lines) * 52)
