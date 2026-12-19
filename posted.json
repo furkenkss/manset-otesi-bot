@@ -29,14 +29,10 @@
     "https://www.milliyet.com.tr/dunya/zelenskiyden-uclu-muzakere-ve-ateskes-aciklamasi-yeni-tur-tatilden-sonra-olabilir-7724622",
     "https://www.cnnturk.com/turkiye/19-aralik-hava-durumu-yarin-havalar-nasil-olacak-istanbulda-yagmur-var-mi-meteorolojiden-son-dakika-ruzgar-uyarisi-3509120",
     "https://www.yenisafak.com/video/teknoloji/bugattinin-18-milyon-tllik-televizyonu-sosyal-medyada-gundem-oldu-gorenler-hem-tasarimina-hem-fiyatina-sasirdi-4883991",
-    "https://medyascope.tv/2026/12/19/haftanin-lgbti-gundemi-13-yargi-paketi-iddiasi-tutsak-aktivistlerden-dayanisma-cagrisi-avrupa-yesiller-partisinden-yaptirim-talebi/"
+    "https://medyascope.tv/2026/12/19/haftanin-lgbti-gundemi-13-yargi-paketi-iddiasi-tutsak-aktivistlerden-dayanisma-cagrisi-avrupa-yesiller-partisinden-yaptirim-talebi/",
+    "https://www.dunya.com/foto-galeri/ekonomi/ev-almak-mi-kirada-oturup-parayi-degerlendirmek-mi-2023ten-bugune-12-milyon-liralik-fark-olustu-galeri-851566"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Yabancı bankaların 2027 euro ve dolar tahminleri açıklandı"
-    },
     {
       "category": "GÜNDEM",
       "source": "Milliyet",
@@ -131,6 +127,11 @@
       "category": "GÜNDEM",
       "source": "Medyascope",
       "title": "Haftanın LGBTİ+ gündemi: 13. Yargı Paketi iddiası, tutsak aktivistlerden dayanışma çağrısı, Avrupa Yeşiller Partisi’nden yaptırım talebi…"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Ev almak mı, kirada oturup parayı değerlendirmek mi? 2023'ten bugüne 1,2 milyon liralık fark oluştu"
     }
   ],
   "daily_counts": {
@@ -141,30 +142,31 @@
       "breaking": 2
     },
     "2026-12-19": {
-      "reels": 3,
+      "reels": 4,
       "posts": 0,
       "stories": 3,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-19T02:54:21.885890+03:00",
+  "last_post_iso": "2026-12-19T15:21:15.857945+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Medyascope",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "morning_bright",
-  "last_motion_style": "pan_left",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
     "2026-12-18": [],
     "2026-12-19": []
-  }
+  },
+  "token_check_date": "2026-12-19"
 }
