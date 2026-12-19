@@ -28,14 +28,10 @@
     "https://www.yenisafak.com/video/gundem/bakan-bolattan-made-in-europe-aciklamasi-avrupada-250-bin-istihdam-kaybolabilir-4884033",
     "https://www.milliyet.com.tr/dunya/zelenskiyden-uclu-muzakere-ve-ateskes-aciklamasi-yeni-tur-tatilden-sonra-olabilir-7724622",
     "https://www.cnnturk.com/turkiye/19-aralik-hava-durumu-yarin-havalar-nasil-olacak-istanbulda-yagmur-var-mi-meteorolojiden-son-dakika-ruzgar-uyarisi-3509120",
-    "https://www.yenisafak.com/video/teknoloji/bugattinin-18-milyon-tllik-televizyonu-sosyal-medyada-gundem-oldu-gorenler-hem-tasarimina-hem-fiyatina-sasirdi-4883991"
+    "https://www.yenisafak.com/video/teknoloji/bugattinin-18-milyon-tllik-televizyonu-sosyal-medyada-gundem-oldu-gorenler-hem-tasarimina-hem-fiyatina-sasirdi-4883991",
+    "https://medyascope.tv/2026/12/19/haftanin-lgbti-gundemi-13-yargi-paketi-iddiasi-tutsak-aktivistlerden-dayanisma-cagrisi-avrupa-yesiller-partisinden-yaptirim-talebi/"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Milliyet",
-      "title": "Dışişleri Bakanı Hakan Fidan Almanya'da R4 Dışişleri Bakanları Toplantısı’na ev sahipliği yaptı"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -130,6 +126,11 @@
       "category": "TEKNOLOJİ",
       "source": "Yeni Şafak",
       "title": "Bugatti’nin 18 milyon TL'lik televizyonu sosyal medyada gündem oldu: Görenler hem tasarımına hem fiyatına şaşırdı"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Medyascope",
+      "title": "Haftanın LGBTİ+ gündemi: 13. Yargı Paketi iddiası, tutsak aktivistlerden dayanışma çağrısı, Avrupa Yeşiller Partisi’nden yaptırım talebi…"
     }
   ],
   "daily_counts": {
@@ -142,21 +143,21 @@
     "2026-12-19": {
       "reels": 3,
       "posts": 0,
-      "stories": 2,
+      "stories": 3,
       "breaking": 0
     }
   },
   "last_post_iso": "2026-12-19T02:54:21.885890+03:00",
   "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Medyascope",
+  "last_category": "GÜNDEM",
   "recent_categories": [
     "EKONOMİ",
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_left",
