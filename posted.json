@@ -252,7 +252,13 @@
       1797769721.2
     ],
     "policy_v2": true,
-    "last_limit_hit": 1797769721.2
+    "last_limit_hit": 1797769721.2,
+    "token_fp": "8972286b3b0f",
+    "quota_cache": {
+      "ts": 1797786972.5,
+      "usage": 13,
+      "total": 100
+    }
   },
   "weekly_pool": [
     {
@@ -379,7 +385,7 @@
   "meta_api_calls": {
     "2026-12-20": {
       "publish": 9,
-      "other": 25,
+      "other": 26,
       "limit": 1
     }
   },
