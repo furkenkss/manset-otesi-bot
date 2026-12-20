@@ -56,6 +56,7 @@ import feedparser
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from graph_config import GRAPH_BASE
+from contrast import readable_on_dark, text_on
 import insights_weekly
 from gemini_client import generate_content
 from media_host import publish_media
@@ -2250,15 +2251,14 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
     font_credit = load_font(28, bold=True)
 
     draw.rounded_rectangle([(70, 250), (410, 318)], radius=10, fill=(*accent, 255))
-    _blum = 0.299 * accent[0] + 0.587 * accent[1] + 0.114 * accent[2]
-    _bfg = (7, 11, 20, 255) if _blum > 150 else (*TEXT_WHITE, 255)
+    _bfg = (*text_on(accent), 255)
     draw.text((95, 265), "MANŞET ÖTESİ", font=font_brand, fill=_bfg)
     # Tarih yazısı fotoğraf üstünde okunsun: yarı saydam koyu hap (Post/Story ile aynı)
     draw_date_pill(img, (435, 284), date_str, font_meta)
 
     y_cursor = 985
     draw.rectangle([(70, y_cursor), (82, y_cursor + 46)], fill=(*accent, 255))
-    draw.text((100, y_cursor + 4), category, font=font_cat, fill=(*accent, 255))
+    draw.text((100, y_cursor + 4), category, font=font_cat, fill=(*readable_on_dark(accent), 255))
     y_cursor += 68
 
     for line in wrap_title_lines(title, 25, 5):
@@ -2274,8 +2274,7 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
 
     draw.line([(70, 1690), (W - 70, 1690)], fill=(255, 255, 255, 36), width=1)
     draw.rounded_rectangle([(70, 1712), (120, 1762)], radius=12, fill=(*accent, 255))
-    _lum = 0.299 * accent[0] + 0.587 * accent[1] + 0.114 * accent[2]
-    _fg = (7, 11, 20, 255) if _lum > 150 else (*TEXT_WHITE, 255)
+    _fg = (*text_on(accent), 255)
     draw.text((95, 1737), "MÖ", font=load_font(26, bold=True), fill=_fg, anchor="mm")
     draw.text((138, 1737), "@manset.otesi", font=font_credit, fill=(*TEXT_WHITE, 245), anchor="lm")
     # İlk karede marka etiketi: izleyici videonun kimin olduğunu hemen görsün (küçük ve okunur)
@@ -3207,8 +3206,7 @@ def build_house_card_image(badge: str, title: str, subtitle: str, rows: list[str
     badge_tw = bbox[2] - bbox[0]
     badge_x2 = min(W - 300, max(340, 76 + badge_tw + 62))
     draw.rounded_rectangle([(76, top_y), (badge_x2, top_y + 58)], radius=29, fill=(*accent, 255))
-    _lum = 0.299 * accent[0] + 0.587 * accent[1] + 0.114 * accent[2]
-    _badge_fg = (7, 11, 22) if _lum > 150 else TEXT_WHITE
+    _badge_fg = text_on(accent)
     draw.text(((76 + badge_x2) // 2, top_y + 29), badge, font=fb, fill=_badge_fg, anchor="mm")
     draw.text((badge_x2 + 24, top_y + 29), date_str, font=fm, fill=(186, 200, 220), anchor="lm")
 
@@ -3221,7 +3219,7 @@ def build_house_card_image(badge: str, title: str, subtitle: str, rows: list[str
             break
     draw.text((76, y), title, font=title_f, fill=TEXT_WHITE)
     y += 74 if is_story else 66
-    draw.text((76, y), subtitle, font=fs, fill=(*accent, 255))
+    draw.text((76, y), subtitle, font=fs, fill=(*readable_on_dark(accent), 255))
     y += 48
     draw.rectangle([(76, y), (200, y + 5)], fill=(*accent, 255))
     draw.rectangle([(200, y + 2), (W - 76, y + 3)], fill=(255, 255, 255, 28))
