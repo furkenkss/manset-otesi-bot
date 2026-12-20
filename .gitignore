@@ -15,6 +15,8 @@ nba_*.jpg
 top5_*.jpg
 *_ff.png
 reel_check_frame.png
+quake_map.png
+quake_map_reel.png
 
 # Telifsiz video Reels ara dosyaları (klipler, müzik, katmanlar)
 video_work/

@@ -1760,6 +1760,13 @@ def _media_blocked_for_source(article: dict) -> bool:
 
 def fetch_article_image(article: dict, out_img: Path) -> bool:
     """Haberin kendi fotoğrafını (RSS veya og:image) indirir ve çözünürlüğünü doğrular."""
+    # Deprem haberi: yayıncı fotoğrafı yerine AFAD/Kandilli verisiyle çizilen telifsiz harita kartı (quake_map.py)
+    try:
+        from quake_map import quake_map_for_article
+        if quake_map_for_article(article, out_img, requests_mod=requests):
+            return True
+    except Exception as _qe:
+        print(f"Deprem haritası atlandı: {_qe}")
     if _media_blocked_for_source(article):
         print(f"Medya engel listesi: {article.get('source')} fotoğrafı kullanılmıyor.")
         return False
@@ -2112,6 +2119,9 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
 
     # 2. Öncelik: Haberin veya yedek haberin fotoğrafı + dönüşümlü kamera hareketi (sürekli zoom değil!)
     if fetch_article_image_with_backup(article, ARTICLE_BG_IMG, backup_articles):
+        # Deprem haritasıysa Reels'e özel kadraj (üs, marka şeridinin altında ortada)
+        from quake_map import use_reel_variant
+        use_reel_variant(article, ARTICLE_BG_IMG)
         last_motion = data.get("last_motion_style", "") if data is not None else ""
         motion = random.choice([m for m in MOTION_STYLES if m != last_motion] or MOTION_STYLES)
         if data is not None:
@@ -2382,6 +2392,10 @@ def _ensure_public_image_ok(url: str, wait_sec: int = 3) -> bool:
         return False
 
 
+# ImgBB URL'si -> yerel dosya: Instagram ImgBB'den çekemezse (2207052) aynı dosya GitHub Raw'dan sunulur
+_HOSTED_LOCAL_PATHS: dict = {}
+
+
 def upload_to_imgbb(image_path: Path) -> str:
     if IMGBB_API_KEY:
         last_exc = None
@@ -2395,7 +2409,9 @@ def upload_to_imgbb(image_path: Path) -> str:
                         timeout=60,
                     )
                 r.raise_for_status()
-                return r.json()["data"]["url"]
+                _url = r.json()["data"]["url"]
+                _HOSTED_LOCAL_PATHS[_url] = Path(image_path)
+                return _url
             except Exception as exc:
                 last_exc = exc
                 print(f"ImgBB yükleme denemesi {attempt}/3 başarısız: {exc}")
@@ -2593,6 +2609,28 @@ def publish_carousel_post(image_urls: list[str], caption: str, review_image: Pat
             data={"image_url": url, "is_carousel_item": "true", "access_token": IG_ACCESS_TOKEN},
             timeout=30,
         )
+        if _is_media_fetch_error(c_resp):
+            # Instagram ImgBB görselini indiremedi (2207052): aynı slaytı GitHub Raw (media dalı) ile yeniden dene
+            _local = _HOSTED_LOCAL_PATHS.get(url)
+            if _local is not None and Path(_local).exists() and GITHUB_REPOSITORY:
+                print("Instagram 2207052 (Carousel slaytı) — GitHub Raw ile tekrar deneniyor...")
+                try:
+                    _fb_url = upload_image_to_github_raw(Path(_local))
+                    time.sleep(6)
+                    c_resp = requests.post(
+                        f"{GRAPH_BASE}/{IG_USER_ID}/media",
+                        data={"image_url": _fb_url, "is_carousel_item": "true", "access_token": IG_ACCESS_TOKEN},
+                        timeout=30,
+                    )
+                except Exception as _fbe:
+                    print(f"GitHub Raw yedek hatası (carousel): {_fbe}")
+            if _is_media_fetch_error(c_resp):
+                print(f"::warning::Carousel slaytı indirilemedi (2207052), bu tur güvenli şekilde atlanıyor: {c_resp.text[:220]}")
+                try:
+                    send_ops_notification("Manşet Ötesi • Carousel Yayınlanamadı (2207052)", f"Instagram slayt görselini indiremedi: {url}", level="warn")
+                except Exception:
+                    pass
+                return ""
         child_ids.append(ig_check_response(c_resp, "carousel_item")["id"])
     if not child_ids:
         return ""
