@@ -472,6 +472,11 @@ def hide_spam_comments_via_api(
     req = requests_mod or _default_requests
     if req is None or not media_id or not access_token:
         return {"checked": 0, "hidden": 0}
+    # Spam koruması: yorum okuma/gizleme en çok 6 saatte bir, son yayından en az 30 dk sonra
+    import account_guard
+    if not account_guard.comment_cleanup_allowed():
+        return {"checked": 0, "hidden": 0, "skipped": True}
+    account_guard.note_comment_cleanup()
     checked = 0
     hidden = 0
     try:
@@ -507,6 +512,10 @@ def post_first_summary_comment(
     req = requests_mod or _default_requests
     if req is None or not media_id or not access_token or not summary_text:
         return {"posted": False}
+    # Spam koruması: otomatik ilk/düzeltme yorumu varsayılan kapalı (ENABLE_FIRST_COMMENT=1 ile açılır)
+    import account_guard
+    if not account_guard.first_comment_enabled():
+        return {"posted": False, "disabled": True}
     message = f"Detaylar ve kaynak özeti 👇\n{summary_text.strip()}"[:1800]
     try:
         r = req.post(
