@@ -1,4 +1,5 @@
 import html
+import atexit
 import json
 import math
 import os
@@ -54,6 +55,7 @@ import feedparser
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from graph_config import GRAPH_BASE
+import insights_weekly
 from gemini_client import generate_content
 from media_host import publish_media
 from category_desks import desk_review
@@ -388,6 +390,8 @@ if DRY_RUN:
     import dry_run as _dry_run
     _dry_run.install(requests)
     SKIP_JITTER = True
+# Meta (Graph) API çağrı sayacı: DRY_RUN sahtesinden sonra kurulur, deneme modunda da sayar (bkz. account_guard.py)
+account_guard.install_api_counter(requests)
 
 BG_DARK = (15, 23, 42)
 CARD_DARK = (20, 28, 46)
@@ -1249,8 +1253,14 @@ def load_posted() -> dict:
 
 
 def save_posted(data: dict):
+    insights_weekly.stamp_items(data, datetime.now(TR_TZ))  # today_items gün damgası (yayın kanalı özeti için)
     data["urls"] = data["urls"][-500:]
     data["today_items"] = data["today_items"][-20:]
+    try:
+        import weekly_quiz
+        weekly_quiz.harvest(data)
+    except Exception as _wq:
+        print(f"Haftalık havuz atlandı: {_wq}")
     dates = sorted(data.get("daily_counts", {}).keys())[-14:]
     data["daily_counts"] = {d: data["daily_counts"][d] for d in dates}
     cutoff_24 = time.time() - 86400
@@ -1259,6 +1269,7 @@ def save_posted(data: dict):
     data["recent_categories"] = data.get("recent_categories", [])[-6:]
     s_days = sorted(data.get("special_days", {}).keys())[-14:]
     data["special_days"] = {d: data["special_days"][d] for d in s_days}
+    account_guard.flush_api_calls(data)
     POSTED_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
@@ -2422,6 +2433,49 @@ def _is_media_fetch_error(resp) -> bool:
     return ("2207052" in body) or ('"code":9004' in body) or ("Only photo or video can be accepted" in body)
 
 
+# Tur başına Meta'ya "yedek URL ile ikinci deneme" hakkı (2207052 / 9004): her ek deneme uygulama istek limitini yer
+MAX_META_MEDIA_RETRIES = 1
+_META_MEDIA_RETRIES_USED = 0
+
+
+def _public_media_reachable(url: str, tries: int = 3, wait_sec: int = 4) -> bool:
+    """Yedek URL bizden erişilebilir mi ve image/video content-type döndürüyor mu? (Meta'ya istek değildir.)"""
+    for i in range(tries):
+        time.sleep(3 if i == 0 else wait_sec)
+        try:
+            r = requests.get(url, timeout=15, stream=True)
+            ct = (r.headers.get("Content-Type") or "").lower()
+            ok = r.status_code == 200 and (ct.startswith("image/") or ct.startswith("video/"))
+            try:
+                r.close()
+            except Exception:
+                pass
+            if ok:
+                return True
+        except Exception:
+            pass
+    return False
+
+
+def _meta_media_fallback_url(local_path, label: str) -> str:
+    """2207052/9004 sonrası yedek (GitHub Raw) URL'si. Boş dönerse Meta'ya ikinci deneme YAPILMAZ:
+    yedek URL erişilemiyor ya da bu turda yedek deneme hakkı (MAX_META_MEDIA_RETRIES) bitti."""
+    global _META_MEDIA_RETRIES_USED
+    if _META_MEDIA_RETRIES_USED >= MAX_META_MEDIA_RETRIES:
+        print(f"::warning::{label}: bu turda yedek URL ile Meta'ya ikinci deneme hakkı doldu; yeniden denenmiyor.")
+        return ""
+    try:
+        url = upload_image_to_github_raw(Path(local_path))
+    except Exception as exc:
+        print(f"::warning::{label}: yedek URL hazırlanamadı ({exc}); Meta'ya ikinci deneme yapılmıyor.")
+        return ""
+    if not _public_media_reachable(url):
+        print(f"::warning::{label}: yedek URL erişilemiyor / image-video döndürmüyor ({url}); Meta'ya ikinci deneme yapılmıyor.")
+        return ""
+    _META_MEDIA_RETRIES_USED += 1
+    return url
+
+
 def _ensure_public_image_ok(url: str, wait_sec: int = 3) -> bool:
     time.sleep(wait_sec)
     try:
@@ -2560,9 +2614,15 @@ def _post_media_publish_raw(creation_id: str, max_attempts: int):
     return resp
 
 
+# Konteyner durum sorgusu bekleme aralıkları (sn). Toplam 120 sn (eski: 24 x 5 sn) ama en çok 11 sorgu (eski: 24).
+# Görsel genelde ilk 3-8 sn'de hazır olur; video Reels için aralık 15 sn'e çıkar.
+CONTAINER_POLL_SCHEDULE = (3, 5, 8, 12, 15, 15, 15, 15, 15, 15, 2)
+
+
 def wait_for_container(creation_id: str):
     url = f"{GRAPH_BASE}/{creation_id}"
-    for _ in range(24):
+    for _wait in CONTAINER_POLL_SCHEDULE:
+        time.sleep(_wait)
         r = requests.get(url, params={"fields": "status_code", "access_token": IG_ACCESS_TOKEN}, timeout=20)
         data = ig_check_response(r, "status_check")
         status = data.get("status_code", "")
@@ -2572,7 +2632,6 @@ def wait_for_container(creation_id: str):
         if status in ("ERROR", "EXPIRED"):
             print(f"Instagram medya işleme başarısız: {status}")
             sys.exit(1)
-        time.sleep(5)
     print("Medya işleme zaman aşımına uğradı.")
     sys.exit(1)
 
@@ -2603,10 +2662,11 @@ def publish_feed_post(image_url: str, caption: str):
         timeout=30,
     )
     if _is_media_fetch_error(c_resp) and POST_IMAGE.exists() and GITHUB_REPOSITORY:
-        print("Instagram 2207052 (Post) — GitHub Raw ile tekrar deneniyor...")
-        fb_url = upload_image_to_github_raw(POST_IMAGE)
-        time.sleep(6)
-        c_resp = requests.post(f"{GRAPH_BASE}/{IG_USER_ID}/media", data={"image_url": fb_url, "caption": caption, "access_token": IG_ACCESS_TOKEN}, timeout=30)
+        print("Instagram 2207052 (Post) — yedek URL kontrol ediliyor...")
+        fb_url = _meta_media_fallback_url(POST_IMAGE, "Post")
+        if fb_url:
+            c_resp = requests.post(f"{GRAPH_BASE}/{IG_USER_ID}/media", data={"image_url": fb_url, "caption": caption, "access_token": IG_ACCESS_TOKEN}, timeout=30)
+        # fb_url boşsa ilk yanıt ig_check_response'a gider: 2207052 turu güvenle atlar (haber işaretlenmez, sonraki tura kalır)
     creation_id = ig_check_response(c_resp, "post_create")["id"]
     wait_for_container(creation_id)
     p_resp = _post_media_publish(creation_id)
@@ -2621,6 +2681,7 @@ def publish_feed_post(image_url: str, caption: str):
             hide_spam_fn=hide_spam_comments_via_api,
             first_comment_fn=post_first_summary_comment,
             notify_fn=send_ops_notification,
+            skip_graph=not account_guard.nonessential_api_allowed(),
         )
         print("Yayın Sonrası Ekip (Mert/Selin/Barış):", _pp.get("mert", {}).get("ok"), "kritik=", len(_pp.get("critical_issues", [])))
     except Exception as _ppe:
@@ -2661,17 +2722,17 @@ def publish_carousel_post(image_urls: list[str], caption: str, review_image: Pat
             # Instagram ImgBB görselini indiremedi (2207052): aynı slaytı GitHub Raw (media dalı) ile yeniden dene
             _local = _HOSTED_LOCAL_PATHS.get(url)
             if _local is not None and Path(_local).exists() and GITHUB_REPOSITORY:
-                print("Instagram 2207052 (Carousel slaytı) — GitHub Raw ile tekrar deneniyor...")
-                try:
-                    _fb_url = upload_image_to_github_raw(Path(_local))
-                    time.sleep(6)
-                    c_resp = requests.post(
-                        f"{GRAPH_BASE}/{IG_USER_ID}/media",
-                        data={"image_url": _fb_url, "is_carousel_item": "true", "access_token": IG_ACCESS_TOKEN},
-                        timeout=30,
-                    )
-                except Exception as _fbe:
-                    print(f"GitHub Raw yedek hatası (carousel): {_fbe}")
+                print("Instagram 2207052 (Carousel slaytı) — yedek URL kontrol ediliyor...")
+                _fb_url = _meta_media_fallback_url(_local, "Carousel slaytı")
+                if _fb_url:
+                    try:
+                        c_resp = requests.post(
+                            f"{GRAPH_BASE}/{IG_USER_ID}/media",
+                            data={"image_url": _fb_url, "is_carousel_item": "true", "access_token": IG_ACCESS_TOKEN},
+                            timeout=30,
+                        )
+                    except Exception as _fbe:
+                        print(f"GitHub Raw yedek hatası (carousel): {_fbe}")
             if _is_media_fetch_error(c_resp):
                 print(f"::warning::Carousel slaytı indirilemedi (2207052), bu tur güvenli şekilde atlanıyor: {c_resp.text[:220]}")
                 try:
@@ -2728,13 +2789,12 @@ def publish_story(image_url: str):
         timeout=30,
     )
     if _is_media_fetch_error(c_resp) and STORY_IMAGE.exists() and GITHUB_REPOSITORY:
-        print("Instagram 2207052 (ImgBB cekemedi) — GitHub Raw ile tekrar deneniyor...")
-        try:
-            fallback_url = upload_image_to_github_raw(STORY_IMAGE)
-        except Exception as e:
-            print(f"GitHub Raw yedek hatasi: {e}")
-            fallback_url = target_url
-        time.sleep(6)
+        print("Instagram 2207052 (ImgBB cekemedi) — yedek URL kontrol ediliyor...")
+        fallback_url = _meta_media_fallback_url(STORY_IMAGE, "Story")
+        if not fallback_url:
+            # Yedek erişilemiyor / deneme hakkı bitti: Meta'ya ikinci istek yok, Story sonraki tura kalır
+            print("::warning::Story yedek URL ile denenmedi (2207052); bu tur atlanıyor.")
+            return False
         c_resp = requests.post(
             f"{GRAPH_BASE}/{IG_USER_ID}/media",
             data={"image_url": fallback_url, "media_type": "STORIES", "access_token": IG_ACCESS_TOKEN},
@@ -2986,6 +3046,10 @@ def maybe_send_daily_report(data: dict, now_tr: datetime) -> None:
     ]
     if missed:
         lines.append("Kaçan özel paylaşımlar: " + ", ".join(missed))
+    try:
+        lines.append(account_guard.api_report_line(data, now_tr))
+    except Exception:
+        pass
     retries = {k: v for k, v in (data.get("score_retries") or {}).items() if k.startswith(y_key)}
     if retries:
         lines.append("Yayınlanamayan maç sonuçları: " + ", ".join(k.split("|", 2)[-1].replace("|", " - ") for k in retries))
@@ -3038,6 +3102,7 @@ def account_guard_gate(mode: str, now_tr: datetime) -> tuple[bool, int]:
     quota = account_guard.fetch_meta_quota(GRAPH_BASE, IG_USER_ID, IG_ACCESS_TOKEN, requests)
     if quota:
         print(f"Meta yayın kotası (son 24 saat): {quota[0]}/{quota[1]}")
+        account_guard.note_quota(quota[0], quota[1])
     ok, wait, why = account_guard.check_turn(mode, now_tr, quota)
     if ok and wait > GUARD_MAX_WAIT_SEC:
         ok, why = False, why + f" (en çok {GUARD_MAX_WAIT_SEC // 60} dk beklenebilir)"
@@ -3052,6 +3117,9 @@ def account_guard_gate(mode: str, now_tr: datetime) -> tuple[bool, int]:
 
 def fetch_recent_captions(limit: int = 30) -> list[str]:
     """Hesaptaki son gönderilerin açıklamaları (özgün kart tekrar kontrolü için). Hata olursa boş liste."""
+    if not account_guard.nonessential_api_allowed():
+        print("Son gönderi açıklamaları atlandı: Meta API kısıtlı (soğuma/limit/yüksek kota).")
+        return []
     try:
         r = requests.get(
             f"{GRAPH_BASE}/{IG_USER_ID}/media",
@@ -3083,6 +3151,7 @@ def run_original_mode(data: dict, now_tr: datetime, guard_wait: int = 0) -> None
         force=SKIP_JITTER,
         recent_captions=fetch_recent_captions(),
         save_fn=save_posted,
+        fix_fn=fix_mojibake,
     )
     print(("Özgün carousel yayınlandı: " if ok else "Özgün carousel yayınlanmadı: ") + msg)
     write_step_summary("CAROUSEL - ÖZGÜN BİLGİ" if ok else "ÖZGÜN İÇERİK ATLANDI", msg)
@@ -3283,15 +3352,24 @@ def main():
 
     data = load_posted()
     account_guard.bind(data, POSTED_FILE)
+    # Tur sonunda (sys.exit dahil) Meta API çağrı sayısını logla ve posted.json > meta_api_calls'a işle
+    atexit.register(lambda: account_guard.log_api_summary(persist=not DRY_RUN))
     _report_before = data.get("daily_report_sent")
     maybe_send_daily_report(data, now_tr)
     if data.get("daily_report_sent") != _report_before:
         save_posted(data)
 
+    # Haftalık etkileşim raporu (Pazartesi, en çok 3 Graph çağrısı) ve yayın kanalı hazır metni (gün sonu, Gemini yok)
+    if insights_weekly.maybe_run_weekly(data, now_tr, requests, IG_USER_ID, IG_ACCESS_TOKEN, GRAPH_BASE, send_ops_notification, DRY_RUN) \
+            | insights_weekly.maybe_send_channel_summary(data, now_tr, send_ops_notification, strip_ui_junk, dry_run=DRY_RUN):
+        save_posted(data)
+
     # Instagram token süresi: günde bir kez kontrol, <=7 gün kaldıysa Telegram/Discord bildirimi.
     try:
         _tok_day = now_tr.strftime("%Y-%m-%d")
-        if data.get("token_check_date") != _tok_day:
+        if data.get("token_check_date") != _tok_day and not account_guard.nonessential_api_allowed():
+            print("Token kontrolü ertelendi: Meta API kısıtlı (soğuma/limit/yüksek kota).")
+        elif data.get("token_check_date") != _tok_day:
             _rem, _tmsg = check_token_expiry_warning(IG_ACCESS_TOKEN, requests_mod=requests)
             print(_tmsg)
             data["token_check_date"] = _tok_day
@@ -3403,6 +3481,7 @@ def main():
             "category": b_article["category"],
             "source": b_article["source"],
             "title": b_article["title"],
+            "sum": str(b_article.get("summary", ""))[:240],
         })
         data["daily_counts"][today_key]["breaking"] = data["daily_counts"][today_key].get("breaking", 0) + 1
         data["last_breaking_iso"] = now_tr.isoformat()
@@ -3456,6 +3535,7 @@ def main():
                 "category": article["category"],
                 "source": article["source"],
                 "title": article["title"],
+                "sum": str(article.get("summary", ""))[:240],
             })
             data["last_source"] = article["source"]
             data["last_category"] = article["category"]
@@ -3486,6 +3566,7 @@ def main():
             "category": article["category"],
             "source": article["source"],
             "title": article["title"],
+            "sum": str(article.get("summary", ""))[:240],
         })
         data["daily_counts"][today_key]["posts"] = data["daily_counts"][today_key].get("posts", 0) + 1
         _mark_breaking_used()
@@ -3534,6 +3615,7 @@ def main():
         "category": article["category"],
         "source": article["source"],
         "title": article["title"],
+        "sum": str(article.get("summary", ""))[:240],
     })
     data["daily_counts"][today_key]["reels"] = data["daily_counts"][today_key].get("reels", 0) + 1
     data["last_post_iso"] = now_tr.isoformat()
