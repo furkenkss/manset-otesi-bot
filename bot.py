@@ -60,7 +60,9 @@ import insights_weekly
 from gemini_client import generate_content
 from media_host import publish_media
 from category_desks import desk_review
+from neutral_headline import apply_neutral_title
 import account_guard
+import selection_balance
 
 # Türkiye saati (UTC+3)
 TR_TZ = timezone(timedelta(hours=3))
@@ -839,6 +841,10 @@ def build_caption(article: dict, is_breaking: bool = False, reel: bool = False) 
         # Reels: kanca (haberin kendisi) hemen ardından takip nedeni, "...devamı" kesiminden önce görünür
         parts.append(reel_follow_line(article.get("title", "")))
     parts.append(body_summary)
+    if tone != "sensitive":
+        _why = news_why_line(article)
+        if _why:
+            parts.append(f"📌 Neden önemli: {_why}")
     if question:
         parts.append(question)
     if tone != "sensitive" and not reel:
@@ -1068,6 +1074,77 @@ def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 9
 
 
 _DIRECT_CARD_CACHE: dict[str, str] = {}
+# "Neden önemli?" tek cümlesi: özet üretim çağrısının EK ALANI olarak gelir (ek istek yok). Anahtar: başlık||özet
+_WHY_CACHE: dict[str, str] = {}
+
+# Hassas haberlerde (ölüm, saldırı, kayıp...) "neden önemli" satırı üretilmez
+_WHY_SKIP_RE = re.compile(
+    r"(?<!\w)(?:saldırı|çatışma|silahlı|bombalı|yaralan|cinayet|istismar|tecavüz|taciz|rehine|intihar|kaza\b|kazası|"
+    r"can\s+kayb|hayatını\s+kaybet|ölü|öldü|ölüm|cenaze|şehit|katliam|boğul|kayıp\s+(?:var|ihbar))",
+    re.IGNORECASE,
+)
+_WHY_SPEC_RE = re.compile(
+    r"kesinlikle|mutlaka|büyük\s+ihtimalle|muhtemelen|sanırım|belki|tahmin\s+ed|iddia|söylentisi|"
+    r"\bşok\b|skandal|bu\s+haber|haberde|[?!]",
+    re.IGNORECASE,
+)
+
+
+def _why_key(title: str, cleaned: str) -> str:
+    return f"{(title or '')[:100]}||{(cleaned or '')[:240]}"
+
+
+def why_allowed(title: str, summary: str) -> bool:
+    """Hassas haber (detect_article_tone) ya da ölüm/saldırı/kaza içeren haberde 'neden önemli' üretilmez."""
+    blob = f"{title or ''} {summary or ''}"
+    if detect_article_tone({"title": title or "", "summary": summary or ""}) == "sensitive":
+        return False
+    return not _WHY_SKIP_RE.search(blob)
+
+
+def validate_why_line(why: str, title: str, summary: str) -> str:
+    """Gemini'nin 'neden önemli' cümlesini doğrular; geçerliyse temiz cümleyi, değilse '' döner."""
+    from neutral_headline import _names, _stem_in, _numbers
+    w = re.sub(r"\s+", " ", (why or "")).strip().strip('"“”\'')
+    w = re.sub(r"^(?:neden\s+önemli\s*\??\s*[:\-–]?\s*)", "", w, flags=re.IGNORECASE).strip()
+    if not w or len(w) < 25 or len(w) > 112:
+        return ""
+    if not w.endswith("."):
+        return ""
+    if re.search(r"[.!?…]", w[:-1]) or "\n" in w:      # tek cümle
+        return ""
+    if has_mojibake(w) or re.search(r"[*_`#<>{}\[\]]|https?:", w):
+        return ""
+    if _WHY_SPEC_RE.search(w):
+        return ""
+    src = f"{title or ''} {summary or ''}"
+    if not _numbers(w) <= _numbers(src):                # haberde olmayan rakam
+        return ""
+    src_l = src.lower().replace("İ", "i").replace("I", "ı")
+    for stem, caps in _names(w):                         # haberde olmayan özel ad
+        if not _stem_in(stem, src_l, caps):
+            return ""
+    if len(w.split()) < 5:
+        return ""
+    return w
+
+
+def get_why_line(title: str, summary: str) -> str:
+    """Önbellekteki doğrulanmış 'neden önemli' cümlesi (yoksa ''). Gemini çağrısı yapmaz."""
+    cleaned = _strip_all_boilerplate(summary)
+    return _WHY_CACHE.get(_why_key(title, cleaned), "")
+
+
+def news_why_line(article: dict) -> str:
+    """Açıklama için satır: özet üretim çağrısı (önbellekli) ile aynı çağrıdan gelir; yoksa ''."""
+    try:
+        t, sm = article.get("title", ""), article.get("summary", "")
+        if not why_allowed(t, sm):
+            return ""
+        build_direct_card_summary(t, sm, max_chars=210, wrap_width=42, max_lines=5)
+        return get_why_line(t, sm)
+    except Exception:
+        return ""
 
 _TEASER_NO_FACT_RE = re.compile(
     r"(?:kazanan taraf\s+(?:ev sahibi|konuk takım)|dikkat çeken(?:\s+açıklama|\s+karar)?|"
@@ -1148,6 +1225,7 @@ def build_direct_card_summary(
     cached = _DIRECT_CARD_CACHE.get(cache_key)
     if cached is not None:
         return cached
+    _want_why = why_allowed(title, cleaned)
 
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if gemini_key:
@@ -1161,13 +1239,21 @@ def build_direct_card_summary(
                 "3) Rakam, oran, fiyat, tarih veya karar varsa doğrudan öne al. "
                 "4) 'detaylar belli oldu', 'kazanan taraf konuk takım oldu', 'böylesini görmedim diyerek' gibi boş girişler YAZMA. "
                 "5) Metinde olmayan skor, isim veya bilgi UYDURMA. 'Sonraki haber' gibi site metinlerini yok say. "
-                "Sadece final kart metnini döndür, tırnak veya başlık ekleme.\n\n"
+                "Sadece final kart metnini döndür, tırnak veya başlık ekleme."
+                + (
+                    " EK ALAN: özetin ardından yeni satırda 'NEDEN: ' ile başlayan TEK cümlelik bağlam ver: haberin okuyucuya "
+                    "etkisi (ör. 'NEDEN: Bu karar kredi ve mevduat faizlerini doğrudan etkiler.'). En fazla 100 karakter; haberde "
+                    "olmayan rakam/isim yazma; tahmin veya yorum katma ('artabilir' gibi ihtimal ifadesi olur ama yeni bilgi olmaz); "
+                    "emin değilsen NEDEN satırını hiç yazma."
+                    if _want_why else ""
+                )
+                + "\n\n"
                 f"Başlık: {(title or '')[:180]}\n"
                 f"Metin: {cleaned[:1100]}"
             )
             payload = {
                 "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"temperature": 0.1, "maxOutputTokens": 120},
+                "generationConfig": {"temperature": 0.1, "maxOutputTokens": 220 if _want_why else 120},
             }
             resp, _gm = generate_content(payload, timeout=8)
             if resp is not None and resp.status_code == 200:
@@ -1176,7 +1262,17 @@ def build_direct_card_summary(
                 if cands:
                     parts = (cands[0].get("content") or {}).get("parts") or []
                     ai_txt = "".join(p.get("text", "") for p in parts).strip().strip('"').strip("'")
+                    _why_raw = ""
+                    if _want_why:
+                        _wm = re.search(r"(?im)^\s*\**\s*NEDEN(?:\s+ÖNEMLİ)?\s*\**\s*[:：]\s*(.+)$", ai_txt)
+                        if _wm:
+                            _why_raw = _wm.group(1).strip()
+                        ai_txt = re.sub(r"(?im)^\s*\**\s*NEDEN(?:\s+ÖNEMLİ)?\s*\**\s*[:：].*$", "", ai_txt).strip()
                     ai_txt = _strip_all_boilerplate(ai_txt)
+                    if _why_raw:
+                        _why_ok = validate_why_line(_why_raw, title, cleaned)
+                        if _why_ok:
+                            _WHY_CACHE[_why_key(title, cleaned)] = _why_ok
                     if 18 <= len(ai_txt) <= max_chars + 45:
                         fitted = fit_clean_summary(ai_txt, max_chars=max_chars + 35, wrap_width=wrap_width, max_lines=max_lines)
                         if fitted:
@@ -1522,6 +1618,8 @@ def fetch_candidate_news(posted_urls: set):
                 title = clean_seo_title(title)
                 if not title:
                     continue
+                if src["category"] == "TEKNOLOJİ" and (selection_balance.is_tech_ad({"title": title, "summary": summary}) or selection_balance.is_sports({"title": title, "summary": summary})):
+                    continue  # ürün tanıtımı/reklam/inceleme ve spor teknoloji akışına girmez
                 if not verify_market_claim(title, market):
                     continue
 
@@ -1594,8 +1692,8 @@ def _is_duplicate_event_24h(title: str, summary: str, today_items: list | None) 
     for it in (today_items or []):
         if not isinstance(it, dict):
             continue
-        p_title = str(it.get("title", ""))
-        p_sum = str(it.get("summary", ""))
+        p_title = str(it.get("title_orig") or it.get("title", ""))   # tekrar kontrolü orijinal başlıkla
+        p_sum = str(it.get("summary") or it.get("sum") or "")
         p_combined = f"{p_title} {p_sum}".strip()
         recent_texts.append(p_combined)
         if cand_scores:
@@ -1608,16 +1706,19 @@ def _is_duplicate_event_24h(title: str, summary: str, today_items: list | None) 
         return True
     return False
 
-def pick_verified_article(candidates: list, last_source: str, last_category: str, recent_categories: list | None = None, today_items: list | None = None) -> dict | None:
-    posted_kws = [extract_keywords(it.get("title", "")) for it in (today_items or [])]
-    recent_titles_24h = [str(it.get("title", "")) for it in (today_items or []) if isinstance(it, dict)]
+def pick_verified_article(candidates: list, last_source: str, last_category: str, recent_categories: list | None = None, today_items: list | None = None,
+                          mix_today: dict | None = None, tech_today: int = 0, hour: int | None = None) -> dict | None:
+    posted_kws = [extract_keywords(it.get("title_orig") or it.get("title", "")) for it in (today_items or [])]
+    recent_titles_24h = [str(it.get("title_orig") or it.get("title", "")) for it in (today_items or []) if isinstance(it, dict)]
     remaining = [
         c for c in candidates
         if not any(len(c.get("kw", set()) & pk) >= 2 for pk in posted_kws if pk)
         and not _is_duplicate_event_24h(c.get("title", ""), c.get("summary", ""), today_items)
     ]
     while remaining:
-        chosen = pick_next_article(remaining, last_source, last_category, recent_categories)
+        # Kaynak/grup dengesi: sınıra takılan atlanmaz, sıra sonrakine geçer; hiç kalmazsa gevşetilir
+        pool_now = selection_balance.apply_limits(remaining, mix_today)
+        chosen = pick_next_article(pool_now, last_source, last_category, recent_categories, tech_today=tech_today, hour=hour)
         remaining.remove(chosen)
         chosen["summary"] = enrich_summary_from_url(chosen["link"], chosen["summary"])
         if _is_duplicate_event_24h(chosen.get("title", ""), chosen.get("summary", ""), today_items):
@@ -1647,10 +1748,16 @@ def pick_verified_article(candidates: list, last_source: str, last_category: str
     return None
 
 
-def pick_next_article(candidates: list, last_source: str, last_category: str, recent_categories: list | None = None) -> dict:
+def pick_next_article(candidates: list, last_source: str, last_category: str, recent_categories: list | None = None,
+                      tech_today: int = 0, hour: int | None = None) -> dict:
     recent = (recent_categories or [])[-4:]
     pool = candidates
-    if "TEKNOLOJİ" in recent:
+    # Teknoloji kotası: gün ilerledi ve yeterli teknoloji yoksa uygun teknoloji haberi öne alınır (son-kategori kuralı es geçilir)
+    forced_tech = selection_balance.prefer_tech(candidates, tech_today, hour)
+    if forced_tech:
+        pool = forced_tech
+        print(f"[TEKNOLOJİ KOTASI] Bugün {tech_today} teknoloji haberi; uygun teknoloji öne alındı.")
+    elif "TEKNOLOJİ" in recent:
         non_tech = [c for c in candidates if c["category"] != "TEKNOLOJİ"]
         if non_tech:
             pool = non_tech
@@ -2388,11 +2495,25 @@ def build_feed_post_image(category: str, title: str, summary: str, source: str, 
         sum_lines = pixel_wrap(draw, clean_sum, font_sum, W - 80 - 112 - 32)
         card_h = max(170, 64 + len(sum_lines) * 46)
         y += 28
-        draw.rounded_rectangle([(80, y), (W - 80, y + card_h)], radius=14, fill=CARD_DARK)
+        # "NEDEN ÖNEMLİ?" bloğu: sığmazsa kesilmez, hiç çizilmez (alt çizgi y=1210, 24 px pay)
+        _why = get_why_line(title, summary) if why_allowed(title, summary) else ""
+        _why_lines = pixel_wrap(draw, _why, load_font(29, bold=False), W - 80 - 112 - 32) if _why else []
+        _why_h = (34 + 40 + len(_why_lines) * 40 + 6) if _why_lines else 0
+        if _why_lines and (len(_why_lines) > 3 or y + card_h + _why_h > 1186):
+            _why_lines, _why_h = [], 0
+        draw.rounded_rectangle([(80, y), (W - 80, y + card_h + _why_h)], radius=14, fill=CARD_DARK)
         sy = y + 32
         for line in sum_lines:
             draw.text((112, sy), line, font=font_sum, fill=TEXT_MUTED)
             sy += 46
+        if _why_lines:
+            _ly = y + card_h + 4
+            draw.line([(112, _ly), (W - 112, _ly)], fill=(51, 65, 85), width=2)
+            draw.text((112, _ly + 20), "NEDEN ÖNEMLİ?", font=load_font(25, bold=True), fill=ACCENT_RED)
+            _wy = _ly + 20 + 40
+            for line in _why_lines:
+                draw.text((112, _wy), line, font=load_font(29, bold=False), fill=TEXT_WHITE)
+                _wy += 40
 
     draw.line([(80, 1210), (W - 80, 1210)], fill=(51, 65, 85), width=2)
     _ft = f"Kaynak: {source}  •  @manset.otesi" if should_show_source("news", {"source": source}) else "@manset.otesi"
@@ -3203,6 +3324,23 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
                     save_posted(data)
                     write_step_summary("POST - PİYASALAR", head, f"{len(rows)} veri")
                     return True
+
+    # 3. Pazartesi ekonomi takvimi carousel'ı (haftada bir; o hafta <2 olay varsa devreye girmez, normal Post sürer).
+    #    Mevcut Post slotunun haberi yerine geçer: Post sayacı normal artar, yayın sayısı değişmez.
+    if mode == "post":
+        try:
+            import econ_calendar
+            _ec = econ_calendar.run_econ_calendar(
+                data, now_tr, upload_fn=upload_to_imgbb, publish_carousel_fn=publish_carousel_post,
+                sanitize_fn=sanitize_and_validate_caption, save_fn=save_posted,
+            )
+        except Exception as _ece:
+            print(f"Ekonomi takvimi atlandı: {_ece}")
+            _ec = None
+        if _ec is not None:
+            save_posted(data)
+            write_step_summary("CAROUSEL - EKONOMİ TAKVİMİ", "yayınlandı" if _ec else "kurul reddetti", now_tr.strftime("%d.%m.%Y"))
+            return True
     return False
 
 
@@ -3607,7 +3745,7 @@ def main():
     # Araştırma Asistanı + AI/Teknoloji dengesi filtresi
     ai_recent = [ts for ts in data.get("ai_timestamps", []) if ts >= time.time() - 86400]
     last_ai_ts = max(ai_recent) if ai_recent else 0
-    tech_today = sum(1 for it in data.get("today_items", []) if it.get("category") == "TEKNOLOJİ")
+    tech_today = selection_balance.count_tech_today(data.get("today_items", []), now_tr.strftime("%Y-%m-%d"))
     filtered_cands = []
     for c in candidates:
         ok_r, _ = research_assistant_verify_and_enrich(c, candidates)
@@ -3640,6 +3778,7 @@ def main():
         if b_article:
             for _n in desk_review(b_article):
                 print(f"[KATEGORİ MASASI] {_n}")
+            apply_neutral_title(b_article)  # tarafsız başlık; orijinal title_orig'te (tekrar kontrolü)
             b_article["summary"] = enrich_summary_from_url(b_article["link"], b_article["summary"])
             if not verify_news_relevance(b_article):
                 b_article = None
@@ -3670,12 +3809,14 @@ def main():
             "category": b_article["category"],
             "source": b_article["source"],
             "title": b_article["title"],
+            **({"title_orig": b_article["title_orig"]} if b_article.get("title_orig") else {}),
             "sum": str(b_article.get("summary", ""))[:240],
         })
         data["daily_counts"][today_key]["breaking"] = data["daily_counts"][today_key].get("breaking", 0) + 1
         data["last_breaking_iso"] = now_tr.isoformat()
         data["last_source"] = b_article["source"]
         data["last_category"] = b_article["category"]
+        selection_balance.record(data, b_article, today_key)
         data["recent_categories"] = (data.get("recent_categories", []) + [b_article["category"]])[-6:]
         save_posted(data)
         return
@@ -3698,13 +3839,17 @@ def main():
             article, is_breaking_run = major, True
             print(f"[AFET/SON DAKİKA MASASI] Normal tur büyük olaya ayrıldı: {major['title']}")
     if article is None:
-        article = pick_verified_article(candidates, data.get("last_source", ""), data.get("last_category", ""), data.get("recent_categories", []), data.get("today_items", []))
+        article = pick_verified_article(candidates, data.get("last_source", ""), data.get("last_category", ""), data.get("recent_categories", []), data.get("today_items", []),
+                                       mix_today=selection_balance.mix_for_day(data, today_key),
+                                       tech_today=selection_balance.count_tech_today(data.get("today_items", []), today_key),
+                                       hour=now_tr.hour)
     if not article:
         print("Doğrulamadan geçen uygun haber bulunamadı.")
         return
     for _n in desk_review(article):
         print(f"[KATEGORİ MASASI] {_n}")
         write_step_summary("KATEGORİ MASASI", article.get("title", "")[:60], _n)
+    apply_neutral_title(article)  # tarafsız başlık; orijinal title_orig'te (tekrar kontrolü)
 
     def _mark_breaking_used():
         if is_breaking_run:
@@ -3724,10 +3869,12 @@ def main():
                 "category": article["category"],
                 "source": article["source"],
                 "title": article["title"],
+                **({"title_orig": article["title_orig"]} if article.get("title_orig") else {}),
                 "sum": str(article.get("summary", ""))[:240],
             })
             data["last_source"] = article["source"]
             data["last_category"] = article["category"]
+            selection_balance.record(data, article, today_key)
         data["recent_categories"] = (data.get("recent_categories", []) + [article["category"]])[-6:]
         img_url = upload_to_imgbb(STORY_IMAGE)
         if publish_story(img_url):
@@ -3755,6 +3902,7 @@ def main():
             "category": article["category"],
             "source": article["source"],
             "title": article["title"],
+            **({"title_orig": article["title_orig"]} if article.get("title_orig") else {}),
             "sum": str(article.get("summary", ""))[:240],
         })
         data["daily_counts"][today_key]["posts"] = data["daily_counts"][today_key].get("posts", 0) + 1
@@ -3762,6 +3910,7 @@ def main():
         data["last_post_iso"] = now_tr.isoformat()
         data["last_source"] = article["source"]
         data["last_category"] = article["category"]
+        selection_balance.record(data, article, today_key)
         data["recent_categories"] = (data.get("recent_categories", []) + [article["category"]])[-6:]
         save_posted(data)
         return
@@ -3806,12 +3955,14 @@ def main():
         "category": article["category"],
         "source": article["source"],
         "title": article["title"],
+        **({"title_orig": article["title_orig"]} if article.get("title_orig") else {}),
         "sum": str(article.get("summary", ""))[:240],
     })
     data["daily_counts"][today_key]["reels"] = data["daily_counts"][today_key].get("reels", 0) + 1
     data["last_post_iso"] = now_tr.isoformat()
     data["last_source"] = article["source"]
     data["last_category"] = article["category"]
+    selection_balance.record(data, article, today_key)
     data["recent_categories"] = (data.get("recent_categories", []) + [article["category"]])[-6:]
     save_posted(data)
 

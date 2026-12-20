@@ -1,0 +1,24 @@
+{
+  "_not": "Elle bakılan resmi takvimler. Doğrulanamayan tarih EKLENMEZ. TÜİK 2027 ulusal veri yayımlama takvimi (TÜFE vb.) 20.12.2026 itibarıyla turkiye.gov.tr / tuik.gov.tr üzerinde yayımlanmadığı için eklenmedi; yayımlanınca type 'tuik_tufe' ile eklenebilir. Fed 26-27 Ekim 2027 toplantısı 'strateji toplantısı' olarak işaretli/kaldırıldığı bildirildiği için eklenmedi.",
+  "kaynaklar": {
+    "ppk": "TCMB 2027 Yılı Para Politikası Metni (tcmb.gov.tr) - 8 PPK toplantısı, karar aynı gün 14:00",
+    "fomc": "federalreserve.gov/monetarypolicy/fomccalendars.htm - karar ikinci gün 14:00 ABD Doğu saati (TSİ: yaz saatinde 21:00, kış saatinde 22:00)"
+  },
+  "events": [
+    {"date": "2027-01-21", "type": "ppk", "time_tsi": "14:00"},
+    {"date": "2027-03-18", "type": "ppk", "time_tsi": "14:00"},
+    {"date": "2027-04-22", "type": "ppk", "time_tsi": "14:00"},
+    {"date": "2027-06-10", "type": "ppk", "time_tsi": "14:00"},
+    {"date": "2027-07-22", "type": "ppk", "time_tsi": "14:00"},
+    {"date": "2027-09-16", "type": "ppk", "time_tsi": "14:00"},
+    {"date": "2027-10-21", "type": "ppk", "time_tsi": "14:00"},
+    {"date": "2027-12-16", "type": "ppk", "time_tsi": "14:00"},
+    {"date": "2027-01-27", "type": "fomc", "time_tsi": "22:00"},
+    {"date": "2027-03-17", "type": "fomc", "time_tsi": "21:00"},
+    {"date": "2027-04-28", "type": "fomc", "time_tsi": "21:00"},
+    {"date": "2027-06-09", "type": "fomc", "time_tsi": "21:00"},
+    {"date": "2027-07-28", "type": "fomc", "time_tsi": "21:00"},
+    {"date": "2027-09-15", "type": "fomc", "time_tsi": "21:00"},
+    {"date": "2027-11-17", "type": "fomc", "time_tsi": "22:00"}
+  ]
+}

@@ -27,14 +27,19 @@ _VP_CORE = (
     r"görüntülendi|kayda\s+alındı|kayıt\s+altına\s+alındı|anbean\s+kaydedildi|saniye\s+saniye\s+kaydedildi|"
     r"ortaya\s+çıktı)"
 )
-# Başlığın ayrı bir parçası olarak gelen vaat: "...: O anlar kamerada", "- İşte o görüntüler"
+# Başlığın ayrı bir parçası olarak gelen vaat: "...: O anlar kamerada", "- İşte o görüntüler", "O anlar..."
+_VP_END = r"[\s!.…?]*"
 _VP_SEGMENT_RE = re.compile(
     r"^\s*(?:işte\s+)?(?:o\s+)?(?:an(?:ı|ları|lar)|görüntü(?:ler|leri)?|video(?:su)?|dehşet\s+anları|panik\s+anları)?"
-    r"\s*(?:saniye\s+saniye\s+|anbean\s+)?" + _VP_CORE + r"\s*[!.]*\s*$|"
-    r"^\s*(?:işte\s+)?o\s+(?:anlar|görüntüler)\s*[!.]*\s*$|"
-    r"^\s*(?:video|izle|görüntülü\s+haber|video\s+haber)\s*[!.]*\s*$",
+    r"\s*(?:saniye\s+saniye\s+|anbean\s+)?" + _VP_CORE + _VP_END + r"$|"
+    # "O anlar", "İşte o anlar", "O anlar böyle görüntülendi", "İşte o görüntüler", "O kareler ..." (en çok 4 ek sözcük)
+    r"^\s*(?:işte\s+)?(?:o|bu)\s+(?:anlar|anları|anı|görüntüler|görüntüleri|görüntü|kareler|kareleri|saniyeler)\b(?:\s+\S+){0,4}" + _VP_END + r"$|"
+    r"^\s*(?:anbean|saniye\s+saniye)\b(?:\s+\S+){0,4}" + _VP_END + r"$|"
+    r"^\s*(?:video|izle|görüntülü\s+haber|video\s+haber)" + _VP_END + r"$",
     re.IGNORECASE,
 )
+# Başlık parçalayıcı: iki nokta, dikey çizgi, tire ve cümle sonu (! ? ... …) ayracı
+_VP_SPLIT_RE = re.compile(r"(\s*[:|]\s*|\s+[-–—]\s+|(?<=[!?…])\s+|(?<=\.\.\.)\s+)")
 # Başlığın sonunda bitişik gelen vaat: "Van'da deprem anı kameraya yansıdı"
 _VP_TAIL_RE = re.compile(
     r"\s+(?:ve\s+)?(?:o\s+)?(?:an(?:ı|ları|lar)|görüntü(?:ler|leri)?)\s+(?:saniye\s+saniye\s+|anbean\s+)?" + _VP_CORE + r"\s*[!.]*\s*$",
@@ -51,7 +56,10 @@ _VP_SENTENCE_RE = re.compile(
     r"(?:o\s+anlar|o\s+görüntüler|anları|anı|görüntüler)\s+(?:saniye\s+saniye\s+|anbean\s+)?" + _VP_CORE + r"|"
     r"kameraya\s+yansı|kameralara\s+yansı|güvenlik\s+kamera|cep\s+telefonu\s+kamera|"
     r"videoyu\s+izle|haberin\s+videosu|görüntüleri\s+izle|videoya\s+bakın|görüntülerde\s+(?:görül|yer\s+al)|"
-    r"kameralar\s+tarafından|kameraya\s+takıl",
+    r"kameralar\s+tarafından|kameraya\s+takıl|"
+    # Kısa, tek başına duran vaat cümleleri: "O anlar...", "İşte o anlar.", "Anbean kaydedildi.", "İşte o görüntüler."
+    r"^\s*(?:işte\s+)?(?:o|bu)\s+(?:anlar|anları|anı|görüntüler|görüntüleri|görüntü|kareler|kareleri)\b(?:\s+\S+){0,5}[\s.!?…]*$|"
+    r"^\s*(?:anbean|saniye\s+saniye)\b(?:\s+\S+){0,5}[\s.!?…]*$",
     re.IGNORECASE,
 )
 
@@ -64,13 +72,14 @@ def strip_video_promise_title(title: str) -> str:
     """Video olmayan paylaşımda başlıktaki görüntü vaadini temizler."""
     t = _VP_TAG_RE.sub(" ", title or "")
     t = re.sub(r"\s+", " ", t).strip()
-    parts = re.split(r"(\s*[:|]\s*|\s+[-–—]\s+)", t)
+    parts = _VP_SPLIT_RE.split(t)
     # parts: [seg, sep, seg, sep, seg...]
     segs = parts[0::2]
     if len(segs) > 1:
         kept = [s for s in segs if s.strip() and not _VP_SEGMENT_RE.match(s)]
         if kept and len(kept) < len(segs):
             t = ": ".join(s.strip() for s in kept)
+            t = re.sub(r"[\s!:…]+$", "", t)
     t = _VP_TAIL_RE.sub("", t).strip()
     t = _VP_TAIL_VERB_RE.sub("", t).strip()
     t = re.sub(r"\s*[:\-–—|,]\s*$", "", t).strip()
@@ -91,7 +100,10 @@ def strip_video_promise_summary(summary: str) -> str:
 
 def has_video_promise(text: str) -> bool:
     t = text or ""
-    return bool(_VP_SENTENCE_RE.search(t) or _VP_TAG_RE.search(t) or _VP_TAIL_VERB_RE.search(t))
+    if _VP_SENTENCE_RE.search(t) or _VP_TAG_RE.search(t) or _VP_TAIL_VERB_RE.search(t):
+        return True
+    segs = _VP_SPLIT_RE.split(re.sub(r"\s+", " ", t).strip())[0::2]
+    return len(segs) > 1 and any(_VP_SEGMENT_RE.match(x) for x in segs)
 
 
 # ----------------------------------------------------------------------------
