@@ -794,6 +794,7 @@ def run_post_publish_team(
     notify_fn=None,
     requests_mod=None,
     skip_graph: bool = False,
+    verify_live: bool = True,
 ) -> dict:
     """Yayın sonrası 3 ajanı sırayla çalıştırır: Mert -> Selin -> Barış.
     skip_graph=True: Meta soğuması/limit/yüksek kota durumunda yayın dışı Graph çağrıları (canlı doğrulama,
@@ -803,6 +804,9 @@ def run_post_publish_team(
         mert = {"agent": "Mert", "ok": True, "media_id": media_id, "permalink": "", "issue": "", "skipped": True}
         hide_spam_fn = None
         first_comment_fn = None
+    elif not verify_live:
+        # media_publish zaten id döndü; ek canlı doğrulama GET'i API bütçesini boşa harcar
+        mert = {"agent": "Mert", "ok": True, "media_id": media_id, "permalink": "", "issue": "", "skipped": True}
     else:
         mert = mert_verify_live_post(media_id, access_token, requests_mod=requests_mod)
     selin = selin_post_publish_quality_and_comments(

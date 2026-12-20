@@ -212,6 +212,30 @@ def fetch_meta_quota(graph_base: str, ig_user_id: str, token: str, requests_mod)
         return None
 
 
+QUOTA_CACHE_TTL_SEC = 3600       # content_publishing_limit sorgusu en çok saatte bir
+QUOTA_CACHE_HOT_RATIO = 0.70     # kota bu orana yaklaştıysa önbellek kullanılmaz (güncel değer gerekir)
+
+
+def fetch_meta_quota_cached(graph_base: str, ig_user_id: str, token: str, requests_mod, now: float | None = None):
+    """fetch_meta_quota + saatlik önbellek (posted.json > account_guard > quota_cache). Her turda bir Graph çağrısı
+    harcamaz; kota yüksekse (>=%70) ya da önbellek eskiyse yeniden sorar. Hata olursa None (tur engellenmez)."""
+    now = time.time() if now is None else now
+    st = _state()
+    qc = st.get("quota_cache") or {}
+    try:
+        age = now - float(qc.get("ts", 0) or 0)
+        usage, total = int(qc.get("usage", 0)), int(qc.get("total", 0))
+        if qc and -60 <= age < QUOTA_CACHE_TTL_SEC and total and usage < int(total * QUOTA_CACHE_HOT_RATIO):
+            return usage, total
+    except Exception:
+        pass
+    q = fetch_meta_quota(graph_base, ig_user_id, token, requests_mod)
+    if q:
+        st["quota_cache"] = {"ts": round(now, 1), "usage": q[0], "total": q[1]}
+        _persist()
+    return q
+
+
 def check_turn(mode: str, now_tr: datetime | None = None, meta_quota: tuple[int, int] | None = None) -> tuple[bool, int, str]:
     """Zamanlanmış tur başında çağrılır.
     Döner: (devam_et, en_az_bekleme_sn, açıklama). devam_et False ise tur güvenle atlanır."""
