@@ -3352,6 +3352,10 @@ def main():
 
     data = load_posted()
     account_guard.bind(data, POSTED_FILE)
+    try:
+        account_guard.note_token(IG_ACCESS_TOKEN)
+    except Exception as e:
+        print(f"Token parmak izi kontrolü atlandı: {e}")
     # Tur sonunda (sys.exit dahil) Meta API çağrı sayısını logla ve posted.json > meta_api_calls'a işle
     atexit.register(lambda: account_guard.log_api_summary(persist=not DRY_RUN))
     _report_before = data.get("daily_report_sent")
