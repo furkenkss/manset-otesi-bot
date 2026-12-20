@@ -294,12 +294,13 @@ CATEGORY_QUESTIONS = {
     "DÜNYA": "Küresel gündemdeki bu gelişmeyi nasıl yorumluyorsunuz?",
 }
 
+# Kategori başına hashtag havuzu: her gönderide havuzdan rastgele sıralı en çok 5 etiket seçilir (sabit blok bot sinyali)
 CATEGORY_HASHTAGS = {
-    "GÜNDEM": ["#gündem", "#haber", "#türkiye", "#günceltr"],
-    "EKONOMİ": ["#ekonomi", "#finans", "#piyasa", "#haber"],
-    "TEKNOLOJİ": ["#teknoloji", "#bilim", "#dijital", "#haber"],
-    "SPOR": ["#spor", "#futbol", "#sondakika", "#haber"],
-    "DÜNYA": ["#dünya", "#dışhaber", "#gündem", "#haber"],
+    "GÜNDEM": ["#gündem", "#haber", "#türkiye", "#günceltr", "#sondurum", "#güncel", "#analiz"],
+    "EKONOMİ": ["#ekonomi", "#finans", "#piyasa", "#haber", "#piyasalar", "#yatırım", "#borsa"],
+    "TEKNOLOJİ": ["#teknoloji", "#bilim", "#dijital", "#haber", "#yapayzeka", "#inovasyon"],
+    "SPOR": ["#spor", "#futbol", "#sondakika", "#haber", "#maç", "#süperlig"],
+    "DÜNYA": ["#dünya", "#dışhaber", "#gündem", "#haber", "#uluslararası", "#global"],
 }
 
 TOPIC_HASHTAGS = {
@@ -366,7 +367,7 @@ REEL_FOLLOW_LINES = [
 
 def reel_follow_line(seed: str = "") -> str:
     """Reels açıklaması için her zaman takip nedeni içeren tek satır (aynı haber için aynı cümle)."""
-    return REEL_FOLLOW_LINES[sum(map(ord, seed or "")) % len(REEL_FOLLOW_LINES)]
+    return account_guard.pick_rotating("reel_follow", REEL_FOLLOW_LINES, seed)  # aynı satır üst üste çıkmaz
 
 
 def put_reel_follow_line(caption: str, seed: str = "") -> str:
@@ -427,17 +428,20 @@ TEXT_MUTED = (180, 192, 210)
 
 
 def build_dynamic_hashtags(category: str, title: str, is_breaking: bool = False) -> str:
+    """En çok account_guard.MAX_HASHTAGS (5) etiket: son dakika + haber konusu (en çok 2) + kategori havuzundan rastgele."""
     lower_title = title.lower()
     tags = ["#sondakika"] if is_breaking else []
+    topic = 0
     for kw, tag in TOPIC_HASHTAGS.items():
         if kw in lower_title and tag not in tags:
             tags.append(tag)
-        if len(tags) >= 3:
+            topic += 1
+        if topic >= 2:
             break
-    for base_tag in CATEGORY_HASHTAGS.get(category, ["#gündem", "#haber"]):
-        if base_tag not in tags:
-            tags.append(base_tag)
-    return " ".join(tags[:7])
+    pool = [t for t in CATEGORY_HASHTAGS.get(category, ["#gündem", "#haber", "#türkiye"]) if t not in tags]
+    random.shuffle(pool)
+    tags.extend(pool)
+    return " ".join(tags[:account_guard.MAX_HASHTAGS])
 
 
 
@@ -833,7 +837,7 @@ def build_caption(article: dict, is_breaking: bool = False, reel: bool = False) 
     tone = detect_article_tone(article)
     question = build_contextual_cta(article, tone)
     hashtags = build_dynamic_hashtags(article["category"], article["title"], is_breaking=is_breaking)
-    tags_list = [t for t in hashtags.split() if t.startswith("#")][:7]
+    tags_list = [t for t in hashtags.split() if t.startswith("#")][:account_guard.MAX_HASHTAGS]
     hashtags_clean = " ".join(tags_list)
     body_summary = fit_clean_summary(article["summary"], max_chars=1100, wrap_width=120, max_lines=20, prefer_facts=True)
     parts = [f"[{prefix}] {article['title']}"]
@@ -2717,7 +2721,12 @@ _VERIFY_WINDOW_SEC = 10 * 60
 
 
 def _publish_halted() -> bool:
-    return bool(PUBLISH_HALT["on"]) and not DRY_RUN
+    if DRY_RUN:
+        return False
+    # Soğuma sonrası ısınma: turda en çok 1 yayın (eşli Story/ikinci yayın atlanır); elle çalıştırma muaf
+    if not SKIP_JITTER and account_guard.warmup_blocks_second_publish():
+        return True
+    return bool(PUBLISH_HALT["on"])
 
 
 def _set_publish_ctx(kind: str, caption: str = "") -> None:
@@ -2874,7 +2883,8 @@ def _post_media_publish(creation_id: str, max_attempts: int = 6, kind: str = "fe
     try:
         if resp is not None and resp.status_code < 400 and resp.json().get("id"):
             _PUBLISHED_IDS.add(str(resp.json().get("id")))
-            account_guard.record_publish(kind)
+            account_guard.record_publish(
+                kind, caption=(_PUBLISH_CTX.get("caption", "") if kind != "story" else ""))
     except Exception:
         pass
     return resp
@@ -2943,6 +2953,7 @@ def publish_feed_post(image_url: str, caption: str):
             caption = _board["caption"]
     except Exception as _be:
         print(f"Yönetim Kurulu (Post) yedek geçiş: {_be}")
+    caption = account_guard.finalize_caption(caption)  # <=5 hashtag, 24 saatte tekrar eden ilk satır yok
     c_resp = requests.post(
         f"{GRAPH_BASE}/{IG_USER_ID}/media",
         data={"image_url": image_url, "caption": caption, "access_token": IG_ACCESS_TOKEN},
@@ -3003,6 +3014,7 @@ def publish_carousel_post(image_urls: list[str], caption: str, review_image: Pat
             caption = _cboard["caption"]
     except Exception as _cbe:
         print(f"Yönetim Kurulu (Carousel) yedek geçiş: {_cbe}")
+    caption = account_guard.finalize_caption(caption)
     child_ids = []
     for url in image_urls[:10]:
         c_resp = requests.post(
@@ -3117,6 +3129,7 @@ def publish_reel(video_url: str, caption: str):
     if _publish_halted():
         print("Bu turda doğrulanmış yayın + soğuma var; yeni Reels başlatılmıyor.")
         return False
+    caption = account_guard.finalize_caption(caption)
     c_resp = requests.post(
         f"{GRAPH_BASE}/{IG_USER_ID}/media",
         data={
@@ -3823,6 +3836,8 @@ def main():
         b_bg = ARTICLE_BG_IMG if fetch_article_image(b_article, ARTICLE_BG_IMG) else None
         build_single_story_image(b_article, date_str, is_breaking=True, bg_image=b_bg)
         s_url = upload_to_imgbb(STORY_IMAGE)
+        if not SKIP_JITTER and not DRY_RUN:
+            account_guard.publish_jitter()
         b_ok = publish_story(s_url)
 
         # Çok büyük Son Dakika ise ayrıca Normal Gönderi olarak da paylaş
