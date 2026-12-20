@@ -3526,6 +3526,15 @@ def _is_high_interest_for_reel(article: dict, is_breaking: bool = False) -> bool
         return False
 
 
+def _list_item_stock_queries(it: dict) -> list:
+    """Liste videosu maddesi için stok sorgusu: hassas (deprem/kaza/ölüm) ya da konusuz genel haberde klip yok
+    (koyu zemin); 20.12.2026 deneme turu: deprem maddesine kar manzarası, yapay zeka maddesine reklam klibi gelmişti."""
+    art = {"title": it.get("title", ""), "summary": it.get("sum", ""), "category": it.get("category", "GÜNDEM")}
+    if _STOCK_SENSITIVE_RE.search(art["title"].lower()):
+        return []
+    return pick_pixabay_queries(art, strict=True)
+
+
 def build_reel_with_stock_video(article: dict, date_str: str, candidates: list, data: dict, is_breaking: bool = False) -> dict | None:
     """Önce telifsiz stok video klipleriyle Reels üretir; olmazsa eski fotoğraflı Reels'e döner.
     Ölüm/afet/suç haberinde ve son dakikada stok görüntü yanıltıcı olur: doğrudan haber fotoğrafı kullanılır.
@@ -3670,7 +3679,7 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
             res = video_reels.build_list_reel(
                 items, OUTPUT_REEL, header="GÜNÜN ÖNE ÇIKANLARI", brand=NEWS_VIDEO_BRAND, accent=ACCENT_RED,
                 accent_hex=rgb_to_ffmpeg_hex(ACCENT_RED), data=data, profile="news", synth_wav_fn=_video_synth_wav,
-                queries_for=lambda it: pick_pixabay_queries({"title": it["title"], "category": it.get("category", "GÜNDEM")}))
+                queries_for=_list_item_stock_queries)
             if res:
                 cap = ("[GÜNÜN ÖNE ÇIKANLARI]\n\n" + "\n".join(f"{n}. {it['title']}" for n, it in enumerate(items, 1))
                        + "\n\nBugün sizin için en önemli gelişme hangisiydi? Numarasını yazın.\n\n"
