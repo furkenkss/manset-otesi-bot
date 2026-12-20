@@ -3367,6 +3367,21 @@ def _video_synth_wav(out_wav: Path, duration: float) -> None:
     generate_news_music(out_wav, duration_sec=duration)
 
 
+# Post turunda bu eşiği geçen haber Reels olur (score_article: tazelik + ilgi kelimeleri + doğrulama).
+POST_AS_REEL_MIN_SCORE = int(os.environ.get("POST_AS_REEL_MIN_SCORE", "80") or 80)
+
+
+def _is_high_interest_for_reel(article: dict, is_breaking: bool = False) -> bool:
+    """Post turundaki haber videolu Reels'e değer mi: son dakika/afet masası, en az 2 kaynakta doğrulanmış ya da
+    ilgi skoru yüksek haber. Hassas (ölüm/afet/suç) haberde de Reels çıkar ama stok değil haber fotoğrafıyla."""
+    if is_breaking or article.get("corroborations", 1) >= 2:
+        return True
+    try:
+        return int(article.get("score", 0)) >= POST_AS_REEL_MIN_SCORE
+    except Exception:
+        return False
+
+
 def build_reel_with_stock_video(article: dict, date_str: str, candidates: list, data: dict, is_breaking: bool = False) -> dict | None:
     """Önce telifsiz stok video klipleriyle Reels üretir; olmazsa eski fotoğraflı Reels'e döner.
     Ölüm/afet/suç haberinde ve son dakikada stok görüntü yanıltıcı olur: doğrudan haber fotoğrafı kullanılır.
@@ -3736,7 +3751,14 @@ def main():
         save_posted(data)
         return
 
-    if mode == "post":
+    # Kullanıcı isteği: ilgi çeken haberler Post yerine videolu Reels (Reels daha çok etkileşim alıyor).
+    # Yerini aldığı paylaşım sayılır ("posts"); tempo, tekrar kilidi ve aralık kuralları aynı.
+    post_as_reel = mode == "post" and _is_high_interest_for_reel(article, is_breaking_run)
+    if post_as_reel:
+        print(f"[REELS] İlgi çeken haber Post yerine videolu Reels olarak paylaşılıyor (skor {article.get('score', '?')}): "
+              f"{article['title'][:70]}")
+
+    if mode == "post" and not post_as_reel:
         art_bg = ARTICLE_BG_IMG if fetch_article_image(article, ARTICLE_BG_IMG) else None
         build_feed_post_image(article["category"], article["title"], article["summary"], article["source"], date_str, is_breaking=is_breaking_run, bg_image=art_bg)
         img_url = upload_to_imgbb(POST_IMAGE)
@@ -3808,7 +3830,8 @@ def main():
         "title": article["title"],
         "sum": str(article.get("summary", ""))[:240],
     })
-    data["daily_counts"][today_key]["reels"] = data["daily_counts"][today_key].get("reels", 0) + 1
+    _ck = "posts" if post_as_reel else "reels"
+    data["daily_counts"][today_key][_ck] = data["daily_counts"][today_key].get(_ck, 0) + 1
     data["last_post_iso"] = now_tr.isoformat()
     data["last_source"] = article["source"]
     data["last_category"] = article["category"]
