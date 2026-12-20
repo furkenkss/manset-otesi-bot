@@ -1841,18 +1841,24 @@ def _sport_stock_queries(article: dict) -> list:
     return _vr.sport_queries(_vr.detect_sport(f"{article.get('title', '')} {article.get('summary', '')}", default="football"))
 
 
-def pick_pixabay_queries(article: dict) -> list:
+def pick_pixabay_queries(article: dict, strict: bool = False) -> list:
+    """Stok görüntü sorguları. strict=True: yalnız konuya gerçekten uyan sorgu (anahtar kelime eşleşmesi ya da
+    ekonomi/teknoloji/spor kategorisi); GÜNDEM/DÜNYA genel haberinde boş döner ve Reels haberin kendi fotoğrafıyla
+    yapılır (siyasetçi açıklamasına alakasız deniz/şehir klibi gelmesin; 20.12.2026 deneme turu)."""
     lower = article["title"].lower()
     if article.get("category") == "SPOR":
         return _sport_stock_queries(article)
-    if any(k in lower for k in ("bitcoin", "kripto", "borsa", "dolar", "euro", "altın", "faiz", "enflasyon")):
+    if any(k in lower for k in ("bitcoin", "kripto", "borsa", "dolar", "euro", "altın", "faiz", "enflasyon",
+                                "emekli", "maaş", "zam", "asgari ücret", "vergi", "kredi", "akaryakıt", "benzin")):
         return ["stock market chart", "gold coins money", "finance trading"]
     if any(k in lower for k in ("yapay zeka", "openai", "chatgpt", "iphone", "apple", "samsung", "uygulama")):
         return ["artificial intelligence technology", "smartphone screen", "futuristic data"]
-    if any(k in lower for k in ("deprem", "kar", "fırtına", "yağmur", "meteoroloji")):
+    if re.search(r"deprem|\bkar\b|kar yağış|fırtına|yağmur|meteoroloji", lower):
         return ["storm clouds weather", "city winter snow", "emergency lights"]
     if any(k in lower for k in ("galatasaray", "fenerbahçe", "beşiktaş", "trabzonspor", "derbi", "şampiyonlar ligi")):
         return _sport_stock_queries(article)
+    if strict and article.get("category") not in ("EKONOMİ", "TEKNOLOJİ"):
+        return []
     return CATEGORY_PIXABAY_QUERIES.get(article["category"], ["breaking news city"])
 
 
@@ -3518,13 +3524,41 @@ def _video_synth_wav(out_wav: Path, duration: float) -> None:
     generate_news_music(out_wav, duration_sec=duration)
 
 
+# Post turunda bu eşiği geçen haber Reels olur (score_article: tazelik + ilgi kelimeleri + doğrulama).
+POST_AS_REEL_MIN_SCORE = int(os.environ.get("POST_AS_REEL_MIN_SCORE", "80") or 80)
+
+
+def _is_high_interest_for_reel(article: dict, is_breaking: bool = False) -> bool:
+    """Post turundaki haber videolu Reels'e değer mi: son dakika/afet masası, en az 2 kaynakta doğrulanmış ya da
+    ilgi skoru yüksek haber. Hassas (ölüm/afet/suç) haberde de Reels çıkar ama stok değil haber fotoğrafıyla."""
+    if is_breaking or article.get("corroborations", 1) >= 2:
+        return True
+    try:
+        return int(article.get("score", 0)) >= POST_AS_REEL_MIN_SCORE
+    except Exception:
+        return False
+
+
+def _list_item_stock_queries(it: dict) -> list:
+    """Liste videosu maddesi için stok sorgusu: hassas (deprem/kaza/ölüm) ya da konusuz genel haberde klip yok
+    (koyu zemin); 20.12.2026 deneme turu: deprem maddesine kar manzarası, yapay zeka maddesine reklam klibi gelmişti."""
+    art = {"title": it.get("title", ""), "summary": it.get("sum", ""), "category": it.get("category", "GÜNDEM")}
+    if _STOCK_SENSITIVE_RE.search(art["title"].lower()):
+        return []
+    return pick_pixabay_queries(art, strict=True)
+
+
 def build_reel_with_stock_video(article: dict, date_str: str, candidates: list, data: dict, is_breaking: bool = False) -> dict | None:
     """Önce telifsiz stok video klipleriyle Reels üretir; olmazsa eski fotoğraflı Reels'e döner.
     Ölüm/afet/suç haberinde ve son dakikada stok görüntü yanıltıcı olur: doğrudan haber fotoğrafı kullanılır.
     Dönen: {"credit", "records"} (stok video) veya None (fotoğraflı Reels)."""
     text = f"{article.get('title', '')} {article.get('summary', '')}".lower()
+    # Hassasiyet başlık + özetin ilk cümlesine bakar: "deprem harcamaları" gibi yan geçen kelime ekonomi haberini
+    # fotoğrafa düşürmesin (20.12.2026 deneme turu: emekli maaşı haberi stok videoya hiç girmedi).
+    first_sentence = re.split(r"(?<=[.!?])\s", str(article.get("summary", "")).strip(), 1)[0]
+    lead = f"{article.get('title', '')} {first_sentence}".lower()
     res = None
-    if not is_breaking and not _STOCK_SENSITIVE_RE.search(text):
+    if not is_breaking and not _STOCK_SENSITIVE_RE.search(lead):
         accent = get_news_accent(article["category"], article=article)
         show_src = should_show_source("news", article)
         archive_q = ["space", "rocket launch", "earth from space"] if _SPACE_RE.search(text) else None
@@ -3532,7 +3566,7 @@ def build_reel_with_stock_video(article: dict, date_str: str, candidates: list, 
             article, OUTPUT_REEL,
             text_overlay_fn=lambda p: create_reel_overlay_png(article["category"], article["title"], article["summary"],
                                                               article["source"], date_str, p, accent=accent, show_src=show_src),
-            queries=pick_pixabay_queries(article), duration=REEL_DURATION_SEC, accent_hex=rgb_to_ffmpeg_hex(accent),
+            queries=pick_pixabay_queries(article, strict=True), duration=REEL_DURATION_SEC, accent_hex=rgb_to_ffmpeg_hex(accent),
             data=data, profile="news", synth_wav_fn=_video_synth_wav, archive_queries=archive_q,
         )
     if res is None:
@@ -3658,7 +3692,7 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
             res = video_reels.build_list_reel(
                 items, OUTPUT_REEL, header="GÜNÜN ÖNE ÇIKANLARI", brand=NEWS_VIDEO_BRAND, accent=ACCENT_RED,
                 accent_hex=rgb_to_ffmpeg_hex(ACCENT_RED), data=data, profile="news", synth_wav_fn=_video_synth_wav,
-                queries_for=lambda it: pick_pixabay_queries({"title": it["title"], "category": it.get("category", "GÜNDEM")}))
+                queries_for=_list_item_stock_queries)
             if res:
                 cap = ("[GÜNÜN ÖNE ÇIKANLARI]\n\n" + "\n".join(f"{n}. {it['title']}" for n, it in enumerate(items, 1))
                        + "\n\nBugün sizin için en önemli gelişme hangisiydi? Numarasını yazın.\n\n"
@@ -3898,7 +3932,14 @@ def main():
         save_posted(data)
         return
 
-    if mode == "post":
+    # Kullanıcı isteği: ilgi çeken haberler Post yerine videolu Reels (Reels daha çok etkileşim alıyor).
+    # Yerini aldığı paylaşım sayılır ("posts"); tempo, tekrar kilidi ve aralık kuralları aynı.
+    post_as_reel = mode == "post" and _is_high_interest_for_reel(article, is_breaking_run)
+    if post_as_reel:
+        print(f"[REELS] İlgi çeken haber Post yerine videolu Reels olarak paylaşılıyor (skor {article.get('score', '?')}): "
+              f"{article['title'][:70]}")
+
+    def _publish_as_post():
         art_bg = ARTICLE_BG_IMG if fetch_article_image(article, ARTICLE_BG_IMG) else None
         build_feed_post_image(article["category"], article["title"], article["summary"], article["source"], date_str, is_breaking=is_breaking_run, bg_image=art_bg)
         img_url = upload_to_imgbb(POST_IMAGE)
@@ -3930,6 +3971,10 @@ def main():
         save_posted(data)
         return
 
+    if mode == "post" and not post_as_reel:
+        _publish_as_post()
+        return
+
     if not GITHUB_REPOSITORY:
         print("GITHUB_REPOSITORY tanımlı değil.")
         sys.exit(1)
@@ -3945,6 +3990,11 @@ def main():
         stock_video = build_reel_with_stock_video(article, date_str, candidates, data, is_breaking=is_breaking_run)
     except ReelImageError as _rie:
         # Görselsiz (üstü boş) Reels yayınlanmaz: haber işaretlenir (her turda takılmasın), sayaç artmaz
+        if post_as_reel:
+            # Post turundan Reels'e çevrilen haber videolanamadı: turu kaybetme, normal fotoğraflı Post'a dön
+            print(f"Reels üretilemedi ({_rie}); ilgi çeken haber normal Post olarak paylaşılıyor.")
+            _publish_as_post()
+            return
         print(f"::warning::Reels atlandı, görselsiz paylaşılmayacak: {_rie} | {article['title'][:70]}")
         data["urls"].append(article["link"])
         save_posted(data)
@@ -3973,7 +4023,8 @@ def main():
         **({"title_orig": article["title_orig"]} if article.get("title_orig") else {}),
         "sum": str(article.get("summary", ""))[:240],
     })
-    data["daily_counts"][today_key]["reels"] = data["daily_counts"][today_key].get("reels", 0) + 1
+    _ck = "posts" if post_as_reel else "reels"
+    data["daily_counts"][today_key][_ck] = data["daily_counts"][today_key].get(_ck, 0) + 1
     data["last_post_iso"] = now_tr.isoformat()
     data["last_source"] = article["source"]
     data["last_category"] = article["category"]
