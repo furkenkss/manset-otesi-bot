@@ -1730,18 +1730,24 @@ def _sport_stock_queries(article: dict) -> list:
     return _vr.sport_queries(_vr.detect_sport(f"{article.get('title', '')} {article.get('summary', '')}", default="football"))
 
 
-def pick_pixabay_queries(article: dict) -> list:
+def pick_pixabay_queries(article: dict, strict: bool = False) -> list:
+    """Stok görüntü sorguları. strict=True: yalnız konuya gerçekten uyan sorgu (anahtar kelime eşleşmesi ya da
+    ekonomi/teknoloji/spor kategorisi); GÜNDEM/DÜNYA genel haberinde boş döner ve Reels haberin kendi fotoğrafıyla
+    yapılır (siyasetçi açıklamasına alakasız deniz/şehir klibi gelmesin; 20.12.2026 deneme turu)."""
     lower = article["title"].lower()
     if article.get("category") == "SPOR":
         return _sport_stock_queries(article)
-    if any(k in lower for k in ("bitcoin", "kripto", "borsa", "dolar", "euro", "altın", "faiz", "enflasyon")):
+    if any(k in lower for k in ("bitcoin", "kripto", "borsa", "dolar", "euro", "altın", "faiz", "enflasyon",
+                                "emekli", "maaş", "zam", "asgari ücret", "vergi", "kredi", "akaryakıt", "benzin")):
         return ["stock market chart", "gold coins money", "finance trading"]
     if any(k in lower for k in ("yapay zeka", "openai", "chatgpt", "iphone", "apple", "samsung", "uygulama")):
         return ["artificial intelligence technology", "smartphone screen", "futuristic data"]
-    if any(k in lower for k in ("deprem", "kar", "fırtına", "yağmur", "meteoroloji")):
+    if re.search(r"deprem|\bkar\b|kar yağış|fırtına|yağmur|meteoroloji", lower):
         return ["storm clouds weather", "city winter snow", "emergency lights"]
     if any(k in lower for k in ("galatasaray", "fenerbahçe", "beşiktaş", "trabzonspor", "derbi", "şampiyonlar ligi")):
         return _sport_stock_queries(article)
+    if strict and article.get("category") not in ("EKONOMİ", "TEKNOLOJİ"):
+        return []
     return CATEGORY_PIXABAY_QUERIES.get(article["category"], ["breaking news city"])
 
 
@@ -3400,7 +3406,7 @@ def build_reel_with_stock_video(article: dict, date_str: str, candidates: list, 
             article, OUTPUT_REEL,
             text_overlay_fn=lambda p: create_reel_overlay_png(article["category"], article["title"], article["summary"],
                                                               article["source"], date_str, p, accent=accent, show_src=show_src),
-            queries=pick_pixabay_queries(article), duration=REEL_DURATION_SEC, accent_hex=rgb_to_ffmpeg_hex(accent),
+            queries=pick_pixabay_queries(article, strict=True), duration=REEL_DURATION_SEC, accent_hex=rgb_to_ffmpeg_hex(accent),
             data=data, profile="news", synth_wav_fn=_video_synth_wav, archive_queries=archive_q,
         )
     if res is None:
