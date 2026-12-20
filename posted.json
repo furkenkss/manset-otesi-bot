@@ -192,9 +192,10 @@
     },
     "2026-12-20": {
       "reels": 2,
-      "posts": 0,
+      "posts": 1,
       "stories": 3,
-      "breaking": 0
+      "breaking": 0,
+      "originals": 1
     }
   },
   "last_post_iso": "2026-12-20T02:30:30.884515+03:00",
@@ -217,7 +218,8 @@
     "2026-12-18": [],
     "2026-12-19": [],
     "2026-12-20": [
-      "original_am"
+      "original_am",
+      "original_pm"
     ]
   },
   "token_check_date": "2026-12-20",
@@ -234,25 +236,31 @@
     "breaking-04": 1797739304.14257,
     "breaking-07": 1797751339.959428,
     "0730": 1797751916.5470614,
-    "0620": 1797769473.2550097
+    "0620": 1797769473.2550097,
+    "1840": 1797792075.2704353
   },
   "account_guard": {
     "log": [
       [
         1797739369.7,
         "story"
+      ],
+      [
+        1797792321.9,
+        "feed"
       ]
     ],
     "blocks": [],
-    "cooldown_until": 1797791321.2,
-    "cooldown_reason": "carousel_publish (uygulama istek limiti)",
+    "cooldown_until": 1797813921.9,
+    "cooldown_reason": "carousel_publish (hesap yayın kısıtı)",
     "app_blocks": [
       1797739410.1,
       1797752395.1,
-      1797769721.2
+      1797769721.2,
+      1797792321.9
     ],
     "policy_v2": true,
-    "last_limit_hit": 1797769721.2,
+    "last_limit_hit": 1797792321.7,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
       "ts": 1797790878.4,
@@ -384,9 +392,9 @@
   ],
   "meta_api_calls": {
     "2026-12-20": {
-      "publish": 9,
-      "other": 27,
-      "limit": 1
+      "publish": 20,
+      "other": 29,
+      "limit": 2
     }
   },
   "original_content": {
@@ -395,5 +403,11 @@
     ],
     "last_series": "EKONOMİ SÖZLÜĞÜ",
     "last_category": "EKONOMİ"
+  },
+  "weekly_quiz": {
+    "2026-W51": {
+      "ts": "2026-12-20T21:41:15.270071+03:00",
+      "q": 5
+    }
   }
 }
