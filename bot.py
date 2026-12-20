@@ -2579,6 +2579,93 @@ def upload_to_imgbb(image_path: Path) -> str:
     raise RuntimeError("IMGBB_API_KEY tanımlı değil ve ImgBB erişilemiyor.")
 
 
+# ---------------------------------------------------------------------------
+# Yayın doğrulama: Meta bazen media_publish'e 403 / code 4 / 2207051 döner AMA gönderi yayınlanmıştır.
+# Hata sonrası çıkmadan önce son medyalara bir kez bakılır; yayınlandıysa başarı gibi işaretlenir (tekrar paylaşım olmaz).
+# ---------------------------------------------------------------------------
+_PUBLISH_CTX: dict = {"kind": "", "caption": "", "started": 0.0}   # son başlatılan yayın (publish_* doldurur)
+_PUBLISHED_IDS: set = set()          # bu turda başarıyla yayınlanan medya id'leri (doğrulamada sayılmaz)
+PUBLISH_HALT: dict = {"on": False}   # doğrulanmış yayın + soğuma sonrası bu turda yeni yayın yapılmaz
+_VERIFY_WINDOW_SEC = 10 * 60
+
+
+def _publish_halted() -> bool:
+    return bool(PUBLISH_HALT["on"]) and not DRY_RUN
+
+
+def _set_publish_ctx(kind: str, caption: str = "") -> None:
+    _PUBLISH_CTX.update({"kind": kind, "caption": caption or "", "started": time.time()})
+
+
+def _norm_cap(text: str) -> str:
+    return re.sub(r"\s+", " ", (text or "")).strip()[:60]
+
+
+def verify_publish_after_error(kind: str, caption: str, started: float | None = None) -> str:
+    """Rate-limit/403 sonrası TEK hafif sorgu: gönderi aslında yayınlandı mı? Yayınlandıysa medya id'sini döner,
+    değilse (ya da sorgu hata verirse) ''. Hiçbir koşulda exception fırlatmaz."""
+    try:
+        if DRY_RUN or not IG_USER_ID or not IG_ACCESS_TOKEN:
+            return ""
+        is_story = kind == "story"
+        if is_story:
+            url, fields = f"{GRAPH_BASE}/{IG_USER_ID}/stories", "id,timestamp"
+        else:
+            url, fields = f"{GRAPH_BASE}/{IG_USER_ID}/media", "id,caption,timestamp,media_product_type"
+        r = requests.get(url, params={"fields": fields, "limit": 5, "access_token": IG_ACCESS_TOKEN}, timeout=15)
+        if getattr(r, "status_code", 0) != 200:
+            print(f"Yayın doğrulama sorgusu başarısız (HTTP {getattr(r, 'status_code', '?')}); eski davranışa dönülüyor.")
+            return ""
+        now = time.time()
+        want = _norm_cap(caption)
+        for m in (r.json() or {}).get("data", []) or []:
+            mid = str(m.get("id", ""))
+            if not mid or mid in _PUBLISHED_IDS:
+                continue
+            try:
+                ts = datetime.strptime(str(m.get("timestamp", "")), "%Y-%m-%dT%H:%M:%S%z").timestamp()
+            except Exception:
+                continue
+            if now - ts > _VERIFY_WINDOW_SEC or ts - now > 120:
+                continue
+            if started and ts < started - 120:
+                continue
+            if not is_story and (not want or _norm_cap(m.get("caption", "")) != want):
+                continue
+            return mid
+    except Exception as exc:
+        print(f"Yayın doğrulama sorgusu atlandı: {exc}")
+    return ""
+
+
+def _recover_published_after_error(step: str, block_kind: str) -> dict | None:
+    """Yayın adımında Meta hatası geldiyse gönderi gerçekten çıkmış mı bakar. Çıkmışsa: hesabı soğumaya alır, yayını
+    başarılı kaydeder ve {"id": ...} döner (çağıran normal başarı yolundan devam eder). Çıkmamışsa None."""
+    if not step.endswith("_publish") or not _PUBLISH_CTX.get("kind"):
+        return None
+    kind = _PUBLISH_CTX["kind"]
+    mid = verify_publish_after_error(kind, _PUBLISH_CTX.get("caption", ""), _PUBLISH_CTX.get("started"))
+    if not mid:
+        return None
+    print(f"::notice::Meta hata döndü ama gönderi yayınlanmış (adım: {step}, medya: {mid}); başarılı sayılıyor, hesap soğumaya alınıyor.")
+    _PUBLISHED_IDS.add(mid)
+    try:
+        account_guard.record_publish("story" if kind == "story" else "feed")
+    except Exception:
+        pass
+    _cool_h = account_guard.record_block(block_kind or "app", step)
+    PUBLISH_HALT["on"] = True
+    try:
+        send_ops_notification(
+            "Instagram hata verdi ama gönderi yayınlandı",
+            f"Adım: {step} | Gönderi doğrulandı, tekrar paylaşılmayacak. Hesap koruma: {_cool_h:g} saat paylaşım yapılmayacak.",
+            level="warn",
+        )
+    except Exception:
+        pass
+    return {"id": mid}
+
+
 def ig_check_response(resp: requests.Response, step: str):
     if resp.status_code >= 400:
         body = resp.text or ""
@@ -2590,6 +2677,9 @@ def ig_check_response(resp: requests.Response, step: str):
         )
         print(f"Instagram API Hatası [{step}] HTTP {resp.status_code}: {body}")
         if is_rate_limit:
+            _rec = _recover_published_after_error(step, block_kind or "app")
+            if _rec:
+                return _rec
             print("::warning::Meta geçici istek/eylem sınırı (rate-limit). Kırmızı hata maili yerine bu tur güvenli şekilde atlanıyor.")
             # Engel sürerken her turda yeniden denemek incelemeyi ağırlaştırır: hesabı soğumaya al
             _cool_h = account_guard.record_block(block_kind or "app", step)
@@ -2619,6 +2709,10 @@ def ig_check_response(resp: requests.Response, step: str):
             except Exception:
                 pass
             sys.exit(0)
+        if resp.status_code >= 500:
+            _rec = _recover_published_after_error(step, "app")
+            if _rec:
+                return _rec
         print("Güvenlik amacıyla işlem hemen durduruluyor (tekrar deneme yapılmayacak).")
         sys.exit(1)
     payload = resp.json()
@@ -2627,6 +2721,9 @@ def ig_check_response(resp: requests.Response, step: str):
         print(f"Instagram API Hatası [{step}]: {err}")
         _bk = account_guard.classify_error("", str(err.get("code", "")), str(err.get("error_subcode", "")))
         if _bk:
+            _rec = _recover_published_after_error(step, _bk)
+            if _rec:
+                return _rec
             print("::warning::Meta geçici rate-limit tespit edildi; bu tur güvenli şekilde atlanıyor.")
             _cool_h = account_guard.record_block(_bk, step)
             try:
@@ -2649,6 +2746,7 @@ def _post_media_publish(creation_id: str, max_attempts: int = 6, kind: str = "fe
     resp = _post_media_publish_raw(creation_id, max_attempts)
     try:
         if resp is not None and resp.status_code < 400 and resp.json().get("id"):
+            _PUBLISHED_IDS.add(str(resp.json().get("id")))
             account_guard.record_publish(kind)
     except Exception:
         pass
@@ -2673,9 +2771,9 @@ def _post_media_publish_raw(creation_id: str, max_attempts: int):
     return resp
 
 
-# Konteyner durum sorgusu bekleme aralıkları (sn). Toplam 120 sn (eski: 24 x 5 sn) ama en çok 11 sorgu (eski: 24).
+# Konteyner durum sorgusu bekleme aralıkları (sn). Toplam 120 sn, en çok 8 sorgu (önceki: 11, ilk sürüm: 24).
 # Görsel genelde ilk 3-8 sn'de hazır olur; video Reels için aralık 15 sn'e çıkar.
-CONTAINER_POLL_SCHEDULE = (3, 5, 8, 12, 15, 15, 15, 15, 15, 15, 2)
+CONTAINER_POLL_SCHEDULE = (5, 10, 15, 20, 20, 20, 20, 10)
 
 
 def wait_for_container(creation_id: str):
@@ -2696,6 +2794,9 @@ def wait_for_container(creation_id: str):
 
 
 def publish_feed_post(image_url: str, caption: str):
+    if _publish_halted():
+        print("Bu turda doğrulanmış yayın + soğuma var; yeni gönderi başlatılmıyor.")
+        return False
     # --- 7 AJANLI YÖNETİM KURULU (YAYIN ÖNCESİ: DENİZ, KEREM, ECE, KAAN) ---
     try:
         _title_hint = (caption or "").splitlines()[0][:120]
@@ -2728,6 +2829,7 @@ def publish_feed_post(image_url: str, caption: str):
         # fb_url boşsa ilk yanıt ig_check_response'a gider: 2207052 turu güvenle atlar (haber işaretlenmez, sonraki tura kalır)
     creation_id = ig_check_response(c_resp, "post_create")["id"]
     wait_for_container(creation_id)
+    _set_publish_ctx("feed", caption)
     p_resp = _post_media_publish(creation_id)
     pub_id = ig_check_response(p_resp, "post_publish").get("id", "")
     print("Normal haber gönderisi başarıyla yayınlandı.")
@@ -2741,6 +2843,7 @@ def publish_feed_post(image_url: str, caption: str):
             first_comment_fn=post_first_summary_comment,
             notify_fn=send_ops_notification,
             skip_graph=not account_guard.nonessential_api_allowed(),
+            verify_live=False,
         )
         print("Yayın Sonrası Ekip (Mert/Selin/Barış):", _pp.get("mert", {}).get("ok"), "kritik=", len(_pp.get("critical_issues", [])))
     except Exception as _ppe:
@@ -2752,6 +2855,9 @@ def publish_feed_post(image_url: str, caption: str):
 
 def publish_carousel_post(image_urls: list[str], caption: str, review_image: Path | None = None) -> str:
     """Birden fazla görseli Instagram Carousel (çoklu slayt) gönderisi olarak yayınlar."""
+    if _publish_halted():
+        print("Bu turda doğrulanmış yayın + soğuma var; yeni carousel başlatılmıyor.")
+        return ""
     # Yönetim Kurulu carousel'ı da denetler (ilk slayt + açıklama); reddederse yayın yapılmaz
     try:
         _cboard = run_management_board_review(
@@ -2814,6 +2920,7 @@ def publish_carousel_post(image_urls: list[str], caption: str, review_image: Pat
     )
     parent_id = ig_check_response(p_create, "carousel_create")["id"]
     wait_for_container(parent_id)
+    _set_publish_ctx("carousel", caption)
     p_pub = _post_media_publish(parent_id)
     pub_id = ig_check_response(p_pub, "carousel_publish").get("id", "")
     print(f"Carousel ({len(child_ids)} slayt) başarıyla yayınlandı.")
@@ -2821,6 +2928,9 @@ def publish_carousel_post(image_urls: list[str], caption: str, review_image: Pat
 
 
 def publish_story(image_url: str):
+    if _publish_halted():
+        print("Bu turda doğrulanmış yayın + soğuma var; yeni Story başlatılmıyor.")
+        return False
     # --- 7 AJANLI YÖNETİM KURULU (STORY: DENİZ, KEREM, ECE, KAAN) ---
     try:
         _sboard = run_management_board_review(
@@ -2868,6 +2978,7 @@ def publish_story(image_url: str):
             return False
     creation_id = ig_check_response(c_resp, "story_create")["id"]
     wait_for_container(creation_id)
+    _set_publish_ctx("story")
     p_resp = _post_media_publish(creation_id, kind="story")
     ig_check_response(p_resp, "story_publish")
     print("Story başarıyla yayınlandı.")
@@ -2876,6 +2987,9 @@ def publish_story(image_url: str):
 
 
 def publish_reel(video_url: str, caption: str):
+    if _publish_halted():
+        print("Bu turda doğrulanmış yayın + soğuma var; yeni Reels başlatılmıyor.")
+        return False
     c_resp = requests.post(
         f"{GRAPH_BASE}/{IG_USER_ID}/media",
         data={
@@ -2890,6 +3004,7 @@ def publish_reel(video_url: str, caption: str):
     )
     creation_id = ig_check_response(c_resp, "reel_create")["id"]
     wait_for_container(creation_id)
+    _set_publish_ctx("reel", caption)
     p_resp = _post_media_publish(creation_id)
     ig_check_response(p_resp, "reel_publish")
     print("Müzikli Reels başarıyla yayınlandı.")
@@ -3035,7 +3150,12 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
                 + "\n\nHangisi sizin için günün en önemli haberi? Numarasını yorumlara yazın.\n\n"
                 "@manset.otesi\n#gündem #haber #günözeti #ekonomi #türkiye"
             )
-            if publish_carousel_post([upload_to_imgbb(s) for s in slides], cap, review_image=slides[0]):
+            _top5_ok = publish_carousel_post([upload_to_imgbb(s) for s in slides], cap, review_image=slides[0])
+            if not _top5_ok and _publish_halted():
+                # Bu turda başka bir yayın doğrulandı ve hesap soğumada: kart yayınlanmadı, "yapıldı" işaretlenmez
+                save_posted(data)
+                return True
+            if _top5_ok:
                 if data["daily_counts"][today_key].get("stories", 0) < MAX_DAILY_STORIES:
                     build_house_card_image("YENİ POST YAYINDA", f"GÜNÜN {len(picked)} MANŞETİ", "Kaydır, hepsini oku", rows,
                                            date_str, STORY_IMAGE, is_story=True, accent=CATEGORY_ACCENT_COLORS["GÜNDEM"])
@@ -3070,7 +3190,10 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
                     head = "PİYASALAR AÇILIŞ ÖZETİ" if slot == "markets_open" else "PİYASALAR KAPANIŞ ÖZETİ"
                     build_house_card_image("EKONOMİ ÖZETİ", head, now_tr.strftime("%d.%m.%Y • Güncel Rakamlar"), rows, date_str, POST_IMAGE, is_story=False, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"])
                     cap = sanitize_and_validate_caption(f"[{head}]\n\n" + "\n".join(rows) + "\n\n@manset.otesi\n#ekonomi #piyasalar #döviz #altın #bist100")
-                    publish_feed_post(upload_to_imgbb(POST_IMAGE), cap)
+                    _mk_ok = publish_feed_post(upload_to_imgbb(POST_IMAGE), cap)
+                    if not _mk_ok and _publish_halted():
+                        # Bu turda başka yayın doğrulandı + soğuma: kart çıkmadı, slot "yapıldı" işaretlenmez
+                        return True
                     if slot == "markets_open" and data["daily_counts"][today_key].get("stories", 0) < MAX_DAILY_STORIES:
                         build_house_card_image("PİYASALAR", head, "Yeni post yayında!", rows, date_str, STORY_IMAGE, is_story=True, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"])
                         publish_story(upload_to_imgbb(STORY_IMAGE))
@@ -3161,7 +3284,7 @@ def account_guard_gate(mode: str, now_tr: datetime) -> tuple[bool, int]:
             write_step_summary("HESAP KORUMA - ATLANDI", cool)
             return False, 0
         return True, 0
-    quota = account_guard.fetch_meta_quota(GRAPH_BASE, IG_USER_ID, IG_ACCESS_TOKEN, requests)
+    quota = account_guard.fetch_meta_quota_cached(GRAPH_BASE, IG_USER_ID, IG_ACCESS_TOKEN, requests)
     if quota:
         print(f"Meta yayın kotası (son 24 saat): {quota[0]}/{quota[1]}")
         account_guard.note_quota(quota[0], quota[1])
