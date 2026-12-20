@@ -17,6 +17,8 @@ from typing import Callable
 
 from PIL import Image, ImageDraw
 
+from contrast import readable_on_dark, text_on
+
 from original_content import (
     DIM, H, MARGIN, MUTED, PAGES, W, WHITE,
     _backdrop, _badge, _draw_lines, _fit_block, _font, _footer, _progress, _text_w,
@@ -106,7 +108,7 @@ def _cover(now, n_events, page, accent, out, total) -> Path:
     d.rectangle([(MARGIN, y), (MARGIN + 140, y + 8)], fill=(*accent, 255))
     y += 44
     f2, l2, lh2 = _fit_block(d, f"{_week_label(now)} • {n_events} önemli olay", W - 2 * MARGIN, 140, (44, 40, 36), True)
-    _draw_lines(d, (MARGIN, y), l2, f2, lh2, (*accent, 255))
+    _draw_lines(d, (MARGIN, y), l2, f2, lh2, (*readable_on_dark(accent), 255))
     py = H - 250
     pf = _font(30, True)
     label = "KAYDIR  →"
@@ -134,14 +136,14 @@ def _event_slide(ev, idx, total, page, accent, out) -> Path:
     time_txt = f"Saat {ev['time_tsi']} (TSİ)" if ev.get("time_tsi") else ""
     block_h = date_h + 70 + len(lines) * lh + 40 + (60 if time_txt else 0) + 46 + len(lb) * lhb
     y = top + max(0, (bottom - top - block_h) // 2)
-    d.text((MARGIN - 6, y), f"{dt.day:02d}", font=_font(210, True), fill=(*accent, 255))
+    d.text((MARGIN - 6, y), f"{dt.day:02d}", font=_font(210, True), fill=(*readable_on_dark(accent), 255))
     d.text((MARGIN + 330, y + 70), MONTHS[dt.month - 1].upper(), font=_font(54, True), fill=WHITE)
     d.text((MARGIN + 330, y + 140), DAYS[dt.weekday()], font=_font(40, False), fill=MUTED)
     y += date_h + 20
     y = _draw_lines(d, (MARGIN, y), lines, f, lh, WHITE)
     y += 30
     if time_txt:
-        d.text((MARGIN, y), time_txt, font=_font(38, True), fill=(*accent, 255))
+        d.text((MARGIN, y), time_txt, font=_font(38, True), fill=(*readable_on_dark(accent), 255))
         y += 60
     d.rectangle([(MARGIN, y), (MARGIN + 90, y + 6)], fill=(*accent, 255))
     y += 46
@@ -161,9 +163,9 @@ def _outro(page, accent, out, total) -> Path:
     _draw_lines(d, (MARGIN, 330), lines, f, lh, WHITE)
     cy = H - 470
     d.rounded_rectangle([(MARGIN, cy), (W - MARGIN, cy + 250)], radius=30, fill=(*accent, 255))
-    d.text((W // 2, cy + 62), "TAKİP ET", font=_font(56, True), fill=WHITE, anchor="mm")
-    d.text((W // 2, cy + 132), page["handle"], font=_font(44, True), fill=WHITE, anchor="mm")
-    d.text((W // 2, cy + 200), "Kaydet  •  Paylaş", font=_font(30, True), fill=WHITE, anchor="mm")
+    d.text((W // 2, cy + 62), "TAKİP ET", font=_font(56, True), fill=text_on(accent), anchor="mm")
+    d.text((W // 2, cy + 132), page["handle"], font=_font(44, True), fill=text_on(accent), anchor="mm")
+    d.text((W // 2, cy + 200), "Kaydet  •  Paylaş", font=_font(30, True), fill=text_on(accent), anchor="mm")
     _footer(d, W, H, page, accent, f"{total}/{total}")
     im.convert("RGB").save(out, "JPEG", quality=94)
     return out
