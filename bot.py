@@ -1723,8 +1723,17 @@ def pick_breaking_article(candidates: list, max_age_minutes: int | None = None, 
     return None, False
 
 
+def _sport_stock_queries(article: dict) -> list:
+    """Spor haberi: branşa uygun stok (basketbol haberine futbol stadyumu gelmesin); branşın stok karşılığı
+    yoksa boş liste döner ve haberin kendi fotoğrafı kullanılır."""
+    import video_reels as _vr
+    return _vr.sport_queries(_vr.detect_sport(f"{article.get('title', '')} {article.get('summary', '')}", default="football"))
+
+
 def pick_pixabay_queries(article: dict) -> list:
     lower = article["title"].lower()
+    if article.get("category") == "SPOR":
+        return _sport_stock_queries(article)
     if any(k in lower for k in ("bitcoin", "kripto", "borsa", "dolar", "euro", "altın", "faiz", "enflasyon")):
         return ["stock market chart", "gold coins money", "finance trading"]
     if any(k in lower for k in ("yapay zeka", "openai", "chatgpt", "iphone", "apple", "samsung", "uygulama")):
@@ -1732,7 +1741,7 @@ def pick_pixabay_queries(article: dict) -> list:
     if any(k in lower for k in ("deprem", "kar", "fırtına", "yağmur", "meteoroloji")):
         return ["storm clouds weather", "city winter snow", "emergency lights"]
     if any(k in lower for k in ("galatasaray", "fenerbahçe", "beşiktaş", "trabzonspor", "derbi", "şampiyonlar ligi")):
-        return ["football stadium crowd", "soccer pitch lights", "sports arena"]
+        return _sport_stock_queries(article)
     return CATEGORY_PIXABAY_QUERIES.get(article["category"], ["breaking news city"])
 
 
@@ -1923,7 +1932,7 @@ def fetch_article_image_with_backup(article: dict, out_img: Path, backup_article
 def _unsplash_fallback_image(article: dict, out_img: Path) -> bool:
     """Haberin ve yedek haberlerin fotoğrafı yoksa/kalitesizse Unsplash'ten konuya uygun yüksek çözünürlüklü
     temsili fotoğraf (UNSPLASH_ACCESS_KEY varsa). Ölüm/afet/suç gibi hassas haberde temsili fotoğraf yanıltıcı
-    olur: kullanılmaz. Görselin üstünde "TEMSİLİ GÖRÜNTÜ • Foto: Ad / Unsplash" etiketi bulunur."""
+    olur: kullanılmaz. Sağ altta küçük "Temsili görüntü" notu; fotoğrafçı atfı açıklamada."""
     try:
         import video_reels as _vr
         text = f"{article.get('title', '')} {article.get('summary', '')}".lower()
