@@ -523,9 +523,11 @@ FOLLOW_CTAS = {
 
 
 def follow_cta_line(page_kind: str, seed: str = "") -> str:
-    """Haber açıklamalarına eklenen takip çağrısı. Aynı haber için hep aynı cümle (tutarlı), haberler arasında dönüşümlü."""
+    """Haber açıklamalarına eklenen takip çağrısı. Son birkaç gönderide kullanılmayan cümle seçilir."""
     opts = FOLLOW_CTAS.get(page_kind) or FOLLOW_CTAS["news"]
-    return opts[sum(map(ord, seed or "")) % len(opts)]
+    import account_guard
+    # Aynı CTA üst üste çıkmaz (son 3 seçim posted.json'da hatırlanır): sabit altbilgi bot sinyali
+    return account_guard.pick_rotating("follow_cta_" + page_kind, opts, seed)
 
 
 # ----------------------------------------------------------------------------

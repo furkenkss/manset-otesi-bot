@@ -160,7 +160,7 @@ def build_weekly_economy_card_spec(rows: list[str], date_str: str) -> dict:
         "caption": (
             f"[RAKAMLARLA EKONOMİ] Haftanın Piyasa Özeti ({date_str})\n\n"
             + "\n".join(rows[:6])
-            + "\n\nÖnümüzdeki hafta beklentin ne?\n@manset.otesi\n#Ekonomi #Dolar #Euro #Altın #Borsa #ManşetÖtesi"
+            + "\n\nÖnümüzdeki hafta beklentin ne?\n@manset.otesi\n#Ekonomi #Dolar #Euro #Altın #ManşetÖtesi"
         ),
     }
 
