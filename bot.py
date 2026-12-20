@@ -3021,6 +3021,177 @@ def run_original_mode(data: dict, now_tr: datetime, guard_wait: int = 0) -> None
     save_posted(data)
 
 
+# ==========================================================
+# TELİFSİZ GERÇEK VİDEO REELS (video_reels.py + data_reels.py)
+# Stok klipler: Pexels / Pixabay (+ uzay/bilimde NASA, Wikimedia CC0/CC BY). TV/kulüp/yayıncı videosu YOK.
+# Veri animasyonları: deprem haritası (AFAD/USGS), dolar/euro grafiği (Avrupa Merkez Bankası), günün listesi.
+# Bunlar mevcut Reels slotlarının yerine geçer; günlük Reels sayısı ve tempo değişmez.
+# ==========================================================
+import video_reels
+import data_reels
+
+NEWS_VIDEO_BRAND = {"label": "MANŞET ÖTESİ", "handle": "@manset.otesi"}
+_SPACE_RE = re.compile(r"\b(?:uzay|nasa|astronot|roket|uydu|mars|ay'a|ay yüzeyi|güneş tutulması|ay tutulması|gezegen|galaksi|teleskop|meteor|kuyruklu yıldız)")
+_STOCK_SENSITIVE_RE = re.compile(r"\b(?:öldü|ölü|hayatını kaybetti|yaralı|yaralandı|cinayet|saldırı|patlama|yangın|kaza|sel\b|deprem|şehit|cenaze|tutuklandı|gözaltı|istismar|intihar)")
+MAX_DAILY_VIDEO_SPECIALS = 3
+
+
+def _video_synth_wav(out_wav: Path, duration: float) -> None:
+    generate_news_music(out_wav, duration_sec=duration)
+
+
+def build_reel_with_stock_video(article: dict, date_str: str, candidates: list, data: dict, is_breaking: bool = False) -> dict | None:
+    """Önce telifsiz stok video klipleriyle Reels üretir; olmazsa eski fotoğraflı Reels'e döner.
+    Ölüm/afet/suç haberinde ve son dakikada stok görüntü yanıltıcı olur: doğrudan haber fotoğrafı kullanılır.
+    Dönen: {"credit", "records"} (stok video) veya None (fotoğraflı Reels)."""
+    text = f"{article.get('title', '')} {article.get('summary', '')}".lower()
+    res = None
+    if not is_breaking and not _STOCK_SENSITIVE_RE.search(text):
+        accent = get_news_accent(article["category"], article=article)
+        show_src = should_show_source("news", article)
+        archive_q = ["space", "rocket launch", "earth from space"] if _SPACE_RE.search(text) else None
+        res = video_reels.build_stock_news_reel(
+            article, OUTPUT_REEL,
+            text_overlay_fn=lambda p: create_reel_overlay_png(article["category"], article["title"], article["summary"],
+                                                              article["source"], date_str, p, accent=accent, show_src=show_src),
+            queries=pick_pixabay_queries(article), duration=REEL_DURATION_SEC, accent_hex=rgb_to_ffmpeg_hex(accent),
+            data=data, profile="news", synth_wav_fn=_video_synth_wav, archive_queries=archive_q,
+        )
+    if res is None:
+        build_reel_video(article, date_str, backup_articles=candidates, data=data, is_breaking=is_breaking)
+    return res
+
+
+def _publish_video_special(data: dict, now_tr: datetime, caption: str, res: dict, context: str) -> bool:
+    """Üretilmiş özel Reels'i yayınlar; yalnızca yayın başarılıysa sayaç ve lisans kaydı."""
+    caption = video_reels.append_credit(sanitize_and_validate_caption(caption), res.get("credit", ""))
+    video_url = push_reel_to_github()
+    ok = publish_reel(video_url, caption)
+    today_key = now_tr.strftime("%Y-%m-%d")
+    if ok:
+        video_reels.record_licenses(data, res.get("records", []), context)
+        counts = data["daily_counts"].setdefault(today_key, {"reels": 0, "posts": 0, "stories": 0, "breaking": 0})
+        counts["reels"] = counts.get("reels", 0) + 1
+        data["last_post_iso"] = now_tr.isoformat()
+    else:
+        print(f"Özel video Reels yayınlanamadı (kurul reddi): {context}")
+    save_posted(data)
+    return bool(ok)
+
+
+def _fmt_mag(m: float) -> str:
+    return f"{m:.1f}".replace(".", ",")
+
+
+def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
+    """Reels turunda sırayla: taze büyük deprem haritası > günlük deprem özeti (19-23) > dolar/euro grafiği
+    (hafta içi 11-16) > günün manşetleri geri sayımı (21-02). Her biri günde bir kez; toplam günde en çok 3."""
+    day = now_tr.strftime("%Y-%m-%d")
+    vs = data.setdefault("video_specials", {})
+    for k in [k for k in vs if k < (now_tr - timedelta(days=6)).strftime("%Y-%m-%d")]:
+        vs.pop(k, None)
+    done = vs.setdefault(day, [])
+    if len(done) >= MAX_DAILY_VIDEO_SPECIALS:
+        return False
+    h = now_tr.hour
+    brand = dict(NEWS_VIDEO_BRAND, accent=CATEGORY_ACCENT_COLORS["GÜNDEM"])
+
+    # 1-2. Deprem haritası
+    want_daily = 19 <= h <= 23 and "quake_daily" not in done
+    quakes, src = video_reels.fetch_recent_quakes(hours=24, min_mag=3.0)
+    if quakes:
+        seen = set(data.get("video_quakes_done", []))
+        fresh_big = [q for q in quakes if q["mag"] >= 4.5 and q["ts"] >= time.time() - 6 * 3600 and q["id"] not in seen]
+        # Aynı deprem haber olarak (quake_map.py statik harita kartıyla) zaten paylaşıldıysa uyarı Reels'i tekrar etmez
+        recent_titles = " ".join(it.get("title", "") for it in data.get("today_items", [])[-8:]).lower()
+        if fresh_big and "deprem" in recent_titles:
+            def _covered(q):
+                words = [w for w in re.split(r"[\s(),\-]+", q["place"].lower()) if len(w) >= 4]
+                return any(w in recent_titles for w in words)
+            for q in [q for q in fresh_big if _covered(q)]:
+                print(f"Deprem uyarı Reels'i atlandı: haber olarak zaten paylaşıldı ({q['place']})")
+                seen.add(q["id"])
+                data["video_quakes_done"] = (data.get("video_quakes_done", []) + [q["id"]])[-200:]
+            fresh_big = [q for q in fresh_big if q["id"] not in seen]
+        if fresh_big or (want_daily and len(quakes) >= 3):
+            main_q = max(fresh_big or quakes, key=lambda q: q["mag"])
+            if fresh_big:
+                title = f"{main_q['place']}: {_fmt_mag(main_q['mag'])} büyüklüğünde deprem"
+                subtitle = f"{main_q['time_tr']} TSİ • Son 24 saatte {len(quakes)} deprem (3,0 ve üzeri)"
+                tag = "quake_alert"
+            else:
+                title = f"Son 24 saatte {len(quakes)} deprem"
+                subtitle = "Türkiye ve çevresi, büyüklüğü 3,0 ve üzeri"
+                tag = "quake_daily"
+            res = video_reels.render_data_reel(
+                data_reels.render_quake_map_reel, OUTPUT_REEL, data=data, profile="news", synth_wav_fn=_video_synth_wav,
+                duration=12.0, quakes=quakes, title=title, subtitle=subtitle, source_note=src, brand=brand)
+            data["video_quakes_done"] = (data.get("video_quakes_done", []) + [q["id"] for q in quakes if q["mag"] >= 4.5])[-200:]
+            done.append(tag)
+            if res:
+                others = sorted(quakes, key=lambda q: -q["mag"])[:5]
+                cap = (f"[DEPREM HARİTASI] {title}\n\n"
+                       + "\n".join(f"• {_fmt_mag(q['mag'])} | {q['place']} | {q['time_tr']} | derinlik {_fmt_mag(q['depth_km'])} km" for q in others)
+                       + f"\n\n{src}. Resmi açıklamalar için AFAD'ı takip edin. Bölgenizde hissettiniz mi?\n\n"
+                       "@manset.otesi\n#deprem #afad #sondakika #türkiye #gündem")
+                if _publish_video_special(data, now_tr, cap, res, tag):
+                    if tag == "quake_alert":
+                        # 24 saatlik olay kilidi aynı depremin haberini sonradan tekrar paylaşmasın
+                        data["today_items"].append({"category": "GÜNDEM", "source": "AFAD", "title": title, "summary": f"{main_q['place']} deprem büyüklük {_fmt_mag(main_q['mag'])} AFAD"})
+                        save_posted(data)
+                    write_step_summary("REEL - DEPREM HARİTASI", title, src)
+                return True
+            save_posted(data)
+
+    # 3. Dolar/Euro grafiği (Avrupa Merkez Bankası referans kurları)
+    if now_tr.weekday() < 5 and 11 <= h <= 16 and "fx_chart" not in done:
+        usd = video_reels.fetch_fx_history("USD", 30)
+        eur = video_reels.fetch_fx_history("EUR", 30)
+        done.append("fx_chart")
+        if len(usd) >= 10 and len(eur) >= 10:
+            series = [{"label": "Dolar/TL", "points": usd, "color": (34, 197, 94)},
+                      {"label": "Euro/TL", "points": eur, "color": (56, 189, 248)}]
+            res = video_reels.render_data_reel(
+                data_reels.render_line_chart_reel, OUTPUT_REEL, data=data, profile="news", synth_wav_fn=_video_synth_wav,
+                duration=12.0, title="Dolar ve Euro son 30 günde nasıl değişti?",
+                subtitle="Türk lirası karşısında günlük referans kur", series=series,
+                source_note="Veri: Avrupa Merkez Bankası (Frankfurter)", brand=dict(brand, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"]))
+            if res:
+                def _pct(p):
+                    return (p[-1][1] - p[0][1]) / p[0][1] * 100
+                fmt = lambda v: f"{v:.2f}".replace(".", ",")
+                cap = (f"[DÖVİZ GRAFİĞİ] Son 30 günde Dolar ve Euro\n\n"
+                       f"• Dolar/TL: {fmt(usd[0][1])} → {fmt(usd[-1][1])} (%{fmt(_pct(usd))})\n"
+                       f"• Euro/TL: {fmt(eur[0][1])} → {fmt(eur[-1][1])} (%{fmt(_pct(eur))})\n\n"
+                       "Avrupa Merkez Bankası günlük referans kurlarıdır, piyasa anlık fiyatından farklı olabilir. "
+                       "Yatırım tavsiyesi değildir.\n\nSizce kur önümüzdeki ay nereye gider?\n\n"
+                       "@manset.otesi\n#dolar #euro #döviz #ekonomi #piyasalar")
+                if _publish_video_special(data, now_tr, cap, res, "fx_chart"):
+                    write_step_summary("REEL - DÖVİZ GRAFİĞİ", "Dolar/Euro 30 gün", "Frankfurter")
+                return True
+        save_posted(data)
+
+    # 4. Günün manşetleri: hızlı geçişli geri sayım (her madde ayrı telifsiz klip)
+    if (h >= 21 or h <= 2) and "day_list" not in done:
+        items = [it for it in data.get("today_items", [])[-8:] if it.get("title")]
+        items = list({it["title"]: it for it in items}.values())[-5:][::-1]
+        if len(items) >= 4:
+            done.append("day_list")
+            res = video_reels.build_list_reel(
+                items, OUTPUT_REEL, header="GÜNÜN ÖNE ÇIKANLARI", brand=NEWS_VIDEO_BRAND, accent=ACCENT_RED,
+                accent_hex=rgb_to_ffmpeg_hex(ACCENT_RED), data=data, profile="news", synth_wav_fn=_video_synth_wav,
+                queries_for=lambda it: pick_pixabay_queries({"title": it["title"], "category": it.get("category", "GÜNDEM")}))
+            if res:
+                cap = ("[GÜNÜN ÖNE ÇIKANLARI]\n\n" + "\n".join(f"{n}. {it['title']}" for n, it in enumerate(items, 1))
+                       + "\n\nBugün sizin için en önemli gelişme hangisiydi? Numarasını yazın.\n\n"
+                       "@manset.otesi\n#gündem #haber #günözeti #türkiye")
+                if _publish_video_special(data, now_tr, cap, res, "day_list"):
+                    write_step_summary("REEL - GÜNÜN LİSTESİ", f"{len(items)} manşet", "Telifsiz stok video")
+                return True
+            save_posted(data)
+    return False
+
+
 def main():
     if not IG_USER_ID or not IG_ACCESS_TOKEN:
         print("IG_USER_ID veya IG_ACCESS_TOKEN eksik.")
@@ -3087,6 +3258,10 @@ def main():
         delay = max(random.randint(120, 540), guard_wait)
         print(f"Doğal zamanlama gecikmesi: {delay} saniye bekleniyor...")
         time.sleep(delay)
+
+    # Telifsiz veri animasyonu / liste Reels'i (deprem haritası, döviz grafiği, günün listesi): yalnızca Reels turunda
+    if mode == "reel" and try_video_special_reel(now_tr, data, date_str):
+        return
 
     candidates = fetch_candidate_news(set(data["urls"]))
     # Araştırma Asistanı + AI/Teknoloji dengesi filtresi
@@ -3259,7 +3434,9 @@ def main():
         print(f"Editör reddi [REEL]: {ed_reason}")
         return
 
-    build_reel_video(article, date_str, backup_articles=candidates, data=data, is_breaking=is_breaking_run)
+    stock_video = build_reel_with_stock_video(article, date_str, candidates, data, is_breaking=is_breaking_run)
+    if stock_video:
+        caption = video_reels.append_credit(caption, stock_video["credit"])
     video_url = push_reel_to_github()
 
     if not publish_reel(video_url, caption):
@@ -3268,6 +3445,8 @@ def main():
         save_posted(data)
         return
     _mark_breaking_used()
+    if stock_video:
+        video_reels.record_licenses(data, stock_video["records"], article["title"])
 
     data["urls"].append(article["link"])
     data["today_items"].append({
