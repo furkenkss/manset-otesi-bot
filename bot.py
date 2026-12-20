@@ -1253,6 +1253,11 @@ def load_posted() -> dict:
 
 
 def save_posted(data: dict):
+    try:
+        import video_reels as _vr
+        _vr.flush_pending_licenses(data)  # Unsplash vb. yedek fotoğrafların lisans kaydı
+    except Exception as _le:
+        print(f"Lisans kaydı atlandı: {_le}")
     insights_weekly.stamp_items(data, datetime.now(TR_TZ))  # today_items gün damgası (yayın kanalı özeti için)
     data["urls"] = data["urls"][-500:]
     data["today_items"] = data["today_items"][-20:]
@@ -1878,14 +1883,28 @@ def fetch_article_image_with_backup(article: dict, out_img: Path, backup_article
     if fetch_article_image(article, out_img):
         return True
     if not backup_articles:
-        return False
+        return _unsplash_fallback_image(article, out_img)
     art_kw = article.get("kw") or extract_keywords(article.get("title", ""))
     for b in backup_articles:
         if b.get("link") != article.get("link") and len((b.get("kw") or set()) & art_kw) >= 2:
             if fetch_article_image(b, out_img):
                 return True
-    return False
+    return _unsplash_fallback_image(article, out_img)
 
+
+def _unsplash_fallback_image(article: dict, out_img: Path) -> bool:
+    """Haberin ve yedek haberlerin fotoğrafı yoksa/kalitesizse Unsplash'ten konuya uygun yüksek çözünürlüklü
+    temsili fotoğraf (UNSPLASH_ACCESS_KEY varsa). Ölüm/afet/suç gibi hassas haberde temsili fotoğraf yanıltıcı
+    olur: kullanılmaz. Görselin üstünde "TEMSİLİ GÖRÜNTÜ • Foto: Ad / Unsplash" etiketi bulunur."""
+    try:
+        import video_reels as _vr
+        text = f"{article.get('title', '')} {article.get('summary', '')}".lower()
+        if _STOCK_SENSITIVE_RE.search(text):
+            return False
+        return _vr.fetch_unsplash_photo(pick_pixabay_queries(article), out_img) is not None
+    except Exception as exc:
+        print(f"Unsplash yedeği atlandı: {exc}")
+        return False
 
 def download_pixabay_video(article: dict, out_mp4: Path) -> bool:
     if not PIXABAY_API_KEY:
@@ -3603,6 +3622,8 @@ def main():
         return
     if stock_video:
         caption = video_reels.append_credit(caption, stock_video["credit"])
+    elif video_reels.pending_credit():
+        caption = video_reels.append_credit(caption, video_reels.pending_credit())
     video_url = push_reel_to_github()
 
     if not publish_reel(video_url, caption):
