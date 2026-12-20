@@ -3064,6 +3064,17 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
     if quakes:
         seen = set(data.get("video_quakes_done", []))
         fresh_big = [q for q in quakes if q["mag"] >= 4.5 and q["ts"] >= time.time() - 6 * 3600 and q["id"] not in seen]
+        # Aynı deprem haber olarak (quake_map.py statik harita kartıyla) zaten paylaşıldıysa uyarı Reels'i tekrar etmez
+        recent_titles = " ".join(it.get("title", "") for it in data.get("today_items", [])[-8:]).lower()
+        if fresh_big and "deprem" in recent_titles:
+            def _covered(q):
+                words = [w for w in re.split(r"[\s(),\-]+", q["place"].lower()) if len(w) >= 4]
+                return any(w in recent_titles for w in words)
+            for q in [q for q in fresh_big if _covered(q)]:
+                print(f"Deprem uyarı Reels'i atlandı: haber olarak zaten paylaşıldı ({q['place']})")
+                seen.add(q["id"])
+                data["video_quakes_done"] = (data.get("video_quakes_done", []) + [q["id"]])[-200:]
+            fresh_big = [q for q in fresh_big if q["id"] not in seen]
         if fresh_big or (want_daily and len(quakes) >= 3):
             main_q = max(fresh_big or quakes, key=lambda q: q["mag"])
             if fresh_big:
@@ -3086,6 +3097,10 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
                        + f"\n\n{src}. Resmi açıklamalar için AFAD'ı takip edin. Bölgenizde hissettiniz mi?\n\n"
                        "@manset.otesi\n#deprem #afad #sondakika #türkiye #gündem")
                 if _publish_video_special(data, now_tr, cap, res, tag):
+                    if tag == "quake_alert":
+                        # 24 saatlik olay kilidi aynı depremin haberini sonradan tekrar paylaşmasın
+                        data["today_items"].append({"category": "GÜNDEM", "source": "AFAD", "title": title, "summary": f"{main_q['place']} deprem büyüklük {_fmt_mag(main_q['mag'])} AFAD"})
+                        save_posted(data)
                     write_step_summary("REEL - DEPREM HARİTASI", title, src)
                 return True
             save_posted(data)
