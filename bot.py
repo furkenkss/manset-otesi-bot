@@ -61,6 +61,7 @@ from gemini_client import generate_content
 from media_host import publish_media
 from category_desks import desk_review
 import account_guard
+import selection_balance
 
 # Türkiye saati (UTC+3)
 TR_TZ = timezone(timedelta(hours=3))
@@ -1522,6 +1523,8 @@ def fetch_candidate_news(posted_urls: set):
                 title = clean_seo_title(title)
                 if not title:
                     continue
+                if src["category"] == "TEKNOLOJİ" and (selection_balance.is_tech_ad({"title": title, "summary": summary}) or selection_balance.is_sports({"title": title, "summary": summary})):
+                    continue  # ürün tanıtımı/reklam/inceleme ve spor teknoloji akışına girmez
                 if not verify_market_claim(title, market):
                     continue
 
@@ -1608,7 +1611,8 @@ def _is_duplicate_event_24h(title: str, summary: str, today_items: list | None) 
         return True
     return False
 
-def pick_verified_article(candidates: list, last_source: str, last_category: str, recent_categories: list | None = None, today_items: list | None = None) -> dict | None:
+def pick_verified_article(candidates: list, last_source: str, last_category: str, recent_categories: list | None = None, today_items: list | None = None,
+                         mix_today: dict | None = None, tech_today: int = 0, hour: int | None = None) -> dict | None:
     posted_kws = [extract_keywords(it.get("title", "")) for it in (today_items or [])]
     recent_titles_24h = [str(it.get("title", "")) for it in (today_items or []) if isinstance(it, dict)]
     remaining = [
@@ -1617,7 +1621,9 @@ def pick_verified_article(candidates: list, last_source: str, last_category: str
         and not _is_duplicate_event_24h(c.get("title", ""), c.get("summary", ""), today_items)
     ]
     while remaining:
-        chosen = pick_next_article(remaining, last_source, last_category, recent_categories)
+        # Kaynak/grup dengesi: sınıra takılan atlanmaz, sıra sonrakine geçer; hiç kalmazsa gevşetilir
+        pool_now = selection_balance.apply_limits(remaining, mix_today)
+        chosen = pick_next_article(pool_now, last_source, last_category, recent_categories, tech_today=tech_today, hour=hour)
         remaining.remove(chosen)
         chosen["summary"] = enrich_summary_from_url(chosen["link"], chosen["summary"])
         if _is_duplicate_event_24h(chosen.get("title", ""), chosen.get("summary", ""), today_items):
@@ -1647,10 +1653,16 @@ def pick_verified_article(candidates: list, last_source: str, last_category: str
     return None
 
 
-def pick_next_article(candidates: list, last_source: str, last_category: str, recent_categories: list | None = None) -> dict:
+def pick_next_article(candidates: list, last_source: str, last_category: str, recent_categories: list | None = None,
+                      tech_today: int = 0, hour: int | None = None) -> dict:
     recent = (recent_categories or [])[-4:]
     pool = candidates
-    if "TEKNOLOJİ" in recent:
+    # Teknoloji kotası: gün ilerledi ve yeterli teknoloji yoksa uygun teknoloji haberi öne alınır (son-kategori kuralı es geçilir)
+    forced_tech = selection_balance.prefer_tech(candidates, tech_today, hour)
+    if forced_tech:
+        pool = forced_tech
+        print(f"[TEKNOLOJİ KOTASI] Bugün {tech_today} teknoloji haberi; uygun teknoloji öne alındı.")
+    elif "TEKNOLOJİ" in recent:
         non_tech = [c for c in candidates if c["category"] != "TEKNOLOJİ"]
         if non_tech:
             pool = non_tech
@@ -3203,6 +3215,23 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
                     save_posted(data)
                     write_step_summary("POST - PİYASALAR", head, f"{len(rows)} veri")
                     return True
+
+    # 3. Pazartesi ekonomi takvimi carousel'ı (haftada bir; o hafta <2 olay varsa devreye girmez, normal Post sürer).
+    #    Mevcut Post slotunun haberi yerine geçer: Post sayacı normal artar, yayın sayısı değişmez.
+    if mode == "post":
+        try:
+            import econ_calendar
+            _ec = econ_calendar.run_econ_calendar(
+                data, now_tr, upload_fn=upload_to_imgbb, publish_carousel_fn=publish_carousel_post,
+                sanitize_fn=sanitize_and_validate_caption, save_fn=save_posted,
+            )
+        except Exception as _ece:
+            print(f"Ekonomi takvimi atlandı: {_ece}")
+            _ec = None
+        if _ec is not None:
+            save_posted(data)
+            write_step_summary("CAROUSEL - EKONOMİ TAKVİMİ", "yayınlandı" if _ec else "kurul reddetti", now_tr.strftime("%d.%m.%Y"))
+            return True
     return False
 
 
@@ -3607,7 +3636,7 @@ def main():
     # Araştırma Asistanı + AI/Teknoloji dengesi filtresi
     ai_recent = [ts for ts in data.get("ai_timestamps", []) if ts >= time.time() - 86400]
     last_ai_ts = max(ai_recent) if ai_recent else 0
-    tech_today = sum(1 for it in data.get("today_items", []) if it.get("category") == "TEKNOLOJİ")
+    tech_today = selection_balance.count_tech_today(data.get("today_items", []), now_tr.strftime("%Y-%m-%d"))
     filtered_cands = []
     for c in candidates:
         ok_r, _ = research_assistant_verify_and_enrich(c, candidates)
@@ -3676,6 +3705,7 @@ def main():
         data["last_breaking_iso"] = now_tr.isoformat()
         data["last_source"] = b_article["source"]
         data["last_category"] = b_article["category"]
+        selection_balance.record(data, b_article, today_key)
         data["recent_categories"] = (data.get("recent_categories", []) + [b_article["category"]])[-6:]
         save_posted(data)
         return
@@ -3698,7 +3728,10 @@ def main():
             article, is_breaking_run = major, True
             print(f"[AFET/SON DAKİKA MASASI] Normal tur büyük olaya ayrıldı: {major['title']}")
     if article is None:
-        article = pick_verified_article(candidates, data.get("last_source", ""), data.get("last_category", ""), data.get("recent_categories", []), data.get("today_items", []))
+        article = pick_verified_article(candidates, data.get("last_source", ""), data.get("last_category", ""), data.get("recent_categories", []), data.get("today_items", []),
+                                       mix_today=selection_balance.mix_for_day(data, today_key),
+                                       tech_today=selection_balance.count_tech_today(data.get("today_items", []), today_key),
+                                       hour=now_tr.hour)
     if not article:
         print("Doğrulamadan geçen uygun haber bulunamadı.")
         return
@@ -3728,6 +3761,7 @@ def main():
             })
             data["last_source"] = article["source"]
             data["last_category"] = article["category"]
+            selection_balance.record(data, article, today_key)
         data["recent_categories"] = (data.get("recent_categories", []) + [article["category"]])[-6:]
         img_url = upload_to_imgbb(STORY_IMAGE)
         if publish_story(img_url):
@@ -3762,6 +3796,7 @@ def main():
         data["last_post_iso"] = now_tr.isoformat()
         data["last_source"] = article["source"]
         data["last_category"] = article["category"]
+        selection_balance.record(data, article, today_key)
         data["recent_categories"] = (data.get("recent_categories", []) + [article["category"]])[-6:]
         save_posted(data)
         return
@@ -3812,6 +3847,7 @@ def main():
     data["last_post_iso"] = now_tr.isoformat()
     data["last_source"] = article["source"]
     data["last_category"] = article["category"]
+    selection_balance.record(data, article, today_key)
     data["recent_categories"] = (data.get("recent_categories", []) + [article["category"]])[-6:]
     save_posted(data)
 
