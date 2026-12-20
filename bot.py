@@ -1760,6 +1760,13 @@ def _media_blocked_for_source(article: dict) -> bool:
 
 def fetch_article_image(article: dict, out_img: Path) -> bool:
     """Haberin kendi fotoğrafını (RSS veya og:image) indirir ve çözünürlüğünü doğrular."""
+    # Deprem haberi: yayıncı fotoğrafı yerine AFAD/Kandilli verisiyle çizilen telifsiz harita kartı (quake_map.py)
+    try:
+        from quake_map import quake_map_for_article
+        if quake_map_for_article(article, out_img, requests_mod=requests):
+            return True
+    except Exception as _qe:
+        print(f"Deprem haritası atlandı: {_qe}")
     if _media_blocked_for_source(article):
         print(f"Medya engel listesi: {article.get('source')} fotoğrafı kullanılmıyor.")
         return False
@@ -2112,6 +2119,9 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
 
     # 2. Öncelik: Haberin veya yedek haberin fotoğrafı + dönüşümlü kamera hareketi (sürekli zoom değil!)
     if fetch_article_image_with_backup(article, ARTICLE_BG_IMG, backup_articles):
+        # Deprem haritasıysa Reels'e özel kadraj (üs, marka şeridinin altında ortada)
+        from quake_map import use_reel_variant
+        use_reel_variant(article, ARTICLE_BG_IMG)
         last_motion = data.get("last_motion_style", "") if data is not None else ""
         motion = random.choice([m for m in MOTION_STYLES if m != last_motion] or MOTION_STYLES)
         if data is not None:
