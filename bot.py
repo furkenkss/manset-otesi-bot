@@ -3387,8 +3387,11 @@ def build_reel_with_stock_video(article: dict, date_str: str, candidates: list, 
     Ölüm/afet/suç haberinde ve son dakikada stok görüntü yanıltıcı olur: doğrudan haber fotoğrafı kullanılır.
     Dönen: {"credit", "records"} (stok video) veya None (fotoğraflı Reels)."""
     text = f"{article.get('title', '')} {article.get('summary', '')}".lower()
+    # Hassasiyet başlık + özetin ilk cümlesine bakar: "deprem harcamaları" gibi yan geçen kelime ekonomi haberini
+    # fotoğrafa düşürmesin (20.12.2026 deneme turu: emekli maaşı haberi stok videoya hiç girmedi).
+    lead = f"{article.get('title', '')} {re.split(r'(?<=[.!?])\s', str(article.get('summary', '')).strip(), 1)[0]}".lower()
     res = None
-    if not is_breaking and not _STOCK_SENSITIVE_RE.search(text):
+    if not is_breaking and not _STOCK_SENSITIVE_RE.search(lead):
         accent = get_news_accent(article["category"], article=article)
         show_src = should_show_source("news", article)
         archive_q = ["space", "rocket launch", "earth from space"] if _SPACE_RE.search(text) else None
