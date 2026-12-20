@@ -3915,7 +3915,7 @@ def main():
         print(f"[REELS] İlgi çeken haber Post yerine videolu Reels olarak paylaşılıyor (skor {article.get('score', '?')}): "
               f"{article['title'][:70]}")
 
-    if mode == "post" and not post_as_reel:
+    def _publish_as_post():
         art_bg = ARTICLE_BG_IMG if fetch_article_image(article, ARTICLE_BG_IMG) else None
         build_feed_post_image(article["category"], article["title"], article["summary"], article["source"], date_str, is_breaking=is_breaking_run, bg_image=art_bg)
         img_url = upload_to_imgbb(POST_IMAGE)
@@ -3947,6 +3947,10 @@ def main():
         save_posted(data)
         return
 
+    if mode == "post" and not post_as_reel:
+        _publish_as_post()
+        return
+
     if not GITHUB_REPOSITORY:
         print("GITHUB_REPOSITORY tanımlı değil.")
         sys.exit(1)
@@ -3962,6 +3966,11 @@ def main():
         stock_video = build_reel_with_stock_video(article, date_str, candidates, data, is_breaking=is_breaking_run)
     except ReelImageError as _rie:
         # Görselsiz (üstü boş) Reels yayınlanmaz: haber işaretlenir (her turda takılmasın), sayaç artmaz
+        if post_as_reel:
+            # Post turundan Reels'e çevrilen haber videolanamadı: turu kaybetme, normal fotoğraflı Post'a dön
+            print(f"Reels üretilemedi ({_rie}); ilgi çeken haber normal Post olarak paylaşılıyor.")
+            _publish_as_post()
+            return
         print(f"::warning::Reels atlandı, görselsiz paylaşılmayacak: {_rie} | {article['title'][:70]}")
         data["urls"].append(article["link"])
         save_posted(data)
