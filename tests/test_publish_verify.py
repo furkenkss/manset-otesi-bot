@@ -72,12 +72,13 @@ def test_a_published():
     ok = bot.publish_feed_post("http://x/i.jpg", CAP)
     assert ok is True
     st = data["account_guard"]
-    assert st["cooldown_until"] > time.time(), "soğuma başlamalı"
+    # akış (post_publish) 2207051 + doğrulanmış yayın: hesap soğuması değil yalnız akış duraklatması
+    assert "cooldown_until" not in st and st["feed_pause_until"] > time.time(), "akış duraklatması başlamalı"
     assert st["log"], "record_publish yapılmalı"
     assert bot.PUBLISH_HALT["on"]
     # sonraki yayın bu turda başlatılmaz
     assert bot.publish_story("http://x/s.jpg") is False
-    print("a) OK: 403 + gönderi listede -> yayınlandı sayıldı, soğuma var")
+    print("a) OK: 403 + gönderi listede -> yayınlandı sayıldı, akış duraklatıldı")
 
 
 def test_b_not_in_list():
