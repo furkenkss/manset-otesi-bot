@@ -45,6 +45,7 @@ def test_is_odd():
         "İhracatta tarihte ilk kez 300 milyar dolar aşıldı",
         "Yunus Emre Enstitüsü yeni şube açtı",
         "Fosil yakıt kullanımı yüzde 5 azaldı",
+        "Yarım asırlık baba yadigarı değirmende üretiyor",
     ]
     for t in yes:
         assert O.is_odd(t), t
