@@ -53,15 +53,10 @@
     "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html",
     "https://www.yenisafak.com/video/gundem/vanda-57lik-deprem-sonrasi-vatandaslar-kendini-disari-atti-o-anlar-kamerada-4884277",
     "https://www.bloomberght.com/yapay-zeka-sirketi-ajanlarini-anlamakta-zorlaniyor-3798322",
-    "https://www.ekonomim.com/dunya/natodan-dev-sirketlere-savas-uyarisi-savas-hazirliklarina-baslayin-haberi-938666"
+    "https://www.ekonomim.com/dunya/natodan-dev-sirketlere-savas-uyarisi-savas-hazirliklarina-baslayin-haberi-938666",
+    "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistanin-hava-saldirisinda-3-kisi-yasamini-yitirdi-967265.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
-      "d": "2026-12-20"
-    },
     {
       "category": "EKONOMİ",
       "source": "CNN Türk",
@@ -175,6 +170,13 @@
       "source": "Bloomberg HT",
       "title": "Yapay zeka şirketi ajanlarını anlamakta zorlanıyor",
       "d": "2026-12-20"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "TRT Haber",
+      "title": "Husiler: Suudi Arabistan'ın hava saldırısında 3 kişi yaşamını yitirdi",
+      "sum": "Husilere bağlı Al Masirah televizyonunun haberinde, Suudi Arabistan'a ait uçakların ülkenin güneyindeki Ed-Dali vilayetine bağlı Kataba ilçesinin Yeis köyünü hedef aldığı iddia edildi. Haberde, Muhammed Süfyan adlı vatandaşın ailesinin hede",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -196,19 +198,25 @@
       "stories": 3,
       "breaking": 0,
       "originals": 1
+    },
+    "2026-12-21": {
+      "reels": 0,
+      "posts": 0,
+      "stories": 0,
+      "breaking": 1
     }
   },
   "last_post_iso": "2026-12-20T02:30:30.884515+03:00",
-  "last_breaking_iso": "2026-12-18T17:30:19.136546+03:00",
-  "last_source": "Bloomberg HT",
-  "last_category": "EKONOMİ",
+  "last_breaking_iso": "2026-12-21T07:01:52.284732+03:00",
+  "last_source": "TRT Haber",
+  "last_category": "DÜNYA",
   "recent_categories": [
+    "DÜNYA",
+    "GÜNDEM",
+    "DÜNYA",
+    "GÜNDEM",
     "EKONOMİ",
-    "DÜNYA",
-    "GÜNDEM",
-    "DÜNYA",
-    "GÜNDEM",
-    "EKONOMİ"
+    "DÜNYA"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_left",
@@ -226,14 +234,14 @@
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
-  "daily_report_sent": "2026-12-19",
+  "daily_report_sent": "2026-12-20",
   "run_slots": {
     "1900": 1797717445.0802674,
     "1930": 1797719076.796409,
     "2010": 1797721139.8278148,
     "2045": 1797723030.8846948,
     "2105": 1797723886.8257842,
-    "breaking-04": 1797739304.14257,
+    "breaking-04": 1797825713.1037543,
     "breaking-07": 1797751339.959428,
     "0730": 1797751916.5470614,
     "0620": 1797769473.2550097,
@@ -248,22 +256,30 @@
       [
         1797792321.9,
         "feed"
+      ],
+      [
+        1797825791.7,
+        "story"
+      ],
+      [
+        1797825912.5,
+        "feed"
       ]
     ],
     "blocks": [],
-    "cooldown_until": 1797813921.9,
-    "cooldown_reason": "carousel_publish (hesap yayın kısıtı)",
+    "cooldown_until": 1797847512.5,
+    "cooldown_reason": "post_publish (hesap yayın kısıtı)",
     "app_blocks": [
-      1797739410.1,
       1797752395.1,
       1797769721.2,
-      1797792321.9
+      1797792321.9,
+      1797825912.5
     ],
     "policy_v2": true,
-    "last_limit_hit": 1797792321.7,
+    "last_limit_hit": 1797825912.2,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797821362.2,
+      "ts": 1797825712.6,
       "usage": 1,
       "total": 100
     }
@@ -388,6 +404,12 @@
       "t": "Yapay zeka şirketi ajanlarını anlamakta zorlanıyor",
       "s": "",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "Husiler: Suudi Arabistan'ın hava saldırısında 3 kişi yaşamını yitirdi",
+      "s": "Husilere bağlı Al Masirah televizyonunun haberinde, Suudi Arabistan'a ait uçakların ülkenin güneyindeki Ed-Dali vilayetine bağlı Kataba ilçesinin Yeis köyünü hedef aldığı iddia edildi. Haberde, Muhammed Süfyan adlı vatandaşın ailesinin hede",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -397,8 +419,9 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 0,
-      "other": 8
+      "publish": 6,
+      "other": 10,
+      "limit": 1
     }
   },
   "original_content": {
@@ -451,5 +474,11 @@
       "note": "Not: erişim/kayıt verisi alınamadı (insights desteklenmedi ya da gecikmeli); yalnız beğeni/yorum var."
     }
   },
-  "channel_summary_sent": "2026-12-20"
+  "channel_summary_sent": "2026-12-20",
+  "source_mix": {
+    "2026-12-21": {
+      "s:TRT Haber": 1,
+      "g:kamu": 1
+    }
+  }
 }
