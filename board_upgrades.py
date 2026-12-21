@@ -32,6 +32,7 @@ CATEGORY_COLOR_LOCK: dict[str, tuple[int, int, int]] = {
     "EKONOMİ": (16, 185, 129),
     "TEKNOLOJİ": (59, 130, 246),
     "DÜNYA": (139, 92, 246),
+    "İLGİNÇ": (168, 85, 247),
     "FUTBOL": (16, 185, 129),
     "BASKETBOL": (245, 158, 11),
     "SÜPER LİG": (16, 185, 129),

@@ -108,7 +108,14 @@ def is_world(article: dict) -> bool:
     return classify(article) == "world"
 
 
+def _is_odd(article: dict) -> bool:
+    # İlginç haber masası (odd_news): çoğu yurtdışından gelir; yerel öncelik cezası/elemesi uygulanmaz
+    return (article or {}).get("category") == "İLGİNÇ"
+
+
 def score_adjust(article: dict) -> int:
+    if _is_odd(article):
+        return 0
     c = classify(article)
     if c == "local":
         return LOCAL_SCORE_BONUS
@@ -120,13 +127,13 @@ def score_adjust(article: dict) -> int:
 def count_world_today(today_items: list, today_key: str) -> int:
     n = 0
     for it in today_items or []:
-        if isinstance(it, dict) and it.get("d", today_key) == today_key and is_world(it):
+        if isinstance(it, dict) and it.get("d", today_key) == today_key and not _is_odd(it) and is_world(it):
             n += 1
     return n
 
 
 def exempt(article: dict) -> bool:
-    return bool(article.get("desk_major_event") or article.get("is_breaking") or article.get("breaking"))
+    return bool(article.get("desk_major_event") or article.get("is_breaking") or article.get("breaking") or _is_odd(article))
 
 
 def prefer_local(pool: list, world_today: int = 0) -> list:

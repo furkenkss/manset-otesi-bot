@@ -309,6 +309,7 @@ HASHTAG_POOLS = {
     "GÜNDEM": ["#gündem", "#türkiye", "#sondakika", "#haber", "#güncel", "#analiz"],
     "TEKNOLOJİ": ["#teknoloji", "#yapayzeka", "#bilim", "#dijital", "#inovasyon"],
     "DÜNYA": ["#dünya", "#dışhaber", "#uluslararası", "#diplomasi", "#global"],
+    "İLGİNÇ": ["#ilginç", "#ilginçhaberler", "#merak", "#keşif", "#dünyadan"],
     "SPOR": ["#spor", "#futbol", "#süperlig", "#maç", "#derbi", "#euroleague", "#basketbol"],
 }
 
