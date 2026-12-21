@@ -55,15 +55,10 @@
     "https://www.bloomberght.com/yapay-zeka-sirketi-ajanlarini-anlamakta-zorlaniyor-3798322",
     "https://www.ekonomim.com/dunya/natodan-dev-sirketlere-savas-uyarisi-savas-hazirliklarina-baslayin-haberi-938666",
     "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistanin-hava-saldirisinda-3-kisi-yasamini-yitirdi-967265.html",
-    "https://www.milliyet.com.tr/teknoloji/anthropicin-claudea-getirdigi-yeni-kisitlama-teknoloji-dunyasinda-tepki-cekti-7726232"
+    "https://www.milliyet.com.tr/teknoloji/anthropicin-claudea-getirdigi-yeni-kisitlama-teknoloji-dunyasinda-tepki-cekti-7726232",
+    "https://www.yenisafak.com/ekonomi/vanda-depremden-etkilenenler-icin-10-milyon-tl-kaynak-aktarildi-4884616"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Milliyet",
-      "title": "Rusya'da askeri hastanede yangın! 7 asker hayatını kaybetti",
-      "d": "2026-12-20"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -179,6 +174,13 @@
       "title": "Anthropic'in Claude'a getirdiği yeni kısıtlama teknoloji dünyasında tepki çekti",
       "sum": "Anthropic'in, yapay zeka modellerinin kontrolsüz şekilde üretilmesinden doğacak risklerin önüne geçmek amacıyla uygulamaya koyacağını duyurduğu yeni tedbir, farklı tepkilere yol açtı. Önde gelen teknoloji şirketlerinden yetkililer ve kullan",
       "d": "2026-12-21"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Van'da depremden etkilenenler için 10 milyon TL kaynak aktarıldı",
+      "sum": "Van'ın Muradiye ilçesinde meydana gelen depremin ardından bölgedeki çalışmalar sürüyor. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, depremden etkilenen vatandaşların acil ihtiyaçlarının karşılanması için ilk etapta 10 milyon lir",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -203,25 +205,25 @@
     },
     "2026-12-21": {
       "reels": 0,
-      "posts": 0,
+      "posts": 1,
       "stories": 1,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-20T02:30:30.884515+03:00",
+  "last_post_iso": "2026-12-21T15:19:33.067794+03:00",
   "last_breaking_iso": "2026-12-21T07:01:52.284732+03:00",
-  "last_source": "Milliyet",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "pan_left",
+  "last_music_style": "night_news",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -253,7 +255,8 @@
     "1100": 1797850939.116431,
     "1115": 1797851754.003056,
     "breaking-11": 1797852316.5057926,
-    "1145": 1797853574.2778335
+    "1145": 1797853574.2778335,
+    "0437": 1797855573.0681553
   },
   "account_guard": {
     "log": [
@@ -276,6 +279,10 @@
       [
         1797854147.6,
         "story"
+      ],
+      [
+        1797855850.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -294,7 +301,13 @@
       "usage": 1,
       "total": 100
     },
-    "feed_pauses": []
+    "feed_pauses": [],
+    "first_lines": [
+      [
+        1797855850.7,
+        "[gündem] van'da depremden etkilenenler için 10 milyon tl kaynak aktarıldı"
+      ]
+    ]
   },
   "weekly_pool": [
     {
@@ -428,6 +441,12 @@
       "t": "Anthropic'in Claude'a getirdiği yeni kısıtlama teknoloji dünyasında tepki çekti",
       "s": "Anthropic'in, yapay zeka modellerinin kontrolsüz şekilde üretilmesinden doğacak risklerin önüne geçmek amacıyla uygulamaya koyacağını duyurduğu yeni tedbir, farklı tepkilere yol açtı. Önde gelen teknoloji şirketlerinden yetkililer ve kullan",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "Van'da depremden etkilenenler için 10 milyon TL kaynak aktarıldı",
+      "s": "Van'ın Muradiye ilçesinde meydana gelen depremin ardından bölgedeki çalışmalar sürüyor. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, depremden etkilenen vatandaşların acil ihtiyaçlarının karşılanması için ilk etapta 10 milyon lir",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -437,7 +456,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 12,
+      "publish": 17,
       "other": 20,
       "limit": 1
     }
@@ -498,7 +517,9 @@
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:Milliyet": 1,
-      "g:ana akım": 1
+      "g:ana akım": 1,
+      "s:Yeni Şafak": 1,
+      "g:hükümete yakın": 1
     }
   }
 }
