@@ -222,7 +222,7 @@
       "original_pm"
     ]
   },
-  "token_check_date": "2026-12-20",
+  "token_check_date": "2026-12-21",
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
@@ -263,7 +263,7 @@
     "last_limit_hit": 1797792321.7,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797811324.5,
+      "ts": 1797821362.2,
       "usage": 1,
       "total": 100
     }
@@ -398,7 +398,7 @@
     },
     "2026-12-21": {
       "publish": 0,
-      "other": 3
+      "other": 8
     }
   },
   "original_content": {
@@ -414,6 +414,42 @@
       "q": 5
     }
   },
-  "insights_weekly": {},
+  "insights_weekly": {
+    "2026-W52": {
+      "media_count_7d": 50,
+      "by_type": {
+        "REELS": {
+          "count": 25,
+          "reach": 0.0,
+          "saved": 0.0,
+          "shares": 0.0,
+          "likes": 0.0,
+          "comments": 0.0
+        },
+        "FEED": {
+          "count": 24,
+          "reach": 0.0,
+          "saved": 0.0,
+          "shares": 0.0,
+          "likes": 0.0,
+          "comments": 0.0
+        },
+        "CAROUSEL_ALBUM": {
+          "count": 1,
+          "reach": 0.0,
+          "saved": 0.0,
+          "shares": 0.0,
+          "likes": 0.0,
+          "comments": 0.0
+        }
+      },
+      "by_slot": {},
+      "top_saved": [],
+      "top_categories": [],
+      "followers": 6,
+      "media_count": 54,
+      "note": "Not: erişim/kayıt verisi alınamadı (insights desteklenmedi ya da gecikmeli); yalnız beğeni/yorum var."
+    }
+  },
   "channel_summary_sent": "2026-12-20"
 }
