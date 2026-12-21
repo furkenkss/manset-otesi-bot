@@ -57,15 +57,10 @@
     "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistanin-hava-saldirisinda-3-kisi-yasamini-yitirdi-967265.html",
     "https://www.milliyet.com.tr/teknoloji/anthropicin-claudea-getirdigi-yeni-kisitlama-teknoloji-dunyasinda-tepki-cekti-7726232",
     "https://www.yenisafak.com/ekonomi/vanda-depremden-etkilenenler-icin-10-milyon-tl-kaynak-aktarildi-4884616",
-    "https://www.ntv.com.tr/yasam/galeri-2-bin-400-yillik-antik-kentte-tarihi-mezarlar-cople-doldu-1756537"
+    "https://www.ntv.com.tr/yasam/galeri-2-bin-400-yillik-antik-kentte-tarihi-mezarlar-cople-doldu-1756537",
+    "https://www.hurriyet.com.tr/gundem/eski-aym-baskani-ozkayadan-cumhurbaskani-erdogana-veda-ziyareti-43421969"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Üreme hücreleri ticareti operasyonu: 4 tutuklama",
-      "d": "2026-12-20"
-    },
     {
       "category": "GÜNDEM",
       "source": "Milliyet",
@@ -184,6 +179,13 @@
       "title": "Muradiye (Van): 5,4 büyüklüğünde deprem",
       "summary": "Muradiye (Van) deprem büyüklük 5,4 AFAD",
       "d": "2026-12-21"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "Eski AYM Başkanı Özkaya'dan Cumhurbaşkanı Erdoğan'a veda ziyareti",
+      "sum": "HABERLER Gündem Haberleri Eski AYM Başkanı Özkaya'dan Cumhurbaşkanı Erdoğan'a veda ziyareti Eski Anayasa Mahkemesi (AYM) Başkanı Kadir Özkaya, Cumhurbaşkanı Recep Tayyip Erdoğan'a veda ziyaretinde bulundu. Haberlerimizi Google’da Takip Edin",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -208,25 +210,25 @@
     },
     "2026-12-21": {
       "reels": 1,
-      "posts": 1,
+      "posts": 2,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-21T16:23:38.829028+03:00",
+  "last_post_iso": "2026-12-21T16:34:37.262139+03:00",
   "last_breaking_iso": "2026-12-21T07:01:52.284732+03:00",
-  "last_source": "NTV",
-  "last_category": "İLGİNÇ",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "İLGİNÇ"
+    "İLGİNÇ",
+    "GÜNDEM"
   ],
-  "last_music_style": "night_news",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -261,7 +263,8 @@
     "1145": 1797853574.2778335,
     "0437": 1797855573.0681553,
     "1300": 1797858114.407094,
-    "0530": 1797859418.8293586
+    "0530": 1797859418.8293586,
+    "1330": 1797860077.2625334
   },
   "account_guard": {
     "log": [
@@ -296,6 +299,10 @@
       [
         1797859972.6,
         "feed"
+      ],
+      [
+        1797860714.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -322,11 +329,16 @@
       [
         1797859972.6,
         "muradiye (van): 5,4 büyüklüğünde deprem"
+      ],
+      [
+        1797860714.5,
+        "eski aym başkanı özkaya'dan cumhurbaşkanı erdoğan'a veda ziyareti"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ]
     }
   },
@@ -480,6 +492,12 @@
       "t": "Muradiye (Van): 5,4 büyüklüğünde deprem",
       "s": "Muradiye (Van) deprem büyüklük 5,4 AFAD",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "Eski AYM Başkanı Özkaya'dan Cumhurbaşkanı Erdoğan'a veda ziyareti",
+      "s": "HABERLER Gündem Haberleri Eski AYM Başkanı Özkaya'dan Cumhurbaşkanı Erdoğan'a veda ziyareti Eski Anayasa Mahkemesi (AYM) Başkanı Kadir Özkaya, Cumhurbaşkanı Recep Tayyip Erdoğan'a veda ziyaretinde bulundu. Haberlerimizi Google’da Takip Edin",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -489,7 +507,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 25,
+      "publish": 30,
       "other": 21,
       "limit": 1
     }
@@ -550,10 +568,11 @@
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:Milliyet": 1,
-      "g:ana akım": 2,
+      "g:ana akım": 3,
       "s:Yeni Şafak": 1,
       "g:hükümete yakın": 1,
-      "s:NTV": 1
+      "s:NTV": 1,
+      "s:Hürriyet": 1
     }
   },
   "video_specials": {
