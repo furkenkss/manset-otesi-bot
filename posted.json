@@ -61,15 +61,10 @@
     "https://www.hurriyet.com.tr/gundem/eski-aym-baskani-ozkayadan-cumhurbaskani-erdogana-veda-ziyareti-43421969",
     "https://www.yenisafak.com/galeri/ekonomi/icisleri-bakanligi-personel-alimi-sonuclari-sorgulama-ekrani-1170-sozlesmeli-personel-alimi-sonuclari-aciklandi-4882524",
     "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html",
-    "https://www.ekonomim.com/ekonomi/hakan-guldag-is-dunyasinin-asgari-ucret-beklentisini-acikladi-bu-rakam-erken-secim-isareti-olur-haberi-938904"
+    "https://www.ekonomim.com/ekonomi/hakan-guldag-is-dunyasinin-asgari-ucret-beklentisini-acikladi-bu-rakam-erken-secim-isareti-olur-haberi-938904",
+    "https://www.aa.com.tr/tr/dunya/ateskesi-ihlal-eden-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi/4166312"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Milliyet",
-      "title": "Trump'ın Eisenkot planı! İsrail basını yazdı: Masada 'İran' var",
-      "d": "2026-12-20"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -192,6 +187,13 @@
       "title": "Hakan Güldağ iş dünyasının asgari ücret beklentisini açıkladı: Bu rakam erken seçim işareti olur",
       "sum": "Hakan Güldağ, 2027 yılı asgari ücretine ilişkin iş dünyasında konuşulan rakamları, zam beklentilerini ve ücret artışının siyasi açıdan nasıl yorumlanabileceğini anlattı.",
       "d": "2026-12-21"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Ateşkesi ihlal eden İsrail'in Gazze'deki saldırılarında bugün ölenlerin sayısı 11'e yükseldi",
+      "sum": "GÜNDEM DÜNYA EKONOMİ SPOR ANALİZ Yemen'de savaş ABD/İsrail-İran Savaşı Rusya-Ukrayna Savaşı İsrail’in Gazze saldırıları EDITION Türkçe English BHSC Pусский Français العربية Kurdî کوردی Shqip فارسی македонски Bahasa Indonesia Español Dünya İ",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -215,27 +217,27 @@
       "originals": 1
     },
     "2026-12-21": {
-      "reels": 4,
+      "reels": 5,
       "posts": 3,
       "stories": 4,
-      "breaking": 2,
+      "breaking": 3,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-21T19:31:16.931599+03:00",
-  "last_breaking_iso": "2026-12-21T18:46:17.141977+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_post_iso": "2026-12-21T19:48:16.302354+03:00",
+  "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "İLGİNÇ",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "tech_synth",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -279,7 +281,8 @@
     "1500": 1797865284.156171,
     "1545": 1797867977.142372,
     "breaking-16": 1797868936.8758242,
-    "1630": 1797870677.3365767
+    "1630": 1797870677.3365767,
+    "0700": 1797871696.302832
   },
   "account_guard": {
     "log": [
@@ -342,6 +345,10 @@
       [
         1797871233.9,
         "feed"
+      ],
+      [
+        1797872210.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -390,6 +397,10 @@
       [
         1797871233.9,
         "son 24 saatte 6 deprem"
+      ],
+      [
+        1797872210.1,
+        "ateşkesi ihlal eden i̇srail'in gazze'deki saldırılarında bugün ölenlerin sayısı 11'e yükseldi"
       ]
     ],
     "recent_variants": {
@@ -577,6 +588,12 @@
       "t": "Hakan Güldağ iş dünyasının asgari ücret beklentisini açıkladı: Bu rakam erken seçim işareti olur",
       "s": "Hakan Güldağ, 2027 yılı asgari ücretine ilişkin iş dünyasında konuşulan rakamları, zam beklentilerini ve ücret artışının siyasi açıdan nasıl yorumlanabileceğini anlattı.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "Ateşkesi ihlal eden İsrail'in Gazze'deki saldırılarında bugün ölenlerin sayısı 11'e yükseldi",
+      "s": "GÜNDEM DÜNYA EKONOMİ SPOR ANALİZ Yemen'de savaş ABD/İsrail-İran Savaşı Rusya-Ukrayna Savaşı İsrail’in Gazze saldırıları EDITION Türkçe English BHSC Pусский Français العربية Kurdî کوردی Shqip فارسی македонски Bahasa Indonesia Español Dünya İ",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -586,7 +603,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 60,
+      "publish": 67,
       "other": 26,
       "limit": 2
     }
@@ -649,7 +666,7 @@
   "source_mix": {
     "2026-12-21": {
       "s:TRT Haber": 2,
-      "g:kamu": 2,
+      "g:kamu": 3,
       "s:Milliyet": 1,
       "g:ana akım": 3,
       "s:Yeni Şafak": 2,
@@ -657,7 +674,8 @@
       "s:NTV": 1,
       "s:Hürriyet": 1,
       "s:Ekonomim": 1,
-      "g:ekonomi": 1
+      "g:ekonomi": 1,
+      "s:Anadolu Ajansı": 1
     }
   },
   "video_specials": {
