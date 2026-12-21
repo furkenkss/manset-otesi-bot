@@ -60,15 +60,10 @@
     "https://www.ntv.com.tr/yasam/galeri-2-bin-400-yillik-antik-kentte-tarihi-mezarlar-cople-doldu-1756537",
     "https://www.hurriyet.com.tr/gundem/eski-aym-baskani-ozkayadan-cumhurbaskani-erdogana-veda-ziyareti-43421969",
     "https://www.yenisafak.com/galeri/ekonomi/icisleri-bakanligi-personel-alimi-sonuclari-sorgulama-ekrani-1170-sozlesmeli-personel-alimi-sonuclari-aciklandi-4882524",
-    "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html"
+    "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html",
+    "https://www.ekonomim.com/ekonomi/hakan-guldag-is-dunyasinin-asgari-ucret-beklentisini-acikladi-bu-rakam-erken-secim-isareti-olur-haberi-938904"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Seccade yakma görüntülerini paylaşmıştı: Alçakça saldırıya mahkemeden 30 saatlik eğitim kararı",
-      "d": "2026-12-20"
-    },
     {
       "category": "EKONOMİ",
       "source": "Milliyet",
@@ -190,6 +185,13 @@
       "title": "Yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor",
       "sum": "Eylül 2024'te geliştirilmeye başlanan WStatMap, internet sitesi ve mobil uygulaması üzerinden Türkiye ve dünyadaki meteoroloji istasyonlarının sıcaklık, yağış, rüzgar, bağıl nem ve basınç gibi gözlem verilerini dinamik harita üzerinde görün",
       "d": "2026-12-21"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Hakan Güldağ iş dünyasının asgari ücret beklentisini açıkladı: Bu rakam erken seçim işareti olur",
+      "sum": "Hakan Güldağ, 2027 yılı asgari ücretine ilişkin iş dünyasında konuşulan rakamları, zam beklentilerini ve ücret artışının siyasi açıdan nasıl yorumlanabileceğini anlattı.",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -215,22 +217,22 @@
     "2026-12-21": {
       "reels": 3,
       "posts": 3,
-      "stories": 3,
-      "breaking": 1,
+      "stories": 4,
+      "breaking": 2,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-21T18:01:24.155787+03:00",
-  "last_breaking_iso": "2026-12-21T07:01:52.284732+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "TEKNOLOJİ",
+  "last_breaking_iso": "2026-12-21T18:46:17.141977+03:00",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "İLGİNÇ",
     "GÜNDEM",
     "EKONOMİ",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_in",
@@ -274,7 +276,8 @@
     "1330": 1797860077.2625334,
     "1345": 1797860747.8755047,
     "1415": 1797862574.3430414,
-    "1500": 1797865284.156171
+    "1500": 1797865284.156171,
+    "1545": 1797867977.142372
   },
   "account_guard": {
     "log": [
@@ -329,6 +332,10 @@
       [
         1797867140.8,
         "feed"
+      ],
+      [
+        1797868274.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -553,6 +560,12 @@
       "t": "Yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor",
       "s": "Eylül 2024'te geliştirilmeye başlanan WStatMap, internet sitesi ve mobil uygulaması üzerinden Türkiye ve dünyadaki meteoroloji istasyonlarının sıcaklık, yağış, rüzgar, bağıl nem ve basınç gibi gözlem verilerini dinamik harita üzerinde görün",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "Hakan Güldağ iş dünyasının asgari ücret beklentisini açıkladı: Bu rakam erken seçim işareti olur",
+      "s": "Hakan Güldağ, 2027 yılı asgari ücretine ilişkin iş dünyasında konuşulan rakamları, zam beklentilerini ve ücret artışının siyasi açıdan nasıl yorumlanabileceğini anlattı.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -562,7 +575,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 52,
+      "publish": 55,
       "other": 25,
       "limit": 2
     }
@@ -631,7 +644,9 @@
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
       "s:NTV": 1,
-      "s:Hürriyet": 1
+      "s:Hürriyet": 1,
+      "s:Ekonomim": 1,
+      "g:ekonomi": 1
     }
   },
   "video_specials": {
