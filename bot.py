@@ -63,6 +63,7 @@ from media_host import publish_media
 from category_desks import desk_review
 from neutral_headline import apply_neutral_title
 import account_guard
+import caption_label
 import selection_balance
 import local_focus
 import odd_news
@@ -580,6 +581,8 @@ def sanitize_and_validate_caption(caption: str) -> str:
     lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in text.splitlines()]
     cleaned = "\n".join(lines)
     cleaned = re.sub(r"\n{3,}", "\n\n", cleaned).strip()
+    # İlk satırdaki [ETİKET] sona hashtag olarak taşınır: ilk satır haberin kendisi olsun (kullanıcı isteği 21.12.2026)
+    cleaned = caption_label.move_label_to_hashtag(cleaned)
     if len(cleaned) > 2100:
         cleaned = cleaned[:2100].rsplit("\n", 1)[0].strip()
     # Sayfa imzası yoksa hashtag satırının önüne ekle (editör denetimi imzasız açıklamayı uyarıyordu)
