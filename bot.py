@@ -1802,6 +1802,12 @@ def pick_next_article(candidates: list, last_source: str, last_category: str, re
         if non_tech:
             pool = non_tech
 
+    # GEÇİCİ ÖRNEK DALI (main'e birleşmez): deneme turunda "antik" geçen ilginç haber seçilir
+    if os.environ.get("DRY_RUN") == "1":
+        _demo = [c for c in candidates if odd_news.is_odd_article(c) and "antik" in _tr_lower(c["title"])]
+        if _demo:
+            pool = _demo
+            print(f"[ÖRNEK] 'antik' ilginç haberi zorla seçiliyor: {_demo[0]['title']}")
     diff_both = [c for c in pool if c["source"] != last_source and c["category"] != last_category]
     if diff_both:
         chosen = diff_both[0]
