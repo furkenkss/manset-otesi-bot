@@ -65,6 +65,7 @@ from neutral_headline import apply_neutral_title
 import account_guard
 import selection_balance
 import local_focus
+import odd_news
 
 # Türkiye saati (UTC+3)
 TR_TZ = timezone(timedelta(hours=3))
@@ -95,6 +96,7 @@ CATEGORY_ACCENT_COLORS = {
     "TEKNOLOJİ": (56, 189, 248),  # Elektrik Mavi
     "DÜNYA": (129, 140, 248),     # İndigo / Dünya Mavisi
     "RESMİ DUYURU": (16, 185, 129),  # Zümrüt Resmi
+    "İLGİNÇ": (168, 85, 247),     # Mor (odd_news: ilginç haber masası)
 }
 MIN_HOURS_BETWEEN_POSTS = 0
 MIN_MINUTES_BETWEEN_BREAKING = 60
@@ -160,6 +162,14 @@ RSS_SOURCES = [
     {"source": "Webrazzi", "category": "TEKNOLOJİ", "url": "https://webrazzi.com/feed", "tier": 2},
     {"source": "ShiftDelete", "category": "TEKNOLOJİ", "url": "https://shiftdelete.net/feed", "tier": 2},
     {"source": "DonanımHaber", "category": "TEKNOLOJİ", "url": "https://www.donanimhaber.com/rss/tum/", "tier": 2},
+    # İlginç haber masası (odd_news): yaşam/bilim akışlarından YALNIZ ilginç haber alınır, kalanı atlanır
+    {"source": "NTV", "category": "İLGİNÇ", "url": "https://www.ntv.com.tr/yasam.rss", "tier": 1, "odd_only": True},
+    {"source": "NTV", "category": "İLGİNÇ", "url": "https://www.ntv.com.tr/bilim-teknoloji.rss", "tier": 1, "odd_only": True},
+    {"source": "TRT Haber", "category": "İLGİNÇ", "url": "https://www.trthaber.com/yasam_articles.rss", "tier": 1, "odd_only": True},
+    {"source": "CNN Türk", "category": "İLGİNÇ", "url": "https://www.cnnturk.com/feed/rss/yasam/news", "tier": 1, "odd_only": True},
+    {"source": "Anadolu Ajansı", "category": "İLGİNÇ", "url": "https://www.aa.com.tr/tr/rss/default?cat=yasam", "tier": 1, "odd_only": True},
+    {"source": "Hürriyet", "category": "İLGİNÇ", "url": "https://www.hurriyet.com.tr/rss/yasam", "tier": 2, "odd_only": True},
+    {"source": "Milliyet", "category": "İLGİNÇ", "url": "https://www.milliyet.com.tr/rss/rssnew/yasamrss.xml", "tier": 2, "odd_only": True},
 ]
 
 # Ana haber sayfasinda spor haberleri engellenir (spor icerikleri @mansetotesispor sayfasindan repost edilir)
@@ -286,6 +296,7 @@ CATEGORY_PIXABAY_QUERIES = {
     "TEKNOLOJİ": ["technology server", "artificial intelligence code", "futuristic screen"],
     "SPOR": ["football stadium", "soccer match", "sports arena"],
     "DÜNYA": ["earth globe space", "diplomacy flags", "world map news"],
+    "İLGİNÇ": ["wildlife nature", "science discovery", "ancient ruins"],
 }
 
 CATEGORY_QUESTIONS = {
@@ -294,6 +305,7 @@ CATEGORY_QUESTIONS = {
     "TEKNOLOJİ": "Teknolojideki bu adımı nasıl değerlendiriyorsunuz?",
     "SPOR": "Sizce bu sonucun ardından dengeler nasıl değişir?",
     "DÜNYA": "Küresel gündemdeki bu gelişmeyi nasıl yorumluyorsunuz?",
+    "İLGİNÇ": "Bunu daha önce duymuş muydunuz? Yorumlarda yazın.",
 }
 
 # Kategori başına hashtag havuzu: her gönderide havuzdan rastgele sıralı en çok 5 etiket seçilir (sabit blok bot sinyali)
@@ -303,6 +315,7 @@ CATEGORY_HASHTAGS = {
     "TEKNOLOJİ": ["#teknoloji", "#bilim", "#dijital", "#haber", "#yapayzeka", "#inovasyon"],
     "SPOR": ["#spor", "#futbol", "#sondakika", "#haber", "#maç", "#süperlig"],
     "DÜNYA": ["#dünya", "#dışhaber", "#gündem", "#haber", "#uluslararası", "#global"],
+    "İLGİNÇ": ["#ilginç", "#ilginçhaberler", "#merak", "#keşif", "#bilim", "#dünyadan", "#haber"],
 }
 
 TOPIC_HASHTAGS = {
@@ -1528,6 +1541,7 @@ CATEGORY_PRIORITY_BONUS = {
     "DÜNYA": 0,   # dış haber minimumda (local_focus): kategori bonusu yok, içerik cezası ayrıca uygulanır
     "SPOR": 8,
     "TEKNOLOJİ": 0,
+    "İLGİNÇ": 10,   # kota/üst sınır odd_news'te; dış haber cezası bu kategoriye uygulanmaz
 }
 
 HIGH_INTEREST_KEYWORDS = [
@@ -1625,6 +1639,9 @@ def fetch_candidate_news(posted_urls: set):
                 title = clean_seo_title(title)
                 if not title:
                     continue
+                category = odd_news.refine_category(refine_news_category(src["category"], title, summary), title, summary)
+                if src.get("odd_only") and (category != odd_news.CATEGORY or not odd_news.is_odd(title, summary)):
+                    continue  # yaşam/bilim akışında ilginç olmayan haber (sağlık önerisi, hava durumu...) alınmaz
                 if src["category"] == "TEKNOLOJİ" and (selection_balance.is_tech_ad({"title": title, "summary": summary}) or selection_balance.is_sports({"title": title, "summary": summary})):
                     continue  # ürün tanıtımı/reklam/inceleme ve spor teknoloji akışına girmez
                 if not verify_market_claim(title, market):
@@ -1633,7 +1650,7 @@ def fetch_candidate_news(posted_urls: set):
                 raw_items.append({
                     "source": src["source"],
                     "tier": src.get("tier", 2),
-                    "category": refine_news_category(src["category"], title, summary),
+                    "category": category,
                     "title": title,
                     "summary": summary,
                     "link": link,
@@ -1645,6 +1662,11 @@ def fetch_candidate_news(posted_urls: set):
                 })
         except Exception as exc:
             print(f"RSS hatası ({src['source']} - {src['category']}): {exc}")
+
+    _odd = [i for i in raw_items if i["category"] == odd_news.CATEGORY]
+    _odd_show = _odd if os.environ.get("DRY_RUN") == "1" else _odd[:5]  # deneme turunda hepsi (gözle kontrol)
+    print(f"[İLGİNÇ MASASI] {len(_odd)} ilginç aday" + (": " + " | ".join(
+        f"{i['title'][:70]} [{odd_news.odd_reason(i['title'], i.get('summary', ''))}]" for i in _odd_show) if _odd else ""))
 
     # Çoklu kaynak çapraz doğrulaması
     for item in raw_items:
@@ -1668,7 +1690,9 @@ def verify_news_relevance(article: dict) -> bool:
     if any(kw in full_l for kw in SPORTS_EXCLUDE_KEYWORDS):
         print(f"Doğrulama reddi [Spor - @mansetotesispor]: {article['title']}")
         return False
-    if article.get("tier", 2) == 2 and article.get("corroborations", 1) < 2 and not article.get("desk_major_event"):
+    # İlginç haber doğası gereği tek kaynaktan gelir: 2. kademe tek kaynak kuralından muaf (eleme listesi odd_news'te katı)
+    if (article.get("tier", 2) == 2 and article.get("corroborations", 1) < 2 and not article.get("desk_major_event")
+            and not odd_news.is_odd_article(article)):
         print(f"Doğrulama reddi [2. Kademe Tek Kaynak]: {article['title']}")
         return False
     if any(kw in full_l for kw in NON_NEWS_BLOCKLIST):
@@ -1729,7 +1753,8 @@ def pick_verified_article(candidates: list, last_source: str, last_category: str
         pool_now = selection_balance.apply_limits(remaining, mix_today)
         # Yerel öncelik: yerel/nötr aday varken dış haber seçilmez; hiç kalmazsa yayın kaçmasın diye dış habere düşülür
         pool_now = local_focus.prefer_local(pool_now, world_today)
-        chosen = pick_next_article(pool_now, last_source, last_category, recent_categories, tech_today=tech_today, hour=hour)
+        chosen = pick_next_article(pool_now, last_source, last_category, recent_categories, tech_today=tech_today, hour=hour,
+                                   odd_today=odd_news.count_odd_today(today_items or [], _day))
         remaining.remove(chosen)
         chosen["summary"] = enrich_summary_from_url(chosen["link"], chosen["summary"])
         if _is_duplicate_event_24h(chosen.get("title", ""), chosen.get("summary", ""), today_items):
@@ -1760,14 +1785,18 @@ def pick_verified_article(candidates: list, last_source: str, last_category: str
 
 
 def pick_next_article(candidates: list, last_source: str, last_category: str, recent_categories: list | None = None,
-                      tech_today: int = 0, hour: int | None = None) -> dict:
+                      tech_today: int = 0, hour: int | None = None, odd_today: int = 0) -> dict:
     recent = (recent_categories or [])[-4:]
     pool = candidates
+    forced_odd = None if selection_balance.tech_needed(tech_today, hour) else odd_news.prefer_odd(candidates, odd_today, hour)
     # Teknoloji kotası: gün ilerledi ve yeterli teknoloji yoksa uygun teknoloji haberi öne alınır (son-kategori kuralı es geçilir)
     forced_tech = selection_balance.prefer_tech(candidates, tech_today, hour)
     if forced_tech:
         pool = forced_tech
         print(f"[TEKNOLOJİ KOTASI] Bugün {tech_today} teknoloji haberi; uygun teknoloji öne alındı.")
+    elif forced_odd:
+        pool = forced_odd
+        print(f"[İLGİNÇ KOTASI] Bugün {odd_today} ilginç haber; uygun ilginç haber öne alındı.")
     elif "TEKNOLOJİ" in recent:
         non_tech = [c for c in candidates if c["category"] != "TEKNOLOJİ"]
         if non_tech:
@@ -3842,6 +3871,7 @@ def main():
     ai_recent = [ts for ts in data.get("ai_timestamps", []) if ts >= time.time() - 86400]
     last_ai_ts = max(ai_recent) if ai_recent else 0
     tech_today = selection_balance.count_tech_today(data.get("today_items", []), now_tr.strftime("%Y-%m-%d"))
+    odd_today = odd_news.count_odd_today(data.get("today_items", []), now_tr.strftime("%Y-%m-%d"))
     filtered_cands = []
     for c in candidates:
         ok_r, _ = research_assistant_verify_and_enrich(c, candidates)
@@ -3851,6 +3881,8 @@ def main():
             if len(ai_recent) >= MAX_DAILY_AI or (time.time() - last_ai_ts) < MIN_HOURS_BETWEEN_AI * 3600:
                 continue
         if c.get("category") == "TEKNOLOJİ" and tech_today >= MAX_DAILY_TECH:
+            continue
+        if odd_news.is_odd_article(c) and odd_today >= odd_news.MAX_DAILY_ODD:
             continue
         filtered_cands.append(c)
     if filtered_cands:
