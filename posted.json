@@ -62,15 +62,10 @@
     "https://www.yenisafak.com/galeri/ekonomi/icisleri-bakanligi-personel-alimi-sonuclari-sorgulama-ekrani-1170-sozlesmeli-personel-alimi-sonuclari-aciklandi-4882524",
     "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html",
     "https://www.ekonomim.com/ekonomi/hakan-guldag-is-dunyasinin-asgari-ucret-beklentisini-acikladi-bu-rakam-erken-secim-isareti-olur-haberi-938904",
-    "https://www.aa.com.tr/tr/dunya/ateskesi-ihlal-eden-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi/4166312"
+    "https://www.aa.com.tr/tr/dunya/ateskesi-ihlal-eden-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi/4166312",
+    "https://www.yenisafak.com/galeri/ekonomi/ocak-2027-emekli-zammi-icin-ilk-oranlar-cepte-ssk-bag-kur-ve-memur-emeklisinin-yeni-zam-tablosu-4884664"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Hürriyet",
-      "title": "İstanbul'da sahte evrak düzenlediği belirlenen 2 polis görevden uzaklaştırıldı",
-      "d": "2026-12-20"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -194,6 +189,13 @@
       "title": "Ateşkesi ihlal eden İsrail'in Gazze'deki saldırılarında bugün ölenlerin sayısı 11'e yükseldi",
       "sum": "GÜNDEM DÜNYA EKONOMİ SPOR ANALİZ Yemen'de savaş ABD/İsrail-İran Savaşı Rusya-Ukrayna Savaşı İsrail’in Gazze saldırıları EDITION Türkçe English BHSC Pусский Français العربية Kurdî کوردی Shqip فارسی македонски Bahasa Indonesia Español Dünya İ",
       "d": "2026-12-21"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "Ocak 2027 emekli zammı için ilk oranlar cepte: SSK, Bağ-Kur ve memur emeklisinin yeni zam tablosu",
+      "sum": "Emekli maaş zammı Ocak 2027 oranları için ilk veri TÜİK'ten geldi; SSK ve Bağ-Kur emeklileri yüzde 9,49'u, memur emeklileri ise yüzde 7,44'ü şimdiden garantiledi. Gözler 4 Ocak'ta netleşecek kesin rakamlara ve Bakan Vedat Işıkhan'ın sinyali",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -219,22 +221,22 @@
     "2026-12-21": {
       "reels": 5,
       "posts": 3,
-      "stories": 4,
+      "stories": 5,
       "breaking": 3,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-21T19:48:16.302354+03:00",
   "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "GÜNDEM",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "İLGİNÇ",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -282,7 +284,8 @@
     "1545": 1797867977.142372,
     "breaking-16": 1797868936.8758242,
     "1630": 1797870677.3365767,
-    "0700": 1797871696.302832
+    "0700": 1797871696.302832,
+    "1700": 1797872510.3516042
   },
   "account_guard": {
     "log": [
@@ -349,6 +352,10 @@
       [
         1797872210.1,
         "feed"
+      ],
+      [
+        1797872886.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -594,6 +601,12 @@
       "t": "Ateşkesi ihlal eden İsrail'in Gazze'deki saldırılarında bugün ölenlerin sayısı 11'e yükseldi",
       "s": "GÜNDEM DÜNYA EKONOMİ SPOR ANALİZ Yemen'de savaş ABD/İsrail-İran Savaşı Rusya-Ukrayna Savaşı İsrail’in Gazze saldırıları EDITION Türkçe English BHSC Pусский Français العربية Kurdî کوردی Shqip فارسی македонски Bahasa Indonesia Español Dünya İ",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "Ocak 2027 emekli zammı için ilk oranlar cepte: SSK, Bağ-Kur ve memur emeklisinin yeni zam tablosu",
+      "s": "Emekli maaş zammı Ocak 2027 oranları için ilk veri TÜİK'ten geldi; SSK ve Bağ-Kur emeklileri yüzde 9,49'u, memur emeklileri ise yüzde 7,44'ü şimdiden garantiledi. Gözler 4 Ocak'ta netleşecek kesin rakamlara ve Bakan Vedat Işıkhan'ın sinyali",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -603,7 +616,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 67,
+      "publish": 70,
       "other": 26,
       "limit": 2
     }
@@ -669,8 +682,8 @@
       "g:kamu": 3,
       "s:Milliyet": 1,
       "g:ana akım": 3,
-      "s:Yeni Şafak": 2,
-      "g:hükümete yakın": 2,
+      "s:Yeni Şafak": 3,
+      "g:hükümete yakın": 3,
       "s:NTV": 1,
       "s:Hürriyet": 1,
       "s:Ekonomim": 1,
