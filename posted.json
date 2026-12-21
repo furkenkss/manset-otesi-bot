@@ -215,14 +215,14 @@
       "originals": 1
     },
     "2026-12-21": {
-      "reels": 3,
+      "reels": 4,
       "posts": 3,
       "stories": 4,
       "breaking": 2,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-21T18:01:24.155787+03:00",
+  "last_post_iso": "2026-12-21T19:31:16.931599+03:00",
   "last_breaking_iso": "2026-12-21T18:46:17.141977+03:00",
   "last_source": "Ekonomim",
   "last_category": "EKONOMİ",
@@ -278,7 +278,8 @@
     "1415": 1797862574.3430414,
     "1500": 1797865284.156171,
     "1545": 1797867977.142372,
-    "breaking-16": 1797868936.8758242
+    "breaking-16": 1797868936.8758242,
+    "1630": 1797870677.3365767
   },
   "account_guard": {
     "log": [
@@ -337,6 +338,10 @@
       [
         1797868274.2,
         "story"
+      ],
+      [
+        1797871233.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -350,8 +355,8 @@
     "last_limit_hit": 1797867140.4,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797867004.9,
-      "usage": 9,
+      "ts": 1797870676.9,
+      "usage": 10,
       "total": 100
     },
     "feed_pauses": [
@@ -381,6 +386,10 @@
       [
         1797865734.9,
         "yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor"
+      ],
+      [
+        1797871233.9,
+        "son 24 saatte 6 deprem"
       ]
     ],
     "recent_variants": {
@@ -388,7 +397,8 @@
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ]
     },
     "feed_pause_until": 1797877940.8
@@ -576,8 +586,8 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 55,
-      "other": 25,
+      "publish": 60,
+      "other": 26,
       "limit": 2
     }
   },
@@ -653,10 +663,12 @@
   "video_specials": {
     "2026-12-21": [
       "quake_alert",
-      "fx_chart"
+      "fx_chart",
+      "quake_daily"
     ]
   },
   "video_quakes_done": [
+    "afad:738308",
     "afad:738308"
   ],
   "media_licenses": [
