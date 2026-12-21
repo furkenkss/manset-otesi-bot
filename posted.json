@@ -76,16 +76,10 @@
     "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-ekrem-imamoglu-icin-istenen-ceza-belli-oldu",
     "https://www.milliyet.com.tr/gundem/cekmekoyde-korku-dolu-anlar-seyir-halindeki-otomobilde-yangin-7726600",
     "https://www.cumhuriyet.com.tr/turkiye/15-yillik-sir-perdesinde-yeni-gelisme-canli-yayinda-gozaltina-alinanlar-hakkinda-yeni-gelisme-2566992",
-    "https://www.yenisafak.com/ekonomi/avrupa-ulkesi-hava-savunmasinda-turkiyeyi-tercih-etti-sungura-talip-oldular-4884704"
+    "https://www.yenisafak.com/ekonomi/avrupa-ulkesi-hava-savunmasinda-turkiyeyi-tercih-etti-sungura-talip-oldular-4884704",
+    "https://www.ntv.com.tr/turkiye/konyada-5-katli-bina-coktu-arama-yapiliyor-1756622"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "Milliyet",
-      "title": "Anthropic'in Claude'a getirdiği yeni kısıtlama teknoloji dünyasında tepki çekti",
-      "sum": "Anthropic'in, yapay zeka modellerinin kontrolsüz şekilde üretilmesinden doğacak risklerin önüne geçmek amacıyla uygulamaya koyacağını duyurduğu yeni tedbir, farklı tepkilere yol açtı. Önde gelen teknoloji şirketlerinden yetkililer ve kullan",
-      "d": "2026-12-21"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -220,6 +214,13 @@
       "title": "Avrupa ülkesi hava savunmasında Türkiye'yi tercih etti: SUNGUR'a talip oldular",
       "sum": "ROKETSAN'ın geliştirdiği SUNGUR hava savunma sistemine Slovakya talip oldu. Slovakya, Türkiye'den 40 taşınabilir hava savunma sistemi almayı planlarken, tedarikin yaklaşık 70 milyon avroya mal olması bekleniyor.",
       "d": "2026-12-21"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "NTV",
+      "title": "Konya'da 5 katlı bina çöktü",
+      "sum": "Konya'da 5 katlı bir bina çöktü. Bölgede arama kurtarma çalışması yapılıyor.",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -250,26 +251,26 @@
       "originals": 1
     },
     "2026-12-22": {
-      "reels": 0,
+      "reels": 1,
       "posts": 0,
       "stories": 1,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-21T23:46:18.058114+03:00",
+  "last_post_iso": "2026-12-22T00:13:14.980548+03:00",
   "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "NTV",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "night_news",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "morning_bright",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -324,7 +325,8 @@
     "1815": 1797877312.9643247,
     "0930": 1797880548.2949035,
     "0945": 1797881381.0022025,
-    "breaking-20": 1797883321.470961
+    "breaking-20": 1797883321.470961,
+    "1230": 1797887595.433339
   },
   "account_guard": {
     "log": [
@@ -435,6 +437,10 @@
       [
         1797887536.2,
         "story"
+      ],
+      [
+        1797888195.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -447,8 +453,8 @@
     "last_limit_hit": 1797867140.4,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797883903.7,
-      "usage": 21,
+      "ts": 1797887595.0,
+      "usage": 23,
       "total": 100
     },
     "feed_pauses": [
@@ -506,16 +512,20 @@
       [
         1797886399.3,
         "15 yıllık sır perdesi... canlı yayında gözaltına alınanlar hakkında yeni gelişme"
+      ],
+      [
+        1797888195.1,
+        "konya'da 5 katlı bina çöktü"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ]
     },
     "feed_pause_until": 1797877940.8
@@ -766,6 +776,12 @@
       "t": "Avrupa ülkesi hava savunmasında Türkiye'yi tercih etti: SUNGUR'a talip oldular",
       "s": "ROKETSAN'ın geliştirdiği SUNGUR hava savunma sistemine Slovakya talip oldu. Slovakya, Türkiye'den 40 taşınabilir hava savunma sistemi almayı planlarken, tedarikin yaklaşık 70 milyon avroya mal olması bekleniyor.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Konya'da 5 katlı bina çöktü",
+      "s": "Konya'da 5 katlı bir bina çöktü. Bölgede arama kurtarma çalışması yapılıyor.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -780,8 +796,8 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 3,
-      "other": 1
+      "publish": 8,
+      "other": 2
     }
   },
   "original_content": {
@@ -859,7 +875,9 @@
     },
     "2026-12-22": {
       "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1
+      "g:hükümete yakın": 1,
+      "s:NTV": 1,
+      "g:ana akım": 1
     }
   },
   "video_specials": {
@@ -867,6 +885,9 @@
       "quake_alert",
       "fx_chart",
       "quake_daily"
+    ],
+    "2026-12-22": [
+      "day_list"
     ]
   },
   "video_quakes_done": [
