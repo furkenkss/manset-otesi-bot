@@ -58,15 +58,10 @@
     "https://www.milliyet.com.tr/teknoloji/anthropicin-claudea-getirdigi-yeni-kisitlama-teknoloji-dunyasinda-tepki-cekti-7726232",
     "https://www.yenisafak.com/ekonomi/vanda-depremden-etkilenenler-icin-10-milyon-tl-kaynak-aktarildi-4884616",
     "https://www.ntv.com.tr/yasam/galeri-2-bin-400-yillik-antik-kentte-tarihi-mezarlar-cople-doldu-1756537",
-    "https://www.hurriyet.com.tr/gundem/eski-aym-baskani-ozkayadan-cumhurbaskani-erdogana-veda-ziyareti-43421969"
+    "https://www.hurriyet.com.tr/gundem/eski-aym-baskani-ozkayadan-cumhurbaskani-erdogana-veda-ziyareti-43421969",
+    "https://www.yenisafak.com/galeri/ekonomi/icisleri-bakanligi-personel-alimi-sonuclari-sorgulama-ekrani-1170-sozlesmeli-personel-alimi-sonuclari-aciklandi-4882524"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Milliyet",
-      "title": "İran'dan ABD'ye uyarı! 'Çocuklarınızın hayatı tehlikeye girer'",
-      "d": "2026-12-20"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -186,6 +181,13 @@
       "title": "Eski AYM Başkanı Özkaya'dan Cumhurbaşkanı Erdoğan'a veda ziyareti",
       "sum": "HABERLER Gündem Haberleri Eski AYM Başkanı Özkaya'dan Cumhurbaşkanı Erdoğan'a veda ziyareti Eski Anayasa Mahkemesi (AYM) Başkanı Kadir Özkaya, Cumhurbaşkanı Recep Tayyip Erdoğan'a veda ziyaretinde bulundu. Haberlerimizi Google’da Takip Edin",
       "d": "2026-12-21"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "İçişleri Bakanlığı personel alımı sonuçları sorgulama ekranı: 1170 sözleşmeli personel alımı sonuçları açıklandı",
+      "sum": "İçişleri Bakanlığı'nın teşkilatlarında görevlendirmek üzere açtığı 1170 personel alımı için başvuru süreci 18 Aralık'ta sona ermişti. İçişleri Bakanlığı 1170 personel alımı sonuçları erişime açıldı. Adayların KPSS puanları ve tercihleri doğ",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -211,21 +213,21 @@
     "2026-12-21": {
       "reels": 2,
       "posts": 2,
-      "stories": 2,
+      "stories": 3,
       "breaking": 1
     }
   },
   "last_post_iso": "2026-12-21T16:45:47.875179+03:00",
   "last_breaking_iso": "2026-12-21T07:01:52.284732+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "DÜNYA",
     "TEKNOLOJİ",
     "GÜNDEM",
     "İLGİNÇ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_in",
@@ -265,7 +267,8 @@
     "1300": 1797858114.407094,
     "0530": 1797859418.8293586,
     "1330": 1797860077.2625334,
-    "1345": 1797860747.8755047
+    "1345": 1797860747.8755047,
+    "1415": 1797862574.3430414
   },
   "account_guard": {
     "log": [
@@ -308,6 +311,10 @@
       [
         1797861419.1,
         "feed"
+      ],
+      [
+        1797862915.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -508,6 +515,12 @@
       "t": "Eski AYM Başkanı Özkaya'dan Cumhurbaşkanı Erdoğan'a veda ziyareti",
       "s": "HABERLER Gündem Haberleri Eski AYM Başkanı Özkaya'dan Cumhurbaşkanı Erdoğan'a veda ziyareti Eski Anayasa Mahkemesi (AYM) Başkanı Kadir Özkaya, Cumhurbaşkanı Recep Tayyip Erdoğan'a veda ziyaretinde bulundu. Haberlerimizi Google’da Takip Edin",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "İçişleri Bakanlığı personel alımı sonuçları sorgulama ekranı: 1170 sözleşmeli personel alımı sonuçları açıklandı",
+      "s": "İçişleri Bakanlığı'nın teşkilatlarında görevlendirmek üzere açtığı 1170 personel alımı için başvuru süreci 18 Aralık'ta sona ermişti. İçişleri Bakanlığı 1170 personel alımı sonuçları erişime açıldı. Adayların KPSS puanları ve tercihleri doğ",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -517,7 +530,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 35,
+      "publish": 38,
       "other": 22,
       "limit": 1
     }
@@ -579,8 +592,8 @@
       "g:kamu": 1,
       "s:Milliyet": 1,
       "g:ana akım": 3,
-      "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1,
+      "s:Yeni Şafak": 2,
+      "g:hükümete yakın": 2,
       "s:NTV": 1,
       "s:Hürriyet": 1
     }
