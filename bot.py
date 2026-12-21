@@ -690,7 +690,9 @@ def research_assistant_verify_and_enrich(article: dict, all_candidates: list) ->
         return False, "Spor haberi (@mansetotesispor alanına ait)"
     if article.get("source") in HIGH_BAR_TECH_SOURCES and article.get("trusted_corroborations", 0) < 1:
         return False, "Teknoloji blogu 1. kademe kaynakla doğrulanmadı"
-    if article.get("tier", 2) == 2 and article.get("corroborations", 1) < 2:
+    # İlginç haber doğası gereği tek kaynaktan gelir (Hürriyet/Milliyet yaşam akışı 2. kademe): tek kaynak kuralından muaf,
+    # verify_news_relevance ile aynı (eleme listesi odd_news'te katı)
+    if article.get("tier", 2) == 2 and article.get("corroborations", 1) < 2 and not odd_news.is_odd_article(article):
         # Çapraz kaynak taraması (araştırma asistanı aynı konuyu 1. kademede arar)
         art_kw = article.get("kw") or extract_keywords(title)
         matched = [
@@ -1050,6 +1052,15 @@ def split_turkish_sentences(text: str) -> list[str]:
     return [p.replace("__DOT__", ".").strip() for p in parts if p.strip()]
 
 
+_CODE_LIKE_RE = re.compile(r"function\s*\(|=>|\.test\(|typeof\s|\bvar\s+\w+\s*=|\breturn\s[^.]{0,60}[;}]|&&|\|\|")
+
+
+def _looks_like_code(txt: str) -> bool:
+    """Sayfadan sızan JavaScript/CSS parçası mı (haber metni değil)?"""
+    t = txt or ""
+    return bool(_CODE_LIKE_RE.search(t)) or sum(t.count(c) for c in "{};") >= 4
+
+
 def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 900) -> str:
     """Caption için detaylı metin ve görsel için temiz cümleler sağlamak üzere haber sayfasından tam paragrafları çeker."""
     clean = (current_summary or "").strip()
@@ -1067,10 +1078,14 @@ def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 9
         if r.status_code == 200:
             art_match = re.search(r"<article[^>]*>(.*?)</article>", r.text, flags=re.IGNORECASE | re.DOTALL)
             scan_html = art_match.group(1) if art_match else r.text
+            # Sayfa içi JavaScript/CSS özet sanılmasın (NTV sayfasında <p> içinden script metni geliyordu, 21.12.2026)
+            scan_html = re.sub(r"<(script|style|noscript)\b[^>]*>.*?</\1\s*>", " ", scan_html, flags=re.IGNORECASE | re.DOTALL)
             paras = re.findall(r"<p[^>]*>(.*?)</p>", scan_html, flags=re.IGNORECASE | re.DOTALL)
             collected = []
             for raw_p in paras:
                 txt = strip_agency_boilerplate(strip_ui_junk(clean_html(raw_p)))
+                if _looks_like_code(txt):
+                    continue
                 if len(txt) >= 45 and not any(x in txt.lower() for x in ("abone ol", "çerez", "cookie", "reklam", "gizlilik", "tüm hakları", "ilginizi çekebilir", "içerikten görseller")):
                     collected.append(txt)
                     if len(" ".join(collected)) >= min_target:
@@ -1085,7 +1100,7 @@ def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 9
                 m = re.search(pat, r.text, flags=re.IGNORECASE | re.DOTALL)
                 if m:
                     meta_txt = strip_ui_junk(clean_html(m.group(1)))
-                    if len(meta_txt) >= 45:
+                    if len(meta_txt) >= 45 and not _looks_like_code(meta_txt):
                         return meta_txt
     except Exception:
         pass
@@ -1756,7 +1771,14 @@ def pick_verified_article(candidates: list, last_source: str, last_category: str
         chosen = pick_next_article(pool_now, last_source, last_category, recent_categories, tech_today=tech_today, hour=hour,
                                    odd_today=odd_news.count_odd_today(today_items or [], _day))
         remaining.remove(chosen)
+        _rss_summary = chosen["summary"]
         chosen["summary"] = enrich_summary_from_url(chosen["link"], chosen["summary"])
+        # Sayfadan çekilen metin bozuksa (menü/çerez/script artığı) ve RSS özeti kartı taşıyorsa RSS özetine dön
+        if (chosen["summary"] != _rss_summary
+                and not fit_clean_summary(chosen["summary"], max_chars=180, wrap_width=38, max_lines=5)
+                and fit_clean_summary(_rss_summary, max_chars=180, wrap_width=38, max_lines=5)):
+            print(f"[ÖZET] Sayfa metni kullanılamadı, RSS özeti kullanılıyor: {chosen.get('title', '')[:60]}")
+            chosen["summary"] = _rss_summary
         if _is_duplicate_event_24h(chosen.get("title", ""), chosen.get("summary", ""), today_items):
             print(f"[DEDUPE-24H] Aynı olay/skor atlandı: {chosen.get('title','')[:70]}")
             continue

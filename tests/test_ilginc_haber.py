@@ -133,6 +133,53 @@ def test_odd_only_feed_filters():
     assert out[0]["category"] == "İLGİNÇ"
 
 
+def test_research_assistant_tier2_odd():
+    """2. kademe tek kaynaklı ilginç haber araştırma asistanında da elenmez (21.12.2026 örnek turunda eleniyordu)."""
+    odd = art("Dünyanın en iyi 10 hamur işi arasında 4 Türk lezzeti var", cat="İLGİNÇ", source="Hürriyet", tier=2, corr=1)
+    plain = art("Belediye yeni otopark projesini tanıttı", source="Hürriyet", tier=2, corr=1)
+    assert bot.research_assistant_verify_and_enrich(odd, [odd, plain])[0]
+    assert not bot.research_assistant_verify_and_enrich(plain, [odd, plain])[0]
+
+
+def test_enrich_summary_skips_script():
+    """Haber sayfasındaki JavaScript özet olarak alınmaz (NTV, 21.12.2026 örnek turu)."""
+    real = "Muğla'daki 2 bin 400 yıllık antik kentte tarihi mezarların çöple dolduğu görüldü. Bölge halkı yetkililerden temizlik istedi."
+    html = ("<html><body><p><script>function safeURL(raw){ if(typeof raw!==\"string\"||!raw)return \"about:blank\"; "
+            "var a=d.createElement(\"a\"); return a.protocol+\"//\"+a.host; }</script></p>"
+            "<p>if(/[a-f0-9]{16,}/i.test(s)||s.length>40)s=\"[redacted]\"; out.push(s); } return out.join(\"/\"); }</p>"
+            f"<p>{real}</p></body></html>")
+
+    class _R:
+        status_code = 200
+        text = html
+
+    saved = bot.requests.get
+    try:
+        bot.requests.get = lambda *a, **k: _R()
+        out = bot.enrich_summary_from_url("https://x/antik", "Kısa özet")
+    finally:
+        bot.requests.get = saved
+    assert out == real, out
+    assert not bot._looks_like_code(real)
+
+
+def test_page_junk_falls_back_to_rss_summary():
+    """Sayfadan menü artığı gelirse RSS özeti kullanılır (NTV, 21.12.2026 örnek turu)."""
+    rss = ("Antalya'da UNESCO Dünya Mirası Geçici Listesi'nde yer alan Simena Antik Kenti'nde, Likya uygarlığından "
+           "kalan tarihi mezarlar ziyaretçilerin bıraktığı çöplerle doldu.")
+    junk = "Canlı İzle Son Dakika NTV Arama Aç Menüyü Aç Gündem Türkiye NTV Para Dünya Yaşam Spor&Skor Teknoloji Otomobil Eğitim"
+    a = art("2 bin 400 yıllık antik kentte tarihi mezarlar çöple doldu", cat="İLGİNÇ")
+    a["summary"] = rss
+    saved = bot.enrich_summary_from_url
+    try:
+        bot.enrich_summary_from_url = lambda link, cur, *x, **k: junk
+        if not bot.fit_clean_summary(junk, max_chars=180, wrap_width=38, max_lines=5):
+            got = bot.pick_verified_article([a], "", "", [], [], {}, tech_today=5, hour=15)
+            assert got is not None and got["summary"] == rss
+    finally:
+        bot.enrich_summary_from_url = saved
+
+
 def test_constants():
     for d in (bot.CATEGORY_ACCENT_COLORS, bot.CATEGORY_QUESTIONS, bot.CATEGORY_HASHTAGS, bot.CATEGORY_PIXABAY_QUERIES):
         assert "İLGİNÇ" in d
