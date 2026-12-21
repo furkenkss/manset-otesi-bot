@@ -209,13 +209,13 @@
       "originals": 1
     },
     "2026-12-21": {
-      "reels": 1,
+      "reels": 2,
       "posts": 2,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-21T16:34:37.262139+03:00",
+  "last_post_iso": "2026-12-21T16:45:47.875179+03:00",
   "last_breaking_iso": "2026-12-21T07:01:52.284732+03:00",
   "last_source": "Hürriyet",
   "last_category": "GÜNDEM",
@@ -264,7 +264,8 @@
     "0437": 1797855573.0681553,
     "1300": 1797858114.407094,
     "0530": 1797859418.8293586,
-    "1330": 1797860077.2625334
+    "1330": 1797860077.2625334,
+    "1345": 1797860747.8755047
   },
   "account_guard": {
     "log": [
@@ -303,6 +304,10 @@
       [
         1797860714.5,
         "feed"
+      ],
+      [
+        1797861419.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -333,12 +338,17 @@
       [
         1797860714.5,
         "eski aym başkanı özkaya'dan cumhurbaşkanı erdoğan'a veda ziyareti"
+      ],
+      [
+        1797861419.1,
+        "son 30 günde dolar ve euro"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ]
     }
   },
@@ -507,7 +517,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 30,
+      "publish": 35,
       "other": 21,
       "limit": 1
     }
@@ -577,7 +587,8 @@
   },
   "video_specials": {
     "2026-12-21": [
-      "quake_alert"
+      "quake_alert",
+      "fx_chart"
     ]
   },
   "video_quakes_done": [
