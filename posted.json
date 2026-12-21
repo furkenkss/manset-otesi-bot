@@ -70,15 +70,10 @@
     "https://www.cumhuriyet.com.tr/turkiye/402-internet-sitesine-erisim-engeli-getirildi-2566998",
     "https://www.ekonomim.com/gundem/ak-parti-ile-dem-parti-arasinda-terorsuz-turkiye-gorusmesi-haberi-938915",
     "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-134-ayri-eylem-imamoglu-icin-istenen-ceza-belli-oldu",
-    "https://www.dunya.com/gundem/ibb-yolsuzluk-davasinda-mutalaa-verildi-haberi-851781"
+    "https://www.dunya.com/gundem/ibb-yolsuzluk-davasinda-mutalaa-verildi-haberi-851781",
+    "https://www.hurriyet.com.tr/gundem/karadenizdeki-notamin-ardindan-roketsandan-dikkat-ceken-paylasim-43422192"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "TRT Haber",
-      "title": "Eli kanlı Netanyahu'nun siyasi enkazında protesto nöbeti",
-      "d": "2026-12-20"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -210,6 +205,13 @@
       "title": "İBB yolsuzluk davasında mütalaa verildi",
       "sum": "İBB'ye yönelik davada duruşma savcısı, esas hakkındaki 1.234 sayfalık mütalaasını mahkemeye sundu. Mütalaada Ekrem İmamoğlu'nun \"suç örgütü lideri\" olduğu iddia edilirken, sanıkların mütalaaya karşı savunmaları 4 Ocak'ta başlayacak.",
       "d": "2026-12-21"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "Karadeniz'deki NOTAM'ın ardından ROKETSAN'dan dikkat çeken paylaşım",
+      "sum": "Karadeniz'de Kırklareli kıyılarından Sinop'un doğusuna kadar uzanan geniş bir alanı kapsayan atış faaliyetine ilişkin yayımlanan NOTAM'ın ardından Roket Sanayii ve Ticaret AŞ'den (ROKETSAN) dikkat çeken bir paylaşım geldi. Füze görselinin y",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -233,27 +235,27 @@
       "originals": 1
     },
     "2026-12-21": {
-      "reels": 8,
+      "reels": 9,
       "posts": 3,
       "stories": 8,
       "breaking": 3,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-21T22:02:11.157065+03:00",
+  "last_post_iso": "2026-12-21T22:29:41.001697+03:00",
   "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "night_news",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -305,7 +307,8 @@
     "breaking-18": 1797876168.7602508,
     "0830": 1797876640.5278254,
     "1815": 1797877312.9643247,
-    "0930": 1797880548.2949035
+    "0930": 1797880548.2949035,
+    "0945": 1797881381.0022025
   },
   "account_guard": {
     "log": [
@@ -400,6 +403,10 @@
       [
         1797881060.6,
         "story"
+      ],
+      [
+        1797881819.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -463,16 +470,20 @@
       [
         1797880131.1,
         "i i̇bb davası'nda gelişme: 134 ayrı eylem. i̇mamoğlu için istenen ceza belli oldu"
+      ],
+      [
+        1797881819.5,
+        "karadeniz'deki notam'ın ardından roketsan'dan dikkat çeken paylaşım"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ]
     },
     "feed_pause_until": 1797877940.8
@@ -699,6 +710,12 @@
       "t": "İBB yolsuzluk davasında mütalaa verildi",
       "s": "İBB'ye yönelik davada duruşma savcısı, esas hakkındaki 1.234 sayfalık mütalaasını mahkemeye sundu. Mütalaada Ekrem İmamoğlu'nun \"suç örgütü lideri\" olduğu iddia edilirken, sanıkların mütalaaya karşı savunmaları 4 Ocak'ta başlayacak.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "Karadeniz'deki NOTAM'ın ardından ROKETSAN'dan dikkat çeken paylaşım",
+      "s": "Karadeniz'de Kırklareli kıyılarından Sinop'un doğusuna kadar uzanan geniş bir alanı kapsayan atış faaliyetine ilişkin yayımlanan NOTAM'ın ardından Roket Sanayii ve Ticaret AŞ'den (ROKETSAN) dikkat çeken bir paylaşım geldi. Füze görselinin y",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -708,7 +725,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 97,
+      "publish": 103,
       "other": 29,
       "limit": 2
     }
@@ -773,11 +790,11 @@
       "s:TRT Haber": 2,
       "g:kamu": 3,
       "s:Milliyet": 1,
-      "g:ana akım": 3,
+      "g:ana akım": 4,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 4,
       "s:NTV": 1,
-      "s:Hürriyet": 1,
+      "s:Hürriyet": 2,
       "s:Ekonomim": 2,
       "g:ekonomi": 4,
       "s:Anadolu Ajansı": 1,
