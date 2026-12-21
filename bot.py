@@ -1052,6 +1052,15 @@ def split_turkish_sentences(text: str) -> list[str]:
     return [p.replace("__DOT__", ".").strip() for p in parts if p.strip()]
 
 
+_CODE_LIKE_RE = re.compile(r"function\s*\(|=>|\.test\(|typeof\s|\bvar\s+\w+\s*=|\breturn\s[^.]{0,60}[;}]|&&|\|\|")
+
+
+def _looks_like_code(txt: str) -> bool:
+    """Sayfadan sızan JavaScript/CSS parçası mı (haber metni değil)?"""
+    t = txt or ""
+    return bool(_CODE_LIKE_RE.search(t)) or sum(t.count(c) for c in "{};") >= 4
+
+
 def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 900) -> str:
     """Caption için detaylı metin ve görsel için temiz cümleler sağlamak üzere haber sayfasından tam paragrafları çeker."""
     clean = (current_summary or "").strip()
@@ -1069,10 +1078,14 @@ def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 9
         if r.status_code == 200:
             art_match = re.search(r"<article[^>]*>(.*?)</article>", r.text, flags=re.IGNORECASE | re.DOTALL)
             scan_html = art_match.group(1) if art_match else r.text
+            # Sayfa içi JavaScript/CSS özet sanılmasın (NTV sayfasında <p> içinden script metni geliyordu, 21.12.2026)
+            scan_html = re.sub(r"<(script|style|noscript)\b[^>]*>.*?</\1\s*>", " ", scan_html, flags=re.IGNORECASE | re.DOTALL)
             paras = re.findall(r"<p[^>]*>(.*?)</p>", scan_html, flags=re.IGNORECASE | re.DOTALL)
             collected = []
             for raw_p in paras:
                 txt = strip_agency_boilerplate(strip_ui_junk(clean_html(raw_p)))
+                if _looks_like_code(txt):
+                    continue
                 if len(txt) >= 45 and not any(x in txt.lower() for x in ("abone ol", "çerez", "cookie", "reklam", "gizlilik", "tüm hakları", "ilginizi çekebilir", "içerikten görseller")):
                     collected.append(txt)
                     if len(" ".join(collected)) >= min_target:
@@ -1087,7 +1100,7 @@ def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 9
                 m = re.search(pat, r.text, flags=re.IGNORECASE | re.DOTALL)
                 if m:
                     meta_txt = strip_ui_junk(clean_html(m.group(1)))
-                    if len(meta_txt) >= 45:
+                    if len(meta_txt) >= 45 and not _looks_like_code(meta_txt):
                         return meta_txt
     except Exception:
         pass
