@@ -97,7 +97,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-liberation
-          pip install -q requests feedparser pillow numpy
+          pip install -q requests feedparser pillow numpy opencv-python-headless
 
       - name: Determine mode
         id: meta

@@ -2380,6 +2380,13 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
         if not framed_ok:
             print("::warning::Reels çerçeve arka planı üretilemedi; ham fotoğraf tam ekrana yerleştirilecek.")
         use_bg = framed_bg if framed_ok else ARTICLE_BG_IMG
+        # Yakınlaştırma odağı: fotoğraftaki yüz (yoksa fotoğraf bölgesinin üst-ortası). Eskiden kare ortasına
+        # yakınlaşıyordu; dikey zeminde bu fotoğrafın alt kısmı (bacaklar) demekti.
+        import video_reels as _vr
+        fx, fy = _vr.find_focus(use_bg, default=(0.5, 0.22))
+        print(f"Reels yakınlaştırma odağı: ({fx:.2f}, {fy:.2f})")
+        zp = (zp.replace("x='iw/2-(iw/zoom/2)'", f"x='max(0,min(iw-iw/zoom,{fx:.3f}*iw-iw/zoom/2))'")
+                .replace("y='ih/2-(ih/zoom/2)'", f"y='max(0,min(ih-ih/zoom,{fy:.3f}*ih-ih/zoom/2))'"))
         print(f"Reels tasarımı: sıfır kırpma çerçeveli net fotoğraf + bulanık ambiyans fon + kamera hareketi ({motion})")
         subprocess.run([
             "ffmpeg", "-y",
