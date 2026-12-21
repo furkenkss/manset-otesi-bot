@@ -214,9 +214,10 @@
     },
     "2026-12-21": {
       "reels": 3,
-      "posts": 2,
+      "posts": 3,
       "stories": 3,
-      "breaking": 1
+      "breaking": 1,
+      "originals": 1
     }
   },
   "last_post_iso": "2026-12-21T18:01:24.155787+03:00",
@@ -242,7 +243,9 @@
       "original_am",
       "original_pm"
     ],
-    "2026-12-21": []
+    "2026-12-21": [
+      "original_pm"
+    ]
   },
   "token_check_date": "2026-12-21",
   "daily_summary_posted_dates": [
@@ -258,7 +261,7 @@
     "breaking-04": 1797825713.1037543,
     "breaking-07": 1797751339.959428,
     "0730": 1797751916.5470614,
-    "0620": 1797769473.2550097,
+    "0620": 1797867005.7140813,
     "1840": 1797792075.2704353,
     "1045": 1797850016.472141,
     "1100": 1797850939.116431,
@@ -322,6 +325,10 @@
       [
         1797865734.9,
         "feed"
+      ],
+      [
+        1797867140.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -332,14 +339,20 @@
       1797825912.5
     ],
     "policy_v2": true,
-    "last_limit_hit": 1797825912.2,
+    "last_limit_hit": 1797867140.4,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797861717.4,
-      "usage": 7,
+      "ts": 1797867004.9,
+      "usage": 9,
       "total": 100
     },
-    "feed_pauses": [],
+    "feed_pauses": [
+      {
+        "ts": 1797867140.8,
+        "step": "carousel_publish",
+        "hours": 3
+      }
+    ],
     "first_lines": [
       [
         1797855850.7,
@@ -369,7 +382,8 @@
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ]
-    }
+    },
+    "feed_pause_until": 1797877940.8
   },
   "weekly_pool": [
     {
@@ -548,17 +562,21 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 43,
-      "other": 22,
-      "limit": 1
+      "publish": 52,
+      "other": 25,
+      "limit": 2
     }
   },
   "original_content": {
     "used": [
+      "eko-enflasyon",
       "eko-enflasyon"
     ],
     "last_series": "EKONOMİ SÖZLÜĞÜ",
-    "last_category": "EKONOMİ"
+    "last_category": "EKONOMİ",
+    "republished": [
+      "eko-enflasyon"
+    ]
   },
   "weekly_quiz": {
     "2026-W51": {
