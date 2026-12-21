@@ -56,15 +56,10 @@
     "https://www.ekonomim.com/dunya/natodan-dev-sirketlere-savas-uyarisi-savas-hazirliklarina-baslayin-haberi-938666",
     "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistanin-hava-saldirisinda-3-kisi-yasamini-yitirdi-967265.html",
     "https://www.milliyet.com.tr/teknoloji/anthropicin-claudea-getirdigi-yeni-kisitlama-teknoloji-dunyasinda-tepki-cekti-7726232",
-    "https://www.yenisafak.com/ekonomi/vanda-depremden-etkilenenler-icin-10-milyon-tl-kaynak-aktarildi-4884616"
+    "https://www.yenisafak.com/ekonomi/vanda-depremden-etkilenenler-icin-10-milyon-tl-kaynak-aktarildi-4884616",
+    "https://www.ntv.com.tr/yasam/galeri-2-bin-400-yillik-antik-kentte-tarihi-mezarlar-cople-doldu-1756537"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "170 yıllık perakende devi iflasın eşiğinde! Yüzlerce çalışanın geleceği belirsiz",
-      "d": "2026-12-20"
-    },
     {
       "category": "GÜNDEM",
       "source": "Diken",
@@ -181,6 +176,13 @@
       "title": "Van'da depremden etkilenenler için 10 milyon TL kaynak aktarıldı",
       "sum": "Van'ın Muradiye ilçesinde meydana gelen depremin ardından bölgedeki çalışmalar sürüyor. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, depremden etkilenen vatandaşların acil ihtiyaçlarının karşılanması için ilk etapta 10 milyon lir",
       "d": "2026-12-21"
+    },
+    {
+      "category": "İLGİNÇ",
+      "source": "NTV",
+      "title": "2 bin 400 yıllık antik kentte tarihi mezarlar çöple doldu",
+      "sum": "Antalya'da UNESCO Dünya Mirası Geçici Listesi'nde yer alan Simena Antik Kenti'nde, Likya uygarlığından kalan tarihi mezarlar ziyaretçilerin bıraktığı çöplerle doldu.",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -206,21 +208,21 @@
     "2026-12-21": {
       "reels": 0,
       "posts": 1,
-      "stories": 1,
+      "stories": 2,
       "breaking": 1
     }
   },
   "last_post_iso": "2026-12-21T15:19:33.067794+03:00",
   "last_breaking_iso": "2026-12-21T07:01:52.284732+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "NTV",
+  "last_category": "İLGİNÇ",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "İLGİNÇ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "zoom_out",
@@ -256,7 +258,8 @@
     "1115": 1797851754.003056,
     "breaking-11": 1797852316.5057926,
     "1145": 1797853574.2778335,
-    "0437": 1797855573.0681553
+    "0437": 1797855573.0681553,
+    "1300": 1797858114.407094
   },
   "account_guard": {
     "log": [
@@ -283,13 +286,16 @@
       [
         1797855850.7,
         "feed"
+      ],
+      [
+        1797858811.9,
+        "story"
       ]
     ],
     "blocks": [],
     "cooldown_until": 1797847512.5,
     "cooldown_reason": "post_publish (hesap yayın kısıtı)",
     "app_blocks": [
-      1797769721.2,
       1797792321.9,
       1797825912.5
     ],
@@ -297,8 +303,8 @@
     "last_limit_hit": 1797825912.2,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797853573.5,
-      "usage": 1,
+      "ts": 1797858114.0,
+      "usage": 3,
       "total": 100
     },
     "feed_pauses": [],
@@ -447,6 +453,12 @@
       "t": "Van'da depremden etkilenenler için 10 milyon TL kaynak aktarıldı",
       "s": "Van'ın Muradiye ilçesinde meydana gelen depremin ardından bölgedeki çalışmalar sürüyor. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, depremden etkilenen vatandaşların acil ihtiyaçlarının karşılanması için ilk etapta 10 milyon lir",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "2 bin 400 yıllık antik kentte tarihi mezarlar çöple doldu",
+      "s": "Antalya'da UNESCO Dünya Mirası Geçici Listesi'nde yer alan Simena Antik Kenti'nde, Likya uygarlığından kalan tarihi mezarlar ziyaretçilerin bıraktığı çöplerle doldu.",
+      "c": "İLGİNÇ"
     }
   ],
   "meta_api_calls": {
@@ -456,8 +468,8 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 17,
-      "other": 20,
+      "publish": 20,
+      "other": 21,
       "limit": 1
     }
   },
@@ -517,9 +529,10 @@
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:Milliyet": 1,
-      "g:ana akım": 1,
+      "g:ana akım": 2,
       "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1
+      "g:hükümete yakın": 1,
+      "s:NTV": 1
     }
   }
 }
