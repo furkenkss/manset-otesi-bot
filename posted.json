@@ -67,15 +67,10 @@
     "https://www.cumhuriyet.com.tr/turkiye/3-kilo-315-gram-esrar-ele-gecirildi-1-kisi-tutuklandi-2566989",
     "https://www.dunya.com/ekonomi/the-economist-2026nin-en-iyi-ekonomilerini-siraladi-turkiye-26nci-sirada-kaldi-haberi-851766",
     "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-baskan-erdogandan-kabine-toplantisi-sonrasi-onemli-aciklamalar",
-    "https://www.cumhuriyet.com.tr/turkiye/402-internet-sitesine-erisim-engeli-getirildi-2566998"
+    "https://www.cumhuriyet.com.tr/turkiye/402-internet-sitesine-erisim-engeli-getirildi-2566998",
+    "https://www.ekonomim.com/gundem/ak-parti-ile-dem-parti-arasinda-terorsuz-turkiye-gorusmesi-haberi-938915"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Diken",
-      "title": "İsrail Batı Şeria'da bir haftada 230'u aşkın Filistinliyi gözaltına aldı",
-      "d": "2026-12-20"
-    },
     {
       "category": "DÜNYA",
       "source": "CNN Türk",
@@ -203,6 +198,13 @@
       "title": "402 internet sitesine erişim engeli getirildi",
       "sum": "Ankara'da jandarma tarafından 14-20 Aralık'ta yürütülen siber devriye ve açık kaynak araştırma faaliyetleri kapsamında 402 internet sitesine erişim engeli getirildi.",
       "d": "2026-12-21"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "AK Parti ile DEM Parti arasında 'Terörsüz Türkiye' görüşmesi",
+      "sum": "AK Parti ve DEM Parti heyetleri, TBMM'de bir araya gelerek \"Terörsüz Türkiye\" sürecinde gelinen aşamayı, yasal düzenleme sonrası gelişmeleri ve komisyon çalışmalarını görüştü.",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -228,22 +230,22 @@
     "2026-12-21": {
       "reels": 7,
       "posts": 3,
-      "stories": 6,
+      "stories": 7,
       "breaking": 3,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-21T21:10:40.527466+03:00",
   "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -296,7 +298,8 @@
     "1745": 1797875153.2573016,
     "0815": 1797875530.0137918,
     "breaking-18": 1797876168.7602508,
-    "0830": 1797876640.5278254
+    "0830": 1797876640.5278254,
+    "1815": 1797877312.9643247
   },
   "account_guard": {
     "log": [
@@ -379,6 +382,10 @@
       [
         1797877274.3,
         "feed"
+      ],
+      [
+        1797877872.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -657,6 +664,12 @@
       "t": "402 internet sitesine erişim engeli getirildi",
       "s": "Ankara'da jandarma tarafından 14-20 Aralık'ta yürütülen siber devriye ve açık kaynak araştırma faaliyetleri kapsamında 402 internet sitesine erişim engeli getirildi.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "AK Parti ile DEM Parti arasında 'Terörsüz Türkiye' görüşmesi",
+      "s": "AK Parti ve DEM Parti heyetleri, TBMM'de bir araya gelerek \"Terörsüz Türkiye\" sürecinde gelinen aşamayı, yasal düzenleme sonrası gelişmeleri ve komisyon çalışmalarını görüştü.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -666,7 +679,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 83,
+      "publish": 86,
       "other": 27,
       "limit": 2
     }
@@ -736,8 +749,8 @@
       "g:hükümete yakın": 3,
       "s:NTV": 1,
       "s:Hürriyet": 1,
-      "s:Ekonomim": 1,
-      "g:ekonomi": 2,
+      "s:Ekonomim": 2,
+      "g:ekonomi": 3,
       "s:Anadolu Ajansı": 1,
       "s:Cumhuriyet": 2,
       "g:muhalif": 2,
