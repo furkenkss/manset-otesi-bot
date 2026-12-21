@@ -71,15 +71,10 @@
     "https://www.ekonomim.com/gundem/ak-parti-ile-dem-parti-arasinda-terorsuz-turkiye-gorusmesi-haberi-938915",
     "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-134-ayri-eylem-imamoglu-icin-istenen-ceza-belli-oldu",
     "https://www.dunya.com/gundem/ibb-yolsuzluk-davasinda-mutalaa-verildi-haberi-851781",
-    "https://www.hurriyet.com.tr/gundem/karadenizdeki-notamin-ardindan-roketsandan-dikkat-ceken-paylasim-43422192"
+    "https://www.hurriyet.com.tr/gundem/karadenizdeki-notamin-ardindan-roketsandan-dikkat-ceken-paylasim-43422192",
+    "https://www.sabah.com.tr/ekonomi/33-saatlik-kis-yolculugu-basladi-turistik-dogu-ekspresi-yeniden-raylarda-iste-2026-2027-bilet-ve-guzergah-takvimi-7726538"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Van'da 5.7'lik deprem sonrası vatandaşlar kendini dışarı attı: O anlar kamerada",
-      "d": "2026-12-20"
-    },
     {
       "category": "EKONOMİ",
       "source": "Bloomberg HT",
@@ -212,6 +207,14 @@
       "title": "Karadeniz'deki NOTAM'ın ardından ROKETSAN'dan dikkat çeken paylaşım",
       "sum": "Karadeniz'de Kırklareli kıyılarından Sinop'un doğusuna kadar uzanan geniş bir alanı kapsayan atış faaliyetine ilişkin yayımlanan NOTAM'ın ardından Roket Sanayii ve Ticaret AŞ'den (ROKETSAN) dikkat çeken bir paylaşım geldi. Füze görselinin y",
       "d": "2026-12-21"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Sabah",
+      "title": "33 saatlik kış yolculuğu başladı. Turistik Doğu Ekspresi yeniden raylarda: İşte 2026-2027 bilet ve güzergâh takvimi",
+      "title_orig": "33 saatlik kış yolculuğu başladı! Turistik Doğu Ekspresi yeniden raylarda: İşte 2026-2027 bilet ve güzergâh takvimi",
+      "sum": "Ankara-Kars arasında yaklaşık 33 saat sürecek yolculukta yeni sezon boyunca karşılıklı 70 sefer düzenlenecek. Ulaştırma Bakanı Abdulkadir Uraloğlu, 10 binden fazla yolcunun Anadolu'nun kış manzaralarıyla... Devamı için tıklayınız",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -237,22 +240,22 @@
     "2026-12-21": {
       "reels": 9,
       "posts": 3,
-      "stories": 8,
+      "stories": 9,
       "breaking": 3,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-21T22:29:41.001697+03:00",
   "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Sabah",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_left",
@@ -276,7 +279,7 @@
   "daily_report_sent": "2026-12-20",
   "run_slots": {
     "1900": 1797879731.6027877,
-    "1930": 1797719076.796409,
+    "1930": 1797881854.5423553,
     "2010": 1797721139.8278148,
     "2045": 1797723030.8846948,
     "2105": 1797723886.8257842,
@@ -407,6 +410,10 @@
       [
         1797881819.5,
         "feed"
+      ],
+      [
+        1797882411.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -716,6 +723,12 @@
       "t": "Karadeniz'deki NOTAM'ın ardından ROKETSAN'dan dikkat çeken paylaşım",
       "s": "Karadeniz'de Kırklareli kıyılarından Sinop'un doğusuna kadar uzanan geniş bir alanı kapsayan atış faaliyetine ilişkin yayımlanan NOTAM'ın ardından Roket Sanayii ve Ticaret AŞ'den (ROKETSAN) dikkat çeken bir paylaşım geldi. Füze görselinin y",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "33 saatlik kış yolculuğu başladı. Turistik Doğu Ekspresi yeniden raylarda: İşte 2026-2027 bilet ve güzergâh takvimi",
+      "s": "Ankara-Kars arasında yaklaşık 33 saat sürecek yolculukta yeni sezon boyunca karşılıklı 70 sefer düzenlenecek. Ulaştırma Bakanı Abdulkadir Uraloğlu, 10 binden fazla yolcunun Anadolu'nun kış manzaralarıyla... Devamı için tıklayınız",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -725,7 +738,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 103,
+      "publish": 106,
       "other": 29,
       "limit": 2
     }
@@ -792,7 +805,7 @@
       "s:Milliyet": 1,
       "g:ana akım": 4,
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 4,
+      "g:hükümete yakın": 5,
       "s:NTV": 1,
       "s:Hürriyet": 2,
       "s:Ekonomim": 2,
@@ -801,7 +814,7 @@
       "s:Cumhuriyet": 2,
       "g:muhalif": 2,
       "s:Dünya": 2,
-      "s:Sabah": 1
+      "s:Sabah": 2
     }
   },
   "video_specials": {
