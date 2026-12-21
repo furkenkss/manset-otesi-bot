@@ -69,15 +69,10 @@
     "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-baskan-erdogandan-kabine-toplantisi-sonrasi-onemli-aciklamalar",
     "https://www.cumhuriyet.com.tr/turkiye/402-internet-sitesine-erisim-engeli-getirildi-2566998",
     "https://www.ekonomim.com/gundem/ak-parti-ile-dem-parti-arasinda-terorsuz-turkiye-gorusmesi-haberi-938915",
-    "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-134-ayri-eylem-imamoglu-icin-istenen-ceza-belli-oldu"
+    "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-134-ayri-eylem-imamoglu-icin-istenen-ceza-belli-oldu",
+    "https://www.dunya.com/gundem/ibb-yolsuzluk-davasinda-mutalaa-verildi-haberi-851781"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sözcü",
-      "title": "ABD’li meclis üyesinden çok konuşulacak iddia: İsrail lobisi 30 milyon dolar harcadı",
-      "d": "2026-12-20"
-    },
     {
       "category": "DÜNYA",
       "source": "TRT Haber",
@@ -208,6 +203,13 @@
       "title_orig": "I İBB Davası'nda flaş gelişme: 134 ayrı eylem! İmamoğlu için istenen ceza belli oldu!",
       "sum": "Son Dakika Haberleri... İBB Davası kapsamında tutuklu bulunan Ekrem İmamoğlu hakkında 134 ayrı suçtan hapis cezası istendi. Devamı için tıklayınız",
       "d": "2026-12-21"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "İBB yolsuzluk davasında mütalaa verildi",
+      "sum": "İBB'ye yönelik davada duruşma savcısı, esas hakkındaki 1.234 sayfalık mütalaasını mahkemeye sundu. Mütalaada Ekrem İmamoğlu'nun \"suç örgütü lideri\" olduğu iddia edilirken, sanıkların mütalaaya karşı savunmaları 4 Ocak'ta başlayacak.",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -233,22 +235,22 @@
     "2026-12-21": {
       "reels": 8,
       "posts": 3,
-      "stories": 7,
+      "stories": 8,
       "breaking": 3,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-21T22:02:11.157065+03:00",
   "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
-  "last_source": "Sabah",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "zoom_in",
@@ -302,7 +304,8 @@
     "0815": 1797875530.0137918,
     "breaking-18": 1797876168.7602508,
     "0830": 1797876640.5278254,
-    "1815": 1797877312.9643247
+    "1815": 1797877312.9643247,
+    "0930": 1797880548.2949035
   },
   "account_guard": {
     "log": [
@@ -393,6 +396,10 @@
       [
         1797880131.1,
         "feed"
+      ],
+      [
+        1797881060.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -686,6 +693,12 @@
       "t": "I İBB Davası'nda gelişme: 134 ayrı eylem. İmamoğlu için istenen ceza belli oldu",
       "s": "Son Dakika Haberleri... İBB Davası kapsamında tutuklu bulunan Ekrem İmamoğlu hakkında 134 ayrı suçtan hapis cezası istendi. Devamı için tıklayınız",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "İBB yolsuzluk davasında mütalaa verildi",
+      "s": "İBB'ye yönelik davada duruşma savcısı, esas hakkındaki 1.234 sayfalık mütalaasını mahkemeye sundu. Mütalaada Ekrem İmamoğlu'nun \"suç örgütü lideri\" olduğu iddia edilirken, sanıkların mütalaaya karşı savunmaları 4 Ocak'ta başlayacak.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -695,7 +708,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 94,
+      "publish": 97,
       "other": 29,
       "limit": 2
     }
@@ -766,11 +779,11 @@
       "s:NTV": 1,
       "s:Hürriyet": 1,
       "s:Ekonomim": 2,
-      "g:ekonomi": 3,
+      "g:ekonomi": 4,
       "s:Anadolu Ajansı": 1,
       "s:Cumhuriyet": 2,
       "g:muhalif": 2,
-      "s:Dünya": 1,
+      "s:Dünya": 2,
       "s:Sabah": 1
     }
   },
