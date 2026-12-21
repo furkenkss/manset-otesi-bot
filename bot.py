@@ -64,6 +64,7 @@ from category_desks import desk_review
 from neutral_headline import apply_neutral_title
 import account_guard
 import selection_balance
+import local_focus
 
 # Türkiye saati (UTC+3)
 TR_TZ = timezone(timedelta(hours=3))
@@ -1524,7 +1525,7 @@ def extract_keywords(title: str) -> set:
 CATEGORY_PRIORITY_BONUS = {
     "GÜNDEM": 22,
     "EKONOMİ": 18,
-    "DÜNYA": 10,
+    "DÜNYA": 0,   # dış haber minimumda (local_focus): kategori bonusu yok, içerik cezası ayrıca uygulanır
     "SPOR": 8,
     "TEKNOLOJİ": 0,
 }
@@ -1551,6 +1552,7 @@ LOW_INTEREST_KEYWORDS = [
 
 def score_article(article: dict, now_ts: float) -> int:
     score = CATEGORY_PRIORITY_BONUS.get(article.get("category", ""), 0)
+    score += local_focus.score_adjust(article)   # yerel haber +, dış haber - (kategoriden bağımsız, başlık/özet)
     text = f"{article['title']} {article['summary']}".lower()
 
     rank = article.get("rank", 5)
@@ -1720,9 +1722,13 @@ def pick_verified_article(candidates: list, last_source: str, last_category: str
         if not any(len(c.get("kw", set()) & pk) >= 2 for pk in posted_kws if pk)
         and not _is_duplicate_event_24h(c.get("title", ""), c.get("summary", ""), today_items)
     ]
+    _day = datetime.now(TR_TZ).strftime("%Y-%m-%d")
+    world_today = local_focus.count_world_today(today_items or [], _day)
     while remaining:
         # Kaynak/grup dengesi: sınıra takılan atlanmaz, sıra sonrakine geçer; hiç kalmazsa gevşetilir
         pool_now = selection_balance.apply_limits(remaining, mix_today)
+        # Yerel öncelik: yerel/nötr aday varken dış haber seçilmez; hiç kalmazsa yayın kaçmasın diye dış habere düşülür
+        pool_now = local_focus.prefer_local(pool_now, world_today)
         chosen = pick_next_article(pool_now, last_source, last_category, recent_categories, tech_today=tech_today, hour=hour)
         remaining.remove(chosen)
         chosen["summary"] = enrich_summary_from_url(chosen["link"], chosen["summary"])
@@ -1828,7 +1834,8 @@ def pick_breaking_article(candidates: list, max_age_minutes: int | None = None, 
             return c, True
 
         # Normal son dakika -> yalnızca Story (mutlaka son dakika anahtar kelimesi + 1. kademe teyit)
-        if not major_only and has_break_kw and corr >= 2 and trusted >= 1:
+        # Dış haber yalnız "çok büyük" olaysa son dakika olur (yerel öncelik)
+        if not major_only and has_break_kw and corr >= 2 and trusted >= 1 and not local_focus.is_world(c):
             print(f"SON DAKİKA ({corr} kaynak, {trusted} üst kademe): {c['title']}")
             return c, False
 
