@@ -61,12 +61,6 @@
   ],
   "today_items": [
     {
-      "category": "GÜNDEM",
-      "source": "Diken",
-      "title": "ABD'den İsrail'e 7 milyar dolarlık silah satışı: İşte bildiklerimiz",
-      "d": "2026-12-20"
-    },
-    {
       "category": "EKONOMİ",
       "source": "Ekonomim",
       "title": "Üreme hücreleri ticareti operasyonu: 4 tutuklama",
@@ -183,6 +177,13 @@
       "title": "2 bin 400 yıllık antik kentte tarihi mezarlar çöple doldu",
       "sum": "Antalya'da UNESCO Dünya Mirası Geçici Listesi'nde yer alan Simena Antik Kenti'nde, Likya uygarlığından kalan tarihi mezarlar ziyaretçilerin bıraktığı çöplerle doldu.",
       "d": "2026-12-21"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "AFAD",
+      "title": "Muradiye (Van): 5,4 büyüklüğünde deprem",
+      "summary": "Muradiye (Van) deprem büyüklük 5,4 AFAD",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -206,13 +207,13 @@
       "originals": 1
     },
     "2026-12-21": {
-      "reels": 0,
+      "reels": 1,
       "posts": 1,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-21T15:19:33.067794+03:00",
+  "last_post_iso": "2026-12-21T16:23:38.829028+03:00",
   "last_breaking_iso": "2026-12-21T07:01:52.284732+03:00",
   "last_source": "NTV",
   "last_category": "İLGİNÇ",
@@ -259,7 +260,8 @@
     "breaking-11": 1797852316.5057926,
     "1145": 1797853574.2778335,
     "0437": 1797855573.0681553,
-    "1300": 1797858114.407094
+    "1300": 1797858114.407094,
+    "0530": 1797859418.8293586
   },
   "account_guard": {
     "log": [
@@ -290,6 +292,10 @@
       [
         1797858811.9,
         "story"
+      ],
+      [
+        1797859972.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -312,8 +318,17 @@
       [
         1797855850.7,
         "[gündem] van'da depremden etkilenenler için 10 milyon tl kaynak aktarıldı"
+      ],
+      [
+        1797859972.6,
+        "muradiye (van): 5,4 büyüklüğünde deprem"
       ]
-    ]
+    ],
+    "recent_variants": {
+      "reel_follow": [
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+      ]
+    }
   },
   "weekly_pool": [
     {
@@ -459,6 +474,12 @@
       "t": "2 bin 400 yıllık antik kentte tarihi mezarlar çöple doldu",
       "s": "Antalya'da UNESCO Dünya Mirası Geçici Listesi'nde yer alan Simena Antik Kenti'nde, Likya uygarlığından kalan tarihi mezarlar ziyaretçilerin bıraktığı çöplerle doldu.",
       "c": "İLGİNÇ"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "Muradiye (Van): 5,4 büyüklüğünde deprem",
+      "s": "Muradiye (Van) deprem büyüklük 5,4 AFAD",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -468,7 +489,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 20,
+      "publish": 25,
       "other": 21,
       "limit": 1
     }
@@ -534,5 +555,14 @@
       "g:hükümete yakın": 1,
       "s:NTV": 1
     }
-  }
+  },
+  "video_specials": {
+    "2026-12-21": [
+      "quake_alert"
+    ]
+  },
+  "video_quakes_done": [
+    "afad:738308"
+  ],
+  "media_licenses": []
 }
