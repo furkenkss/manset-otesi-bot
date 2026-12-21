@@ -59,7 +59,7 @@ _NEGATIVE = (
     r"meteoroloji", r"hava durumu", r"sarı kod", r"turuncu kod", r"kırmızı kod", r"sağanak", r"kuvvetli yağış",
     r"fırtına", r"kar yağışı", r"don olayı", r"zirai don",
     # ekonomi/siyaset rekorları ("dolar rekor kırdı", "rekor ihracat") ilginç haber değil
-    r"dolar", r"euro", r"döviz", r"borsa", r"bist", r"enflasyon", r"faiz", r"ihracat", r"ithalat", r"zam\b",
+    r"dolar", r"euro(?!pa)", r"döviz", r"borsa", r"bist", r"enflasyon", r"faiz", r"ihracat", r"ithalat", r"zam\b",
     r"zamlı", r"vergi", r"asgari ücret", r"maaş", r"emekli", r"kredi", r"gram altın", r"ons altın", r"altın fiyat",
     r"akaryakıt", r"benzin", r"motorin", r"konut satış", r"seçim", r"meclis", r"milletvekili",
     # reklam / ticari

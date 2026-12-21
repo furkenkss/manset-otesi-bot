@@ -27,6 +27,7 @@ def test_is_odd():
         "Antik kentte yapılan kazıda 2 bin yıllık mozaik bulundu",
         "2 bin 400 yıllık antik kentte tarihi mezarlar çöple doldu",
         "Bodrum'da asırlık zeytin ağacı koruma altına alındı",
+        "Jüpiter.in uydusu Europa.da gizemli buz yapıları keşfedildi",
     ]
     no = [
         "Merkez Bankası faiz kararını açıkladı",
