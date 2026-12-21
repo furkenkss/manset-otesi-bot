@@ -2782,18 +2782,24 @@ def _recover_published_after_error(step: str, block_kind: str) -> dict | None:
     mid = verify_publish_after_error(kind, _PUBLISH_CTX.get("caption", ""), _PUBLISH_CTX.get("started"))
     if not mid:
         return None
-    print(f"::notice::Meta hata döndü ama gönderi yayınlanmış (adım: {step}, medya: {mid}); başarılı sayılıyor, hesap soğumaya alınıyor.")
+    print(f"::notice::Meta hata döndü ama gönderi yayınlanmış (adım: {step}, medya: {mid}); başarılı sayılıyor, hesap/akış koruması devreye alınıyor.")
     _PUBLISHED_IDS.add(mid)
     try:
         account_guard.record_publish("story" if kind == "story" else "feed")
     except Exception:
         pass
-    _cool_h = account_guard.record_block(block_kind or "app", step)
+    if block_kind == "app_block" and step in account_guard.FEED_PAUSE_STEPS and kind in ("feed", "carousel"):
+        # code 4 + 2207051 yalnız akış yayınında ve gönderi doğrulandı: hesabı değil yalnız akışı duraklat (Story/Reels sürer)
+        _pause_h = account_guard.record_feed_pause(step)
+        _cool_txt = account_guard.feed_pause_notice(_pause_h)
+    else:
+        _cool_h = account_guard.record_block(block_kind or "app", step)
+        _cool_txt = f"Hesap koruma: {_cool_h:g} saat paylaşım yapılmayacak."
     PUBLISH_HALT["on"] = True
     try:
         send_ops_notification(
             "Instagram hata verdi ama gönderi yayınlandı",
-            f"Adım: {step} | Gönderi doğrulandı, tekrar paylaşılmayacak. Hesap koruma: {_cool_h:g} saat paylaşım yapılmayacak.",
+            f"Adım: {step} | Gönderi doğrulandı, tekrar paylaşılmayacak. {_cool_txt}",
             level="warn",
         )
     except Exception:
@@ -2929,7 +2935,15 @@ def wait_for_container(creation_id: str):
     sys.exit(1)
 
 
+def _feed_paused() -> bool:
+    """Akış gönderisi duraklatması (verilmiş 2207051 sonrası): Post/Carousel yayınlanmaz, Story/Reels sürer."""
+    return (not DRY_RUN) and account_guard.feed_paused()
+
+
 def publish_feed_post(image_url: str, caption: str):
+    if _feed_paused():
+        print("Akış gönderileri duraklatıldı (2207051 sonrası); Post başlatılmıyor.")
+        return False
     if _publish_halted():
         print("Bu turda doğrulanmış yayın + soğuma var; yeni gönderi başlatılmıyor.")
         return False
@@ -2992,6 +3006,9 @@ def publish_feed_post(image_url: str, caption: str):
 
 def publish_carousel_post(image_urls: list[str], caption: str, review_image: Path | None = None) -> str:
     """Birden fazla görseli Instagram Carousel (çoklu slayt) gönderisi olarak yayınlar."""
+    if _feed_paused():
+        print("Akış gönderileri duraklatıldı (2207051 sonrası); carousel başlatılmıyor.")
+        return ""
     if _publish_halted():
         print("Bu turda doğrulanmış yayın + soğuma var; yeni carousel başlatılmıyor.")
         return ""
@@ -3289,7 +3306,7 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
                 "@manset.otesi\n#gündem #haber #günözeti #ekonomi #türkiye"
             )
             _top5_ok = publish_carousel_post([upload_to_imgbb(s) for s in slides], cap, review_image=slides[0])
-            if not _top5_ok and _publish_halted():
+            if not _top5_ok and (_publish_halted() or _feed_paused()):
                 # Bu turda başka bir yayın doğrulandı ve hesap soğumada: kart yayınlanmadı, "yapıldı" işaretlenmez
                 save_posted(data)
                 return True
@@ -3329,7 +3346,7 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
                     build_house_card_image("EKONOMİ ÖZETİ", head, now_tr.strftime("%d.%m.%Y • Güncel Rakamlar"), rows, date_str, POST_IMAGE, is_story=False, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"])
                     cap = sanitize_and_validate_caption(f"[{head}]\n\n" + "\n".join(rows) + "\n\n@manset.otesi\n#ekonomi #piyasalar #döviz #altın #bist100")
                     _mk_ok = publish_feed_post(upload_to_imgbb(POST_IMAGE), cap)
-                    if not _mk_ok and _publish_halted():
+                    if not _mk_ok and (_publish_halted() or _feed_paused()):
                         # Bu turda başka yayın doğrulandı + soğuma: kart çıkmadı, slot "yapıldı" işaretlenmez
                         return True
                     if slot == "markets_open" and data["daily_counts"][today_key].get("stories", 0) < MAX_DAILY_STORIES:
@@ -3434,6 +3451,8 @@ def account_guard_gate(mode: str, now_tr: datetime) -> tuple[bool, int]:
         # Tempo ve gece kuralları elle çalıştırmaya uygulanmaz, ama Meta engeli sonrası soğuma uygulanır:
         # engel sürerken yapılan her yeni deneme engeli uzatıyor (20.12.2026'da 3 saatlik soğuma 12 saate çıktı).
         cool = "" if DRY_RUN else account_guard.cooldown_message()
+        if not cool and not DRY_RUN and mode in account_guard.FEED_PAUSE_MODES:
+            cool = account_guard.feed_pause_message()  # akış duraklatması: Story/Reels kipleri etkilenmez
         if cool:
             print(f"::warning::Hesap koruma (elle çalıştırma): tur atlanıyor. {cool}")
             write_step_summary("HESAP KORUMA - ATLANDI", cool)
