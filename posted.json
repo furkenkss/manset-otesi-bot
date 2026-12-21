@@ -74,15 +74,10 @@
     "https://www.hurriyet.com.tr/gundem/karadenizdeki-notamin-ardindan-roketsandan-dikkat-ceken-paylasim-43422192",
     "https://www.sabah.com.tr/ekonomi/33-saatlik-kis-yolculugu-basladi-turistik-dogu-ekspresi-yeniden-raylarda-iste-2026-2027-bilet-ve-guzergah-takvimi-7726538",
     "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-ekrem-imamoglu-icin-istenen-ceza-belli-oldu",
-    "https://www.milliyet.com.tr/gundem/cekmekoyde-korku-dolu-anlar-seyir-halindeki-otomobilde-yangin-7726600"
+    "https://www.milliyet.com.tr/gundem/cekmekoyde-korku-dolu-anlar-seyir-halindeki-otomobilde-yangin-7726600",
+    "https://www.cumhuriyet.com.tr/turkiye/15-yillik-sir-perdesinde-yeni-gelisme-canli-yayinda-gozaltina-alinanlar-hakkinda-yeni-gelisme-2566992"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Bloomberg HT",
-      "title": "Yapay zeka şirketi ajanlarını anlamakta zorlanıyor",
-      "d": "2026-12-20"
-    },
     {
       "category": "DÜNYA",
       "source": "TRT Haber",
@@ -217,6 +212,13 @@
       "title_orig": "33 saatlik kış yolculuğu başladı! Turistik Doğu Ekspresi yeniden raylarda: İşte 2026-2027 bilet ve güzergâh takvimi",
       "sum": "Ankara-Kars arasında yaklaşık 33 saat sürecek yolculukta yeni sezon boyunca karşılıklı 70 sefer düzenlenecek. Ulaştırma Bakanı Abdulkadir Uraloğlu, 10 binden fazla yolcunun Anadolu'nun kış manzaralarıyla... Devamı için tıklayınız",
       "d": "2026-12-21"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "15 yıllık sır perdesi... Canlı yayında gözaltına alınanlar hakkında yeni gelişme",
+      "sum": "Sakarya’nın Taraklı ilçesinde 7 Aralık 2011’den bu yana kayıp olan kadınla ilgili soruşturma çerçevesinde İstanbul’da canlı yayında gözaltına alınan 6 şüpheliden diş hekimi ile kayıp kadının eşi, Geyve İlçe Jandarma Komutanlığına sevk edild",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -240,27 +242,27 @@
       "originals": 1
     },
     "2026-12-21": {
-      "reels": 9,
+      "reels": 10,
       "posts": 3,
       "stories": 9,
       "breaking": 3,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-21T22:29:41.001697+03:00",
+  "last_post_iso": "2026-12-21T23:46:18.058114+03:00",
   "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
-  "last_source": "Sabah",
-  "last_category": "EKONOMİ",
+  "last_source": "Cumhuriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "pan_left",
+  "last_music_style": "night_news",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -283,7 +285,7 @@
     "1900": 1797879731.6027877,
     "1930": 1797881854.5423553,
     "2010": 1797883907.673634,
-    "2045": 1797723030.8846948,
+    "2045": 1797885978.0586314,
     "2105": 1797723886.8257842,
     "breaking-04": 1797825713.1037543,
     "breaking-07": 1797751339.959428,
@@ -417,6 +419,10 @@
       [
         1797882411.2,
         "story"
+      ],
+      [
+        1797886399.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -484,16 +490,20 @@
       [
         1797881819.5,
         "karadeniz'deki notam'ın ardından roketsan'dan dikkat çeken paylaşım"
+      ],
+      [
+        1797886399.3,
+        "15 yıllık sır perdesi... canlı yayında gözaltına alınanlar hakkında yeni gelişme"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ]
     },
     "feed_pause_until": 1797877940.8
@@ -732,6 +742,12 @@
       "t": "33 saatlik kış yolculuğu başladı. Turistik Doğu Ekspresi yeniden raylarda: İşte 2026-2027 bilet ve güzergâh takvimi",
       "s": "Ankara-Kars arasında yaklaşık 33 saat sürecek yolculukta yeni sezon boyunca karşılıklı 70 sefer düzenlenecek. Ulaştırma Bakanı Abdulkadir Uraloğlu, 10 binden fazla yolcunun Anadolu'nun kış manzaralarıyla... Devamı için tıklayınız",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "15 yıllık sır perdesi... Canlı yayında gözaltına alınanlar hakkında yeni gelişme",
+      "s": "Sakarya’nın Taraklı ilçesinde 7 Aralık 2011’den bu yana kayıp olan kadınla ilgili soruşturma çerçevesinde İstanbul’da canlı yayında gözaltına alınan 6 şüpheliden diş hekimi ile kayıp kadının eşi, Geyve İlçe Jandarma Komutanlığına sevk edild",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -741,7 +757,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 106,
+      "publish": 111,
       "other": 30,
       "limit": 2
     }
@@ -814,8 +830,8 @@
       "s:Ekonomim": 2,
       "g:ekonomi": 4,
       "s:Anadolu Ajansı": 1,
-      "s:Cumhuriyet": 2,
-      "g:muhalif": 2,
+      "s:Cumhuriyet": 3,
+      "g:muhalif": 3,
       "s:Dünya": 2,
       "s:Sabah": 2
     }
