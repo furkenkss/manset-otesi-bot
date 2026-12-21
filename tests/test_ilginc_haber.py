@@ -25,6 +25,8 @@ def test_is_odd():
         "Dünyanın en küçük kedisi Konya'da ilgi odağı oldu",
         "Bilim insanları kara delikte alışılmadık bir sinyal tespit etti",
         "Antik kentte yapılan kazıda 2 bin yıllık mozaik bulundu",
+        "2 bin 400 yıllık antik kentte tarihi mezarlar çöple doldu",
+        "Bodrum'da asırlık zeytin ağacı koruma altına alındı",
     ]
     no = [
         "Merkez Bankası faiz kararını açıkladı",

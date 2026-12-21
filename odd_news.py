@@ -28,7 +28,7 @@ _POSITIVE = (
     r"gizemi çözül", r"rekor kır", r"rekor(?:u|a)? ", r"guinness", r"dünyanın en ", r"tarihte ilk",
     r"dünyada bir ilk", r"bir ilk(?:e imza)?", r"ilk kez görü", r"ilk defa görü",
     r"keşfedil", r"fosil(?! yakıt)", r"yeni tür", r"arkeolog", r"kazı(?:da|larda|sında)",
-    r"bin yıllık", r"milyon yıllık", r"(?<!yarım )asırlık", r"yüzyıllık",  # "yarım asırlık dükkan" esnaf haberi r"antik kent", r"antik dönem",
+    r"bin yıllık", r"milyon yıllık", r"(?<!yarım )asırlık", r"yüzyıllık", r"antik kent", r"antik dönem",  # "yarım asırlık" esnaf haberi değil
     r"nesli tüken", r"yeniden görüldü", r"ender görülen", r"nadir görülen", r"albino",
     r"balina", r"yunus balığ", r"yunuslar", r"penguen", r"ahtapot", r"kaplumbağa", r"leylek",
     r"teleskop", r"göktaşı", r"meteor(?!oloji)", r"gök ?taşı", r"kuyruklu yıldız", r"kara delik", r"ötegezegen",
