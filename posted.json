@@ -75,16 +75,10 @@
     "https://www.sabah.com.tr/ekonomi/33-saatlik-kis-yolculugu-basladi-turistik-dogu-ekspresi-yeniden-raylarda-iste-2026-2027-bilet-ve-guzergah-takvimi-7726538",
     "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-ekrem-imamoglu-icin-istenen-ceza-belli-oldu",
     "https://www.milliyet.com.tr/gundem/cekmekoyde-korku-dolu-anlar-seyir-halindeki-otomobilde-yangin-7726600",
-    "https://www.cumhuriyet.com.tr/turkiye/15-yillik-sir-perdesinde-yeni-gelisme-canli-yayinda-gozaltina-alinanlar-hakkinda-yeni-gelisme-2566992"
+    "https://www.cumhuriyet.com.tr/turkiye/15-yillik-sir-perdesinde-yeni-gelisme-canli-yayinda-gozaltina-alinanlar-hakkinda-yeni-gelisme-2566992",
+    "https://www.yenisafak.com/ekonomi/avrupa-ulkesi-hava-savunmasinda-turkiyeyi-tercih-etti-sungura-talip-oldular-4884704"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "TRT Haber",
-      "title": "Husiler: Suudi Arabistan'ın hava saldırısında 3 kişi yaşamını yitirdi",
-      "sum": "Husilere bağlı Al Masirah televizyonunun haberinde, Suudi Arabistan'a ait uçakların ülkenin güneyindeki Ed-Dali vilayetine bağlı Kataba ilçesinin Yeis köyünü hedef aldığı iddia edildi. Haberde, Muhammed Süfyan adlı vatandaşın ailesinin hede",
-      "d": "2026-12-21"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "Milliyet",
@@ -219,6 +213,13 @@
       "title": "15 yıllık sır perdesi... Canlı yayında gözaltına alınanlar hakkında yeni gelişme",
       "sum": "Sakarya’nın Taraklı ilçesinde 7 Aralık 2011’den bu yana kayıp olan kadınla ilgili soruşturma çerçevesinde İstanbul’da canlı yayında gözaltına alınan 6 şüpheliden diş hekimi ile kayıp kadının eşi, Geyve İlçe Jandarma Komutanlığına sevk edild",
       "d": "2026-12-21"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "Avrupa ülkesi hava savunmasında Türkiye'yi tercih etti: SUNGUR'a talip oldular",
+      "sum": "ROKETSAN'ın geliştirdiği SUNGUR hava savunma sistemine Slovakya talip oldu. Slovakya, Türkiye'den 40 taşınabilir hava savunma sistemi almayı planlarken, tedarikin yaklaşık 70 milyon avroya mal olması bekleniyor.",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -247,19 +248,25 @@
       "stories": 9,
       "breaking": 3,
       "originals": 1
+    },
+    "2026-12-22": {
+      "reels": 0,
+      "posts": 0,
+      "stories": 1,
+      "breaking": 0
     }
   },
   "last_post_iso": "2026-12-21T23:46:18.058114+03:00",
   "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "zoom_out",
@@ -274,9 +281,10 @@
     ],
     "2026-12-21": [
       "original_pm"
-    ]
+    ],
+    "2026-12-22": []
   },
-  "token_check_date": "2026-12-21",
+  "token_check_date": "2026-12-22",
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
@@ -286,7 +294,7 @@
     "1930": 1797881854.5423553,
     "2010": 1797883907.673634,
     "2045": 1797885978.0586314,
-    "2105": 1797723886.8257842,
+    "2105": 1797887169.9901433,
     "breaking-04": 1797825713.1037543,
     "breaking-07": 1797751339.959428,
     "0730": 1797751916.5470614,
@@ -423,6 +431,10 @@
       [
         1797886399.3,
         "feed"
+      ],
+      [
+        1797887536.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -748,6 +760,12 @@
       "t": "15 yıllık sır perdesi... Canlı yayında gözaltına alınanlar hakkında yeni gelişme",
       "s": "Sakarya’nın Taraklı ilçesinde 7 Aralık 2011’den bu yana kayıp olan kadınla ilgili soruşturma çerçevesinde İstanbul’da canlı yayında gözaltına alınan 6 şüpheliden diş hekimi ile kayıp kadının eşi, Geyve İlçe Jandarma Komutanlığına sevk edild",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Avrupa ülkesi hava savunmasında Türkiye'yi tercih etti: SUNGUR'a talip oldular",
+      "s": "ROKETSAN'ın geliştirdiği SUNGUR hava savunma sistemine Slovakya talip oldu. Slovakya, Türkiye'den 40 taşınabilir hava savunma sistemi almayı planlarken, tedarikin yaklaşık 70 milyon avroya mal olması bekleniyor.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -760,6 +778,10 @@
       "publish": 111,
       "other": 30,
       "limit": 2
+    },
+    "2026-12-22": {
+      "publish": 3,
+      "other": 1
     }
   },
   "original_content": {
@@ -816,7 +838,7 @@
       "note": "Not: erişim/kayıt verisi alınamadı (insights desteklenmedi ya da gecikmeli); yalnız beğeni/yorum var."
     }
   },
-  "channel_summary_sent": "2026-12-20",
+  "channel_summary_sent": "2026-12-21",
   "source_mix": {
     "2026-12-21": {
       "s:TRT Haber": 2,
@@ -834,6 +856,10 @@
       "g:muhalif": 3,
       "s:Dünya": 2,
       "s:Sabah": 2
+    },
+    "2026-12-22": {
+      "s:Yeni Şafak": 1,
+      "g:hükümete yakın": 1
     }
   },
   "video_specials": {
