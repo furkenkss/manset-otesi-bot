@@ -68,15 +68,10 @@
     "https://www.dunya.com/ekonomi/the-economist-2026nin-en-iyi-ekonomilerini-siraladi-turkiye-26nci-sirada-kaldi-haberi-851766",
     "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-baskan-erdogandan-kabine-toplantisi-sonrasi-onemli-aciklamalar",
     "https://www.cumhuriyet.com.tr/turkiye/402-internet-sitesine-erisim-engeli-getirildi-2566998",
-    "https://www.ekonomim.com/gundem/ak-parti-ile-dem-parti-arasinda-terorsuz-turkiye-gorusmesi-haberi-938915"
+    "https://www.ekonomim.com/gundem/ak-parti-ile-dem-parti-arasinda-terorsuz-turkiye-gorusmesi-haberi-938915",
+    "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-134-ayri-eylem-imamoglu-icin-istenen-ceza-belli-oldu"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "CNN Türk",
-      "title": "Fransa'da sular durulmuyor! Sarı Yelekliler yeniden sokaklarda: 370 gözaltı",
-      "d": "2026-12-20"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sözcü",
@@ -205,6 +200,14 @@
       "title": "AK Parti ile DEM Parti arasında 'Terörsüz Türkiye' görüşmesi",
       "sum": "AK Parti ve DEM Parti heyetleri, TBMM'de bir araya gelerek \"Terörsüz Türkiye\" sürecinde gelinen aşamayı, yasal düzenleme sonrası gelişmeleri ve komisyon çalışmalarını görüştü.",
       "d": "2026-12-21"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sabah",
+      "title": "I İBB Davası'nda gelişme: 134 ayrı eylem. İmamoğlu için istenen ceza belli oldu",
+      "title_orig": "I İBB Davası'nda flaş gelişme: 134 ayrı eylem! İmamoğlu için istenen ceza belli oldu!",
+      "sum": "Son Dakika Haberleri... İBB Davası kapsamında tutuklu bulunan Ekrem İmamoğlu hakkında 134 ayrı suçtan hapis cezası istendi. Devamı için tıklayınız",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -228,27 +231,27 @@
       "originals": 1
     },
     "2026-12-21": {
-      "reels": 7,
+      "reels": 8,
       "posts": 3,
       "stories": 7,
       "breaking": 3,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-21T21:10:40.527466+03:00",
+  "last_post_iso": "2026-12-21T22:02:11.157065+03:00",
   "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "Sabah",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "pan_right",
+  "last_music_style": "night_news",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -268,7 +271,7 @@
   ],
   "daily_report_sent": "2026-12-20",
   "run_slots": {
-    "1900": 1797717445.0802674,
+    "1900": 1797879731.6027877,
     "1930": 1797719076.796409,
     "2010": 1797721139.8278148,
     "2045": 1797723030.8846948,
@@ -386,21 +389,24 @@
       [
         1797877872.1,
         "story"
+      ],
+      [
+        1797880131.1,
+        "feed"
       ]
     ],
     "blocks": [],
     "cooldown_until": 1797847512.5,
     "cooldown_reason": "post_publish (hesap yayın kısıtı)",
     "app_blocks": [
-      1797792321.9,
       1797825912.5
     ],
     "policy_v2": true,
     "last_limit_hit": 1797867140.4,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797875152.3,
-      "usage": 13,
+      "ts": 1797879731.2,
+      "usage": 17,
       "total": 100
     },
     "feed_pauses": [
@@ -446,16 +452,20 @@
       [
         1797877274.3,
         "402 internet sitesine erişim engeli getirildi"
+      ],
+      [
+        1797880131.1,
+        "i i̇bb davası'nda gelişme: 134 ayrı eylem. i̇mamoğlu için istenen ceza belli oldu"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ]
     },
     "feed_pause_until": 1797877940.8
@@ -670,6 +680,12 @@
       "t": "AK Parti ile DEM Parti arasında 'Terörsüz Türkiye' görüşmesi",
       "s": "AK Parti ve DEM Parti heyetleri, TBMM'de bir araya gelerek \"Terörsüz Türkiye\" sürecinde gelinen aşamayı, yasal düzenleme sonrası gelişmeleri ve komisyon çalışmalarını görüştü.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "I İBB Davası'nda gelişme: 134 ayrı eylem. İmamoğlu için istenen ceza belli oldu",
+      "s": "Son Dakika Haberleri... İBB Davası kapsamında tutuklu bulunan Ekrem İmamoğlu hakkında 134 ayrı suçtan hapis cezası istendi. Devamı için tıklayınız",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -679,8 +695,8 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 86,
-      "other": 28,
+      "publish": 94,
+      "other": 29,
       "limit": 2
     }
   },
@@ -746,7 +762,7 @@
       "s:Milliyet": 1,
       "g:ana akım": 3,
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 3,
+      "g:hükümete yakın": 4,
       "s:NTV": 1,
       "s:Hürriyet": 1,
       "s:Ekonomim": 2,
@@ -754,7 +770,8 @@
       "s:Anadolu Ajansı": 1,
       "s:Cumhuriyet": 2,
       "g:muhalif": 2,
-      "s:Dünya": 1
+      "s:Dünya": 1,
+      "s:Sabah": 1
     }
   },
   "video_specials": {
