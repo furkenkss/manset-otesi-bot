@@ -77,16 +77,10 @@
     "https://www.milliyet.com.tr/gundem/cekmekoyde-korku-dolu-anlar-seyir-halindeki-otomobilde-yangin-7726600",
     "https://www.cumhuriyet.com.tr/turkiye/15-yillik-sir-perdesinde-yeni-gelisme-canli-yayinda-gozaltina-alinanlar-hakkinda-yeni-gelisme-2566992",
     "https://www.yenisafak.com/ekonomi/avrupa-ulkesi-hava-savunmasinda-turkiyeyi-tercih-etti-sungura-talip-oldular-4884704",
-    "https://www.ntv.com.tr/turkiye/konyada-5-katli-bina-coktu-arama-yapiliyor-1756622"
+    "https://www.ntv.com.tr/turkiye/konyada-5-katli-bina-coktu-arama-yapiliyor-1756622",
+    "https://www.dunya.com/ekonomi/saglik-bakanligi-8-bin-939-isci-alacak-haberi-851787"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Van'da depremden etkilenenler için 10 milyon TL kaynak aktarıldı",
-      "sum": "Van'ın Muradiye ilçesinde meydana gelen depremin ardından bölgedeki çalışmalar sürüyor. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, depremden etkilenen vatandaşların acil ihtiyaçlarının karşılanması için ilk etapta 10 milyon lir",
-      "d": "2026-12-21"
-    },
     {
       "category": "İLGİNÇ",
       "source": "NTV",
@@ -221,6 +215,13 @@
       "title": "Konya'da 5 katlı bina çöktü",
       "sum": "Konya'da 5 katlı bir bina çöktü. Bölgede arama kurtarma çalışması yapılıyor.",
       "d": "2026-12-21"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Sağlık Bakanlığı 8 bin 939 işçi alacak",
+      "sum": "Sağlık Bakanlığı bünyesinde istihdam edilecek 8 bin 939 sürekli işçi için başvurular 22-28 Aralık 2026 tarihleri arasında İŞKUR üzerinden alınacak. Alımlar temizlik, güvenlik ve klinik destek elemanı kadrolarında gerçekleştirilecek.",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -252,22 +253,22 @@
     },
     "2026-12-22": {
       "reels": 1,
-      "posts": 0,
+      "posts": 1,
       "stories": 1,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-22T00:13:14.980548+03:00",
+  "last_post_iso": "2026-12-22T01:43:53.089385+03:00",
   "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
-  "last_source": "NTV",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "zoom_in",
@@ -327,7 +328,8 @@
     "0945": 1797881381.0022025,
     "breaking-20": 1797883321.470961,
     "1230": 1797887595.433339,
-    "breaking-22": 1797890504.9958193
+    "breaking-22": 1797890504.9958193,
+    "1530": 1797893033.089763
   },
   "account_guard": {
     "log": [
@@ -442,6 +444,10 @@
       [
         1797888195.1,
         "feed"
+      ],
+      [
+        1797893453.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -517,16 +523,20 @@
       [
         1797888195.1,
         "konya'da 5 katlı bina çöktü"
+      ],
+      [
+        1797893453.2,
+        "sağlık bakanlığı 8 bin 939 işçi alacak"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ]
     },
     "feed_pause_until": 1797877940.8
@@ -783,6 +793,12 @@
       "t": "Konya'da 5 katlı bina çöktü",
       "s": "Konya'da 5 katlı bir bina çöktü. Bölgede arama kurtarma çalışması yapılıyor.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Sağlık Bakanlığı 8 bin 939 işçi alacak",
+      "s": "Sağlık Bakanlığı bünyesinde istihdam edilecek 8 bin 939 sürekli işçi için başvurular 22-28 Aralık 2026 tarihleri arasında İŞKUR üzerinden alınacak. Alımlar temizlik, güvenlik ve klinik destek elemanı kadrolarında gerçekleştirilecek.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -797,7 +813,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 8,
+      "publish": 13,
       "other": 3
     }
   },
@@ -878,7 +894,9 @@
       "s:Yeni Şafak": 1,
       "g:hükümete yakın": 1,
       "s:NTV": 1,
-      "g:ana akım": 1
+      "g:ana akım": 1,
+      "s:Dünya": 1,
+      "g:ekonomi": 1
     }
   },
   "video_specials": {
@@ -915,10 +933,32 @@
       "author": "",
       "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-21T22:50:53Z",
+      "context": "Sağlık Bakanlığı 8 bin 939 işçi alacak",
+      "provider": "coverr",
+      "id": "2dBNwT4nlO",
+      "page_url": "https://coverr.co/videos/business-in-the-desert-a-unique-fashion-statement",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-21T22:50:53Z",
+      "context": "Sağlık Bakanlığı 8 bin 939 işçi alacak",
+      "provider": "coverr",
+      "id": "L5HoHbqFEn",
+      "page_url": "https://coverr.co/videos/walking-around-the-office-l5hohbqfen",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
     }
   ],
   "video_clips_used": [
     "coverr:PUvIrVhDeV",
-    "coverr:0RUCSMEscL"
+    "coverr:0RUCSMEscL",
+    "coverr:2dBNwT4nlO",
+    "coverr:L5HoHbqFEn"
   ]
 }
