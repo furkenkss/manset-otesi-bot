@@ -66,15 +66,10 @@
     "https://www.yenisafak.com/galeri/ekonomi/ocak-2027-emekli-zammi-icin-ilk-oranlar-cepte-ssk-bag-kur-ve-memur-emeklisinin-yeni-zam-tablosu-4884664",
     "https://www.cumhuriyet.com.tr/turkiye/3-kilo-315-gram-esrar-ele-gecirildi-1-kisi-tutuklandi-2566989",
     "https://www.dunya.com/ekonomi/the-economist-2026nin-en-iyi-ekonomilerini-siraladi-turkiye-26nci-sirada-kaldi-haberi-851766",
-    "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-baskan-erdogandan-kabine-toplantisi-sonrasi-onemli-aciklamalar"
+    "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-baskan-erdogandan-kabine-toplantisi-sonrasi-onemli-aciklamalar",
+    "https://www.cumhuriyet.com.tr/turkiye/402-internet-sitesine-erisim-engeli-getirildi-2566998"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Hürriyet",
-      "title": "NATO yetkilisinden üye ülkelerdeki şirketlere savaş uyarısı: Hazırlıklı olun",
-      "d": "2026-12-20"
-    },
     {
       "category": "GÜNDEM",
       "source": "Diken",
@@ -201,6 +196,13 @@
       "title": "The Economist, 2026'nın en iyi ekonomilerini sıraladı: Türkiye 26'ncı sırada kaldı",
       "sum": "The Economist'in 38 ülkeyi ekonomik büyüme, borsa getirileri, çekirdek enflasyon, işsizlik ve bütçe dengesi üzerinden değerlendirdiği 2026 sıralamasında Slovenya ilk sırada yer aldı. Türkiye ise Finlandiya ile 26'ncılığı paylaşırken borsa p",
       "d": "2026-12-21"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "402 internet sitesine erişim engeli getirildi",
+      "sum": "Ankara'da jandarma tarafından 14-20 Aralık'ta yürütülen siber devriye ve açık kaynak araştırma faaliyetleri kapsamında 402 internet sitesine erişim engeli getirildi.",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -224,27 +226,27 @@
       "originals": 1
     },
     "2026-12-21": {
-      "reels": 6,
+      "reels": 7,
       "posts": 3,
       "stories": 6,
       "breaking": 3,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-21T20:45:52.325031+03:00",
+  "last_post_iso": "2026-12-21T21:10:40.527466+03:00",
   "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Cumhuriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -293,7 +295,8 @@
     "1700": 1797872510.3516042,
     "1745": 1797875153.2573016,
     "0815": 1797875530.0137918,
-    "breaking-18": 1797876168.7602508
+    "breaking-18": 1797876168.7602508,
+    "0830": 1797876640.5278254
   },
   "account_guard": {
     "log": [
@@ -372,6 +375,10 @@
       [
         1797876084.0,
         "story"
+      ],
+      [
+        1797877274.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -428,16 +435,20 @@
       [
         1797875432.0,
         "3 kilo 315 gram esrar ele geçirildi: 1 kişi tutuklandı"
+      ],
+      [
+        1797877274.3,
+        "402 internet sitesine erişim engeli getirildi"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ]
     },
     "feed_pause_until": 1797877940.8
@@ -640,6 +651,12 @@
       "t": "The Economist, 2026'nın en iyi ekonomilerini sıraladı: Türkiye 26'ncı sırada kaldı",
       "s": "The Economist'in 38 ülkeyi ekonomik büyüme, borsa getirileri, çekirdek enflasyon, işsizlik ve bütçe dengesi üzerinden değerlendirdiği 2026 sıralamasında Slovenya ilk sırada yer aldı. Türkiye ise Finlandiya ile 26'ncılığı paylaşırken borsa p",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "402 internet sitesine erişim engeli getirildi",
+      "s": "Ankara'da jandarma tarafından 14-20 Aralık'ta yürütülen siber devriye ve açık kaynak araştırma faaliyetleri kapsamında 402 internet sitesine erişim engeli getirildi.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -649,7 +666,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 78,
+      "publish": 83,
       "other": 27,
       "limit": 2
     }
@@ -722,8 +739,8 @@
       "s:Ekonomim": 1,
       "g:ekonomi": 2,
       "s:Anadolu Ajansı": 1,
-      "s:Cumhuriyet": 1,
-      "g:muhalif": 1,
+      "s:Cumhuriyet": 2,
+      "g:muhalif": 2,
       "s:Dünya": 1
     }
   },
