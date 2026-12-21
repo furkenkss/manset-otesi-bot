@@ -27,11 +27,11 @@ _POSITIVE = (
     r"ilginç", r"şaşırtan", r"şaşırttı", r"tuhaf", r"garip", r"alışılmadık", r"sıra ?dışı", r"gizemli",
     r"gizemi çözül", r"rekor kır", r"rekor(?:u|a)? ", r"guinness", r"dünyanın en ", r"tarihte ilk",
     r"dünyada bir ilk", r"bir ilk(?:e imza)?", r"ilk kez görü", r"ilk defa görü",
-    r"keşfedil", r"fosil", r"yeni tür", r"arkeolog", r"kazı(?:da|larda|sında)",
+    r"keşfedil", r"fosil(?! yakıt)", r"yeni tür", r"arkeolog", r"kazı(?:da|larda|sında)",
     r"bin yıllık", r"milyon yıllık", r"asırlık", r"yüzyıllık", r"antik kent", r"antik dönem",
     r"nesli tüken", r"yeniden görüldü", r"ender görülen", r"nadir görülen", r"albino",
-    r"balina", r"yunus", r"penguen", r"ahtapot", r"kaplumbağa", r"leylek",
-    r"teleskop", r"göktaşı", r"meteor", r"gök ?taşı", r"kuyruklu yıldız", r"kara delik", r"ötegezegen",
+    r"balina", r"yunus balığ", r"yunuslar", r"penguen", r"ahtapot", r"kaplumbağa", r"leylek",
+    r"teleskop", r"göktaşı", r"meteor(?!oloji)", r"gök ?taşı", r"kuyruklu yıldız", r"kara delik", r"ötegezegen",
     r"yaşındaki .{0,30}(?:mezun|rekor|maraton|diploma|üniversite)", r"en yaşlı",
 )
 _POSITIVE_RE = re.compile(r"(?<!\w)(?:" + "|".join(_POSITIVE) + r")")
@@ -55,6 +55,13 @@ _NEGATIVE = (
     # magazin / ünlü
     r"ünlü", r"sevgili", r"boşan", r"aşk", r"dedikodu", r"magazin", r"oyuncu", r"şarkıcı", r"fenomen",
     r"influencer", r"survivor", r"kimdir", r"kaç yaşında",
+    # hava durumu / meteoroloji uyarısı (yaşam akışlarında çok; ilginç değil, gündem)
+    r"meteoroloji", r"hava durumu", r"sarı kod", r"turuncu kod", r"kırmızı kod", r"sağanak", r"kuvvetli yağış",
+    r"fırtına", r"kar yağışı", r"don olayı", r"zirai don",
+    # ekonomi/siyaset rekorları ("dolar rekor kırdı", "rekor ihracat") ilginç haber değil
+    r"dolar", r"euro", r"döviz", r"borsa", r"bist", r"enflasyon", r"faiz", r"ihracat", r"ithalat", r"zam\b",
+    r"zamlı", r"vergi", r"asgari ücret", r"maaş", r"emekli", r"kredi", r"gram altın", r"ons altın", r"altın fiyat",
+    r"akaryakıt", r"benzin", r"motorin", r"konut satış", r"seçim", r"meclis", r"milletvekili",
     # reklam / ticari
     r"sponsorlu", r"reklam", r"işbirliği", r"kampanya", r"indirim", r"satın al", r"fiyatı ne kadar",
 )
@@ -84,9 +91,12 @@ def is_odd(title: str, summary: str = "") -> bool:
 
 
 def refine_category(category: str, title: str, summary: str = "") -> str:
-    """GÜNDEM/DÜNYA haberi ilginçse İLGİNÇ'e taşır; diğer kategoriler dokunulmaz."""
+    """GÜNDEM/DÜNYA haberi ilginçse İLGİNÇ'e taşır; diğer kategoriler dokunulmaz.
+    İLGİNÇ olarak gelen (yaşam/bilim akışı) ama ilginç olmayan haber GÜNDEM'e düşer: kategori yalnız içerikle kazanılır."""
     if category in SOURCE_CATEGORIES and is_odd(title, summary):
         return CATEGORY
+    if category == CATEGORY:
+        return "GÜNDEM"
     return category
 
 

@@ -1640,7 +1640,7 @@ def fetch_candidate_news(posted_urls: set):
                 if not title:
                     continue
                 category = odd_news.refine_category(refine_news_category(src["category"], title, summary), title, summary)
-                if src.get("odd_only") and category != odd_news.CATEGORY:
+                if src.get("odd_only") and (category != odd_news.CATEGORY or not odd_news.is_odd(title, summary)):
                     continue  # yaşam/bilim akışında ilginç olmayan haber (sağlık önerisi, hava durumu...) alınmaz
                 if src["category"] == "TEKNOLOJİ" and (selection_balance.is_tech_ad({"title": title, "summary": summary}) or selection_balance.is_sports({"title": title, "summary": summary})):
                     continue  # ürün tanıtımı/reklam/inceleme ve spor teknoloji akışına girmez
@@ -1664,7 +1664,9 @@ def fetch_candidate_news(posted_urls: set):
             print(f"RSS hatası ({src['source']} - {src['category']}): {exc}")
 
     _odd = [i for i in raw_items if i["category"] == odd_news.CATEGORY]
-    print(f"[İLGİNÇ MASASI] {len(_odd)} ilginç aday" + (": " + " | ".join(i["title"][:60] for i in _odd[:5]) if _odd else ""))
+    _odd_show = _odd if os.environ.get("DRY_RUN") == "1" else _odd[:5]  # deneme turunda hepsi (gözle kontrol)
+    print(f"[İLGİNÇ MASASI] {len(_odd)} ilginç aday" + (": " + " | ".join(
+        f"{i['title'][:70]} [{odd_news.odd_reason(i['title'], i.get('summary', ''))}]" for i in _odd_show) if _odd else ""))
 
     # Çoklu kaynak çapraz doğrulaması
     for item in raw_items:

@@ -35,6 +35,16 @@ def test_is_odd():
         "Rekor kıran mucize çay: yağ yakıyor",                         # sağlık mucizesi
         "Bilim insanları neyi keşfetti?",                              # soru başlık
         "Kazada 3 kişi öldü, ilginç detay ortaya çıktı",               # trajedi
+        # 21.12.2026 deneme turunda yaşam akışından yanlışlıkla İLGİNÇ gelenler
+        "Meteorolojiden altı şehir için sarı kodlu uyarı: Yarın sabah",
+        "Meteoroloji'den o il için 'kuvvetli yağış' uyarısı",
+        "Evinde günde 30 ekmek üreterek başladı. İşleri büyüttü şimdi",
+        "Kalitesi ve lezzetiyle ilgi görüyor. Ata tohumunda ürettiler",
+        # ekonomi/siyaset rekoru, isim, enerji
+        "Dolar rekor kırdı, piyasalar tedirgin",
+        "İhracatta tarihte ilk kez 300 milyar dolar aşıldı",
+        "Yunus Emre Enstitüsü yeni şube açtı",
+        "Fosil yakıt kullanımı yüzde 5 azaldı",
     ]
     for t in yes:
         assert O.is_odd(t), t
@@ -49,6 +59,10 @@ def test_refine_category():
     assert O.refine_category("EKONOMİ", t) == "EKONOMİ"
     assert O.refine_category("TEKNOLOJİ", t) == "TEKNOLOJİ"
     assert O.refine_category("GÜNDEM", "Meclis yeni yasayı kabul etti") == "GÜNDEM"
+    # yaşam/bilim akışı (İLGİNÇ) ama içerik ilginç değil: kategori kazanılmaz
+    assert O.refine_category("İLGİNÇ", "Meteorolojiden altı şehir için sarı kodlu uyarı") == "GÜNDEM"
+    assert O.refine_category("İLGİNÇ", t) == "İLGİNÇ"
+    assert O.is_odd("Perseid meteor yağmuru bu gece izlenebilecek")
 
 
 def test_local_focus_exempt():
@@ -85,6 +99,34 @@ def test_tier2_single_source():
     gnd2 = art("Belediye yeni otopark projesini anlattı", source="Milliyet", tier=2, corr=1)
     assert bot.verify_news_relevance(odd2)
     assert not bot.verify_news_relevance(gnd2)
+
+
+def test_odd_only_feed_filters():
+    """Yaşam akışından (odd_only) yalnız ilginç haber aday olur; hava uyarısı/esnaf haberi atlanır."""
+    entries = [
+        {"link": "https://x/1", "title": "Meteorolojiden altı şehir için sarı kodlu uyarı: Yarın sabah", "summary": SUM},
+        {"link": "https://x/2", "title": "Evinde günde 30 ekmek üreterek başladı. İşleri büyüttü şimdi", "summary": SUM},
+        {"link": "https://x/3", "title": "Mısır'da 3 bin yıllık firavun mezarı keşfedildi", "summary": SUM},
+    ]
+    pt = time.localtime(time.time() - 1800)
+    for e in entries:
+        e["published_parsed"] = pt
+
+    class _Feed:
+        def __init__(self, es):
+            self.entries = es
+
+    saved = (bot.RSS_SOURCES, bot.feedparser.parse, bot.fetch_live_market_snapshot)
+    try:
+        bot.RSS_SOURCES = [{"source": "NTV", "category": "İLGİNÇ", "url": "u", "tier": 1, "odd_only": True}]
+        bot.feedparser.parse = lambda url: _Feed(entries)
+        bot.fetch_live_market_snapshot = lambda: {}
+        out = bot.fetch_candidate_news(set())
+    finally:
+        bot.RSS_SOURCES, bot.feedparser.parse, bot.fetch_live_market_snapshot = saved
+    titles = [a["title"] for a in out]
+    assert titles == ["Mısır'da 3 bin yıllık firavun mezarı keşfedildi"], titles
+    assert out[0]["category"] == "İLGİNÇ"
 
 
 def test_constants():
