@@ -54,15 +54,10 @@
     "https://www.yenisafak.com/video/gundem/vanda-57lik-deprem-sonrasi-vatandaslar-kendini-disari-atti-o-anlar-kamerada-4884277",
     "https://www.bloomberght.com/yapay-zeka-sirketi-ajanlarini-anlamakta-zorlaniyor-3798322",
     "https://www.ekonomim.com/dunya/natodan-dev-sirketlere-savas-uyarisi-savas-hazirliklarina-baslayin-haberi-938666",
-    "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistanin-hava-saldirisinda-3-kisi-yasamini-yitirdi-967265.html"
+    "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistanin-hava-saldirisinda-3-kisi-yasamini-yitirdi-967265.html",
+    "https://www.milliyet.com.tr/teknoloji/anthropicin-claudea-getirdigi-yeni-kisitlama-teknoloji-dunyasinda-tepki-cekti-7726232"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "CNN Türk",
-      "title": "ASGARİ ÜCRET 2027 SON DAKİKA | Asgari Ücret Ne Zaman Açıklanacak? 2027 Asgari Ücret Zammı Ne Kadar Olacak? Asgari Ücret Tespit Komisyonu Toplanıyor!",
-      "d": "2026-12-20"
-    },
     {
       "category": "GÜNDEM",
       "source": "Milliyet",
@@ -177,6 +172,13 @@
       "title": "Husiler: Suudi Arabistan'ın hava saldırısında 3 kişi yaşamını yitirdi",
       "sum": "Husilere bağlı Al Masirah televizyonunun haberinde, Suudi Arabistan'a ait uçakların ülkenin güneyindeki Ed-Dali vilayetine bağlı Kataba ilçesinin Yeis köyünü hedef aldığı iddia edildi. Haberde, Muhammed Süfyan adlı vatandaşın ailesinin hede",
       "d": "2026-12-21"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "Milliyet",
+      "title": "Anthropic'in Claude'a getirdiği yeni kısıtlama teknoloji dünyasında tepki çekti",
+      "sum": "Anthropic'in, yapay zeka modellerinin kontrolsüz şekilde üretilmesinden doğacak risklerin önüne geçmek amacıyla uygulamaya koyacağını duyurduğu yeni tedbir, farklı tepkilere yol açtı. Önde gelen teknoloji şirketlerinden yetkililer ve kullan",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -202,21 +204,21 @@
     "2026-12-21": {
       "reels": 0,
       "posts": 0,
-      "stories": 0,
+      "stories": 1,
       "breaking": 1
     }
   },
   "last_post_iso": "2026-12-20T02:30:30.884515+03:00",
   "last_breaking_iso": "2026-12-21T07:01:52.284732+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "DÜNYA",
+  "last_source": "Milliyet",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
-    "DÜNYA"
+    "DÜNYA",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_left",
@@ -228,7 +230,8 @@
     "2026-12-20": [
       "original_am",
       "original_pm"
-    ]
+    ],
+    "2026-12-21": []
   },
   "token_check_date": "2026-12-21",
   "daily_summary_posted_dates": [
@@ -249,7 +252,8 @@
     "1045": 1797850016.472141,
     "1100": 1797850939.116431,
     "1115": 1797851754.003056,
-    "breaking-11": 1797852316.5057926
+    "breaking-11": 1797852316.5057926,
+    "1145": 1797853574.2778335
   },
   "account_guard": {
     "log": [
@@ -268,6 +272,10 @@
       [
         1797825912.5,
         "feed"
+      ],
+      [
+        1797854147.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -282,7 +290,7 @@
     "last_limit_hit": 1797825912.2,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797843709.9,
+      "ts": 1797853573.5,
       "usage": 1,
       "total": 100
     },
@@ -414,6 +422,12 @@
       "t": "Husiler: Suudi Arabistan'ın hava saldırısında 3 kişi yaşamını yitirdi",
       "s": "Husilere bağlı Al Masirah televizyonunun haberinde, Suudi Arabistan'a ait uçakların ülkenin güneyindeki Ed-Dali vilayetine bağlı Kataba ilçesinin Yeis köyünü hedef aldığı iddia edildi. Haberde, Muhammed Süfyan adlı vatandaşın ailesinin hede",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "Anthropic'in Claude'a getirdiği yeni kısıtlama teknoloji dünyasında tepki çekti",
+      "s": "Anthropic'in, yapay zeka modellerinin kontrolsüz şekilde üretilmesinden doğacak risklerin önüne geçmek amacıyla uygulamaya koyacağını duyurduğu yeni tedbir, farklı tepkilere yol açtı. Önde gelen teknoloji şirketlerinden yetkililer ve kullan",
+      "c": "TEKNOLOJİ"
     }
   ],
   "meta_api_calls": {
@@ -423,8 +437,8 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 9,
-      "other": 19,
+      "publish": 12,
+      "other": 20,
       "limit": 1
     }
   },
@@ -482,7 +496,9 @@
   "source_mix": {
     "2026-12-21": {
       "s:TRT Haber": 1,
-      "g:kamu": 1
+      "g:kamu": 1,
+      "s:Milliyet": 1,
+      "g:ana akım": 1
     }
   }
 }
