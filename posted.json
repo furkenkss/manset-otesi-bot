@@ -59,15 +59,10 @@
     "https://www.yenisafak.com/ekonomi/vanda-depremden-etkilenenler-icin-10-milyon-tl-kaynak-aktarildi-4884616",
     "https://www.ntv.com.tr/yasam/galeri-2-bin-400-yillik-antik-kentte-tarihi-mezarlar-cople-doldu-1756537",
     "https://www.hurriyet.com.tr/gundem/eski-aym-baskani-ozkayadan-cumhurbaskani-erdogana-veda-ziyareti-43421969",
-    "https://www.yenisafak.com/galeri/ekonomi/icisleri-bakanligi-personel-alimi-sonuclari-sorgulama-ekrani-1170-sozlesmeli-personel-alimi-sonuclari-aciklandi-4882524"
+    "https://www.yenisafak.com/galeri/ekonomi/icisleri-bakanligi-personel-alimi-sonuclari-sorgulama-ekrani-1170-sozlesmeli-personel-alimi-sonuclari-aciklandi-4882524",
+    "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Japonya'da 7,4'lük deprem, 8 büyüklüğünde deprem olasılığını 10'la çarptı",
-      "d": "2026-12-20"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -188,6 +183,13 @@
       "title": "İçişleri Bakanlığı personel alımı sonuçları sorgulama ekranı: 1170 sözleşmeli personel alımı sonuçları açıklandı",
       "sum": "İçişleri Bakanlığı'nın teşkilatlarında görevlendirmek üzere açtığı 1170 personel alımı için başvuru süreci 18 Aralık'ta sona ermişti. İçişleri Bakanlığı 1170 personel alımı sonuçları erişime açıldı. Adayların KPSS puanları ve tercihleri doğ",
       "d": "2026-12-21"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "TRT Haber",
+      "title": "Yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor",
+      "sum": "Eylül 2024'te geliştirilmeye başlanan WStatMap, internet sitesi ve mobil uygulaması üzerinden Türkiye ve dünyadaki meteoroloji istasyonlarının sıcaklık, yağış, rüzgar, bağıl nem ve basınç gibi gözlem verilerini dinamik harita üzerinde görün",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -211,23 +213,23 @@
       "originals": 1
     },
     "2026-12-21": {
-      "reels": 2,
+      "reels": 3,
       "posts": 2,
       "stories": 3,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-21T16:45:47.875179+03:00",
+  "last_post_iso": "2026-12-21T18:01:24.155787+03:00",
   "last_breaking_iso": "2026-12-21T07:01:52.284732+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "TRT Haber",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "DÜNYA",
     "TEKNOLOJİ",
     "GÜNDEM",
     "İLGİNÇ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_in",
@@ -268,7 +270,8 @@
     "0530": 1797859418.8293586,
     "1330": 1797860077.2625334,
     "1345": 1797860747.8755047,
-    "1415": 1797862574.3430414
+    "1415": 1797862574.3430414,
+    "1500": 1797865284.156171
   },
   "account_guard": {
     "log": [
@@ -315,6 +318,10 @@
       [
         1797862915.4,
         "story"
+      ],
+      [
+        1797865734.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -349,13 +356,18 @@
       [
         1797861419.1,
         "son 30 günde dolar ve euro"
+      ],
+      [
+        1797865734.9,
+        "yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ]
     }
   },
@@ -521,6 +533,12 @@
       "t": "İçişleri Bakanlığı personel alımı sonuçları sorgulama ekranı: 1170 sözleşmeli personel alımı sonuçları açıklandı",
       "s": "İçişleri Bakanlığı'nın teşkilatlarında görevlendirmek üzere açtığı 1170 personel alımı için başvuru süreci 18 Aralık'ta sona ermişti. İçişleri Bakanlığı 1170 personel alımı sonuçları erişime açıldı. Adayların KPSS puanları ve tercihleri doğ",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "Yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor",
+      "s": "Eylül 2024'te geliştirilmeye başlanan WStatMap, internet sitesi ve mobil uygulaması üzerinden Türkiye ve dünyadaki meteoroloji istasyonlarının sıcaklık, yağış, rüzgar, bağıl nem ve basınç gibi gözlem verilerini dinamik harita üzerinde görün",
+      "c": "TEKNOLOJİ"
     }
   ],
   "meta_api_calls": {
@@ -530,7 +548,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 38,
+      "publish": 43,
       "other": 22,
       "limit": 1
     }
@@ -588,8 +606,8 @@
   "channel_summary_sent": "2026-12-20",
   "source_mix": {
     "2026-12-21": {
-      "s:TRT Haber": 1,
-      "g:kamu": 1,
+      "s:TRT Haber": 2,
+      "g:kamu": 2,
       "s:Milliyet": 1,
       "g:ana akım": 3,
       "s:Yeni Şafak": 2,
@@ -607,5 +625,30 @@
   "video_quakes_done": [
     "afad:738308"
   ],
-  "media_licenses": []
+  "media_licenses": [
+    {
+      "at": "2026-12-21T15:08:54Z",
+      "context": "Yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor",
+      "provider": "coverr",
+      "id": "PUvIrVhDeV",
+      "page_url": "https://coverr.co/videos/evening-skyline-views-in-the-snowy-cityscape",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-21T15:08:54Z",
+      "context": "Yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor",
+      "provider": "coverr",
+      "id": "0RUCSMEscL",
+      "page_url": "https://coverr.co/videos/winter-gathering-at-dusk-friends-in-the-city",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
+    }
+  ],
+  "video_clips_used": [
+    "coverr:PUvIrVhDeV",
+    "coverr:0RUCSMEscL"
+  ]
 }
