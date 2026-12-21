@@ -163,6 +163,23 @@ def test_enrich_summary_skips_script():
     assert not bot._looks_like_code(real)
 
 
+def test_page_junk_falls_back_to_rss_summary():
+    """Sayfadan menü artığı gelirse RSS özeti kullanılır (NTV, 21.12.2026 örnek turu)."""
+    rss = ("Antalya'da UNESCO Dünya Mirası Geçici Listesi'nde yer alan Simena Antik Kenti'nde, Likya uygarlığından "
+           "kalan tarihi mezarlar ziyaretçilerin bıraktığı çöplerle doldu.")
+    junk = "Canlı İzle Son Dakika NTV Arama Aç Menüyü Aç Gündem Türkiye NTV Para Dünya Yaşam Spor&Skor Teknoloji Otomobil Eğitim"
+    a = art("2 bin 400 yıllık antik kentte tarihi mezarlar çöple doldu", cat="İLGİNÇ")
+    a["summary"] = rss
+    saved = bot.enrich_summary_from_url
+    try:
+        bot.enrich_summary_from_url = lambda link, cur, *x, **k: junk
+        if not bot.fit_clean_summary(junk, max_chars=180, wrap_width=38, max_lines=5):
+            got = bot.pick_verified_article([a], "", "", [], [], {}, tech_today=5, hour=15)
+            assert got is not None and got["summary"] == rss
+    finally:
+        bot.enrich_summary_from_url = saved
+
+
 def test_constants():
     for d in (bot.CATEGORY_ACCENT_COLORS, bot.CATEGORY_QUESTIONS, bot.CATEGORY_HASHTAGS, bot.CATEGORY_PIXABAY_QUERIES):
         assert "İLGİNÇ" in d

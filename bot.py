@@ -1771,7 +1771,14 @@ def pick_verified_article(candidates: list, last_source: str, last_category: str
         chosen = pick_next_article(pool_now, last_source, last_category, recent_categories, tech_today=tech_today, hour=hour,
                                    odd_today=odd_news.count_odd_today(today_items or [], _day))
         remaining.remove(chosen)
+        _rss_summary = chosen["summary"]
         chosen["summary"] = enrich_summary_from_url(chosen["link"], chosen["summary"])
+        # Sayfadan çekilen metin bozuksa (menü/çerez/script artığı) ve RSS özeti kartı taşıyorsa RSS özetine dön
+        if (chosen["summary"] != _rss_summary
+                and not fit_clean_summary(chosen["summary"], max_chars=180, wrap_width=38, max_lines=5)
+                and fit_clean_summary(_rss_summary, max_chars=180, wrap_width=38, max_lines=5)):
+            print(f"[ÖZET] Sayfa metni kullanılamadı, RSS özeti kullanılıyor: {chosen.get('title', '')[:60]}")
+            chosen["summary"] = _rss_summary
         if _is_duplicate_event_24h(chosen.get("title", ""), chosen.get("summary", ""), today_items):
             print(f"[DEDUPE-24H] Aynı olay/skor atlandı: {chosen.get('title','')[:70]}")
             continue
