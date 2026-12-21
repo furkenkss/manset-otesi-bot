@@ -690,7 +690,9 @@ def research_assistant_verify_and_enrich(article: dict, all_candidates: list) ->
         return False, "Spor haberi (@mansetotesispor alanına ait)"
     if article.get("source") in HIGH_BAR_TECH_SOURCES and article.get("trusted_corroborations", 0) < 1:
         return False, "Teknoloji blogu 1. kademe kaynakla doğrulanmadı"
-    if article.get("tier", 2) == 2 and article.get("corroborations", 1) < 2:
+    # İlginç haber doğası gereği tek kaynaktan gelir (Hürriyet/Milliyet yaşam akışı 2. kademe): tek kaynak kuralından muaf,
+    # verify_news_relevance ile aynı (eleme listesi odd_news'te katı)
+    if article.get("tier", 2) == 2 and article.get("corroborations", 1) < 2 and not odd_news.is_odd_article(article):
         # Çapraz kaynak taraması (araştırma asistanı aynı konuyu 1. kademede arar)
         art_kw = article.get("kw") or extract_keywords(title)
         matched = [

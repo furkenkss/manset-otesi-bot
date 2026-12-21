@@ -133,6 +133,14 @@ def test_odd_only_feed_filters():
     assert out[0]["category"] == "İLGİNÇ"
 
 
+def test_research_assistant_tier2_odd():
+    """2. kademe tek kaynaklı ilginç haber araştırma asistanında da elenmez (21.12.2026 örnek turunda eleniyordu)."""
+    odd = art("Dünyanın en iyi 10 hamur işi arasında 4 Türk lezzeti var", cat="İLGİNÇ", source="Hürriyet", tier=2, corr=1)
+    plain = art("Belediye yeni otopark projesini tanıttı", source="Hürriyet", tier=2, corr=1)
+    assert bot.research_assistant_verify_and_enrich(odd, [odd, plain])[0]
+    assert not bot.research_assistant_verify_and_enrich(plain, [odd, plain])[0]
+
+
 def test_constants():
     for d in (bot.CATEGORY_ACCENT_COLORS, bot.CATEGORY_QUESTIONS, bot.CATEGORY_HASHTAGS, bot.CATEGORY_PIXABAY_QUERIES):
         assert "İLGİNÇ" in d
