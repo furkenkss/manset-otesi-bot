@@ -64,15 +64,10 @@
     "https://www.ekonomim.com/ekonomi/hakan-guldag-is-dunyasinin-asgari-ucret-beklentisini-acikladi-bu-rakam-erken-secim-isareti-olur-haberi-938904",
     "https://www.aa.com.tr/tr/dunya/ateskesi-ihlal-eden-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi/4166312",
     "https://www.yenisafak.com/galeri/ekonomi/ocak-2027-emekli-zammi-icin-ilk-oranlar-cepte-ssk-bag-kur-ve-memur-emeklisinin-yeni-zam-tablosu-4884664",
-    "https://www.cumhuriyet.com.tr/turkiye/3-kilo-315-gram-esrar-ele-gecirildi-1-kisi-tutuklandi-2566989"
+    "https://www.cumhuriyet.com.tr/turkiye/3-kilo-315-gram-esrar-ele-gecirildi-1-kisi-tutuklandi-2566989",
+    "https://www.dunya.com/ekonomi/the-economist-2026nin-en-iyi-ekonomilerini-siraladi-turkiye-26nci-sirada-kaldi-haberi-851766"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Hürriyet",
-      "title": "İçişleri Bakanlığından deprem bölgesinde tamamlanan yollara ilişkin paylaşım: Vatandaşlarımızın güvenli yuvalarına erişimini sağlıyoruz",
-      "d": "2026-12-20"
-    },
     {
       "category": "DÜNYA",
       "source": "Hürriyet",
@@ -198,6 +193,13 @@
       "title": "3 kilo 315 gram esrar ele geçirildi: 1 kişi tutuklandı",
       "sum": "Iğdır’da uyuşturucu madde ticaretine yönelik düzenlenen operasyonda, bir araçta 3 kilo 315 gram esrar ele geçirildi. Gözaltına alınan şüpheli, çıkarıldığı mahkemece tutuklandı.",
       "d": "2026-12-21"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "The Economist, 2026'nın en iyi ekonomilerini sıraladı: Türkiye 26'ncı sırada kaldı",
+      "sum": "The Economist'in 38 ülkeyi ekonomik büyüme, borsa getirileri, çekirdek enflasyon, işsizlik ve bütçe dengesi üzerinden değerlendirdiği 2026 sıralamasında Slovenya ilk sırada yer aldı. Türkiye ise Finlandiya ile 26'ncılığı paylaşırken borsa p",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -223,22 +225,22 @@
     "2026-12-21": {
       "reels": 6,
       "posts": 3,
-      "stories": 5,
+      "stories": 6,
       "breaking": 3,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-21T20:45:52.325031+03:00",
   "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "TEKNOLOJİ",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "zoom_in",
@@ -288,7 +290,8 @@
     "1630": 1797870677.3365767,
     "0700": 1797871696.302832,
     "1700": 1797872510.3516042,
-    "1745": 1797875153.2573016
+    "1745": 1797875153.2573016,
+    "0815": 1797875530.0137918
   },
   "account_guard": {
     "log": [
@@ -363,6 +366,10 @@
       [
         1797875432.0,
         "feed"
+      ],
+      [
+        1797876084.0,
+        "story"
       ]
     ],
     "blocks": [],
@@ -625,6 +632,12 @@
       "t": "3 kilo 315 gram esrar ele geçirildi: 1 kişi tutuklandı",
       "s": "Iğdır’da uyuşturucu madde ticaretine yönelik düzenlenen operasyonda, bir araçta 3 kilo 315 gram esrar ele geçirildi. Gözaltına alınan şüpheli, çıkarıldığı mahkemece tutuklandı.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "The Economist, 2026'nın en iyi ekonomilerini sıraladı: Türkiye 26'ncı sırada kaldı",
+      "s": "The Economist'in 38 ülkeyi ekonomik büyüme, borsa getirileri, çekirdek enflasyon, işsizlik ve bütçe dengesi üzerinden değerlendirdiği 2026 sıralamasında Slovenya ilk sırada yer aldı. Türkiye ise Finlandiya ile 26'ncılığı paylaşırken borsa p",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -634,7 +647,7 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 75,
+      "publish": 78,
       "other": 27,
       "limit": 2
     }
@@ -705,10 +718,11 @@
       "s:NTV": 1,
       "s:Hürriyet": 1,
       "s:Ekonomim": 1,
-      "g:ekonomi": 1,
+      "g:ekonomi": 2,
       "s:Anadolu Ajansı": 1,
       "s:Cumhuriyet": 1,
-      "g:muhalif": 1
+      "g:muhalif": 1,
+      "s:Dünya": 1
     }
   },
   "video_specials": {
