@@ -73,7 +73,8 @@
     "https://www.dunya.com/gundem/ibb-yolsuzluk-davasinda-mutalaa-verildi-haberi-851781",
     "https://www.hurriyet.com.tr/gundem/karadenizdeki-notamin-ardindan-roketsandan-dikkat-ceken-paylasim-43422192",
     "https://www.sabah.com.tr/ekonomi/33-saatlik-kis-yolculugu-basladi-turistik-dogu-ekspresi-yeniden-raylarda-iste-2026-2027-bilet-ve-guzergah-takvimi-7726538",
-    "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-ekrem-imamoglu-icin-istenen-ceza-belli-oldu"
+    "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-ekrem-imamoglu-icin-istenen-ceza-belli-oldu",
+    "https://www.milliyet.com.tr/gundem/cekmekoyde-korku-dolu-anlar-seyir-halindeki-otomobilde-yangin-7726600"
   ],
   "today_items": [
     {
@@ -258,7 +259,7 @@
     "GÜNDEM",
     "EKONOMİ"
   ],
-  "last_music_style": "economy_clean",
+  "last_music_style": "world_ambient",
   "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -281,7 +282,7 @@
   "run_slots": {
     "1900": 1797879731.6027877,
     "1930": 1797881854.5423553,
-    "2010": 1797721139.8278148,
+    "2010": 1797883907.673634,
     "2045": 1797723030.8846948,
     "2105": 1797723886.8257842,
     "breaking-04": 1797825713.1037543,
@@ -428,8 +429,8 @@
     "last_limit_hit": 1797867140.4,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797879731.2,
-      "usage": 17,
+      "ts": 1797883903.7,
+      "usage": 21,
       "total": 100
     },
     "feed_pauses": [
@@ -741,7 +742,7 @@
     },
     "2026-12-21": {
       "publish": 106,
-      "other": 29,
+      "other": 30,
       "limit": 2
     }
   },
