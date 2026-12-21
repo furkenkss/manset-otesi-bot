@@ -63,15 +63,10 @@
     "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html",
     "https://www.ekonomim.com/ekonomi/hakan-guldag-is-dunyasinin-asgari-ucret-beklentisini-acikladi-bu-rakam-erken-secim-isareti-olur-haberi-938904",
     "https://www.aa.com.tr/tr/dunya/ateskesi-ihlal-eden-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi/4166312",
-    "https://www.yenisafak.com/galeri/ekonomi/ocak-2027-emekli-zammi-icin-ilk-oranlar-cepte-ssk-bag-kur-ve-memur-emeklisinin-yeni-zam-tablosu-4884664"
+    "https://www.yenisafak.com/galeri/ekonomi/ocak-2027-emekli-zammi-icin-ilk-oranlar-cepte-ssk-bag-kur-ve-memur-emeklisinin-yeni-zam-tablosu-4884664",
+    "https://www.cumhuriyet.com.tr/turkiye/3-kilo-315-gram-esrar-ele-gecirildi-1-kisi-tutuklandi-2566989"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Irak'tan ABD'li petrol devlerine cazip teklif: Hedef günlük 10 milyon varil",
-      "d": "2026-12-20"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -196,6 +191,13 @@
       "title": "Ocak 2027 emekli zammı için ilk oranlar cepte: SSK, Bağ-Kur ve memur emeklisinin yeni zam tablosu",
       "sum": "Emekli maaş zammı Ocak 2027 oranları için ilk veri TÜİK'ten geldi; SSK ve Bağ-Kur emeklileri yüzde 9,49'u, memur emeklileri ise yüzde 7,44'ü şimdiden garantiledi. Gözler 4 Ocak'ta netleşecek kesin rakamlara ve Bakan Vedat Işıkhan'ın sinyali",
       "d": "2026-12-21"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "3 kilo 315 gram esrar ele geçirildi: 1 kişi tutuklandı",
+      "sum": "Iğdır’da uyuşturucu madde ticaretine yönelik düzenlenen operasyonda, bir araçta 3 kilo 315 gram esrar ele geçirildi. Gözaltına alınan şüpheli, çıkarıldığı mahkemece tutuklandı.",
+      "d": "2026-12-21"
     }
   ],
   "daily_counts": {
@@ -219,27 +221,27 @@
       "originals": 1
     },
     "2026-12-21": {
-      "reels": 5,
+      "reels": 6,
       "posts": 3,
       "stories": 5,
       "breaking": 3,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-21T19:48:16.302354+03:00",
+  "last_post_iso": "2026-12-21T20:45:52.325031+03:00",
   "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "Cumhuriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "tech_synth",
-  "last_motion_style": "pan_right",
+  "last_music_style": "world_ambient",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -285,7 +287,8 @@
     "breaking-16": 1797868936.8758242,
     "1630": 1797870677.3365767,
     "0700": 1797871696.302832,
-    "1700": 1797872510.3516042
+    "1700": 1797872510.3516042,
+    "1745": 1797875153.2573016
   },
   "account_guard": {
     "log": [
@@ -356,6 +359,10 @@
       [
         1797872886.2,
         "story"
+      ],
+      [
+        1797875432.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -369,8 +376,8 @@
     "last_limit_hit": 1797867140.4,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797870676.9,
-      "usage": 10,
+      "ts": 1797875152.3,
+      "usage": 13,
       "total": 100
     },
     "feed_pauses": [
@@ -408,6 +415,10 @@
       [
         1797872210.1,
         "ateşkesi ihlal eden i̇srail'in gazze'deki saldırılarında bugün ölenlerin sayısı 11'e yükseldi"
+      ],
+      [
+        1797875432.0,
+        "3 kilo 315 gram esrar ele geçirildi: 1 kişi tutuklandı"
       ]
     ],
     "recent_variants": {
@@ -416,7 +427,8 @@
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ]
     },
     "feed_pause_until": 1797877940.8
@@ -607,6 +619,12 @@
       "t": "Ocak 2027 emekli zammı için ilk oranlar cepte: SSK, Bağ-Kur ve memur emeklisinin yeni zam tablosu",
       "s": "Emekli maaş zammı Ocak 2027 oranları için ilk veri TÜİK'ten geldi; SSK ve Bağ-Kur emeklileri yüzde 9,49'u, memur emeklileri ise yüzde 7,44'ü şimdiden garantiledi. Gözler 4 Ocak'ta netleşecek kesin rakamlara ve Bakan Vedat Işıkhan'ın sinyali",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "3 kilo 315 gram esrar ele geçirildi: 1 kişi tutuklandı",
+      "s": "Iğdır’da uyuşturucu madde ticaretine yönelik düzenlenen operasyonda, bir araçta 3 kilo 315 gram esrar ele geçirildi. Gözaltına alınan şüpheli, çıkarıldığı mahkemece tutuklandı.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -616,8 +634,8 @@
       "limit": 2
     },
     "2026-12-21": {
-      "publish": 70,
-      "other": 26,
+      "publish": 75,
+      "other": 27,
       "limit": 2
     }
   },
@@ -688,7 +706,9 @@
       "s:Hürriyet": 1,
       "s:Ekonomim": 1,
       "g:ekonomi": 1,
-      "s:Anadolu Ajansı": 1
+      "s:Anadolu Ajansı": 1,
+      "s:Cumhuriyet": 1,
+      "g:muhalif": 1
     }
   },
   "video_specials": {
