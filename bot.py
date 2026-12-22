@@ -7,6 +7,7 @@ import random
 import re
 import struct
 import subprocess
+import socket
 import sys
 import textwrap
 import time
@@ -1722,6 +1723,8 @@ def score_article(article: dict, now_ts: float) -> int:
 
 
 def fetch_candidate_news(posted_urls: set):
+    # feedparser'ın kendi zaman aşımı yok: yanıt vermeyen tek bir site turu dakikalarca kilitlemesin
+    socket.setdefaulttimeout(20)
     raw_items = []
     now_ts = time.time()
     market = fetch_live_market_snapshot()
@@ -3821,6 +3824,7 @@ def run_original_mode(data: dict, now_tr: datetime, guard_wait: int = 0) -> None
 # ==========================================================
 import video_reels
 import data_reels
+import gunluk_seri
 
 NEWS_VIDEO_BRAND = {"label": "MANŞET ÖTESİ", "handle": "@manset.otesi"}
 _SPACE_RE = re.compile(r"\b(?:uzay|nasa|astronot|roket|uydu|mars|ay'a|ay yüzeyi|güneş tutulması|ay tutulması|gezegen|galaksi|teleskop|meteor|kuyruklu yıldız)")
@@ -3921,6 +3925,54 @@ def _fx_chart_due(data: dict, now_tr: datetime) -> bool:
     return (now_tr.date() - last_day).days >= FX_CHART_MIN_DAYS
 
 
+def _publish_daily_series(kind: str, items: list, now_tr: datetime, data: dict, brand: dict) -> bool:
+    """Bölümü çizer ve yayınlar; bölüm numarası ve kilit yalnız yayın başarılıysa ilerler."""
+    if not items:
+        print("[SERİ] Bugün 3 sağlam madde çıkmadı; tur normal akışla sürüyor.")
+        save_posted(data)
+        return False
+    no = gunluk_seri.next_no(data)
+    res = video_reels.render_data_reel(
+        gunluk_seri.render_series_reel, OUTPUT_REEL, data=data, profile=kind, synth_wav_fn=_video_synth_wav,
+        duration=gunluk_seri.DURATION, kind=kind, items=items, no=no, date_str=gunluk_seri.date_tr(now_tr), brand=brand)
+    if not res:
+        save_posted(data)
+        return False
+    cfg = gunluk_seri.SERIES[kind]
+    follow_outro.set_next_reason(cfg["outro"])
+    cap = gunluk_seri.build_caption(kind, items, no, now_tr, cfg["follow"][no % len(cfg["follow"])])
+    if not _publish_video_special(data, now_tr, cap, res, f"seri {no}"):
+        return False
+    gunluk_seri.mark_done(data, now_tr, items)
+    save_posted(data)
+    write_step_summary("REEL - GÜNLÜK SERİ", f"{cfg['caption']} (Bölüm {no})", " | ".join(i["head"] for i in items))
+    return True
+
+
+def try_daily_series_reel(now_tr: datetime, data: dict, demo: bool = False) -> bool:
+    """Günlük seri "CEBİNE DOKUNAN 3 GELİŞME" (gunluk_seri.py): akşam bir Reels turunun yerine geçer.
+    3 sağlam madde yoksa ya da üretim/kurul başarısızsa False: tur normal haber Reels'iyle sürer."""
+    if not demo and not gunluk_seri.due(data, now_tr, "news"):
+        return False
+    gunluk_seri.note_try(data, now_tr)
+
+    def _prepare(art):
+        if _is_duplicate_event_24h(art["title"], art.get("summary", ""), data.get("today_items", [])):
+            return False  # aynı olay zaten paylaşıldı; paylaşılan sürümü havuzda var
+        art["summary"] = enrich_summary_from_url(art["link"], art["summary"], title=art.get("title", ""))
+        if not verify_news_relevance(art):
+            return False
+        apply_neutral_title(art)
+        return True
+
+    items = gunluk_seri.pick_episode(
+        "news", data, now_tr, fetch_fresh=lambda: fetch_candidate_news(set()), prepare=_prepare,
+        enrich=lambda link, summ, title: enrich_summary_from_url(link, summ, title=title),
+        is_world=local_focus.is_world, generate=generate_content,
+        filler=lambda: gunluk_seri.fx_item(video_reels.fetch_fx_history("USD", 30), video_reels.fetch_fx_history("EUR", 30)))
+    return _publish_daily_series("news", items, now_tr, data, dict(NEWS_VIDEO_BRAND, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"]))
+
+
 def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
     """Reels turunda sırayla: taze büyük deprem haritası > günlük deprem özeti (19-23) > dolar/euro grafiği
     (hafta içi 11-16, 30 günde bir) > günün manşetleri geri sayımı (21-02). Diğerleri günde bir kez; toplam günde en çok 3."""
@@ -3930,13 +3982,14 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
     for k in [k for k in vs if k < (now_tr - timedelta(days=6)).strftime("%Y-%m-%d")]:
         vs.pop(k, None)
     done = vs.setdefault(day, [])
+    series_due = gunluk_seri.due(data, now_tr, "news")
     if len(done) >= MAX_DAILY_VIDEO_SPECIALS:
-        return False
+        return series_due and try_daily_series_reel(now_tr, data)  # seri günlük özel video sınırına takılmaz
     h = now_tr.hour
     brand = dict(NEWS_VIDEO_BRAND, accent=CATEGORY_ACCENT_COLORS["GÜNDEM"])
 
     # 1-2. Deprem haritası
-    want_daily = 19 <= h <= 23 and "quake_daily" not in done
+    want_daily = 19 <= h <= 23 and "quake_daily" not in done and not series_due  # seri önce; özet sonraki tura kalır
     quakes, src = video_reels.fetch_recent_quakes(hours=24, min_mag=3.0)
     if quakes:
         seen = set(data.get("video_quakes_done", []))
@@ -3982,6 +4035,10 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
                 return True
             save_posted(data)
 
+    # Günlük seri: taze büyük deprem uyarısından sonra, diğer özel videolardan önce
+    if series_due and try_daily_series_reel(now_tr, data):
+        return True
+
     # 3. Dolar/Euro grafiği (Avrupa Merkez Bankası referans kurları)
     if now_tr.weekday() < 5 and 11 <= h <= 16 and fx_due and "fx_chart" not in done:
         usd = video_reels.fetch_fx_history("USD", 30)
@@ -4014,7 +4071,8 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
 
     # 4. Günün manşetleri: hızlı geçişli geri sayım (her madde ayrı telifsiz klip)
     if (h >= 21 or h <= 2) and "day_list" not in done:
-        items = [it for it in data.get("today_items", [])[-8:] if it.get("title")]
+        # Seride çıkan yeni haberler ("seri") aynı gece listede ikinci kez gösterilmez
+        items = [it for it in [x for x in data.get("today_items", []) if not x.get("seri")][-8:] if it.get("title")]
         items = list({it["title"]: it for it in items}.values())[-5:][::-1]
         if len(items) >= 4:
             done.append("day_list")
@@ -4051,6 +4109,12 @@ def main():
 
     data = load_posted()
     account_guard.bind(data, POSTED_FILE)
+    if FORCE_MODE == "seri":  # yalnız deneme modu: günün seri bölümünü saatten bağımsız üretir
+        if not DRY_RUN:
+            print("::error::seri modu yalnız deneme modunda (dry_run) çalışır; canlıda seri akşam Reels turunda kendiliğinden çıkar.")
+        elif not try_daily_series_reel(now_tr, data, demo=True):
+            print("::warning::Deneme: seri bölümü üretilemedi.")
+        return
     try:
         account_guard.note_token(IG_ACCESS_TOKEN)
     except Exception as e:
