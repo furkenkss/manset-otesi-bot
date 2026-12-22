@@ -93,17 +93,10 @@
     "https://www.bloomberght.com/teb-sendikasyon-kredisini-yukseltti-3798502",
     "https://www.cumhuriyet.com.tr/turkiye/bobrek-nakli-basvurularindaki-usulsuzluk-ortaya-cikti-istanbul-da-iki-hastanede-8-gozalti-2567197",
     "https://tr.euronews.com/2026/12/22/belgrad-belediye-baskani-mal-varligini-beyan-etmedigi-nedeniyle-gozaltina-alindi",
-    "https://www.sozcu.com.tr/2027-asgari-ucrette-3-toplanti-basladi-milyonlarca-calisanin-gozu-cikacak-rakamda-p392765"
+    "https://www.sozcu.com.tr/2027-asgari-ucrette-3-toplanti-basladi-milyonlarca-calisanin-gozu-cikacak-rakamda-p392765",
+    "https://www.aa.com.tr/tr/ekonomi/tim-baskani-gultepe-avrupa-parlamentosunun-made-in-eu-kararini-degerlendirdi/4167351"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sabah",
-      "title": "I İBB Davası'nda gelişme: 134 ayrı eylem. İmamoğlu için istenen ceza belli oldu",
-      "title_orig": "I İBB Davası'nda flaş gelişme: 134 ayrı eylem! İmamoğlu için istenen ceza belli oldu!",
-      "sum": "Son Dakika Haberleri... İBB Davası kapsamında tutuklu bulunan Ekrem İmamoğlu hakkında 134 ayrı suçtan hapis cezası istendi. Devamı için tıklayınız",
-      "d": "2026-12-21"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -239,6 +232,13 @@
       "title": "2027 asgari ücrette 3. toplantı başladı: Milyonlarca çalışanın gözü çıkacak rakamda",
       "sum": "Asgari Ücret Tespit Komisyonu'nun 2027 yılında geçerli olacak yeni asgari ücreti belirlemek üzere merakla beklenen 3. toplantısı başladı. İlk iki oturumda ekonomik verilerin masaya yatırılmasının ardından tüm gözler bu kritik görüşmeden çık",
       "d": "2026-12-22"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "TİM Başkanı Gültepe, Avrupa Parlamentosunun \"Made in EU\" kararını değerlendirdi",
+      "sum": "TİM Başkanı Gültepe, AP'nin \"Made in EU\" düzenlemesine ilişkin, Türkiye'nin 30 yıldır Gümrük Birliği’nin ortağı olduğunu hatırlatarak \"Bugün Türkiye’yi bu ekosistemin dışında tutacak her adım, Avrupa sanayisinin rekabet gücünü zayıflatacakt",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -271,21 +271,21 @@
     "2026-12-22": {
       "reels": 8,
       "posts": 4,
-      "stories": 5,
+      "stories": 6,
       "breaking": 3
     }
   },
   "last_post_iso": "2026-12-22T16:46:17.487647+03:00",
   "last_breaking_iso": "2026-12-22T16:46:17.487647+03:00",
-  "last_source": "Sözcü",
-  "last_category": "GÜNDEM",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_in",
@@ -329,7 +329,7 @@
     "0530": 1797917463.176408,
     "1330": 1797946302.5965922,
     "1345": 1797947177.4881206,
-    "1415": 1797862574.3430414,
+    "1415": 1797948978.7283087,
     "1500": 1797865284.156171,
     "1545": 1797867977.142372,
     "breaking-16": 1797868936.8758242,
@@ -522,6 +522,10 @@
       [
         1797947723.6,
         "feed"
+      ],
+      [
+        1797949592.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -653,12 +657,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "Üreme hücreleri ticareti operasyonu: 4 tutuklama",
-      "s": "",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-20",
       "t": "İran'dan ABD'ye uyarı! 'Çocuklarınızın hayatı tehlikeye girer'",
@@ -952,6 +950,12 @@
       "t": "2027 asgari ücrette 3. toplantı başladı: Milyonlarca çalışanın gözü çıkacak rakamda",
       "s": "Asgari Ücret Tespit Komisyonu'nun 2027 yılında geçerli olacak yeni asgari ücreti belirlemek üzere merakla beklenen 3. toplantısı başladı. İlk iki oturumda ekonomik verilerin masaya yatırılmasının ardından tüm gözler bu kritik görüşmeden çık",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "TİM Başkanı Gültepe, Avrupa Parlamentosunun \"Made in EU\" kararını değerlendirdi",
+      "s": "TİM Başkanı Gültepe, AP'nin \"Made in EU\" düzenlemesine ilişkin, Türkiye'nin 30 yıldır Gümrük Birliği’nin ortağı olduğunu hatırlatarak \"Bugün Türkiye’yi bu ekosistemin dışında tutacak her adım, Avrupa sanayisinin rekabet gücünü zayıflatacakt",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -966,7 +970,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 83,
+      "publish": 86,
       "other": 22,
       "limit": 2
     }
@@ -1058,7 +1062,9 @@
       "s:Sabah": 1,
       "s:Diken": 1,
       "s:Bloomberg HT": 1,
-      "s:Cumhuriyet": 1
+      "s:Cumhuriyet": 1,
+      "s:Anadolu Ajansı": 1,
+      "g:kamu": 1
     }
   },
   "video_specials": {
@@ -1175,7 +1181,7 @@
   "son_denetim": {
     "gunler": {
       "2026-12-22": {
-        "onay": 4
+        "onay": 5
       }
     }
   }
