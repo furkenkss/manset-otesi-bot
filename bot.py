@@ -3864,6 +3864,7 @@ def run_original_mode(data: dict, now_tr: datetime, guard_wait: int = 0) -> None
 # ==========================================================
 import video_reels
 import data_reels
+import asgari_ucret
 import gunluk_seri
 
 NEWS_VIDEO_BRAND = {"label": "MANŞET ÖTESİ", "handle": "@manset.otesi"}
@@ -4013,6 +4014,41 @@ def try_daily_series_reel(now_tr: datetime, data: dict, demo: bool = False) -> b
     return _publish_daily_series("news", items, now_tr, data, dict(NEWS_VIDEO_BRAND, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"]))
 
 
+def run_asgari_ucret(now_tr: datetime, data: dict) -> bool:
+    """Asgari ücret özel Reels'i (asgari_ucret.py). ASGARI_NET boşsa toplantı, doluysa SON DAKİKA sonuç Reels'i.
+    Her tür bir kez yayınlanır; kilit yalnız yayın başarılıysa yazılır."""
+    net = os.environ.get("ASGARI_NET", "").strip()
+    kind = "sonuc" if net else "toplanti"
+    state = data.setdefault(asgari_ucret.STATE_KEY, {})
+    if not DRY_RUN:
+        if state.get(kind):
+            print(f"Asgari ücret Reels'i ({kind}) zaten yayınlandı: {state[kind]}")
+            return False
+        if kind == "toplanti" and not asgari_ucret.meeting_open(now_tr):
+            print("::warning::Toplantı saati geçti; toplantı Reels'i yayınlanmıyor.")
+            return False
+        if not account_guard_gate("reel", now_tr)[0]:
+            return False
+    content = asgari_ucret.result_content(net) if net else asgari_ucret.MEETING
+    accent = ACCENT_RED if net else CATEGORY_ACCENT_COLORS["EKONOMİ"]
+    res = video_reels.render_data_reel(
+        asgari_ucret.render_reel, OUTPUT_REEL, data=data, profile="news", synth_wav_fn=_video_synth_wav,
+        duration=asgari_ucret.duration_of(content), content=content, brand=dict(NEWS_VIDEO_BRAND, accent=accent))
+    if not res:
+        return False
+    follow_outro.set_next_reason(content["outro"])
+    if not _publish_video_special(data, now_tr, content["caption"], res, f"asgari ücret {kind}"):
+        return False
+    state[kind] = now_tr.isoformat()
+    if net:  # toplantı kaydı girmez: 24 saatlik tekrar kilidi kararın kendi haberini de engellerdi
+        data.setdefault("today_items", []).append({
+            "category": "EKONOMİ", "source": "Manşet Ötesi", "title": content["title"], "sum": content["summary"],
+            "d": now_tr.strftime("%Y-%m-%d")})
+    save_posted(data)
+    write_step_summary("REEL - ASGARİ ÜCRET", content["title"], kind)
+    return True
+
+
 def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
     """Reels turunda sırayla: taze büyük deprem haritası > günlük deprem özeti (19-23) > dolar/euro grafiği
     (hafta içi 11-16, 30 günde bir) > günün manşetleri geri sayımı (21-02). Diğerleri günde bir kez; toplam günde en çok 3."""
@@ -4160,6 +4196,11 @@ def main():
         account_guard.note_token(IG_ACCESS_TOKEN)
     except Exception as e:
         print(f"Token parmak izi kontrolü atlandı: {e}")
+    if FORCE_MODE == "asgari_ucret":  # yalnız elle: toplantı ya da sonuç Reels'i
+        if not run_asgari_ucret(now_tr, data):
+            print("::error::Asgari ücret Reels'i yayınlanmadı.")
+            sys.exit(1)
+        return
     # Tur sonunda (sys.exit dahil) Meta API çağrı sayısını logla ve posted.json > meta_api_calls'a işle
     atexit.register(lambda: account_guard.log_api_summary(persist=not DRY_RUN))
     _report_before = data.get("daily_report_sent")

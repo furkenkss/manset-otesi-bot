@@ -56,6 +56,12 @@ on:
           - breaking
           - original
           - seri  # yalnız dry_run ile: günlük seri Reels bölümü denemesi
+          - asgari_ucret  # asgari_net boşsa toplantı, doluysa sonuç Reels'i
+      asgari_net:
+        description: 'Yalnız asgari_ucret: resmi açıklanan NET tutar (ör. 33.500,50); boşsa toplantı Reels''i'
+        required: false
+        default: ''
+        type: string
       slot:
         description: 'Zamanlı tetikleme slotu (cron-job.org doldurur; elle çalıştırırken BOŞ bırak)'
         required: false
@@ -165,6 +171,7 @@ jobs:
           GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION }}
           MEDIA_BLOCKLIST_SOURCES: ${{ vars.MEDIA_BLOCKLIST_SOURCES }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+          ASGARI_NET: ${{ inputs.asgari_net }}
         run: python bot.py
 
       - name: Deneme çıktılarını media dalına koy
