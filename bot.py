@@ -1088,6 +1088,29 @@ def _looks_like_code(txt: str) -> bool:
     return bool(_CODE_LIKE_RE.search(t)) or sum(t.count(c) for c in "{};") >= 4
 
 
+def _word_stems(text: str) -> set:
+    return {w[:5] for w in re.findall(r"[a-zçğıöşüâîû]{4,}", _tr_lower(text))}
+
+
+def _drop_unrelated_paragraphs(paras: list, reference: str) -> list:
+    """Haber gövdesi yerine sayfadaki BAŞKA haberlerin metni gelmesin (AA'nın yalnız tablo görseli olan sayfasında
+    "Süper Lig'de görünüm" kartına Konya'daki bina enkazı özeti yazılmıştı, 22.12.2026). Başlık/RSS özetiyle en az
+    2 ortak sözcüğü olan ilk paragrafa kadar olanlar atılır; hiçbiri uymuyorsa boş döner (RSS özeti kalır)."""
+    ref = _word_stems(reference)
+    if len(ref) < 3:
+        return paras  # karşılaştırmaya yetecek sözcük yok
+    for i, p in enumerate(paras):
+        if len(_word_stems(p) & ref) >= 2:
+            return paras[i:]
+    return []
+
+
+def _page_title(page: str) -> str:
+    m = (re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content="(.*?)"', page, flags=re.I | re.S)
+         or re.search(r"<title[^>]*>(.*?)</title>", page, flags=re.I | re.S))
+    return clean_html(m.group(1)) if m else ""
+
+
 def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 900) -> str:
     """Caption için detaylı metin ve görsel için temiz cümleler sağlamak üzere haber sayfasından tam paragrafları çeker."""
     clean = (current_summary or "").strip()
@@ -1115,8 +1138,11 @@ def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 9
                     continue
                 if len(txt) >= 45 and not any(x in txt.lower() for x in ("abone ol", "çerez", "cookie", "reklam", "gizlilik", "tüm hakları", "ilginizi çekebilir", "içerikten görseller")):
                     collected.append(txt)
-                    if len(" ".join(collected)) >= min_target:
+                    if len(" ".join(collected)) >= min_target * 2:
                         break
+            collected = _drop_unrelated_paragraphs(collected, f"{_page_title(r.text)} {clean}")
+            while len(collected) > 1 and len(" ".join(collected[:-1])) >= min_target:
+                collected.pop()
             if collected:
                 return " ".join(collected)
             # <p> bulunamazsa meta description / og:description dene
