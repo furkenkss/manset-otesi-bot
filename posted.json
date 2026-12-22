@@ -104,17 +104,10 @@
     "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-967515.html",
     "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-22-aralik-2026/4167451",
     "https://shiftdelete.net/yapay-zeka-gundemi-chatgpt-skydive-siri-ai-sdntv",
-    "https://www.sozcu.com.tr/2027-asgari-ucretin-detaylari-belli-oldu-p392822"
+    "https://www.sozcu.com.tr/2027-asgari-ucretin-detaylari-belli-oldu-p392822",
+    "https://www.dunya.com/ekonomi/ekonomiye-25-milyar-dolarlik-tiktok-katkisi-haberi-851877"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "Sözcü",
-      "title": "Kademeli emeklilik için Meclis'e kanun teklifi sunuldu",
-      "title_orig": "Kademeli emeklilik için Meclis'e kanun teklifi sunuldu!",
-      "sum": "CHP Niğde Milletvekili Ömer Fethi Gürer, kademeli emeklilik düzenlemesi için hazırladığı kanun teklifini TBMM Başkanlığına sundu. Gürer, emeklilikte 1 günlük fark nedeniyle 17 yıl beklemek zorunda kalan vatandaşların mağduriyetinin giderilm",
-      "d": "2026-12-22"
-    },
     {
       "category": "İLGİNÇ",
       "source": "Euronews Türkçe",
@@ -249,6 +242,13 @@
       "title": "2027 asgari ücretin işverene maliyeti belli oldu",
       "sum": "Çalışma ve Sosyal Güvenlik Bakanlığı Çalışma Genel Müdürlüğü 2027 yılı asgari ücret hesaplama tablosunu paylaştı. Buna göre, yeni yılda geçerli olacak asgari ücretin brüt tutarı 42 bin 966 lira, net tutarı ise 36 bin 521,10 lira olarak beli",
       "d": "2026-12-22"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Ekonomiye 2,5 milyar dolarlık TikTok katkısı",
+      "sum": "Türkiye'ye yönelik TikTok’un ekonomik ve sosyal etki raporu açıklandı. Raporda, platform aracılığıyla gerçekleşen faaliyetlerin Türkiye ekonomisine 2,5 milyar dolarlık brüt GSYH katkı, 33 binden fazla tam zamanlı işe eşdeğer istihdam sağlad",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -286,22 +286,22 @@
     },
     "2026-12-23": {
       "reels": 0,
-      "posts": 0,
+      "posts": 1,
       "stories": 1,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-22T23:59:53.754872+03:00",
+  "last_post_iso": "2026-12-23T00:57:09.634836+03:00",
   "last_breaking_iso": "2026-12-23T00:11:07.633991+03:00",
-  "last_source": "Sözcü",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_in",
@@ -368,7 +368,8 @@
     "breaking-08": 1797926521.105311,
     "breaking-10": 1797933721.350513,
     "breaking-12": 1797941564.9797888,
-    "breaking-14": 1797948122.2619588
+    "breaking-14": 1797948122.2619588,
+    "1715": 1797976629.6358824
   },
   "account_guard": {
     "log": [
@@ -587,6 +588,10 @@
       [
         1797974393.2,
         "story"
+      ],
+      [
+        1797976872.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -619,10 +624,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797888195.1,
-        "konya'da 5 katlı bina çöktü"
-      ],
       [
         1797893453.2,
         "sağlık bakanlığı 8 bin 939 işçi alacak"
@@ -682,16 +683,20 @@
       [
         1797973793.9,
         "yapay zeka gündemini konuştuk: chatgpt skydive ve siri ai"
+      ],
+      [
+        1797976872.3,
+        "ekonomiye 2,5 milyar dolarlık tiktok katkısı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -707,12 +712,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "ABD’li meclis üyesinden çok konuşulacak iddia: İsrail lobisi 30 milyon dolar harcadı",
-      "s": "",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-20",
       "t": "Eli kanlı Netanyahu'nun siyasi enkazında protesto nöbeti",
@@ -1006,6 +1005,12 @@
       "t": "2027 asgari ücretin işverene maliyeti belli oldu",
       "s": "Çalışma ve Sosyal Güvenlik Bakanlığı Çalışma Genel Müdürlüğü 2027 yılı asgari ücret hesaplama tablosunu paylaştı. Buna göre, yeni yılda geçerli olacak asgari ücretin brüt tutarı 42 bin 966 lira, net tutarı ise 36 bin 521,10 lira olarak beli",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Ekonomiye 2,5 milyar dolarlık TikTok katkısı",
+      "s": "Türkiye'ye yönelik TikTok’un ekonomik ve sosyal etki raporu açıklandı. Raporda, platform aracılığıyla gerçekleşen faaliyetlerin Türkiye ekonomisine 2,5 milyar dolarlık brüt GSYH katkı, 33 binden fazla tam zamanlı işe eşdeğer istihdam sağlad",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1025,7 +1030,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 8,
+      "publish": 13,
       "other": 2
     }
   },
@@ -1125,7 +1130,9 @@
     },
     "2026-12-23": {
       "s:Sözcü": 1,
-      "g:muhalif": 1
+      "g:muhalif": 1,
+      "s:Dünya": 1,
+      "g:ekonomi": 1
     }
   },
   "video_specials": {
@@ -1264,6 +1271,26 @@
       "author": "lazarosv",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-22T22:01:12Z",
+      "context": "Ekonomiye 2,5 milyar dolarlık TikTok katkısı",
+      "provider": "coverr",
+      "id": "BEOMlQMvyG",
+      "page_url": "https://coverr.co/videos/a-trader-appearing-upset-while-analyzing-a-candlestick-chart-beomlqmvyg",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-22T22:01:12Z",
+      "context": "Ekonomiye 2,5 milyar dolarlık TikTok katkısı",
+      "provider": "pixabay",
+      "id": "349085",
+      "page_url": "https://pixabay.com/videos/id-349085/",
+      "author": "MuhammadAhmad10",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -1278,7 +1305,9 @@
     "pixabay:307864",
     "pixabay:14907",
     "pixabay:296958",
-    "pixabay:395264"
+    "pixabay:395264",
+    "coverr:BEOMlQMvyG",
+    "pixabay:349085"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1291,7 +1320,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 2
+        "onay": 3
       }
     }
   },
