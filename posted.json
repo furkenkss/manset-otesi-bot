@@ -272,13 +272,13 @@
       "originals": 1
     },
     "2026-12-22": {
-      "reels": 11,
+      "reels": 12,
       "posts": 4,
       "stories": 9,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-22T20:48:55.006928+03:00",
+  "last_post_iso": "2026-12-22T20:51:29.764383+03:00",
   "last_breaking_iso": "2026-12-22T18:46:40.150809+03:00",
   "last_source": "Yeni Şafak",
   "last_category": "GÜNDEM",
@@ -339,7 +339,7 @@
     "1630": 1797957088.962668,
     "0700": 1797922878.269573,
     "1700": 1797958921.9442425,
-    "1745": 1797875153.2573016,
+    "1745": 1797961889.7648728,
     "0815": 1797927381.2818627,
     "breaking-18": 1797876168.7602508,
     "0830": 1797928280.4631536,
@@ -553,6 +553,10 @@
       [
         1797961824.2,
         "feed"
+      ],
+      [
+        1797962542.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -585,10 +589,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797875432.0,
-        "3 kilo 315 gram esrar ele geçirildi: 1 kişi tutuklandı"
-      ],
       [
         1797877274.3,
         "402 internet sitesine erişim engeli getirildi"
@@ -656,16 +656,20 @@
       [
         1797961824.2,
         "son daki̇ka: 2027 asgari ücreti net 36.521 tl oldu."
+      ],
+      [
+        1797962542.6,
+        "son 24 saatte 5 deprem"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et."
@@ -993,7 +997,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 110,
+      "publish": 115,
       "other": 25,
       "limit": 2
     }
@@ -1099,7 +1103,8 @@
     ],
     "2026-12-22": [
       "day_list",
-      "fx_chart"
+      "fx_chart",
+      "quake_daily"
     ]
   },
   "video_quakes_done": [
@@ -1228,7 +1233,7 @@
   "son_denetim": {
     "gunler": {
       "2026-12-22": {
-        "onay": 11
+        "onay": 12
       }
     }
   },
