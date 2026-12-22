@@ -94,16 +94,10 @@
     "https://www.cumhuriyet.com.tr/turkiye/bobrek-nakli-basvurularindaki-usulsuzluk-ortaya-cikti-istanbul-da-iki-hastanede-8-gozalti-2567197",
     "https://tr.euronews.com/2026/12/22/belgrad-belediye-baskani-mal-varligini-beyan-etmedigi-nedeniyle-gozaltina-alindi",
     "https://www.sozcu.com.tr/2027-asgari-ucrette-3-toplanti-basladi-milyonlarca-calisanin-gozu-cikacak-rakamda-p392765",
-    "https://www.aa.com.tr/tr/ekonomi/tim-baskani-gultepe-avrupa-parlamentosunun-made-in-eu-kararini-degerlendirdi/4167351"
+    "https://www.aa.com.tr/tr/ekonomi/tim-baskani-gultepe-avrupa-parlamentosunun-made-in-eu-kararini-degerlendirdi/4167351",
+    "https://www.hurriyet.com.tr/teknoloji/bilim-uskup-kapilarini-acti-43422904"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "İBB yolsuzluk davasında mütalaa verildi",
-      "sum": "İBB'ye yönelik davada duruşma savcısı, esas hakkındaki 1.234 sayfalık mütalaasını mahkemeye sundu. Mütalaada Ekrem İmamoğlu'nun \"suç örgütü lideri\" olduğu iddia edilirken, sanıkların mütalaaya karşı savunmaları 4 Ocak'ta başlayacak.",
-      "d": "2026-12-21"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -239,6 +233,13 @@
       "title": "TİM Başkanı Gültepe, Avrupa Parlamentosunun \"Made in EU\" kararını değerlendirdi",
       "sum": "TİM Başkanı Gültepe, AP'nin \"Made in EU\" düzenlemesine ilişkin, Türkiye'nin 30 yıldır Gümrük Birliği’nin ortağı olduğunu hatırlatarak \"Bugün Türkiye’yi bu ekosistemin dışında tutacak her adım, Avrupa sanayisinin rekabet gücünü zayıflatacakt",
       "d": "2026-12-22"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "Hürriyet",
+      "title": "Bilim Üsküp kapılarını açtı",
+      "sum": "HABER MERKEZİ Aralık 22, 2026 13:44 T3 Vakfı, 8 ülkede 34 merkeze ulaşan Bilim Türkiye projesinin yeni merkezini Kuzey Makedonya’nın başkenti Üsküp’te açtı. T3 Vakfı Mütevelli Heyeti Başkanı Selçuk Bayraktar’ın katılımıyla açılışı yapılan B",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -269,23 +270,23 @@
       "originals": 1
     },
     "2026-12-22": {
-      "reels": 8,
+      "reels": 9,
       "posts": 4,
       "stories": 6,
       "breaking": 3
     }
   },
-  "last_post_iso": "2026-12-22T16:46:17.487647+03:00",
+  "last_post_iso": "2026-12-22T18:01:17.740851+03:00",
   "last_breaking_iso": "2026-12-22T16:46:17.487647+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "EKONOMİ",
+  "last_source": "Hürriyet",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_in",
@@ -330,7 +331,7 @@
     "1330": 1797946302.5965922,
     "1345": 1797947177.4881206,
     "1415": 1797948978.7283087,
-    "1500": 1797865284.156171,
+    "1500": 1797951677.7413754,
     "1545": 1797867977.142372,
     "breaking-16": 1797868936.8758242,
     "1630": 1797870677.3365767,
@@ -526,6 +527,10 @@
       [
         1797949592.4,
         "story"
+      ],
+      [
+        1797951940.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -558,10 +563,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797861419.1,
-        "son 30 günde dolar ve euro"
-      ],
       [
         1797865734.9,
         "yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor"
@@ -633,16 +634,20 @@
       [
         1797947723.6,
         "2027 asgari ücrette 3. toplantı başladı: milyonlarca çalışanın gözü çıkacak rakamda"
+      ],
+      [
+        1797951940.7,
+        "bilim üsküp kapılarını açtı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et."
@@ -657,12 +662,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "İran'dan ABD'ye uyarı! 'Çocuklarınızın hayatı tehlikeye girer'",
-      "s": "",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-20",
       "t": "Japonya'da 7,4'lük deprem, 8 büyüklüğünde deprem olasılığını 10'la çarptı",
@@ -956,6 +955,12 @@
       "t": "TİM Başkanı Gültepe, Avrupa Parlamentosunun \"Made in EU\" kararını değerlendirdi",
       "s": "TİM Başkanı Gültepe, AP'nin \"Made in EU\" düzenlemesine ilişkin, Türkiye'nin 30 yıldır Gümrük Birliği’nin ortağı olduğunu hatırlatarak \"Bugün Türkiye’yi bu ekosistemin dışında tutacak her adım, Avrupa sanayisinin rekabet gücünü zayıflatacakt",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Bilim Üsküp kapılarını açtı",
+      "s": "HABER MERKEZİ Aralık 22, 2026 13:44 T3 Vakfı, 8 ülkede 34 merkeze ulaşan Bilim Türkiye projesinin yeni merkezini Kuzey Makedonya’nın başkenti Üsküp’te açtı. T3 Vakfı Mütevelli Heyeti Başkanı Selçuk Bayraktar’ın katılımıyla açılışı yapılan B",
+      "c": "TEKNOLOJİ"
     }
   ],
   "meta_api_calls": {
@@ -970,7 +975,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 86,
+      "publish": 91,
       "other": 23,
       "limit": 2
     }
@@ -1052,7 +1057,7 @@
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 3,
       "s:NTV": 1,
-      "g:ana akım": 3,
+      "g:ana akım": 4,
       "s:Dünya": 1,
       "g:ekonomi": 5,
       "s:Ekonomim": 3,
@@ -1064,7 +1069,8 @@
       "s:Bloomberg HT": 1,
       "s:Cumhuriyet": 1,
       "s:Anadolu Ajansı": 1,
-      "g:kamu": 1
+      "g:kamu": 1,
+      "s:Hürriyet": 1
     }
   },
   "video_specials": {
@@ -1162,6 +1168,26 @@
       "author": "RoyBuri",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-22T15:05:40Z",
+      "context": "Bilim Üsküp kapılarını açtı",
+      "provider": "pixabay",
+      "id": "307864",
+      "page_url": "https://pixabay.com/videos/id-307864/",
+      "author": "Ponnguyenduy",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-22T15:05:40Z",
+      "context": "Bilim Üsküp kapılarını açtı",
+      "provider": "pixabay",
+      "id": "14907",
+      "page_url": "https://pixabay.com/videos/id-14907/",
+      "author": "cipnt",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -1172,7 +1198,9 @@
     "coverr:fFUdb7akh9",
     "pixabay:126330",
     "pixabay:349088",
-    "pixabay:27453"
+    "pixabay:27453",
+    "pixabay:307864",
+    "pixabay:14907"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1181,7 +1209,7 @@
   "son_denetim": {
     "gunler": {
       "2026-12-22": {
-        "onay": 5
+        "onay": 6
       }
     }
   }
