@@ -55,6 +55,7 @@ on:
           - story
           - breaking
           - original
+          - seri  # yalnız dry_run ile: günlük seri Reels bölümü denemesi
       slot:
         description: 'Zamanlı tetikleme slotu (cron-job.org doldurur; elle çalıştırırken BOŞ bırak)'
         required: false
