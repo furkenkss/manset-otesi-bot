@@ -255,6 +255,9 @@ _NOT_ECON_RE = re.compile(
 _TECH_STRICT_RE = re.compile(r"\b(?:yapay zek|iphone|android|google|openai|samsung|macbook|akıllı telefon|siber)")
 
 
+_ECON_STRICT_RE = re.compile(r"\b(?:emekli|maaş|asgari ücret|sgk\b|faiz|enflasyon|borsa|bist\b|akaryakıt|benzin|motorin|dolar\b|euro\b|gram altın|memur|kira zamm)")
+
+
 def refine_news_category(category: str, title: str, summary: str = "") -> str:
     """Kategori RSS akışından gelir ama yayıncılar ekonomi akışına her konuyu koyuyor (personel alımı, dava, siyaset).
     EKONOMİ etiketi yalnız içerikte karşılığı varsa kalır: başlıkta ekonomi sözcüğü ya da özette en az 2 farklı
@@ -271,7 +274,11 @@ def refine_news_category(category: str, title: str, summary: str = "") -> str:
             if not (_FOREIGN_RE.search(tl) or _EVENT_RE.search(tl)) and len(set(_ECON_RE.findall(_tr_lower(summary)))) >= 2:
                 return category
         return "DÜNYA" if _FOREIGN_RE.search(tl) else "GÜNDEM"
-    if _ECON_RE.search(tl) or _TECH_RE.search(tl):
+    if _TECH_RE.search(tl):
+        return category
+    if _ECON_STRICT_RE.search(tl):
+        return "EKONOMİ"  # teknoloji akışına düşen emeklilik/maaş/faiz haberi (22.12.2026: "Kademeli emeklilik ...")
+    if _ECON_RE.search(tl):
         return category
     if _FOREIGN_RE.search(tl):
         return "DÜNYA"
@@ -435,7 +442,7 @@ BREAKING_KEYWORDS = [
 MAJOR_BREAKING_KEYWORDS = [
     "deprem", "olağanüstü", "savaş", "ateşkes", "merkez bankası",
     "faiz kararı", "asgari ücret", "okullar tatil", "resmi gazete",
-    "bina çöktü", "bina kısmen çöktü", "binada çökme", "çöken bina",
+    "bina çöktü", "bina kısmen çöktü", "binada çökme",
 ]
 # Tahmin/yorum/rutin başlıklar SON DAKİKA rozeti almaz ("uzmandan asgari ücret tahmini", "faiz artışı sinyali",
 # "Resmi Gazete'de bugün"). Kesinleşmiş karar/veri başlığı ("faiz kararı açıklandı: beklentiyi aştı") muaf.

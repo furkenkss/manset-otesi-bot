@@ -30,6 +30,9 @@ CASES = [
     ("EKONOMİ", "Memur maaşlarına yapılacak zam netleşiyor", "EKONOMİ"),
     ("TEKNOLOJİ", "Yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor", "TEKNOLOJİ"),
     ("TEKNOLOJİ", "Anthropic'in Claude'a getirdiği yeni kısıtlama teknoloji dünyasında tepki çekti", "TEKNOLOJİ"),
+    ("TEKNOLOJİ", "Kademeli emeklilik için Meclis'e kanun teklifi sunuldu!", "EKONOMİ"),
+    ("TEKNOLOJİ", "Yerli girişim 5 milyon dolarlık yatırım aldı", "TEKNOLOJİ"),
+    ("TEKNOLOJİ", "Google emeklilik planlama uygulamasını tanıttı", "TEKNOLOJİ"),
     ("GÜNDEM", "Konya'da 5 katlı bina çöktü", "GÜNDEM"),
 ]
 for cat, title, want in CASES:

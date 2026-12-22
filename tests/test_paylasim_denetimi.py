@@ -96,6 +96,7 @@ for t, s in [
     ("AMB'den 2027 için yeni faiz artışı sinyali: Enflasyon riski devam ediyor", "Avrupa Merkez Bankası üyesi konuştu."),
     ("Ateşkesi ihlal eden İsrail'in Gazze'deki saldırılarında bugün ölenlerin sayısı 11'e yükseldi", ""),
     ("Resmi Gazete'de bugün (22.12.2026)", ""),
+    ("Konya'da kısmen çöken bina enkazından kurtarılan çocuk görevlilerce teselli edildi", ""),
     ("Bakan sanayi bölgesini ziyaret etti", "Merkez bankası rezervleri de konuşuldu."),
 ]:
     check(not brk(t, s), f"son dakika değil: {t[:50]}")
