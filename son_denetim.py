@@ -220,7 +220,7 @@ Her görseldeki bütün yazıları ve açıklamayı oku. Yalnız okurun görece�
 - celiski: görsel ile açıklama ya da kartın kendi içindeki bilgiler çelişiyor (farklı skor, takım, isim, sayı)
 - alakasiz_gorsel: fotoğraf açıkça başka bir konuya ait (futbol haberinde basketbol maçı gibi)
 
-HATA SAYILMAYANLAR: sayfanın logosu, hesap adı, "TAKİP ET" düğmesi, tarih/saat damgası, kategori etiketi, tasarım zevki, boş alan;
+HATA SAYILMAYANLAR: sayfanın logosu ve marka yazıları ("MÖ", "MÖ SPOR", "MANŞET ÖTESİ", "MANŞET ÖTESİ SPOR" doğru yazımdır), hesap adı, "TAKİP ET" düğmesi, tarih/saat damgası, kategori etiketi, tasarım zevki, boş alan;
 özetin kısa olması; açıklamada olup kartta olmayan bilgi; Türkçeleştirilmiş takım adı; genel (temsili) stok görüntü;
 gece yarısından sonraki maç saatleri; henüz oynanmamış maçta skor olmaması. {frames}
 Haberler bugüne aittir ve eğitim verinden yenidir: transfer, görev, skor gibi bilgileri kendi bilginle SINAMA.
@@ -272,11 +272,15 @@ def _ask(prompt: str, images: list, requests_mod=None, sleep_fn=time.sleep) -> d
     return None
 
 
+_BRAND_RE = re.compile(r"\W*(?:mö|manşet ötesi)(?:\W*spor)?\W*|\W*@manset[\w.]*\W*")
+
+
 def _errors(res: dict) -> list:
     out = []
     for h in res.get("hatalar") or []:
         try:
-            if isinstance(h, dict) and h.get("tur") in _TYPES and float(h.get("guven", 0)) >= MIN_CONFIDENCE:
+            if isinstance(h, dict) and h.get("tur") in _TYPES and float(h.get("guven", 0)) >= MIN_CONFIDENCE \
+                    and not _BRAND_RE.fullmatch(aciklama_denetcisi._low(str(h.get("alinti", ""))).split("\n")[0]):
                 out.append({"tur": h["tur"], "yer": str(h.get("yer", "")), "alinti": str(h.get("alinti", ""))[:200], "aciklama": str(h.get("aciklama", ""))[:160]})
         except (TypeError, ValueError):
             continue

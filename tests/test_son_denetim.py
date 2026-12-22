@@ -81,6 +81,7 @@ check(gate(gem=G({**OK_, "hatalar": [ERR]}, {"dogrulanan": [1]})) is None and no
 check(sd.turn_lost() and notes, "engel bildirilir")
 check(gate(gem=G({**OK_, "hatalar": [ERR]}, {"dogrulanan": []})) == CAP, "ikinci okumada doğrulanmayan hata engellemez")
 check(gate(gem=G({**OK_, "hatalar": [{**ERR, "guven": 50}]})) == CAP, "emin olunmayan bulgu engellemez")
+check(gate(gem=G({**OK_, "hatalar": [{**ERR, "tur": "bozuk_karakter", "alinti": "MÖ SPOR"}]})) == CAP, "sayfanın kendi markası hata sayılmaz")
 check(gate(gem=G({**OK_, "hatalar": [{**ERR, "tur": "begenmedim"}]})) == CAP, "listede olmayan hata türü yok sayılır")
 g = G({**OK_, "hatalar": [ERR]}, 503)
 check(gate(gem=g) is None, "hata bulundu ama ikinci okuma yapılamadı: güvenli taraf, engel")
