@@ -57,8 +57,14 @@ on:
           - original
           - seri  # yalnız dry_run ile: günlük seri Reels bölümü denemesi
           - asgari_ucret  # asgari_net boşsa toplantı, doluysa sonuç Reels'i
+          - econ_flash  # ekonomi son dakika tarayıcısı tetikler (econ_flash_scan.yml); flash_topic ister
       asgari_net:
         description: 'Yalnız asgari_ucret: resmi açıklanan NET tutar (ör. 33.500,50); boşsa toplantı Reels''i'
+        required: false
+        default: ''
+        type: string
+      flash_topic:
+        description: 'Yalnız econ_flash: konu anahtarı (ör. faiz-2026-12-25, enflasyon-2027-01, maas-2027-1); tarayıcı doldurur'
         required: false
         default: ''
         type: string
@@ -169,6 +175,7 @@ jobs:
           MEDIA_BLOCKLIST_SOURCES: ${{ vars.MEDIA_BLOCKLIST_SOURCES }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
           ASGARI_NET: ${{ inputs.asgari_net }}
+          FLASH_TOPIC: ${{ inputs.flash_topic }}
         run: python bot.py
 
       - name: Deneme çıktılarını media dalına koy
