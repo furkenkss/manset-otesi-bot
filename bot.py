@@ -233,20 +233,44 @@ def _tr_lower(s: str) -> str:
 
 
 _FOREIGN_RE = re.compile(r"\b(?:japonya|abd\b|amerika|rusya|çin|ukrayna|israil|gazze|filistin|iran|irak|suriye|lübnan|almanya|fransa|ingiltere|italya|ispanya|yunanistan|hindistan|pakistan|afganistan|mısır|venezuela|kanada|meksika|brezilya|güney kore|kuzey kore|tayvan|endonezya|filipinler|nato|beyaz saray|kremlin|trump|putin)")
-_ECON_RE = re.compile(r"\b(?:ekonomi|faiz|enflasyon|borsa|bist|dolar|euro|altın|petrol|ihracat|ithalat|ticaret|piyasa|yatırım|gümrük|vergi|zam|fiyat|kur\b|kurlar|milyar|şirket|banka|merkez bankası|büyüme|resesyon|tarife|maaş|asgari|emekli|kredi|bütçe|varil|doğalgaz|enerji|hisse|tahvil|ihale|üretim|istihdam|işsizlik)")
+_ECON_RE = re.compile(
+    r"\b(?:ekonomi|faiz|enflasyon|borsa|bist|dolar|euro\b|euro['’]|sterlin|döviz|altın\b(?!\s+(?:madalya|kelebek|portakal|çağ))|altın(?:ın|da|dan)?\s+(?:gram|ons|fiyat)|gram altın|"
+    r"petrol|ihracat|ithalat|ticaret|piyasa|yatırım|gümrük|vergi|zam\b|zamm|zamlar|zamlı|fiyat|kur\b|kurlar|milyar|şirket|banka|"
+    r"büyüme(?:si|yi|de)?\b|resesyon|tarife|maaş|asgari|ücret|emekli|kredi|bütçe|varil|doğalgaz|enerji|hisse|tahvil|ihale|üretim|"
+    r"istihdam|işsizlik|sanayi|otomotiv|konut|kira\b|kiralar|kirası|iflas|konkordato|perakende|esnaf|çiftçi|kripto|bitcoin|"
+    r"tüik|tcmb|fed\b|spk\b|bddk|opec|imf\b|iş dünyası|sgk|prim|tasarruf|cari açık|rezerv|finans|holding|halka arz|"
+    r"akaryakıt|benzin|motorin|gsyh|fabrika|tüketici|tarım destek|teşvik)"
+)
 _TECH_RE = re.compile(r"\b(?:teknoloji|yapay zek|apple|google|microsoft|samsung|iphone|android|uygulama|yazılım|5g\b|internet|siber|robot|elektrikli|uzay|nasa|bilim|çip|işlemci|telefon|sosyal medya|meta\b|openai|tesla|macbook|bilgisayar|oyun|dijital|veri)")
 _EVENT_RE = re.compile(r"\b(?:deprem|sel\b|seller|yangın|patlama|saldırı|kaza\b|kazada|kazası|kazasında|tsunami|fırtına|kasırga|öldü|hayatını kaybetti|yaralandı|gözaltı|tutuklandı|cinayet)")
 
 
+# Yayıncıların ekonomi akışına koyduğu ama ekonomi haberi olmayan konular: kamu personel alımı/sınav ve adli olaylar
+_NOT_ECON_RE = re.compile(
+    r"\b(?:(?:personel|işçi|memur|öğretmen|polis|bekçi|zabıta|hemşire|asker|subay|astsubay|uzman|hakim|savcı|sağlıkçı)\s+"
+    r"(?:alım|alacak\b|alıyor|atama)|sözleşmeli personel|kpss|ales\b|yks\b|lgs\b|mülakat|tutukla|gözaltı|cinayet|uyuşturucu|kaçakç)"
+)
+# Ekonomi akışından gelen açık teknoloji haberi ("veri", "uygulama" gibi genel sözcükler sayılmaz)
+_TECH_STRICT_RE = re.compile(r"\b(?:yapay zek|iphone|android|google|openai|samsung|macbook|akıllı telefon|siber)")
+
+
 def refine_news_category(category: str, title: str, summary: str = "") -> str:
-    """Kategori RSS akışından gelir (ör. Ekonomim → EKONOMİ). Başlık ekonomi/teknoloji içermiyor ve
-    yabancı ülke ya da olay (deprem, kaza...) haberiyse DÜNYA/GÜNDEM'e taşır."""
+    """Kategori RSS akışından gelir ama yayıncılar ekonomi akışına her konuyu koyuyor (personel alımı, dava, siyaset).
+    EKONOMİ etiketi yalnız içerikte karşılığı varsa kalır: başlıkta ekonomi sözcüğü ya da özette en az 2 farklı
+    ekonomi sözcüğü. Yoksa TEKNOLOJİ / DÜNYA / GÜNDEM. TEKNOLOJİ akışında yalnız yabancı ülke ve olay haberi taşınır."""
     if category not in ("EKONOMİ", "TEKNOLOJİ"):
         return category
     tl = _tr_lower(title)
-    if _ECON_RE.search(tl):
-        return category
-    if category == "TEKNOLOJİ" and _TECH_RE.search(tl):
+    if category == "EKONOMİ":
+        if not _NOT_ECON_RE.search(tl):
+            if _ECON_RE.search(tl):
+                return category
+            if _TECH_STRICT_RE.search(tl):
+                return "TEKNOLOJİ"
+            if not (_FOREIGN_RE.search(tl) or _EVENT_RE.search(tl)) and len(set(_ECON_RE.findall(_tr_lower(summary)))) >= 2:
+                return category
+        return "DÜNYA" if _FOREIGN_RE.search(tl) else "GÜNDEM"
+    if _ECON_RE.search(tl) or _TECH_RE.search(tl):
         return category
     if _FOREIGN_RE.search(tl):
         return "DÜNYA"
@@ -2102,7 +2126,11 @@ def fetch_article_image_with_backup(article: dict, out_img: Path, backup_article
         return _unsplash_fallback_image(article, out_img)
     art_kw = article.get("kw") or extract_keywords(article.get("title", ""))
     for b in backup_articles:
-        if b.get("link") != article.get("link") and len((b.get("kw") or set()) & art_kw) >= 2:
+        # Yalnız aynı olay: iki genel sözcük ("israil", "gazze") başka haberin fotoğrafını getirmesin
+        b_kw = b.get("kw") or set()
+        shared = len(b_kw & art_kw)
+        same = shared >= 4 or (shared >= 2 and shared * 2 >= min(len(b_kw), len(art_kw)))
+        if b.get("link") != article.get("link") and same:
             if fetch_article_image(b, out_img):
                 return True
     return _unsplash_fallback_image(article, out_img)
