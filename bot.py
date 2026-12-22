@@ -255,6 +255,8 @@ _NOT_ECON_RE = re.compile(
 _TECH_STRICT_RE = re.compile(r"\b(?:yapay zek|iphone|android|google|openai|samsung|macbook|akıllı telefon|siber)")
 
 
+_LEGAL_RE = re.compile(r"\b(?:tahliye|tutuklu|mahkeme|savcı|iddianame|milletvekil|kanun teklif)")
+_TECH_SOFT_RE = re.compile(r"\b(?:girişim|startup|otomobil|araç|batarya|kamera|oyuncu|konsol|ekran|sunucu|güncelleme|claude|chatgpt|gemini|xbox|playstation|araştırmacı)")
 _ECON_STRICT_RE = re.compile(r"\b(?:emekli|maaş|asgari ücret|sgk\b|faiz|enflasyon|borsa|bist\b|akaryakıt|benzin|motorin|dolar\b|euro\b|gram altın|memur|kira zamm)")
 
 
@@ -283,6 +285,10 @@ def refine_news_category(category: str, title: str, summary: str = "") -> str:
     if _FOREIGN_RE.search(tl):
         return "DÜNYA"
     if _EVENT_RE.search(tl):
+        return "GÜNDEM"
+    # Bazı gazetelerin teknoloji akışı genel haber de veriyor ("Cem Küçük tahliye edildi"): özette de teknoloji yoksa GÜNDEM
+    sl = _tr_lower(summary)
+    if _LEGAL_RE.search(tl) or (sl.strip() and not _TECH_SOFT_RE.search(tl) and not _TECH_SOFT_RE.search(sl) and not _TECH_RE.search(sl)):
         return "GÜNDEM"
     return category
 
