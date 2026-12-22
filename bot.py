@@ -55,6 +55,7 @@ from editorial_team import (
 import feedparser
 import requests
 from site_artigi import strip_site_header
+import aciklama_denetcisi
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from graph_config import GRAPH_BASE
 from contrast import readable_on_dark, text_on
@@ -502,18 +503,19 @@ TEXT_WHITE = (248, 250, 252)
 TEXT_MUTED = (180, 192, 210)
 
 
-def build_dynamic_hashtags(category: str, title: str, is_breaking: bool = False) -> str:
+def build_dynamic_hashtags(category: str, title: str, is_breaking: bool = False, summary: str = "") -> str:
     """En çok account_guard.MAX_HASHTAGS (5) etiket: son dakika + haber konusu (en çok 2) + kategori havuzundan rastgele."""
-    lower_title = title.lower()
+    text = f"{title} {summary}"
     tags = ["#sondakika"] if is_breaking else []
     topic = 0
     for kw, tag in TOPIC_HASHTAGS.items():
-        if kw in lower_title and tag not in tags:
+        if aciklama_denetcisi.topic_in(kw, title) and tag not in tags:
             tags.append(tag)
             topic += 1
         if topic >= 2:
             break
-    pool = [t for t in CATEGORY_HASHTAGS.get(category, ["#gündem", "#haber", "#türkiye"]) if t not in tags]
+    base = CATEGORY_HASHTAGS.get(category, ["#gündem", "#haber", "#türkiye"])
+    pool = [t for t in aciklama_denetcisi.supported_tags(base, text) if t not in tags]
     random.shuffle(pool)
     tags.extend(pool)
     return " ".join(tags[:account_guard.MAX_HASHTAGS])
@@ -810,7 +812,7 @@ def editor_assistant_fix_caption(article: dict, caption: str, is_breaking: bool 
 
     existing_tags = re.findall(r"#[\wçğıöşüÇĞİÖŞÜ]+", cleaned)
     if len(existing_tags) < 3:
-        cleaned = cleaned.rstrip() + "\n" + build_dynamic_hashtags(article.get("category", "GÜNDEM"), article.get("title", ""), is_breaking=is_breaking)
+        cleaned = cleaned.rstrip() + "\n" + build_dynamic_hashtags(article.get("category", "GÜNDEM"), article.get("title", ""), is_breaking=is_breaking, summary=article.get("summary", ""))
         fixes.append("eksik hashtagler tamamlandı")
 
     cleaned = re.sub(r"\n{3,}", "\n\n", cleaned).strip()
@@ -825,8 +827,10 @@ def editorial_review_before_publish(article: dict, caption: str, is_breaking: bo
     tone = detect_article_tone(article)
     title = strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(article.get("title", "")))).strip()
     summary = strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(article.get("summary", "")))).strip()
+    summary = aciklama_denetcisi.clean_text(summary).strip()
     article["title"] = title
     article["summary"] = summary
+    caption = aciklama_denetcisi.clean_caption(caption)
     full_l = f"{title} {summary}".lower()
     cap_l = (caption or "").lower()
     if len(title) < 20 or len(summary) < 25:
@@ -854,7 +858,13 @@ def editorial_review_before_publish(article: dict, caption: str, is_breaking: bo
     )
     if not pub_ok:
         return False, qa_data["caption"], pub_reason
-    return True, pub_data["caption"], f"OK (ton={tone}{fix_note}, {pub_reason})"
+    # Son okuma: Reels dahil her haber açıklamasını Gemini okur; yalnız silme yapabilir, okunamazsa yayın durmaz
+    final_cap, removed, notes = aciklama_denetcisi.gemini_audit(
+        title, pub_data["caption"], question=build_contextual_cta(article, tone), handle="@manset.otesi")
+    for piece in removed:
+        article["summary"] = re.sub(r"\s{2,}", " ", article["summary"].replace(piece, " ")).strip()  # kartta da çıkmasın
+    print(f"Açıklama denetçisi: {', '.join(notes) or 'metin yok'}")
+    return True, final_cap, f"OK (ton={tone}{fix_note}, {pub_reason})"
 
 
 # ==========================================================
@@ -915,7 +925,7 @@ def build_caption(article: dict, is_breaking: bool = False, reel: bool = False) 
     prefix = "SON DAKİKA" if is_breaking else article["category"]
     tone = detect_article_tone(article)
     question = build_contextual_cta(article, tone)
-    hashtags = build_dynamic_hashtags(article["category"], article["title"], is_breaking=is_breaking)
+    hashtags = build_dynamic_hashtags(article["category"], article["title"], is_breaking=is_breaking, summary=article.get("summary", ""))
     tags_list = [t for t in hashtags.split() if t.startswith("#")][:account_guard.MAX_HASHTAGS]
     hashtags_clean = " ".join(tags_list)
     body_summary = fit_clean_summary(article["summary"], max_chars=1100, wrap_width=120, max_lines=20, prefer_facts=True)
@@ -1148,7 +1158,7 @@ def _page_title(page: str) -> str:
 
 def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 900, title: str = "") -> str:
     """Haber sayfasındaki tam metin; baştaki menü/başlık/editör satırı ve sondaki site artıkları temizlenmiş."""
-    return strip_site_header(_fetch_article_summary(link, current_summary, min_target), title)
+    return aciklama_denetcisi.clean_text(strip_site_header(_fetch_article_summary(link, current_summary, min_target), title))
 
 
 def _fetch_article_summary(link: str, current_summary: str, min_target: int = 900) -> str:
@@ -1166,8 +1176,9 @@ def _fetch_article_summary(link: str, current_summary: str, min_target: int = 90
         }
         r = requests.get(link, timeout=8, headers=headers)
         if r.status_code == 200:
-            art_match = re.search(r"<article[^>]*>(.*?)</article>", r.text, flags=re.IGNORECASE | re.DOTALL)
-            scan_html = art_match.group(1) if art_match else r.text
+            page_html = aciklama_denetcisi.strip_embeds(r.text)  # gömülü tweet haber paragrafı sanılmasın
+            art_match = re.search(r"<article[^>]*>(.*?)</article>", page_html, flags=re.IGNORECASE | re.DOTALL)
+            scan_html = art_match.group(1) if art_match else page_html
             # Sayfa içi JavaScript/CSS özet sanılmasın (NTV sayfasında <p> içinden script metni geliyordu, 21.12.2026)
             scan_html = re.sub(r"<(script|style|noscript)\b[^>]*>.*?</\1\s*>", " ", scan_html, flags=re.IGNORECASE | re.DOTALL)
             paras = re.findall(r"<p[^>]*>(.*?)</p>", scan_html, flags=re.IGNORECASE | re.DOTALL)
