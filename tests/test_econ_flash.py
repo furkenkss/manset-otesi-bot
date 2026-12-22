@@ -62,6 +62,9 @@ assert ef.net_amount("Yeni asgari ücret açıklandı", "Brüt 41.287 TL, net 35
 assert ef.net_amount("Asgari ücret belli oldu: brüt 41.287 TL", "", N) is None        # yalnız brüt
 assert ef.net_amount("2026 asgari ücret net 28.075,50 TL oldu", "", N) is None         # eski yıl
 assert ef.net_amount("Asgari ücret belli oldu: 35.094 TL ve 36.000 TL", "", N) is None  # belirsiz
+assert ef.net_amount("Asgari ücret için son rakam açıklandı", "TÜRK-İŞ net 46 bin TL talep etti", N) is None
+assert ef.net_amount("Asgari ücret açıklandı, açlık sınırı 39.507 TL", "", N) is None
+assert ef.net_amount("Asgari ücret belli oldu", "İşveren tarafı net 33.000 TL teklif etmişti. Net 35.094,38 TL oldu.", N) == 35094.38
 assert ef.fmt_amount(35094.38) == "35.094,38" and ef.fmt_amount(35000.0) == "35.000" and ef.fmt_amount(35094.4) == "35.094,40"
 import asgari_ucret as au  # noqa: E402
 assert au.parse_amount(ef.fmt_amount(35094.38)) == 35094.38 and au.parse_amount(ef.fmt_amount(35000.0)) == 35000

@@ -90,20 +90,30 @@ def _amounts(text: str) -> list[tuple[int, float]]:
     return out
 
 
+_AMOUNT_CTX_BAD = re.compile(r"sınır|talep|teklif|istedi|istiyor|beklen|tahmin|olmalı|öner|hesap|kulis|iddia|maliyet|işveren|"
+                             r"senaryo|olabilir|olacak|mı\b|mi\b|\?")
+
+
 def net_amount(title: str, summary: str, net_now: float) -> float | None:
     """Asgari ücret haberinde açıklanan NET tutar. 'net' sözcüğünden hemen sonra gelen tutar ya da (brüt geçmiyorsa)
-    başlıktaki tek tutar; geçerli aralık dışı (eski yılın ücreti, brüt, talep) None."""
-    def ok(v):
-        return net_now < v < net_now * 2
+    başlıktaki tek tutar. Geçerli aralık dışı (eski yılın ücreti) ya da çevresinde talep/teklif/tahmin/açlık sınırı
+    geçen tutar sayılmaz (TÜRK-İŞ'in 46 bin TL talebi karar sanılmasın)."""
+    def ok(text, pos, v):
+        a, b = max(0, pos - 45), pos + 40
+        cut = [m.end() for m in re.finditer(r"[.!?:;]\s", text[a:pos])]  # yalnız aynı cümle
+        a += cut[-1] if cut else 0
+        m = re.search(r"[.!?;]\s", text[pos:b])
+        ctx = text[a:pos + m.start() + 1 if m else b]
+        return net_now < v < net_now * 2 and not _AMOUNT_CTX_BAD.search(ctx)
 
     for text in (tr_lower(title), tr_lower(summary)):
         for pos, v in _amounts(text):
             before = text[max(0, pos - 25):pos]
-            if re.search(r"\bnet\b", before) and "brüt" not in before.split("net")[-1] and ok(v):
+            if re.search(r"\bnet\b", before) and "brüt" not in before.split("net")[-1] and ok(text, pos, v):
                 return round(v, 2)
     t = tr_lower(title)
-    vals = {v for _, v in _amounts(t) if ok(v)}
-    if len(vals) == 1 and "brüt" not in t:
+    vals = {v for pos, v in _amounts(t) if ok(t, pos, v)}
+    if len(vals) == 1 and "brüt" not in t and len(_amounts(t)) == 1:
         return round(vals.pop(), 2)
     return None
 
