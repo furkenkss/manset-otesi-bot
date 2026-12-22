@@ -1,7 +1,8 @@
 """Asgari ücret özel Reels'i: toplantı öncesi bilgi ve karar çıkınca SON DAKİKA sonucu (kullanıcı isteği 22.12.2026).
 
 Yalnız elle çalışır (`mode=asgari_ucret`). `asgari_net` girdisi boşsa toplantı Reels'i, doluysa sonuç Reels'i üretilir.
-Net rakam resmi açıklamadan elle girilir; brüt ve zam oranı ondan hesaplanır, tahmin ya da iddia yazılmaz.
+Net rakam resmi açıklamadan elle girilir; zam oranı ondan hesaplanır, tahmin ya da iddia yazılmaz.
+Brüt yazılmaz: karar gecesi kaynaklar farklı brüt verdi, netten hesap da kuruş yuvarlaması yüzünden tutmayabilir.
 """
 from __future__ import annotations
 
@@ -68,31 +69,32 @@ def money(v: float) -> str:
 
 def result_content(net_text: str) -> dict:
     net = parse_amount(net_text)
-    brut = round(net / NET_RATIO, 2)
     pct = (net - NET_2026) / NET_2026 * 100
+    if abs(pct - round(pct)) < 0.1:  # resmi oran tam sayı açıklanıyor (22.12.2026: %30), kuruş yuvarlaması %30,08 göstermesin
+        pct = round(pct)
     pct_s = "%" + re.sub(r",?0+$", "", dr._fmt_tr(pct, 2)) if "," in dr._fmt_tr(pct, 2) else "%" + dr._fmt_tr(pct, 2)
-    n, b, diff = money(net), money(brut), money(round(net - NET_2026, 2))
+    n, diff = money(net), money(round(net - NET_2026, 2))
     hunger, poverty = money(HUNGER), money(POVERTY)
     gap = round(net - HUNGER, 2)
     gap_label = "Açlık sınırından fark"
     gap_text = f"{money(abs(gap))} " + ("üstünde" if gap >= 0 else "altında")
     return {
         "title": f"2027 asgari ücreti net {n} oldu",
-        "summary": f"2027'de geçerli olacak asgari ücret net {n}, brüt {b} olarak açıklandı. Zam oranı {pct_s}.",
+        "summary": f"2027'de geçerli olacak asgari ücret net {n} olarak açıklandı. Zam oranı {pct_s}.",
         "outro": "Günün önemli haberleri her gün burada",
         "scenes": [
             {"kicker": "SON DAKİKA", "big": n, "head": "2027 asgari ücreti belli oldu",
-             "rows": [("Zam oranı", pct_s), ("Brüt", b)]},
+             "rows": [("Zam oranı", pct_s), ("2026 net", money(NET_2026))]},
             {"kicker": "NE KADAR ARTTI?", "big": f"+{diff}", "head": "Net asgari ücretteki aylık artış",
              "rows": [("2026 net", money(NET_2026)), ("2027 net", n), ("Zam oranı", pct_s)]},
             {"kicker": "AÇLIK SINIRI", "big": hunger, "head": f"TÜRK-İŞ, {LIMIT_MONTH}: dört kişilik aile",
              "rows": [("Yoksulluk sınırı", poverty), ("Yeni net ücret", n), (gap_label, f"{'+' if gap >= 0 else '-'}{money(abs(gap))}")]},
             {"kicker": "NE ZAMAN GEÇERLİ?", "big": "1 OCAK 2027", "head": "Yeni ücret 1 Ocak'ta yürürlüğe giriyor",
-             "rows": [("Net", n), ("Brüt", b)]},
+             "rows": [("Net", n), ("Zam oranı", pct_s)]},
         ],
         "caption": (
             f"SON DAKİKA: 2027 asgari ücreti net {n} oldu.\n\n"
-            f"• Net: {n}\n• Brüt: {b}\n• Zam oranı: {pct_s}\n"
+            f"• Net: {n}\n• Zam oranı: {pct_s}\n"
             f"• Net ücrete aylık artış: {diff}\n• 2026'daki net ücret: {money(NET_2026)}\n"
             f"• Açlık sınırı: {hunger}\n• Yoksulluk sınırı: {poverty}\n"
             f"• Yeni net ücret açlık sınırının {gap_text}\n"
