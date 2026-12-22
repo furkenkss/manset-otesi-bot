@@ -283,7 +283,7 @@ def refine_news_category(category: str, title: str, summary: str = "") -> str:
 # "Son dakika... X", "Son dakika haberi: X", "SON DAKİKA I X" (I = dikey çizgi yerine yazılmış harf). Ek almış sözcük
 # ("Son dakikada gelen gol") etiket değildir, dokunulmaz.
 _SEO_PREFIX_RE = re.compile(
-    r"^(?:son dakika|flaş haber|flaş|sıcak gelişme)(?![a-zçğıöşü'’])(?:\s+haber(?:i|leri)?(?=\s*[:|.…\-–—!]))?"
+    r"^(?:son dakika|flaş haber|flaş|sıcak gelişme)(?![a-zçğıöşü'’])(?:\s+haber(?:i|leri)?(?=\s*[:|.…\-–—!]|\s+(?-i:[A-ZÇĞİÖŞÜ])))?"
     r"\s*(?:[:|\-–—!.…,•]+\s*|[Il]\s+)*", re.IGNORECASE)
 
 
@@ -440,8 +440,9 @@ MAJOR_BREAKING_KEYWORDS = [
 # Tahmin/yorum/rutin başlıklar SON DAKİKA rozeti almaz ("uzmandan asgari ücret tahmini", "faiz artışı sinyali",
 # "Resmi Gazete'de bugün"). Kesinleşmiş karar/veri başlığı ("faiz kararı açıklandı: beklentiyi aştı") muaf.
 _NOT_BREAKING_TITLE_RE = re.compile(
-    r"beklenti|tahmin|yorum|sinyal|uzman|prof\.|profesör|iddia|analiz|ateşkesi ihlal|resmi gazete'?de bugün")
-_FIRM_NEWS_TITLE_RE = re.compile(r"faiz karar|açıklandı|belli oldu|yürürlüğe girdi")
+    r"beklenti(?!\w*\s+(?:üzerinde|altında|üstünde|aş))|tahmin|\byorum(?:u|ladı|ları)?\b|\bsinyal(?:i|leri)?\b|\buzman(?:ı|lar\w*)\b|"
+    r"prof\.|profesör|iddia|analiz|ateşkesi ihlal|öncesi|resmi gazete'?de bugün")
+_FIRM_NEWS_TITLE_RE = re.compile(r"faiz karar(?!\w*\s+öncesi)|açıklandı|belli oldu|yürürlüğe girdi")
 
 
 def is_commentary_title(title: str) -> bool:
