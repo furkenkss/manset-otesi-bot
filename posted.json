@@ -271,13 +271,13 @@
       "originals": 1
     },
     "2026-12-22": {
-      "reels": 9,
+      "reels": 10,
       "posts": 4,
       "stories": 7,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-22T18:01:17.740851+03:00",
+  "last_post_iso": "2026-12-22T19:31:28.962052+03:00",
   "last_breaking_iso": "2026-12-22T18:46:40.150809+03:00",
   "last_source": "Sözcü",
   "last_category": "GÜNDEM",
@@ -335,7 +335,7 @@
     "1500": 1797951677.7413754,
     "1545": 1797954400.9626732,
     "breaking-16": 1797955313.3005066,
-    "1630": 1797870677.3365767,
+    "1630": 1797957088.962668,
     "0700": 1797922878.269573,
     "1700": 1797872510.3516042,
     "1745": 1797875153.2573016,
@@ -536,6 +536,10 @@
       [
         1797954963.6,
         "story"
+      ],
+      [
+        1797957661.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -568,14 +572,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797865734.9,
-        "yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor"
-      ],
-      [
-        1797871233.9,
-        "son 24 saatte 6 deprem"
-      ],
       [
         1797872210.1,
         "ateşkesi ihlal eden i̇srail'in gazze'deki saldırılarında bugün ölenlerin sayısı 11'e yükseldi"
@@ -643,6 +639,10 @@
       [
         1797951940.7,
         "bilim üsküp kapılarını açtı"
+      ],
+      [
+        1797957661.9,
+        "1. 2027 asgari ücreti belirlemek için asgari ücret tespit komisyonu'nun 3. toplantısı başladı."
       ]
     ],
     "recent_variants": {
@@ -980,7 +980,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 94,
+      "publish": 99,
       "other": 24,
       "limit": 2
     }
@@ -1214,8 +1214,20 @@
   "son_denetim": {
     "gunler": {
       "2026-12-22": {
-        "onay": 7
+        "onay": 8
       }
     }
+  },
+  "gunluk_seri": {
+    "tries": {
+      "2026-12-22": 1
+    },
+    "no": 1,
+    "last": "2026-12-22",
+    "recent": [
+      "2027 asgari ücrette 3. toplantı başladı: Milyonlarca çalışanın gözü çıkacak rakamda",
+      "Sağlık Bakanlığı 8 bin 939 işçi alacak",
+      "Dolar 51,46 TL, son bir haftada yüzde 0,41 arttı"
+    ]
   }
 }
