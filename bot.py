@@ -3865,6 +3865,7 @@ def run_original_mode(data: dict, now_tr: datetime, guard_wait: int = 0) -> None
 import video_reels
 import data_reels
 import asgari_ucret
+import econ_flash
 import gunluk_seri
 
 NEWS_VIDEO_BRAND = {"label": "MANŞET ÖTESİ", "handle": "@manset.otesi"}
@@ -4012,6 +4013,100 @@ def try_daily_series_reel(now_tr: datetime, data: dict, demo: bool = False) -> b
         is_world=local_focus.is_world, generate=generate_content,
         filler=lambda: gunluk_seri.fx_item(video_reels.fetch_fx_history("USD", 30), video_reels.fetch_fx_history("EUR", 30)))
     return _publish_daily_series("news", items, now_tr, data, dict(NEWS_VIDEO_BRAND, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"]))
+
+
+def _publish_breaking_article(b_article: dict, is_major: bool, data: dict, now_tr: datetime, today_key: str, date_str: str) -> bool:
+    """Seçilmiş son dakika haberini yayınlar: her zaman SON DAKİKA Story, çok büyükse ayrıca Post. Yayınlandıysa True.
+    Son dakika taraması ve ekonomi hızlı yolu (run_econ_flash) ortak kullanır."""
+    # Story her Son Dakika'da yayınlanır
+    b_bg = ARTICLE_BG_IMG if fetch_article_image(b_article, ARTICLE_BG_IMG) else None
+    build_single_story_image(b_article, date_str, is_breaking=True, bg_image=b_bg)
+    s_url = upload_to_imgbb(STORY_IMAGE)
+    if not SKIP_JITTER and not DRY_RUN:
+        account_guard.publish_jitter()
+    b_ok = publish_story(s_url)
+
+    # Çok büyük Son Dakika ise ayrıca Normal Gönderi olarak da paylaş
+    if is_major:
+        build_feed_post_image(
+            b_article["category"], b_article["title"], b_article["summary"], b_article["source"], date_str, is_breaking=True, bg_image=b_bg
+        )
+        p_url = upload_to_imgbb(POST_IMAGE)
+        b_ok = publish_feed_post(p_url, build_caption(b_article, is_breaking=True)) or b_ok
+
+    # Kurul reddetse de link işaretlenir (her turda aynı habere takılmasın); sayaç yalnızca yayında artar
+    if not b_ok and son_denetim.turn_lost() and son_denetim.retry_later(b_article["link"]):
+        print("Son dakika son denetime takıldı; haber işaretlenmedi, sıradaki turda yeniden denenecek.")
+        save_posted(data)
+        return False
+    data["urls"].append(b_article["link"])
+    if not b_ok:
+        print("Son dakika yayınlanamadı (kurul reddi); sayaçlar artırılmadı.")
+        save_posted(data)
+        return False
+    data["today_items"].append({
+        "category": b_article["category"],
+        "source": b_article["source"],
+        "title": b_article["title"],
+        **({"title_orig": b_article["title_orig"]} if b_article.get("title_orig") else {}),
+        "sum": str(b_article.get("summary", ""))[:240],
+    })
+    data["daily_counts"][today_key]["breaking"] = data["daily_counts"][today_key].get("breaking", 0) + 1
+    data["last_breaking_iso"] = now_tr.isoformat()
+    data["last_source"] = b_article["source"]
+    data["last_category"] = b_article["category"]
+    selection_balance.record(data, b_article, today_key)
+    data["recent_categories"] = (data.get("recent_categories", []) + [b_article["category"]])[-6:]
+    save_posted(data)
+    return True
+
+
+def run_econ_flash(now_tr: datetime, data: dict, date_str: str) -> bool:
+    """Ekonomi son dakika hızlı yolu (econ_flash.py): tarayıcı kesinleşmiş TCMB faiz kararı, TÜİK enflasyonu ya da
+    emekli/memur zammı bulunca bu turu `FLASH_TOPIC` anahtarıyla tetikler. Haber yeniden çekilip çapraz doğrulanır,
+    SON DAKİKA Story + çok büyük haber Post'u olarak yayınlanır. Anahtar başına bir kez (`posted.json` > econ_flash)."""
+    key = os.environ.get("FLASH_TOPIC", "").strip()
+    topic = econ_flash.topic_from_key(key)
+    if not topic or topic == "asgari":
+        print(f"::error::Geçersiz flash_topic: {key!r} (asgari ücret mode=asgari_ucret ile çalışır)")
+        return False
+    state = data.setdefault(econ_flash.STATE_KEY, {})
+    if key in state and not DRY_RUN:
+        print(f"Ekonomi son dakikası ({key}) zaten paylaşıldı: {state[key]}")
+        return True
+    if not account_guard_gate("breaking", now_tr)[0]:
+        return False
+    candidates = fetch_candidate_news(set(data["urls"]))
+    art = econ_flash.pick_article(candidates, topic, is_commentary_title)
+    if not art:
+        print(f"::warning::{key}: çapraz doğrulanmış haber bulunamadı (tarayıcıdan sonra akıştan düşmüş olabilir).")
+        return False
+    today_key = now_tr.strftime("%Y-%m-%d")
+    data["daily_counts"].setdefault(today_key, {"reels": 0, "posts": 0, "stories": 0, "breaking": 0})
+    if _is_duplicate_event_24h(art["title"], art.get("summary", ""), data.get("today_items", [])):
+        print(f"{key}: bu haber bugün zaten paylaşıldı (24s olay kilidi): {art['title']}")
+        if not DRY_RUN:
+            data["urls"].append(art["link"])
+            state[key] = now_tr.isoformat()
+            save_posted(data)
+        return True
+    print(f"EKONOMİ SON DAKİKA [{key}] ({art.get('corroborations', 1)} kaynak): {art['title']}")
+    son_denetim.begin()
+    for _n in desk_review(art):
+        print(f"[KATEGORİ MASASI] {_n}")
+    apply_neutral_title(art)
+    art["summary"] = enrich_summary_from_url(art["link"], art["summary"], title=art.get("title", ""))
+    if not verify_news_relevance(art):
+        print(f"::warning::{key}: haber özeti doğrulanamadı; paylaşılmadı.")
+        return False
+    if not _publish_breaking_article(art, True, data, now_tr, today_key, date_str):
+        return False
+    if not DRY_RUN:
+        state[key] = now_tr.isoformat()
+        econ_flash.prune_state(data, now_tr)
+        save_posted(data)
+    write_step_summary("SON DAKİKA - EKONOMİ", art["title"], key)
+    return True
 
 
 def run_asgari_ucret(now_tr: datetime, data: dict) -> bool:
@@ -4201,6 +4296,11 @@ def main():
             print("::error::Asgari ücret Reels'i yayınlanmadı.")
             sys.exit(1)
         return
+    if FORCE_MODE == "econ_flash":  # ekonomi son dakika tarayıcısı tetikler (econ_flash_scan.yml)
+        atexit.register(lambda: account_guard.log_api_summary(persist=not DRY_RUN))
+        if not run_econ_flash(now_tr, data, date_str):
+            print("::warning::Ekonomi son dakikası yayınlanmadı.")
+        return
     # Tur sonunda (sys.exit dahil) Meta API çağrı sayısını logla ve posted.json > meta_api_calls'a işle
     atexit.register(lambda: account_guard.log_api_summary(persist=not DRY_RUN))
     _report_before = data.get("daily_report_sent")
@@ -4311,46 +4411,7 @@ def main():
         if not b_article:
             print(f"Son {BREAKING_SCAN_MAX_AGE_MINUTES} dakikada kritik Son Dakika haberi yok. Sessizce çıkılıyor.")
             return
-        # Story her Son Dakika'da yayınlanır
-        b_bg = ARTICLE_BG_IMG if fetch_article_image(b_article, ARTICLE_BG_IMG) else None
-        build_single_story_image(b_article, date_str, is_breaking=True, bg_image=b_bg)
-        s_url = upload_to_imgbb(STORY_IMAGE)
-        if not SKIP_JITTER and not DRY_RUN:
-            account_guard.publish_jitter()
-        b_ok = publish_story(s_url)
-
-        # Çok büyük Son Dakika ise ayrıca Normal Gönderi olarak da paylaş
-        if is_major:
-            build_feed_post_image(
-                b_article["category"], b_article["title"], b_article["summary"], b_article["source"], date_str, is_breaking=True, bg_image=b_bg
-            )
-            p_url = upload_to_imgbb(POST_IMAGE)
-            b_ok = publish_feed_post(p_url, build_caption(b_article, is_breaking=True)) or b_ok
-
-        # Kurul reddetse de link işaretlenir (her turda aynı habere takılmasın); sayaç yalnızca yayında artar
-        if not b_ok and son_denetim.turn_lost() and son_denetim.retry_later(b_article["link"]):
-            print("Son dakika son denetime takıldı; haber işaretlenmedi, sıradaki turda yeniden denenecek.")
-            save_posted(data)
-            return
-        data["urls"].append(b_article["link"])
-        if not b_ok:
-            print("Son dakika yayınlanamadı (kurul reddi); sayaçlar artırılmadı.")
-            save_posted(data)
-            return
-        data["today_items"].append({
-            "category": b_article["category"],
-            "source": b_article["source"],
-            "title": b_article["title"],
-            **({"title_orig": b_article["title_orig"]} if b_article.get("title_orig") else {}),
-            "sum": str(b_article.get("summary", ""))[:240],
-        })
-        data["daily_counts"][today_key]["breaking"] = data["daily_counts"][today_key].get("breaking", 0) + 1
-        data["last_breaking_iso"] = now_tr.isoformat()
-        data["last_source"] = b_article["source"]
-        data["last_category"] = b_article["category"]
-        selection_balance.record(data, b_article, today_key)
-        data["recent_categories"] = (data.get("recent_categories", []) + [b_article["category"]])[-6:]
-        save_posted(data)
+        _publish_breaking_article(b_article, is_major, data, now_tr, today_key, date_str)
         return
 
     # Haber turu: son denetim engellerse önce hatalı cümle çıkarılıp aynı haber, olmazsa sıradaki haber denenir (tur boşa gitmesin)
