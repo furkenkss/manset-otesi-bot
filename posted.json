@@ -81,7 +81,8 @@
     "https://www.dunya.com/ekonomi/saglik-bakanligi-8-bin-939-isci-alacak-haberi-851787",
     "https://www.sozcu.com.tr/son-dakika-konya-da-coken-binaya-iliskin-sorusturmada-6-kisi-gozaltina-alindi-p392564",
     "https://www.yenisafak.com/galeri/gundem/kahreden-tesaduf-enkaz-altindaki-aile-kahramanmaras-depreminden-son-anda-kurtularak-konyaya-yerlesti-4884744",
-    "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-dususle-basladi-haberi-939050"
+    "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-dususle-basladi-haberi-939050",
+    "https://www.sabah.com.tr/ekonomi/sanayicinin-enflasyon-beklentisinde-dusus-tcmb-2026-aralik-verilerini-acikladi-7727030"
   ],
   "today_items": [
     {
@@ -303,8 +304,6 @@
     "2045": 1797885978.0586314,
     "2105": 1797887169.9901433,
     "breaking-04": 1797912109.3386462,
-    "breaking-07": 1797751339.959428,
-    "0730": 1797751916.5470614,
     "0620": 1797867005.7140813,
     "1840": 1797878475.9509575,
     "1045": 1797850016.472141,
@@ -335,7 +334,8 @@
     "1230": 1797887595.433339,
     "breaking-22": 1797890504.9958193,
     "1530": 1797893033.089763,
-    "breaking-06": 1797919314.4304028
+    "breaking-06": 1797919314.4304028,
+    "breaking-08": 1797926521.105311
   },
   "account_guard": {
     "log": [
@@ -472,8 +472,8 @@
     "last_limit_hit": 1797914787.8,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797922877.8,
-      "usage": 25,
+      "ts": 1797926520.7,
+      "usage": 26,
       "total": 100
     },
     "feed_pauses": [
@@ -851,7 +851,7 @@
     },
     "2026-12-22": {
       "publish": 35,
-      "other": 11,
+      "other": 12,
       "limit": 1
     }
   },
