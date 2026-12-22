@@ -3815,6 +3815,8 @@ NEWS_VIDEO_BRAND = {"label": "MANŞET ÖTESİ", "handle": "@manset.otesi"}
 _SPACE_RE = re.compile(r"\b(?:uzay|nasa|astronot|roket|uydu|mars|ay'a|ay yüzeyi|güneş tutulması|ay tutulması|gezegen|galaksi|teleskop|meteor|kuyruklu yıldız)")
 _STOCK_SENSITIVE_RE = re.compile(r"\b(?:öldü|ölü|hayatını kaybetti|yaralı|yaralandı|cinayet|saldırı|patlama|yangın|kaza|sel\b|deprem|şehit|cenaze|tutuklandı|gözaltı|istismar|intihar)")
 MAX_DAILY_VIDEO_SPECIALS = 3
+# Dolar/euro grafiği son 30 günü gösterir: daha sık çıkarsa neredeyse aynı grafik tekrarlanır (kullanıcı 22.12.2026)
+FX_CHART_MIN_DAYS = 30
 
 
 def _video_synth_wav(out_wav: Path, duration: float) -> None:
@@ -3892,11 +3894,28 @@ def _fmt_mag(m: float) -> str:
     return f"{m:.1f}".replace(".", ",")
 
 
+def _fx_chart_due(data: dict, now_tr: datetime) -> bool:
+    """Son dolar/euro grafiğinin üstünden en az FX_CHART_MIN_DAYS gün geçti mi (`posted.json` > `fx_chart_last`)."""
+    last = data.get("fx_chart_last")
+    if not last:
+        # Eski kayıt yalnız günlük kilitte (`video_specials`, 6 günde silinir): son günü kalıcı alana taşı
+        days = [d for d, tags in data.get("video_specials", {}).items() if "fx_chart" in tags]
+        if not days:
+            return True
+        last = data["fx_chart_last"] = max(days)
+    try:
+        last_day = datetime.strptime(last, "%Y-%m-%d").date()
+    except (TypeError, ValueError):
+        return True
+    return (now_tr.date() - last_day).days >= FX_CHART_MIN_DAYS
+
+
 def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
     """Reels turunda sırayla: taze büyük deprem haritası > günlük deprem özeti (19-23) > dolar/euro grafiği
-    (hafta içi 11-16) > günün manşetleri geri sayımı (21-02). Her biri günde bir kez; toplam günde en çok 3."""
+    (hafta içi 11-16, 30 günde bir) > günün manşetleri geri sayımı (21-02). Diğerleri günde bir kez; toplam günde en çok 3."""
     day = now_tr.strftime("%Y-%m-%d")
     vs = data.setdefault("video_specials", {})
+    fx_due = _fx_chart_due(data, now_tr)  # eski günler silinmeden önce bakılmalı
     for k in [k for k in vs if k < (now_tr - timedelta(days=6)).strftime("%Y-%m-%d")]:
         vs.pop(k, None)
     done = vs.setdefault(day, [])
@@ -3953,7 +3972,7 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
             save_posted(data)
 
     # 3. Dolar/Euro grafiği (Avrupa Merkez Bankası referans kurları)
-    if now_tr.weekday() < 5 and 11 <= h <= 16 and "fx_chart" not in done:
+    if now_tr.weekday() < 5 and 11 <= h <= 16 and fx_due and "fx_chart" not in done:
         usd = video_reels.fetch_fx_history("USD", 30)
         eur = video_reels.fetch_fx_history("EUR", 30)
         done.append("fx_chart")
@@ -3976,6 +3995,8 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
                        "Yatırım tavsiyesi değildir.\n\nSizce kur önümüzdeki ay nereye gider?\n\n"
                        "@manset.otesi\n#dolar #euro #döviz #ekonomi #piyasalar")
                 if _publish_video_special(data, now_tr, cap, res, "fx_chart"):
+                    data["fx_chart_last"] = day
+                    save_posted(data)
                     write_step_summary("REEL - DÖVİZ GRAFİĞİ", "Dolar/Euro 30 gün", "Frankfurter")
                 return True
         save_posted(data)
