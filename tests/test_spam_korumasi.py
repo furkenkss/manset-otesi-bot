@@ -180,5 +180,5 @@ check("graph.facebook.com" not in src and "GRAPH_BASE" not in src, "telegram_syn
 
 # 7) Workflow timeout jitter + yayın süresine yeter
 wf = (ROOT / ".github/workflows/instagram_news_bot.yml").read_text(encoding="utf-8")
-check("timeout-minutes: 30" in wf, "workflow timeout 30 dk")
+check("timeout-minutes: 45" in wf, "workflow timeout 45 dk")
 print("TÜM TESTLER GEÇTİ")

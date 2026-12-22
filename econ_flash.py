@@ -1,6 +1,6 @@
 """Ekonomi son dakika hızlı yolu (kullanıcı isteği 22.12.2026: "bu tip haberlerde tetikte ol, anında paylaş").
 
-Hafif tarayıcı (`econ_flash_scan.yml`, 10 dakikada bir, 07:00–02:00 TSİ): yalnız RSS başlıklarını okur, pillow/ffmpeg
+Hafif tarayıcı (`econ_flash_scan.yml`, 5 dakikada bir, 07:00–02:00 TSİ): yalnız RSS başlıklarını okur, pillow/ffmpeg
 kurmaz. Kesinleşmiş büyük ekonomi haberi bulursa ana bot workflow'unu `workflow_dispatch` ile hemen tetikler:
   - asgari ücret: en az 2 farklı kaynak (biri 1. kademe) aynı NET tutarı yazıyorsa `mode=asgari_ucret asgari_net=...`
     (asgari_ucret.py'deki hazır sonuç Reels'i)
@@ -22,6 +22,8 @@ import sys
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+import acil_tarama
 
 ROOT = Path(__file__).resolve().parent
 TR_TZ = timezone(timedelta(hours=3))
@@ -277,7 +279,7 @@ def recent_bot_dispatches(repo: str, token: str, now_ts: float) -> list[float]:
     r.raise_for_status()
     out = []
     for run in r.json().get("workflow_runs", []):
-        if (run.get("triggering_actor") or {}).get("login") != BOT_ACTOR:
+        if (run.get("triggering_actor") or {}).get("login") != BOT_ACTOR or run.get("display_title") == acil_tarama.TITLE_BREAKING:
             continue
         ts = datetime.fromisoformat(run["created_at"].replace("Z", "+00:00")).timestamp()
         if now_ts - ts < 6 * 3600:
@@ -288,7 +290,7 @@ def recent_bot_dispatches(repo: str, token: str, now_ts: float) -> list[float]:
 def dispatch(repo: str, token: str, ref: str, inputs: dict) -> None:
     r = _gh("POST", f"https://api.github.com/repos/{repo}/actions/workflows/{WORKFLOW_FILE}/dispatches", token,
             json={"ref": ref, "inputs": inputs})
-    if r.status_code != 204:
+    if r.status_code not in (200, 204):
         raise RuntimeError(f"workflow_dispatch başarısız: {r.status_code} {r.text[:200]}")
 
 
@@ -324,6 +326,7 @@ def scan(dry: bool = False) -> int:
     hits = find_hits(items, now_ts, net_now)
     if not hits:
         print("Kesinleşmiş büyük ekonomi haberi yok.")
+        acil_tarama.scan_news("haber", items, posted, dry)
         return 0
     order = {t: i for i, t in enumerate(TOPICS)}
     hits.sort(key=lambda h: order[h["topic"]])
@@ -333,6 +336,7 @@ def scan(dry: bool = False) -> int:
     todo = [h for h in hits if not already_done(posted, h["topic"], h["key"], now_tr)]
     if not todo:
         print("Bulunanlar zaten paylaşılmış.")
+        acil_tarama.scan_news("haber", items, posted, dry)
         return 0
     h = todo[0]  # bir taramada tek tetik; diğeri sonraki taramada
     inputs = ({"mode": "asgari_ucret", "asgari_net": fmt_amount(h["amount"])} if h["topic"] == "asgari"

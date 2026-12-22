@@ -51,8 +51,8 @@ import json  # noqa: E402
 
 scan = cs.build_scan_job("o/manset-otesi-bot", "tok", Path(__file__).resolve().parent.parent / ".github/workflows")
 (title, job), = scan.items()
-assert title == "MO manset-otesi-bot econflash scan", title
-assert job["schedule"]["hours"] == list(range(4, 23)) and job["schedule"]["minutes"] == [7, 17, 27, 37, 47, 57], job["schedule"]
+assert title == "MO manset-otesi-bot tarama 2-57/5", title
+assert job["schedule"]["hours"] == list(range(4, 23)) and job["schedule"]["minutes"] == list(range(2, 60, 5)), job["schedule"]
 assert job["url"].endswith("/actions/workflows/econ_flash_scan.yml/dispatches")
 assert json.loads(job["extendedData"]["body"]) == {"ref": "main", "inputs": {"dry_run": "false"}}
 assert cs.build_scan_job("o/x", "tok", Path("/olmayan/klasor")) == {}  # spor reposunda tarama yok

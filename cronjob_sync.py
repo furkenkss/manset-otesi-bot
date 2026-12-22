@@ -15,8 +15,8 @@ Secret'lar (yalnızca os.environ'dan okunur, hiçbir yere yazdırılmaz):
                       istek başlığında saklar; bu yüzden yalnızca iki bot reposuna ve yalnızca Actions iznine sahip
                       ayrı bir token kullan.
 
-Ekonomi son dakika taraması (`econ_flash_scan.yml`, yalnız haber reposunda): aynı senkron, o workflow'un cron
-aralığıyla tek bir "econflash scan" işi daha kurar (10 dakikada bir, dry_run=false).
+Acil haber taraması (`econ_flash_scan.yml` / spor: `acil_tarama.yml`): aynı senkron, o workflow'un cron aralığıyla tek
+bir "tarama" işi daha kurar (5 dakikada bir, dry_run=false).
 
 Komutlar:
   python cronjob_sync.py plan     -> ağ çağrısı yapmadan oluşturulacak işleri listeler
@@ -111,16 +111,15 @@ def build_jobs(slots: list[dict], repo: str, workflow_file: str, gh_token: str, 
     return jobs
 
 
-SCAN_WORKFLOW = "econ_flash_scan.yml"
+SCAN_WORKFLOWS = ("econ_flash_scan.yml", "acil_tarama.yml")  # haber, spor
 
 
 def build_scan_job(repo: str, gh_token: str, wf_dir: Path = Path(".github/workflows"), branch: str = "main") -> dict[str, dict]:
-    """Ekonomi son dakika taraması (yalnız haber reposunda var): workflow'daki tek cron satırının saat/dakika
-    aralığıyla (ör. '7-57/10 4-22 * * *') `workflow_dispatch` işi. dry_run=false gönderilir, yoksa tarama deneme
-    modunda kalır. GitHub'ın kendi cron'u yedek olarak sürer; iki tarama aynı haberi iki kez tetiklemez
-    (econ_flash.py: son 45 dk içinde tetik varsa atlar)."""
-    path = wf_dir / SCAN_WORKFLOW
-    if not path.exists():
+    """Acil haber taraması (haber: econ_flash_scan.yml, spor: acil_tarama.yml): workflow'daki tek cron satırının saat/dakika
+    aralığıyla (ör. '2-57/5 4-22 * * *') `workflow_dispatch` işi. dry_run=false gönderilir, yoksa tarama deneme modunda
+    kalır. GitHub'ın kendi cron'u yedektir; tarayıcı kısa sürede ikinci kez tetiklemez."""
+    path = next((wf_dir / w for w in SCAN_WORKFLOWS if (wf_dir / w).exists()), None)
+    if not path:
         return {}
     m = re.search(r"^\s*-\s*cron:\s*'([^']+)'", path.read_text(encoding="utf-8"), re.M)
     if not m:
@@ -132,10 +131,10 @@ def build_scan_job(repo: str, gh_token: str, wf_dir: Path = Path(".github/workfl
         a, _, b = rng.partition("-")
         return list(range(int(a), int(b or a) + 1, int(step or 1)))
 
-    title = f"{TITLE_PREFIX} {repo.split('/')[-1]} econflash scan"
+    title = f"{TITLE_PREFIX} {repo.split('/')[-1]} tarama {minute_s}"  # dakika başlıkta: aralık değişince sync işi yeniler
     return {title: {
         "title": title,
-        "url": f"https://api.github.com/repos/{repo}/actions/workflows/{SCAN_WORKFLOW}/dispatches",
+        "url": f"https://api.github.com/repos/{repo}/actions/workflows/{path.name}/dispatches",
         "enabled": True,
         "saveResponses": False,
         "requestTimeout": 30,
@@ -261,7 +260,7 @@ def main(argv: list[str]) -> int:
         print("::error::CRONJOB_API_KEY ve CRONJOB_GH_TOKEN secret'ları tanımlı değil.")
         return 1
     desired = build_jobs(slots, repo, wf, gh_token)
-    desired.update(build_scan_job(repo, gh_token))  # ekonomi son dakika taraması (yalnız haber reposu)
+    desired.update(build_scan_job(repo, gh_token))  # acil haber taraması
     client = CronJobClient(api_key)
     report = sync(client, desired, repo, action)
     for k in ("created", "updated", "deleted"):
