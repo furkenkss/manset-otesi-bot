@@ -87,16 +87,10 @@
     "https://www.sozcu.com.tr/kademeli-emeklilik-icin-meclis-e-kanun-teklifi-sunuldu-p392686",
     "https://www.yenisafak.com/dunya/ateskes-islemiyor-soykirimci-israil-gazzede-9-sivili-daha-katletti-4884822",
     "https://tr.euronews.com/2026/12/22/conde-nast-gold-list-2027-dunyanin-en-iyi-otellerinden-32si-avrupada",
-    "https://www.ekonomim.com/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-haberi-939113"
+    "https://www.ekonomim.com/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-haberi-939113",
+    "https://www.sabah.com.tr/gundem/2026/12/22/suudi-arabistan-ve-yemeni-hedef-alan-saldirilar-ak-parti-sozcusu-celikten-kinama"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Ateşkesi ihlal eden İsrail'in Gazze'deki saldırılarında bugün ölenlerin sayısı 11'e yükseldi",
-      "sum": "GÜNDEM DÜNYA EKONOMİ SPOR ANALİZ Yemen'de savaş ABD/İsrail-İran Savaşı Rusya-Ukrayna Savaşı İsrail’in Gazze saldırıları EDITION Türkçe English BHSC Pусский Français العربية Kurdî کوردی Shqip فارسی македонски Bahasa Indonesia Español Dünya İ",
-      "d": "2026-12-21"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -232,6 +226,14 @@
       "title": "Bakan Kacır: ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır",
       "sum": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Açıkça ifade ediyorum. ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır. Biz otomotivde, makinede, beyaz eşyada başardığımız iş birliğini elektrikli araçlarda, batarya teknolojileri",
       "d": "2026-12-22"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sabah",
+      "title": "Suudi Arabistan ve Yemen'i hedef alan saldırılar: AK Parti Sözcüsü Çelik'ten kınama",
+      "title_orig": "Suudi Arabistan ve Yemen'i hedef alan saldırılar: AK Parti Sözcüsü Çelik'ten kınama!",
+      "sum": "AK Parti Sözcüsü Ömer Çelik, Suudi Arabistan ve Yemen'i hedef alan saldırılar için kınama mesajı yayımladı. Devamı için tıklayınız",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -262,26 +264,26 @@
       "originals": 1
     },
     "2026-12-22": {
-      "reels": 4,
+      "reels": 5,
       "posts": 3,
       "stories": 3,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-22T14:03:50.476123+03:00",
+  "last_post_iso": "2026-12-22T14:16:12.511187+03:00",
   "last_breaking_iso": "2026-12-22T11:16:21.281403+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "Sabah",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
     "TEKNOLOJİ",
     "İLGİNÇ",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "breaking_pulse",
-  "last_motion_style": "pan_left",
+  "last_music_style": "morning_bright",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -314,7 +316,7 @@
     "1840": 1797878475.9509575,
     "1045": 1797850016.472141,
     "1100": 1797937430.9141033,
-    "1115": 1797851754.003056,
+    "1115": 1797938172.5116804,
     "breaking-11": 1797852316.5057926,
     "1145": 1797853574.2778335,
     "0437": 1797914271.042168,
@@ -485,6 +487,10 @@
       [
         1797938013.8,
         "feed"
+      ],
+      [
+        1797938821.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -583,16 +589,20 @@
       [
         1797938013.8,
         "bakan kacır: ‘made in türkiye’yi kapsamayan ‘made in europe’ eksik kalır"
+      ],
+      [
+        1797938821.5,
+        "suudi arabistan ve yemen'i hedef alan saldırılar: ak parti sözcüsü çelik'ten kınama"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ]
     },
     "feed_pause_until": 1797936388.2,
@@ -897,6 +907,12 @@
       "t": "Bakan Kacır: ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır",
       "s": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Açıkça ifade ediyorum. ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır. Biz otomotivde, makinede, beyaz eşyada başardığımız iş birliğini elektrikli araçlarda, batarya teknolojileri",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Suudi Arabistan ve Yemen'i hedef alan saldırılar: AK Parti Sözcüsü Çelik'ten kınama",
+      "s": "AK Parti Sözcüsü Ömer Çelik, Suudi Arabistan ve Yemen'i hedef alan saldırılar için kınama mesajı yayımladı. Devamı için tıklayınız",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -911,7 +927,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 52,
+      "publish": 60,
       "other": 19,
       "limit": 1
     }
@@ -991,7 +1007,7 @@
     },
     "2026-12-22": {
       "s:Yeni Şafak": 2,
-      "g:hükümete yakın": 2,
+      "g:hükümete yakın": 3,
       "s:NTV": 1,
       "g:ana akım": 2,
       "s:Dünya": 1,
@@ -999,7 +1015,8 @@
       "s:Ekonomim": 3,
       "s:Sözcü": 1,
       "g:muhalif": 1,
-      "s:Euronews Türkçe": 1
+      "s:Euronews Türkçe": 1,
+      "s:Sabah": 1
     }
   },
   "video_specials": {
