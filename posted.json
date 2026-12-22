@@ -85,16 +85,10 @@
     "https://www.sabah.com.tr/ekonomi/sanayicinin-enflasyon-beklentisinde-dusus-tcmb-2026-aralik-verilerini-acikladi-7727030",
     "https://www.ekonomim.com/kuresel-ekonomi/ambden-2027-icin-yeni-faiz-artisi-sinyali-enflasyon-riski-devam-ediyor-haberi-939081",
     "https://www.sozcu.com.tr/kademeli-emeklilik-icin-meclis-e-kanun-teklifi-sunuldu-p392686",
-    "https://www.yenisafak.com/dunya/ateskes-islemiyor-soykirimci-israil-gazzede-9-sivili-daha-katletti-4884822"
+    "https://www.yenisafak.com/dunya/ateskes-islemiyor-soykirimci-israil-gazzede-9-sivili-daha-katletti-4884822",
+    "https://tr.euronews.com/2026/12/22/conde-nast-gold-list-2027-dunyanin-en-iyi-otellerinden-32si-avrupada"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "TRT Haber",
-      "title": "Yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor",
-      "sum": "Eylül 2024'te geliştirilmeye başlanan WStatMap, internet sitesi ve mobil uygulaması üzerinden Türkiye ve dünyadaki meteoroloji istasyonlarının sıcaklık, yağış, rüzgar, bağıl nem ve basınç gibi gözlem verilerini dinamik harita üzerinde görün",
-      "d": "2026-12-21"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -230,6 +224,13 @@
       "title_orig": "Kademeli emeklilik için Meclis'e kanun teklifi sunuldu!",
       "sum": "CHP Niğde Milletvekili Ömer Fethi Gürer, kademeli emeklilik düzenlemesi için hazırladığı kanun teklifini TBMM Başkanlığına sundu. Gürer, emeklilikte 1 günlük fark nedeniyle 17 yıl beklemek zorunda kalan vatandaşların mağduriyetinin giderilm",
       "d": "2026-12-22"
+    },
+    {
+      "category": "İLGİNÇ",
+      "source": "Euronews Türkçe",
+      "title": "Condé Nast Gold List 2027: Dünyanın en iyi otellerinden 32'si Avrupa'da",
+      "sum": "12. yüzyıldan kalma bir Toskana kalesinden İzlanda’daki Arktik bir kaçamağa uzanan bu tesisler, Condé Nast’ın 2027 Altın Listesi’ne alındı.",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -262,21 +263,21 @@
     "2026-12-22": {
       "reels": 4,
       "posts": 2,
-      "stories": 2,
+      "stories": 3,
       "breaking": 1
     }
   },
   "last_post_iso": "2026-12-22T11:31:20.462721+03:00",
   "last_breaking_iso": "2026-12-22T11:16:21.281403+03:00",
-  "last_source": "Sözcü",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Euronews Türkçe",
+  "last_category": "İLGİNÇ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "İLGİNÇ"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_left",
@@ -475,6 +476,10 @@
       [
         1797928730.4,
         "feed"
+      ],
+      [
+        1797937399.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -583,10 +588,10 @@
     },
     "feed_pause_until": 1797936388.2,
     "access_lost": {
-      "active": true,
+      "active": false,
       "since": 1797936389.6,
       "notified": true,
-      "probed_at": 1797936389.6
+      "probed_at": 1797937255.1
     }
   },
   "weekly_pool": [
@@ -871,6 +876,12 @@
       "t": "Kademeli emeklilik için Meclis'e kanun teklifi sunuldu",
       "s": "CHP Niğde Milletvekili Ömer Fethi Gürer, kademeli emeklilik düzenlemesi için hazırladığı kanun teklifini TBMM Başkanlığına sundu. Gürer, emeklilikte 1 günlük fark nedeniyle 17 yıl beklemek zorunda kalan vatandaşların mağduriyetinin giderilm",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Condé Nast Gold List 2027: Dünyanın en iyi otellerinden 32'si Avrupa'da",
+      "s": "12. yüzyıldan kalma bir Toskana kalesinden İzlanda’daki Arktik bir kaçamağa uzanan bu tesisler, Condé Nast’ın 2027 Altın Listesi’ne alındı.",
+      "c": "İLGİNÇ"
     }
   ],
   "meta_api_calls": {
@@ -885,8 +896,8 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 45,
-      "other": 17,
+      "publish": 48,
+      "other": 18,
       "limit": 1
     }
   },
@@ -967,12 +978,13 @@
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
       "s:NTV": 1,
-      "g:ana akım": 1,
+      "g:ana akım": 2,
       "s:Dünya": 1,
       "g:ekonomi": 3,
       "s:Ekonomim": 2,
       "s:Sözcü": 1,
-      "g:muhalif": 1
+      "g:muhalif": 1,
+      "s:Euronews Türkçe": 1
     }
   },
   "video_specials": {
