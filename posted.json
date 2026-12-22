@@ -314,7 +314,7 @@
       "top5_morning"
     ]
   },
-  "token_check_date": "2026-12-22",
+  "token_check_date": "2026-12-23",
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
@@ -1014,7 +1014,7 @@
     },
     "2026-12-23": {
       "publish": 5,
-      "other": 0
+      "other": 1
     }
   },
   "original_content": {
@@ -1071,7 +1071,7 @@
       "note": "Not: erişim/kayıt verisi alınamadı (insights desteklenmedi ya da gecikmeli); yalnız beğeni/yorum var."
     }
   },
-  "channel_summary_sent": "2026-12-21",
+  "channel_summary_sent": "2026-12-22",
   "source_mix": {
     "2026-12-21": {
       "s:TRT Haber": 2,
