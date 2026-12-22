@@ -245,7 +245,6 @@ _ECON_RE = re.compile(
     r"tüik|tcmb|fed\b|spk\b|bddk|opec|imf\b|iş dünyası|sgk|prim|tasarruf|cari açık|rezerv|finans|holding|halka arz|"
     r"akaryakıt|benzin|motorin|gsyh|fabrika|tüketici|tarım destek|teşvik)"
 )
-_TECH_RE = re.compile(r"\b(?:teknoloji|yapay zek|apple|google|microsoft|samsung|iphone|android|uygulama|yazılım|5g\b|internet|siber|robot|elektrikli|uzay|nasa|bilim|çip|işlemci|telefon|sosyal medya|meta\b|openai|tesla|macbook|bilgisayar|oyun|dijital|veri)")
 _EVENT_RE = re.compile(r"\b(?:deprem|sel\b|seller|yangın|patlama|saldırı|kaza\b|kazada|kazası|kazasında|tsunami|fırtına|kasırga|öldü|hayatını kaybetti|yaralandı|gözaltı|tutuklandı|cinayet)")
 
 
@@ -258,15 +257,14 @@ _NOT_ECON_RE = re.compile(
 _TECH_STRICT_RE = re.compile(r"\b(?:yapay zek|iphone|android|google|openai|samsung|macbook|akıllı telefon|siber)")
 
 
-_LEGAL_RE = re.compile(r"\b(?:tahliye|tutuklu|mahkeme|savcı|iddianame|milletvekil|kanun teklif)")
-_TECH_SOFT_RE = re.compile(r"\b(?:girişim|startup|otomobil|araç|batarya|kamera|oyuncu|konsol|ekran|sunucu|güncelleme|claude|chatgpt|gemini|xbox|playstation|araştırmacı)")
 _ECON_STRICT_RE = re.compile(r"\b(?:emekli|maaş|asgari ücret|sgk\b|faiz|enflasyon|borsa|bist\b|akaryakıt|benzin|motorin|dolar\b|euro\b|gram altın|memur|kira zamm)")
 
 
 def refine_news_category(category: str, title: str, summary: str = "") -> str:
     """Kategori RSS akışından gelir ama yayıncılar ekonomi akışına her konuyu koyuyor (personel alımı, dava, siyaset).
     EKONOMİ etiketi yalnız içerikte karşılığı varsa kalır: başlıkta ekonomi sözcüğü ya da özette en az 2 farklı
-    ekonomi sözcüğü. Yoksa TEKNOLOJİ / DÜNYA / GÜNDEM. TEKNOLOJİ akışında yalnız yabancı ülke ve olay haberi taşınır."""
+    ekonomi sözcüğü. Yoksa TEKNOLOJİ / DÜNYA / GÜNDEM. TEKNOLOJİ etiketi yalnız gerçek teknoloji sinyali varsa kalır
+    (selection_balance.has_tech_signal); yoksa EKONOMİ / DÜNYA / GÜNDEM."""
     if category not in ("EKONOMİ", "TEKNOLOJİ"):
         return category
     tl = _tr_lower(title)
@@ -279,21 +277,13 @@ def refine_news_category(category: str, title: str, summary: str = "") -> str:
             if not (_FOREIGN_RE.search(tl) or _EVENT_RE.search(tl)) and len(set(_ECON_RE.findall(_tr_lower(summary)))) >= 2:
                 return category
         return "DÜNYA" if _FOREIGN_RE.search(tl) else "GÜNDEM"
-    if _TECH_RE.search(tl):
+    if selection_balance.has_tech_signal(title, summary):
         return category
-    if _ECON_STRICT_RE.search(tl):
+    if _ECON_STRICT_RE.search(tl) or _ECON_RE.search(tl):
         return "EKONOMİ"  # teknoloji akışına düşen emeklilik/maaş/faiz haberi (22.12.2026: "Kademeli emeklilik ...")
-    if _ECON_RE.search(tl):
-        return category
     if _FOREIGN_RE.search(tl):
         return "DÜNYA"
-    if _EVENT_RE.search(tl):
-        return "GÜNDEM"
-    # Bazı gazetelerin teknoloji akışı genel haber de veriyor ("Cem Küçük tahliye edildi"): özette de teknoloji yoksa GÜNDEM
-    sl = _tr_lower(summary)
-    if _LEGAL_RE.search(tl) or (sl.strip() and not _TECH_SOFT_RE.search(tl) and not _TECH_SOFT_RE.search(sl) and not _TECH_RE.search(sl)):
-        return "GÜNDEM"
-    return category
+    return "GÜNDEM"  # bilim merkezi açılışı, dava vb. ("Bilim Üsküp kapılarını açtı")
 
 
 # "Son dakika... X", "Son dakika haberi: X", "SON DAKİKA I X" (I = dikey çizgi yerine yazılmış harf). Ek almış sözcük
@@ -4384,6 +4374,14 @@ def main():
         filtered_cands.append(c)
     if filtered_cands:
         candidates = filtered_cands
+    # Yalnız siyasetçiler arası söz düellosu olan haberler seçime girmez; linki işaretlenir (her turda takılmasın)
+    spats = [c for c in candidates if selection_balance.is_political_spat(c)]
+    if spats:
+        for c in spats:
+            print(f"[SÖZ DÜELLOSU] Atlandı: {c['title'][:100]}")
+            data["urls"].append(c["link"])
+        save_posted(data)
+        candidates = [c for c in candidates if c not in spats]
     if not candidates:
         print("Paylaşılacak yeni ve doğrulanmış haber bulunamadı.")
         return
