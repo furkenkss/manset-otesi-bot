@@ -92,16 +92,10 @@
     "https://www.diken.com.tr/israil-iranla-savas-bitmedi-tum-cepheler-acik/?utm_source=rss&utm_medium=rss&utm_campaign=israil-iranla-savas-bitmedi-tum-cepheler-acik",
     "https://www.bloomberght.com/teb-sendikasyon-kredisini-yukseltti-3798502",
     "https://www.cumhuriyet.com.tr/turkiye/bobrek-nakli-basvurularindaki-usulsuzluk-ortaya-cikti-istanbul-da-iki-hastanede-8-gozalti-2567197",
-    "https://tr.euronews.com/2026/12/22/belgrad-belediye-baskani-mal-varligini-beyan-etmedigi-nedeniyle-gozaltina-alindi"
+    "https://tr.euronews.com/2026/12/22/belgrad-belediye-baskani-mal-varligini-beyan-etmedigi-nedeniyle-gozaltina-alindi",
+    "https://www.sozcu.com.tr/2027-asgari-ucrette-3-toplanti-basladi-milyonlarca-calisanin-gozu-cikacak-rakamda-p392765"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "AK Parti ile DEM Parti arasında 'Terörsüz Türkiye' görüşmesi",
-      "sum": "AK Parti ve DEM Parti heyetleri, TBMM'de bir araya gelerek \"Terörsüz Türkiye\" sürecinde gelinen aşamayı, yasal düzenleme sonrası gelişmeleri ve komisyon çalışmalarını görüştü.",
-      "d": "2026-12-21"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sabah",
@@ -238,6 +232,13 @@
       "title": "Belgrad Belediye Başkanı, mal varlığını beyan etmediği nedeniyle gözaltına alındı",
       "sum": "Belgrad Belediye Başkanı Aleksandar Sapic, İtalya'daki gayrimenkulü ve banka hesaplarındaki paraları mal varlığı beyanında bildirmediği şüphesiyle gözaltına alındı. Gelişme, eski Sırbistan Başbakanı Milos Vucevic'in gözaltına alınmasından b",
       "d": "2026-12-22"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sözcü",
+      "title": "2027 asgari ücrette 3. toplantı başladı: Milyonlarca çalışanın gözü çıkacak rakamda",
+      "sum": "Asgari Ücret Tespit Komisyonu'nun 2027 yılında geçerli olacak yeni asgari ücreti belirlemek üzere merakla beklenen 3. toplantısı başladı. İlk iki oturumda ekonomik verilerin masaya yatırılmasının ardından tüm gözler bu kritik görüşmeden çık",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -268,26 +269,26 @@
       "originals": 1
     },
     "2026-12-22": {
-      "reels": 7,
+      "reels": 8,
       "posts": 4,
       "stories": 5,
-      "breaking": 2
+      "breaking": 3
     }
   },
-  "last_post_iso": "2026-12-22T16:31:41.942925+03:00",
-  "last_breaking_iso": "2026-12-22T14:46:19.128951+03:00",
-  "last_source": "Euronews Türkçe",
-  "last_category": "DÜNYA",
+  "last_post_iso": "2026-12-22T16:46:17.487647+03:00",
+  "last_breaking_iso": "2026-12-22T16:46:17.487647+03:00",
+  "last_source": "Sözcü",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
-  "last_music_style": "tech_synth",
-  "last_motion_style": "pan_right",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -327,7 +328,7 @@
     "1300": 1797944515.81057,
     "0530": 1797917463.176408,
     "1330": 1797946302.5965922,
-    "1345": 1797860747.8755047,
+    "1345": 1797947177.4881206,
     "1415": 1797862574.3430414,
     "1500": 1797865284.156171,
     "1545": 1797867977.142372,
@@ -516,6 +517,10 @@
       [
         1797946587.9,
         "feed"
+      ],
+      [
+        1797947723.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -548,14 +553,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797859972.6,
-        "muradiye (van): 5,4 büyüklüğünde deprem"
-      ],
-      [
-        1797860714.5,
-        "eski aym başkanı özkaya'dan cumhurbaşkanı erdoğan'a veda ziyareti"
-      ],
       [
         1797861419.1,
         "son 30 günde dolar ve euro"
@@ -627,16 +624,20 @@
       [
         1797943791.7,
         "asgari ücrette üçüncü toplantı bugün saat 16.30'da."
+      ],
+      [
+        1797947723.6,
+        "2027 asgari ücrette 3. toplantı başladı: milyonlarca çalışanın gözü çıkacak rakamda"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et."
@@ -651,12 +652,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "ABD'den İsrail'e 7 milyar dolarlık silah satışı: İşte bildiklerimiz",
-      "s": "",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-20",
       "t": "Üreme hücreleri ticareti operasyonu: 4 tutuklama",
@@ -950,6 +945,12 @@
       "t": "Belgrad Belediye Başkanı, mal varlığını beyan etmediği nedeniyle gözaltına alındı",
       "s": "Belgrad Belediye Başkanı Aleksandar Sapic, İtalya'daki gayrimenkulü ve banka hesaplarındaki paraları mal varlığı beyanında bildirmediği şüphesiyle gözaltına alındı. Gelişme, eski Sırbistan Başbakanı Milos Vucevic'in gözaltına alınmasından b",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "2027 asgari ücrette 3. toplantı başladı: Milyonlarca çalışanın gözü çıkacak rakamda",
+      "s": "Asgari Ücret Tespit Komisyonu'nun 2027 yılında geçerli olacak yeni asgari ücreti belirlemek üzere merakla beklenen 3. toplantısı başladı. İlk iki oturumda ekonomik verilerin masaya yatırılmasının ardından tüm gözler bu kritik görüşmeden çık",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -964,7 +965,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 79,
+      "publish": 83,
       "other": 22,
       "limit": 2
     }
@@ -1050,8 +1051,8 @@
       "s:Dünya": 1,
       "g:ekonomi": 5,
       "s:Ekonomim": 3,
-      "s:Sözcü": 1,
-      "g:muhalif": 3,
+      "s:Sözcü": 2,
+      "g:muhalif": 4,
       "s:Euronews Türkçe": 2,
       "s:Sabah": 1,
       "s:Diken": 1,
@@ -1173,7 +1174,7 @@
   "son_denetim": {
     "gunler": {
       "2026-12-22": {
-        "onay": 3
+        "onay": 4
       }
     }
   }
