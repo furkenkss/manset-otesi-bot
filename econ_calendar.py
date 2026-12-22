@@ -17,6 +17,8 @@ from typing import Callable
 
 from PIL import Image, ImageDraw
 
+import post_reels
+
 from contrast import readable_on_dark, text_on
 
 from original_content import (
@@ -111,7 +113,7 @@ def _cover(now, n_events, page, accent, out, total) -> Path:
     _draw_lines(d, (MARGIN, y), l2, f2, lh2, (*readable_on_dark(accent), 255))
     py = H - 250
     pf = _font(30, True)
-    label = "KAYDIR  →"
+    label = post_reels.kaydir("KAYDIR  →", "BU HAFTA")
     pw = _text_w(d, label, pf) + 64
     d.rounded_rectangle([(W - MARGIN - pw, py), (W - MARGIN, py + 70)], radius=35, outline=(*accent, 255), width=3)
     d.text((W - MARGIN - pw // 2, py + 35), label, font=pf, fill=WHITE, anchor="mm")
@@ -148,7 +150,7 @@ def _event_slide(ev, idx, total, page, accent, out) -> Path:
     d.rectangle([(MARGIN, y), (MARGIN + 90, y + 6)], fill=(*accent, 255))
     y += 46
     _draw_lines(d, (MARGIN, y), lb, fb, lhb, (226, 232, 240))
-    _footer(d, W, H, page, accent, f"{idx + 2}/{total}  •  KAYDIR →")
+    _footer(d, W, H, page, accent, f"{idx + 2}/{total}" + post_reels.kaydir("  •  KAYDIR →", ""))
     im.convert("RGB").save(out, "JPEG", quality=94)
     return out
 
