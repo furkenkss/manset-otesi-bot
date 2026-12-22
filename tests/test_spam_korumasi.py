@@ -170,6 +170,7 @@ def post(url, **kw):
 bot.requests.post = post
 bot.time.sleep = lambda *_: None
 bot.DRY_RUN = True  # pace ve günlük karışmasın
+bot.son_denetim.consume_pass = lambda: True
 resp = bot._post_media_publish("cid")
 check(len([c for c in calls if c.endswith("/media_publish")]) == 1, "2207051 sonrası media_publish tek istek (yeniden deneme yok)")
 

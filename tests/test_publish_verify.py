@@ -59,6 +59,8 @@ def setup(listing):
     bot.time.sleep = lambda *_: None
     bot.CONTAINER_POLL_SCHEDULE = (0,)
     bot.run_management_board_review = lambda **k: {"approved": True, "log": []}
+    bot._final_gate = lambda kind, caption="", *a: caption  # son denetim ayrı test edilir (test_son_denetim.py)
+    bot.son_denetim.consume_pass = lambda: True
     bot.run_post_publish_team = lambda **k: {"mert": {}, "critical_issues": []}
     return data, calls
 
