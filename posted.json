@@ -103,16 +103,10 @@
     "https://www.ntv.com.tr/turkiye/omer-celikten-ozgur-ozele-tepki-seviyesiz-sozleri-kiniyoruz-1756780",
     "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-967515.html",
     "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-22-aralik-2026/4167451",
-    "https://shiftdelete.net/yapay-zeka-gundemi-chatgpt-skydive-siri-ai-sdntv"
+    "https://shiftdelete.net/yapay-zeka-gundemi-chatgpt-skydive-siri-ai-sdntv",
+    "https://www.sozcu.com.tr/2027-asgari-ucretin-detaylari-belli-oldu-p392822"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "AMB'den 2027 için yeni faiz artışı sinyali: Enflasyon riski devam ediyor",
-      "sum": "Avrupa Merkez Bankası (AMB) Yönetim Konseyi üyesi Martins Kazaks, enflasyon görünümüne ilişkin risklerin devam ettiğini belirterek 2027 yılında yeni faiz artışlarının gündeme gelebileceğini söyledi. Kazaks, faiz artışlarının ekonomik gelişm",
-      "d": "2026-12-22"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "Sözcü",
@@ -248,6 +242,13 @@
       "title": "Yapay zeka gündemini konuştuk: ChatGPT Skydive ve Siri AI",
       "sum": "ChatGPT Plus'a gelen haftalık limitten Gemini Helium'a, DeepSeek'in bilgisayar kullanabilen açık modelinden Basın İlan Kurumu'nun yapay zeka kararına kadar haftanın öne çıkan gelişmelerini Enes'le değerlendirdik.",
       "d": "2026-12-22"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sözcü",
+      "title": "2027 asgari ücretin işverene maliyeti belli oldu",
+      "sum": "Çalışma ve Sosyal Güvenlik Bakanlığı Çalışma Genel Müdürlüğü 2027 yılı asgari ücret hesaplama tablosunu paylaştı. Buna göre, yeni yılda geçerli olacak asgari ücretin brüt tutarı 42 bin 966 lira, net tutarı ise 36 bin 521,10 lira olarak beli",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -282,19 +283,25 @@
       "posts": 6,
       "stories": 11,
       "breaking": 4
+    },
+    "2026-12-23": {
+      "reels": 0,
+      "posts": 0,
+      "stories": 1,
+      "breaking": 1
     }
   },
   "last_post_iso": "2026-12-22T23:59:53.754872+03:00",
-  "last_breaking_iso": "2026-12-22T18:46:40.150809+03:00",
-  "last_source": "ShiftDelete",
-  "last_category": "TEKNOLOJİ",
+  "last_breaking_iso": "2026-12-23T00:11:07.633991+03:00",
+  "last_source": "Sözcü",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_in",
@@ -312,7 +319,8 @@
     ],
     "2026-12-22": [
       "top5_morning"
-    ]
+    ],
+    "2026-12-23": []
   },
   "token_check_date": "2026-12-23",
   "daily_summary_posted_dates": [
@@ -324,7 +332,7 @@
     "1930": 1797968004.9096448,
     "2010": 1797970302.8940241,
     "2045": 1797972410.7315118,
-    "2105": 1797887169.9901433,
+    "2105": 1797973867.6346803,
     "breaking-04": 1797912109.3386462,
     "0620": 1797867005.7140813,
     "1840": 1797878475.9509575,
@@ -575,6 +583,10 @@
       [
         1797973793.9,
         "feed"
+      ],
+      [
+        1797974393.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -695,12 +707,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "Fransa'da sular durulmuyor! Sarı Yelekliler yeniden sokaklarda: 370 gözaltı",
-      "s": "",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-20",
       "t": "ABD’li meclis üyesinden çok konuşulacak iddia: İsrail lobisi 30 milyon dolar harcadı",
@@ -994,6 +1000,12 @@
       "t": "Yapay zeka gündemini konuştuk: ChatGPT Skydive ve Siri AI",
       "s": "ChatGPT Plus'a gelen haftalık limitten Gemini Helium'a, DeepSeek'in bilgisayar kullanabilen açık modelinden Basın İlan Kurumu'nun yapay zeka kararına kadar haftanın öne çıkan gelişmelerini Enes'le değerlendirdik.",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "2027 asgari ücretin işverene maliyeti belli oldu",
+      "s": "Çalışma ve Sosyal Güvenlik Bakanlığı Çalışma Genel Müdürlüğü 2027 yılı asgari ücret hesaplama tablosunu paylaştı. Buna göre, yeni yılda geçerli olacak asgari ücretin brüt tutarı 42 bin 966 lira, net tutarı ise 36 bin 521,10 lira olarak beli",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1013,7 +1025,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 5,
+      "publish": 8,
       "other": 1
     }
   },
@@ -1110,6 +1122,10 @@
       "s:Hürriyet": 1,
       "s:TRT Haber": 1,
       "s:ShiftDelete": 1
+    },
+    "2026-12-23": {
+      "s:Sözcü": 1,
+      "g:muhalif": 1
     }
   },
   "video_specials": {
@@ -1275,7 +1291,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 1
+        "onay": 2
       }
     }
   },
