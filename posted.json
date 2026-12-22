@@ -95,16 +95,10 @@
     "https://tr.euronews.com/2026/12/22/belgrad-belediye-baskani-mal-varligini-beyan-etmedigi-nedeniyle-gozaltina-alindi",
     "https://www.sozcu.com.tr/2027-asgari-ucrette-3-toplanti-basladi-milyonlarca-calisanin-gozu-cikacak-rakamda-p392765",
     "https://www.aa.com.tr/tr/ekonomi/tim-baskani-gultepe-avrupa-parlamentosunun-made-in-eu-kararini-degerlendirdi/4167351",
-    "https://www.hurriyet.com.tr/teknoloji/bilim-uskup-kapilarini-acti-43422904"
+    "https://www.hurriyet.com.tr/teknoloji/bilim-uskup-kapilarini-acti-43422904",
+    "https://www.sozcu.com.tr/abd-savunma-bakani-ifadeye-cagrildi-iran-savasinin-hesabini-verecek-p392786"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Hürriyet",
-      "title": "Karadeniz'deki NOTAM'ın ardından ROKETSAN'dan dikkat çeken paylaşım",
-      "sum": "Karadeniz'de Kırklareli kıyılarından Sinop'un doğusuna kadar uzanan geniş bir alanı kapsayan atış faaliyetine ilişkin yayımlanan NOTAM'ın ardından Roket Sanayii ve Ticaret AŞ'den (ROKETSAN) dikkat çeken bir paylaşım geldi. Füze görselinin y",
-      "d": "2026-12-21"
-    },
     {
       "category": "EKONOMİ",
       "source": "Sabah",
@@ -240,6 +234,13 @@
       "title": "Bilim Üsküp kapılarını açtı",
       "sum": "HABER MERKEZİ Aralık 22, 2026 13:44 T3 Vakfı, 8 ülkede 34 merkeze ulaşan Bilim Türkiye projesinin yeni merkezini Kuzey Makedonya’nın başkenti Üsküp’te açtı. T3 Vakfı Mütevelli Heyeti Başkanı Selçuk Bayraktar’ın katılımıyla açılışı yapılan B",
       "d": "2026-12-22"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sözcü",
+      "title": "ABD savunma bakanı ifadeye çağrıldı: İran savaşının hesabını verecek",
+      "sum": "ABD Savunma Bakanı Pete Hegseth'in, İran'a yönelik saldırılarla ilgili Senatoda ifade vermesi talep edildi. Senato Silahlı Hizmetler Komitesi Başkanlığı görevini üstlenecek Demokrat Senatör Jack Reed, Hegseth'i 12 Ocak 2027'de düzenlenecek ",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -272,21 +273,21 @@
     "2026-12-22": {
       "reels": 9,
       "posts": 4,
-      "stories": 6,
-      "breaking": 3
+      "stories": 7,
+      "breaking": 4
     }
   },
   "last_post_iso": "2026-12-22T18:01:17.740851+03:00",
-  "last_breaking_iso": "2026-12-22T16:46:17.487647+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "TEKNOLOJİ",
+  "last_breaking_iso": "2026-12-22T18:46:40.150809+03:00",
+  "last_source": "Sözcü",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_in",
@@ -332,7 +333,7 @@
     "1345": 1797947177.4881206,
     "1415": 1797948978.7283087,
     "1500": 1797951677.7413754,
-    "1545": 1797867977.142372,
+    "1545": 1797954400.9626732,
     "breaking-16": 1797868936.8758242,
     "1630": 1797870677.3365767,
     "0700": 1797922878.269573,
@@ -531,6 +532,10 @@
       [
         1797951940.7,
         "feed"
+      ],
+      [
+        1797954963.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -541,7 +546,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797950743.7,
+      "ts": 1797954400.2,
       "usage": 30,
       "total": 100
     },
@@ -662,12 +667,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "Japonya'da 7,4'lük deprem, 8 büyüklüğünde deprem olasılığını 10'la çarptı",
-      "s": "",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-20",
       "t": "Seccade yakma görüntülerini paylaşmıştı: Alçakça saldırıya mahkemeden 30 saatlik eğitim kararı",
@@ -961,6 +960,12 @@
       "t": "Bilim Üsküp kapılarını açtı",
       "s": "HABER MERKEZİ Aralık 22, 2026 13:44 T3 Vakfı, 8 ülkede 34 merkeze ulaşan Bilim Türkiye projesinin yeni merkezini Kuzey Makedonya’nın başkenti Üsküp’te açtı. T3 Vakfı Mütevelli Heyeti Başkanı Selçuk Bayraktar’ın katılımıyla açılışı yapılan B",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "ABD savunma bakanı ifadeye çağrıldı: İran savaşının hesabını verecek",
+      "s": "ABD Savunma Bakanı Pete Hegseth'in, İran'a yönelik saldırılarla ilgili Senatoda ifade vermesi talep edildi. Senato Silahlı Hizmetler Komitesi Başkanlığı görevini üstlenecek Demokrat Senatör Jack Reed, Hegseth'i 12 Ocak 2027'de düzenlenecek",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -975,8 +980,8 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 91,
-      "other": 23,
+      "publish": 94,
+      "other": 24,
       "limit": 2
     }
   },
@@ -1061,8 +1066,8 @@
       "s:Dünya": 1,
       "g:ekonomi": 5,
       "s:Ekonomim": 3,
-      "s:Sözcü": 2,
-      "g:muhalif": 4,
+      "s:Sözcü": 3,
+      "g:muhalif": 5,
       "s:Euronews Türkçe": 2,
       "s:Sabah": 1,
       "s:Diken": 1,
@@ -1209,7 +1214,7 @@
   "son_denetim": {
     "gunler": {
       "2026-12-22": {
-        "onay": 6
+        "onay": 7
       }
     }
   }
