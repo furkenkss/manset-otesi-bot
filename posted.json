@@ -102,16 +102,10 @@
     "https://www.sabah.com.tr/ekonomi/10-dakikalik-yol-1-dakikaya-dustu-bakan-uraloglu-acikladi-yillik-18-milyar-tl-tasarruf-saglanacak-7727162",
     "https://www.ntv.com.tr/turkiye/omer-celikten-ozgur-ozele-tepki-seviyesiz-sozleri-kiniyoruz-1756780",
     "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-967515.html",
-    "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-22-aralik-2026/4167451"
+    "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-22-aralik-2026/4167451",
+    "https://shiftdelete.net/yapay-zeka-gundemi-chatgpt-skydive-siri-ai-sdntv"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Borsa İstanbul güne düşüşle başladı",
-      "sum": "Borsa İstanbul'da BIST 100 endeksi, dün yüzde 0,80 değer kazanmasının ardından bugüne yüzde 0,15 düşüşle 11.081,45 puandan başladı. Küresel piyasalarda ABD'nin Çin'e yönelik çip ihracatı kısıtlamalarını sıkılaştırma adımı risk iştahını zayı",
-      "d": "2026-12-22"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -247,6 +241,13 @@
       "title": "60 saniyede ekonomide bugün (22 Aralık 2026)",
       "sum": "Bir bakışta ekonomide günün gelişmeleri. Halkbank’ın katkılarıyla…",
       "d": "2026-12-22"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "ShiftDelete",
+      "title": "Yapay zeka gündemini konuştuk: ChatGPT Skydive ve Siri AI",
+      "sum": "ChatGPT Plus'a gelen haftalık limitten Gemini Helium'a, DeepSeek'in bilgisayar kullanabilen açık modelinden Basın İlan Kurumu'nun yapay zeka kararına kadar haftanın öne çıkan gelişmelerini Enes'le değerlendirdik.",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -278,22 +279,22 @@
     },
     "2026-12-22": {
       "reels": 12,
-      "posts": 5,
+      "posts": 6,
       "stories": 11,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-22T23:11:42.893536+03:00",
+  "last_post_iso": "2026-12-22T23:59:53.754872+03:00",
   "last_breaking_iso": "2026-12-22T18:46:40.150809+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "EKONOMİ",
+  "last_source": "ShiftDelete",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_in",
@@ -354,7 +355,7 @@
     "breaking-20": 1797969713.275594,
     "1230": 1797942666.160141,
     "breaking-22": 1797890504.9958193,
-    "1530": 1797893033.089763,
+    "1530": 1797973193.7556767,
     "breaking-06": 1797919314.4304028,
     "breaking-08": 1797926521.105311,
     "breaking-10": 1797933721.350513,
@@ -570,6 +571,10 @@
       [
         1797970895.4,
         "feed"
+      ],
+      [
+        1797973793.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -602,10 +607,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797886399.3,
-        "15 yıllık sır perdesi... canlı yayında gözaltına alınanlar hakkında yeni gelişme"
-      ],
       [
         1797888195.1,
         "konya'da 5 katlı bina çöktü"
@@ -665,16 +666,20 @@
       [
         1797970895.4,
         "60 saniyede ekonomide bugün (22 aralık 2026)"
+      ],
+      [
+        1797973793.9,
+        "yapay zeka gündemini konuştuk: chatgpt skydive ve siri ai"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -690,12 +695,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "İsrail Batı Şeria'da bir haftada 230'u aşkın Filistinliyi gözaltına aldı",
-      "s": "",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-20",
       "t": "Fransa'da sular durulmuyor! Sarı Yelekliler yeniden sokaklarda: 370 gözaltı",
@@ -989,6 +988,12 @@
       "t": "60 saniyede ekonomide bugün (22 Aralık 2026)",
       "s": "Bir bakışta ekonomide günün gelişmeleri. Halkbank’ın katkılarıyla…",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Yapay zeka gündemini konuştuk: ChatGPT Skydive ve Siri AI",
+      "s": "ChatGPT Plus'a gelen haftalık limitten Gemini Helium'a, DeepSeek'in bilgisayar kullanabilen açık modelinden Basın İlan Kurumu'nun yapay zeka kararına kadar haftanın öne çıkan gelişmelerini Enes'le değerlendirdik.",
+      "c": "TEKNOLOJİ"
     }
   ],
   "meta_api_calls": {
@@ -1006,6 +1011,10 @@
       "publish": 127,
       "other": 28,
       "limit": 2
+    },
+    "2026-12-23": {
+      "publish": 5,
+      "other": 0
     }
   },
   "original_content": {
@@ -1099,7 +1108,8 @@
       "s:Anadolu Ajansı": 2,
       "g:kamu": 3,
       "s:Hürriyet": 1,
-      "s:TRT Haber": 1
+      "s:TRT Haber": 1,
+      "s:ShiftDelete": 1
     }
   },
   "video_specials": {
@@ -1218,6 +1228,26 @@
       "author": "cipnt",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-22T21:09:53Z",
+      "context": "Yapay zeka gündemini konuştuk: ChatGPT Skydive ve Siri AI",
+      "provider": "pixabay",
+      "id": "296958",
+      "page_url": "https://pixabay.com/videos/id-296958/",
+      "author": "engrahmad2653",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-22T21:09:53Z",
+      "context": "Yapay zeka gündemini konuştuk: ChatGPT Skydive ve Siri AI",
+      "provider": "pixabay",
+      "id": "395264",
+      "page_url": "https://pixabay.com/videos/id-395264/",
+      "author": "lazarosv",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -1230,7 +1260,9 @@
     "pixabay:349088",
     "pixabay:27453",
     "pixabay:307864",
-    "pixabay:14907"
+    "pixabay:14907",
+    "pixabay:296958",
+    "pixabay:395264"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1241,6 +1273,9 @@
     "gunler": {
       "2026-12-22": {
         "onay": 15
+      },
+      "2026-12-23": {
+        "onay": 1
       }
     }
   },
