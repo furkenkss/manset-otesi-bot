@@ -4090,6 +4090,8 @@ def main():
         mode = "reel"
 
     data = load_posted()
+    if DRY_RUN and Path('kalibrasyon.py').exists():
+        import kalibrasyon; son_denetim.bind(data); kalibrasyon.run(); return
     account_guard.bind(data, POSTED_FILE)
     son_denetim.bind(data, save_posted)
     try:
