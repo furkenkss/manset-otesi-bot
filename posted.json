@@ -83,7 +83,8 @@
     "https://www.yenisafak.com/galeri/gundem/kahreden-tesaduf-enkaz-altindaki-aile-kahramanmaras-depreminden-son-anda-kurtularak-konyaya-yerlesti-4884744",
     "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-dususle-basladi-haberi-939050",
     "https://www.sabah.com.tr/ekonomi/sanayicinin-enflasyon-beklentisinde-dusus-tcmb-2026-aralik-verilerini-acikladi-7727030",
-    "https://www.ekonomim.com/kuresel-ekonomi/ambden-2027-icin-yeni-faiz-artisi-sinyali-enflasyon-riski-devam-ediyor-haberi-939081"
+    "https://www.ekonomim.com/kuresel-ekonomi/ambden-2027-icin-yeni-faiz-artisi-sinyali-enflasyon-riski-devam-ediyor-haberi-939081",
+    "https://www.sozcu.com.tr/kademeli-emeklilik-icin-meclis-e-kanun-teklifi-sunuldu-p392686"
   ],
   "today_items": [
     {
@@ -227,6 +228,14 @@
       "title": "AMB'den 2027 için yeni faiz artışı sinyali: Enflasyon riski devam ediyor",
       "sum": "Avrupa Merkez Bankası (AMB) Yönetim Konseyi üyesi Martins Kazaks, enflasyon görünümüne ilişkin risklerin devam ettiğini belirterek 2027 yılında yeni faiz artışlarının gündeme gelebileceğini söyledi. Kazaks, faiz artışlarının ekonomik gelişm",
       "d": "2026-12-22"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "Sözcü",
+      "title": "Kademeli emeklilik için Meclis'e kanun teklifi sunuldu",
+      "title_orig": "Kademeli emeklilik için Meclis'e kanun teklifi sunuldu!",
+      "sum": "CHP Niğde Milletvekili Ömer Fethi Gürer, kademeli emeklilik düzenlemesi için hazırladığı kanun teklifini TBMM Başkanlığına sundu. Gürer, emeklilikte 1 günlük fark nedeniyle 17 yıl beklemek zorunda kalan vatandaşların mağduriyetinin giderilm",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -265,15 +274,16 @@
   },
   "last_post_iso": "2026-12-22T11:31:20.462721+03:00",
   "last_breaking_iso": "2026-12-22T11:16:21.281403+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "Sözcü",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "EKONOMİ"
+    "EKONOMİ",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_left",
@@ -329,7 +339,7 @@
     "breaking-18": 1797876168.7602508,
     "0830": 1797928280.4631536,
     "1815": 1797877312.9643247,
-    "0930": 1797880548.2949035,
+    "0930": 1797931914.9745677,
     "0945": 1797881381.0022025,
     "breaking-20": 1797883321.470961,
     "1230": 1797887595.433339,
@@ -855,6 +865,12 @@
       "t": "AMB'den 2027 için yeni faiz artışı sinyali: Enflasyon riski devam ediyor",
       "s": "Avrupa Merkez Bankası (AMB) Yönetim Konseyi üyesi Martins Kazaks, enflasyon görünümüne ilişkin risklerin devam ettiğini belirterek 2027 yılında yeni faiz artışlarının gündeme gelebileceğini söyledi. Kazaks, faiz artışlarının ekonomik gelişm",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Kademeli emeklilik için Meclis'e kanun teklifi sunuldu",
+      "s": "CHP Niğde Milletvekili Ömer Fethi Gürer, kademeli emeklilik düzenlemesi için hazırladığı kanun teklifini TBMM Başkanlığına sundu. Gürer, emeklilikte 1 günlük fark nedeniyle 17 yıl beklemek zorunda kalan vatandaşların mağduriyetinin giderilm",
+      "c": "TEKNOLOJİ"
     }
   ],
   "meta_api_calls": {
@@ -870,7 +886,7 @@
     },
     "2026-12-22": {
       "publish": 44,
-      "other": 13,
+      "other": 14,
       "limit": 1
     }
   },
@@ -954,7 +970,9 @@
       "g:ana akım": 1,
       "s:Dünya": 1,
       "g:ekonomi": 3,
-      "s:Ekonomim": 2
+      "s:Ekonomim": 2,
+      "s:Sözcü": 1,
+      "g:muhalif": 1
     }
   },
   "video_specials": {
