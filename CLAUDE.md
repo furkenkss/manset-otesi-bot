@@ -49,6 +49,7 @@ Pillow/ffmpeg ile kart, Story, Reels üret → medyayı herkese açık URL'ye ko
   Bot kendi içinde 2–9 dk rastgele bekler (`SKIP_JITTER` ile atlanır); `timeout-minutes: 20`.
   Elle ve zamanlanmış çalıştırmalar tek `concurrency` grubunda sıralanır (`cancel-in-progress: false`; GitHub grupta yalnızca 1 bekleyen çalıştırma tutar). Paralel çalışma aynı haberi iki kez paylaştırıyordu.
 - `telegram_sync.yml`: 15 dakikada bir. Yalnızca özel sohbetten ve `TELEGRAM_CHAT_ID` hesabından komut kabul eder.
+- Kurulum `.github/scripts/kurulum.sh` (iki repoda aynı): paket indirme 90 sn'de bitmezse kesilir, ana Ubuntu sunucusuyla 2 kez daha denenir. Bottan önce çalışır, paylaşımı tekrarlatmaz. Yeni paket oraya eklenir.
 - Her ikisinde de `posted.json` commit adımı `if: always()` ve çakışmada uzak sürümle birleştirip yeniden dener. Bu, yayın sonrası hata olsa bile tekrar paylaşımı önler; bozma.
 
 ## Deneme modu (DRY_RUN) ve zamanlama
