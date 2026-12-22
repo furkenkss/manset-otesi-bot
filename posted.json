@@ -96,17 +96,10 @@
     "https://www.sozcu.com.tr/2027-asgari-ucrette-3-toplanti-basladi-milyonlarca-calisanin-gozu-cikacak-rakamda-p392765",
     "https://www.aa.com.tr/tr/ekonomi/tim-baskani-gultepe-avrupa-parlamentosunun-made-in-eu-kararini-degerlendirdi/4167351",
     "https://www.hurriyet.com.tr/teknoloji/bilim-uskup-kapilarini-acti-43422904",
-    "https://www.sozcu.com.tr/abd-savunma-bakani-ifadeye-cagrildi-iran-savasinin-hesabini-verecek-p392786"
+    "https://www.sozcu.com.tr/abd-savunma-bakani-ifadeye-cagrildi-iran-savasinin-hesabini-verecek-p392786",
+    "https://www.ntv.com.tr/dunya/83-yasindaki-kadin-karinca-yuvasina-dusup-oldu-iki-kisi-tutuklandi-1756756"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Sabah",
-      "title": "33 saatlik kış yolculuğu başladı. Turistik Doğu Ekspresi yeniden raylarda: İşte 2026-2027 bilet ve güzergâh takvimi",
-      "title_orig": "33 saatlik kış yolculuğu başladı! Turistik Doğu Ekspresi yeniden raylarda: İşte 2026-2027 bilet ve güzergâh takvimi",
-      "sum": "Ankara-Kars arasında yaklaşık 33 saat sürecek yolculukta yeni sezon boyunca karşılıklı 70 sefer düzenlenecek. Ulaştırma Bakanı Abdulkadir Uraloğlu, 10 binden fazla yolcunun Anadolu'nun kış manzaralarıyla... Devamı için tıklayınız",
-      "d": "2026-12-21"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -241,6 +234,13 @@
       "title": "ABD savunma bakanı ifadeye çağrıldı: İran savaşının hesabını verecek",
       "sum": "ABD Savunma Bakanı Pete Hegseth'in, İran'a yönelik saldırılarla ilgili Senatoda ifade vermesi talep edildi. Senato Silahlı Hizmetler Komitesi Başkanlığı görevini üstlenecek Demokrat Senatör Jack Reed, Hegseth'i 12 Ocak 2027'de düzenlenecek ",
       "d": "2026-12-22"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "NTV",
+      "title": "83 yaşındaki kadın karınca yuvasına düşüp öldü, iki kişi tutuklandı",
+      "sum": "ABD'de 83 yaşındaki Shelba Catterton'ın, kaldığı yaşlı bakımevinin bahçesinde ateş karıncası yuvasına düşüp yaklaşık bin karınca ısırığıyla ölmesinin ardından iki bakıcı tutuklandı.",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -273,21 +273,21 @@
     "2026-12-22": {
       "reels": 10,
       "posts": 4,
-      "stories": 7,
+      "stories": 8,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-22T19:31:28.962052+03:00",
   "last_breaking_iso": "2026-12-22T18:46:40.150809+03:00",
-  "last_source": "Sözcü",
-  "last_category": "GÜNDEM",
+  "last_source": "NTV",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_in",
@@ -337,7 +337,7 @@
     "breaking-16": 1797955313.3005066,
     "1630": 1797957088.962668,
     "0700": 1797922878.269573,
-    "1700": 1797872510.3516042,
+    "1700": 1797958921.9442425,
     "1745": 1797875153.2573016,
     "0815": 1797927381.2818627,
     "breaking-18": 1797876168.7602508,
@@ -540,6 +540,10 @@
       [
         1797957661.9,
         "feed"
+      ],
+      [
+        1797959304.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -667,12 +671,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "Seccade yakma görüntülerini paylaşmıştı: Alçakça saldırıya mahkemeden 30 saatlik eğitim kararı",
-      "s": "",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-20",
       "t": "Trump'ın Eisenkot planı! İsrail basını yazdı: Masada 'İran' var",
@@ -966,6 +964,12 @@
       "t": "ABD savunma bakanı ifadeye çağrıldı: İran savaşının hesabını verecek",
       "s": "ABD Savunma Bakanı Pete Hegseth'in, İran'a yönelik saldırılarla ilgili Senatoda ifade vermesi talep edildi. Senato Silahlı Hizmetler Komitesi Başkanlığı görevini üstlenecek Demokrat Senatör Jack Reed, Hegseth'i 12 Ocak 2027'de düzenlenecek",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "83 yaşındaki kadın karınca yuvasına düşüp öldü, iki kişi tutuklandı",
+      "s": "ABD'de 83 yaşındaki Shelba Catterton'ın, kaldığı yaşlı bakımevinin bahçesinde ateş karıncası yuvasına düşüp yaklaşık bin karınca ısırığıyla ölmesinin ardından iki bakıcı tutuklandı.",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -980,7 +984,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 99,
+      "publish": 102,
       "other": 25,
       "limit": 2
     }
@@ -1061,8 +1065,8 @@
     "2026-12-22": {
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 3,
-      "s:NTV": 1,
-      "g:ana akım": 4,
+      "s:NTV": 2,
+      "g:ana akım": 5,
       "s:Dünya": 1,
       "g:ekonomi": 5,
       "s:Ekonomim": 3,
@@ -1214,7 +1218,7 @@
   "son_denetim": {
     "gunler": {
       "2026-12-22": {
-        "onay": 8
+        "onay": 9
       }
     }
   },
