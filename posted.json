@@ -90,16 +90,10 @@
     "https://www.ekonomim.com/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-haberi-939113",
     "https://www.sabah.com.tr/gundem/2026/12/22/suudi-arabistan-ve-yemeni-hedef-alan-saldirilar-ak-parti-sozcusu-celikten-kinama",
     "https://www.diken.com.tr/israil-iranla-savas-bitmedi-tum-cepheler-acik/?utm_source=rss&utm_medium=rss&utm_campaign=israil-iranla-savas-bitmedi-tum-cepheler-acik",
-    "https://www.bloomberght.com/teb-sendikasyon-kredisini-yukseltti-3798502"
+    "https://www.bloomberght.com/teb-sendikasyon-kredisini-yukseltti-3798502",
+    "https://www.cumhuriyet.com.tr/turkiye/bobrek-nakli-basvurularindaki-usulsuzluk-ortaya-cikti-istanbul-da-iki-hastanede-8-gozalti-2567197"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "The Economist, 2026'nın en iyi ekonomilerini sıraladı: Türkiye 26'ncı sırada kaldı",
-      "sum": "The Economist'in 38 ülkeyi ekonomik büyüme, borsa getirileri, çekirdek enflasyon, işsizlik ve bütçe dengesi üzerinden değerlendirdiği 2026 sıralamasında Slovenya ilk sırada yer aldı. Türkiye ise Finlandiya ile 26'ncılığı paylaşırken borsa p",
-      "d": "2026-12-21"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -236,6 +230,13 @@
       "title": "TEB sendikasyon kredisini yükseltti",
       "sum": "TEB'in Kasım ayında 433 milyon dolar karşılığı imzaladığı sürdürülebilirlik temalı sendikasyon kredisi, akordiyon özelliği kapsamında IFC'nin 2 yıl vadeli 50 milyon ve 3 yıl vadeli 10 milyon olmak üzere toplam 60 milyon euro katılımıyla 500",
       "d": "2026-12-22"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "Böbrek nakli başvurularındaki usulsüzlük ortaya çıktı: İstanbul'da iki hastanede 8 gözaltı",
+      "sum": "İstanbul'da böbrek nakli başvurularında ortaya çıkarılan usulsüzlükler üzerine Bağcılar ve Beylikdüzü'nde iki ayrı operasyon düzenlendi. Donörlerin kimlik bilgilerinin doğrulanmasında sahte fotoğraf ve pasaport kullanıldığı belirlenirken, 1",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -268,21 +269,21 @@
     "2026-12-22": {
       "reels": 7,
       "posts": 3,
-      "stories": 4,
+      "stories": 5,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-22T15:48:33.342870+03:00",
   "last_breaking_iso": "2026-12-22T14:46:19.128951+03:00",
-  "last_source": "Bloomberg HT",
-  "last_category": "EKONOMİ",
+  "last_source": "Cumhuriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "İLGİNÇ",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -322,7 +323,7 @@
     "breaking-11": 1797852316.5057926,
     "1145": 1797939979.1294446,
     "0437": 1797914271.042168,
-    "1300": 1797858114.407094,
+    "1300": 1797944515.81057,
     "0530": 1797917463.176408,
     "1330": 1797860077.2625334,
     "1345": 1797860747.8755047,
@@ -506,6 +507,10 @@
       [
         1797943791.7,
         "feed"
+      ],
+      [
+        1797944747.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -633,12 +638,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "Rusya'da askeri hastanede yangın! 7 asker hayatını kaybetti",
-      "s": "",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-20",
       "t": "170 yıllık perakende devi iflasın eşiğinde! Yüzlerce çalışanın geleceği belirsiz",
@@ -932,6 +931,12 @@
       "t": "TEB sendikasyon kredisini yükseltti",
       "s": "TEB'in Kasım ayında 433 milyon dolar karşılığı imzaladığı sürdürülebilirlik temalı sendikasyon kredisi, akordiyon özelliği kapsamında IFC'nin 2 yıl vadeli 50 milyon ve 3 yıl vadeli 10 milyon olmak üzere toplam 60 milyon euro katılımıyla 500",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Böbrek nakli başvurularındaki usulsüzlük ortaya çıktı: İstanbul'da iki hastanede 8 gözaltı",
+      "s": "İstanbul'da böbrek nakli başvurularında ortaya çıkarılan usulsüzlükler üzerine Bağcılar ve Beylikdüzü'nde iki ayrı operasyon düzenlendi. Donörlerin kimlik bilgilerinin doğrulanmasında sahte fotoğraf ve pasaport kullanıldığı belirlenirken, 1",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -946,7 +951,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 73,
+      "publish": 76,
       "other": 20,
       "limit": 1
     }
@@ -1033,11 +1038,12 @@
       "g:ekonomi": 5,
       "s:Ekonomim": 3,
       "s:Sözcü": 1,
-      "g:muhalif": 2,
+      "g:muhalif": 3,
       "s:Euronews Türkçe": 1,
       "s:Sabah": 1,
       "s:Diken": 1,
-      "s:Bloomberg HT": 1
+      "s:Bloomberg HT": 1,
+      "s:Cumhuriyet": 1
     }
   },
   "video_specials": {
@@ -1154,7 +1160,7 @@
   "son_denetim": {
     "gunler": {
       "2026-12-22": {
-        "onay": 1
+        "onay": 2
       }
     }
   }
