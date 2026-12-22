@@ -7,6 +7,7 @@ import random
 import re
 import struct
 import subprocess
+import socket
 import sys
 import textwrap
 import time
@@ -1711,6 +1712,8 @@ def score_article(article: dict, now_ts: float) -> int:
 
 
 def fetch_candidate_news(posted_urls: set):
+    # feedparser'ın kendi zaman aşımı yok: yanıt vermeyen tek bir site turu dakikalarca kilitlemesin
+    socket.setdefaulttimeout(20)
     raw_items = []
     now_ts = time.time()
     market = fetch_live_market_snapshot()
