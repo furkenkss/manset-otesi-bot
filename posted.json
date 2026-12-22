@@ -88,16 +88,10 @@
     "https://www.yenisafak.com/dunya/ateskes-islemiyor-soykirimci-israil-gazzede-9-sivili-daha-katletti-4884822",
     "https://tr.euronews.com/2026/12/22/conde-nast-gold-list-2027-dunyanin-en-iyi-otellerinden-32si-avrupada",
     "https://www.ekonomim.com/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-haberi-939113",
-    "https://www.sabah.com.tr/gundem/2026/12/22/suudi-arabistan-ve-yemeni-hedef-alan-saldirilar-ak-parti-sozcusu-celikten-kinama"
+    "https://www.sabah.com.tr/gundem/2026/12/22/suudi-arabistan-ve-yemeni-hedef-alan-saldirilar-ak-parti-sozcusu-celikten-kinama",
+    "https://www.diken.com.tr/israil-iranla-savas-bitmedi-tum-cepheler-acik/?utm_source=rss&utm_medium=rss&utm_campaign=israil-iranla-savas-bitmedi-tum-cepheler-acik"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "Ocak 2027 emekli zammı için ilk oranlar cepte: SSK, Bağ-Kur ve memur emeklisinin yeni zam tablosu",
-      "sum": "Emekli maaş zammı Ocak 2027 oranları için ilk veri TÜİK'ten geldi; SSK ve Bağ-Kur emeklileri yüzde 9,49'u, memur emeklileri ise yüzde 7,44'ü şimdiden garantiledi. Gözler 4 Ocak'ta netleşecek kesin rakamlara ve Bakan Vedat Işıkhan'ın sinyali",
-      "d": "2026-12-21"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -234,6 +228,13 @@
       "title_orig": "Suudi Arabistan ve Yemen'i hedef alan saldırılar: AK Parti Sözcüsü Çelik'ten kınama!",
       "sum": "AK Parti Sözcüsü Ömer Çelik, Suudi Arabistan ve Yemen'i hedef alan saldırılar için kınama mesajı yayımladı. Devamı için tıklayınız",
       "d": "2026-12-22"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Diken",
+      "title": "İsrail: İran'la savaş bitmedi, tüm cepheler açık",
+      "sum": "İsrail Genelkurmay Başkanı Eyal Zamir, İran’a saldırıların yeniden başlatılması tartışmaları sürerken ‘savaşın bitmediğini, tüm cephelerde çatışmaların sürdüğünü’ söyledi. Yedioth Ahronot gazetesine göre Zamir, daha önce bu denli uzun ve ço",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -266,20 +267,20 @@
     "2026-12-22": {
       "reels": 5,
       "posts": 3,
-      "stories": 3,
-      "breaking": 1
+      "stories": 4,
+      "breaking": 2
     }
   },
   "last_post_iso": "2026-12-22T14:16:12.511187+03:00",
-  "last_breaking_iso": "2026-12-22T11:16:21.281403+03:00",
-  "last_source": "Sabah",
+  "last_breaking_iso": "2026-12-22T14:46:19.128951+03:00",
+  "last_source": "Diken",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "EKONOMİ",
     "TEKNOLOJİ",
     "İLGİNÇ",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
@@ -318,7 +319,7 @@
     "1100": 1797937430.9141033,
     "1115": 1797938172.5116804,
     "breaking-11": 1797852316.5057926,
-    "1145": 1797853574.2778335,
+    "1145": 1797939979.1294446,
     "0437": 1797914271.042168,
     "1300": 1797858114.407094,
     "0530": 1797917463.176408,
@@ -491,6 +492,10 @@
       [
         1797938821.5,
         "feed"
+      ],
+      [
+        1797940404.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -614,12 +619,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
-      "s": "",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-20",
       "t": "ASGARİ ÜCRET 2027 SON DAKİKA | Asgari Ücret Ne Zaman Açıklanacak? 2027 Asgari Ücret Zammı Ne Kadar Olacak? Asgari Ücret Tespit Komisyonu Toplanıyor!",
@@ -913,6 +912,12 @@
       "t": "Suudi Arabistan ve Yemen'i hedef alan saldırılar: AK Parti Sözcüsü Çelik'ten kınama",
       "s": "AK Parti Sözcüsü Ömer Çelik, Suudi Arabistan ve Yemen'i hedef alan saldırılar için kınama mesajı yayımladı. Devamı için tıklayınız",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "İsrail: İran'la savaş bitmedi, tüm cepheler açık",
+      "s": "İsrail Genelkurmay Başkanı Eyal Zamir, İran’a saldırıların yeniden başlatılması tartışmaları sürerken ‘savaşın bitmediğini, tüm cephelerde çatışmaların sürdüğünü’ söyledi. Yedioth Ahronot gazetesine göre Zamir, daha önce bu denli uzun ve ço",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -927,7 +932,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 60,
+      "publish": 63,
       "other": 19,
       "limit": 1
     }
@@ -1014,9 +1019,10 @@
       "g:ekonomi": 4,
       "s:Ekonomim": 3,
       "s:Sözcü": 1,
-      "g:muhalif": 1,
+      "g:muhalif": 2,
       "s:Euronews Türkçe": 1,
-      "s:Sabah": 1
+      "s:Sabah": 1,
+      "s:Diken": 1
     }
   },
   "video_specials": {

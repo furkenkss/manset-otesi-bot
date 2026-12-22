@@ -3617,7 +3617,7 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
                         # Bu turda başka yayın doğrulandı + soğuma: kart çıkmadı, slot "yapıldı" işaretlenmez
                         return True
                     if slot == "markets_open" and data["daily_counts"][today_key].get("stories", 0) < MAX_DAILY_STORIES:
-                        build_house_card_image("PİYASALAR", head, "Yeni post yayında!", rows, date_str, STORY_IMAGE, is_story=True, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"])
+                        build_house_card_image("PİYASALAR", head, "Yeni post yayında!" if _mk_ok else "Güncel rakamlar", rows, date_str, STORY_IMAGE, is_story=True, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"])
                         publish_story(upload_to_imgbb(STORY_IMAGE))
                         data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
                     done.append(slot)
