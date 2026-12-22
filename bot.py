@@ -58,6 +58,7 @@ import feedparser
 import requests
 from site_artigi import strip_site_header
 import aciklama_denetcisi
+import acil
 import son_denetim
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from graph_config import GRAPH_BASE
@@ -3162,10 +3163,16 @@ def _post_media_publish(creation_id: str, max_attempts: int = 6, kind: str = "fe
         raise RuntimeError("Son denetimden geçmemiş yayın engellendi: publish_* fonksiyonlarını ya da _final_gate'i kullan")
     if not DRY_RUN:
         account_guard.pace_before_publish()
+    # Konteyner hazırlanırken (30-120 sn) acil tur başlamış olabilir: son bir kez bak
+    _cap = _PUBLISH_CTX.get("caption", "") if kind != "story" else ""
+    if not acil.is_urgent() and not _acil_gate(_cap):
+        save_posted(acil.bound())
+        sys.exit(0)
     resp = _post_media_publish_raw(creation_id, max_attempts)
     try:
         if resp is not None and resp.status_code < 400 and resp.json().get("id"):
             _PUBLISHED_IDS.add(str(resp.json().get("id")))
+            acil.note_published(_cap)
             account_guard.record_publish(
                 kind, caption=(_PUBLISH_CTX.get("caption", "") if kind != "story" else ""))
     except Exception:
@@ -3218,9 +3225,28 @@ def _feed_paused() -> bool:
     return (not DRY_RUN) and account_guard.feed_paused()
 
 
+def _latest_media() -> list:
+    """Hesaptaki son gönderiler (açıklama + zaman): diğer şeridin az önce yayınladığını görmek için. Hata olursa boş."""
+    try:
+        r = requests.get(f"{GRAPH_BASE}/{IG_USER_ID}/media",
+                         params={"fields": "caption,timestamp", "limit": 8, "access_token": IG_ACCESS_TOKEN}, timeout=20)
+        return (r.json() or {}).get("data", []) if r.status_code < 400 else []
+    except Exception as exc:
+        print(f"Son gönderiler okunamadı: {type(exc).__name__}")
+        return []
+
+
+def _acil_gate(caption: str) -> bool:
+    """Acil/normal şerit uyumu (acil.py). False: aynı içerik diğer şeritten az önce çıktı."""
+    return DRY_RUN or acil.before_publish(caption, son_denetim.current_article, _latest_media, _is_duplicate_event_24h)
+
+
 def _final_gate(kind: str, caption: str = "", urls: list | None = None, default: Path | None = None) -> str | None:
     """Her yayının zorunlu son kapısı (son_denetim.gate). None = denetim engelledi, yayın yapılmaz. Dönen açıklama düzeltilmiş
     olabilir. Yüklenen adreslerin yerel dosyaları denetlenir; bilinmiyorsa `default` (POST_IMAGE/STORY_IMAGE)."""
+    if not _acil_gate("" if kind == "story" else caption):
+        son_denetim.note_duplicate(kind, caption)
+        return None
     images = [p for p in (_HOSTED_LOCAL_PATHS.get(u) or default for u in urls or []) if p]
     return son_denetim.gate(kind, images, caption, handle="@manset.otesi", video=OUTPUT_REEL if kind == "reel" else None,
                             notify=send_ops_notification)
@@ -4058,6 +4084,7 @@ def _publish_breaking_article(b_article: dict, is_major: bool, data: dict, now_t
     b_bg = ARTICLE_BG_IMG if fetch_article_image(b_article, ARTICLE_BG_IMG) else None
     build_single_story_image(b_article, date_str, is_breaking=True, bg_image=b_bg)
     s_url = upload_to_imgbb(STORY_IMAGE)
+    son_denetim.current_article = b_article
     if not SKIP_JITTER and not DRY_RUN:
         account_guard.publish_jitter()
     b_ok = publish_story(s_url)
@@ -4071,7 +4098,7 @@ def _publish_breaking_article(b_article: dict, is_major: bool, data: dict, now_t
         b_ok = publish_feed_post(p_url, build_caption(b_article, is_breaking=True)) or b_ok
 
     # Kurul reddetse de link işaretlenir (her turda aynı habere takılmasın); sayaç yalnızca yayında artar
-    if not b_ok and son_denetim.turn_lost() and son_denetim.retry_later(b_article["link"]):
+    if not b_ok and not acil.duplicate() and son_denetim.turn_lost() and son_denetim.retry_later(b_article["link"]):
         print("Son dakika son denetime takıldı; haber işaretlenmedi, sıradaki turda yeniden denenecek.")
         save_posted(data)
         return False
@@ -4317,6 +4344,7 @@ def main():
     data = load_posted()
     account_guard.bind(data, POSTED_FILE)
     son_denetim.bind(data, save_posted)
+    acil.bind(data)
     if FORCE_MODE == "seri":  # yalnız deneme modu: günün seri bölümünü saatten bağımsız üretir
         if not DRY_RUN:
             print("::error::seri modu yalnız deneme modunda (dry_run) çalışır; canlıda seri akşam Reels turunda kendiliğinden çıkar.")
@@ -4463,7 +4491,7 @@ def main():
     for _attempt in range(1, 4):
         son_denetim.begin()
         _publish_news_turn(mode, candidates, data, now_tr, today_key, date_str, forced=forced)
-        if not son_denetim.turn_lost() or time.time() - started > NEWS_RETRY_MAX_SEC:
+        if not son_denetim.turn_lost() or time.time() - started - acil.waited_sec() > NEWS_RETRY_MAX_SEC:
             return
         _art = son_denetim.current_article
         forced = _art if _attempt == 1 and son_denetim.repair_article(_art, "GÜNDEM") else None

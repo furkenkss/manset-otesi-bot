@@ -1,13 +1,14 @@
 name: Ekonomi Son Dakika Taraması
 
-# Asgari ücret, TCMB faiz kararı, TÜİK enflasyonu, emekli/memur zammı gibi büyük ekonomi haberlerini 10 dakikada bir
+# Asgari ücret, TCMB faiz kararı, TÜİK enflasyonu, emekli/memur zammı gibi büyük ekonomi haberlerini 5 dakikada bir
 # yalnız RSS başlıklarından tarar (econ_flash.py). Kesinleşmiş haber 2+ kaynakta (biri 1. kademe) görülürse ana bot
 # workflow'unu (instagram_news_bot.yml) workflow_dispatch ile hemen tetikler; paylaşımı ve tekrar kilidini ana bot yapar.
 # Tarama hafif: pillow/ffmpeg kurulmaz, tur ~30 sn. Public repo olduğu için Actions dakikası ücretsiz.
-# Saatler: 07:07–01:57 TSİ (gece paylaşım yok). Dakikalar :07/:17/... (saat başı GitHub cron'u en çok geciktiği an).
+# Saatler: 07:02–01:57 TSİ (gece paylaşım yok). Dakikalar :02/:07/... (saat başı GitHub cron'u en çok geciktiği an).
+# Aynı taramada büyük gündem olayı da aranır (acil_tarama.py: büyük deprem, okul tatili, bina çökmesi, ateşkes).
 on:
   schedule:
-    - cron: '7-57/10 4-22 * * *'
+    - cron: '2-57/5 4-22 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -33,6 +34,8 @@ jobs:
         with:
           sparse-checkout: |
             econ_flash.py
+            acil_tarama.py
+            category_desks.py
             bot.py
             asgari_ucret.py
             posted.json
