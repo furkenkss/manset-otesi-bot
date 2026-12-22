@@ -3641,7 +3641,16 @@ def fetch_recent_captions(limit: int = 30) -> list[str]:
 
 def run_original_mode(data: dict, now_tr: datetime, guard_wait: int = 0) -> None:
     """Telifsiz özgün bilgi carousel'ı (original_content.py + content_bank/). Günde en çok 2 (sabah/akşam)."""
-    from original_content import run_original_carousel
+    from original_content import run_original_carousel, original_slot_key
+    # Geciken GitHub cron kopyası (ör. 09:20 slotu akşam 18:32'de gelirse) akşam hakkını kullanmasın:
+    # slotun planlandığı yarım gün ile şu anki yarım gün farklıysa tur atlanır.
+    if RUN_SLOT.isdigit() and len(RUN_SLOT) == 4:
+        planned_tr = now_tr.replace(hour=(int(RUN_SLOT[:2]) + 3) % 24, minute=int(RUN_SLOT[2:]))
+        if original_slot_key(planned_tr) != original_slot_key(now_tr):
+            msg = f"slot {RUN_SLOT} {original_slot_key(planned_tr)} içindi, {now_tr:%H:%M} TSİ'de geldi; geciken tur atlandı"
+            print("Özgün carousel yayınlanmadı: " + msg)
+            write_step_summary("ÖZGÜN İÇERİK ATLANDI", msg)
+            return
     if not SKIP_JITTER:
         delay = max(random.randint(60, 240), guard_wait)
         print(f"Doğal zamanlama gecikmesi: {delay} saniye bekleniyor...")
