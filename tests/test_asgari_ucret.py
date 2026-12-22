@@ -28,6 +28,9 @@ for x, word in ((au.HUNGER - 100, "100 TL altında"), (au.HUNGER + 100, "100 TL 
     cap = au.result_content(au.dr._fmt_tr(x, 2))["caption"]
     assert f"açlık sınırının {word}" in cap and au.money(au.POVERTY) in cap, cap
 
+k = au.result_content("36.521")  # gerçek karar (22.12.2026)
+assert "%30\n" in k["caption"] and "36.521 TL" in k["title"] and "rüt" not in str(k), k["caption"]
+
 T = bot.TR_TZ
 assert au.meeting_open(datetime(2026, 12, 22, 16, 29, tzinfo=T))
 assert not au.meeting_open(datetime(2026, 12, 22, 16, 30, tzinfo=T))
