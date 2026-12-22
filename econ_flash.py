@@ -29,6 +29,7 @@ STATE_KEY = "econ_flash"
 TOPICS = ("asgari", "faiz", "enflasyon", "maas")
 TOPIC_LABELS = {"asgari": "asgari ücret", "faiz": "TCMB faiz kararı", "enflasyon": "TÜİK enflasyon", "maas": "emekli/memur zammı"}
 FRESH_MINUTES = 120          # faiz/enflasyon/maaş: haber en çok bu kadar eski olabilir
+FUTURE_MINUTES = 190         # CNN Türk RSS saati TSİ'yi UTC diye yazıyor: yeni haber ~3 saat "gelecekte" görünür
 ASGARI_FRESH_MINUTES = 360   # asgari ücret: tutar zaten aralık kontrolünden geçiyor
 ENTRIES_PER_FEED = 15
 DISPATCH_GAP_MIN = 45        # tarayıcının tetiklediği iki tur arası en az
@@ -43,7 +44,7 @@ _COMMENT_RE = re.compile(
 _FOREIGN_RE = re.compile(
     r"\b(?:fed\b|ecb\b|boe\b|boj\b|abd|amerika|avrupa merkez|euro bölgesi|avro bölgesi|almanya|ingiltere|japonya|çin|rusya|"
     r"kanada|avustralya|hindistan|brezilya|arjantin|ito\b|istanbul ticaret|enag)")
-_ASGARI_FIRM = re.compile(r"belli oldu|açıklandı|kesinleşti|olarak belirlendi|\boldu\b|yeni asgari ücret")
+_ASGARI_FIRM = re.compile(r"belli oldu|açıklandı|açıkladı|duyurdu|kesinleşti|olarak belirlendi|\boldu\b|yeni asgari ücret|\bnet\s*\d")
 _FAIZ_SUBJ = re.compile(r"politika faiz|merkez bankası|\btcmb\b|\bppk\b")
 _FAIZ_FIRM = re.compile(
     r"sabit tuttu|sabit bıraktı|değiştirmedi|indirdi|düşürdü|artırdı|yükseltti|indirime gitti|artışa gitti|"
@@ -138,7 +139,7 @@ def find_hits(items: list[dict], now_ts: float, net_now: float) -> list[dict]:
             continue
         age = (now_ts - it["pub_ts"]) / 60.0 if it.get("pub_ts") else None
         if topic == "asgari":
-            if age is not None and not -30 <= age <= ASGARI_FRESH_MINUTES:
+            if age is not None and not -FUTURE_MINUTES <= age <= ASGARI_FRESH_MINUTES:
                 continue
             v = net_amount(it["title"], it.get("summary", ""), net_now)
             if v is None:
@@ -146,7 +147,7 @@ def find_hits(items: list[dict], now_ts: float, net_now: float) -> list[dict]:
             it = dict(it, amount=v)
             gk = ("asgari", int(v))  # "35 bin 94 lira" ile "35.094,38 TL" aynı tutar
         else:
-            if age is None or not -30 <= age <= FRESH_MINUTES:
+            if age is None or not -FUTURE_MINUTES <= age <= FRESH_MINUTES:
                 continue
             gk = (topic, None)
         groups.setdefault(gk, []).append(it)

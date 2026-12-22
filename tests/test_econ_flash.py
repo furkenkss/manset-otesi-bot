@@ -15,6 +15,8 @@ YES = {
     "2027 asgari ücret belli oldu: Net 35.094,38 TL": "asgari",
     "Son dakika: Yeni asgari ücret açıklandı": "asgari",
     "Asgari ücret 35 bin 94 lira oldu": "asgari",
+    "Bakan Işıkhan açıkladı: 2027 asgari ücret net 35 bin TL": "asgari",
+    "Asgari ücrete yüzde 25 zam: net 35.094 TL": "asgari",
     "Merkez Bankası politika faizini yüzde 38'de sabit tuttu": "faiz",
     "TCMB faizi 150 baz puan indirdi": "faiz",
     "Aralık ayı enflasyon rakamları açıklandı: Yıllık yüzde 30,9": "enflasyon",
@@ -37,6 +39,14 @@ NO = [
     "Memur maaş zammı ne kadar olacak? Yüzde 18 tahmini",
     "Emekli zammı için yüzde 16 hesaplaması",
     "Galatasaray yeni transferini açıkladı",
+    # 22.12.2026 canlı akıştan gerçek başlıklar
+    "2026 ASGARİ ÜCRET NE ZAMAN AÇIKLANDI? 2026 Asgari Ücretin Açıklandığı Tarih...",
+    "Yeni zamlı asgari ücret ne kadar oldu? 2027 asgari ücret açıklandı mı? İşte son dakika asgari ücret haberleri",
+    "2027 asgari ücret için ilk kez net rakam verildi: Sinan Burhan kulis bilgisini paylaştı",
+    "Asgari ücrete son 5 yılda ne kadar zam yapıldı? İşte 2027 için olası senaryolar",
+    "Asgari ücrette 3. toplantı başladı",
+    "Faizsiz evlilik kredisi desteği artıyor. Yeni tutarlar 1 Ocak'ta geçerli olacak",
+    "Şimşek 'emekli maaşı' için niye bu kadar beklediklerini açıkladı",
 ]
 for t, want in YES.items():
     assert ef.topic_of(t) == want, (t, ef.topic_of(t))
@@ -83,6 +93,8 @@ old = [dict(x, pub_ts=now - 5 * 3600) for x in faiz]
 assert ef.find_hits(old, now, N) == []  # bayat haber
 nodate = [dict(x, pub_ts=0.0) for x in faiz]
 assert ef.find_hits(nodate, now, N) == []  # tarihsiz faiz haberi sayılmaz
+cnn = [dict(faiz[0]), dict(faiz[2], source="CNN Türk", tier=1, pub_ts=now + 170 * 60)]
+assert [x["topic"] for x in ef.find_hits(cnn, now, N)] == ["faiz"]  # CNN Türk'ün ileri görünen saati
 
 # --- Dönem anahtarı ve tekrar kilidi ---
 T = ef.TR_TZ
