@@ -89,16 +89,10 @@
     "https://tr.euronews.com/2026/12/22/conde-nast-gold-list-2027-dunyanin-en-iyi-otellerinden-32si-avrupada",
     "https://www.ekonomim.com/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-haberi-939113",
     "https://www.sabah.com.tr/gundem/2026/12/22/suudi-arabistan-ve-yemeni-hedef-alan-saldirilar-ak-parti-sozcusu-celikten-kinama",
-    "https://www.diken.com.tr/israil-iranla-savas-bitmedi-tum-cepheler-acik/?utm_source=rss&utm_medium=rss&utm_campaign=israil-iranla-savas-bitmedi-tum-cepheler-acik"
+    "https://www.diken.com.tr/israil-iranla-savas-bitmedi-tum-cepheler-acik/?utm_source=rss&utm_medium=rss&utm_campaign=israil-iranla-savas-bitmedi-tum-cepheler-acik",
+    "https://www.bloomberght.com/teb-sendikasyon-kredisini-yukseltti-3798502"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "3 kilo 315 gram esrar ele geçirildi: 1 kişi tutuklandı",
-      "sum": "Iğdır’da uyuşturucu madde ticaretine yönelik düzenlenen operasyonda, bir araçta 3 kilo 315 gram esrar ele geçirildi. Gözaltına alınan şüpheli, çıkarıldığı mahkemece tutuklandı.",
-      "d": "2026-12-21"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -235,6 +229,13 @@
       "title": "İsrail: İran'la savaş bitmedi, tüm cepheler açık",
       "sum": "İsrail Genelkurmay Başkanı Eyal Zamir, İran’a saldırıların yeniden başlatılması tartışmaları sürerken ‘savaşın bitmediğini, tüm cephelerde çatışmaların sürdüğünü’ söyledi. Yedioth Ahronot gazetesine göre Zamir, daha önce bu denli uzun ve ço",
       "d": "2026-12-22"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Bloomberg HT",
+      "title": "TEB sendikasyon kredisini yükseltti",
+      "sum": "TEB'in Kasım ayında 433 milyon dolar karşılığı imzaladığı sürdürülebilirlik temalı sendikasyon kredisi, akordiyon özelliği kapsamında IFC'nin 2 yıl vadeli 50 milyon ve 3 yıl vadeli 10 milyon olmak üzere toplam 60 milyon euro katılımıyla 500",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -265,23 +266,23 @@
       "originals": 1
     },
     "2026-12-22": {
-      "reels": 5,
+      "reels": 6,
       "posts": 3,
       "stories": 4,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-22T14:16:12.511187+03:00",
+  "last_post_iso": "2026-12-22T15:31:06.159665+03:00",
   "last_breaking_iso": "2026-12-22T14:46:19.128951+03:00",
-  "last_source": "Diken",
-  "last_category": "GÜNDEM",
+  "last_source": "Bloomberg HT",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "TEKNOLOJİ",
     "İLGİNÇ",
     "EKONOMİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -340,7 +341,7 @@
     "0930": 1797931914.9745677,
     "0945": 1797932760.2736824,
     "breaking-20": 1797883321.470961,
-    "1230": 1797887595.433339,
+    "1230": 1797942666.160141,
     "breaking-22": 1797890504.9958193,
     "1530": 1797893033.089763,
     "breaking-06": 1797919314.4304028,
@@ -497,6 +498,10 @@
       [
         1797940404.2,
         "story"
+      ],
+      [
+        1797943318.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -524,10 +529,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797855850.7,
-        "[gündem] van'da depremden etkilenenler için 10 milyon tl kaynak aktarıldı"
-      ],
       [
         1797859972.6,
         "muradiye (van): 5,4 büyüklüğünde deprem"
@@ -599,16 +600,20 @@
       [
         1797938821.5,
         "suudi arabistan ve yemen'i hedef alan saldırılar: ak parti sözcüsü çelik'ten kınama"
+      ],
+      [
+        1797943318.7,
+        "teb sendikasyon kredisini yükseltti"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ]
     },
     "feed_pause_until": 1797936388.2,
@@ -620,12 +625,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "ASGARİ ÜCRET 2027 SON DAKİKA | Asgari Ücret Ne Zaman Açıklanacak? 2027 Asgari Ücret Zammı Ne Kadar Olacak? Asgari Ücret Tespit Komisyonu Toplanıyor!",
-      "s": "",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-20",
       "t": "Rusya'da askeri hastanede yangın! 7 asker hayatını kaybetti",
@@ -919,6 +918,12 @@
       "t": "İsrail: İran'la savaş bitmedi, tüm cepheler açık",
       "s": "İsrail Genelkurmay Başkanı Eyal Zamir, İran’a saldırıların yeniden başlatılması tartışmaları sürerken ‘savaşın bitmediğini, tüm cephelerde çatışmaların sürdüğünü’ söyledi. Yedioth Ahronot gazetesine göre Zamir, daha önce bu denli uzun ve ço",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "TEB sendikasyon kredisini yükseltti",
+      "s": "TEB'in Kasım ayında 433 milyon dolar karşılığı imzaladığı sürdürülebilirlik temalı sendikasyon kredisi, akordiyon özelliği kapsamında IFC'nin 2 yıl vadeli 50 milyon ve 3 yıl vadeli 10 milyon olmak üzere toplam 60 milyon euro katılımıyla 500",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -933,7 +938,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 63,
+      "publish": 68,
       "other": 20,
       "limit": 1
     }
@@ -1017,13 +1022,14 @@
       "s:NTV": 1,
       "g:ana akım": 2,
       "s:Dünya": 1,
-      "g:ekonomi": 4,
+      "g:ekonomi": 5,
       "s:Ekonomim": 3,
       "s:Sözcü": 1,
       "g:muhalif": 2,
       "s:Euronews Türkçe": 1,
       "s:Sabah": 1,
-      "s:Diken": 1
+      "s:Diken": 1,
+      "s:Bloomberg HT": 1
     }
   },
   "video_specials": {
@@ -1101,6 +1107,26 @@
       "author": "Kmeel_com",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-22T12:41:58Z",
+      "context": "TEB sendikasyon kredisini yükseltti",
+      "provider": "pixabay",
+      "id": "349088",
+      "page_url": "https://pixabay.com/videos/id-349088/",
+      "author": "MuhammadAhmad10",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-22T12:41:58Z",
+      "context": "TEB sendikasyon kredisini yükseltti",
+      "provider": "pixabay",
+      "id": "27453",
+      "page_url": "https://pixabay.com/videos/id-27453/",
+      "author": "RoyBuri",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -1109,6 +1135,9 @@
     "coverr:2dBNwT4nlO",
     "coverr:L5HoHbqFEn",
     "coverr:fFUdb7akh9",
-    "pixabay:126330"
-  ]
+    "pixabay:126330",
+    "pixabay:349088",
+    "pixabay:27453"
+  ],
+  "fx_chart_last": "2026-12-22"
 }
