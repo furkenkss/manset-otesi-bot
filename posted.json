@@ -99,16 +99,11 @@
     "https://www.sozcu.com.tr/abd-savunma-bakani-ifadeye-cagrildi-iran-savasinin-hesabini-verecek-p392786",
     "https://www.ntv.com.tr/dunya/83-yasindaki-kadin-karinca-yuvasina-dusup-oldu-iki-kisi-tutuklandi-1756756",
     "https://www.yenisafak.com/video/gundem/ak-partili-eyyup-kadir-inandan-ozgur-ozelin-iftiralarina-yanit-sahibine-ayni-sekilde-iade-ediyorum-4885217",
-    "https://www.sabah.com.tr/ekonomi/10-dakikalik-yol-1-dakikaya-dustu-bakan-uraloglu-acikladi-yillik-18-milyar-tl-tasarruf-saglanacak-7727162"
+    "https://www.sabah.com.tr/ekonomi/10-dakikalik-yol-1-dakikaya-dustu-bakan-uraloglu-acikladi-yillik-18-milyar-tl-tasarruf-saglanacak-7727162",
+    "https://www.ntv.com.tr/turkiye/omer-celikten-ozgur-ozele-tepki-seviyesiz-sozleri-kiniyoruz-1756780",
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-967515.html"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Sağlık Bakanlığı 8 bin 939 işçi alacak",
-      "sum": "Sağlık Bakanlığı bünyesinde istihdam edilecek 8 bin 939 sürekli işçi için başvurular 22-28 Aralık 2026 tarihleri arasında İŞKUR üzerinden alınacak. Alımlar temizlik, güvenlik ve klinik destek elemanı kadrolarında gerçekleştirilecek.",
-      "d": "2026-12-21"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -244,6 +239,13 @@
       "title_orig": "10 dakikalık yol 1 dakikaya düştü! Bakan Uraloğlu açıkladı: Yıllık 1,8 milyar TL tasarruf sağlanacak",
       "sum": "Antalya'da Duraliler, Uncalı ve Kocayatak farklı seviyeli kavşakları hizmete açıldı. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, üç kavşak sayesinde yıllık 1 milyar 880 milyon lira tasarruf edileceğini... Devamı için tıklayınız",
       "d": "2026-12-22"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "TRT Haber",
+      "title": "Cumhurbaşkanı Erdoğan: Türk ismi dar bir alana sıkıştırılamaz",
+      "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde \"Cumhurbaşkanlığı Kültür-Sanat Büyük Ödülleri Töreni\"nde konuştu. Cumhurbaşkanı Erdoğan'ın açıklamalarından öne çıkan başlıklar: Kültür ve sanat camiamızın kıym",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -276,21 +278,21 @@
     "2026-12-22": {
       "reels": 12,
       "posts": 4,
-      "stories": 10,
+      "stories": 11,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-22T20:51:29.764383+03:00",
   "last_breaking_iso": "2026-12-22T18:46:40.150809+03:00",
-  "last_source": "Sabah",
-  "last_category": "EKONOMİ",
+  "last_source": "TRT Haber",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_in",
@@ -317,7 +319,7 @@
   "daily_report_sent": "2026-12-21",
   "run_slots": {
     "1900": 1797966113.647232,
-    "1930": 1797881854.5423553,
+    "1930": 1797968004.9096448,
     "2010": 1797883907.673634,
     "2045": 1797885978.0586314,
     "2105": 1797887169.9901433,
@@ -559,6 +561,10 @@
       [
         1797963748.3,
         "story"
+      ],
+      [
+        1797968522.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -569,8 +575,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797962604.7,
-      "usage": 30,
+      "ts": 1797968004.3,
+      "usage": 27,
       "total": 100
     },
     "feed_pauses": [
@@ -686,12 +692,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "İçişleri Bakanlığından deprem bölgesinde tamamlanan yollara ilişkin paylaşım: Vatandaşlarımızın güvenli yuvalarına erişimini sağlıyoruz",
-      "s": "",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-20",
       "t": "NATO yetkilisinden üye ülkelerdeki şirketlere savaş uyarısı: Hazırlıklı olun",
@@ -985,6 +985,12 @@
       "t": "10 dakikalık yol 1 dakikaya düştü. Bakan Uraloğlu açıkladı: Yıllık 1,8 milyar TL tasarruf sağlanacak",
       "s": "Antalya'da Duraliler, Uncalı ve Kocayatak farklı seviyeli kavşakları hizmete açıldı. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, üç kavşak sayesinde yıllık 1 milyar 880 milyon lira tasarruf edileceğini... Devamı için tıklayınız",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Cumhurbaşkanı Erdoğan: Türk ismi dar bir alana sıkıştırılamaz",
+      "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde \"Cumhurbaşkanlığı Kültür-Sanat Büyük Ödülleri Töreni\"nde konuştu. Cumhurbaşkanı Erdoğan'ın açıklamalarından öne çıkan başlıklar: Kültür ve sanat camiamızın kıym",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -999,8 +1005,8 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 118,
-      "other": 26,
+      "publish": 121,
+      "other": 27,
       "limit": 2
     }
   },
@@ -1093,8 +1099,9 @@
       "s:Bloomberg HT": 1,
       "s:Cumhuriyet": 1,
       "s:Anadolu Ajansı": 1,
-      "g:kamu": 1,
-      "s:Hürriyet": 1
+      "g:kamu": 2,
+      "s:Hürriyet": 1,
+      "s:TRT Haber": 1
     }
   },
   "video_specials": {
@@ -1235,7 +1242,7 @@
   "son_denetim": {
     "gunler": {
       "2026-12-22": {
-        "onay": 13
+        "onay": 14
       }
     }
   },
