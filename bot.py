@@ -3952,7 +3952,8 @@ def try_daily_series_reel(now_tr: datetime, data: dict, demo: bool = False) -> b
         return True
 
     items = gunluk_seri.pick_episode(
-        "news", data, now_tr, fetch_fresh=lambda: fetch_candidate_news(set(data["urls"])), prepare=_prepare,
+        "news", data, now_tr, fetch_fresh=lambda: fetch_candidate_news(set()), prepare=_prepare,
+        enrich=lambda link, summ, title: enrich_summary_from_url(link, summ, title=title),
         is_world=local_focus.is_world, generate=generate_content)
     return _publish_daily_series("news", items, now_tr, data, dict(NEWS_VIDEO_BRAND, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"]))
 
