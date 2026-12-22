@@ -98,16 +98,10 @@
     "https://www.hurriyet.com.tr/teknoloji/bilim-uskup-kapilarini-acti-43422904",
     "https://www.sozcu.com.tr/abd-savunma-bakani-ifadeye-cagrildi-iran-savasinin-hesabini-verecek-p392786",
     "https://www.ntv.com.tr/dunya/83-yasindaki-kadin-karinca-yuvasina-dusup-oldu-iki-kisi-tutuklandi-1756756",
-    "https://www.yenisafak.com/video/gundem/ak-partili-eyyup-kadir-inandan-ozgur-ozelin-iftiralarina-yanit-sahibine-ayni-sekilde-iade-ediyorum-4885217"
+    "https://www.yenisafak.com/video/gundem/ak-partili-eyyup-kadir-inandan-ozgur-ozelin-iftiralarina-yanit-sahibine-ayni-sekilde-iade-ediyorum-4885217",
+    "https://www.sabah.com.tr/ekonomi/10-dakikalik-yol-1-dakikaya-dustu-bakan-uraloglu-acikladi-yillik-18-milyar-tl-tasarruf-saglanacak-7727162"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "NTV",
-      "title": "Konya'da 5 katlı bina çöktü",
-      "sum": "Konya'da 5 katlı bir bina çöktü. Bölgede arama kurtarma çalışması yapılıyor.",
-      "d": "2026-12-21"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -242,6 +236,14 @@
       "title": "2027 asgari ücreti net 36.521 TL oldu",
       "sum": "2027'de geçerli olacak asgari ücret net 36.521 TL olarak açıklandı. Zam oranı %30.",
       "d": "2026-12-22"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Sabah",
+      "title": "10 dakikalık yol 1 dakikaya düştü. Bakan Uraloğlu açıkladı: Yıllık 1,8 milyar TL tasarruf sağlanacak",
+      "title_orig": "10 dakikalık yol 1 dakikaya düştü! Bakan Uraloğlu açıkladı: Yıllık 1,8 milyar TL tasarruf sağlanacak",
+      "sum": "Antalya'da Duraliler, Uncalı ve Kocayatak farklı seviyeli kavşakları hizmete açıldı. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, üç kavşak sayesinde yıllık 1 milyar 880 milyon lira tasarruf edileceğini... Devamı için tıklayınız",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -274,21 +276,21 @@
     "2026-12-22": {
       "reels": 12,
       "posts": 4,
-      "stories": 9,
+      "stories": 10,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-22T20:51:29.764383+03:00",
   "last_breaking_iso": "2026-12-22T18:46:40.150809+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Sabah",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_in",
@@ -343,7 +345,7 @@
     "0815": 1797927381.2818627,
     "breaking-18": 1797962605.3079526,
     "0830": 1797928280.4631536,
-    "1815": 1797877312.9643247,
+    "1815": 1797963390.9440126,
     "0930": 1797931914.9745677,
     "0945": 1797932760.2736824,
     "breaking-20": 1797883321.470961,
@@ -557,6 +559,10 @@
       [
         1797962542.6,
         "feed"
+      ],
+      [
+        1797963748.3,
+        "story"
       ]
     ],
     "blocks": [],
@@ -684,12 +690,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "Irak'tan ABD'li petrol devlerine cazip teklif: Hedef günlük 10 milyon varil",
-      "s": "",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-20",
       "t": "İçişleri Bakanlığından deprem bölgesinde tamamlanan yollara ilişkin paylaşım: Vatandaşlarımızın güvenli yuvalarına erişimini sağlıyoruz",
@@ -983,6 +983,12 @@
       "t": "2027 asgari ücreti net 36.521 TL oldu",
       "s": "2027'de geçerli olacak asgari ücret net 36.521 TL olarak açıklandı. Zam oranı %30.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "10 dakikalık yol 1 dakikaya düştü. Bakan Uraloğlu açıkladı: Yıllık 1,8 milyar TL tasarruf sağlanacak",
+      "s": "Antalya'da Duraliler, Uncalı ve Kocayatak farklı seviyeli kavşakları hizmete açıldı. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, üç kavşak sayesinde yıllık 1 milyar 880 milyon lira tasarruf edileceğini... Devamı için tıklayınız",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -997,7 +1003,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 115,
+      "publish": 118,
       "other": 26,
       "limit": 2
     }
@@ -1077,7 +1083,7 @@
     },
     "2026-12-22": {
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 4,
+      "g:hükümete yakın": 5,
       "s:NTV": 2,
       "g:ana akım": 5,
       "s:Dünya": 1,
@@ -1086,7 +1092,7 @@
       "s:Sözcü": 3,
       "g:muhalif": 5,
       "s:Euronews Türkçe": 2,
-      "s:Sabah": 1,
+      "s:Sabah": 2,
       "s:Diken": 1,
       "s:Bloomberg HT": 1,
       "s:Cumhuriyet": 1,
@@ -1233,7 +1239,7 @@
   "son_denetim": {
     "gunler": {
       "2026-12-22": {
-        "onay": 12
+        "onay": 13
       }
     }
   },
