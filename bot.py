@@ -54,6 +54,7 @@ from editorial_team import (
 
 import feedparser
 import requests
+from site_artigi import strip_site_header
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from graph_config import GRAPH_BASE
 from contrast import readable_on_dark, text_on
@@ -1111,7 +1112,12 @@ def _page_title(page: str) -> str:
     return clean_html(m.group(1)) if m else ""
 
 
-def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 900) -> str:
+def enrich_summary_from_url(link: str, current_summary: str, min_target: int = 900, title: str = "") -> str:
+    """Haber sayfasındaki tam metin; baştaki menü/başlık/editör satırı ve sondaki site artıkları temizlenmiş."""
+    return strip_site_header(_fetch_article_summary(link, current_summary, min_target), title)
+
+
+def _fetch_article_summary(link: str, current_summary: str, min_target: int = 900) -> str:
     """Caption için detaylı metin ve görsel için temiz cümleler sağlamak üzere haber sayfasından tam paragrafları çeker."""
     clean = (current_summary or "").strip()
     has_complete = bool(re.search(r"[^.][.!?](\s|$)", clean)) and not clean.endswith(("...", "…"))
@@ -1825,7 +1831,7 @@ def pick_verified_article(candidates: list, last_source: str, last_category: str
                                    odd_today=odd_news.count_odd_today(today_items or [], _day))
         remaining.remove(chosen)
         _rss_summary = chosen["summary"]
-        chosen["summary"] = enrich_summary_from_url(chosen["link"], chosen["summary"])
+        chosen["summary"] = enrich_summary_from_url(chosen["link"], chosen["summary"], title=chosen.get("title", ""))
         # Sayfadan çekilen metin bozuksa (menü/çerez/script artığı) ve RSS özeti kartı taşıyorsa RSS özetine dön
         if (chosen["summary"] != _rss_summary
                 and not fit_clean_summary(chosen["summary"], max_chars=180, wrap_width=38, max_lines=5)
@@ -3986,7 +3992,7 @@ def main():
             for _n in desk_review(b_article):
                 print(f"[KATEGORİ MASASI] {_n}")
             apply_neutral_title(b_article)  # tarafsız başlık; orijinal title_orig'te (tekrar kontrolü)
-            b_article["summary"] = enrich_summary_from_url(b_article["link"], b_article["summary"])
+            b_article["summary"] = enrich_summary_from_url(b_article["link"], b_article["summary"], title=b_article.get("title", ""))
             if not verify_news_relevance(b_article):
                 b_article = None
         if not b_article:
@@ -4044,7 +4050,7 @@ def main():
             except Exception:
                 _gap_ok = True
         if _b_counts.get("breaking", 0) < MAX_DAILY_BREAKING and _gap_ok:
-            major["summary"] = enrich_summary_from_url(major["link"], major["summary"])
+            major["summary"] = enrich_summary_from_url(major["link"], major["summary"], title=major.get("title", ""))
             article, is_breaking_run = major, True
             print(f"[AFET/SON DAKİKA MASASI] Normal tur büyük olaya ayrıldı: {major['title']}")
     if article is None:
