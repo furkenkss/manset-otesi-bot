@@ -102,13 +102,6 @@
   ],
   "today_items": [
     {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "Avrupa ülkesi hava savunmasında Türkiye'yi tercih etti: SUNGUR'a talip oldular",
-      "sum": "ROKETSAN'ın geliştirdiği SUNGUR hava savunma sistemine Slovakya talip oldu. Slovakya, Türkiye'den 40 taşınabilir hava savunma sistemi almayı planlarken, tedarikin yaklaşık 70 milyon avroya mal olması bekleniyor.",
-      "d": "2026-12-21"
-    },
-    {
       "category": "GÜNDEM",
       "source": "NTV",
       "title": "Konya'da 5 katlı bina çöktü",
@@ -242,6 +235,13 @@
       "title": "AK Partili Eyyüp Kadir İnan’dan Özgür Özel’in iftiralarına yanıt: Sahibine aynı şekilde iade ediyorum",
       "sum": "AK Parti Genel Sekreteri Eyyüp Kadir İnan, Yeni Parti Genel Başkanı Özgür Özel’in Manisa’da bir AK Parti yöneticisinin tehditte bulunduğu yönündeki sözlerine tepki gösterdi. Özel’in açıklamalarını iftira olarak nitelendiren İnan, Özel",
       "d": "2026-12-22"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Manşet Ötesi",
+      "title": "2027 asgari ücreti net 36.521 TL oldu",
+      "sum": "2027'de geçerli olacak asgari ücret net 36.521 TL olarak açıklandı. Zam oranı %30.",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -272,13 +272,13 @@
       "originals": 1
     },
     "2026-12-22": {
-      "reels": 10,
+      "reels": 11,
       "posts": 4,
       "stories": 9,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-22T19:31:28.962052+03:00",
+  "last_post_iso": "2026-12-22T20:48:55.006928+03:00",
   "last_breaking_iso": "2026-12-22T18:46:40.150809+03:00",
   "last_source": "Yeni Şafak",
   "last_category": "GÜNDEM",
@@ -549,6 +549,10 @@
       [
         1797961698.6,
         "story"
+      ],
+      [
+        1797961824.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -581,10 +585,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797872210.1,
-        "ateşkesi ihlal eden i̇srail'in gazze'deki saldırılarında bugün ölenlerin sayısı 11'e yükseldi"
-      ],
       [
         1797875432.0,
         "3 kilo 315 gram esrar ele geçirildi: 1 kişi tutuklandı"
@@ -652,16 +652,20 @@
       [
         1797957661.9,
         "1. 2027 asgari ücreti belirlemek için asgari ücret tespit komisyonu'nun 3. toplantısı başladı."
+      ],
+      [
+        1797961824.2,
+        "son daki̇ka: 2027 asgari ücreti net 36.521 tl oldu."
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et."
@@ -676,12 +680,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "İstanbul'da sahte evrak düzenlediği belirlenen 2 polis görevden uzaklaştırıldı",
-      "s": "",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-20",
       "t": "Irak'tan ABD'li petrol devlerine cazip teklif: Hedef günlük 10 milyon varil",
@@ -975,6 +973,12 @@
       "t": "AK Partili Eyyüp Kadir İnan’dan Özgür Özel’in iftiralarına yanıt: Sahibine aynı şekilde iade ediyorum",
       "s": "AK Parti Genel Sekreteri Eyyüp Kadir İnan, Yeni Parti Genel Başkanı Özgür Özel’in Manisa’da bir AK Parti yöneticisinin tehditte bulunduğu yönündeki sözlerine tepki gösterdi. Özel’in açıklamalarını iftira olarak nitelendiren İnan, Özel",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "2027 asgari ücreti net 36.521 TL oldu",
+      "s": "2027'de geçerli olacak asgari ücret net 36.521 TL olarak açıklandı. Zam oranı %30.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -989,7 +993,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 105,
+      "publish": 110,
       "other": 25,
       "limit": 2
     }
@@ -1218,12 +1222,13 @@
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
-    "toplanti": "2026-12-22T15:48:33.342870+03:00"
+    "toplanti": "2026-12-22T15:48:33.342870+03:00",
+    "sonuc": "2026-12-22T20:48:55.006928+03:00"
   },
   "son_denetim": {
     "gunler": {
       "2026-12-22": {
-        "onay": 10
+        "onay": 11
       }
     }
   },
