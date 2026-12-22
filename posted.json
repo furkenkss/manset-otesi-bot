@@ -84,7 +84,8 @@
     "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-dususle-basladi-haberi-939050",
     "https://www.sabah.com.tr/ekonomi/sanayicinin-enflasyon-beklentisinde-dusus-tcmb-2026-aralik-verilerini-acikladi-7727030",
     "https://www.ekonomim.com/kuresel-ekonomi/ambden-2027-icin-yeni-faiz-artisi-sinyali-enflasyon-riski-devam-ediyor-haberi-939081",
-    "https://www.sozcu.com.tr/kademeli-emeklilik-icin-meclis-e-kanun-teklifi-sunuldu-p392686"
+    "https://www.sozcu.com.tr/kademeli-emeklilik-icin-meclis-e-kanun-teklifi-sunuldu-p392686",
+    "https://www.yenisafak.com/dunya/ateskes-islemiyor-soykirimci-israil-gazzede-9-sivili-daha-katletti-4884822"
   ],
   "today_items": [
     {
@@ -338,7 +339,8 @@
     "breaking-22": 1797890504.9958193,
     "1530": 1797893033.089763,
     "breaking-06": 1797919314.4304028,
-    "breaking-08": 1797926521.105311
+    "breaking-08": 1797926521.105311,
+    "breaking-10": 1797933721.350513
   },
   "account_guard": {
     "log": [
@@ -878,7 +880,7 @@
     },
     "2026-12-22": {
       "publish": 45,
-      "other": 15,
+      "other": 16,
       "limit": 1
     }
   },
