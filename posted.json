@@ -91,16 +91,10 @@
     "https://www.sabah.com.tr/gundem/2026/12/22/suudi-arabistan-ve-yemeni-hedef-alan-saldirilar-ak-parti-sozcusu-celikten-kinama",
     "https://www.diken.com.tr/israil-iranla-savas-bitmedi-tum-cepheler-acik/?utm_source=rss&utm_medium=rss&utm_campaign=israil-iranla-savas-bitmedi-tum-cepheler-acik",
     "https://www.bloomberght.com/teb-sendikasyon-kredisini-yukseltti-3798502",
-    "https://www.cumhuriyet.com.tr/turkiye/bobrek-nakli-basvurularindaki-usulsuzluk-ortaya-cikti-istanbul-da-iki-hastanede-8-gozalti-2567197"
+    "https://www.cumhuriyet.com.tr/turkiye/bobrek-nakli-basvurularindaki-usulsuzluk-ortaya-cikti-istanbul-da-iki-hastanede-8-gozalti-2567197",
+    "https://tr.euronews.com/2026/12/22/belgrad-belediye-baskani-mal-varligini-beyan-etmedigi-nedeniyle-gozaltina-alindi"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "402 internet sitesine erişim engeli getirildi",
-      "sum": "Ankara'da jandarma tarafından 14-20 Aralık'ta yürütülen siber devriye ve açık kaynak araştırma faaliyetleri kapsamında 402 internet sitesine erişim engeli getirildi.",
-      "d": "2026-12-21"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -237,6 +231,13 @@
       "title": "Böbrek nakli başvurularındaki usulsüzlük ortaya çıktı: İstanbul'da iki hastanede 8 gözaltı",
       "sum": "İstanbul'da böbrek nakli başvurularında ortaya çıkarılan usulsüzlükler üzerine Bağcılar ve Beylikdüzü'nde iki ayrı operasyon düzenlendi. Donörlerin kimlik bilgilerinin doğrulanmasında sahte fotoğraf ve pasaport kullanıldığı belirlenirken, 1",
       "d": "2026-12-22"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Euronews Türkçe",
+      "title": "Belgrad Belediye Başkanı, mal varlığını beyan etmediği nedeniyle gözaltına alındı",
+      "sum": "Belgrad Belediye Başkanı Aleksandar Sapic, İtalya'daki gayrimenkulü ve banka hesaplarındaki paraları mal varlığı beyanında bildirmediği şüphesiyle gözaltına alındı. Gelişme, eski Sırbistan Başbakanı Milos Vucevic'in gözaltına alınmasından b",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -268,24 +269,24 @@
     },
     "2026-12-22": {
       "reels": 7,
-      "posts": 3,
+      "posts": 4,
       "stories": 5,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-22T15:48:33.342870+03:00",
+  "last_post_iso": "2026-12-22T16:31:41.942925+03:00",
   "last_breaking_iso": "2026-12-22T14:46:19.128951+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Euronews Türkçe",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "İLGİNÇ",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
-  "last_music_style": "morning_bright",
+  "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -325,7 +326,7 @@
     "0437": 1797914271.042168,
     "1300": 1797944515.81057,
     "0530": 1797917463.176408,
-    "1330": 1797860077.2625334,
+    "1330": 1797946302.5965922,
     "1345": 1797860747.8755047,
     "1415": 1797862574.3430414,
     "1500": 1797865284.156171,
@@ -511,6 +512,10 @@
       [
         1797944747.1,
         "story"
+      ],
+      [
+        1797946587.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -518,11 +523,11 @@
     "cooldown_reason": "post_publish (hesap yayın kısıtı)",
     "app_blocks": [],
     "policy_v2": true,
-    "last_limit_hit": 1797914787.8,
+    "last_limit_hit": 1797946587.5,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797941564.4,
-      "usage": 31,
+      "ts": 1797946301.9,
+      "usage": 32,
       "total": 100
     },
     "feed_pauses": [
@@ -534,6 +539,11 @@
       {
         "ts": 1797914788.2,
         "step": "carousel_publish",
+        "hours": 6
+      },
+      {
+        "ts": 1797946587.9,
+        "step": "post_publish",
         "hours": 6
       }
     ],
@@ -621,15 +631,18 @@
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+      ],
+      "follow_cta_news": [
+        "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et."
       ]
     },
-    "feed_pause_until": 1797936388.2,
+    "feed_pause_until": 1797968187.9,
     "access_lost": {
       "active": false,
       "since": 1797936389.6,
@@ -638,12 +651,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "170 yıllık perakende devi iflasın eşiğinde! Yüzlerce çalışanın geleceği belirsiz",
-      "s": "",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-20",
       "t": "ABD'den İsrail'e 7 milyar dolarlık silah satışı: İşte bildiklerimiz",
@@ -937,6 +944,12 @@
       "t": "Böbrek nakli başvurularındaki usulsüzlük ortaya çıktı: İstanbul'da iki hastanede 8 gözaltı",
       "s": "İstanbul'da böbrek nakli başvurularında ortaya çıkarılan usulsüzlükler üzerine Bağcılar ve Beylikdüzü'nde iki ayrı operasyon düzenlendi. Donörlerin kimlik bilgilerinin doğrulanmasında sahte fotoğraf ve pasaport kullanıldığı belirlenirken, 1",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Belgrad Belediye Başkanı, mal varlığını beyan etmediği nedeniyle gözaltına alındı",
+      "s": "Belgrad Belediye Başkanı Aleksandar Sapic, İtalya'daki gayrimenkulü ve banka hesaplarındaki paraları mal varlığı beyanında bildirmediği şüphesiyle gözaltına alındı. Gelişme, eski Sırbistan Başbakanı Milos Vucevic'in gözaltına alınmasından b",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -951,9 +964,9 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 76,
-      "other": 20,
-      "limit": 1
+      "publish": 79,
+      "other": 22,
+      "limit": 2
     }
   },
   "original_content": {
@@ -1033,13 +1046,13 @@
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 3,
       "s:NTV": 1,
-      "g:ana akım": 2,
+      "g:ana akım": 3,
       "s:Dünya": 1,
       "g:ekonomi": 5,
       "s:Ekonomim": 3,
       "s:Sözcü": 1,
       "g:muhalif": 3,
-      "s:Euronews Türkçe": 1,
+      "s:Euronews Türkçe": 2,
       "s:Sabah": 1,
       "s:Diken": 1,
       "s:Bloomberg HT": 1,
@@ -1160,7 +1173,7 @@
   "son_denetim": {
     "gunler": {
       "2026-12-22": {
-        "onay": 2
+        "onay": 3
       }
     }
   }
