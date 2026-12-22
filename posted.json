@@ -101,16 +101,10 @@
     "https://www.yenisafak.com/video/gundem/ak-partili-eyyup-kadir-inandan-ozgur-ozelin-iftiralarina-yanit-sahibine-ayni-sekilde-iade-ediyorum-4885217",
     "https://www.sabah.com.tr/ekonomi/10-dakikalik-yol-1-dakikaya-dustu-bakan-uraloglu-acikladi-yillik-18-milyar-tl-tasarruf-saglanacak-7727162",
     "https://www.ntv.com.tr/turkiye/omer-celikten-ozgur-ozele-tepki-seviyesiz-sozleri-kiniyoruz-1756780",
-    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-967515.html"
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-967515.html",
+    "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-22-aralik-2026/4167451"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Kahreden tesadüf: Enkaz altındaki aile Kahramanmaraş depreminden son anda kurtularak Konya'ya yerleşti",
-      "sum": "Konya'nın Karatay ilçesinde kısmen çöken 6 katlı bir binanın enkazında kalan ailenin, 6 Şubat depremlerinde Kahramanmaraş'ta enkaz altında kalmaktan son anda kurtulduğu öğrenildi.",
-      "d": "2026-12-22"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -246,6 +240,13 @@
       "title": "Cumhurbaşkanı Erdoğan: Türk ismi dar bir alana sıkıştırılamaz",
       "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde \"Cumhurbaşkanlığı Kültür-Sanat Büyük Ödülleri Töreni\"nde konuştu. Cumhurbaşkanı Erdoğan'ın açıklamalarından öne çıkan başlıklar: Kültür ve sanat camiamızın kıym",
       "d": "2026-12-22"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "60 saniyede ekonomide bugün (22 Aralık 2026)",
+      "sum": "Bir bakışta ekonomide günün gelişmeleri. Halkbank’ın katkılarıyla…",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -277,22 +278,22 @@
     },
     "2026-12-22": {
       "reels": 12,
-      "posts": 4,
+      "posts": 5,
       "stories": 11,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-22T20:51:29.764383+03:00",
+  "last_post_iso": "2026-12-22T23:11:42.893536+03:00",
   "last_breaking_iso": "2026-12-22T18:46:40.150809+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "GÜNDEM",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_in",
@@ -320,7 +321,7 @@
   "run_slots": {
     "1900": 1797966113.647232,
     "1930": 1797968004.9096448,
-    "2010": 1797883907.673634,
+    "2010": 1797970302.8940241,
     "2045": 1797885978.0586314,
     "2105": 1797887169.9901433,
     "breaking-04": 1797912109.3386462,
@@ -565,6 +566,10 @@
       [
         1797968522.6,
         "story"
+      ],
+      [
+        1797970895.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -597,18 +602,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797877274.3,
-        "402 internet sitesine erişim engeli getirildi"
-      ],
-      [
-        1797880131.1,
-        "i i̇bb davası'nda gelişme: 134 ayrı eylem. i̇mamoğlu için istenen ceza belli oldu"
-      ],
-      [
-        1797881819.5,
-        "karadeniz'deki notam'ın ardından roketsan'dan dikkat çeken paylaşım"
-      ],
       [
         1797886399.3,
         "15 yıllık sır perdesi... canlı yayında gözaltına alınanlar hakkında yeni gelişme"
@@ -668,6 +661,10 @@
       [
         1797962542.6,
         "son 24 saatte 5 deprem"
+      ],
+      [
+        1797970895.4,
+        "60 saniyede ekonomide bugün (22 aralık 2026)"
       ]
     ],
     "recent_variants": {
@@ -680,7 +677,8 @@
         "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
-        "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et."
+        "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -692,12 +690,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "NATO yetkilisinden üye ülkelerdeki şirketlere savaş uyarısı: Hazırlıklı olun",
-      "s": "",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-20",
       "t": "İsrail Batı Şeria'da bir haftada 230'u aşkın Filistinliyi gözaltına aldı",
@@ -991,6 +983,12 @@
       "t": "Cumhurbaşkanı Erdoğan: Türk ismi dar bir alana sıkıştırılamaz",
       "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde \"Cumhurbaşkanlığı Kültür-Sanat Büyük Ödülleri Töreni\"nde konuştu. Cumhurbaşkanı Erdoğan'ın açıklamalarından öne çıkan başlıklar: Kültür ve sanat camiamızın kıym",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "60 saniyede ekonomide bugün (22 Aralık 2026)",
+      "s": "Bir bakışta ekonomide günün gelişmeleri. Halkbank’ın katkılarıyla…",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1005,7 +1003,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 121,
+      "publish": 127,
       "other": 27,
       "limit": 2
     }
@@ -1098,8 +1096,8 @@
       "s:Diken": 1,
       "s:Bloomberg HT": 1,
       "s:Cumhuriyet": 1,
-      "s:Anadolu Ajansı": 1,
-      "g:kamu": 2,
+      "s:Anadolu Ajansı": 2,
+      "g:kamu": 3,
       "s:Hürriyet": 1,
       "s:TRT Haber": 1
     }
@@ -1242,7 +1240,7 @@
   "son_denetim": {
     "gunler": {
       "2026-12-22": {
-        "onay": 14
+        "onay": 15
       }
     }
   },
