@@ -280,6 +280,13 @@ def refine_news_category(category: str, title: str, summary: str = "") -> str:
     return category
 
 
+# "Son dakika... X", "Son dakika haberi: X", "SON DAKİKA I X" (I = dikey çizgi yerine yazılmış harf). Ek almış sözcük
+# ("Son dakikada gelen gol") etiket değildir, dokunulmaz.
+_SEO_PREFIX_RE = re.compile(
+    r"^(?:son dakika|flaş haber|flaş|sıcak gelişme)(?![a-zçğıöşü'’])(?:\s+haber(?:i|leri)?(?=\s*[:|.…\-–—!]))?"
+    r"\s*(?:[:|\-–—!.…,•]+\s*|[Il]\s+)*", re.IGNORECASE)
+
+
 def clean_seo_title(title: str) -> str:
     """'ASGARİ ÜCRET 2027 SON DAKİKA | X Ne Zaman? Y Ne Kadar?' gibi SEO başlıklarını temizler.
     Haber cümlesi bulunamazsa (yalnızca etiket/soru zinciri) boş döner; o haber atlanır."""
@@ -292,7 +299,8 @@ def clean_seo_title(title: str) -> str:
         parts = [p.strip() for p in t.split("|") if p.strip()]
         good = [p for p in parts if not _is_tag(p) and "?" not in p and len(p) >= 20]
         t = good[0] if good else ""
-    t = re.sub(r"^(?:son dakika|flaş haber|flaş|sıcak gelişme)\s*[:|\-–!]*\s*", "", t, flags=re.IGNORECASE).strip()
+    t = _SEO_PREFIX_RE.sub("", t)
+    t = re.sub(r"^(?:\s|\.{2,}|[…|•:])+", "", t).strip()
     if t.count("?") >= 2:
         return ""
     return t
@@ -427,7 +435,19 @@ BREAKING_KEYWORDS = [
 MAJOR_BREAKING_KEYWORDS = [
     "deprem", "olağanüstü", "savaş", "ateşkes", "merkez bankası",
     "faiz kararı", "asgari ücret", "okullar tatil", "resmi gazete",
+    "bina çöktü", "bina kısmen çöktü", "binada çökme", "çöken bina",
 ]
+# Tahmin/yorum/rutin başlıklar SON DAKİKA rozeti almaz ("uzmandan asgari ücret tahmini", "faiz artışı sinyali",
+# "Resmi Gazete'de bugün"). Kesinleşmiş karar/veri başlığı ("faiz kararı açıklandı: beklentiyi aştı") muaf.
+_NOT_BREAKING_TITLE_RE = re.compile(
+    r"beklenti|tahmin|yorum|sinyal|uzman|prof\.|profesör|iddia|analiz|ateşkesi ihlal|resmi gazete'?de bugün")
+_FIRM_NEWS_TITLE_RE = re.compile(r"faiz karar|açıklandı|belli oldu|yürürlüğe girdi")
+
+
+def is_commentary_title(title: str) -> bool:
+    tl = _tr_lower(title).replace("’", "'")
+    return bool(_NOT_BREAKING_TITLE_RE.search(tl)) and not _FIRM_NEWS_TITLE_RE.search(tl)
+
 
 TURKISH_STOPWORDS = {
     "ve", "ile", "için", "bir", "bu", "da", "de", "mi", "mu", "mı", "mü",
@@ -1921,7 +1941,7 @@ def pick_breaking_article(candidates: list, max_age_minutes: int | None = None, 
         if QUESTION_CLICKBAIT_RE.search(c["title"]):
             continue
         from category_desks import major_earthquake_reason
-        quake = major_earthquake_reason(f"{c['title']} {c['summary']}")
+        quake = major_earthquake_reason(f"{c['title']} {c['summary']}", title=c['title'])
         if quake:
             c["desk_major_event"] = quake
             print(f"ÇOK BÜYÜK SON DAKİKA [Afet Masası: {quake}]: {c['title']}")
@@ -1931,7 +1951,11 @@ def pick_breaking_article(candidates: list, max_age_minutes: int | None = None, 
             continue
         if "deprem" in text and not is_confirmed_earthquake_news(text):
             continue
-        has_major_kw = any(kw in text for kw in MAJOR_BREAKING_KEYWORDS)
+        if is_commentary_title(c["title"]):
+            continue
+        # "Çok büyük" niteliği yalnız BAŞLIKTAN anlaşılır; özette geçen "merkez bankası/ateşkes" yetmez
+        _title_l = _tr_lower(c["title"])
+        has_major_kw = any(kw in _title_l for kw in MAJOR_BREAKING_KEYWORDS)
         has_break_kw = any(kw in text for kw in BREAKING_KEYWORDS)
         corr = c.get("corroborations", 1)
         trusted = c.get("trusted_corroborations", 0)
@@ -2213,19 +2237,47 @@ def download_pixabay_video(article: dict, out_mp4: Path) -> bool:
 
 
 
-def reel_video_matches_source(video_path: Path, bg_path: Path, times: tuple = (0.1, 1.0), max_diff: float = 28.0) -> tuple[bool, str]:
+def motion_crop(motion: str, frame_no: int, frames_cnt: int, fx: float = 0.5, fy: float = 0.5) -> tuple[float, float, float]:
+    """zoompan ifadelerinin o karede gösterdiği bölge: (sol, üst, boyut), kaynağın 0-1 oranı. ffmpeg'e verilen
+    zoom/pan formülleriyle birebir aynı tutulmalı (kare doğrulaması buna göre kıyaslar)."""
+    n = max(0, frame_no)
+    if motion == "zoom_out":
+        z = max(1.16 - 0.0007 * max(0, n - 1), 1.0)
+    elif motion in ("pan_left", "pan_right"):
+        z = 1.12
+    else:
+        z = min(1.0 + 0.0008 * (n + 1), 1.12)
+    size, room = 1.0 / z, 1.0 - 1.0 / z
+    top = max(0.0, min(room, fy - size / 2))
+    if motion == "pan_left":
+        left = room * (1 - n / frames_cnt)
+    elif motion == "pan_right":
+        left = room * (n / frames_cnt)
+    else:
+        left = max(0.0, min(room, fx - size / 2))
+    return max(0.0, left), top, size
+
+
+def reel_video_matches_source(video_path: Path, bg_path: Path, times: tuple = (0.1, 1.0), max_diff: float = 28.0,
+                              crop_fn=None) -> tuple[bool, str]:
     """Üretilen Reels mp4'ünden kare çıkarıp (1) temiz arka planla kıyaslar (ffmpeg kodlama hatası),
     (2) fotoğraf bölgesinde dijital kar/gürültü arar (kaynak çözme hatası). Yalnızca Pillow kullanır."""
-    # Kamera hareketi (zoom/pan) kareyi kaynaktan biraz kaydırır: ilk saniyedeki karelere bakılır ve iki taraf da
-    # hafif bulanıklaştırılarak kıyaslanır; böylece yalnızca gerçek kodlama/çözme bozuklukları yakalanır.
+    # Kamera hareketi (zoom/pan) kareyi kaynaktan kaydırır: crop_fn(kare_no) o karede görünmesi gereken bölgeyi verir ve
+    # kaynak aynı bölgeden kırpılıp kıyaslanır. Eskiden kırpılmamış kaynakla kıyaslanıyor, sağlam hareketli Reels'lerin
+    # çoğu (22.12.2026'da 15 turun 10'u) sahte "BOZUK" alarmıyla sabit fotoğrafa düşüyordu.
     try:
-        from PIL import ImageChops, ImageStat, ImageFilter
+        from PIL import ImageChops, ImageStat, ImageFilter, ImageOps
         tmp = Path("reel_check_frame.png")
         with Image.open(bg_path) as ref_im:
-            ref_rgb = ref_im.convert("RGB")
-        ref = ref_rgb.resize((108, 192), Image.Resampling.BOX).crop((0, 35, 108, 90)).filter(ImageFilter.GaussianBlur(2))
+            full_ref = ImageOps.fit(ref_im.convert("RGB"), (1080, 1920), method=Image.Resampling.BILINEAR)
         worst = 0.0
         for ts in times:
+            ref_rgb = full_ref
+            if crop_fn is not None:
+                left, top, size = crop_fn(int(round(ts * 25)))
+                ref_rgb = full_ref.resize((1080, 1920), Image.Resampling.BILINEAR,
+                                          box=(left * 1080, top * 1920, (left + size) * 1080, (top + size) * 1920))
+            ref = ref_rgb.resize((108, 192), Image.Resampling.BOX).crop((0, 35, 108, 90)).filter(ImageFilter.GaussianBlur(2))
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{ts}", "-i", str(video_path), "-frames:v", "1", str(tmp)],
                            check=True, timeout=60)
             with Image.open(tmp) as fr:
@@ -2378,6 +2430,9 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
     draw_date_pill(img, (435, 284), date_str, font_meta)
 
     y_cursor = 985
+    # Kategori yazısı fotoğrafın alt kenarına denk gelebiliyor (parlak/yazılı fotoğrafta okunmuyordu): koyu zemin
+    cat_r = draw.textbbox((100, y_cursor + 4), category, font=font_cat)[2]
+    draw.rounded_rectangle([(70, y_cursor - 6), (cat_r + 18, y_cursor + 52)], radius=10, fill=(7, 11, 20, 215))
     draw.rectangle([(70, y_cursor), (82, y_cursor + 46)], fill=(*accent, 255))
     draw.text((100, y_cursor + 4), category, font=font_cat, fill=(*readable_on_dark(accent), 255))
     y_cursor += 68
@@ -2524,7 +2579,8 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
             "-c:a", "aac", "-shortest", "-movflags", "+faststart",
             str(OUTPUT_REEL),
         ], check=True)
-        _ok, _why = reel_video_matches_source(OUTPUT_REEL, use_bg)
+        _ok, _why = reel_video_matches_source(
+            OUTPUT_REEL, use_bg, crop_fn=lambda n: motion_crop(motion, n, frames_cnt, fx, fy))
         print(f"Reels çıktı doğrulaması: {'OK' if _ok else 'BOZUK'} ({_why})")
         if _ok:
             return
@@ -4084,25 +4140,30 @@ def main():
         summary_done = set(data.get("daily_summary_posted_dates", []))
         if now_tr.hour == 23 and data["today_items"] and today_key not in summary_done and not is_breaking_run:
             build_story_image(data["today_items"], article, date_str)
-            data["daily_summary_posted_dates"] = (data.get("daily_summary_posted_dates", []) + [today_key])[-14:]
+            is_summary = True
         else:
+            is_summary = False
             art_bg = ARTICLE_BG_IMG if fetch_article_image(article, ARTICLE_BG_IMG) else None
             build_single_story_image(article, date_str, is_breaking=is_breaking_run, bg_image=art_bg)
+            # Kurul reddetse de link işaretlenir (her turda takılmasın); "paylaşıldı" kaydı yalnız yayında tutulur
             data["urls"].append(article["link"])
-            data["today_items"].append({
-                "category": article["category"],
-                "source": article["source"],
-                "title": article["title"],
-                **({"title_orig": article["title_orig"]} if article.get("title_orig") else {}),
-                "sum": str(article.get("summary", ""))[:240],
-            })
-            data["last_source"] = article["source"]
-            data["last_category"] = article["category"]
-            selection_balance.record(data, article, today_key)
-        data["recent_categories"] = (data.get("recent_categories", []) + [article["category"]])[-6:]
         img_url = upload_to_imgbb(STORY_IMAGE)
         if publish_story(img_url):
             data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
+            if is_summary:
+                data["daily_summary_posted_dates"] = (data.get("daily_summary_posted_dates", []) + [today_key])[-14:]
+            else:
+                data["today_items"].append({
+                    "category": article["category"],
+                    "source": article["source"],
+                    "title": article["title"],
+                    **({"title_orig": article["title_orig"]} if article.get("title_orig") else {}),
+                    "sum": str(article.get("summary", ""))[:240],
+                })
+                data["last_source"] = article["source"]
+                data["last_category"] = article["category"]
+                selection_balance.record(data, article, today_key)
+            data["recent_categories"] = (data.get("recent_categories", []) + [article["category"]])[-6:]
             _mark_breaking_used()
         save_posted(data)
         return
