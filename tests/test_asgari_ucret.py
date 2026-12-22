@@ -23,6 +23,11 @@ c = au.result_content("35.094,38")
 assert "%25" in c["caption"] and "%25," not in c["caption"] and "35.094,38 TL" in c["title"], c["caption"]
 assert "%20" in au.result_content("33.690,60")["caption"]  # sondaki sıfır düşerken tam sayı bozulmaz
 
+assert au.HUNGER > au.NET_2026 / 2 and au.POVERTY > au.HUNGER * 2 and "2026" in au.LIMIT_MONTH
+for x, word in ((au.HUNGER - 100, "100 TL altında"), (au.HUNGER + 100, "100 TL üstünde")):
+    cap = au.result_content(au.dr._fmt_tr(x, 2))["caption"]
+    assert f"açlık sınırının {word}" in cap and au.money(au.POVERTY) in cap, cap
+
 T = bot.TR_TZ
 assert au.meeting_open(datetime(2026, 12, 22, 16, 29, tzinfo=T))
 assert not au.meeting_open(datetime(2026, 12, 22, 16, 30, tzinfo=T))
