@@ -581,7 +581,13 @@
         "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ]
     },
-    "feed_pause_until": 1797936388.2
+    "feed_pause_until": 1797936388.2,
+    "access_lost": {
+      "active": true,
+      "since": 1797936389.6,
+      "notified": true,
+      "probed_at": 1797936389.6
+    }
   },
   "weekly_pool": [
     {
@@ -880,7 +886,7 @@
     },
     "2026-12-22": {
       "publish": 45,
-      "other": 16,
+      "other": 17,
       "limit": 1
     }
   },
