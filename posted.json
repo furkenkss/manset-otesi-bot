@@ -80,16 +80,10 @@
     "https://www.ntv.com.tr/turkiye/konyada-5-katli-bina-coktu-arama-yapiliyor-1756622",
     "https://www.dunya.com/ekonomi/saglik-bakanligi-8-bin-939-isci-alacak-haberi-851787",
     "https://www.sozcu.com.tr/son-dakika-konya-da-coken-binaya-iliskin-sorusturmada-6-kisi-gozaltina-alindi-p392564",
-    "https://www.yenisafak.com/galeri/gundem/kahreden-tesaduf-enkaz-altindaki-aile-kahramanmaras-depreminden-son-anda-kurtularak-konyaya-yerlesti-4884744"
+    "https://www.yenisafak.com/galeri/gundem/kahreden-tesaduf-enkaz-altindaki-aile-kahramanmaras-depreminden-son-anda-kurtularak-konyaya-yerlesti-4884744",
+    "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-dususle-basladi-haberi-939050"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "AFAD",
-      "title": "Muradiye (Van): 5,4 büyüklüğünde deprem",
-      "summary": "Muradiye (Van) deprem büyüklük 5,4 AFAD",
-      "d": "2026-12-21"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -224,6 +218,13 @@
       "title": "Kahreden tesadüf: Enkaz altındaki aile Kahramanmaraş depreminden son anda kurtularak Konya'ya yerleşti",
       "sum": "Konya'nın Karatay ilçesinde kısmen çöken 6 katlı bir binanın enkazında kalan ailenin, 6 Şubat depremlerinde Kahramanmaraş'ta enkaz altında kalmaktan son anda kurtulduğu öğrenildi.",
       "d": "2026-12-22"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Borsa İstanbul güne düşüşle başladı",
+      "sum": "Borsa İstanbul'da BIST 100 endeksi, dün yüzde 0,80 değer kazanmasının ardından bugüne yüzde 0,15 düşüşle 11.081,45 puandan başladı. Küresel piyasalarda ABD'nin Çin'e yönelik çip ihracatı kısıtlamalarını sıkılaştırma adımı risk iştahını zayı",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -254,26 +255,26 @@
       "originals": 1
     },
     "2026-12-22": {
-      "reels": 2,
+      "reels": 3,
       "posts": 2,
       "stories": 1,
       "breaking": 0
     }
   },
-  "last_post_iso": "2026-12-22T08:31:02.768210+03:00",
+  "last_post_iso": "2026-12-22T10:01:17.835003+03:00",
   "last_breaking_iso": "2026-12-21T19:48:16.302354+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "tech_synth",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -321,7 +322,7 @@
     "1545": 1797867977.142372,
     "breaking-16": 1797868936.8758242,
     "1630": 1797870677.3365767,
-    "0700": 1797871696.302832,
+    "0700": 1797922878.269573,
     "1700": 1797872510.3516042,
     "1745": 1797875153.2573016,
     "0815": 1797875530.0137918,
@@ -457,6 +458,10 @@
       [
         1797917844.7,
         "feed"
+      ],
+      [
+        1797923312.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -467,8 +472,8 @@
     "last_limit_hit": 1797914787.8,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797917462.8,
-      "usage": 24,
+      "ts": 1797922877.8,
+      "usage": 25,
       "total": 100
     },
     "feed_pauses": [
@@ -543,16 +548,20 @@
       [
         1797917844.7,
         "kahreden tesadüf: enkaz altındaki aile kahramanmaraş depreminden son anda kurtularak konya'ya yerleşti"
+      ],
+      [
+        1797923312.2,
+        "borsa i̇stanbul güne düşüşle başladı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ]
     },
     "feed_pause_until": 1797936388.2
@@ -821,6 +830,12 @@
       "t": "Kahreden tesadüf: Enkaz altındaki aile Kahramanmaraş depreminden son anda kurtularak Konya'ya yerleşti",
       "s": "Konya'nın Karatay ilçesinde kısmen çöken 6 katlı bir binanın enkazında kalan ailenin, 6 Şubat depremlerinde Kahramanmaraş'ta enkaz altında kalmaktan son anda kurtulduğu öğrenildi.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Borsa İstanbul güne düşüşle başladı",
+      "s": "Borsa İstanbul'da BIST 100 endeksi, dün yüzde 0,80 değer kazanmasının ardından bugüne yüzde 0,15 düşüşle 11.081,45 puandan başladı. Küresel piyasalarda ABD'nin Çin'e yönelik çip ihracatı kısıtlamalarını sıkılaştırma adımı risk iştahını zayı",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -835,8 +850,8 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 27,
-      "other": 10,
+      "publish": 35,
+      "other": 11,
       "limit": 1
     }
   },
@@ -919,7 +934,8 @@
       "s:NTV": 1,
       "g:ana akım": 1,
       "s:Dünya": 1,
-      "g:ekonomi": 1
+      "g:ekonomi": 2,
+      "s:Ekonomim": 1
     }
   },
   "video_specials": {
