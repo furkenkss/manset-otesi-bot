@@ -86,16 +86,10 @@
     "https://www.ekonomim.com/kuresel-ekonomi/ambden-2027-icin-yeni-faiz-artisi-sinyali-enflasyon-riski-devam-ediyor-haberi-939081",
     "https://www.sozcu.com.tr/kademeli-emeklilik-icin-meclis-e-kanun-teklifi-sunuldu-p392686",
     "https://www.yenisafak.com/dunya/ateskes-islemiyor-soykirimci-israil-gazzede-9-sivili-daha-katletti-4884822",
-    "https://tr.euronews.com/2026/12/22/conde-nast-gold-list-2027-dunyanin-en-iyi-otellerinden-32si-avrupada"
+    "https://tr.euronews.com/2026/12/22/conde-nast-gold-list-2027-dunyanin-en-iyi-otellerinden-32si-avrupada",
+    "https://www.ekonomim.com/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-haberi-939113"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Hakan Güldağ iş dünyasının asgari ücret beklentisini açıkladı: Bu rakam erken seçim işareti olur",
-      "sum": "Hakan Güldağ, 2027 yılı asgari ücretine ilişkin iş dünyasında konuşulan rakamları, zam beklentilerini ve ücret artışının siyasi açıdan nasıl yorumlanabileceğini anlattı.",
-      "d": "2026-12-21"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -231,6 +225,13 @@
       "title": "Condé Nast Gold List 2027: Dünyanın en iyi otellerinden 32'si Avrupa'da",
       "sum": "12. yüzyıldan kalma bir Toskana kalesinden İzlanda’daki Arktik bir kaçamağa uzanan bu tesisler, Condé Nast’ın 2027 Altın Listesi’ne alındı.",
       "d": "2026-12-22"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Bakan Kacır: ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır",
+      "sum": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Açıkça ifade ediyorum. ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır. Biz otomotivde, makinede, beyaz eşyada başardığımız iş birliğini elektrikli araçlarda, batarya teknolojileri",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -262,22 +263,22 @@
     },
     "2026-12-22": {
       "reels": 4,
-      "posts": 2,
+      "posts": 3,
       "stories": 3,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-22T11:31:20.462721+03:00",
+  "last_post_iso": "2026-12-22T14:03:50.476123+03:00",
   "last_breaking_iso": "2026-12-22T11:16:21.281403+03:00",
-  "last_source": "Euronews Türkçe",
-  "last_category": "İLGİNÇ",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
     "TEKNOLOJİ",
-    "İLGİNÇ"
+    "İLGİNÇ",
+    "EKONOMİ"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_left",
@@ -312,7 +313,7 @@
     "0620": 1797867005.7140813,
     "1840": 1797878475.9509575,
     "1045": 1797850016.472141,
-    "1100": 1797850939.116431,
+    "1100": 1797937430.9141033,
     "1115": 1797851754.003056,
     "breaking-11": 1797852316.5057926,
     "1145": 1797853574.2778335,
@@ -480,6 +481,10 @@
       [
         1797937399.4,
         "story"
+      ],
+      [
+        1797938013.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -490,8 +495,8 @@
     "last_limit_hit": 1797914787.8,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
-      "ts": 1797926520.7,
-      "usage": 26,
+      "ts": 1797937430.5,
+      "usage": 29,
       "total": 100
     },
     "feed_pauses": [
@@ -574,16 +579,20 @@
       [
         1797928730.4,
         "son 30 günde dolar ve euro • 11:37"
+      ],
+      [
+        1797938013.8,
+        "bakan kacır: ‘made in türkiye’yi kapsamayan ‘made in europe’ eksik kalır"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ]
     },
     "feed_pause_until": 1797936388.2,
@@ -882,6 +891,12 @@
       "t": "Condé Nast Gold List 2027: Dünyanın en iyi otellerinden 32'si Avrupa'da",
       "s": "12. yüzyıldan kalma bir Toskana kalesinden İzlanda’daki Arktik bir kaçamağa uzanan bu tesisler, Condé Nast’ın 2027 Altın Listesi’ne alındı.",
       "c": "İLGİNÇ"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Bakan Kacır: ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır",
+      "s": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Açıkça ifade ediyorum. ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır. Biz otomotivde, makinede, beyaz eşyada başardığımız iş birliğini elektrikli araçlarda, batarya teknolojileri",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -896,8 +911,8 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 48,
-      "other": 18,
+      "publish": 52,
+      "other": 19,
       "limit": 1
     }
   },
@@ -980,8 +995,8 @@
       "s:NTV": 1,
       "g:ana akım": 2,
       "s:Dünya": 1,
-      "g:ekonomi": 3,
-      "s:Ekonomim": 2,
+      "g:ekonomi": 4,
+      "s:Ekonomim": 3,
       "s:Sözcü": 1,
       "g:muhalif": 1,
       "s:Euronews Türkçe": 1
@@ -1042,12 +1057,34 @@
       "author": "",
       "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-22T11:13:33Z",
+      "context": "Bakan Kacır: ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır",
+      "provider": "coverr",
+      "id": "fFUdb7akh9",
+      "page_url": "https://coverr.co/videos/a-businessman-working-on-a-stock-market-trading-platform-ffudb7akh9",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-22T11:13:33Z",
+      "context": "Bakan Kacır: ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır",
+      "provider": "pixabay",
+      "id": "126330",
+      "page_url": "https://pixabay.com/videos/id-126330/",
+      "author": "Kmeel_com",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
     "coverr:PUvIrVhDeV",
     "coverr:0RUCSMEscL",
     "coverr:2dBNwT4nlO",
-    "coverr:L5HoHbqFEn"
+    "coverr:L5HoHbqFEn",
+    "coverr:fFUdb7akh9",
+    "pixabay:126330"
   ]
 }
