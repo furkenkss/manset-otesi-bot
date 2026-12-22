@@ -254,7 +254,7 @@
     },
     "2026-12-22": {
       "reels": 1,
-      "posts": 1,
+      "posts": 2,
       "stories": 1,
       "breaking": 0
     }
@@ -285,7 +285,9 @@
     "2026-12-21": [
       "original_pm"
     ],
-    "2026-12-22": []
+    "2026-12-22": [
+      "top5_morning"
+    ]
   },
   "token_check_date": "2026-12-22",
   "daily_summary_posted_dates": [
@@ -308,7 +310,7 @@
     "1115": 1797851754.003056,
     "breaking-11": 1797852316.5057926,
     "1145": 1797853574.2778335,
-    "0437": 1797855573.0681553,
+    "0437": 1797914271.042168,
     "1300": 1797858114.407094,
     "0530": 1797859418.8293586,
     "1330": 1797860077.2625334,
@@ -334,10 +336,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797739369.7,
-        "story"
-      ],
       [
         1797792321.9,
         "feed"
@@ -449,16 +447,18 @@
       [
         1797893453.2,
         "feed"
+      ],
+      [
+        1797914788.2,
+        "feed"
       ]
     ],
     "blocks": [],
     "cooldown_until": 1797847512.5,
     "cooldown_reason": "post_publish (hesap yayın kısıtı)",
-    "app_blocks": [
-      1797825912.5
-    ],
+    "app_blocks": [],
     "policy_v2": true,
-    "last_limit_hit": 1797867140.4,
+    "last_limit_hit": 1797914787.8,
     "token_fp": "8972286b3b0f",
     "quota_cache": {
       "ts": 1797912108.9,
@@ -470,6 +470,11 @@
         "ts": 1797867140.8,
         "step": "carousel_publish",
         "hours": 3
+      },
+      {
+        "ts": 1797914788.2,
+        "step": "carousel_publish",
+        "hours": 6
       }
     ],
     "first_lines": [
@@ -540,7 +545,7 @@
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ]
     },
-    "feed_pause_until": 1797877940.8
+    "feed_pause_until": 1797936388.2
   },
   "weekly_pool": [
     {
@@ -814,8 +819,9 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 13,
-      "other": 8
+      "publish": 22,
+      "other": 9,
+      "limit": 1
     }
   },
   "original_content": {
