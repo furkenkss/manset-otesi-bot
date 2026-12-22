@@ -88,13 +88,6 @@
   ],
   "today_items": [
     {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "İçişleri Bakanlığı personel alımı sonuçları sorgulama ekranı: 1170 sözleşmeli personel alımı sonuçları açıklandı",
-      "sum": "İçişleri Bakanlığı'nın teşkilatlarında görevlendirmek üzere açtığı 1170 personel alımı için başvuru süreci 18 Aralık'ta sona ermişti. İçişleri Bakanlığı 1170 personel alımı sonuçları erişime açıldı. Adayların KPSS puanları ve tercihleri doğ",
-      "d": "2026-12-21"
-    },
-    {
       "category": "TEKNOLOJİ",
       "source": "TRT Haber",
       "title": "Yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor",
@@ -277,7 +270,6 @@
   "last_source": "Sözcü",
   "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
@@ -340,7 +332,7 @@
     "0830": 1797928280.4631536,
     "1815": 1797877312.9643247,
     "0930": 1797931914.9745677,
-    "0945": 1797881381.0022025,
+    "0945": 1797932760.2736824,
     "breaking-20": 1797883321.470961,
     "1230": 1797887595.433339,
     "breaking-22": 1797890504.9958193,
@@ -885,8 +877,8 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 44,
-      "other": 14,
+      "publish": 45,
+      "other": 15,
       "limit": 1
     }
   },
