@@ -97,16 +97,10 @@
     "https://www.aa.com.tr/tr/ekonomi/tim-baskani-gultepe-avrupa-parlamentosunun-made-in-eu-kararini-degerlendirdi/4167351",
     "https://www.hurriyet.com.tr/teknoloji/bilim-uskup-kapilarini-acti-43422904",
     "https://www.sozcu.com.tr/abd-savunma-bakani-ifadeye-cagrildi-iran-savasinin-hesabini-verecek-p392786",
-    "https://www.ntv.com.tr/dunya/83-yasindaki-kadin-karinca-yuvasina-dusup-oldu-iki-kisi-tutuklandi-1756756"
+    "https://www.ntv.com.tr/dunya/83-yasindaki-kadin-karinca-yuvasina-dusup-oldu-iki-kisi-tutuklandi-1756756",
+    "https://www.yenisafak.com/video/gundem/ak-partili-eyyup-kadir-inandan-ozgur-ozelin-iftiralarina-yanit-sahibine-ayni-sekilde-iade-ediyorum-4885217"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "15 yıllık sır perdesi... Canlı yayında gözaltına alınanlar hakkında yeni gelişme",
-      "sum": "Sakarya’nın Taraklı ilçesinde 7 Aralık 2011’den bu yana kayıp olan kadınla ilgili soruşturma çerçevesinde İstanbul’da canlı yayında gözaltına alınan 6 şüpheliden diş hekimi ile kayıp kadının eşi, Geyve İlçe Jandarma Komutanlığına sevk edild",
-      "d": "2026-12-21"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -241,6 +235,13 @@
       "title": "83 yaşındaki kadın karınca yuvasına düşüp öldü, iki kişi tutuklandı",
       "sum": "ABD'de 83 yaşındaki Shelba Catterton'ın, kaldığı yaşlı bakımevinin bahçesinde ateş karıncası yuvasına düşüp yaklaşık bin karınca ısırığıyla ölmesinin ardından iki bakıcı tutuklandı.",
       "d": "2026-12-22"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "AK Partili Eyyüp Kadir İnan’dan Özgür Özel’in iftiralarına yanıt: Sahibine aynı şekilde iade ediyorum",
+      "sum": "AK Parti Genel Sekreteri Eyyüp Kadir İnan, Yeni Parti Genel Başkanı Özgür Özel’in Manisa’da bir AK Parti yöneticisinin tehditte bulunduğu yönündeki sözlerine tepki gösterdi. Özel’in açıklamalarını iftira olarak nitelendiren İnan, Özel",
+      "d": "2026-12-22"
     }
   ],
   "daily_counts": {
@@ -273,21 +274,21 @@
     "2026-12-22": {
       "reels": 10,
       "posts": 4,
-      "stories": 8,
+      "stories": 9,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-22T19:31:28.962052+03:00",
   "last_breaking_iso": "2026-12-22T18:46:40.150809+03:00",
-  "last_source": "NTV",
-  "last_category": "DÜNYA",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_in",
@@ -321,7 +322,7 @@
     "breaking-04": 1797912109.3386462,
     "0620": 1797867005.7140813,
     "1840": 1797878475.9509575,
-    "1045": 1797850016.472141,
+    "1045": 1797961270.1773276,
     "1100": 1797937430.9141033,
     "1115": 1797938172.5116804,
     "breaking-11": 1797852316.5057926,
@@ -544,6 +545,10 @@
       [
         1797959304.1,
         "story"
+      ],
+      [
+        1797961698.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -671,12 +676,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "Trump'ın Eisenkot planı! İsrail basını yazdı: Masada 'İran' var",
-      "s": "",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-20",
       "t": "İstanbul'da sahte evrak düzenlediği belirlenen 2 polis görevden uzaklaştırıldı",
@@ -970,6 +969,12 @@
       "t": "83 yaşındaki kadın karınca yuvasına düşüp öldü, iki kişi tutuklandı",
       "s": "ABD'de 83 yaşındaki Shelba Catterton'ın, kaldığı yaşlı bakımevinin bahçesinde ateş karıncası yuvasına düşüp yaklaşık bin karınca ısırığıyla ölmesinin ardından iki bakıcı tutuklandı.",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "AK Partili Eyyüp Kadir İnan’dan Özgür Özel’in iftiralarına yanıt: Sahibine aynı şekilde iade ediyorum",
+      "s": "AK Parti Genel Sekreteri Eyyüp Kadir İnan, Yeni Parti Genel Başkanı Özgür Özel’in Manisa’da bir AK Parti yöneticisinin tehditte bulunduğu yönündeki sözlerine tepki gösterdi. Özel’in açıklamalarını iftira olarak nitelendiren İnan, Özel",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -984,7 +989,7 @@
       "limit": 2
     },
     "2026-12-22": {
-      "publish": 102,
+      "publish": 105,
       "other": 25,
       "limit": 2
     }
@@ -1063,8 +1068,8 @@
       "s:Sabah": 2
     },
     "2026-12-22": {
-      "s:Yeni Şafak": 2,
-      "g:hükümete yakın": 3,
+      "s:Yeni Şafak": 3,
+      "g:hükümete yakın": 4,
       "s:NTV": 2,
       "g:ana akım": 5,
       "s:Dünya": 1,
@@ -1218,7 +1223,7 @@
   "son_denetim": {
     "gunler": {
       "2026-12-22": {
-        "onay": 9
+        "onay": 10
       }
     }
   },
