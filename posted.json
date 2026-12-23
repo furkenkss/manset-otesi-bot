@@ -142,16 +142,10 @@
     "https://www.aa.com.tr/tr/gundem/turk-devletleri-teskilatina-iliskin-anlasmanin-onaylanmasinin-uygun-bulunduguna-dair-kanun-teklifi-tbmmde-kabul-edildi/4169017",
     "https://www.yenisafak.com/video/gundem/vanda-depreme-namaz-kilarken-yakalandilar-yeni-goruntuler-ortaya-cikti-4885527",
     "https://www.sabah.com.tr/gundem/2026/12/23/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti",
-    "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-23-aralik-2026/4168674"
+    "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-23-aralik-2026/4168674",
+    "https://medyascope.tv/2026/12/23/eyupsultan-belediye-baskani-mithat-bulent-ozmen-tahliye-edildi/"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Vali Gül'den asgari ücret fırsatçılarına uyarı: Denetimler artırılacak",
-      "sum": "İstanbul Valisi Davut Gül, ramazan ayı hazırlıkları kapsamında esnaf ve iş dünyasıyla işbirliği içerisinde sektörlerin imkanlarına göre yüzde 10 ila yüzde 30 indirim kampanyaları düzenleyeceklerini, asgari ücret artışını fırsat görerek haks",
-      "d": "2026-12-23"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "CNN Türk",
@@ -286,6 +280,13 @@
       "title": "60 saniyede ekonomide bugün (23 Aralık 2026)",
       "sum": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
       "d": "2026-12-23"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Medyascope",
+      "title": "Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi",
+      "sum": "Tutuklanmasının ardından görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi. Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi Medyascope",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -324,22 +325,22 @@
     "2026-12-23": {
       "reels": 11,
       "posts": 8,
-      "stories": 12,
+      "stories": 13,
       "breaking": 4,
       "originals": 2
     }
   },
   "last_post_iso": "2026-12-23T22:03:40.378683+03:00",
   "last_breaking_iso": "2026-12-23T17:16:30.450945+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "EKONOMİ",
+  "last_source": "Medyascope",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -370,7 +371,7 @@
   "daily_report_sent": "2026-12-22",
   "run_slots": {
     "1900": 1798052621.1203825,
-    "1930": 1797968004.9096448,
+    "1930": 1798054300.9619348,
     "2010": 1797970302.8940241,
     "2045": 1797972410.7315118,
     "2105": 1797973867.6346803,
@@ -415,18 +416,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797880131.1,
-        "feed"
-      ],
-      [
-        1797881060.6,
-        "story"
-      ],
-      [
-        1797881819.5,
-        "feed"
-      ],
       [
         1797882411.2,
         "story"
@@ -674,6 +663,10 @@
       [
         1798052889.6,
         "feed"
+      ],
+      [
+        1798054636.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -814,12 +807,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "Kahreden tesadüf: Enkaz altındaki aile Kahramanmaraş depreminden son anda kurtularak Konya'ya yerleşti",
-      "s": "Konya'nın Karatay ilçesinde kısmen çöken 6 katlı bir binanın enkazında kalan ailenin, 6 Şubat depremlerinde Kahramanmaraş'ta enkaz altında kalmaktan son anda kurtulduğu öğrenildi.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-22",
       "t": "Borsa İstanbul güne düşüşle başladı",
@@ -1113,6 +1100,12 @@
       "t": "60 saniyede ekonomide bugün (23 Aralık 2026)",
       "s": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi",
+      "s": "Tutuklanmasının ardından görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi. Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi Medyascope",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1132,7 +1125,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 151,
+      "publish": 154,
       "other": 21
     }
   },
@@ -1235,7 +1228,7 @@
     },
     "2026-12-23": {
       "s:Sözcü": 2,
-      "g:muhalif": 5,
+      "g:muhalif": 6,
       "s:Dünya": 3,
       "g:ekonomi": 5,
       "s:NTV": 3,
@@ -1250,7 +1243,8 @@
       "s:Ekonomim": 2,
       "s:Anadolu Ajansı": 3,
       "s:Webrazzi": 1,
-      "s:Sabah": 2
+      "s:Sabah": 2,
+      "s:Medyascope": 1
     }
   },
   "video_specials": {
@@ -1529,7 +1523,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 32,
+        "onay": 33,
         "engel": 5,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
