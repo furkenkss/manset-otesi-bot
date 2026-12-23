@@ -113,16 +113,10 @@
     "https://www.sozcu.com.tr/son-dakika-izmir-de-4-siddetinde-deprem-oldu-p392855",
     "https://www.ntv.com.tr/dunya/trump-eisenkot-gorusmesi-basladi-1756802",
     "https://www.milliyet.com.tr/gundem/ege-denizinde-4-buyuklugunde-deprem-7727505",
-    "https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html"
+    "https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html",
+    "https://www.ntv.com.tr/dunya/guney-korede-kriz-cikaran-karar-merkez-bankasi-dahil-174-kamu-kurumu-baskentten-suruluyor-1756843"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Diken",
-      "title": "İsrail: İran'la savaş bitmedi, tüm cepheler açık",
-      "sum": "İsrail Genelkurmay Başkanı Eyal Zamir, İran’a saldırıların yeniden başlatılması tartışmaları sürerken ‘savaşın bitmediğini, tüm cephelerde çatışmaların sürdüğünü’ söyledi. Yedioth Ahronot gazetesine göre Zamir, daha önce bu denli uzun ve ço",
-      "d": "2026-12-22"
-    },
     {
       "category": "EKONOMİ",
       "source": "Bloomberg HT",
@@ -256,6 +250,13 @@
       "title": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
       "sum": "EPDK'nın konuya ilişkin kurul kararı, Resmi Gazete'nin bugünkü sayısında yayımlandı. Buna göre, aynı kişiye ait belirli şartları taşıyan elektrik üretim tesisleri ve tüketim tesisleri aynı grup altında toplanabilecek. Böylece bu tesislerde ",
       "d": "2026-12-23"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "NTV",
+      "title": "Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor",
+      "sum": "Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor Altyapı ve Ulaştırma Bakanlığı bugün yaptığı açıklamada,",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -293,26 +294,26 @@
     },
     "2026-12-23": {
       "reels": 2,
-      "posts": 3,
+      "posts": 4,
       "stories": 2,
-      "breaking": 1,
+      "breaking": 2,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-23T10:01:37.159056+03:00",
-  "last_breaking_iso": "2026-12-23T00:11:07.633991+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "EKONOMİ",
+  "last_post_iso": "2026-12-23T10:31:49.948868+03:00",
+  "last_breaking_iso": "2026-12-23T10:31:49.948868+03:00",
+  "last_source": "NTV",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
-    "EKONOMİ"
+    "EKONOMİ",
+    "DÜNYA"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "pan_left",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -379,7 +380,8 @@
     "breaking-10": 1797933721.350513,
     "breaking-12": 1797941564.9797888,
     "breaking-14": 1797948122.2619588,
-    "1715": 1797976629.6358824
+    "1715": 1797976629.6358824,
+    "0730": 1798011109.949987
   },
   "account_guard": {
     "log": [
@@ -614,6 +616,10 @@
       [
         1798009861.3,
         "feed"
+      ],
+      [
+        1798011472.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -713,16 +719,20 @@
       [
         1798009861.3,
         "epdk'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme"
+      ],
+      [
+        1798011472.0,
+        "güney kore'de kriz çıkaran karar. merkez bankası dahil 174 kamu kurumu başkentten sürülüyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -738,12 +748,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "Husiler: Suudi Arabistan'ın hava saldırısında 3 kişi yaşamını yitirdi",
-      "s": "Husilere bağlı Al Masirah televizyonunun haberinde, Suudi Arabistan'a ait uçakların ülkenin güneyindeki Ed-Dali vilayetine bağlı Kataba ilçesinin Yeis köyünü hedef aldığı iddia edildi. Haberde, Muhammed Süfyan adlı vatandaşın ailesinin hede",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-21",
       "t": "Anthropic'in Claude'a getirdiği yeni kısıtlama teknoloji dünyasında tepki çekti",
@@ -1037,6 +1041,12 @@
       "t": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
       "s": "EPDK'nın konuya ilişkin kurul kararı, Resmi Gazete'nin bugünkü sayısında yayımlandı. Buna göre, aynı kişiye ait belirli şartları taşıyan elektrik üretim tesisleri ve tüketim tesisleri aynı grup altında toplanabilecek. Böylece bu tesislerde",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor",
+      "s": "Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor Altyapı ve Ulaştırma Bakanlığı bugün yaptığı açıklamada,",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -1056,7 +1066,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 39,
+      "publish": 44,
       "other": 9
     }
   },
@@ -1160,8 +1170,8 @@
       "g:muhalif": 2,
       "s:Dünya": 1,
       "g:ekonomi": 1,
-      "s:NTV": 1,
-      "g:ana akım": 1,
+      "s:NTV": 2,
+      "g:ana akım": 2,
       "s:TRT Haber": 1,
       "g:kamu": 1
     }
@@ -1374,7 +1384,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 8,
+        "onay": 9,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
