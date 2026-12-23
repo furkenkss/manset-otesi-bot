@@ -59,6 +59,7 @@ import requests
 from site_artigi import strip_site_header
 import aciklama_denetcisi
 import acil
+import acil_tarama
 import son_denetim
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from graph_config import GRAPH_BASE
@@ -1726,6 +1727,11 @@ def fetch_candidate_news(posted_urls: set):
     for src in RSS_SOURCES:
         try:
             feed = feedparser.parse(src["url"])
+            stamps = [e.get("published_parsed") or e.get("updated_parsed") for e in feed.entries]
+            stamps = [time.mktime(p) if p else 0.0 for p in stamps]
+            fixed = acil_tarama.fix_clock(stamps, now_ts)
+            if fixed != stamps:
+                print(f"[RSS SAATİ] {src['source']}: akış saati 3 saat ileri, düzeltildi.")
             for idx, entry in enumerate(feed.entries[:8]):
                 link = (entry.get("link") or "").strip()
                 title = clean_html(entry.get("title", ""))
@@ -1739,13 +1745,7 @@ def fetch_candidate_news(posted_urls: set):
                     continue
 
                 # Katı tarih ve tazelik kontrolü (eski arşiv haberlerini paylaşma)
-                pub_ts = 0.0
-                parsed_time = entry.get("published_parsed") or entry.get("updated_parsed")
-                if parsed_time:
-                    try:
-                        pub_ts = time.mktime(parsed_time)
-                    except Exception:
-                        pub_ts = 0.0
+                pub_ts = fixed[idx]
                 if not pub_ts:
                     continue
                 age_hours = (now_ts - pub_ts) / 3600.0
@@ -1959,6 +1959,9 @@ def pick_breaking_article(candidates: list, max_age_minutes: int | None = None, 
     limit = BREAKING_MAX_AGE_MINUTES if max_age_minutes is None else max_age_minutes
     fresh = [c for c in candidates if c.get("age_minutes", 999) <= limit]
     fresh.sort(key=lambda c: c.get("age_minutes", 999))
+    found = acil_tarama.pick_found(fresh, limit)
+    if found:
+        return found, True
     for c in fresh:
         if QUESTION_CLICKBAIT_RE.search(c["title"]):
             continue
@@ -1978,7 +1981,9 @@ def pick_breaking_article(candidates: list, max_age_minutes: int | None = None, 
         # "Çok büyük" niteliği yalnız BAŞLIKTAN anlaşılır; özette geçen "merkez bankası/ateşkes" yetmez
         _title_l = _tr_lower(c["title"])
         has_major_kw = any(kw in _title_l for kw in MAJOR_BREAKING_KEYWORDS)
-        has_break_kw = any(kw in text for kw in BREAKING_KEYWORDS)
+        # "acil servise kaldırıldı" haberi acil yapmaz (23.12.2026 deneme turu: sağlık öyküsü SON DAKİKA olmuştu)
+        _break_text = re.sub(r"acil (?:servis|tıp|ameliyat|sağlık|müdahale|çağrı)\w*", "", text)
+        has_break_kw = any(kw in _break_text for kw in BREAKING_KEYWORDS)
         corr = c.get("corroborations", 1)
         trusted = c.get("trusted_corroborations", 0)
         if c.get("tier") == 1 and trusted == 0:
