@@ -144,16 +144,10 @@
     "https://www.sabah.com.tr/gundem/2026/12/23/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti",
     "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-23-aralik-2026/4168674",
     "https://medyascope.tv/2026/12/23/eyupsultan-belediye-baskani-mithat-bulent-ozmen-tahliye-edildi/",
-    "https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-gunu-yukselisle-kapatti-haberi-939446"
+    "https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-gunu-yukselisle-kapatti-haberi-939446",
+    "https://www.cnnturk.com/video/ekonomi/asgari-ucret-sonrasi-fiyat-denetimi-3511407"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "Seyir halindeki otomobilin üzerinde çocukları taşıdı: Sürücüye 11 bin TL ceza",
-      "sum": "Tekirdağ'da seyir halindeki otomobilin üzerinde çocukların bulunduğunu gören yurttaşlar polise ihbarda bulundu. Trafik ekiplerince durdurulan otomobilin sürücüsüne 11 bin TL para cezası uygulandı.",
-      "d": "2026-12-23"
-    },
     {
       "category": "İLGİNÇ",
       "source": "Hürriyet",
@@ -288,6 +282,13 @@
       "title": "Avrupa borsaları günü yükselişle kapattı",
       "sum": "Teknoloji ve finans şirketlerinin öncülüğünde Avrupa borsaları günü yükselişle tamamladı.",
       "d": "2026-12-23"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "CNN Türk",
+      "title": "Asgari ücret sonrası fiyat denetimi",
+      "sum": "2027 yılı asgari ücretinin belirlenmesinin ardından Ticaret Bakanlığı yetkilileri fahiş fiyat artışı denetimlerine hız verdi. 81 ilde yapılan denetimlerde haksız fiyat artışı yapılıp yapılmadığı etiketler üzerinden inceleniyor. Ticaret Baka",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -329,18 +330,24 @@
       "stories": 13,
       "breaking": 4,
       "originals": 2
+    },
+    "2026-12-24": {
+      "reels": 0,
+      "posts": 0,
+      "stories": 1,
+      "breaking": 1
     }
   },
   "last_post_iso": "2026-12-23T23:46:18.130904+03:00",
-  "last_breaking_iso": "2026-12-23T17:16:30.450945+03:00",
-  "last_source": "Ekonomim",
+  "last_breaking_iso": "2026-12-24T00:06:10.979590+03:00",
+  "last_source": "CNN Türk",
   "last_category": "EKONOMİ",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
+    "EKONOMİ",
     "EKONOMİ"
   ],
   "last_music_style": "tech_synth",
@@ -363,9 +370,10 @@
     "2026-12-23": [
       "original_am",
       "original_pm"
-    ]
+    ],
+    "2026-12-24": []
   },
-  "token_check_date": "2026-12-23",
+  "token_check_date": "2026-12-24",
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
@@ -375,7 +383,7 @@
     "1930": 1798054300.9619348,
     "2010": 1798056786.6496444,
     "2045": 1798058778.1321034,
-    "2105": 1797973867.6346803,
+    "2105": 1798059971.774032,
     "breaking-04": 1797998519.7126918,
     "0620": 1798006910.5176387,
     "1045": 1798022780.8249028,
@@ -417,10 +425,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797887536.2,
-        "story"
-      ],
       [
         1797888195.1,
         "feed"
@@ -664,6 +668,10 @@
       [
         1798059300.8,
         "feed"
+      ],
+      [
+        1798060531.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -804,12 +812,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "AMB'den 2027 için yeni faiz artışı sinyali: Enflasyon riski devam ediyor",
-      "s": "Avrupa Merkez Bankası (AMB) Yönetim Konseyi üyesi Martins Kazaks, enflasyon görünümüne ilişkin risklerin devam ettiğini belirterek 2027 yılında yeni faiz artışlarının gündeme gelebileceğini söyledi. Kazaks, faiz artışlarının ekonomik gelişm",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-22",
       "t": "Kademeli emeklilik için Meclis'e kanun teklifi sunuldu",
@@ -1103,6 +1105,12 @@
       "t": "Avrupa borsaları günü yükselişle kapattı",
       "s": "Teknoloji ve finans şirketlerinin öncülüğünde Avrupa borsaları günü yükselişle tamamladı.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Asgari ücret sonrası fiyat denetimi",
+      "s": "2027 yılı asgari ücretinin belirlenmesinin ardından Ticaret Bakanlığı yetkilileri fahiş fiyat artışı denetimlerine hız verdi. 81 ilde yapılan denetimlerde haksız fiyat artışı yapılıp yapılmadığı etiketler üzerinden inceleniyor. Ticaret Baka",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1124,6 +1132,10 @@
     "2026-12-23": {
       "publish": 161,
       "other": 22
+    },
+    "2026-12-24": {
+      "publish": 3,
+      "other": 1
     }
   },
   "original_content": {
@@ -1183,25 +1195,8 @@
       "note": "Not: erişim/kayıt verisi alınamadı (insights desteklenmedi ya da gecikmeli); yalnız beğeni/yorum var."
     }
   },
-  "channel_summary_sent": "2026-12-22",
+  "channel_summary_sent": "2026-12-23",
   "source_mix": {
-    "2026-12-21": {
-      "s:TRT Haber": 2,
-      "g:kamu": 3,
-      "s:Milliyet": 1,
-      "g:ana akım": 4,
-      "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 5,
-      "s:NTV": 1,
-      "s:Hürriyet": 2,
-      "s:Ekonomim": 2,
-      "g:ekonomi": 4,
-      "s:Anadolu Ajansı": 1,
-      "s:Cumhuriyet": 3,
-      "g:muhalif": 3,
-      "s:Dünya": 2,
-      "s:Sabah": 2
-    },
     "2026-12-22": {
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 5,
@@ -1242,6 +1237,10 @@
       "s:Webrazzi": 1,
       "s:Sabah": 2,
       "s:Medyascope": 1
+    },
+    "2026-12-24": {
+      "s:CNN Türk": 1,
+      "g:ana akım": 1
     }
   },
   "video_specials": {
@@ -1548,6 +1547,9 @@
           "try_house_special_card|23.12.2026": 1,
           "try_video_special_reel|Son 24 saatte 4 deprem": 1
         }
+      },
+      "2026-12-24": {
+        "onay": 1
       }
     }
   },
