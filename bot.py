@@ -78,6 +78,8 @@ import caption_label
 import selection_balance
 import local_focus
 import odd_news
+import foto_buyut
+import kalite
 
 # Türkiye saati (UTC+3)
 TR_TZ = timezone(timedelta(hours=3))
@@ -2132,6 +2134,7 @@ def _media_blocked_for_source(article: dict) -> bool:
 
 def fetch_article_image(article: dict, out_img: Path) -> bool:
     """Haberin kendi fotoğrafını (RSS veya og:image) indirir ve çözünürlüğünü doğrular."""
+    foto_buyut.begin()
     # Deprem haberi: yayıncı fotoğrafı yerine AFAD/Kandilli verisiyle çizilen telifsiz harita kartı (quake_map.py)
     try:
         from quake_map import quake_map_for_article
@@ -2146,6 +2149,7 @@ def fetch_article_image(article: dict, out_img: Path) -> bool:
     if article.get("image_url"):
         candidates.append(article["image_url"])
 
+    page = ""
     link = article.get("link", "")
     if link:
         try:
@@ -2155,6 +2159,7 @@ def fetch_article_image(article: dict, out_img: Path) -> bool:
             }
             r = requests.get(link, timeout=8, headers=headers)
             if r.status_code == 200:
+                page = r.text
                 for pat in (
                     r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\'](.*?)["\']',
                     r'<meta[^>]+content=["\'](.*?)["\'][^>]+property=["\']og:image["\']',
@@ -2179,8 +2184,12 @@ def fetch_article_image(article: dict, out_img: Path) -> bool:
             continue
         try:
             resp = requests.get(img_url, timeout=12, headers={"User-Agent": "Mozilla/5.0"})
-            if resp.status_code == 200 and len(resp.content) > 20_000:
-                out_img.write_bytes(resp.content)
+            if resp.status_code == 200 and len(resp.content) > 5_000:
+                # RSS/og:image çoğu zaman küçük kopya verir: aynı fotoğrafın büyük aslı indirilir
+                content = foto_buyut.best(resp.content, img_url, page, candidates, requests)
+                if len(content) <= 20_000:
+                    continue
+                out_img.write_bytes(content)
                 crosscheck_decoders(out_img, img_url)
                 _is_glitch, _g_reason = detect_image_corruption_or_glitch(out_img)
                 if _is_glitch:
@@ -2192,7 +2201,7 @@ def fetch_article_image(article: dict, out_img: Path) -> bool:
                 with Image.open(out_img) as im:
                     w, h = im.size
                     rgb = im.convert("RGB")
-                rgb.save(out_img, format="JPEG", quality=92)
+                rgb.save(out_img, format="JPEG", **kalite.JPEG)
                 if w >= 500 and h >= 280 and is_valid_article_photo(out_img):
                     _photo_ok, _photo_why = gorsel_secimi.check_photo(out_img, article, requests)
                     if not _photo_ok:
@@ -2253,19 +2262,22 @@ def fetch_article_image_with_backup(article: dict, out_img: Path, backup_article
 
 def _find_article_photo(article: dict, out_img: Path, backup_articles: list | None) -> bool:
     if fetch_article_image(article, out_img):
+        if foto_buyut.small():
+            foto_buyut.prefer_large(out_img, _same_event_articles(article, backup_articles), fetch_article_image)
         return True
-    if not backup_articles:
-        return False
+    return any(fetch_article_image(b, out_img) for b in _same_event_articles(article, backup_articles))
+
+
+def _same_event_articles(article: dict, backup_articles: list | None) -> list:
+    """Yalnız aynı olay: iki genel sözcük ("israil", "gazze") başka haberin fotoğrafını getirmesin."""
     art_kw = article.get("kw") or extract_keywords(article.get("title", ""))
-    for b in backup_articles:
-        # Yalnız aynı olay: iki genel sözcük ("israil", "gazze") başka haberin fotoğrafını getirmesin
+    out = []
+    for b in backup_articles or []:
         b_kw = b.get("kw") or set()
         shared = len(b_kw & art_kw)
-        same = shared >= 4 or (shared >= 2 and shared * 2 >= min(len(b_kw), len(art_kw)))
-        if b.get("link") != article.get("link") and same:
-            if fetch_article_image(b, out_img):
-                return True
-    return False
+        if b.get("link") != article.get("link") and (shared >= 4 or (shared >= 2 and shared * 2 >= min(len(b_kw), len(art_kw)))):
+            out.append(b)
+    return out
 
 
 def _unsplash_fallback_image(article: dict, out_img: Path) -> bool:
@@ -2398,7 +2410,9 @@ def compose_framed_reel_bg(src_img_path: Path, out_bg_path: Path, accent: tuple 
         # 1080x980'e doldurmak ~1,4 kat büyütme ve yanları kesmek demek, sonuç bulanık/kırçıllı: o durumda fotoğraf
         # kendi oranında tam genişlikte (küçültülerek, keskin) gösterilir, üst/alt boşluğu aynı fotoğrafın bulanık fonu doldurur.
         fill_scale = max(W / max(im.width, 1), hero_h / max(im.height, 1))
-        if fill_scale > 1.15 and im.width > im.height:
+        wide = im.width >= im.height * 1.6  # 16:9: doldurmak yanlardaki kişileri keser, büyük fotoğrafta da kırpılmaz
+        framed = wide or (fill_scale > 1.15 and im.width > im.height)
+        if framed:
             from PIL import ImageFilter as _IF
             amb = ImageOps.fit(im, (W // 4, hero_h // 4), method=Image.Resampling.BILINEAR)
             amb = amb.filter(_IF.GaussianBlur(9)).resize((W, hero_h), Image.Resampling.BICUBIC)
@@ -2439,7 +2453,7 @@ def compose_framed_reel_bg(src_img_path: Path, out_bg_path: Path, accent: tuple 
         for y in range(0, 290):
             a = int(175 * (1 - y / 290) ** 1.1)
             sd.line([(0, y), (W, y)], fill=(7, 11, 20, a))
-        fade_start = 600 if fill_scale <= 1.15 or im.width <= im.height else 860  # kırpmasız fotoğrafın altı kararmasın
+        fade_start = 860 if framed else 600  # kırpmasız fotoğrafın altı kararmasın
         for y in range(fade_start, hero_h + 2):
             t = (y - fade_start) / max((hero_h - fade_start), 1)
             a = int(255 * (t ** 1.55))
@@ -2457,7 +2471,7 @@ def compose_framed_reel_bg(src_img_path: Path, out_bg_path: Path, accent: tuple 
         # Üstte ince marka vurgu şeridi
         ImageDraw.Draw(base).rectangle([(0, 0), (W, 9)], fill=(*accent, 255))
 
-        base.convert("RGB").save(out_bg_path, format=("PNG" if str(out_bg_path).lower().endswith(".png") else "JPEG"), **({} if str(out_bg_path).lower().endswith(".png") else {"quality": 95}))
+        base.convert("RGB").save(out_bg_path, format=("PNG" if str(out_bg_path).lower().endswith(".png") else "JPEG"), **({} if str(out_bg_path).lower().endswith(".png") else kalite.JPEG))
         return True
     except Exception as exc:
         print(f"compose_framed_reel_bg uyarısı: {exc}")
@@ -2554,7 +2568,7 @@ def _render_static_photo_reel(use_bg: Path, accent_hex: str) -> tuple[bool, str]
         "-filter_complex",
         f"[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=25[bg];[bg][1:v]overlay=0:0[v1];[v1][3:v]overlay=x='-W+(W*t/{REEL_DURATION_SEC:.2f})':y=H-10:shortest=1[v]",
         "-map", "[v]", "-map", "2:a",
-        "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+        *kalite.VIDEO,
         "-c:a", "aac", "-shortest", "-movflags", "+faststart",
         str(OUTPUT_REEL),
     ], check=True)
@@ -2598,7 +2612,7 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
             "-filter_complex",
             f"[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1[bg];[bg][1:v]overlay=0:0[v1];[v1][3:v]overlay=x='-W+(W*t/{REEL_DURATION_SEC:.2f})':y=H-10:shortest=1[v]",
             "-map", "[v]", "-map", "2:a",
-            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+            *kalite.VIDEO,
             "-c:a", "aac", "-shortest", "-movflags", "+faststart",
             str(OUTPUT_REEL),
         ], check=True)
@@ -2611,7 +2625,7 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
         use_reel_variant(article, ARTICLE_BG_IMG)
         _own_map = konum_karti.variant_path(article, "reel")
         if _own_map:
-            Image.open(_own_map).convert("RGB").save(ARTICLE_BG_IMG, format="JPEG", quality=94)
+            Image.open(_own_map).convert("RGB").save(ARTICLE_BG_IMG, format="JPEG", **kalite.JPEG)
         last_motion = data.get("last_motion_style", "") if data is not None else ""
         motion = random.choice([m for m in MOTION_STYLES if m != last_motion] or MOTION_STYLES)
         if data is not None:
@@ -2654,7 +2668,7 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
             # 2x ölçekte zoompan: titremeyi azaltır; çıkış 1080x1920, 25 fps
             f"[0:v]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,setsar=1,{zp},setsar=1[bg];[bg][1:v]overlay=0:0[v1];[v1][3:v]overlay=x='-W+(W*t/{REEL_DURATION_SEC:.2f})':y=H-10:shortest=1[v]",
             "-map", "[v]", "-map", "2:a",
-            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+            *kalite.VIDEO,
             "-c:a", "aac", "-shortest", "-movflags", "+faststart",
             str(OUTPUT_REEL),
         ], check=True)
@@ -2680,7 +2694,8 @@ def _photo_base_layer(im, W: int, H: int, photo_window_end: float = 0.36) -> Ima
     rgb = ImageOps.exif_transpose(im).convert("RGB")
     w, h = rgb.size
     full_scale = max(W / max(w, 1), H / max(h, 1))
-    if full_scale <= 1.6:
+    # Yatay fotoğraf büyük olsa da dikey karta doldurulmaz: yarısından çoğu (yanlardaki kişiler) kesilirdi
+    if full_scale <= 1.6 and w < h * 1.3:
         return ImageOps.fit(rgb, (W, H), method=Image.Resampling.LANCZOS)
     backdrop = ImageOps.fit(rgb, (W // 4, H // 4), method=Image.Resampling.BILINEAR)
     backdrop = backdrop.filter(ImageFilter.GaussianBlur(10)).resize((W, H), Image.Resampling.BICUBIC)
@@ -2791,7 +2806,7 @@ def build_feed_post_image(category: str, title: str, summary: str, source: str, 
     _ft = f"Kaynak: {source}  •  @manset.otesi" if should_show_source("news", {"source": source}) else "@manset.otesi"
     draw.text((80, 1245), _ft, font=font_credit, fill=TEXT_WHITE)
     draw_follow_pill(draw, W - 80, 1262, 80 + int(draw.textlength(_ft, font=font_credit)))
-    img.save(POST_IMAGE, format="JPEG", quality=94)
+    img.save(POST_IMAGE, format="JPEG", **kalite.JPEG)
 
 
 def build_single_story_image(article: dict, date_str: str, is_breaking: bool = False, bg_image: Path | None = None):
@@ -2837,7 +2852,7 @@ def build_single_story_image(article: dict, date_str: str, is_breaking: bool = F
     _ft = f"Kaynak: {article['source']}  •  @manset.otesi" if should_show_source("news", article) else "@manset.otesi"
     draw.text((80, 1740), _ft, font=font_credit, fill=TEXT_WHITE)
     draw_follow_pill(draw, W - 80, 1757, 80 + int(draw.textlength(_ft, font=font_credit)))
-    img.save(STORY_IMAGE, format="JPEG", quality=92)
+    img.save(STORY_IMAGE, format="JPEG", **kalite.JPEG)
 
 
 def build_story_image(today_items: list, fallback_article: dict, date_str: str):
@@ -2867,7 +2882,7 @@ def build_story_image(today_items: list, fallback_article: dict, date_str: str):
         y += 295
 
     draw.text((80, 1760), "@manset.otesi  •  Güvenilir Haber Ağı", font=font_src, fill=TEXT_MUTED)
-    img.save(STORY_IMAGE, format="JPEG", quality=92)
+    img.save(STORY_IMAGE, format="JPEG", **kalite.JPEG)
 
 
 
@@ -3695,7 +3710,7 @@ def build_house_card_image(badge: str, title: str, subtitle: str, rows: list[str
     draw.text((101, fy + 49), "MÖ", font=font_mono, fill=_badge_fg, anchor="mm")
     draw.text((144, fy + 49), "@manset.otesi", font=load_font(26, bold=True), fill=TEXT_WHITE, anchor="lm")
     draw.text((W - 76, fy + 49), "MANŞET ÖTESİ", font=font_tag, fill=(148, 163, 184), anchor="rm")
-    canvas.convert("RGB").save(out_path, format="JPEG", quality=95)
+    canvas.convert("RGB").save(out_path, format="JPEG", **kalite.JPEG)
 
 
 def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: str) -> bool:
@@ -4808,7 +4823,7 @@ def enhance_image_to_hd(img_path: Path, min_w: int = 1280, min_h: int = 720) -> 
             if upgraded:
                 # Yalnızca büyütülen görsele ölçülü netlik (kaynak JPEG gürültüsünü büyütmemek için eşik yüksek)
                 im = im.filter(ImageFilter.UnsharpMask(radius=1.1, percent=70, threshold=4))
-                im.save(img_path, format="JPEG", quality=95)
+                im.save(img_path, format="JPEG", **kalite.JPEG)
 
         sharp = measure_image_sharpness(img_path)
         if sharp < 8.5:
