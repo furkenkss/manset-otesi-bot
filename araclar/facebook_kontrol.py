@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import facebook_reels as fb  # noqa: E402
 
 NEED_FB = ("pages_show_list", "pages_read_engagement", "pages_manage_posts")
-NEED_IG = ("instagram_basic", "instagram_content_publish")
+NEED_IG = ("instagram_basic", "instagram_content_publish", "instagram_manage_insights")
 TSI = timezone(timedelta(hours=3))
 
 
@@ -70,6 +70,17 @@ def main() -> int:
         print(f"Instagram yayın erişimi: açık (son 24 saat kota kullanımı {quota[0].get('quota_usage')})")
     except fb.FacebookError as exc:
         print(f"Instagram yayın erişimi: KAPALI (code {exc.code}/{exc.subcode})")
+        ok = False
+    # Erişim verisi gerçekten geliyor mu: son 10 medyanın reach değeri (tek GET, yalnız sayılar yazılır)
+    try:
+        media = fb._call("erişim verisi", "GET", f"{fb.GRAPH_BASE}/{ig_id}/media",
+                         params={"fields": "media_product_type,insights.metric(reach)", "limit": 10,
+                                 "access_token": ig_tok}).get("data") or []
+        reach = [(m.get("media_product_type"), v.get("values", [{}])[0].get("value"))
+                 for m in media for v in (m.get("insights") or {}).get("data", [])]
+        print(f"Erişim verisi (son {len(media)} medya): " + (", ".join(f"{k}={v}" for k, v in reach) or "YOK"))
+    except fb.FacebookError as exc:
+        print(f"Erişim verisi: OKUNAMADI (code {exc.code}/{exc.subcode})")
         ok = False
     print("SONUÇ:", "tamam" if ok else "kontrol gerekli")
     return 0 if ok else 1
