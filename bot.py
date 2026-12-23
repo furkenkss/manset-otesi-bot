@@ -1187,7 +1187,8 @@ def _fetch_article_summary(link: str, current_summary: str, min_target: int = 90
             scan_html = art_match.group(1) if art_match else page_html
             # Sayfa içi JavaScript/CSS özet sanılmasın (NTV sayfasında <p> içinden script metni geliyordu, 21.12.2026)
             scan_html = re.sub(r"<(script|style|noscript)\b[^>]*>.*?</\1\s*>", " ", scan_html, flags=re.IGNORECASE | re.DOTALL)
-            paras = re.findall(r"<p[^>]*>(.*?)</p>", scan_html, flags=re.IGNORECASE | re.DOTALL)
+            # "<p[^>]*>" svg içindeki <path> etiketini de paragraf sanıp yan menüyü haber metnine katıyordu (CNN Türk, 23.12.2026)
+            paras = re.findall(r"<p(?:\s[^>]*)?>(.*?)</p>", scan_html, flags=re.IGNORECASE | re.DOTALL)
             collected = []
             for raw_p in paras:
                 txt = strip_agency_boilerplate(strip_ui_junk(clean_html(raw_p)))
