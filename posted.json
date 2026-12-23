@@ -115,16 +115,10 @@
     "https://www.milliyet.com.tr/gundem/ege-denizinde-4-buyuklugunde-deprem-7727505",
     "https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html",
     "https://www.ntv.com.tr/dunya/guney-korede-kriz-cikaran-karar-merkez-bankasi-dahil-174-kamu-kurumu-baskentten-suruluyor-1756843",
-    "https://www.yenisafak.com/ekonomi/emekli-promosyonu-40-bin-tl-isa-karakas-banka-degistirme-uyarisi-4885343"
+    "https://www.yenisafak.com/ekonomi/emekli-promosyonu-40-bin-tl-isa-karakas-banka-degistirme-uyarisi-4885343",
+    "https://www.ntv.com.tr/turkiye/konyada-coken-binada-can-kaybi-3e-yukseldi-1756870"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "Böbrek nakli başvurularındaki usulsüzlük ortaya çıktı: İstanbul'da iki hastanede 8 gözaltı",
-      "sum": "İstanbul'da böbrek nakli başvurularında ortaya çıkarılan usulsüzlükler üzerine Bağcılar ve Beylikdüzü'nde iki ayrı operasyon düzenlendi. Donörlerin kimlik bilgilerinin doğrulanmasında sahte fotoğraf ve pasaport kullanıldığı belirlenirken, 1",
-      "d": "2026-12-22"
-    },
     {
       "category": "DÜNYA",
       "source": "Euronews Türkçe",
@@ -258,6 +252,13 @@
       "title": "Emekli promosyonunda 40 bin TL detayı: Uzman isimden banka değiştireceklere uyarı",
       "sum": "Emekli banka promosyonlarında rekabet devam ederken bankaların sunduğu kampanyalarda toplam kazanç 40 bin TL seviyesine kadar yükseldi. Emekli maaşını başka bankaya taşımayı düşünen vatandaşlar güncel promosyon tutarlarını araştırırken SGK ",
       "d": "2026-12-23"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "NTV",
+      "title": "Konya'da çöken binada can kaybı 3'e yükseldi",
+      "sum": "Konya'nın Karatay ilçesinde bir kısmı çöken 6 katlı binada yaşamını yitirenlerin sayısı 3'e yükseldi.",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -294,27 +295,27 @@
       "breaking": 4
     },
     "2026-12-23": {
-      "reels": 2,
+      "reels": 3,
       "posts": 4,
       "stories": 3,
       "breaking": 2,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-23T10:31:49.948868+03:00",
+  "last_post_iso": "2026-12-23T11:31:07.871185+03:00",
   "last_breaking_iso": "2026-12-23T10:31:49.948868+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "NTV",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "EKONOMİ",
     "DÜNYA",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "breaking_pulse",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "morning_bright",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -368,7 +369,7 @@
     "1745": 1797961889.7648728,
     "0815": 1798013813.529888,
     "breaking-18": 1797962605.3079526,
-    "0830": 1797928280.4631536,
+    "0830": 1798014667.8723567,
     "1815": 1797963390.9440126,
     "0930": 1797931914.9745677,
     "0945": 1797932760.2736824,
@@ -625,6 +626,10 @@
       [
         1798014150.6,
         "story"
+      ],
+      [
+        1798015059.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -728,16 +733,20 @@
       [
         1798011472.0,
         "güney kore'de kriz çıkaran karar. merkez bankası dahil 174 kamu kurumu başkentten sürülüyor"
+      ],
+      [
+        1798015059.1,
+        "konya'da çöken binada can kaybı 3'e yükseldi"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -753,12 +762,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "Van'da depremden etkilenenler için 10 milyon TL kaynak aktarıldı",
-      "s": "Van'ın Muradiye ilçesinde meydana gelen depremin ardından bölgedeki çalışmalar sürüyor. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, depremden etkilenen vatandaşların acil ihtiyaçlarının karşılanması için ilk etapta 10 milyon lir",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-21",
       "t": "2 bin 400 yıllık antik kentte tarihi mezarlar çöple doldu",
@@ -1052,6 +1055,12 @@
       "t": "Emekli promosyonunda 40 bin TL detayı: Uzman isimden banka değiştireceklere uyarı",
       "s": "Emekli banka promosyonlarında rekabet devam ederken bankaların sunduğu kampanyalarda toplam kazanç 40 bin TL seviyesine kadar yükseldi. Emekli maaşını başka bankaya taşımayı düşünen vatandaşlar güncel promosyon tutarlarını araştırırken SGK",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Konya'da çöken binada can kaybı 3'e yükseldi",
+      "s": "Konya'nın Karatay ilçesinde bir kısmı çöken 6 katlı binada yaşamını yitirenlerin sayısı 3'e yükseldi.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1071,7 +1080,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 47,
+      "publish": 52,
       "other": 10
     }
   },
@@ -1175,8 +1184,8 @@
       "g:muhalif": 2,
       "s:Dünya": 1,
       "g:ekonomi": 1,
-      "s:NTV": 2,
-      "g:ana akım": 2,
+      "s:NTV": 3,
+      "g:ana akım": 3,
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:Yeni Şafak": 1,
@@ -1391,7 +1400,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 10,
+        "onay": 11,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
