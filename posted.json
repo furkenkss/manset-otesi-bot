@@ -110,16 +110,10 @@
     "https://www.sabah.com.tr/gundem/2026/12/23/ak-partiden-ozgur-ozele-tepki-siyasi-acizlik-icinde",
     "https://www.milliyet.com.tr/dunya/trump-cumhurbaskani-erdogan-ve-turkiye-cok-guclu-7727484",
     "https://www.hurriyet.com.tr/gundem/ege-denizinde-4-buyuklugunde-deprem-43423650",
-    "https://www.sozcu.com.tr/son-dakika-izmir-de-4-siddetinde-deprem-oldu-p392855"
+    "https://www.sozcu.com.tr/son-dakika-izmir-de-4-siddetinde-deprem-oldu-p392855",
+    "https://www.ntv.com.tr/dunya/trump-eisenkot-gorusmesi-basladi-1756802"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Bakan Kacır: ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır",
-      "sum": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Açıkça ifade ediyorum. ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır. Biz otomotivde, makinede, beyaz eşyada başardığımız iş birliğini elektrikli araçlarda, batarya teknolojileri",
-      "d": "2026-12-22"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sabah",
@@ -254,6 +248,13 @@
       "title": "İzmir'de 4 şiddetinde deprem oldu",
       "sum": "Merkez üssü: Ege Denizi, Midilli Adası (Lesvos) - [28.42 km] Dikili (İzmir) • Derinlik: 16 km • Saat: 06:49. Son dakika... AFAD verilerine göre, Ege Denizi’nde Midilli Adası açıklarında 4.0 büyüklüğünde deprem meydana geldi.",
       "d": "2026-12-23"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "NTV",
+      "title": "ABD Başkanı Trump: Erdoğan çok güçlü bir lider, büyük bir ordusu var",
+      "sum": "ABD Başkanı Donald Trump, İsrail'in yeni başbakanı Gadi Eisenkot ile ilk kez görüştü. İki liderin basın toplantısına Trump'ın yaptığı Türkiye vurguları damga vurdu.",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -290,26 +291,26 @@
       "breaking": 4
     },
     "2026-12-23": {
-      "reels": 0,
+      "reels": 1,
       "posts": 2,
       "stories": 1,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-23T07:37:52.536009+03:00",
+  "last_post_iso": "2026-12-23T08:31:17.575065+03:00",
   "last_breaking_iso": "2026-12-23T00:11:07.633991+03:00",
-  "last_source": "Sözcü",
-  "last_category": "GÜNDEM",
+  "last_source": "NTV",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
-  "last_music_style": "morning_bright",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "world_ambient",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -348,7 +349,7 @@
     "1145": 1797939979.1294446,
     "0437": 1798000672.5369208,
     "1300": 1797944515.81057,
-    "0530": 1797917463.176408,
+    "0530": 1798003878.321862,
     "1330": 1797946302.5965922,
     "1345": 1797947177.4881206,
     "1415": 1797948978.7283087,
@@ -593,6 +594,10 @@
       [
         1798001374.0,
         "feed"
+      ],
+      [
+        1798004166.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -603,8 +608,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1797998518.5,
-      "usage": 26,
+      "ts": 1798003877.6,
+      "usage": 27,
       "total": 100
     },
     "feed_pauses": [
@@ -688,16 +693,20 @@
       [
         1798001374.0,
         "i̇zmir'de 4 şiddetinde deprem oldu"
+      ],
+      [
+        1798004166.0,
+        "abd başkanı trump: erdoğan çok güçlü bir lider, büyük bir ordusu var"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -713,12 +722,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "Van'da 5.7'lik deprem sonrası vatandaşlar kendini dışarı attı: O anlar kamerada",
-      "s": "",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-20",
       "t": "Yapay zeka şirketi ajanlarını anlamakta zorlanıyor",
@@ -1012,6 +1015,12 @@
       "t": "İzmir'de 4 şiddetinde deprem oldu",
       "s": "Merkez üssü: Ege Denizi, Midilli Adası (Lesvos) - [28.42 km] Dikili (İzmir) • Derinlik: 16 km • Saat: 06:49. Son dakika... AFAD verilerine göre, Ege Denizi’nde Midilli Adası açıklarında 4.0 büyüklüğünde deprem meydana geldi.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "ABD Başkanı Trump: Erdoğan çok güçlü bir lider, büyük bir ordusu var",
+      "s": "ABD Başkanı Donald Trump, İsrail'in yeni başbakanı Gadi Eisenkot ile ilk kez görüştü. İki liderin basın toplantısına Trump'ın yaptığı Türkiye vurguları damga vurdu.",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -1031,8 +1040,8 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 17,
-      "other": 6
+      "publish": 22,
+      "other": 7
     }
   },
   "original_content": {
@@ -1133,7 +1142,9 @@
       "s:Sözcü": 2,
       "g:muhalif": 2,
       "s:Dünya": 1,
-      "g:ekonomi": 1
+      "g:ekonomi": 1,
+      "s:NTV": 1,
+      "g:ana akım": 1
     }
   },
   "video_specials": {
@@ -1146,7 +1157,8 @@
       "day_list",
       "fx_chart",
       "quake_daily"
-    ]
+    ],
+    "2026-12-23": []
   },
   "video_quakes_done": [
     "afad:738308",
@@ -1321,7 +1333,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 4,
+        "onay": 5,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
