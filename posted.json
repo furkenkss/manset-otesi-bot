@@ -123,16 +123,12 @@
     "https://www.ekonomim.com/gundem/iyi-partli-lideri-dervisogludan-yeni-asgari-ucret-tepkisi-akli-vicdani-olan-bu-ucreti-insani-bulmuyor-haberi-939353",
     "https://www.hurriyet.com.tr/dunya/dunyada-gizemli-salgin-endisesi-fark-edilmeden-yayiliyor-uzmanlardan-buyuk-tehlike-uyarisi-43423846",
     "https://www.yenisafak.com/gundem/bakan-tekin-20-yil-once-bize-ornek-gosterilen-ulkeler-simdi-randevu-istiyor-4885414",
-    "https://www.ekonomim.com/ekonomi/paribuda-sicak-cuzdanlardan-cikarilan-miktar-belli-oldu-136-milyon-dolarin-tamami-karsilanacak-haberi-939374"
+    "https://www.ekonomim.com/ekonomi/paribuda-sicak-cuzdanlardan-cikarilan-miktar-belli-oldu-136-milyon-dolarin-tamami-karsilanacak-haberi-939374",
+    "https://medyascope.tv/2026/12/23/erdogan-imamoglunun-ikinci-kez-diplomasini-hedef-aldi-birileri-tezgahtan-paketleyip-kargoyla-gondermis/",
+    "https://tr.euronews.com/2026/12/23/erdogan-imamoglunu-hedef-aldi-tezgahtan-bir-diploma-gonderilmis",
+    "https://www.cumhuriyet.com.tr/turkiye/bursa-da-okula-kesici-aletlerle-girmeye-calisan-ogrenci-tutuklandi-2567457"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "AK Partili Eyyüp Kadir İnan’dan Özgür Özel’in iftiralarına yanıt: Sahibine aynı şekilde iade ediyorum",
-      "sum": "AK Parti Genel Sekreteri Eyyüp Kadir İnan, Yeni Parti Genel Başkanı Özgür Özel’in Manisa’da bir AK Parti yöneticisinin tehditte bulunduğu yönündeki sözlerine tepki gösterdi. Özel’in açıklamalarını iftira olarak nitelendiren İnan, Özel",
-      "d": "2026-12-22"
-    },
     {
       "category": "EKONOMİ",
       "source": "Manşet Ötesi",
@@ -266,6 +262,13 @@
       "title": "Paribu'da sıcak cüzdanlardan çıkarılan miktar belli oldu: 13,6 milyon doların tamamı karşılanacak",
       "sum": "Kripto varlık işlem platformu Paribu'nun sıcak cüzdanlarına yönelik gerçekleştirilen yetkisiz işlemlerin boyutu belli oldu. Paribu CEO'su Yasin Oral, 22 Aralık akşamı 12 dakika içerisinde 39 işlemle yaklaşık 13,6 milyon dolar değerinde varl",
       "d": "2026-12-23"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "Bursa'da okula kesici aletlerle girmeye çalışan öğrenci tutuklandı",
+      "sum": "Yıldırım ilçesinde beline bantladığı bıçaklar ve çantasındaki satırla ilkokula girmeye çalışan 14 yaşındaki lise öğrencisi A.U., okul güvenlik görevlisinin müdahalesiyle yakalandı. Polis ekiplerince gözaltına alınan öğrenci, çıkarıldığı mah",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -304,22 +307,22 @@
     "2026-12-23": {
       "reels": 5,
       "posts": 6,
-      "stories": 5,
+      "stories": 6,
       "breaking": 3,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-23T14:15:49.699620+03:00",
   "last_breaking_iso": "2026-12-23T12:01:51.711501+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "Cumhuriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "İLGİNÇ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_left",
@@ -359,8 +362,7 @@
     "1045": 1798022780.8249028,
     "1100": 1798023719.479047,
     "1115": 1798024549.7007926,
-    "breaking-11": 1797852316.5057926,
-    "1145": 1797939979.1294446,
+    "1145": 1798026410.5444973,
     "0437": 1798000672.5369208,
     "1300": 1797944515.81057,
     "0530": 1798003878.321862,
@@ -662,6 +664,10 @@
       [
         1798025162.6,
         "feed"
+      ],
+      [
+        1798026630.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -672,7 +678,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798022780.3,
+      "ts": 1798026409.9,
       "usage": 33,
       "total": 100
     },
@@ -802,12 +808,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "Ateşkesi ihlal eden İsrail'in Gazze'deki saldırılarında bugün ölenlerin sayısı 11'e yükseldi",
-      "s": "GÜNDEM DÜNYA EKONOMİ SPOR ANALİZ Yemen'de savaş ABD/İsrail-İran Savaşı Rusya-Ukrayna Savaşı İsrail’in Gazze saldırıları EDITION Türkçe English BHSC Pусский Français العربية Kurdî کوردی Shqip فارسی македонски Bahasa Indonesia Español Dünya İ",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-21",
       "t": "Ocak 2027 emekli zammı için ilk oranlar cepte: SSK, Bağ-Kur ve memur emeklisinin yeni zam tablosu",
@@ -1101,6 +1101,12 @@
       "t": "Paribu'da sıcak cüzdanlardan çıkarılan miktar belli oldu: 13,6 milyon doların tamamı karşılanacak",
       "s": "Kripto varlık işlem platformu Paribu'nun sıcak cüzdanlarına yönelik gerçekleştirilen yetkisiz işlemlerin boyutu belli oldu. Paribu CEO'su Yasin Oral, 22 Aralık akşamı 12 dakika içerisinde 39 işlemle yaklaşık 13,6 milyon dolar değerinde varl",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Bursa'da okula kesici aletlerle girmeye çalışan öğrenci tutuklandı",
+      "s": "Yıldırım ilçesinde beline bantladığı bıçaklar ve çantasındaki satırla ilkokula girmeye çalışan 14 yaşındaki lise öğrencisi A.U., okul güvenlik görevlisinin müdahalesiyle yakalandı. Polis ekiplerince gözaltına alınan öğrenci, çıkarıldığı mah",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1120,8 +1126,8 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 84,
-      "other": 12
+      "publish": 87,
+      "other": 13
     }
   },
   "original_content": {
@@ -1221,7 +1227,7 @@
     },
     "2026-12-23": {
       "s:Sözcü": 2,
-      "g:muhalif": 3,
+      "g:muhalif": 4,
       "s:Dünya": 2,
       "g:ekonomi": 3,
       "s:NTV": 3,
@@ -1231,7 +1237,7 @@
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
       "s:CNN Türk": 1,
-      "s:Cumhuriyet": 1,
+      "s:Cumhuriyet": 2,
       "s:Hürriyet": 1,
       "s:Ekonomim": 1
     }
@@ -1466,7 +1472,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 17,
+        "onay": 18,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
