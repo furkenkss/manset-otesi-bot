@@ -20,6 +20,7 @@ from PIL import Image, ImageDraw
 import post_reels
 
 from contrast import readable_on_dark, text_on
+import kalite
 
 from original_content import (
     DIM, H, MARGIN, MUTED, PAGES, W, WHITE,
@@ -119,7 +120,7 @@ def _cover(now, n_events, page, accent, out, total) -> Path:
     d.text((W - MARGIN - pw // 2, py + 35), label, font=pf, fill=WHITE, anchor="mm")
     d.text((MARGIN, py + 35), "KAYDET", font=_font(26, True), fill=MUTED, anchor="lm")
     _footer(d, W, H, page, accent, "")
-    im.convert("RGB").save(out, "JPEG", quality=94)
+    im.convert("RGB").save(out, "JPEG", **kalite.JPEG)
     return out
 
 
@@ -151,7 +152,7 @@ def _event_slide(ev, idx, total, page, accent, out) -> Path:
     y += 46
     _draw_lines(d, (MARGIN, y), lb, fb, lhb, (226, 232, 240))
     _footer(d, W, H, page, accent, f"{idx + 2}/{total}" + post_reels.kaydir("  •  KAYDIR →", ""))
-    im.convert("RGB").save(out, "JPEG", quality=94)
+    im.convert("RGB").save(out, "JPEG", **kalite.JPEG)
     return out
 
 
@@ -169,7 +170,7 @@ def _outro(page, accent, out, total) -> Path:
     d.text((W // 2, cy + 132), page["handle"], font=_font(44, True), fill=text_on(accent), anchor="mm")
     d.text((W // 2, cy + 200), "Kaydet  •  Paylaş", font=_font(30, True), fill=text_on(accent), anchor="mm")
     _footer(d, W, H, page, accent, f"{total}/{total}")
-    im.convert("RGB").save(out, "JPEG", quality=94)
+    im.convert("RGB").save(out, "JPEG", **kalite.JPEG)
     return out
 
 

@@ -23,6 +23,7 @@ from typing import Iterable, Optional
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from graph_config import GRAPH_BASE
 from contrast import readable_on_dark, text_on
+import kalite
 
 try:
     import requests as _default_requests
@@ -240,7 +241,7 @@ def render_interactive_poll_story(spec: dict, out_path: Path | str) -> Path:
     draw.text((80, 1768), "MÖ", font=f_foot, fill=accent)
     draw.text((150, 1768), spec.get("handle", "@manset.otesi"), font=_load_font(30, bold=False), fill=(210, 219, 232))
 
-    img.save(out, "JPEG", quality=95)
+    img.save(out, "JPEG", **kalite.JPEG)
     return out
 
 
@@ -381,7 +382,7 @@ def generate_reels_cover_image(
     fb = draw.textbbox((0, 0), ft, font=f_foot)
     draw.text(((w - (fb[2] - fb[0])) // 2, 1265), ft, font=f_foot, fill=(215, 224, 238))
 
-    img.save(out, "JPEG", quality=95)
+    img.save(out, "JPEG", **kalite.JPEG)
     return out
 
 
@@ -438,7 +439,7 @@ def build_title_and_relegation_chart(
     draw.text((72, 1266), "MÖ", font=_load_font(30, bold=True), fill=(56, 189, 248))
     draw.text((138, 1268), handle, font=_load_font(28, bold=False), fill=(205, 215, 230))
 
-    img.save(out, "JPEG", quality=95)
+    img.save(out, "JPEG", **kalite.JPEG)
     return out
 
 
@@ -581,7 +582,7 @@ def build_weekly_economy_delta_card(
     draw.text((72, 1266), "MÖ", font=_load_font(30, bold=True), fill=(245, 197, 66))
     draw.text((138, 1268), handle, font=_load_font(28, bold=False), fill=(205, 215, 230))
 
-    img.save(out, "JPEG", quality=95)
+    img.save(out, "JPEG", **kalite.JPEG)
     return out
 
 
@@ -633,7 +634,7 @@ def build_top_scorers_card(
     draw.text((72, 1266), "MÖ", font=_load_font(30, bold=True), fill=(56, 189, 248))
     draw.text((138, 1268), handle, font=_load_font(28, bold=False), fill=(205, 215, 230))
 
-    img.save(out, "JPEG", quality=95)
+    img.save(out, "JPEG", **kalite.JPEG)
     return out
 
 

@@ -15,6 +15,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 import local_focus
 from quake_map import BORDER, GRID, LAND, LAND_TR, SEA, WHITE, _font, load_geo
+import kalite
 
 CARD = Path("konum_karti.png")
 # Kartın her türünde fotoğraf penceresi başka yerde: (dosya, boyut, işaretin dikey yeri)
@@ -109,7 +110,7 @@ def draw_for_article(article: dict, out_img: Path, accent: tuple) -> bool:
         for path, size, marker_y in VARIANTS.values():
             render(place, accent, path, size, marker_y)
         with Image.open(CARD) as im:
-            im.convert("RGB").save(out_img, format="JPEG", quality=94)
+            im.convert("RGB").save(out_img, format="JPEG", **kalite.JPEG)
         article[_KEY] = True
         print(f"Kullanılabilir fotoğraf yok: kendi harita kartımız çizildi ({place or 'Türkiye'}).")
         return True

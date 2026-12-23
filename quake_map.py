@@ -21,6 +21,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from category_desks import earthquake_magnitude, is_real_earthquake_event
+import kalite
 
 TR_TZ = timezone(timedelta(hours=3))
 GEO_FILE = Path(__file__).with_name("geo") / "turkiye_harita.json"
@@ -297,7 +298,7 @@ def render_quake_map(event: dict, out_path: Path, size: tuple = (1080, 1350), ma
 
     out_path = Path(out_path)
     fmt = "JPEG" if out_path.suffix.lower() in (".jpg", ".jpeg") else "PNG"
-    img.save(out_path, format=fmt, **({"quality": 94} if fmt == "JPEG" else {}))
+    img.save(out_path, format=fmt, **(kalite.JPEG if fmt == "JPEG" else {}))
     return True
 
 
@@ -313,7 +314,7 @@ def quake_map_for_article(article: dict, out_img: Path, requests_mod=None) -> bo
     try:
         if cached and Path(cached).exists():
             if Path(cached).resolve() != Path(out_img).resolve():
-                Image.open(cached).convert("RGB").save(out_img, quality=94) if str(out_img).lower().endswith((".jpg", ".jpeg")) else shutil.copyfile(cached, out_img)
+                Image.open(cached).convert("RGB").save(out_img, **kalite.JPEG) if str(out_img).lower().endswith((".jpg", ".jpeg")) else shutil.copyfile(cached, out_img)
             return True
         if requests_mod is None:
             import requests as requests_mod  # noqa: PLC0415
@@ -335,7 +336,7 @@ def quake_map_for_article(article: dict, out_img: Path, requests_mod=None) -> bo
             # Sıfır tık: merkez üssü/derinlik/saat kartta ve (henüz yazılmadıysa) açıklamada görünsün
             article["summary"] = f"{fact}. {article.get('summary', '')}".strip()
         if Path(out_img).resolve() != MAP_CACHE.resolve():
-            Image.open(MAP_CACHE).convert("RGB").save(out_img, quality=94) if str(out_img).lower().endswith((".jpg", ".jpeg")) else shutil.copyfile(MAP_CACHE, out_img)
+            Image.open(MAP_CACHE).convert("RGB").save(out_img, **kalite.JPEG) if str(out_img).lower().endswith((".jpg", ".jpeg")) else shutil.copyfile(MAP_CACHE, out_img)
         print("Deprem haritası: telifsiz harita kartı fotoğraf yerine kullanılıyor.")
         return True
     except Exception as exc:
@@ -351,7 +352,7 @@ def use_reel_variant(article: dict, out_img: Path) -> bool:
     try:
         im = Image.open(path).convert("RGB")
         if str(out_img).lower().endswith((".jpg", ".jpeg")):
-            im.save(out_img, quality=94)
+            im.save(out_img, **kalite.JPEG)
         else:
             im.save(out_img)
         return True
