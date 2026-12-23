@@ -131,16 +131,10 @@
     "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasindaki-mutalaada-kiptasa-iliskin-eylemler-anlatildi/4168671",
     "https://www.dunya.com/ekonomi/ikisi-de-altina-bagli-ama-sonuc-farkli-500-bin-tlde-ayda-51-bin-liralik-fark-olustu-haberi-851992",
     "https://www.cumhuriyet.com.tr/turkiye/edirne-de-riskli-yapi-olarak-belirlenen-3-apartmanda-tahliye-2567508",
-    "https://www.bloomberght.com/s-p-den-asgari-ucret-aciklamasi-3798634"
+    "https://www.bloomberght.com/s-p-den-asgari-ucret-aciklamasi-3798634",
+    "https://www.ekonomim.com/dunya/belcika-2027de-izlandaya-6-f-35-savas-ucagi-gonderecek-haberi-939414"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "ShiftDelete",
-      "title": "Yapay zeka gündemini konuştuk: ChatGPT Skydive ve Siri AI",
-      "sum": "ChatGPT Plus'a gelen haftalık limitten Gemini Helium'a, DeepSeek'in bilgisayar kullanabilen açık modelinden Basın İlan Kurumu'nun yapay zeka kararına kadar haftanın öne çıkan gelişmelerini Enes'le değerlendirdik.",
-      "d": "2026-12-22"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sözcü",
@@ -273,6 +267,13 @@
       "title": "Edirne’de riskli yapı olarak belirlenen 3 apartmanda tahliye",
       "sum": "Edirne’de 2019 yılında merkez Kocasinan Mahallesi, Sadık Ahmet Caddesi üzerinde bulunan Orkide, Lale ve Gül apartmanları, 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanun kapsamında riskli yapı olarak belirlendi. Sit",
       "d": "2026-12-23"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Ekonomim",
+      "title": "Belçika, 2027’de İzlanda’ya 6 F-35 savaş uçağı gönderecek",
+      "sum": "Belçika Bakanlar Kurulu, 2027 yılı askeri operasyon planını kabul ederek İzlanda’ya 6 F-35 konuşlandırılmasını kararlaştırdı; adım, ABD’nin ilave uçak alımı konusundaki baskılarının gölgesinde atıldı.",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -311,21 +312,21 @@
     "2026-12-23": {
       "reels": 7,
       "posts": 7,
-      "stories": 7,
-      "breaking": 3,
+      "stories": 8,
+      "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-23T16:47:34.535611+03:00",
-  "last_breaking_iso": "2026-12-23T12:01:51.711501+03:00",
-  "last_source": "Cumhuriyet",
+  "last_breaking_iso": "2026-12-23T17:16:30.450945+03:00",
+  "last_source": "Ekonomim",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
@@ -372,7 +373,7 @@
     "0530": 1798003878.321862,
     "1330": 1798032716.2182343,
     "1345": 1798033654.5367894,
-    "1415": 1797948978.7283087,
+    "1415": 1798035390.4519799,
     "1500": 1797951677.7413754,
     "1545": 1797954400.9626732,
     "breaking-16": 1797955313.3005066,
@@ -401,10 +402,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797862915.4,
-        "story"
-      ],
       [
         1797865734.9,
         "feed"
@@ -664,6 +661,10 @@
       [
         1798033985.3,
         "feed"
+      ],
+      [
+        1798035845.3,
+        "story"
       ]
     ],
     "blocks": [],
@@ -804,12 +805,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "AK Parti ile DEM Parti arasında 'Terörsüz Türkiye' görüşmesi",
-      "s": "AK Parti ve DEM Parti heyetleri, TBMM'de bir araya gelerek \"Terörsüz Türkiye\" sürecinde gelinen aşamayı, yasal düzenleme sonrası gelişmeleri ve komisyon çalışmalarını görüştü.",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-21",
       "t": "I İBB Davası'nda gelişme: 134 ayrı eylem. İmamoğlu için istenen ceza belli oldu",
@@ -1103,6 +1098,12 @@
       "t": "Edirne’de riskli yapı olarak belirlenen 3 apartmanda tahliye",
       "s": "Edirne’de 2019 yılında merkez Kocasinan Mahallesi, Sadık Ahmet Caddesi üzerinde bulunan Orkide, Lale ve Gül apartmanları, 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanun kapsamında riskli yapı olarak belirlendi. Sit",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Belçika, 2027’de İzlanda’ya 6 F-35 savaş uçağı gönderecek",
+      "s": "Belçika Bakanlar Kurulu, 2027 yılı askeri operasyon planını kabul ederek İzlanda’ya 6 F-35 konuşlandırılmasını kararlaştırdı; adım, ABD’nin ilave uçak alımı konusundaki baskılarının gölgesinde atıldı.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1122,7 +1123,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 108,
+      "publish": 111,
       "other": 15
     }
   },
@@ -1225,7 +1226,7 @@
       "s:Sözcü": 2,
       "g:muhalif": 5,
       "s:Dünya": 3,
-      "g:ekonomi": 4,
+      "g:ekonomi": 5,
       "s:NTV": 3,
       "g:ana akım": 5,
       "s:TRT Haber": 1,
@@ -1235,7 +1236,7 @@
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 3,
       "s:Hürriyet": 1,
-      "s:Ekonomim": 1,
+      "s:Ekonomim": 2,
       "s:Anadolu Ajansı": 1
     }
   },
@@ -1469,7 +1470,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 22,
+        "onay": 23,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
