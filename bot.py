@@ -61,6 +61,8 @@ import aciklama_denetcisi
 import acil
 import acil_tarama
 import son_denetim
+import gorsel_secimi
+import konum_karti
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from graph_config import GRAPH_BASE
 from contrast import readable_on_dark, text_on
@@ -2172,6 +2174,9 @@ def fetch_article_image(article: dict, out_img: Path) -> bool:
         lower_u = img_url.lower()
         if any(bad in lower_u for bad in ("logo", "favicon", "default", "placeholder", "avatar")):
             continue
+        if gorsel_secimi.template_url(img_url):
+            print(f"Kanalın hazır görseli kullanılmadı (adres): {img_url[:110]}")
+            continue
         try:
             resp = requests.get(img_url, timeout=12, headers={"User-Agent": "Mozilla/5.0"})
             if resp.status_code == 200 and len(resp.content) > 20_000:
@@ -2189,6 +2194,10 @@ def fetch_article_image(article: dict, out_img: Path) -> bool:
                     rgb = im.convert("RGB")
                 rgb.save(out_img, format="JPEG", quality=92)
                 if w >= 500 and h >= 280 and is_valid_article_photo(out_img):
+                    _photo_ok, _photo_why = gorsel_secimi.check_photo(out_img, article, requests)
+                    if not _photo_ok:
+                        print(f"Haber görseli kullanılmadı ({_photo_why}): {img_url[:110]}")
+                        continue
                     print(f"Haberin kendi görseli kullanılıyor ({w}x{h}): {img_url}")
                     return True
         except Exception:
@@ -2233,11 +2242,20 @@ def extract_article_direct_video(article: dict, out_mp4: Path) -> bool:
     return False
 
 
-def fetch_article_image_with_backup(article: dict, out_img: Path, backup_articles: list | None = None) -> bool:
+def fetch_article_image_with_backup(article: dict, out_img: Path, backup_articles: list | None = None,
+                                    allow_stock: bool = True) -> bool:
+    """Sıra: haberin fotoğrafı, aynı olayın başka kaynaktaki fotoğrafı, (allow_stock) temsili stok, kendi harita kartımız."""
+    konum_karti.forget(article)
+    if _find_article_photo(article, out_img, backup_articles) or (allow_stock and _unsplash_fallback_image(article, out_img)):
+        return True
+    return konum_karti.draw_for_article(article, out_img, get_news_accent(article.get("category", ""), article=article))
+
+
+def _find_article_photo(article: dict, out_img: Path, backup_articles: list | None) -> bool:
     if fetch_article_image(article, out_img):
         return True
     if not backup_articles:
-        return _unsplash_fallback_image(article, out_img)
+        return False
     art_kw = article.get("kw") or extract_keywords(article.get("title", ""))
     for b in backup_articles:
         # Yalnız aynı olay: iki genel sözcük ("israil", "gazze") başka haberin fotoğrafını getirmesin
@@ -2247,7 +2265,7 @@ def fetch_article_image_with_backup(article: dict, out_img: Path, backup_article
         if b.get("link") != article.get("link") and same:
             if fetch_article_image(b, out_img):
                 return True
-    return _unsplash_fallback_image(article, out_img)
+    return False
 
 
 def _unsplash_fallback_image(article: dict, out_img: Path) -> bool:
@@ -2591,6 +2609,9 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
         # Deprem haritasıysa Reels'e özel kadraj (üs, marka şeridinin altında ortada)
         from quake_map import use_reel_variant
         use_reel_variant(article, ARTICLE_BG_IMG)
+        _own_map = konum_karti.variant_path(article, "reel")
+        if _own_map:
+            Image.open(_own_map).convert("RGB").save(ARTICLE_BG_IMG, format="JPEG", quality=94)
         last_motion = data.get("last_motion_style", "") if data is not None else ""
         motion = random.choice([m for m in MOTION_STYLES if m != last_motion] or MOTION_STYLES)
         if data is not None:
@@ -2775,6 +2796,7 @@ def build_feed_post_image(category: str, title: str, summary: str, source: str, 
 
 def build_single_story_image(article: dict, date_str: str, is_breaking: bool = False, bg_image: Path | None = None):
     W, H = 1080, 1920
+    bg_image = konum_karti.variant_path(article, "story") or bg_image
     img = compose_photo_background(W, H, bg_image, photo_window_end=0.35)
     draw = ImageDraw.Draw(img)
 
@@ -3700,7 +3722,7 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
                                    rows, date_str, cover, is_story=False, accent=CATEGORY_ACCENT_COLORS["GÜNDEM"])
             slides = [cover]
             for n, p in enumerate(picked, 1):
-                bg = ARTICLE_BG_IMG if fetch_article_image(p, ARTICLE_BG_IMG) else None
+                bg = ARTICLE_BG_IMG if fetch_article_image_with_backup(p, ARTICLE_BG_IMG, cands, allow_stock=False) else None
                 build_feed_post_image(p["category"], p["title"], p.get("summary", ""), p["source"], date_str, bg_image=bg)
                 sp = Path(f"top5_slide_{n}.jpg")
                 sp.write_bytes(POST_IMAGE.read_bytes())
@@ -4122,11 +4144,12 @@ def try_daily_series_reel(now_tr: datetime, data: dict, demo: bool = False) -> b
     return _publish_daily_series("news", items, now_tr, data, dict(NEWS_VIDEO_BRAND, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"]))
 
 
-def _publish_breaking_article(b_article: dict, is_major: bool, data: dict, now_tr: datetime, today_key: str, date_str: str) -> bool:
+def _publish_breaking_article(b_article: dict, is_major: bool, data: dict, now_tr: datetime, today_key: str, date_str: str,
+                              candidates: list | None = None) -> bool:
     """Seçilmiş son dakika haberini yayınlar: her zaman SON DAKİKA Story, çok büyükse ayrıca Post. Yayınlandıysa True.
     Son dakika taraması ve ekonomi hızlı yolu (run_econ_flash) ortak kullanır."""
     # Story her Son Dakika'da yayınlanır
-    b_bg = ARTICLE_BG_IMG if fetch_article_image(b_article, ARTICLE_BG_IMG) else None
+    b_bg = ARTICLE_BG_IMG if fetch_article_image_with_backup(b_article, ARTICLE_BG_IMG, candidates, allow_stock=False) else None
     build_single_story_image(b_article, date_str, is_breaking=True, bg_image=b_bg)
     s_url = upload_to_imgbb(STORY_IMAGE)
     son_denetim.current_article = b_article
@@ -4207,7 +4230,7 @@ def run_econ_flash(now_tr: datetime, data: dict, date_str: str) -> bool:
     if not verify_news_relevance(art):
         print(f"::warning::{key}: haber özeti doğrulanamadı; paylaşılmadı.")
         return False
-    if not _publish_breaking_article(art, True, data, now_tr, today_key, date_str):
+    if not _publish_breaking_article(art, True, data, now_tr, today_key, date_str, candidates):
         return False
     if not DRY_RUN:
         state[key] = now_tr.isoformat()
@@ -4528,7 +4551,7 @@ def main():
         if not b_article:
             print(f"Son {BREAKING_SCAN_MAX_AGE_MINUTES} dakikada kritik Son Dakika haberi yok. Sessizce çıkılıyor.")
             return
-        _publish_breaking_article(b_article, is_major, data, now_tr, today_key, date_str)
+        _publish_breaking_article(b_article, is_major, data, now_tr, today_key, date_str, candidates)
         return
 
     # Haber turu: son denetim engellerse önce hatalı cümle çıkarılıp aynı haber, olmazsa sıradaki haber denenir (tur boşa gitmesin)
@@ -4595,7 +4618,7 @@ def _publish_news_turn(mode, candidates, data, now_tr, today_key, date_str, forc
             is_summary = True
         else:
             is_summary = False
-            art_bg = ARTICLE_BG_IMG if fetch_article_image(article, ARTICLE_BG_IMG) else None
+            art_bg = ARTICLE_BG_IMG if fetch_article_image_with_backup(article, ARTICLE_BG_IMG, candidates, allow_stock=False) else None
             build_single_story_image(article, date_str, is_breaking=is_breaking_run, bg_image=art_bg)
             # Kurul reddetse de link işaretlenir (her turda takılmasın); "paylaşıldı" kaydı yalnız yayında tutulur
             data["urls"].append(article["link"])
@@ -4635,7 +4658,7 @@ def _publish_news_turn(mode, candidates, data, now_tr, today_key, date_str, forc
         if not ok_ed:
             print(f"Editör reddi [POST]: {ed_reason}")
             return
-        art_bg = ARTICLE_BG_IMG if fetch_article_image(article, ARTICLE_BG_IMG) else None
+        art_bg = ARTICLE_BG_IMG if fetch_article_image_with_backup(article, ARTICLE_BG_IMG, candidates, allow_stock=False) else None
         build_feed_post_image(article["category"], article["title"], article["summary"], article["source"], date_str, is_breaking=is_breaking_run, bg_image=art_bg)
         img_url = upload_to_imgbb(POST_IMAGE)
         son_denetim.current_article = article
