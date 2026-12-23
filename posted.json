@@ -121,16 +121,10 @@
     "https://www.cnnturk.com/teknoloji/hdr10-gaming-bulut-oyun-dunyasina-tasiniyor-3511012",
     "https://www.cumhuriyet.com.tr/turkiye/seyir-halindeki-otomobilin-uzerinde-cocuklari-tasidi-surucuye-11-bin-tl-ceza-2567438",
     "https://www.ekonomim.com/gundem/iyi-partli-lideri-dervisogludan-yeni-asgari-ucret-tepkisi-akli-vicdani-olan-bu-ucreti-insani-bulmuyor-haberi-939353",
-    "https://www.hurriyet.com.tr/dunya/dunyada-gizemli-salgin-endisesi-fark-edilmeden-yayiliyor-uzmanlardan-buyuk-tehlike-uyarisi-43423846"
+    "https://www.hurriyet.com.tr/dunya/dunyada-gizemli-salgin-endisesi-fark-edilmeden-yayiliyor-uzmanlardan-buyuk-tehlike-uyarisi-43423846",
+    "https://www.yenisafak.com/gundem/bakan-tekin-20-yil-once-bize-ornek-gosterilen-ulkeler-simdi-randevu-istiyor-4885414"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sözcü",
-      "title": "ABD savunma bakanı ifadeye çağrıldı: İran savaşının hesabını verecek",
-      "sum": "ABD Savunma Bakanı Pete Hegseth'in, İran'a yönelik saldırılarla ilgili Senatoda ifade vermesi talep edildi. Senato Silahlı Hizmetler Komitesi Başkanlığı görevini üstlenecek Demokrat Senatör Jack Reed, Hegseth'i 12 Ocak 2027'de düzenlenecek ",
-      "d": "2026-12-22"
-    },
     {
       "category": "DÜNYA",
       "source": "NTV",
@@ -264,6 +258,13 @@
       "title": "Fark edilmeden yayılıyor: Uzmanlardan 'büyük tehlike' uyarısı",
       "sum": "HABER MERKEZİ Çin'de kaynağı henüz belirlenemeyen Orta Doğu Solunum Sendromu (MERS) vakaları, sağlık uzmanlarının endişelerini artırdı. Araştırmacılar, virüsün küresel bir salgına dönüşmesinden ziyade hastanelerde fark edilmeden yayılmasını",
       "d": "2026-12-23"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Bakan Tekin: 20 yıl önce bize örnek gösterilen ülkeler şimdi randevu istiyor",
+      "sum": "Milli Eğitim Bakanı Yusuf Tekin, \"Daha geçtiğimiz hafta, bundan 20 yıl kadar önce bize örnek gösterilen ülkelerin eğitim birimleri bizlerden randevu istedi\" dedi.",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -301,26 +302,26 @@
     },
     "2026-12-23": {
       "reels": 4,
-      "posts": 5,
+      "posts": 6,
       "stories": 5,
       "breaking": 3,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-23T12:45:50.300097+03:00",
+  "last_post_iso": "2026-12-23T14:01:59.478271+03:00",
   "last_breaking_iso": "2026-12-23T12:01:51.711501+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "İLGİNÇ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "İLGİNÇ"
+    "İLGİNÇ",
+    "GÜNDEM"
   ],
-  "last_music_style": "breaking_pulse",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "night_news",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -355,7 +356,7 @@
     "0620": 1798006910.5176387,
     "1840": 1797878475.9509575,
     "1045": 1798022780.8249028,
-    "1100": 1797937430.9141033,
+    "1100": 1798023719.479047,
     "1115": 1797938172.5116804,
     "breaking-11": 1797852316.5057926,
     "1145": 1797939979.1294446,
@@ -652,6 +653,10 @@
       [
         1798023160.2,
         "story"
+      ],
+      [
+        1798024361.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -763,16 +768,20 @@
       [
         1798019424.8,
         "seyir halindeki otomobilin üzerinde çocukları taşıdı: sürücüye 11 bin tl ceza"
+      ],
+      [
+        1798024361.4,
+        "bakan tekin: 20 yıl önce bize örnek gösterilen ülkeler şimdi randevu istiyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -788,12 +797,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "Yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor",
-      "s": "Eylül 2024'te geliştirilmeye başlanan WStatMap, internet sitesi ve mobil uygulaması üzerinden Türkiye ve dünyadaki meteoroloji istasyonlarının sıcaklık, yağış, rüzgar, bağıl nem ve basınç gibi gözlem verilerini dinamik harita üzerinde görün",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-21",
       "t": "Hakan Güldağ iş dünyasının asgari ücret beklentisini açıkladı: Bu rakam erken seçim işareti olur",
@@ -1087,6 +1090,12 @@
       "t": "Fark edilmeden yayılıyor: Uzmanlardan 'büyük tehlike' uyarısı",
       "s": "HABER MERKEZİ Çin'de kaynağı henüz belirlenemeyen Orta Doğu Solunum Sendromu (MERS) vakaları, sağlık uzmanlarının endişelerini artırdı. Araştırmacılar, virüsün küresel bir salgına dönüşmesinden ziyade hastanelerde fark edilmeden yayılmasını",
       "c": "İLGİNÇ"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Bakan Tekin: 20 yıl önce bize örnek gösterilen ülkeler şimdi randevu istiyor",
+      "s": "Milli Eğitim Bakanı Yusuf Tekin, \"Daha geçtiğimiz hafta, bundan 20 yıl kadar önce bize örnek gösterilen ülkelerin eğitim birimleri bizlerden randevu istedi\" dedi.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1106,7 +1115,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 70,
+      "publish": 77,
       "other": 12
     }
   },
@@ -1214,8 +1223,8 @@
       "g:ana akım": 5,
       "s:TRT Haber": 1,
       "g:kamu": 1,
-      "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1,
+      "s:Yeni Şafak": 2,
+      "g:hükümete yakın": 2,
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 1,
       "s:Hürriyet": 1
@@ -1429,7 +1438,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 15,
+        "onay": 16,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
