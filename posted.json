@@ -127,17 +127,10 @@
     "https://medyascope.tv/2026/12/23/erdogan-imamoglunun-ikinci-kez-diplomasini-hedef-aldi-birileri-tezgahtan-paketleyip-kargoyla-gondermis/",
     "https://tr.euronews.com/2026/12/23/erdogan-imamoglunu-hedef-aldi-tezgahtan-bir-diploma-gonderilmis",
     "https://www.cumhuriyet.com.tr/turkiye/bursa-da-okula-kesici-aletlerle-girmeye-calisan-ogrenci-tutuklandi-2567457",
-    "https://www.yenisafak.com/galeri/ekonomi/ulke-benzinli-arac-satisina-veda-etti-elektrikli-otomobil-pazarinda-dengeler-degisti-4885444"
+    "https://www.yenisafak.com/galeri/ekonomi/ulke-benzinli-arac-satisina-veda-etti-elektrikli-otomobil-pazarinda-dengeler-degisti-4885444",
+    "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasindaki-mutalaada-kiptasa-iliskin-eylemler-anlatildi/4168671"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Sabah",
-      "title": "10 dakikalık yol 1 dakikaya düştü. Bakan Uraloğlu açıkladı: Yıllık 1,8 milyar TL tasarruf sağlanacak",
-      "title_orig": "10 dakikalık yol 1 dakikaya düştü! Bakan Uraloğlu açıkladı: Yıllık 1,8 milyar TL tasarruf sağlanacak",
-      "sum": "Antalya'da Duraliler, Uncalı ve Kocayatak farklı seviyeli kavşakları hizmete açıldı. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, üç kavşak sayesinde yıllık 1 milyar 880 milyon lira tasarruf edileceğini... Devamı için tıklayınız",
-      "d": "2026-12-22"
-    },
     {
       "category": "GÜNDEM",
       "source": "TRT Haber",
@@ -270,6 +263,13 @@
       "title": "Ülke benzinli araç satışına veda etti: Elektrikli otomobil pazarında dengeler değişti",
       "sum": "Avrupa'da elektrikli otomobillere geçiş hız kazanırken Danimarka, otomotiv pazarında dikkat çeken bir başarıya imza attı. Norveç'in ardından elektrikli araç dönüşümünde öne çıkan ülkeler arasına giren Danimarka, 2030 yılı için belirlediği h",
       "d": "2026-12-23"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasındaki mütalaada \"KİPTAŞ'a ilişkin eylemler\" anlatıldı",
+      "sum": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin davanın mütalaasında, İBB iştiraki KİPTAŞ bünyesindeki konut projelerinin satış ve devir işlemleri ile bir taşınmazın tahliye sürecine ilişkin rüşvet, irtikap ve nüfuz ticareti eylemleri anlatıld",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -308,22 +308,22 @@
     "2026-12-23": {
       "reels": 6,
       "posts": 6,
-      "stories": 6,
+      "stories": 7,
       "breaking": 3,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-23T15:31:10.879011+03:00",
   "last_breaking_iso": "2026-12-23T12:01:51.711501+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "İLGİNÇ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_out",
@@ -365,7 +365,7 @@
     "1115": 1798024549.7007926,
     "1145": 1798026410.5444973,
     "0437": 1798000672.5369208,
-    "1300": 1797944515.81057,
+    "1300": 1798030928.299037,
     "0530": 1798003878.321862,
     "1330": 1797946302.5965922,
     "1345": 1797947177.4881206,
@@ -665,6 +665,10 @@
       [
         1798029405.4,
         "feed"
+      ],
+      [
+        1798031427.9,
+        "story"
       ]
     ],
     "blocks": [],
@@ -675,8 +679,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798026409.9,
-      "usage": 33,
+      "ts": 1798030927.8,
+      "usage": 32,
       "total": 100
     },
     "feed_pauses": [
@@ -805,12 +809,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "3 kilo 315 gram esrar ele geçirildi: 1 kişi tutuklandı",
-      "s": "Iğdır’da uyuşturucu madde ticaretine yönelik düzenlenen operasyonda, bir araçta 3 kilo 315 gram esrar ele geçirildi. Gözaltına alınan şüpheli, çıkarıldığı mahkemece tutuklandı.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-21",
       "t": "The Economist, 2026'nın en iyi ekonomilerini sıraladı: Türkiye 26'ncı sırada kaldı",
@@ -1104,6 +1102,12 @@
       "t": "Ülke benzinli araç satışına veda etti: Elektrikli otomobil pazarında dengeler değişti",
       "s": "Avrupa'da elektrikli otomobillere geçiş hız kazanırken Danimarka, otomotiv pazarında dikkat çeken bir başarıya imza attı. Norveç'in ardından elektrikli araç dönüşümünde öne çıkan ülkeler arasına giren Danimarka, 2030 yılı için belirlediği h",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasındaki mütalaada \"KİPTAŞ'a ilişkin eylemler\" anlatıldı",
+      "s": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin davanın mütalaasında, İBB iştiraki KİPTAŞ bünyesindeki konut projelerinin satış ve devir işlemleri ile bir taşınmazın tahliye sürecine ilişkin rüşvet, irtikap ve nüfuz ticareti eylemleri anlatıld",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1123,8 +1127,8 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 92,
-      "other": 13
+      "publish": 95,
+      "other": 14
     }
   },
   "original_content": {
@@ -1230,13 +1234,14 @@
       "s:NTV": 3,
       "g:ana akım": 5,
       "s:TRT Haber": 1,
-      "g:kamu": 1,
+      "g:kamu": 2,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 3,
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 2,
       "s:Hürriyet": 1,
-      "s:Ekonomim": 1
+      "s:Ekonomim": 1,
+      "s:Anadolu Ajansı": 1
     }
   },
   "video_specials": {
@@ -1469,7 +1474,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 19,
+        "onay": 20,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
