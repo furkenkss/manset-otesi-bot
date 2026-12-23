@@ -63,6 +63,7 @@ import acil_tarama
 import son_denetim
 import gorsel_secimi
 import konum_karti
+import serbest_foto
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from graph_config import GRAPH_BASE
 from contrast import readable_on_dark, text_on
@@ -2257,9 +2258,11 @@ def extract_article_direct_video(article: dict, out_mp4: Path) -> bool:
 
 def fetch_article_image_with_backup(article: dict, out_img: Path, backup_articles: list | None = None,
                                     allow_stock: bool = True) -> bool:
-    """Sıra: haberin fotoğrafı, aynı olayın başka kaynaktaki fotoğrafı, (allow_stock) temsili stok, kendi harita kartımız."""
+    """Sıra: haberin fotoğrafı, aynı olayın başka kaynaktaki fotoğrafı, (allow_stock) kişi/kurumun serbest lisanslı fotoğrafı, temsili stok, kendi tasarımımız."""
     konum_karti.forget(article)
-    if _find_article_photo(article, out_img, backup_articles) or (allow_stock and _unsplash_fallback_image(article, out_img)):
+    serbest_foto.reset()
+    if (_find_article_photo(article, out_img, backup_articles) or serbest_foto.fetch(article, out_img, requests)
+            or (allow_stock and _unsplash_fallback_image(article, out_img))):
         return True
     return konum_karti.draw_for_article(article, out_img, get_news_accent(article.get("category", ""), article=article))
 
@@ -2542,6 +2545,7 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
             draw.text((70, y_cursor), line, font=font_sum, fill=(*TEXT_MUTED, 255))
             y_cursor += 44
 
+    serbest_foto.stamp(draw, W - 70, 1676, load_font(20))
     draw.line([(70, 1690), (W - 70, 1690)], fill=(255, 255, 255, 36), width=1)
     draw.rounded_rectangle([(70, 1712), (120, 1762)], radius=12, fill=(*accent, 255))
     _fg = (*text_on(accent), 255)
@@ -2600,9 +2604,13 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
     accent_hex = rgb_to_ffmpeg_hex(accent)
     show_src = should_show_source("news", article)
     reel_label = f"SON DAKİKA • {article['category']}" if is_breaking else article["category"]
-    create_reel_overlay_png(
-        reel_label, article["title"], article["summary"], article["source"], date_str, OVERLAY_PNG, accent=accent, show_src=show_src
-    )
+
+    def _overlay():
+        create_reel_overlay_png(reel_label, article["title"], article["summary"], article["source"], date_str,
+                                OVERLAY_PNG, accent=accent, show_src=show_src)
+
+    serbest_foto.reset()
+    _overlay()
 
     # 1. Öncelik: Haberin doğrudan gömülü telifsiz/açık MP4 videosu
     if extract_article_direct_video(article, ARTICLE_VIDEO_MP4):
@@ -2627,6 +2635,8 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
         # Deprem haritasıysa Reels'e özel kadraj (üs, marka şeridinin altında ortada)
         from quake_map import use_reel_variant
         use_reel_variant(article, ARTICLE_BG_IMG)
+        if serbest_foto.credit:
+            _overlay()  # CC BY fotoğrafın atfı katmana yazılsın
         _own_map = konum_karti.variant_path(article, "reel")
         if _own_map:
             Image.open(_own_map).convert("RGB").save(ARTICLE_BG_IMG, format="JPEG", **kalite.JPEG)
@@ -2806,6 +2816,7 @@ def build_feed_post_image(category: str, title: str, summary: str, source: str, 
                 draw.text((112, _wy), line, font=load_font(29, bold=False), fill=TEXT_WHITE)
                 _wy += 40
 
+    serbest_foto.stamp(draw, W - 80, 1198, load_font(18))
     draw.line([(80, 1210), (W - 80, 1210)], fill=(51, 65, 85), width=2)
     _ft = f"Kaynak: {source}  •  @manset.otesi" if should_show_source("news", {"source": source}) else "@manset.otesi"
     draw.text((80, 1245), _ft, font=font_credit, fill=TEXT_WHITE)
@@ -2852,6 +2863,7 @@ def build_single_story_image(article: dict, date_str: str, is_breaking: bool = F
             draw.text((116, sy), line, font=font_sum, fill=TEXT_MUTED)
             sy += 52
 
+    serbest_foto.stamp(draw, W - 80, 1686, load_font(20))
     draw.line([(80, 1700), (W - 80, 1700)], fill=(51, 65, 85), width=2)
     _ft = f"Kaynak: {article['source']}  •  @manset.otesi" if should_show_source("news", article) else "@manset.otesi"
     draw.text((80, 1740), _ft, font=font_credit, fill=TEXT_WHITE)
@@ -4062,6 +4074,7 @@ def build_reel_with_stock_video(article: dict, date_str: str, candidates: list, 
     first_sentence = re.split(r"(?<=[.!?])\s", str(article.get("summary", "")).strip(), 1)[0]
     lead = f"{article.get('title', '')} {first_sentence}".lower()
     res = None
+    serbest_foto.reset()
     if not is_breaking and not _STOCK_SENSITIVE_RE.search(lead):
         accent = get_news_accent(article["category"], article=article)
         show_src = should_show_source("news", article)

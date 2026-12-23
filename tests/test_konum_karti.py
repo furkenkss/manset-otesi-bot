@@ -37,6 +37,14 @@ assert Image.open(k.variant_path(art, "story")).size == (1080, 1920)
 bot.fetch_article_image = lambda a, o: True
 assert bot.fetch_article_image_with_backup(art, out, [], allow_stock=False) and k.variant_path(art, "story") is None
 bot.fetch_article_image = lambda a, o: False
-# Dış haberde Türkiye haritası çizilmez
-assert not bot.fetch_article_image_with_backup(dict(art, title="Kahire'de bina çöktü", category="DÜNYA"), out, [], allow_stock=False)
-print("Harita kartı: tamam")
+# Toplantı/açıklama haberine harita çizilmez, konu tasarımı çıkar; boş Türkiye haritası artık yok
+met = dict(art, title="Bakan Gürlek Marmara Bölgesi milletvekilleri ile bir araya geldi",
+           summary="Adalet Bakanı Akın Gürlek 13. Yargı Paketi'nin Adalet Komisyonuna gönderileceğini açıkladı.")
+assert not k.is_event(met) and k.topic_of(met) == "adalet"
+assert bot.fetch_article_image_with_backup(met, out, [], allow_stock=False) and k.variant_path(met, "story")
+# İl geçse de olay değilse harita yok
+assert not k.is_event({"title": "Vali Konya'da basın toplantısı düzenledi", "summary": ""})
+# Dış haberde de tasarım var (küre ya da konu), harita yok
+assert bot.fetch_article_image_with_backup(dict(art, title="Kahire'de zirve toplandı", summary="", category="DÜNYA"), out, [], allow_stock=False)
+assert k.topic_of({"title": "Kahire'de zirve toplandı", "category": "DÜNYA"}) == "dunya"
+print("Konu kartı ve harita: tamam")
