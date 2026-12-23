@@ -471,8 +471,16 @@ _NOT_BREAKING_TITLE_RE = re.compile(
 _FIRM_NEWS_TITLE_RE = re.compile(r"faiz karar(?!\w*\s+öncesi)|açıklandı|belli oldu|yürürlüğe girdi")
 
 
+# Soru, hesap, liste ve "yeni görüntü" başlıkları hiçbir zaman son dakika değil (23.12.2026: "5 grafikte asgari ücret",
+# "asgari ücretle alınabilecek telefonlar" tekrar tekrar SON DAKİKA adayı olup gerçek haberin önünü kapatıyordu)
+_ROUNDUP_TITLE_RE = re.compile(r"\?|\d+ grafikte|grafiklerle|alınabilecek|ne kadar|hesaplan|görüntü(?:si|leri)\b|\bgörüntüler\b|"
+                               r"sonrası\b.*\b(?:uyarı|tepki|denetim|çağrı|protesto)|\btepkisi\b")
+
+
 def is_commentary_title(title: str) -> bool:
     tl = _tr_lower(title).replace("’", "'")
+    if _ROUNDUP_TITLE_RE.search(tl):
+        return True
     return bool(_NOT_BREAKING_TITLE_RE.search(tl)) and not _FIRM_NEWS_TITLE_RE.search(tl)
 
 
@@ -1766,7 +1774,8 @@ def fetch_candidate_news(posted_urls: set):
             fixed = acil_tarama.fix_clock(stamps, now_ts)
             if fixed != stamps:
                 print(f"[RSS SAATİ] {src['source']}: akış saati 3 saat ileri, düzeltildi.")
-            for idx, entry in enumerate(feed.entries[:8]):
+            # Son dakikada tarayıcı 15 başlık okur; bot daha azını okursa bulunan haber adaylarda yoktur
+            for idx, entry in enumerate(feed.entries[:15 if FORCE_MODE == "breaking" else 8]):
                 link = (entry.get("link") or "").strip()
                 title = clean_html(entry.get("title", ""))
                 summary = clean_html(entry.get("summary") or entry.get("description") or "")
@@ -4566,24 +4575,7 @@ def main():
         return
 
     if mode == "breaking":
-        son_denetim.begin()
-        b_article, is_major = pick_breaking_article(candidates, max_age_minutes=BREAKING_SCAN_MAX_AGE_MINUTES)
-        if b_article and _is_duplicate_event_24h(b_article["title"], b_article.get("summary", ""), data.get("today_items", [])):
-            print(f"Son dakika adayı bugün zaten paylaşıldı (24s olay kilidi): {b_article['title']}")
-            data["urls"].append(b_article["link"])
-            save_posted(data)
-            b_article = None
-        if b_article:
-            for _n in desk_review(b_article):
-                print(f"[KATEGORİ MASASI] {_n}")
-            apply_neutral_title(b_article)  # tarafsız başlık; orijinal title_orig'te (tekrar kontrolü)
-            b_article["summary"] = enrich_summary_from_url(b_article["link"], b_article["summary"], title=b_article.get("title", ""))
-            if not verify_news_relevance(b_article):
-                b_article = None
-        if not b_article:
-            print(f"Son {BREAKING_SCAN_MAX_AGE_MINUTES} dakikada kritik Son Dakika haberi yok. Sessizce çıkılıyor.")
-            return
-        _publish_breaking_article(b_article, is_major, data, now_tr, today_key, date_str, candidates)
+        _run_breaking(candidates, data, now_tr, today_key, date_str)
         return
 
     # Haber turu: son denetim engellerse önce hatalı cümle çıkarılıp aynı haber, olmazsa sıradaki haber denenir (tur boşa gitmesin)
@@ -4602,6 +4594,60 @@ def main():
 
 
 NEWS_RETRY_MAX_SEC = 5 * 60  # yeniden deneme bu süreden sonra başlamaz (workflow zaman sınırı)
+BREAKING_MAX_TRIES = 6
+
+
+def _run_breaking(candidates: list, data: dict, now_tr: datetime, today_key: str, date_str: str) -> bool:
+    """Son dakika turu. Seçilen aday elenirse (tekrar, doğrulama, son denetim) tur boşa gitmez: sıradaki aday denenir;
+    tarayıcının bulduğu haberde bu, aynı olayın başka kaynaktaki hâlidir. Yayınlandıysa True."""
+    pool, reasons, started = list(candidates), [], time.time()
+    for _attempt in range(BREAKING_MAX_TRIES):
+        if time.time() - started - acil.waited_sec() > NEWS_RETRY_MAX_SEC:
+            break
+        son_denetim.begin()
+        art, is_major = pick_breaking_article(pool, max_age_minutes=BREAKING_SCAN_MAX_AGE_MINUTES)
+        if not art:
+            break
+        link = art.get("link")
+        pool = [c for c in pool if c is not art and c.get("link") != link]
+        if _is_duplicate_event_24h(art["title"], art.get("summary", ""), data.get("today_items", [])):
+            print(f"Son dakika adayı bugün zaten paylaşıldı (24s olay kilidi): {art['title']}")
+            reasons.append(f"{art['source']}: bugün zaten paylaşılmış sayıldı")
+            data["urls"].append(link)
+            save_posted(data)
+            continue
+        for _n in desk_review(art):
+            print(f"[KATEGORİ MASASI] {_n}")
+        apply_neutral_title(art)  # tarafsız başlık; orijinal title_orig'te (tekrar kontrolü)
+        art["summary"] = enrich_summary_from_url(link, art["summary"], title=art.get("title", ""))
+        if not verify_news_relevance(art):
+            reasons.append(f"{art['source']}: içerik doğrulaması reddetti")
+            continue
+        if _publish_breaking_article(art, is_major, data, now_tr, today_key, date_str, candidates):
+            return True
+        if acil.duplicate() or son_denetim.turn_skipped():
+            return False
+        # Son denetim engellediyse hatalı cümle çıkarılıp aynı haber hemen yeniden denenir (15 dk sonraki tur beklenmez)
+        if son_denetim.turn_lost() and son_denetim.repair_article(art, "GÜNDEM"):
+            print("Son denetim sonrası yeniden deneme: aynı haber, hatası düzeltildi")
+            son_denetim.begin()
+            if _publish_breaking_article(art, is_major, data, now_tr, today_key, date_str, candidates):
+                return True
+        reasons.append(f"{art['source']}: yayın denetimi engelledi")
+    print(f"Son {BREAKING_SCAN_MAX_AGE_MINUTES} dakikada kritik Son Dakika haberi yok. Sessizce çıkılıyor.")
+    _report_unshared_urgent(reasons)
+    return False
+
+
+def _report_unshared_urgent(reasons: list) -> None:
+    """Tarayıcının başlattığı tur paylaşamadıysa nedeni Telegram'a yazılır (sessiz gecikme olmasın)."""
+    try:
+        title = json.loads(os.environ.get("ACIL_HABER") or "{}").get("titles", [""])[0]
+    except (ValueError, IndexError, AttributeError):
+        return
+    if title:
+        why = "; ".join(reasons) or "haber botun adayları arasında yok (saat, tazelik ya da başlık filtresi)"
+        send_ops_notification("Acil haber paylaşılamadı", f"{title}\nNeden: {why}", level="warn")
 
 
 def _publish_news_turn(mode, candidates, data, now_tr, today_key, date_str, forced: dict | None = None) -> None:
