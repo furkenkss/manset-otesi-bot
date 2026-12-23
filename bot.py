@@ -70,6 +70,7 @@ from media_host import publish_media
 from category_desks import desk_review
 from neutral_headline import apply_neutral_title
 import account_guard
+import facebook_reels
 import post_reels
 import caption_label
 import selection_balance
@@ -3566,6 +3567,9 @@ def publish_reel(video_url: str, caption: str, kart: tuple | None = None):
     p_resp = _post_media_publish(creation_id)
     ig_check_response(p_resp, "reel_publish")
     print("Müzikli Reels başarıyla yayınlandı.")
+    if not PUBLISH_HALT["on"]:  # Instagram bu turda kısıt bildirdiyse ek yükleme yapma
+        facebook_reels.queue_reel(OUTPUT_REEL, caption,
+                                  publisher_video=ALLOW_PUBLISHER_VIDEO and ARTICLE_VIDEO_MP4.exists())
     return True
 
 
@@ -3807,6 +3811,12 @@ def maybe_send_daily_report(data: dict, now_tr: datetime) -> None:
         lines.append("Kaçan özel paylaşımlar: " + ", ".join(missed))
     try:
         lines.append(account_guard.api_report_line(data, now_tr))
+    except Exception:
+        pass
+    try:
+        fb_line = facebook_reels.report_line(data, now_tr)
+        if fb_line:
+            lines.append(fb_line)
     except Exception:
         pass
     denetim = son_denetim.report_line(data, now_tr)
@@ -4979,4 +4989,8 @@ def publishing_specialist_gate(
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        # Instagram akışı ve posted.json kaydı bittikten sonra: Facebook hatası Instagram'ı etkileyemez
+        facebook_reels.flush(POSTED_FILE, IG_USER_ID, send_ops_notification)

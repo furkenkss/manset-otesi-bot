@@ -177,6 +177,11 @@ jobs:
           # Telifsiz video Reels (opsiyonel, ücretsiz anahtarlar): Pexels stok video, Freesound CC0 müzik
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+          # Opsiyonel: Reels'i bağlı Facebook sayfasına da yükler (facebook_reels.py). Boşsa kapalı.
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FACEBOOK_REELS: ${{ vars.FACEBOOK_REELS }}
+          FACEBOOK_PUBLISHER_VIDEO: ${{ vars.FACEBOOK_PUBLISHER_VIDEO }}
+          FACEBOOK_MAX_RUN_MIN: '35'
           FORCE_MODE: ${{ steps.meta.outputs.mode }}
           SKIP_JITTER: ${{ steps.meta.outputs.skip_jitter }}
           RUN_SLOT: ${{ steps.meta.outputs.slot }}
