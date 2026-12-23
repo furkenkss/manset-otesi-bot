@@ -143,16 +143,10 @@
     "https://www.yenisafak.com/video/gundem/vanda-depreme-namaz-kilarken-yakalandilar-yeni-goruntuler-ortaya-cikti-4885527",
     "https://www.sabah.com.tr/gundem/2026/12/23/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti",
     "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-23-aralik-2026/4168674",
-    "https://medyascope.tv/2026/12/23/eyupsultan-belediye-baskani-mithat-bulent-ozmen-tahliye-edildi/"
+    "https://medyascope.tv/2026/12/23/eyupsultan-belediye-baskani-mithat-bulent-ozmen-tahliye-edildi/",
+    "https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-gunu-yukselisle-kapatti-haberi-939446"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "CNN Türk",
-      "title": "HDR10+ gaming bulut oyun dünyasına taşınıyor",
-      "sum": "GeForce Now, HDR10+ Gaming Desteği Sunan İlk Bulut Oyun Hizmeti Olacak Planlanan entegrasyon hayata geçtiğinde GeForce Now, hem HDR10+ Gaming hem de HDR10+ Adaptive standartlarını destekleyen dünyadaki ilk bulut oyun platformu unvanını kaza",
-      "d": "2026-12-23"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -287,6 +281,13 @@
       "title": "Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi",
       "sum": "Tutuklanmasının ardından görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi. Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi Medyascope",
       "d": "2026-12-23"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Avrupa borsaları günü yükselişle kapattı",
+      "sum": "Teknoloji ve finans şirketlerinin öncülüğünde Avrupa borsaları günü yükselişle tamamladı.",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -323,24 +324,24 @@
       "breaking": 4
     },
     "2026-12-23": {
-      "reels": 11,
+      "reels": 12,
       "posts": 8,
       "stories": 13,
       "breaking": 4,
       "originals": 2
     }
   },
-  "last_post_iso": "2026-12-23T22:03:40.378683+03:00",
+  "last_post_iso": "2026-12-23T23:46:18.130904+03:00",
   "last_breaking_iso": "2026-12-23T17:16:30.450945+03:00",
-  "last_source": "Medyascope",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -373,7 +374,7 @@
     "1900": 1798052621.1203825,
     "1930": 1798054300.9619348,
     "2010": 1798056786.6496444,
-    "2045": 1797972410.7315118,
+    "2045": 1798058778.1321034,
     "2105": 1797973867.6346803,
     "breaking-04": 1797998519.7126918,
     "0620": 1798006910.5176387,
@@ -416,10 +417,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797886399.3,
-        "feed"
-      ],
       [
         1797887536.2,
         "story"
@@ -663,6 +660,10 @@
       [
         1798054636.8,
         "story"
+      ],
+      [
+        1798059300.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -695,10 +696,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797970895.4,
-        "60 saniyede ekonomide bugün (22 aralık 2026)"
-      ],
       [
         1797973793.9,
         "yapay zeka gündemini konuştuk: chatgpt skydive ve siri ai"
@@ -778,16 +775,20 @@
       [
         1798052889.6,
         "60 saniyede ekonomide bugün (23 aralık 2026)"
+      ],
+      [
+        1798059300.8,
+        "avrupa borsaları günü yükselişle kapattı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -803,12 +804,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "Borsa İstanbul güne düşüşle başladı",
-      "s": "Borsa İstanbul'da BIST 100 endeksi, dün yüzde 0,80 değer kazanmasının ardından bugüne yüzde 0,15 düşüşle 11.081,45 puandan başladı. Küresel piyasalarda ABD'nin Çin'e yönelik çip ihracatı kısıtlamalarını sıkılaştırma adımı risk iştahını zayı",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-22",
       "t": "AMB'den 2027 için yeni faiz artışı sinyali: Enflasyon riski devam ediyor",
@@ -1102,6 +1097,12 @@
       "t": "Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi",
       "s": "Tutuklanmasının ardından görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi. Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi Medyascope",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Avrupa borsaları günü yükselişle kapattı",
+      "s": "Teknoloji ve finans şirketlerinin öncülüğünde Avrupa borsaları günü yükselişle tamamladı.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1121,7 +1122,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 154,
+      "publish": 161,
       "other": 22
     }
   },
@@ -1226,7 +1227,7 @@
       "s:Sözcü": 2,
       "g:muhalif": 6,
       "s:Dünya": 3,
-      "g:ekonomi": 5,
+      "g:ekonomi": 6,
       "s:NTV": 3,
       "g:ana akım": 5,
       "s:TRT Haber": 2,
@@ -1236,7 +1237,7 @@
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 3,
       "s:Hürriyet": 1,
-      "s:Ekonomim": 2,
+      "s:Ekonomim": 3,
       "s:Anadolu Ajansı": 3,
       "s:Webrazzi": 1,
       "s:Sabah": 2,
@@ -1482,6 +1483,26 @@
       "author": "Coverr-Free-Footage",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-23T20:55:00Z",
+      "context": "Avrupa borsaları günü yükselişle kapattı",
+      "provider": "pixabay",
+      "id": "272639",
+      "page_url": "https://pixabay.com/videos/id-272639/",
+      "author": "DespiertaYa",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-23T20:55:00Z",
+      "context": "Avrupa borsaları günü yükselişle kapattı",
+      "provider": "pixabay",
+      "id": "265249",
+      "page_url": "https://pixabay.com/videos/id-265249/",
+      "author": "Graphitage1",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -1506,7 +1527,9 @@
     "pixabay:14900",
     "pixabay:45903",
     "coverr:LzeclFTWXc",
-    "pixabay:7269"
+    "pixabay:7269",
+    "pixabay:272639",
+    "pixabay:265249"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1519,10 +1542,11 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 33,
-        "engel": 5,
+        "onay": 34,
+        "engel": 6,
         "yeniden": {
-          "try_house_special_card|23.12.2026": 1
+          "try_house_special_card|23.12.2026": 1,
+          "try_video_special_reel|Son 24 saatte 4 deprem": 1
         }
       }
     }
@@ -1557,6 +1581,10 @@
       [
         1798052924.4,
         "2336707763789559"
+      ],
+      [
+        1798059319.7,
+        "1158983283435180"
       ]
     ]
   }
