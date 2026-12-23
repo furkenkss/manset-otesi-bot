@@ -133,16 +133,11 @@
     "https://www.cumhuriyet.com.tr/turkiye/edirne-de-riskli-yapi-olarak-belirlenen-3-apartmanda-tahliye-2567508",
     "https://www.bloomberght.com/s-p-den-asgari-ucret-aciklamasi-3798634",
     "https://www.ekonomim.com/dunya/belcika-2027de-izlandaya-6-f-35-savas-ucagi-gonderecek-haberi-939414",
-    "https://webrazzi.com/2026/12/23/openai-yapay-zeka-arastirmalarinda-guvenlik-onayini-zorunlu-hale-getirdi/"
+    "https://webrazzi.com/2026/12/23/openai-yapay-zeka-arastirmalarinda-guvenlik-onayini-zorunlu-hale-getirdi/",
+    "https://www.aa.com.tr/tr/ekonomi/tcdd-tasimaciliktan-resmi-satis-kanallarinin-kullanilmasi-uyarisi/4168937",
+    "https://www.sabah.com.tr/gundem/2026/12/23/bakan-gurlek-marmara-bolgesi-milletvekilleri-ile-bir-araya-geldi"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Ekonomiye 2,5 milyar dolarlık TikTok katkısı",
-      "sum": "Türkiye'ye yönelik TikTok’un ekonomik ve sosyal etki raporu açıklandı. Raporda, platform aracılığıyla gerçekleşen faaliyetlerin Türkiye ekonomisine 2,5 milyar dolarlık brüt GSYH katkı, 33 binden fazla tam zamanlı işe eşdeğer istihdam sağlad",
-      "d": "2026-12-22"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sözcü",
@@ -275,6 +270,13 @@
       "title": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
       "sum": "OpenAI, yapay zeka modellerinin geliştirilmesi ve kullanıma sunulması sürecinde uyguladığı güvenlik önlemlerine dair yeni detaylar paylaştı. Şirket, yapay zeka modellerinin çıkarım (inference) yaptığı tüm araştırma çalışmalarının onaylanmış",
       "d": "2026-12-23"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sabah",
+      "title": "Bakan Gürlek Marmara Bölgesi milletvekilleri ile bir araya geldi",
+      "sum": "Adalet Bakanı Akın Gürlek, Ankara Hakimevi'nde Marmara Bölgesi milletvekilleri ile istişare toplantısında bir araya geldi. Milletvekilleriyle gerçekleştirilen istişare toplantılarının önemine değinen Bakan Gürlek, bölgelerde yaşanan sorunla",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -313,22 +315,22 @@
     "2026-12-23": {
       "reels": 8,
       "posts": 7,
-      "stories": 8,
+      "stories": 9,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-23T18:01:29.683001+03:00",
   "last_breaking_iso": "2026-12-23T17:16:30.450945+03:00",
-  "last_source": "Webrazzi",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Sabah",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_out",
@@ -376,7 +378,7 @@
     "1345": 1798033654.5367894,
     "1415": 1798035390.4519799,
     "1500": 1798038089.6841612,
-    "1545": 1797954400.9626732,
+    "1545": 1798040784.4490469,
     "breaking-16": 1797955313.3005066,
     "1630": 1797957088.962668,
     "0700": 1798009297.8956084,
@@ -403,10 +405,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797868274.2,
-        "story"
-      ],
       [
         1797871233.9,
         "feed"
@@ -662,6 +660,10 @@
       [
         1798038678.3,
         "feed"
+      ],
+      [
+        1798041328.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -798,12 +800,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "İBB yolsuzluk davasında mütalaa verildi",
-      "s": "İBB'ye yönelik davada duruşma savcısı, esas hakkındaki 1.234 sayfalık mütalaasını mahkemeye sundu. Mütalaada Ekrem İmamoğlu'nun \"suç örgütü lideri\" olduğu iddia edilirken, sanıkların mütalaaya karşı savunmaları 4 Ocak'ta başlayacak.",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-21",
       "t": "Karadeniz'deki NOTAM'ın ardından ROKETSAN'dan dikkat çeken paylaşım",
@@ -1097,6 +1093,12 @@
       "t": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
       "s": "OpenAI, yapay zeka modellerinin geliştirilmesi ve kullanıma sunulması sürecinde uyguladığı güvenlik önlemlerine dair yeni detaylar paylaştı. Şirket, yapay zeka modellerinin çıkarım (inference) yaptığı tüm araştırma çalışmalarının onaylanmış",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Bakan Gürlek Marmara Bölgesi milletvekilleri ile bir araya geldi",
+      "s": "Adalet Bakanı Akın Gürlek, Ankara Hakimevi'nde Marmara Bölgesi milletvekilleri ile istişare toplantısında bir araya geldi. Milletvekilleriyle gerçekleştirilen istişare toplantılarının önemine değinen Bakan Gürlek, bölgelerde yaşanan sorunla",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1116,7 +1118,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 116,
+      "publish": 119,
       "other": 16
     }
   },
@@ -1225,13 +1227,14 @@
       "s:TRT Haber": 1,
       "g:kamu": 2,
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 3,
+      "g:hükümete yakın": 4,
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 3,
       "s:Hürriyet": 1,
       "s:Ekonomim": 2,
       "s:Anadolu Ajansı": 1,
-      "s:Webrazzi": 1
+      "s:Webrazzi": 1,
+      "s:Sabah": 1
     }
   },
   "video_specials": {
@@ -1486,8 +1489,8 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 24,
-        "engel": 2,
+        "onay": 25,
+        "engel": 3,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
         }
