@@ -112,17 +112,10 @@
     "https://www.hurriyet.com.tr/gundem/ege-denizinde-4-buyuklugunde-deprem-43423650",
     "https://www.sozcu.com.tr/son-dakika-izmir-de-4-siddetinde-deprem-oldu-p392855",
     "https://www.ntv.com.tr/dunya/trump-eisenkot-gorusmesi-basladi-1756802",
-    "https://www.milliyet.com.tr/gundem/ege-denizinde-4-buyuklugunde-deprem-7727505"
+    "https://www.milliyet.com.tr/gundem/ege-denizinde-4-buyuklugunde-deprem-7727505",
+    "https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sabah",
-      "title": "Suudi Arabistan ve Yemen'i hedef alan saldırılar: AK Parti Sözcüsü Çelik'ten kınama",
-      "title_orig": "Suudi Arabistan ve Yemen'i hedef alan saldırılar: AK Parti Sözcüsü Çelik'ten kınama!",
-      "sum": "AK Parti Sözcüsü Ömer Çelik, Suudi Arabistan ve Yemen'i hedef alan saldırılar için kınama mesajı yayımladı. Devamı için tıklayınız",
-      "d": "2026-12-22"
-    },
     {
       "category": "GÜNDEM",
       "source": "Diken",
@@ -256,6 +249,13 @@
       "title": "ABD Başkanı Trump: Erdoğan çok güçlü bir lider, büyük bir ordusu var",
       "sum": "ABD Başkanı Donald Trump, İsrail'in yeni başbakanı Gadi Eisenkot ile ilk kez görüştü. İki liderin basın toplantısına Trump'ın yaptığı Türkiye vurguları damga vurdu.",
       "d": "2026-12-23"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "TRT Haber",
+      "title": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
+      "sum": "EPDK'nın konuya ilişkin kurul kararı, Resmi Gazete'nin bugünkü sayısında yayımlandı. Buna göre, aynı kişiye ait belirli şartları taşıyan elektrik üretim tesisleri ve tüketim tesisleri aynı grup altında toplanabilecek. Böylece bu tesislerde ",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -292,24 +292,24 @@
       "breaking": 4
     },
     "2026-12-23": {
-      "reels": 1,
+      "reels": 2,
       "posts": 3,
       "stories": 2,
       "breaking": 1,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-23T08:31:17.575065+03:00",
+  "last_post_iso": "2026-12-23T10:01:37.159056+03:00",
   "last_breaking_iso": "2026-12-23T00:11:07.633991+03:00",
-  "last_source": "NTV",
-  "last_category": "DÜNYA",
+  "last_source": "TRT Haber",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "EKONOMİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_left",
@@ -361,7 +361,7 @@
     "1545": 1797954400.9626732,
     "breaking-16": 1797955313.3005066,
     "1630": 1797957088.962668,
-    "0700": 1797922878.269573,
+    "0700": 1798009297.8956084,
     "1700": 1797958921.9442425,
     "1745": 1797961889.7648728,
     "0815": 1797927381.2818627,
@@ -610,6 +610,10 @@
       [
         1798007376.7,
         "story"
+      ],
+      [
+        1798009861.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -620,8 +624,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798003877.6,
-      "usage": 27,
+      "ts": 1798009297.2,
+      "usage": 29,
       "total": 100
     },
     "feed_pauses": [
@@ -642,10 +646,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797923312.2,
-        "borsa i̇stanbul güne düşüşle başladı"
-      ],
       [
         1797928730.4,
         "son 30 günde dolar ve euro • 11:37"
@@ -709,16 +709,20 @@
       [
         1798007272.9,
         "yapay zeka cümleyi nasıl kuruyor?"
+      ],
+      [
+        1798009861.3,
+        "epdk'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -734,12 +738,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "Yapay zeka şirketi ajanlarını anlamakta zorlanıyor",
-      "s": "",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-21",
       "t": "Husiler: Suudi Arabistan'ın hava saldırısında 3 kişi yaşamını yitirdi",
@@ -1033,6 +1031,12 @@
       "t": "ABD Başkanı Trump: Erdoğan çok güçlü bir lider, büyük bir ordusu var",
       "s": "ABD Başkanı Donald Trump, İsrail'in yeni başbakanı Gadi Eisenkot ile ilk kez görüştü. İki liderin basın toplantısına Trump'ın yaptığı Türkiye vurguları damga vurdu.",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
+      "s": "EPDK'nın konuya ilişkin kurul kararı, Resmi Gazete'nin bugünkü sayısında yayımlandı. Buna göre, aynı kişiye ait belirli şartları taşıyan elektrik üretim tesisleri ve tüketim tesisleri aynı grup altında toplanabilecek. Böylece bu tesislerde",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1052,8 +1056,8 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 34,
-      "other": 8
+      "publish": 39,
+      "other": 9
     }
   },
   "original_content": {
@@ -1157,7 +1161,9 @@
       "s:Dünya": 1,
       "g:ekonomi": 1,
       "s:NTV": 1,
-      "g:ana akım": 1
+      "g:ana akım": 1,
+      "s:TRT Haber": 1,
+      "g:kamu": 1
     }
   },
   "video_specials": {
@@ -1317,6 +1323,26 @@
       "author": "MuhammadAhmad10",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-23T07:11:01Z",
+      "context": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
+      "provider": "pixabay",
+      "id": "597",
+      "page_url": "https://pixabay.com/videos/id-597/",
+      "author": "Vimeo-Free-Videos",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-23T07:11:01Z",
+      "context": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
+      "provider": "pixabay",
+      "id": "148596",
+      "page_url": "https://pixabay.com/videos/id-148596/",
+      "author": "Domka_1611",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -1333,7 +1359,9 @@
     "pixabay:296958",
     "pixabay:395264",
     "coverr:BEOMlQMvyG",
-    "pixabay:349085"
+    "pixabay:349085",
+    "pixabay:597",
+    "pixabay:148596"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1346,7 +1374,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 7,
+        "onay": 8,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
