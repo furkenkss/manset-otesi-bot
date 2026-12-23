@@ -135,23 +135,11 @@
     "https://www.ekonomim.com/dunya/belcika-2027de-izlandaya-6-f-35-savas-ucagi-gonderecek-haberi-939414",
     "https://webrazzi.com/2026/12/23/openai-yapay-zeka-arastirmalarinda-guvenlik-onayini-zorunlu-hale-getirdi/",
     "https://www.aa.com.tr/tr/ekonomi/tcdd-tasimaciliktan-resmi-satis-kanallarinin-kullanilmasi-uyarisi/4168937",
-    "https://www.sabah.com.tr/gundem/2026/12/23/bakan-gurlek-marmara-bolgesi-milletvekilleri-ile-bir-araya-geldi"
+    "https://www.sabah.com.tr/gundem/2026/12/23/bakan-gurlek-marmara-bolgesi-milletvekilleri-ile-bir-araya-geldi",
+    "https://www.trthaber.com/haber/gundem/2026da-cevre-ve-sehircilik-yatirimlari-23-trilyon-lirayi-asti-967630.html",
+    "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-967582.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sözcü",
-      "title": "İzmir'de 4 şiddetinde deprem oldu",
-      "sum": "Merkez üssü: Ege Denizi, Midilli Adası (Lesvos) - [28.42 km] Dikili (İzmir) • Derinlik: 16 km • Saat: 06:49. Son dakika... AFAD verilerine göre, Ege Denizi’nde Midilli Adası açıklarında 4.0 büyüklüğünde deprem meydana geldi.",
-      "d": "2026-12-23"
-    },
-    {
-      "category": "DÜNYA",
-      "source": "NTV",
-      "title": "ABD Başkanı Trump: Erdoğan çok güçlü bir lider, büyük bir ordusu var",
-      "sum": "ABD Başkanı Donald Trump, İsrail'in yeni başbakanı Gadi Eisenkot ile ilk kez görüştü. İki liderin basın toplantısına Trump'ın yaptığı Türkiye vurguları damga vurdu.",
-      "d": "2026-12-23"
-    },
     {
       "category": "EKONOMİ",
       "source": "TRT Haber",
@@ -277,6 +265,22 @@
       "title": "Bakan Gürlek Marmara Bölgesi milletvekilleri ile bir araya geldi",
       "sum": "Adalet Bakanı Akın Gürlek, Ankara Hakimevi'nde Marmara Bölgesi milletvekilleri ile istişare toplantısında bir araya geldi. Milletvekilleriyle gerçekleştirilen istişare toplantılarının önemine değinen Bakan Gürlek, bölgelerde yaşanan sorunla",
       "d": "2026-12-23"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "TRT Haber",
+      "title": "2026'da çevre ve şehircilik yatırımları 2,3 trilyon lirayı aştı",
+      "sum": "Cumhuriyet tarihinin en büyük projesi olarak başlatılan Ev Sahibi Türkiye sloganlı Yüzyılın Konut Projesi kapsamında 500 bin konutun vatandaşlara sunulacağını belirten Cumhurbaşkanı Erdoğan, bu yıl 107 bin konutun inşasının başladığını kayd",
+      "d": "2026-12-23",
+      "seri": true
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "TRT Haber",
+      "title": "Kırsal kalkınma alanında 157 projeye 2 milyar lira hibe",
+      "sum": "Tarım ve Orman Bakanı İbrahim Yumaklı, IPARD III Programı kapsamındaki destekleme ödemelerine ilişkin paylaşım yaptı. Programda 12. Başvuru Çağrı İlanı kapsamında kırsal kalkınma alanında sağlanacak desteğe ilişkin bilgi veren Yumaklı, şunl",
+      "d": "2026-12-23",
+      "seri": true
     }
   ],
   "daily_counts": {
@@ -313,14 +317,14 @@
       "breaking": 4
     },
     "2026-12-23": {
-      "reels": 8,
+      "reels": 9,
       "posts": 7,
       "stories": 9,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-23T18:01:29.683001+03:00",
+  "last_post_iso": "2026-12-23T19:31:26.945218+03:00",
   "last_breaking_iso": "2026-12-23T17:16:30.450945+03:00",
   "last_source": "Sabah",
   "last_category": "GÜNDEM",
@@ -380,7 +384,7 @@
     "1500": 1798038089.6841612,
     "1545": 1798040784.4490469,
     "breaking-16": 1798041814.5387475,
-    "1630": 1797957088.962668,
+    "1630": 1798043486.946107,
     "0700": 1798009297.8956084,
     "1700": 1797958921.9442425,
     "1745": 1797961889.7648728,
@@ -405,10 +409,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797871233.9,
-        "feed"
-      ],
       [
         1797872210.1,
         "feed"
@@ -664,6 +664,10 @@
       [
         1798041328.4,
         "story"
+      ],
+      [
+        1798044043.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -775,6 +779,10 @@
       [
         1798038678.3,
         "openai, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi"
+      ],
+      [
+        1798044043.0,
+        "1. kentsel dönüşüme 2026 yılında 887 milyar lira kaynak ayrıldı. yüzyılın konut projesi kapsamında i̇stanbul'da 1.071 kiralık sosyal konut tamamlandı."
       ]
     ],
     "recent_variants": {
@@ -800,18 +808,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "Karadeniz'deki NOTAM'ın ardından ROKETSAN'dan dikkat çeken paylaşım",
-      "s": "Karadeniz'de Kırklareli kıyılarından Sinop'un doğusuna kadar uzanan geniş bir alanı kapsayan atış faaliyetine ilişkin yayımlanan NOTAM'ın ardından Roket Sanayii ve Ticaret AŞ'den (ROKETSAN) dikkat çeken bir paylaşım geldi. Füze görselinin y",
-      "c": "GÜNDEM"
-    },
-    {
-      "d": "2026-12-21",
-      "t": "33 saatlik kış yolculuğu başladı. Turistik Doğu Ekspresi yeniden raylarda: İşte 2026-2027 bilet ve güzergâh takvimi",
-      "s": "Ankara-Kars arasında yaklaşık 33 saat sürecek yolculukta yeni sezon boyunca karşılıklı 70 sefer düzenlenecek. Ulaştırma Bakanı Abdulkadir Uraloğlu, 10 binden fazla yolcunun Anadolu'nun kış manzaralarıyla... Devamı için tıklayınız",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-21",
       "t": "15 yıllık sır perdesi... Canlı yayında gözaltına alınanlar hakkında yeni gelişme",
@@ -1099,6 +1095,18 @@
       "t": "Bakan Gürlek Marmara Bölgesi milletvekilleri ile bir araya geldi",
       "s": "Adalet Bakanı Akın Gürlek, Ankara Hakimevi'nde Marmara Bölgesi milletvekilleri ile istişare toplantısında bir araya geldi. Milletvekilleriyle gerçekleştirilen istişare toplantılarının önemine değinen Bakan Gürlek, bölgelerde yaşanan sorunla",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "2026'da çevre ve şehircilik yatırımları 2,3 trilyon lirayı aştı",
+      "s": "Cumhuriyet tarihinin en büyük projesi olarak başlatılan Ev Sahibi Türkiye sloganlı Yüzyılın Konut Projesi kapsamında 500 bin konutun vatandaşlara sunulacağını belirten Cumhurbaşkanı Erdoğan, bu yıl 107 bin konutun inşasının başladığını kayd",
+      "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Kırsal kalkınma alanında 157 projeye 2 milyar lira hibe",
+      "s": "Tarım ve Orman Bakanı İbrahim Yumaklı, IPARD III Programı kapsamındaki destekleme ödemelerine ilişkin paylaşım yaptı. Programda 12. Başvuru Çağrı İlanı kapsamında kırsal kalkınma alanında sağlanacak desteğe ilişkin bilgi veren Yumaklı, şunl",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1118,7 +1126,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 119,
+      "publish": 124,
       "other": 16
     }
   },
@@ -1489,7 +1497,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 25,
+        "onay": 26,
         "engel": 3,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
@@ -1499,14 +1507,27 @@
   },
   "gunluk_seri": {
     "tries": {
-      "2026-12-22": 1
+      "2026-12-23": 1
     },
-    "no": 1,
-    "last": "2026-12-22",
+    "no": 2,
+    "last": "2026-12-23",
     "recent": [
       "2027 asgari ücrette 3. toplantı başladı: Milyonlarca çalışanın gözü çıkacak rakamda",
       "Sağlık Bakanlığı 8 bin 939 işçi alacak",
-      "Dolar 51,46 TL, son bir haftada yüzde 0,41 arttı"
+      "Dolar 51,46 TL, son bir haftada yüzde 0,41 arttı",
+      "2026'da çevre ve şehircilik yatırımları 2,3 trilyon lirayı aştı",
+      "Kırsal kalkınma alanında 157 projeye 2 milyar lira hibe",
+      "İkisi de altına bağlı ama sonuç farklı: 500 bin TL'de ayda 51 bin liralık fark oluştu"
+    ]
+  },
+  "facebook_reels": {
+    "token_fp": "8fd78c68b99a",
+    "notified_at": 0,
+    "log": [
+      [
+        1798044076.0,
+        "1576255644336223"
+      ]
     ]
   }
 }
