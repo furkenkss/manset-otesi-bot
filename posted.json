@@ -293,9 +293,10 @@
     },
     "2026-12-23": {
       "reels": 1,
-      "posts": 2,
-      "stories": 1,
-      "breaking": 1
+      "posts": 3,
+      "stories": 2,
+      "breaking": 1,
+      "originals": 1
     }
   },
   "last_post_iso": "2026-12-23T08:31:17.575065+03:00",
@@ -327,7 +328,9 @@
     "2026-12-22": [
       "top5_morning"
     ],
-    "2026-12-23": []
+    "2026-12-23": [
+      "original_am"
+    ]
   },
   "token_check_date": "2026-12-23",
   "daily_summary_posted_dates": [
@@ -341,7 +344,7 @@
     "2045": 1797972410.7315118,
     "2105": 1797973867.6346803,
     "breaking-04": 1797998519.7126918,
-    "0620": 1797867005.7140813,
+    "0620": 1798006910.5176387,
     "1840": 1797878475.9509575,
     "1045": 1797961270.1773276,
     "1100": 1797937430.9141033,
@@ -599,6 +602,14 @@
       [
         1798004166.0,
         "feed"
+      ],
+      [
+        1798007272.9,
+        "feed"
+      ],
+      [
+        1798007376.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -631,10 +642,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797917844.7,
-        "kahreden tesadüf: enkaz altındaki aile kahramanmaraş depreminden son anda kurtularak konya'ya yerleşti"
-      ],
       [
         1797923312.2,
         "borsa i̇stanbul güne düşüşle başladı"
@@ -698,6 +705,10 @@
       [
         1798004166.0,
         "abd başkanı trump: erdoğan çok güçlü bir lider, büyük bir ordusu var"
+      ],
+      [
+        1798007272.9,
+        "yapay zeka cümleyi nasıl kuruyor?"
       ]
     ],
     "recent_variants": {
@@ -1041,17 +1052,18 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 22,
-      "other": 7
+      "publish": 34,
+      "other": 8
     }
   },
   "original_content": {
     "used": [
       "eko-enflasyon",
-      "eko-enflasyon"
+      "eko-enflasyon",
+      "tek-yapay-zeka"
     ],
-    "last_series": "EKONOMİ SÖZLÜĞÜ",
-    "last_category": "EKONOMİ",
+    "last_series": "NASIL ÇALIŞIR?",
+    "last_category": "TEKNOLOJİ",
     "republished": [
       "eko-enflasyon"
     ]
@@ -1334,7 +1346,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 5,
+        "onay": 7,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
