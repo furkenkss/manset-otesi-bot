@@ -122,16 +122,10 @@
     "https://www.cumhuriyet.com.tr/turkiye/seyir-halindeki-otomobilin-uzerinde-cocuklari-tasidi-surucuye-11-bin-tl-ceza-2567438",
     "https://www.ekonomim.com/gundem/iyi-partli-lideri-dervisogludan-yeni-asgari-ucret-tepkisi-akli-vicdani-olan-bu-ucreti-insani-bulmuyor-haberi-939353",
     "https://www.hurriyet.com.tr/dunya/dunyada-gizemli-salgin-endisesi-fark-edilmeden-yayiliyor-uzmanlardan-buyuk-tehlike-uyarisi-43423846",
-    "https://www.yenisafak.com/gundem/bakan-tekin-20-yil-once-bize-ornek-gosterilen-ulkeler-simdi-randevu-istiyor-4885414"
+    "https://www.yenisafak.com/gundem/bakan-tekin-20-yil-once-bize-ornek-gosterilen-ulkeler-simdi-randevu-istiyor-4885414",
+    "https://www.ekonomim.com/ekonomi/paribuda-sicak-cuzdanlardan-cikarilan-miktar-belli-oldu-136-milyon-dolarin-tamami-karsilanacak-haberi-939374"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "NTV",
-      "title": "83 yaşındaki kadın karınca yuvasına düşüp öldü, iki kişi tutuklandı",
-      "sum": "ABD'de 83 yaşındaki Shelba Catterton'ın, kaldığı yaşlı bakımevinin bahçesinde ateş karıncası yuvasına düşüp yaklaşık bin karınca ısırığıyla ölmesinin ardından iki bakıcı tutuklandı.",
-      "d": "2026-12-22"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -265,6 +259,13 @@
       "title": "Bakan Tekin: 20 yıl önce bize örnek gösterilen ülkeler şimdi randevu istiyor",
       "sum": "Milli Eğitim Bakanı Yusuf Tekin, \"Daha geçtiğimiz hafta, bundan 20 yıl kadar önce bize örnek gösterilen ülkelerin eğitim birimleri bizlerden randevu istedi\" dedi.",
       "d": "2026-12-23"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Paribu'da sıcak cüzdanlardan çıkarılan miktar belli oldu: 13,6 milyon doların tamamı karşılanacak",
+      "sum": "Kripto varlık işlem platformu Paribu'nun sıcak cüzdanlarına yönelik gerçekleştirilen yetkisiz işlemlerin boyutu belli oldu. Paribu CEO'su Yasin Oral, 22 Aralık akşamı 12 dakika içerisinde 39 işlemle yaklaşık 13,6 milyon dolar değerinde varl",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -301,24 +302,24 @@
       "breaking": 4
     },
     "2026-12-23": {
-      "reels": 4,
+      "reels": 5,
       "posts": 6,
       "stories": 5,
       "breaking": 3,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-23T14:01:59.478271+03:00",
+  "last_post_iso": "2026-12-23T14:15:49.699620+03:00",
   "last_breaking_iso": "2026-12-23T12:01:51.711501+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "İLGİNÇ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_left",
@@ -357,7 +358,7 @@
     "1840": 1797878475.9509575,
     "1045": 1798022780.8249028,
     "1100": 1798023719.479047,
-    "1115": 1797938172.5116804,
+    "1115": 1798024549.7007926,
     "breaking-11": 1797852316.5057926,
     "1145": 1797939979.1294446,
     "0437": 1798000672.5369208,
@@ -657,6 +658,10 @@
       [
         1798024361.4,
         "feed"
+      ],
+      [
+        1798025162.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -689,10 +694,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797938013.8,
-        "bakan kacır: ‘made in türkiye’yi kapsamayan ‘made in europe’ eksik kalır"
-      ],
       [
         1797938821.5,
         "suudi arabistan ve yemen'i hedef alan saldırılar: ak parti sözcüsü çelik'ten kınama"
@@ -772,16 +773,20 @@
       [
         1798024361.4,
         "bakan tekin: 20 yıl önce bize örnek gösterilen ülkeler şimdi randevu istiyor"
+      ],
+      [
+        1798025162.6,
+        "paribu'da sıcak cüzdanlardan çıkarılan miktar belli oldu: 13,6 milyon doların tamamı karşılanacak"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -797,12 +802,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "Hakan Güldağ iş dünyasının asgari ücret beklentisini açıkladı: Bu rakam erken seçim işareti olur",
-      "s": "Hakan Güldağ, 2027 yılı asgari ücretine ilişkin iş dünyasında konuşulan rakamları, zam beklentilerini ve ücret artışının siyasi açıdan nasıl yorumlanabileceğini anlattı.",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-21",
       "t": "Ateşkesi ihlal eden İsrail'in Gazze'deki saldırılarında bugün ölenlerin sayısı 11'e yükseldi",
@@ -1096,6 +1095,12 @@
       "t": "Bakan Tekin: 20 yıl önce bize örnek gösterilen ülkeler şimdi randevu istiyor",
       "s": "Milli Eğitim Bakanı Yusuf Tekin, \"Daha geçtiğimiz hafta, bundan 20 yıl kadar önce bize örnek gösterilen ülkelerin eğitim birimleri bizlerden randevu istedi\" dedi.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Paribu'da sıcak cüzdanlardan çıkarılan miktar belli oldu: 13,6 milyon doların tamamı karşılanacak",
+      "s": "Kripto varlık işlem platformu Paribu'nun sıcak cüzdanlarına yönelik gerçekleştirilen yetkisiz işlemlerin boyutu belli oldu. Paribu CEO'su Yasin Oral, 22 Aralık akşamı 12 dakika içerisinde 39 işlemle yaklaşık 13,6 milyon dolar değerinde varl",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1115,7 +1120,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 77,
+      "publish": 84,
       "other": 12
     }
   },
@@ -1218,7 +1223,7 @@
       "s:Sözcü": 2,
       "g:muhalif": 3,
       "s:Dünya": 2,
-      "g:ekonomi": 2,
+      "g:ekonomi": 3,
       "s:NTV": 3,
       "g:ana akım": 5,
       "s:TRT Haber": 1,
@@ -1227,7 +1232,8 @@
       "g:hükümete yakın": 2,
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 1,
-      "s:Hürriyet": 1
+      "s:Hürriyet": 1,
+      "s:Ekonomim": 1
     }
   },
   "video_specials": {
@@ -1407,6 +1413,26 @@
       "author": "Domka_1611",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-23T11:26:02Z",
+      "context": "Paribu'da sıcak cüzdanlardan çıkarılan miktar belli oldu: 13,6 milyon doların tamamı karşı",
+      "provider": "pixabay",
+      "id": "191304",
+      "page_url": "https://pixabay.com/videos/id-191304/",
+      "author": "Peterroyce",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-23T11:26:02Z",
+      "context": "Paribu'da sıcak cüzdanlardan çıkarılan miktar belli oldu: 13,6 milyon doların tamamı karşı",
+      "provider": "coverr",
+      "id": "5JGfqvdxkD",
+      "page_url": "https://coverr.co/videos/a-trader-performing-financial-analysis-of-cryptocurrency-using-a-phone-app-and-laptop-5jgfqvdxkd",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
     }
   ],
   "video_clips_used": [
@@ -1425,7 +1451,9 @@
     "coverr:BEOMlQMvyG",
     "pixabay:349085",
     "pixabay:597",
-    "pixabay:148596"
+    "pixabay:148596",
+    "pixabay:191304",
+    "coverr:5JGfqvdxkD"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1438,7 +1466,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 16,
+        "onay": 17,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
