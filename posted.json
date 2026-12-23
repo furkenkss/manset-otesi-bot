@@ -130,7 +130,8 @@
     "https://www.yenisafak.com/galeri/ekonomi/ulke-benzinli-arac-satisina-veda-etti-elektrikli-otomobil-pazarinda-dengeler-degisti-4885444",
     "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasindaki-mutalaada-kiptasa-iliskin-eylemler-anlatildi/4168671",
     "https://www.dunya.com/ekonomi/ikisi-de-altina-bagli-ama-sonuc-farkli-500-bin-tlde-ayda-51-bin-liralik-fark-olustu-haberi-851992",
-    "https://www.cumhuriyet.com.tr/turkiye/edirne-de-riskli-yapi-olarak-belirlenen-3-apartmanda-tahliye-2567508"
+    "https://www.cumhuriyet.com.tr/turkiye/edirne-de-riskli-yapi-olarak-belirlenen-3-apartmanda-tahliye-2567508",
+    "https://www.bloomberght.com/s-p-den-asgari-ucret-aciklamasi-3798634"
   ],
   "today_items": [
     {
@@ -393,17 +394,13 @@
     "breaking-08": 1798012849.8329074,
     "breaking-10": 1798020124.019542,
     "breaking-12": 1798027315.5942123,
-    "breaking-14": 1797948122.2619588,
+    "breaking-14": 1798034528.9207337,
     "1715": 1797976629.6358824,
     "0730": 1798011109.949987,
     "0900": 1798016511.7123199
   },
   "account_guard": {
     "log": [
-      [
-        1797861419.1,
-        "feed"
-      ],
       [
         1797862915.4,
         "story"
@@ -677,8 +674,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798030927.8,
-      "usage": 32,
+      "ts": 1798034528.1,
+      "usage": 33,
       "total": 100
     },
     "feed_pauses": [
@@ -1126,7 +1123,7 @@
     },
     "2026-12-23": {
       "publish": 108,
-      "other": 14
+      "other": 15
     }
   },
   "original_content": {
