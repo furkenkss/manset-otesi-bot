@@ -1981,7 +1981,9 @@ def pick_breaking_article(candidates: list, max_age_minutes: int | None = None, 
         # "Çok büyük" niteliği yalnız BAŞLIKTAN anlaşılır; özette geçen "merkez bankası/ateşkes" yetmez
         _title_l = _tr_lower(c["title"])
         has_major_kw = any(kw in _title_l for kw in MAJOR_BREAKING_KEYWORDS)
-        has_break_kw = any(kw in text for kw in BREAKING_KEYWORDS)
+        # "acil servise kaldırıldı" haberi acil yapmaz (23.12.2026 deneme turu: sağlık öyküsü SON DAKİKA olmuştu)
+        _break_text = re.sub(r"acil (?:servis|tıp|ameliyat|sağlık|müdahale|çağrı)\w*", "", text)
+        has_break_kw = any(kw in _break_text for kw in BREAKING_KEYWORDS)
         corr = c.get("corroborations", 1)
         trusted = c.get("trusted_corroborations", 0)
         if c.get("tier") == 1 and trusted == 0:
