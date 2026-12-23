@@ -128,16 +128,10 @@
     "https://tr.euronews.com/2026/12/23/erdogan-imamoglunu-hedef-aldi-tezgahtan-bir-diploma-gonderilmis",
     "https://www.cumhuriyet.com.tr/turkiye/bursa-da-okula-kesici-aletlerle-girmeye-calisan-ogrenci-tutuklandi-2567457",
     "https://www.yenisafak.com/galeri/ekonomi/ulke-benzinli-arac-satisina-veda-etti-elektrikli-otomobil-pazarinda-dengeler-degisti-4885444",
-    "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasindaki-mutalaada-kiptasa-iliskin-eylemler-anlatildi/4168671"
+    "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasindaki-mutalaada-kiptasa-iliskin-eylemler-anlatildi/4168671",
+    "https://www.dunya.com/ekonomi/ikisi-de-altina-bagli-ama-sonuc-farkli-500-bin-tlde-ayda-51-bin-liralik-fark-olustu-haberi-851992"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "TRT Haber",
-      "title": "Cumhurbaşkanı Erdoğan: Türk ismi dar bir alana sıkıştırılamaz",
-      "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde \"Cumhurbaşkanlığı Kültür-Sanat Büyük Ödülleri Töreni\"nde konuştu. Cumhurbaşkanı Erdoğan'ın açıklamalarından öne çıkan başlıklar: Kültür ve sanat camiamızın kıym",
-      "d": "2026-12-22"
-    },
     {
       "category": "EKONOMİ",
       "source": "Anadolu Ajansı",
@@ -270,6 +264,13 @@
       "title": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasındaki mütalaada \"KİPTAŞ'a ilişkin eylemler\" anlatıldı",
       "sum": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin davanın mütalaasında, İBB iştiraki KİPTAŞ bünyesindeki konut projelerinin satış ve devir işlemleri ile bir taşınmazın tahliye sürecine ilişkin rüşvet, irtikap ve nüfuz ticareti eylemleri anlatıld",
       "d": "2026-12-23"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "İkisi de altına bağlı ama sonuç farklı: 500 bin TL'de ayda 51 bin liralık fark oluştu",
+      "sum": "Gram altın, 24 Kasım-23 Aralık 2026 döneminde yüzde 2,97 değer kazanırken Borsa İstanbul'da işlem gören Darphane Altın Sertifikası yüzde 7,35 geriledi. Her iki yatırım aracına ayrı ayrı 500 bin TL yatırıldığı varsayıldığında, portföy değerl",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -307,26 +308,26 @@
     },
     "2026-12-23": {
       "reels": 6,
-      "posts": 6,
+      "posts": 7,
       "stories": 7,
       "breaking": 3,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-23T15:31:10.879011+03:00",
+  "last_post_iso": "2026-12-23T16:31:56.217195+03:00",
   "last_breaking_iso": "2026-12-23T12:01:51.711501+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "İLGİNÇ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -367,7 +368,7 @@
     "0437": 1798000672.5369208,
     "1300": 1798030928.299037,
     "0530": 1798003878.321862,
-    "1330": 1797946302.5965922,
+    "1330": 1798032716.2182343,
     "1345": 1797947177.4881206,
     "1415": 1797948978.7283087,
     "1500": 1797951677.7413754,
@@ -398,14 +399,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797858811.9,
-        "story"
-      ],
-      [
-        1797859972.6,
-        "feed"
-      ],
       [
         1797860714.5,
         "feed"
@@ -669,6 +662,10 @@
       [
         1798031427.9,
         "story"
+      ],
+      [
+        1798033023.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -701,14 +698,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797943318.7,
-        "teb sendikasyon kredisini yükseltti"
-      ],
-      [
-        1797943791.7,
-        "asgari ücrette üçüncü toplantı bugün saat 16.30'da."
-      ],
       [
         1797947723.6,
         "2027 asgari ücrette 3. toplantı başladı: milyonlarca çalışanın gözü çıkacak rakamda"
@@ -784,16 +773,20 @@
       [
         1798029405.4,
         "ülke benzinli araç satışına veda etti: elektrikli otomobil pazarında dengeler değişti"
+      ],
+      [
+        1798033023.1,
+        "i̇kisi de altına bağlı ama sonuç farklı: 500 bin tl'de ayda 51 bin liralık fark oluştu"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -809,12 +802,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "The Economist, 2026'nın en iyi ekonomilerini sıraladı: Türkiye 26'ncı sırada kaldı",
-      "s": "The Economist'in 38 ülkeyi ekonomik büyüme, borsa getirileri, çekirdek enflasyon, işsizlik ve bütçe dengesi üzerinden değerlendirdiği 2026 sıralamasında Slovenya ilk sırada yer aldı. Türkiye ise Finlandiya ile 26'ncılığı paylaşırken borsa p",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-21",
       "t": "402 internet sitesine erişim engeli getirildi",
@@ -1108,6 +1095,12 @@
       "t": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasındaki mütalaada \"KİPTAŞ'a ilişkin eylemler\" anlatıldı",
       "s": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin davanın mütalaasında, İBB iştiraki KİPTAŞ bünyesindeki konut projelerinin satış ve devir işlemleri ile bir taşınmazın tahliye sürecine ilişkin rüşvet, irtikap ve nüfuz ticareti eylemleri anlatıld",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "İkisi de altına bağlı ama sonuç farklı: 500 bin TL'de ayda 51 bin liralık fark oluştu",
+      "s": "Gram altın, 24 Kasım-23 Aralık 2026 döneminde yüzde 2,97 değer kazanırken Borsa İstanbul'da işlem gören Darphane Altın Sertifikası yüzde 7,35 geriledi. Her iki yatırım aracına ayrı ayrı 500 bin TL yatırıldığı varsayıldığında, portföy değerl",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1127,7 +1120,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 95,
+      "publish": 100,
       "other": 14
     }
   },
@@ -1229,8 +1222,8 @@
     "2026-12-23": {
       "s:Sözcü": 2,
       "g:muhalif": 4,
-      "s:Dünya": 2,
-      "g:ekonomi": 3,
+      "s:Dünya": 3,
+      "g:ekonomi": 4,
       "s:NTV": 3,
       "g:ana akım": 5,
       "s:TRT Haber": 1,
@@ -1474,7 +1467,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 20,
+        "onay": 21,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
