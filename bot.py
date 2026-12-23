@@ -230,6 +230,16 @@ def has_keyword(text: str, keywords) -> bool:
             return True
     return False
 
+# Özet/metinde de aranacak dar liste: yalnız haber dışı içerik işaretleri. Tık tuzağı kalıpları ("şok", "inanılmaz",
+# "bombası", "tanıtım", "reklam", "analiz:" ...) yalnız BAŞLIKTA aranır; özette geçmeleri düz haberi elemiyordu
+# (23.12.2026: "ABD'den çip ihracatına kısıtlama", Starship ve DHKP/C operasyonu haberleri yanlışlıkla elendi).
+SKIP_BODY_KEYWORDS = [
+    "sponsorlu", "bültene abone", "köşe yazısı", "yemek tarifi", "masterchef", "survivor",
+    "burç", "astroloji", "bölüm izle", "fragman", "indirim kataloğu", "aktüel", "canlı izle",
+    "sen seç", "oy ver",
+]
+
+
 QUESTION_CLICKBAIT_RE = re.compile(
     r"\?\s*$|\b(?:mi|mı|mu|mü)\s+(?:oldu|var|yok|tatil|belli|açıklandı|hissedildi|sallandı)\b",
     re.IGNORECASE,
@@ -1814,7 +1824,9 @@ def verify_news_relevance(article: dict) -> bool:
     if any(kw in full_l for kw in NON_NEWS_BLOCKLIST):
         print(f"Doğrulama reddi [Haber Dışı/Magazin]: {article['title']}")
         return False
-    if has_keyword(full_l, SKIP_KEYWORDS) or QUESTION_CLICKBAIT_RE.search(article["title"]):
+    title_l = (article.get("title") or "").lower()
+    if (has_keyword(title_l, SKIP_KEYWORDS) or has_keyword(full_l, SKIP_BODY_KEYWORDS)
+            or QUESTION_CLICKBAIT_RE.search(article["title"])):
         print(f"Doğrulama reddi [Tıklama Tuzağı / Soru Başlık]: {article['title']}")
         return False
     if len(article["title"].strip()) < 20:
