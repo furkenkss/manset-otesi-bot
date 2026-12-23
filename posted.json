@@ -137,16 +137,10 @@
     "https://www.aa.com.tr/tr/ekonomi/tcdd-tasimaciliktan-resmi-satis-kanallarinin-kullanilmasi-uyarisi/4168937",
     "https://www.sabah.com.tr/gundem/2026/12/23/bakan-gurlek-marmara-bolgesi-milletvekilleri-ile-bir-araya-geldi",
     "https://www.trthaber.com/haber/gundem/2026da-cevre-ve-sehircilik-yatirimlari-23-trilyon-lirayi-asti-967630.html",
-    "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-967582.html"
+    "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-967582.html",
+    "https://www.trthaber.com/haber/dunya/kuveyt-icisleri-bakanligi-ulkede-kritik-bir-tesise-yonelik-saldiri-planinin-engellendigini-acikladi-967669.html"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "TRT Haber",
-      "title": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
-      "sum": "EPDK'nın konuya ilişkin kurul kararı, Resmi Gazete'nin bugünkü sayısında yayımlandı. Buna göre, aynı kişiye ait belirli şartları taşıyan elektrik üretim tesisleri ve tüketim tesisleri aynı grup altında toplanabilecek. Böylece bu tesislerde ",
-      "d": "2026-12-23"
-    },
     {
       "category": "DÜNYA",
       "source": "NTV",
@@ -281,6 +275,13 @@
       "sum": "Tarım ve Orman Bakanı İbrahim Yumaklı, IPARD III Programı kapsamındaki destekleme ödemelerine ilişkin paylaşım yaptı. Programda 12. Başvuru Çağrı İlanı kapsamında kırsal kalkınma alanında sağlanacak desteğe ilişkin bilgi veren Yumaklı, şunl",
       "d": "2026-12-23",
       "seri": true
+    },
+    {
+      "category": "DÜNYA",
+      "source": "TRT Haber",
+      "title": "Kuveyt İçişleri Bakanlığı, ülkede kritik bir tesise yönelik saldırı planının engellendiğini açıkladı",
+      "sum": "Kuveyt Enformasyon Bakanlığınca paylaşılan açıklamada, yürütülen yoğun çalışmalar, titiz takip ve uluslararası güvenlik işbirliği sonucunda saldırı planının engellendiği, bir Kuveyt vatandaşının ise kendisine verilen görevi yerine getiremed",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -319,22 +320,22 @@
     "2026-12-23": {
       "reels": 9,
       "posts": 7,
-      "stories": 9,
+      "stories": 10,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-23T19:31:26.945218+03:00",
   "last_breaking_iso": "2026-12-23T17:16:30.450945+03:00",
-  "last_source": "Sabah",
-  "last_category": "GÜNDEM",
+  "last_source": "TRT Haber",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_out",
@@ -386,7 +387,7 @@
     "breaking-16": 1798041814.5387475,
     "1630": 1798043486.946107,
     "0700": 1798009297.8956084,
-    "1700": 1797958921.9442425,
+    "1700": 1798045319.1625786,
     "1745": 1797961889.7648728,
     "0815": 1798013813.529888,
     "breaking-18": 1797962605.3079526,
@@ -409,14 +410,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797872210.1,
-        "feed"
-      ],
-      [
-        1797872886.2,
-        "story"
-      ],
       [
         1797875432.0,
         "feed"
@@ -668,6 +661,10 @@
       [
         1798044043.0,
         "feed"
+      ],
+      [
+        1798045860.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -808,12 +805,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "15 yıllık sır perdesi... Canlı yayında gözaltına alınanlar hakkında yeni gelişme",
-      "s": "Sakarya’nın Taraklı ilçesinde 7 Aralık 2011’den bu yana kayıp olan kadınla ilgili soruşturma çerçevesinde İstanbul’da canlı yayında gözaltına alınan 6 şüpheliden diş hekimi ile kayıp kadının eşi, Geyve İlçe Jandarma Komutanlığına sevk edild",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-22",
       "t": "Avrupa ülkesi hava savunmasında Türkiye'yi tercih etti: SUNGUR'a talip oldular",
@@ -1107,6 +1098,12 @@
       "t": "Kırsal kalkınma alanında 157 projeye 2 milyar lira hibe",
       "s": "Tarım ve Orman Bakanı İbrahim Yumaklı, IPARD III Programı kapsamındaki destekleme ödemelerine ilişkin paylaşım yaptı. Programda 12. Başvuru Çağrı İlanı kapsamında kırsal kalkınma alanında sağlanacak desteğe ilişkin bilgi veren Yumaklı, şunl",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Kuveyt İçişleri Bakanlığı, ülkede kritik bir tesise yönelik saldırı planının engellendiğini açıkladı",
+      "s": "Kuveyt Enformasyon Bakanlığınca paylaşılan açıklamada, yürütülen yoğun çalışmalar, titiz takip ve uluslararası güvenlik işbirliği sonucunda saldırı planının engellendiği, bir Kuveyt vatandaşının ise kendisine verilen görevi yerine getiremed",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -1126,7 +1123,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 124,
+      "publish": 127,
       "other": 17
     }
   },
@@ -1232,8 +1229,8 @@
       "g:ekonomi": 5,
       "s:NTV": 3,
       "g:ana akım": 5,
-      "s:TRT Haber": 1,
-      "g:kamu": 2,
+      "s:TRT Haber": 2,
+      "g:kamu": 3,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 4,
       "s:CNN Türk": 1,
@@ -1497,7 +1494,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 26,
+        "onay": 27,
         "engel": 3,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
