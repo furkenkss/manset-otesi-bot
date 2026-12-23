@@ -132,7 +132,7 @@ bot.desk_review = lambda a: []
 bot.apply_neutral_title = lambda a: None
 bot.enrich_summary_from_url = lambda link, s, title="": s
 bot.verify_news_relevance = lambda a: True
-bot._publish_breaking_article = lambda art, major, data, now_tr, tk, ds: calls.append((art["title"], major)) or True
+bot._publish_breaking_article = lambda art, major, data, now_tr, tk, ds, cands=None: calls.append((art["title"], major)) or True
 os.environ["FLASH_TOPIC"] = "faiz-2026-12-22"
 data = {"urls": [], "today_items": [], "daily_counts": {}}
 assert bot.run_econ_flash(d, data, "x") is True
