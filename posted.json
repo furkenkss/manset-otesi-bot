@@ -129,16 +129,10 @@
     "https://www.cumhuriyet.com.tr/turkiye/bursa-da-okula-kesici-aletlerle-girmeye-calisan-ogrenci-tutuklandi-2567457",
     "https://www.yenisafak.com/galeri/ekonomi/ulke-benzinli-arac-satisina-veda-etti-elektrikli-otomobil-pazarinda-dengeler-degisti-4885444",
     "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasindaki-mutalaada-kiptasa-iliskin-eylemler-anlatildi/4168671",
-    "https://www.dunya.com/ekonomi/ikisi-de-altina-bagli-ama-sonuc-farkli-500-bin-tlde-ayda-51-bin-liralik-fark-olustu-haberi-851992"
+    "https://www.dunya.com/ekonomi/ikisi-de-altina-bagli-ama-sonuc-farkli-500-bin-tlde-ayda-51-bin-liralik-fark-olustu-haberi-851992",
+    "https://www.cumhuriyet.com.tr/turkiye/edirne-de-riskli-yapi-olarak-belirlenen-3-apartmanda-tahliye-2567508"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Anadolu Ajansı",
-      "title": "60 saniyede ekonomide bugün (22 Aralık 2026)",
-      "sum": "Bir bakışta ekonomide günün gelişmeleri. Halkbank’ın katkılarıyla…",
-      "d": "2026-12-22"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "ShiftDelete",
@@ -271,6 +265,13 @@
       "title": "İkisi de altına bağlı ama sonuç farklı: 500 bin TL'de ayda 51 bin liralık fark oluştu",
       "sum": "Gram altın, 24 Kasım-23 Aralık 2026 döneminde yüzde 2,97 değer kazanırken Borsa İstanbul'da işlem gören Darphane Altın Sertifikası yüzde 7,35 geriledi. Her iki yatırım aracına ayrı ayrı 500 bin TL yatırıldığı varsayıldığında, portföy değerl",
       "d": "2026-12-23"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "Edirne’de riskli yapı olarak belirlenen 3 apartmanda tahliye",
+      "sum": "Edirne’de 2019 yılında merkez Kocasinan Mahallesi, Sadık Ahmet Caddesi üzerinde bulunan Orkide, Lale ve Gül apartmanları, 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanun kapsamında riskli yapı olarak belirlendi. Sit",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -307,27 +308,27 @@
       "breaking": 4
     },
     "2026-12-23": {
-      "reels": 6,
+      "reels": 7,
       "posts": 7,
       "stories": 7,
       "breaking": 3,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-23T16:31:56.217195+03:00",
+  "last_post_iso": "2026-12-23T16:47:34.535611+03:00",
   "last_breaking_iso": "2026-12-23T12:01:51.711501+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Cumhuriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "breaking_pulse",
-  "last_motion_style": "pan_right",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -369,7 +370,7 @@
     "1300": 1798030928.299037,
     "0530": 1798003878.321862,
     "1330": 1798032716.2182343,
-    "1345": 1797947177.4881206,
+    "1345": 1798033654.5367894,
     "1415": 1797948978.7283087,
     "1500": 1797951677.7413754,
     "1545": 1797954400.9626732,
@@ -399,10 +400,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797860714.5,
-        "feed"
-      ],
       [
         1797861419.1,
         "feed"
@@ -666,6 +663,10 @@
       [
         1798033023.1,
         "feed"
+      ],
+      [
+        1798033985.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -777,16 +778,20 @@
       [
         1798033023.1,
         "i̇kisi de altına bağlı ama sonuç farklı: 500 bin tl'de ayda 51 bin liralık fark oluştu"
+      ],
+      [
+        1798033985.3,
+        "edirne’de riskli yapı olarak belirlenen 3 apartmanda tahliye"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -802,12 +807,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "402 internet sitesine erişim engeli getirildi",
-      "s": "Ankara'da jandarma tarafından 14-20 Aralık'ta yürütülen siber devriye ve açık kaynak araştırma faaliyetleri kapsamında 402 internet sitesine erişim engeli getirildi.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-21",
       "t": "AK Parti ile DEM Parti arasında 'Terörsüz Türkiye' görüşmesi",
@@ -1101,6 +1100,12 @@
       "t": "İkisi de altına bağlı ama sonuç farklı: 500 bin TL'de ayda 51 bin liralık fark oluştu",
       "s": "Gram altın, 24 Kasım-23 Aralık 2026 döneminde yüzde 2,97 değer kazanırken Borsa İstanbul'da işlem gören Darphane Altın Sertifikası yüzde 7,35 geriledi. Her iki yatırım aracına ayrı ayrı 500 bin TL yatırıldığı varsayıldığında, portföy değerl",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Edirne’de riskli yapı olarak belirlenen 3 apartmanda tahliye",
+      "s": "Edirne’de 2019 yılında merkez Kocasinan Mahallesi, Sadık Ahmet Caddesi üzerinde bulunan Orkide, Lale ve Gül apartmanları, 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanun kapsamında riskli yapı olarak belirlendi. Sit",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1120,7 +1125,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 100,
+      "publish": 108,
       "other": 14
     }
   },
@@ -1221,7 +1226,7 @@
     },
     "2026-12-23": {
       "s:Sözcü": 2,
-      "g:muhalif": 4,
+      "g:muhalif": 5,
       "s:Dünya": 3,
       "g:ekonomi": 4,
       "s:NTV": 3,
@@ -1231,7 +1236,7 @@
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 3,
       "s:CNN Türk": 1,
-      "s:Cumhuriyet": 2,
+      "s:Cumhuriyet": 3,
       "s:Hürriyet": 1,
       "s:Ekonomim": 1,
       "s:Anadolu Ajansı": 1
@@ -1467,7 +1472,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 21,
+        "onay": 22,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
