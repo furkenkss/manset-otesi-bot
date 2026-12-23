@@ -120,16 +120,10 @@
     "https://www.dunya.com/gundem/vali-gulden-asgari-ucret-firsatcilarina-uyari-denetimler-artirilacak-haberi-851960",
     "https://www.cnnturk.com/teknoloji/hdr10-gaming-bulut-oyun-dunyasina-tasiniyor-3511012",
     "https://www.cumhuriyet.com.tr/turkiye/seyir-halindeki-otomobilin-uzerinde-cocuklari-tasidi-surucuye-11-bin-tl-ceza-2567438",
-    "https://www.ekonomim.com/gundem/iyi-partli-lideri-dervisogludan-yeni-asgari-ucret-tepkisi-akli-vicdani-olan-bu-ucreti-insani-bulmuyor-haberi-939353"
+    "https://www.ekonomim.com/gundem/iyi-partli-lideri-dervisogludan-yeni-asgari-ucret-tepkisi-akli-vicdani-olan-bu-ucreti-insani-bulmuyor-haberi-939353",
+    "https://www.hurriyet.com.tr/dunya/dunyada-gizemli-salgin-endisesi-fark-edilmeden-yayiliyor-uzmanlardan-buyuk-tehlike-uyarisi-43423846"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "Hürriyet",
-      "title": "Bilim Üsküp kapılarını açtı",
-      "sum": "HABER MERKEZİ Aralık 22, 2026 13:44 T3 Vakfı, 8 ülkede 34 merkeze ulaşan Bilim Türkiye projesinin yeni merkezini Kuzey Makedonya’nın başkenti Üsküp’te açtı. T3 Vakfı Mütevelli Heyeti Başkanı Selçuk Bayraktar’ın katılımıyla açılışı yapılan B",
-      "d": "2026-12-22"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sözcü",
@@ -263,6 +257,13 @@
       "title": "Seyir halindeki otomobilin üzerinde çocukları taşıdı: Sürücüye 11 bin TL ceza",
       "sum": "Tekirdağ'da seyir halindeki otomobilin üzerinde çocukların bulunduğunu gören yurttaşlar polise ihbarda bulundu. Trafik ekiplerince durdurulan otomobilin sürücüsüne 11 bin TL para cezası uygulandı.",
       "d": "2026-12-23"
+    },
+    {
+      "category": "İLGİNÇ",
+      "source": "Hürriyet",
+      "title": "Fark edilmeden yayılıyor: Uzmanlardan 'büyük tehlike' uyarısı",
+      "sum": "HABER MERKEZİ Çin'de kaynağı henüz belirlenemeyen Orta Doğu Solunum Sendromu (MERS) vakaları, sağlık uzmanlarının endişelerini artırdı. Araştırmacılar, virüsün küresel bir salgına dönüşmesinden ziyade hastanelerde fark edilmeden yayılmasını",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -301,22 +302,22 @@
     "2026-12-23": {
       "reels": 4,
       "posts": 5,
-      "stories": 4,
+      "stories": 5,
       "breaking": 3,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-23T12:45:50.300097+03:00",
   "last_breaking_iso": "2026-12-23T12:01:51.711501+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Hürriyet",
+  "last_category": "İLGİNÇ",
   "recent_categories": [
-    "DÜNYA",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "İLGİNÇ"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "zoom_in",
@@ -353,7 +354,7 @@
     "breaking-04": 1797998519.7126918,
     "0620": 1798006910.5176387,
     "1840": 1797878475.9509575,
-    "1045": 1797961270.1773276,
+    "1045": 1798022780.8249028,
     "1100": 1797937430.9141033,
     "1115": 1797938172.5116804,
     "breaking-11": 1797852316.5057926,
@@ -647,6 +648,10 @@
       [
         1798019424.8,
         "feed"
+      ],
+      [
+        1798023160.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -657,8 +662,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798018300.8,
-      "usage": 31,
+      "ts": 1798022780.3,
+      "usage": 33,
       "total": 100
     },
     "feed_pauses": [
@@ -783,12 +788,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "İçişleri Bakanlığı personel alımı sonuçları sorgulama ekranı: 1170 sözleşmeli personel alımı sonuçları açıklandı",
-      "s": "İçişleri Bakanlığı'nın teşkilatlarında görevlendirmek üzere açtığı 1170 personel alımı için başvuru süreci 18 Aralık'ta sona ermişti. İçişleri Bakanlığı 1170 personel alımı sonuçları erişime açıldı. Adayların KPSS puanları ve tercihleri doğ",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-21",
       "t": "Yerli meteoroloji platformu dünyanın hava durumu verilerini haritaya taşıyor",
@@ -1082,6 +1081,12 @@
       "t": "Seyir halindeki otomobilin üzerinde çocukları taşıdı: Sürücüye 11 bin TL ceza",
       "s": "Tekirdağ'da seyir halindeki otomobilin üzerinde çocukların bulunduğunu gören yurttaşlar polise ihbarda bulundu. Trafik ekiplerince durdurulan otomobilin sürücüsüne 11 bin TL para cezası uygulandı.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Fark edilmeden yayılıyor: Uzmanlardan 'büyük tehlike' uyarısı",
+      "s": "HABER MERKEZİ Çin'de kaynağı henüz belirlenemeyen Orta Doğu Solunum Sendromu (MERS) vakaları, sağlık uzmanlarının endişelerini artırdı. Araştırmacılar, virüsün küresel bir salgına dönüşmesinden ziyade hastanelerde fark edilmeden yayılmasını",
+      "c": "İLGİNÇ"
     }
   ],
   "meta_api_calls": {
@@ -1101,8 +1106,8 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 67,
-      "other": 11
+      "publish": 70,
+      "other": 12
     }
   },
   "original_content": {
@@ -1206,13 +1211,14 @@
       "s:Dünya": 2,
       "g:ekonomi": 2,
       "s:NTV": 3,
-      "g:ana akım": 4,
+      "g:ana akım": 5,
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:Yeni Şafak": 1,
       "g:hükümete yakın": 1,
       "s:CNN Türk": 1,
-      "s:Cumhuriyet": 1
+      "s:Cumhuriyet": 1,
+      "s:Hürriyet": 1
     }
   },
   "video_specials": {
@@ -1423,7 +1429,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 14,
+        "onay": 15,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
