@@ -126,16 +126,10 @@
     "https://www.ekonomim.com/ekonomi/paribuda-sicak-cuzdanlardan-cikarilan-miktar-belli-oldu-136-milyon-dolarin-tamami-karsilanacak-haberi-939374",
     "https://medyascope.tv/2026/12/23/erdogan-imamoglunun-ikinci-kez-diplomasini-hedef-aldi-birileri-tezgahtan-paketleyip-kargoyla-gondermis/",
     "https://tr.euronews.com/2026/12/23/erdogan-imamoglunu-hedef-aldi-tezgahtan-bir-diploma-gonderilmis",
-    "https://www.cumhuriyet.com.tr/turkiye/bursa-da-okula-kesici-aletlerle-girmeye-calisan-ogrenci-tutuklandi-2567457"
+    "https://www.cumhuriyet.com.tr/turkiye/bursa-da-okula-kesici-aletlerle-girmeye-calisan-ogrenci-tutuklandi-2567457",
+    "https://www.yenisafak.com/galeri/ekonomi/ulke-benzinli-arac-satisina-veda-etti-elektrikli-otomobil-pazarinda-dengeler-degisti-4885444"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Manşet Ötesi",
-      "title": "2027 asgari ücreti net 36.521 TL oldu",
-      "sum": "2027'de geçerli olacak asgari ücret net 36.521 TL olarak açıklandı. Zam oranı %30.",
-      "d": "2026-12-22"
-    },
     {
       "category": "EKONOMİ",
       "source": "Sabah",
@@ -269,6 +263,13 @@
       "title": "Bursa'da okula kesici aletlerle girmeye çalışan öğrenci tutuklandı",
       "sum": "Yıldırım ilçesinde beline bantladığı bıçaklar ve çantasındaki satırla ilkokula girmeye çalışan 14 yaşındaki lise öğrencisi A.U., okul güvenlik görevlisinin müdahalesiyle yakalandı. Polis ekiplerince gözaltına alınan öğrenci, çıkarıldığı mah",
       "d": "2026-12-23"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "Ülke benzinli araç satışına veda etti: Elektrikli otomobil pazarında dengeler değişti",
+      "sum": "Avrupa'da elektrikli otomobillere geçiş hız kazanırken Danimarka, otomotiv pazarında dikkat çeken bir başarıya imza attı. Norveç'in ardından elektrikli araç dönüşümünde öne çıkan ülkeler arasına giren Danimarka, 2030 yılı için belirlediği h",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -305,27 +306,27 @@
       "breaking": 4
     },
     "2026-12-23": {
-      "reels": 5,
+      "reels": 6,
       "posts": 6,
       "stories": 6,
       "breaking": 3,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-23T14:15:49.699620+03:00",
+  "last_post_iso": "2026-12-23T15:31:10.879011+03:00",
   "last_breaking_iso": "2026-12-23T12:01:51.711501+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "İLGİNÇ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "night_news",
-  "last_motion_style": "pan_left",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -383,7 +384,7 @@
     "0930": 1798018301.3047762,
     "0945": 1798019150.3009064,
     "breaking-20": 1797969713.275594,
-    "1230": 1797942666.160141,
+    "1230": 1798029070.880013,
     "breaking-22": 1797976926.3693047,
     "1530": 1797973193.7556767,
     "breaking-06": 1798005751.915617,
@@ -397,10 +398,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797855850.7,
-        "feed"
-      ],
       [
         1797858811.9,
         "story"
@@ -664,6 +661,10 @@
       [
         1798026630.7,
         "story"
+      ],
+      [
+        1798029405.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -696,10 +697,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797938821.5,
-        "suudi arabistan ve yemen'i hedef alan saldırılar: ak parti sözcüsü çelik'ten kınama"
-      ],
       [
         1797943318.7,
         "teb sendikasyon kredisini yükseltti"
@@ -779,16 +776,20 @@
       [
         1798025162.6,
         "paribu'da sıcak cüzdanlardan çıkarılan miktar belli oldu: 13,6 milyon doların tamamı karşılanacak"
+      ],
+      [
+        1798029405.4,
+        "ülke benzinli araç satışına veda etti: elektrikli otomobil pazarında dengeler değişti"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -804,12 +805,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "Ocak 2027 emekli zammı için ilk oranlar cepte: SSK, Bağ-Kur ve memur emeklisinin yeni zam tablosu",
-      "s": "Emekli maaş zammı Ocak 2027 oranları için ilk veri TÜİK'ten geldi; SSK ve Bağ-Kur emeklileri yüzde 9,49'u, memur emeklileri ise yüzde 7,44'ü şimdiden garantiledi. Gözler 4 Ocak'ta netleşecek kesin rakamlara ve Bakan Vedat Işıkhan'ın sinyali",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-21",
       "t": "3 kilo 315 gram esrar ele geçirildi: 1 kişi tutuklandı",
@@ -1103,6 +1098,12 @@
       "t": "Bursa'da okula kesici aletlerle girmeye çalışan öğrenci tutuklandı",
       "s": "Yıldırım ilçesinde beline bantladığı bıçaklar ve çantasındaki satırla ilkokula girmeye çalışan 14 yaşındaki lise öğrencisi A.U., okul güvenlik görevlisinin müdahalesiyle yakalandı. Polis ekiplerince gözaltına alınan öğrenci, çıkarıldığı mah",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Ülke benzinli araç satışına veda etti: Elektrikli otomobil pazarında dengeler değişti",
+      "s": "Avrupa'da elektrikli otomobillere geçiş hız kazanırken Danimarka, otomotiv pazarında dikkat çeken bir başarıya imza attı. Norveç'in ardından elektrikli araç dönüşümünde öne çıkan ülkeler arasına giren Danimarka, 2030 yılı için belirlediği h",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1122,7 +1123,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 87,
+      "publish": 92,
       "other": 13
     }
   },
@@ -1230,8 +1231,8 @@
       "g:ana akım": 5,
       "s:TRT Haber": 1,
       "g:kamu": 1,
-      "s:Yeni Şafak": 2,
-      "g:hükümete yakın": 2,
+      "s:Yeni Şafak": 3,
+      "g:hükümete yakın": 3,
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 2,
       "s:Hürriyet": 1,
@@ -1468,7 +1469,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 18,
+        "onay": 19,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
