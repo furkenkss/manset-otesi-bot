@@ -116,16 +116,10 @@
     "https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html",
     "https://www.ntv.com.tr/dunya/guney-korede-kriz-cikaran-karar-merkez-bankasi-dahil-174-kamu-kurumu-baskentten-suruluyor-1756843",
     "https://www.yenisafak.com/ekonomi/emekli-promosyonu-40-bin-tl-isa-karakas-banka-degistirme-uyarisi-4885343",
-    "https://www.ntv.com.tr/turkiye/konyada-coken-binada-can-kaybi-3e-yukseldi-1756870"
+    "https://www.ntv.com.tr/turkiye/konyada-coken-binada-can-kaybi-3e-yukseldi-1756870",
+    "https://www.dunya.com/gundem/vali-gulden-asgari-ucret-firsatcilarina-uyari-denetimler-artirilacak-haberi-851960"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Euronews Türkçe",
-      "title": "Belgrad Belediye Başkanı, mal varlığını beyan etmediği nedeniyle gözaltına alındı",
-      "sum": "Belgrad Belediye Başkanı Aleksandar Sapic, İtalya'daki gayrimenkulü ve banka hesaplarındaki paraları mal varlığı beyanında bildirmediği şüphesiyle gözaltına alındı. Gelişme, eski Sırbistan Başbakanı Milos Vucevic'in gözaltına alınmasından b",
-      "d": "2026-12-22"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sözcü",
@@ -259,6 +253,13 @@
       "title": "Konya'da çöken binada can kaybı 3'e yükseldi",
       "sum": "Konya'nın Karatay ilçesinde bir kısmı çöken 6 katlı binada yaşamını yitirenlerin sayısı 3'e yükseldi.",
       "d": "2026-12-23"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Vali Gül'den asgari ücret fırsatçılarına uyarı: Denetimler artırılacak",
+      "sum": "İstanbul Valisi Davut Gül, ramazan ayı hazırlıkları kapsamında esnaf ve iş dünyasıyla işbirliği içerisinde sektörlerin imkanlarına göre yüzde 10 ila yüzde 30 indirim kampanyaları düzenleyeceklerini, asgari ücret artışını fırsat görerek haks",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -296,26 +297,26 @@
     },
     "2026-12-23": {
       "reels": 3,
-      "posts": 4,
+      "posts": 5,
       "stories": 3,
-      "breaking": 2,
+      "breaking": 3,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-23T11:31:07.871185+03:00",
-  "last_breaking_iso": "2026-12-23T10:31:49.948868+03:00",
-  "last_source": "NTV",
-  "last_category": "GÜNDEM",
+  "last_post_iso": "2026-12-23T12:01:51.711501+03:00",
+  "last_breaking_iso": "2026-12-23T12:01:51.711501+03:00",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
+    "DÜNYA",
+    "EKONOMİ",
+    "DÜNYA",
+    "EKONOMİ",
     "GÜNDEM",
-    "DÜNYA",
-    "EKONOMİ",
-    "DÜNYA",
-    "EKONOMİ",
-    "GÜNDEM"
+    "EKONOMİ"
   ],
-  "last_music_style": "morning_bright",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "world_ambient",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -383,7 +384,8 @@
     "breaking-12": 1797941564.9797888,
     "breaking-14": 1797948122.2619588,
     "1715": 1797976629.6358824,
-    "0730": 1798011109.949987
+    "0730": 1798011109.949987,
+    "0900": 1798016511.7123199
   },
   "account_guard": {
     "log": [
@@ -630,6 +632,10 @@
       [
         1798015059.1,
         "feed"
+      ],
+      [
+        1798017198.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -662,10 +668,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797928730.4,
-        "son 30 günde dolar ve euro • 11:37"
-      ],
       [
         1797938013.8,
         "bakan kacır: ‘made in türkiye’yi kapsamayan ‘made in europe’ eksik kalır"
@@ -737,16 +739,20 @@
       [
         1798015059.1,
         "konya'da çöken binada can kaybı 3'e yükseldi"
+      ],
+      [
+        1798017198.6,
+        "vali gül'den asgari ücret fırsatçılarına uyarı: denetimler artırılacak"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -762,12 +768,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "2 bin 400 yıllık antik kentte tarihi mezarlar çöple doldu",
-      "s": "Antalya'da UNESCO Dünya Mirası Geçici Listesi'nde yer alan Simena Antik Kenti'nde, Likya uygarlığından kalan tarihi mezarlar ziyaretçilerin bıraktığı çöplerle doldu.",
-      "c": "İLGİNÇ"
-    },
     {
       "d": "2026-12-21",
       "t": "Muradiye (Van): 5,4 büyüklüğünde deprem",
@@ -1061,6 +1061,12 @@
       "t": "Konya'da çöken binada can kaybı 3'e yükseldi",
       "s": "Konya'nın Karatay ilçesinde bir kısmı çöken 6 katlı binada yaşamını yitirenlerin sayısı 3'e yükseldi.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Vali Gül'den asgari ücret fırsatçılarına uyarı: Denetimler artırılacak",
+      "s": "İstanbul Valisi Davut Gül, ramazan ayı hazırlıkları kapsamında esnaf ve iş dünyasıyla işbirliği içerisinde sektörlerin imkanlarına göre yüzde 10 ila yüzde 30 indirim kampanyaları düzenleyeceklerini, asgari ücret artışını fırsat görerek haks",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1080,7 +1086,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 52,
+      "publish": 59,
       "other": 10
     }
   },
@@ -1182,8 +1188,8 @@
     "2026-12-23": {
       "s:Sözcü": 2,
       "g:muhalif": 2,
-      "s:Dünya": 1,
-      "g:ekonomi": 1,
+      "s:Dünya": 2,
+      "g:ekonomi": 2,
       "s:NTV": 3,
       "g:ana akım": 3,
       "s:TRT Haber": 1,
@@ -1400,7 +1406,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 11,
+        "onay": 12,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
