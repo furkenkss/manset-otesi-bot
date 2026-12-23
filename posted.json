@@ -139,16 +139,11 @@
     "https://www.trthaber.com/haber/gundem/2026da-cevre-ve-sehircilik-yatirimlari-23-trilyon-lirayi-asti-967630.html",
     "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-967582.html",
     "https://www.trthaber.com/haber/dunya/kuveyt-icisleri-bakanligi-ulkede-kritik-bir-tesise-yonelik-saldiri-planinin-engellendigini-acikladi-967669.html",
-    "https://www.aa.com.tr/tr/gundem/turk-devletleri-teskilatina-iliskin-anlasmanin-onaylanmasinin-uygun-bulunduguna-dair-kanun-teklifi-tbmmde-kabul-edildi/4169017"
+    "https://www.aa.com.tr/tr/gundem/turk-devletleri-teskilatina-iliskin-anlasmanin-onaylanmasinin-uygun-bulunduguna-dair-kanun-teklifi-tbmmde-kabul-edildi/4169017",
+    "https://www.yenisafak.com/video/gundem/vanda-depreme-namaz-kilarken-yakalandilar-yeni-goruntuler-ortaya-cikti-4885527",
+    "https://www.sabah.com.tr/gundem/2026/12/23/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "Emekli promosyonunda 40 bin TL detayı: Uzman isimden banka değiştireceklere uyarı",
-      "sum": "Emekli banka promosyonlarında rekabet devam ederken bankaların sunduğu kampanyalarda toplam kazanç 40 bin TL seviyesine kadar yükseldi. Emekli maaşını başka bankaya taşımayı düşünen vatandaşlar güncel promosyon tutarlarını araştırırken SGK ",
-      "d": "2026-12-23"
-    },
     {
       "category": "GÜNDEM",
       "source": "NTV",
@@ -283,6 +278,13 @@
       "title": "Türk Devletleri Teşkilatı'na ilişkin anlaşmanın onaylanmasının uygun bulunduğuna dair kanun teklifi TBMM'de kabul edildi",
       "sum": "TBMM Genel Kurulunda, Türk Devletleri Teşkilatı Sivil Koruma Mekanizmasının Kurulmasına İlişkin Anlaşmanın Onaylanmasının Uygun Bulunduğuna Dair Kanun Teklifi kabul edildi.",
       "d": "2026-12-23"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sabah",
+      "title": "Bakan Fidan, bazı büyükelçilikler için yeni görevleri tebliğ etti",
+      "sum": "Diplomatik kaynaklardan edinilen bilgiye göre, Bakan Fidan, Türkiye'nin dış temsilciliklerinde görev alacak ve büyükelçilik yapacak isimlere yeni görevlerini bildirdi.",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -321,21 +323,21 @@
     "2026-12-23": {
       "reels": 10,
       "posts": 7,
-      "stories": 10,
+      "stories": 11,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-23T20:47:23.751054+03:00",
   "last_breaking_iso": "2026-12-23T17:16:30.450945+03:00",
-  "last_source": "Anadolu Ajansı",
+  "last_source": "Sabah",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
@@ -393,7 +395,7 @@
     "0815": 1798013813.529888,
     "breaking-18": 1798048927.9518313,
     "0830": 1798014667.8723567,
-    "1815": 1797963390.9440126,
+    "1815": 1798049809.968108,
     "0930": 1798018301.3047762,
     "0945": 1798019150.3009064,
     "breaking-20": 1797969713.275594,
@@ -411,10 +413,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797877274.3,
-        "feed"
-      ],
       [
         1797877872.1,
         "story"
@@ -662,6 +660,10 @@
       [
         1798048320.3,
         "feed"
+      ],
+      [
+        1798050252.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -798,12 +800,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "Konya'da 5 katlı bina çöktü",
-      "s": "Konya'da 5 katlı bir bina çöktü. Bölgede arama kurtarma çalışması yapılıyor.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-22",
       "t": "Sağlık Bakanlığı 8 bin 939 işçi alacak",
@@ -1097,6 +1093,12 @@
       "t": "Türk Devletleri Teşkilatı'na ilişkin anlaşmanın onaylanmasının uygun bulunduğuna dair kanun teklifi TBMM'de kabul edildi",
       "s": "TBMM Genel Kurulunda, Türk Devletleri Teşkilatı Sivil Koruma Mekanizmasının Kurulmasına İlişkin Anlaşmanın Onaylanmasının Uygun Bulunduğuna Dair Kanun Teklifi kabul edildi.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Bakan Fidan, bazı büyükelçilikler için yeni görevleri tebliğ etti",
+      "s": "Diplomatik kaynaklardan edinilen bilgiye göre, Bakan Fidan, Türkiye'nin dış temsilciliklerinde görev alacak ve büyükelçilik yapacak isimlere yeni görevlerini bildirdi.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1116,7 +1118,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 131,
+      "publish": 134,
       "other": 18
     }
   },
@@ -1225,14 +1227,14 @@
       "s:TRT Haber": 2,
       "g:kamu": 4,
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 4,
+      "g:hükümete yakın": 5,
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 3,
       "s:Hürriyet": 1,
       "s:Ekonomim": 2,
       "s:Anadolu Ajansı": 2,
       "s:Webrazzi": 1,
-      "s:Sabah": 1
+      "s:Sabah": 2
     }
   },
   "video_specials": {
@@ -1487,8 +1489,8 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 28,
-        "engel": 3,
+        "onay": 29,
+        "engel": 4,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
         }
