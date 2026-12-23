@@ -132,16 +132,10 @@
     "https://www.dunya.com/ekonomi/ikisi-de-altina-bagli-ama-sonuc-farkli-500-bin-tlde-ayda-51-bin-liralik-fark-olustu-haberi-851992",
     "https://www.cumhuriyet.com.tr/turkiye/edirne-de-riskli-yapi-olarak-belirlenen-3-apartmanda-tahliye-2567508",
     "https://www.bloomberght.com/s-p-den-asgari-ucret-aciklamasi-3798634",
-    "https://www.ekonomim.com/dunya/belcika-2027de-izlandaya-6-f-35-savas-ucagi-gonderecek-haberi-939414"
+    "https://www.ekonomim.com/dunya/belcika-2027de-izlandaya-6-f-35-savas-ucagi-gonderecek-haberi-939414",
+    "https://webrazzi.com/2026/12/23/openai-yapay-zeka-arastirmalarinda-guvenlik-onayini-zorunlu-hale-getirdi/"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sözcü",
-      "title": "2027 asgari ücretin işverene maliyeti belli oldu",
-      "sum": "Çalışma ve Sosyal Güvenlik Bakanlığı Çalışma Genel Müdürlüğü 2027 yılı asgari ücret hesaplama tablosunu paylaştı. Buna göre, yeni yılda geçerli olacak asgari ücretin brüt tutarı 42 bin 966 lira, net tutarı ise 36 bin 521,10 lira olarak beli",
-      "d": "2026-12-22"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -274,6 +268,13 @@
       "title": "Belçika, 2027’de İzlanda’ya 6 F-35 savaş uçağı gönderecek",
       "sum": "Belçika Bakanlar Kurulu, 2027 yılı askeri operasyon planını kabul ederek İzlanda’ya 6 F-35 konuşlandırılmasını kararlaştırdı; adım, ABD’nin ilave uçak alımı konusundaki baskılarının gölgesinde atıldı.",
       "d": "2026-12-23"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "Webrazzi",
+      "title": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
+      "sum": "OpenAI, yapay zeka modellerinin geliştirilmesi ve kullanıma sunulması sürecinde uyguladığı güvenlik önlemlerine dair yeni detaylar paylaştı. Şirket, yapay zeka modellerinin çıkarım (inference) yaptığı tüm araştırma çalışmalarının onaylanmış",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -310,24 +311,24 @@
       "breaking": 4
     },
     "2026-12-23": {
-      "reels": 7,
+      "reels": 8,
       "posts": 7,
       "stories": 8,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-23T16:47:34.535611+03:00",
+  "last_post_iso": "2026-12-23T18:01:29.683001+03:00",
   "last_breaking_iso": "2026-12-23T17:16:30.450945+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "GÜNDEM",
+  "last_source": "Webrazzi",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_out",
@@ -374,7 +375,7 @@
     "1330": 1798032716.2182343,
     "1345": 1798033654.5367894,
     "1415": 1798035390.4519799,
-    "1500": 1797951677.7413754,
+    "1500": 1798038089.6841612,
     "1545": 1797954400.9626732,
     "breaking-16": 1797955313.3005066,
     "1630": 1797957088.962668,
@@ -402,10 +403,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797865734.9,
-        "feed"
-      ],
       [
         1797867140.8,
         "feed"
@@ -665,6 +662,10 @@
       [
         1798035845.3,
         "story"
+      ],
+      [
+        1798038678.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -697,14 +698,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797947723.6,
-        "2027 asgari ücrette 3. toplantı başladı: milyonlarca çalışanın gözü çıkacak rakamda"
-      ],
-      [
-        1797951940.7,
-        "bilim üsküp kapılarını açtı"
-      ],
       [
         1797957661.9,
         "1. 2027 asgari ücreti belirlemek için asgari ücret tespit komisyonu'nun 3. toplantısı başladı."
@@ -780,16 +773,20 @@
       [
         1798033985.3,
         "edirne’de riskli yapı olarak belirlenen 3 apartmanda tahliye"
+      ],
+      [
+        1798038678.3,
+        "openai, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -805,12 +802,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "I İBB Davası'nda gelişme: 134 ayrı eylem. İmamoğlu için istenen ceza belli oldu",
-      "s": "Son Dakika Haberleri... İBB Davası kapsamında tutuklu bulunan Ekrem İmamoğlu hakkında 134 ayrı suçtan hapis cezası istendi. Devamı için tıklayınız",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-21",
       "t": "İBB yolsuzluk davasında mütalaa verildi",
@@ -1104,6 +1095,12 @@
       "t": "Belçika, 2027’de İzlanda’ya 6 F-35 savaş uçağı gönderecek",
       "s": "Belçika Bakanlar Kurulu, 2027 yılı askeri operasyon planını kabul ederek İzlanda’ya 6 F-35 konuşlandırılmasını kararlaştırdı; adım, ABD’nin ilave uçak alımı konusundaki baskılarının gölgesinde atıldı.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
+      "s": "OpenAI, yapay zeka modellerinin geliştirilmesi ve kullanıma sunulması sürecinde uyguladığı güvenlik önlemlerine dair yeni detaylar paylaştı. Şirket, yapay zeka modellerinin çıkarım (inference) yaptığı tüm araştırma çalışmalarının onaylanmış",
+      "c": "TEKNOLOJİ"
     }
   ],
   "meta_api_calls": {
@@ -1123,7 +1120,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 111,
+      "publish": 116,
       "other": 15
     }
   },
@@ -1237,7 +1234,8 @@
       "s:Cumhuriyet": 3,
       "s:Hürriyet": 1,
       "s:Ekonomim": 2,
-      "s:Anadolu Ajansı": 1
+      "s:Anadolu Ajansı": 1,
+      "s:Webrazzi": 1
     }
   },
   "video_specials": {
@@ -1437,6 +1435,26 @@
       "author": "",
       "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-23T15:11:18Z",
+      "context": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
+      "provider": "pixabay",
+      "id": "14900",
+      "page_url": "https://pixabay.com/videos/id-14900/",
+      "author": "cipnt",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-23T15:11:18Z",
+      "context": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
+      "provider": "pixabay",
+      "id": "45903",
+      "page_url": "https://pixabay.com/videos/id-45903/",
+      "author": "MotionVision",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -1457,7 +1475,9 @@
     "pixabay:597",
     "pixabay:148596",
     "pixabay:191304",
-    "coverr:5JGfqvdxkD"
+    "coverr:5JGfqvdxkD",
+    "pixabay:14900",
+    "pixabay:45903"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1470,7 +1490,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 23,
+        "onay": 24,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
