@@ -138,16 +138,10 @@
     "https://www.sabah.com.tr/gundem/2026/12/23/bakan-gurlek-marmara-bolgesi-milletvekilleri-ile-bir-araya-geldi",
     "https://www.trthaber.com/haber/gundem/2026da-cevre-ve-sehircilik-yatirimlari-23-trilyon-lirayi-asti-967630.html",
     "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-967582.html",
-    "https://www.trthaber.com/haber/dunya/kuveyt-icisleri-bakanligi-ulkede-kritik-bir-tesise-yonelik-saldiri-planinin-engellendigini-acikladi-967669.html"
+    "https://www.trthaber.com/haber/dunya/kuveyt-icisleri-bakanligi-ulkede-kritik-bir-tesise-yonelik-saldiri-planinin-engellendigini-acikladi-967669.html",
+    "https://www.aa.com.tr/tr/gundem/turk-devletleri-teskilatina-iliskin-anlasmanin-onaylanmasinin-uygun-bulunduguna-dair-kanun-teklifi-tbmmde-kabul-edildi/4169017"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "NTV",
-      "title": "Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor",
-      "sum": "Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor Altyapı ve Ulaştırma Bakanlığı bugün yaptığı açıklamada,",
-      "d": "2026-12-23"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -282,6 +276,13 @@
       "title": "Kuveyt İçişleri Bakanlığı, ülkede kritik bir tesise yönelik saldırı planının engellendiğini açıkladı",
       "sum": "Kuveyt Enformasyon Bakanlığınca paylaşılan açıklamada, yürütülen yoğun çalışmalar, titiz takip ve uluslararası güvenlik işbirliği sonucunda saldırı planının engellendiği, bir Kuveyt vatandaşının ise kendisine verilen görevi yerine getiremed",
       "d": "2026-12-23"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Türk Devletleri Teşkilatı'na ilişkin anlaşmanın onaylanmasının uygun bulunduğuna dair kanun teklifi TBMM'de kabul edildi",
+      "sum": "TBMM Genel Kurulunda, Türk Devletleri Teşkilatı Sivil Koruma Mekanizmasının Kurulmasına İlişkin Anlaşmanın Onaylanmasının Uygun Bulunduğuna Dair Kanun Teklifi kabul edildi.",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -318,27 +319,27 @@
       "breaking": 4
     },
     "2026-12-23": {
-      "reels": 9,
+      "reels": 10,
       "posts": 7,
       "stories": 10,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-23T19:31:26.945218+03:00",
+  "last_post_iso": "2026-12-23T20:47:23.751054+03:00",
   "last_breaking_iso": "2026-12-23T17:16:30.450945+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "DÜNYA",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "tech_synth",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -388,7 +389,7 @@
     "1630": 1798043486.946107,
     "0700": 1798009297.8956084,
     "1700": 1798045319.1625786,
-    "1745": 1797961889.7648728,
+    "1745": 1798048044.3102937,
     "0815": 1798013813.529888,
     "breaking-18": 1797962605.3079526,
     "0830": 1798014667.8723567,
@@ -410,10 +411,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797875432.0,
-        "feed"
-      ],
       [
         1797876084.0,
         "story"
@@ -665,6 +662,10 @@
       [
         1798045860.1,
         "story"
+      ],
+      [
+        1798048320.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -675,7 +676,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798044390.3,
+      "ts": 1798048043.8,
       "usage": 33,
       "total": 100
     },
@@ -697,14 +698,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797957661.9,
-        "1. 2027 asgari ücreti belirlemek için asgari ücret tespit komisyonu'nun 3. toplantısı başladı."
-      ],
-      [
-        1797961824.2,
-        "son daki̇ka: 2027 asgari ücreti net 36.521 tl oldu."
-      ],
       [
         1797962542.6,
         "son 24 saatte 5 deprem"
@@ -780,16 +773,20 @@
       [
         1798044043.0,
         "1. kentsel dönüşüme 2026 yılında 887 milyar lira kaynak ayrıldı. yüzyılın konut projesi kapsamında i̇stanbul'da 1.071 kiralık sosyal konut tamamlandı."
+      ],
+      [
+        1798048320.3,
+        "türk devletleri teşkilatı'na ilişkin anlaşmanın onaylanmasının uygun bulunduğuna dair kanun teklifi tbmm'de kabul edildi"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -805,12 +802,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "Avrupa ülkesi hava savunmasında Türkiye'yi tercih etti: SUNGUR'a talip oldular",
-      "s": "ROKETSAN'ın geliştirdiği SUNGUR hava savunma sistemine Slovakya talip oldu. Slovakya, Türkiye'den 40 taşınabilir hava savunma sistemi almayı planlarken, tedarikin yaklaşık 70 milyon avroya mal olması bekleniyor.",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-22",
       "t": "Konya'da 5 katlı bina çöktü",
@@ -1104,6 +1095,12 @@
       "t": "Kuveyt İçişleri Bakanlığı, ülkede kritik bir tesise yönelik saldırı planının engellendiğini açıkladı",
       "s": "Kuveyt Enformasyon Bakanlığınca paylaşılan açıklamada, yürütülen yoğun çalışmalar, titiz takip ve uluslararası güvenlik işbirliği sonucunda saldırı planının engellendiği, bir Kuveyt vatandaşının ise kendisine verilen görevi yerine getiremed",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Türk Devletleri Teşkilatı'na ilişkin anlaşmanın onaylanmasının uygun bulunduğuna dair kanun teklifi TBMM'de kabul edildi",
+      "s": "TBMM Genel Kurulunda, Türk Devletleri Teşkilatı Sivil Koruma Mekanizmasının Kurulmasına İlişkin Anlaşmanın Onaylanmasının Uygun Bulunduğuna Dair Kanun Teklifi kabul edildi.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1123,8 +1120,8 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 127,
-      "other": 17
+      "publish": 131,
+      "other": 18
     }
   },
   "original_content": {
@@ -1230,14 +1227,14 @@
       "s:NTV": 3,
       "g:ana akım": 5,
       "s:TRT Haber": 2,
-      "g:kamu": 3,
+      "g:kamu": 4,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 4,
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 3,
       "s:Hürriyet": 1,
       "s:Ekonomim": 2,
-      "s:Anadolu Ajansı": 1,
+      "s:Anadolu Ajansı": 2,
       "s:Webrazzi": 1,
       "s:Sabah": 1
     }
@@ -1494,7 +1491,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 27,
+        "onay": 28,
         "engel": 3,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
@@ -1524,6 +1521,10 @@
       [
         1798044076.0,
         "1576255644336223"
+      ],
+      [
+        1798048353.7,
+        "1880559149634892"
       ]
     ]
   }
