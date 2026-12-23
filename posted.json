@@ -141,16 +141,10 @@
     "https://www.trthaber.com/haber/dunya/kuveyt-icisleri-bakanligi-ulkede-kritik-bir-tesise-yonelik-saldiri-planinin-engellendigini-acikladi-967669.html",
     "https://www.aa.com.tr/tr/gundem/turk-devletleri-teskilatina-iliskin-anlasmanin-onaylanmasinin-uygun-bulunduguna-dair-kanun-teklifi-tbmmde-kabul-edildi/4169017",
     "https://www.yenisafak.com/video/gundem/vanda-depreme-namaz-kilarken-yakalandilar-yeni-goruntuler-ortaya-cikti-4885527",
-    "https://www.sabah.com.tr/gundem/2026/12/23/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti"
+    "https://www.sabah.com.tr/gundem/2026/12/23/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti",
+    "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-23-aralik-2026/4168674"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "NTV",
-      "title": "Konya'da çöken binada can kaybı 3'e yükseldi",
-      "sum": "Konya'nın Karatay ilçesinde bir kısmı çöken 6 katlı binada yaşamını yitirenlerin sayısı 3'e yükseldi.",
-      "d": "2026-12-23"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -285,6 +279,13 @@
       "title": "Bakan Fidan, bazı büyükelçilikler için yeni görevleri tebliğ etti",
       "sum": "Diplomatik kaynaklardan edinilen bilgiye göre, Bakan Fidan, Türkiye'nin dış temsilciliklerinde görev alacak ve büyükelçilik yapacak isimlere yeni görevlerini bildirdi.",
       "d": "2026-12-23"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "60 saniyede ekonomide bugün (23 Aralık 2026)",
+      "sum": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -321,24 +322,24 @@
       "breaking": 4
     },
     "2026-12-23": {
-      "reels": 10,
+      "reels": 11,
       "posts": 8,
       "stories": 12,
       "breaking": 4,
       "originals": 2
     }
   },
-  "last_post_iso": "2026-12-23T20:47:23.751054+03:00",
+  "last_post_iso": "2026-12-23T22:03:40.378683+03:00",
   "last_breaking_iso": "2026-12-23T17:16:30.450945+03:00",
-  "last_source": "Sabah",
-  "last_category": "GÜNDEM",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -368,7 +369,7 @@
   ],
   "daily_report_sent": "2026-12-22",
   "run_slots": {
-    "1900": 1797966113.647232,
+    "1900": 1798052621.1203825,
     "1930": 1797968004.9096448,
     "2010": 1797970302.8940241,
     "2045": 1797972410.7315118,
@@ -669,6 +670,10 @@
       [
         1798051596.9,
         "story"
+      ],
+      [
+        1798052889.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -679,7 +684,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798048043.8,
+      "ts": 1798052620.4,
       "usage": 33,
       "total": 100
     },
@@ -780,16 +785,20 @@
       [
         1798051466.0,
         "tek bir ülke kararı nasıl durdurabilir?"
+      ],
+      [
+        1798052889.6,
+        "60 saniyede ekonomide bugün (23 aralık 2026)"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -805,12 +814,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "Sağlık Bakanlığı 8 bin 939 işçi alacak",
-      "s": "Sağlık Bakanlığı bünyesinde istihdam edilecek 8 bin 939 sürekli işçi için başvurular 22-28 Aralık 2026 tarihleri arasında İŞKUR üzerinden alınacak. Alımlar temizlik, güvenlik ve klinik destek elemanı kadrolarında gerçekleştirilecek.",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-22",
       "t": "Kahreden tesadüf: Enkaz altındaki aile Kahramanmaraş depreminden son anda kurtularak Konya'ya yerleşti",
@@ -1104,6 +1107,12 @@
       "t": "Bakan Fidan, bazı büyükelçilikler için yeni görevleri tebliğ etti",
       "s": "Diplomatik kaynaklardan edinilen bilgiye göre, Bakan Fidan, Türkiye'nin dış temsilciliklerinde görev alacak ve büyükelçilik yapacak isimlere yeni görevlerini bildirdi.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "60 saniyede ekonomide bugün (23 Aralık 2026)",
+      "s": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1123,8 +1132,8 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 146,
-      "other": 20
+      "publish": 151,
+      "other": 21
     }
   },
   "original_content": {
@@ -1232,14 +1241,14 @@
       "s:NTV": 3,
       "g:ana akım": 5,
       "s:TRT Haber": 2,
-      "g:kamu": 4,
+      "g:kamu": 5,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 5,
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 3,
       "s:Hürriyet": 1,
       "s:Ekonomim": 2,
-      "s:Anadolu Ajansı": 2,
+      "s:Anadolu Ajansı": 3,
       "s:Webrazzi": 1,
       "s:Sabah": 2
     }
@@ -1255,7 +1264,9 @@
       "fx_chart",
       "quake_daily"
     ],
-    "2026-12-23": []
+    "2026-12-23": [
+      "day_list"
+    ]
   },
   "video_quakes_done": [
     "afad:738308",
@@ -1461,6 +1472,26 @@
       "author": "MotionVision",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-23T19:08:09Z",
+      "context": "60 saniyede ekonomide bugün (23 Aralık 2026)",
+      "provider": "coverr",
+      "id": "LzeclFTWXc",
+      "page_url": "https://coverr.co/videos/sitting-down-in-the-office-lzeclftwxc",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-23T19:08:09Z",
+      "context": "60 saniyede ekonomide bugün (23 Aralık 2026)",
+      "provider": "pixabay",
+      "id": "7269",
+      "page_url": "https://pixabay.com/videos/id-7269/",
+      "author": "Coverr-Free-Footage",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -1483,7 +1514,9 @@
     "pixabay:191304",
     "coverr:5JGfqvdxkD",
     "pixabay:14900",
-    "pixabay:45903"
+    "pixabay:45903",
+    "coverr:LzeclFTWXc",
+    "pixabay:7269"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1496,7 +1529,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 31,
+        "onay": 32,
         "engel": 5,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
@@ -1530,6 +1563,10 @@
       [
         1798048353.7,
         "1880559149634892"
+      ],
+      [
+        1798052924.4,
+        "2336707763789559"
       ]
     ]
   }
