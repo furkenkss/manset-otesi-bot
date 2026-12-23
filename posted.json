@@ -145,16 +145,10 @@
     "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-23-aralik-2026/4168674",
     "https://medyascope.tv/2026/12/23/eyupsultan-belediye-baskani-mithat-bulent-ozmen-tahliye-edildi/",
     "https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-gunu-yukselisle-kapatti-haberi-939446",
-    "https://www.cnnturk.com/video/ekonomi/asgari-ucret-sonrasi-fiyat-denetimi-3511407"
+    "https://www.cnnturk.com/video/ekonomi/asgari-ucret-sonrasi-fiyat-denetimi-3511407",
+    "https://www.dunya.com/dunya/rusya-ukrayna-hattinda-noel-molasi-ateskes-yururluge-girdi-haberi-852036"
   ],
   "today_items": [
-    {
-      "category": "İLGİNÇ",
-      "source": "Hürriyet",
-      "title": "Fark edilmeden yayılıyor: Uzmanlardan 'büyük tehlike' uyarısı",
-      "sum": "HABER MERKEZİ Çin'de kaynağı henüz belirlenemeyen Orta Doğu Solunum Sendromu (MERS) vakaları, sağlık uzmanlarının endişelerini artırdı. Araştırmacılar, virüsün küresel bir salgına dönüşmesinden ziyade hastanelerde fark edilmeden yayılmasını",
-      "d": "2026-12-23"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -289,6 +283,13 @@
       "title": "Asgari ücret sonrası fiyat denetimi",
       "sum": "2027 yılı asgari ücretinin belirlenmesinin ardından Ticaret Bakanlığı yetkilileri fahiş fiyat artışı denetimlerine hız verdi. 81 ilde yapılan denetimlerde haksız fiyat artışı yapılıp yapılmadığı etiketler üzerinden inceleniyor. Ticaret Baka",
       "d": "2026-12-23"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Dünya",
+      "title": "Rusya-Ukrayna hattında Noel molası: Ateşkes yürürlüğe girdi",
+      "sum": "Rusya ile Ukrayna arasında Noel dolayısıyla ilan edilen geçici ateşkes yürürlüğe girdi. Rusya'nın 26 Aralık'a kadar saldırıları durdurma kararı aldığı cephe hattında Ukrayna da ateşkese uyacağını duyururken, taraflar karşılıklı ihlal uyarıl",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -335,20 +336,20 @@
       "reels": 0,
       "posts": 0,
       "stories": 1,
-      "breaking": 1
+      "breaking": 2
     }
   },
   "last_post_iso": "2026-12-23T23:46:18.130904+03:00",
-  "last_breaking_iso": "2026-12-24T00:06:10.979590+03:00",
-  "last_source": "CNN Türk",
-  "last_category": "EKONOMİ",
+  "last_breaking_iso": "2026-12-24T01:08:48.425881+03:00",
+  "last_source": "Dünya",
+  "last_category": "DÜNYA",
   "recent_categories": [
     "GÜNDEM",
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "EKONOMİ"
+    "EKONOMİ",
+    "DÜNYA"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -668,6 +669,14 @@
       [
         1798060531.8,
         "story"
+      ],
+      [
+        1798063792.1,
+        "story"
+      ],
+      [
+        1798063896.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -700,14 +709,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797973793.9,
-        "yapay zeka gündemini konuştuk: chatgpt skydive ve siri ai"
-      ],
-      [
-        1797976872.3,
-        "ekonomiye 2,5 milyar dolarlık tiktok katkısı"
-      ],
       [
         1798001374.0,
         "i̇zmir'de 4 şiddetinde deprem oldu"
@@ -783,6 +784,10 @@
       [
         1798059300.8,
         "avrupa borsaları günü yükselişle kapattı"
+      ],
+      [
+        1798063896.5,
+        "rusya-ukrayna hattında noel molası: ateşkes yürürlüğe girdi"
       ]
     ],
     "recent_variants": {
@@ -796,7 +801,8 @@
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
-        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et."
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
+        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -808,12 +814,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "Kademeli emeklilik için Meclis'e kanun teklifi sunuldu",
-      "s": "CHP Niğde Milletvekili Ömer Fethi Gürer, kademeli emeklilik düzenlemesi için hazırladığı kanun teklifini TBMM Başkanlığına sundu. Gürer, emeklilikte 1 günlük fark nedeniyle 17 yıl beklemek zorunda kalan vatandaşların mağduriyetinin giderilm",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-22",
       "t": "Condé Nast Gold List 2027: Dünyanın en iyi otellerinden 32'si Avrupa'da",
@@ -1107,6 +1107,12 @@
       "t": "Asgari ücret sonrası fiyat denetimi",
       "s": "2027 yılı asgari ücretinin belirlenmesinin ardından Ticaret Bakanlığı yetkilileri fahiş fiyat artışı denetimlerine hız verdi. 81 ilde yapılan denetimlerde haksız fiyat artışı yapılıp yapılmadığı etiketler üzerinden inceleniyor. Ticaret Baka",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Rusya-Ukrayna hattında Noel molası: Ateşkes yürürlüğe girdi",
+      "s": "Rusya ile Ukrayna arasında Noel dolayısıyla ilan edilen geçici ateşkes yürürlüğe girdi. Rusya'nın 26 Aralık'a kadar saldırıları durdurma kararı aldığı cephe hattında Ukrayna da ateşkese uyacağını duyururken, taraflar karşılıklı ihlal uyarıl",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -1130,8 +1136,8 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 3,
-      "other": 2
+      "publish": 11,
+      "other": 4
     }
   },
   "original_content": {
@@ -1236,7 +1242,9 @@
     },
     "2026-12-24": {
       "s:CNN Türk": 1,
-      "g:ana akım": 1
+      "g:ana akım": 1,
+      "s:Dünya": 1,
+      "g:ekonomi": 1
     }
   },
   "video_specials": {
@@ -1545,7 +1553,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 1
+        "onay": 3
       }
     }
   },
@@ -1583,6 +1591,10 @@
       [
         1798059319.7,
         "1158983283435180"
+      ],
+      [
+        1798063933.5,
+        "1859640125245059"
       ]
     ]
   }
