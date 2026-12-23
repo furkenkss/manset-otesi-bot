@@ -105,7 +105,7 @@ def main():
           "tek Post Reels olarak gider")
     check(gates == [("post", 1)], "son denetim kartın kendisini okur")
     info = video_reels.probe_media(bot.OUTPUT_REEL)
-    check(abs(info["duration"] - post_reels.CARD_SEC) < 0.3 and info["audio"], "kart videosu ~7 sn, müzikli")
+    check(abs(info["duration"] - post_reels.CARD_SEC) < 0.3 and info["audio"], "kart videosu ~10 sn, müzikli")
     check([e[1] for e in data["account_guard"]["log"]] == ["feed"] and not data["daily_counts"],
           "hesap koruma akış yayını sayar, Reels sayacına dokunulmaz")
 
