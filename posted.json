@@ -114,16 +114,10 @@
     "https://www.ntv.com.tr/dunya/trump-eisenkot-gorusmesi-basladi-1756802",
     "https://www.milliyet.com.tr/gundem/ege-denizinde-4-buyuklugunde-deprem-7727505",
     "https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html",
-    "https://www.ntv.com.tr/dunya/guney-korede-kriz-cikaran-karar-merkez-bankasi-dahil-174-kamu-kurumu-baskentten-suruluyor-1756843"
+    "https://www.ntv.com.tr/dunya/guney-korede-kriz-cikaran-karar-merkez-bankasi-dahil-174-kamu-kurumu-baskentten-suruluyor-1756843",
+    "https://www.yenisafak.com/ekonomi/emekli-promosyonu-40-bin-tl-isa-karakas-banka-degistirme-uyarisi-4885343"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Bloomberg HT",
-      "title": "TEB sendikasyon kredisini yükseltti",
-      "sum": "TEB'in Kasım ayında 433 milyon dolar karşılığı imzaladığı sürdürülebilirlik temalı sendikasyon kredisi, akordiyon özelliği kapsamında IFC'nin 2 yıl vadeli 50 milyon ve 3 yıl vadeli 10 milyon olmak üzere toplam 60 milyon euro katılımıyla 500",
-      "d": "2026-12-22"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -257,6 +251,13 @@
       "title": "Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor",
       "sum": "Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor Altyapı ve Ulaştırma Bakanlığı bugün yaptığı açıklamada,",
       "d": "2026-12-23"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "Emekli promosyonunda 40 bin TL detayı: Uzman isimden banka değiştireceklere uyarı",
+      "sum": "Emekli banka promosyonlarında rekabet devam ederken bankaların sunduğu kampanyalarda toplam kazanç 40 bin TL seviyesine kadar yükseldi. Emekli maaşını başka bankaya taşımayı düşünen vatandaşlar güncel promosyon tutarlarını araştırırken SGK ",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -295,22 +296,22 @@
     "2026-12-23": {
       "reels": 2,
       "posts": 4,
-      "stories": 2,
+      "stories": 3,
       "breaking": 2,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-23T10:31:49.948868+03:00",
   "last_breaking_iso": "2026-12-23T10:31:49.948868+03:00",
-  "last_source": "NTV",
-  "last_category": "DÜNYA",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "EKONOMİ",
-    "DÜNYA"
+    "DÜNYA",
+    "EKONOMİ"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "zoom_out",
@@ -365,7 +366,7 @@
     "0700": 1798009297.8956084,
     "1700": 1797958921.9442425,
     "1745": 1797961889.7648728,
-    "0815": 1797927381.2818627,
+    "0815": 1798013813.529888,
     "breaking-18": 1797962605.3079526,
     "0830": 1797928280.4631536,
     "1815": 1797963390.9440126,
@@ -620,6 +621,10 @@
       [
         1798011472.0,
         "feed"
+      ],
+      [
+        1798014150.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -748,12 +753,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "Anthropic'in Claude'a getirdiği yeni kısıtlama teknoloji dünyasında tepki çekti",
-      "s": "Anthropic'in, yapay zeka modellerinin kontrolsüz şekilde üretilmesinden doğacak risklerin önüne geçmek amacıyla uygulamaya koyacağını duyurduğu yeni tedbir, farklı tepkilere yol açtı. Önde gelen teknoloji şirketlerinden yetkililer ve kullan",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-21",
       "t": "Van'da depremden etkilenenler için 10 milyon TL kaynak aktarıldı",
@@ -1047,6 +1046,12 @@
       "t": "Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor",
       "s": "Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor Altyapı ve Ulaştırma Bakanlığı bugün yaptığı açıklamada,",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Emekli promosyonunda 40 bin TL detayı: Uzman isimden banka değiştireceklere uyarı",
+      "s": "Emekli banka promosyonlarında rekabet devam ederken bankaların sunduğu kampanyalarda toplam kazanç 40 bin TL seviyesine kadar yükseldi. Emekli maaşını başka bankaya taşımayı düşünen vatandaşlar güncel promosyon tutarlarını araştırırken SGK",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1066,7 +1071,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 44,
+      "publish": 47,
       "other": 10
     }
   },
@@ -1173,7 +1178,9 @@
       "s:NTV": 2,
       "g:ana akım": 2,
       "s:TRT Haber": 1,
-      "g:kamu": 1
+      "g:kamu": 1,
+      "s:Yeni Şafak": 1,
+      "g:hükümete yakın": 1
     }
   },
   "video_specials": {
@@ -1384,7 +1391,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 9,
+        "onay": 10,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
