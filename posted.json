@@ -105,7 +105,10 @@
     "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-22-aralik-2026/4167451",
     "https://shiftdelete.net/yapay-zeka-gundemi-chatgpt-skydive-siri-ai-sdntv",
     "https://www.sozcu.com.tr/2027-asgari-ucretin-detaylari-belli-oldu-p392822",
-    "https://www.dunya.com/ekonomi/ekonomiye-25-milyar-dolarlik-tiktok-katkisi-haberi-851877"
+    "https://www.dunya.com/ekonomi/ekonomiye-25-milyar-dolarlik-tiktok-katkisi-haberi-851877",
+    "https://www.cnnturk.com/video/turkiye/ak-partiden-ozele-tepki-3510952",
+    "https://www.sabah.com.tr/gundem/2026/12/23/ak-partiden-ozgur-ozele-tepki-siyasi-acizlik-icinde",
+    "https://www.milliyet.com.tr/dunya/trump-cumhurbaskani-erdogan-ve-turkiye-cok-guclu-7727484"
   ],
   "today_items": [
     {
@@ -326,14 +329,14 @@
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
-  "daily_report_sent": "2026-12-21",
+  "daily_report_sent": "2026-12-22",
   "run_slots": {
     "1900": 1797966113.647232,
     "1930": 1797968004.9096448,
     "2010": 1797970302.8940241,
     "2045": 1797972410.7315118,
     "2105": 1797973867.6346803,
-    "breaking-04": 1797912109.3386462,
+    "breaking-04": 1797998519.7126918,
     "0620": 1797867005.7140813,
     "1840": 1797878475.9509575,
     "1045": 1797961270.1773276,
@@ -602,7 +605,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1797987903.1,
+      "ts": 1797998518.5,
       "usage": 26,
       "total": 100
     },
@@ -1031,7 +1034,7 @@
     },
     "2026-12-23": {
       "publish": 13,
-      "other": 5
+      "other": 6
     }
   },
   "original_content": {
