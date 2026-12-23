@@ -118,16 +118,10 @@
     "https://www.yenisafak.com/ekonomi/emekli-promosyonu-40-bin-tl-isa-karakas-banka-degistirme-uyarisi-4885343",
     "https://www.ntv.com.tr/turkiye/konyada-coken-binada-can-kaybi-3e-yukseldi-1756870",
     "https://www.dunya.com/gundem/vali-gulden-asgari-ucret-firsatcilarina-uyari-denetimler-artirilacak-haberi-851960",
-    "https://www.cnnturk.com/teknoloji/hdr10-gaming-bulut-oyun-dunyasina-tasiniyor-3511012"
+    "https://www.cnnturk.com/teknoloji/hdr10-gaming-bulut-oyun-dunyasina-tasiniyor-3511012",
+    "https://www.cumhuriyet.com.tr/turkiye/seyir-halindeki-otomobilin-uzerinde-cocuklari-tasidi-surucuye-11-bin-tl-ceza-2567438"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Anadolu Ajansı",
-      "title": "TİM Başkanı Gültepe, Avrupa Parlamentosunun \"Made in EU\" kararını değerlendirdi",
-      "sum": "TİM Başkanı Gültepe, AP'nin \"Made in EU\" düzenlemesine ilişkin, Türkiye'nin 30 yıldır Gümrük Birliği’nin ortağı olduğunu hatırlatarak \"Bugün Türkiye’yi bu ekosistemin dışında tutacak her adım, Avrupa sanayisinin rekabet gücünü zayıflatacakt",
-      "d": "2026-12-22"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "Hürriyet",
@@ -261,6 +255,13 @@
       "title": "HDR10+ gaming bulut oyun dünyasına taşınıyor",
       "sum": "GeForce Now, HDR10+ Gaming Desteği Sunan İlk Bulut Oyun Hizmeti Olacak Planlanan entegrasyon hayata geçtiğinde GeForce Now, hem HDR10+ Gaming hem de HDR10+ Adaptive standartlarını destekleyen dünyadaki ilk bulut oyun platformu unvanını kaza",
       "d": "2026-12-23"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "Seyir halindeki otomobilin üzerinde çocukları taşıdı: Sürücüye 11 bin TL ceza",
+      "sum": "Tekirdağ'da seyir halindeki otomobilin üzerinde çocukların bulunduğunu gören yurttaşlar polise ihbarda bulundu. Trafik ekiplerince durdurulan otomobilin sürücüsüne 11 bin TL para cezası uygulandı.",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -297,27 +298,27 @@
       "breaking": 4
     },
     "2026-12-23": {
-      "reels": 3,
+      "reels": 4,
       "posts": 5,
       "stories": 4,
       "breaking": 3,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-23T12:01:51.711501+03:00",
+  "last_post_iso": "2026-12-23T12:45:50.300097+03:00",
   "last_breaking_iso": "2026-12-23T12:01:51.711501+03:00",
-  "last_source": "CNN Türk",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Cumhuriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "DÜNYA",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -374,7 +375,7 @@
     "0830": 1798014667.8723567,
     "1815": 1797963390.9440126,
     "0930": 1798018301.3047762,
-    "0945": 1797932760.2736824,
+    "0945": 1798019150.3009064,
     "breaking-20": 1797969713.275594,
     "1230": 1797942666.160141,
     "breaking-22": 1797976926.3693047,
@@ -641,6 +642,10 @@
       [
         1798018616.3,
         "story"
+      ],
+      [
+        1798019424.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -748,16 +753,20 @@
       [
         1798017198.6,
         "vali gül'den asgari ücret fırsatçılarına uyarı: denetimler artırılacak"
+      ],
+      [
+        1798019424.8,
+        "seyir halindeki otomobilin üzerinde çocukları taşıdı: sürücüye 11 bin tl ceza"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -773,12 +782,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-21",
-      "t": "Eski AYM Başkanı Özkaya'dan Cumhurbaşkanı Erdoğan'a veda ziyareti",
-      "s": "HABERLER Gündem Haberleri Eski AYM Başkanı Özkaya'dan Cumhurbaşkanı Erdoğan'a veda ziyareti Eski Anayasa Mahkemesi (AYM) Başkanı Kadir Özkaya, Cumhurbaşkanı Recep Tayyip Erdoğan'a veda ziyaretinde bulundu. Haberlerimizi Google’da Takip Edin",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-21",
       "t": "İçişleri Bakanlığı personel alımı sonuçları sorgulama ekranı: 1170 sözleşmeli personel alımı sonuçları açıklandı",
@@ -1072,6 +1075,12 @@
       "t": "HDR10+ gaming bulut oyun dünyasına taşınıyor",
       "s": "GeForce Now, HDR10+ Gaming Desteği Sunan İlk Bulut Oyun Hizmeti Olacak Planlanan entegrasyon hayata geçtiğinde GeForce Now, hem HDR10+ Gaming hem de HDR10+ Adaptive standartlarını destekleyen dünyadaki ilk bulut oyun platformu unvanını kaza",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "Seyir halindeki otomobilin üzerinde çocukları taşıdı: Sürücüye 11 bin TL ceza",
+      "s": "Tekirdağ'da seyir halindeki otomobilin üzerinde çocukların bulunduğunu gören yurttaşlar polise ihbarda bulundu. Trafik ekiplerince durdurulan otomobilin sürücüsüne 11 bin TL para cezası uygulandı.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1091,7 +1100,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 62,
+      "publish": 67,
       "other": 11
     }
   },
@@ -1192,7 +1201,7 @@
     },
     "2026-12-23": {
       "s:Sözcü": 2,
-      "g:muhalif": 2,
+      "g:muhalif": 3,
       "s:Dünya": 2,
       "g:ekonomi": 2,
       "s:NTV": 3,
@@ -1201,7 +1210,8 @@
       "g:kamu": 1,
       "s:Yeni Şafak": 1,
       "g:hükümete yakın": 1,
-      "s:CNN Türk": 1
+      "s:CNN Türk": 1,
+      "s:Cumhuriyet": 1
     }
   },
   "video_specials": {
@@ -1412,7 +1422,7 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 13,
+        "onay": 14,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
