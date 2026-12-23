@@ -108,16 +108,11 @@
     "https://www.dunya.com/ekonomi/ekonomiye-25-milyar-dolarlik-tiktok-katkisi-haberi-851877",
     "https://www.cnnturk.com/video/turkiye/ak-partiden-ozele-tepki-3510952",
     "https://www.sabah.com.tr/gundem/2026/12/23/ak-partiden-ozgur-ozele-tepki-siyasi-acizlik-icinde",
-    "https://www.milliyet.com.tr/dunya/trump-cumhurbaskani-erdogan-ve-turkiye-cok-guclu-7727484"
+    "https://www.milliyet.com.tr/dunya/trump-cumhurbaskani-erdogan-ve-turkiye-cok-guclu-7727484",
+    "https://www.hurriyet.com.tr/gundem/ege-denizinde-4-buyuklugunde-deprem-43423650",
+    "https://www.sozcu.com.tr/son-dakika-izmir-de-4-siddetinde-deprem-oldu-p392855"
   ],
   "today_items": [
-    {
-      "category": "İLGİNÇ",
-      "source": "Euronews Türkçe",
-      "title": "Condé Nast Gold List 2027: Dünyanın en iyi otellerinden 32'si Avrupa'da",
-      "sum": "12. yüzyıldan kalma bir Toskana kalesinden İzlanda’daki Arktik bir kaçamağa uzanan bu tesisler, Condé Nast’ın 2027 Altın Listesi’ne alındı.",
-      "d": "2026-12-22"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -252,6 +247,13 @@
       "title": "Ekonomiye 2,5 milyar dolarlık TikTok katkısı",
       "sum": "Türkiye'ye yönelik TikTok’un ekonomik ve sosyal etki raporu açıklandı. Raporda, platform aracılığıyla gerçekleşen faaliyetlerin Türkiye ekonomisine 2,5 milyar dolarlık brüt GSYH katkı, 33 binden fazla tam zamanlı işe eşdeğer istihdam sağlad",
       "d": "2026-12-22"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sözcü",
+      "title": "İzmir'de 4 şiddetinde deprem oldu",
+      "sum": "Merkez üssü: Ege Denizi, Midilli Adası (Lesvos) - [28.42 km] Dikili (İzmir) • Derinlik: 16 km • Saat: 06:49. Son dakika... AFAD verilerine göre, Ege Denizi’nde Midilli Adası açıklarında 4.0 büyüklüğünde deprem meydana geldi.",
+      "d": "2026-12-23"
     }
   ],
   "daily_counts": {
@@ -289,25 +291,25 @@
     },
     "2026-12-23": {
       "reels": 0,
-      "posts": 1,
+      "posts": 2,
       "stories": 1,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-23T00:57:09.634836+03:00",
+  "last_post_iso": "2026-12-23T07:37:52.536009+03:00",
   "last_breaking_iso": "2026-12-23T00:11:07.633991+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Sözcü",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "morning_bright",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -344,7 +346,7 @@
     "1115": 1797938172.5116804,
     "breaking-11": 1797852316.5057926,
     "1145": 1797939979.1294446,
-    "0437": 1797914271.042168,
+    "0437": 1798000672.5369208,
     "1300": 1797944515.81057,
     "0530": 1797917463.176408,
     "1330": 1797946302.5965922,
@@ -376,14 +378,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797825791.7,
-        "story"
-      ],
-      [
-        1797825912.5,
-        "feed"
-      ],
       [
         1797854147.6,
         "story"
@@ -595,6 +589,10 @@
       [
         1797976872.3,
         "feed"
+      ],
+      [
+        1798001374.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -627,10 +625,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797893453.2,
-        "sağlık bakanlığı 8 bin 939 işçi alacak"
-      ],
       [
         1797917844.7,
         "kahreden tesadüf: enkaz altındaki aile kahramanmaraş depreminden son anda kurtularak konya'ya yerleşti"
@@ -690,6 +684,10 @@
       [
         1797976872.3,
         "ekonomiye 2,5 milyar dolarlık tiktok katkısı"
+      ],
+      [
+        1798001374.0,
+        "i̇zmir'de 4 şiddetinde deprem oldu"
       ]
     ],
     "recent_variants": {
@@ -715,12 +713,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-20",
-      "t": "Eli kanlı Netanyahu'nun siyasi enkazında protesto nöbeti",
-      "s": "",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-20",
       "t": "Van'da 5.7'lik deprem sonrası vatandaşlar kendini dışarı attı: O anlar kamerada",
@@ -1014,6 +1006,12 @@
       "t": "Ekonomiye 2,5 milyar dolarlık TikTok katkısı",
       "s": "Türkiye'ye yönelik TikTok’un ekonomik ve sosyal etki raporu açıklandı. Raporda, platform aracılığıyla gerçekleşen faaliyetlerin Türkiye ekonomisine 2,5 milyar dolarlık brüt GSYH katkı, 33 binden fazla tam zamanlı işe eşdeğer istihdam sağlad",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "İzmir'de 4 şiddetinde deprem oldu",
+      "s": "Merkez üssü: Ege Denizi, Midilli Adası (Lesvos) - [28.42 km] Dikili (İzmir) • Derinlik: 16 km • Saat: 06:49. Son dakika... AFAD verilerine göre, Ege Denizi’nde Midilli Adası açıklarında 4.0 büyüklüğünde deprem meydana geldi.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1033,7 +1031,7 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 13,
+      "publish": 17,
       "other": 6
     }
   },
@@ -1132,8 +1130,8 @@
       "s:ShiftDelete": 1
     },
     "2026-12-23": {
-      "s:Sözcü": 1,
-      "g:muhalif": 1,
+      "s:Sözcü": 2,
+      "g:muhalif": 2,
       "s:Dünya": 1,
       "g:ekonomi": 1
     }
@@ -1323,7 +1321,11 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 3
+        "onay": 4,
+        "engel": 2,
+        "yeniden": {
+          "try_house_special_card|23.12.2026": 1
+        }
       }
     }
   },
