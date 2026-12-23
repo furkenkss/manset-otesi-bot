@@ -239,6 +239,7 @@ def rss_sources() -> list[dict]:
 
 
 def fetch_items(sources: list[dict]) -> list[dict]:
+    import calendar
     import socket
     import feedparser
     import html as _html
@@ -250,17 +251,11 @@ def fetch_items(sources: list[dict]) -> list[dict]:
         except Exception as exc:  # noqa: BLE001
             print(f"RSS hatası ({src['source']}): {exc}")
             continue
-        for e in feed.entries[:ENTRIES_PER_FEED]:
+        stamps = [e.get("published_parsed") or e.get("updated_parsed") for e in feed.entries]
+        stamps = acil_tarama.fix_clock([float(calendar.timegm(p)) if p else 0.0 for p in stamps], time.time())
+        for e, pub_ts in zip(feed.entries[:ENTRIES_PER_FEED], stamps):
             title = _html.unescape(re.sub(r"<[^>]+>", " ", e.get("title", ""))).strip()
             summ = _html.unescape(re.sub(r"<[^>]+>", " ", e.get("summary") or e.get("description") or "")).strip()
-            pt = e.get("published_parsed") or e.get("updated_parsed")
-            pub_ts = 0.0
-            if pt:
-                try:
-                    import calendar
-                    pub_ts = float(calendar.timegm(pt))
-                except Exception:  # noqa: BLE001
-                    pub_ts = 0.0
             if title:
                 items.append({"source": src["source"], "tier": src.get("tier", 2), "title": title,
                               "summary": summ[:600], "pub_ts": pub_ts, "link": e.get("link", "")})
