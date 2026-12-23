@@ -322,10 +322,10 @@
     },
     "2026-12-23": {
       "reels": 10,
-      "posts": 7,
-      "stories": 11,
+      "posts": 8,
+      "stories": 12,
       "breaking": 4,
-      "originals": 1
+      "originals": 2
     }
   },
   "last_post_iso": "2026-12-23T20:47:23.751054+03:00",
@@ -358,7 +358,8 @@
       "top5_morning"
     ],
     "2026-12-23": [
-      "original_am"
+      "original_am",
+      "original_pm"
     ]
   },
   "token_check_date": "2026-12-23",
@@ -374,7 +375,6 @@
     "2105": 1797973867.6346803,
     "breaking-04": 1797998519.7126918,
     "0620": 1798006910.5176387,
-    "1840": 1797878475.9509575,
     "1045": 1798022780.8249028,
     "1100": 1798023719.479047,
     "1115": 1798024549.7007926,
@@ -409,14 +409,11 @@
     "breaking-14": 1798034528.9207337,
     "1715": 1798046196.9699738,
     "0730": 1798011109.949987,
-    "0900": 1798016511.7123199
+    "0900": 1798016511.7123199,
+    "1840": 1798051280.208909
   },
   "account_guard": {
     "log": [
-      [
-        1797877872.1,
-        "story"
-      ],
       [
         1797880131.1,
         "feed"
@@ -664,6 +661,14 @@
       [
         1798050252.6,
         "story"
+      ],
+      [
+        1798051466.0,
+        "feed"
+      ],
+      [
+        1798051596.9,
+        "story"
       ]
     ],
     "blocks": [],
@@ -696,10 +701,6 @@
       }
     ],
     "first_lines": [
-      [
-        1797962542.6,
-        "son 24 saatte 5 deprem"
-      ],
       [
         1797970895.4,
         "60 saniyede ekonomide bugün (22 aralık 2026)"
@@ -775,6 +776,10 @@
       [
         1798048320.3,
         "türk devletleri teşkilatı'na ilişkin anlaşmanın onaylanmasının uygun bulunduğuna dair kanun teklifi tbmm'de kabul edildi"
+      ],
+      [
+        1798051466.0,
+        "tek bir ülke kararı nasıl durdurabilir?"
       ]
     ],
     "recent_variants": {
@@ -1118,18 +1123,20 @@
       "limit": 2
     },
     "2026-12-23": {
-      "publish": 134,
-      "other": 18
+      "publish": 146,
+      "other": 20
     }
   },
   "original_content": {
     "used": [
       "eko-enflasyon",
       "eko-enflasyon",
-      "tek-yapay-zeka"
+      "tek-yapay-zeka",
+      "pk-butce-yapma",
+      "dun-bm-veto"
     ],
-    "last_series": "NASIL ÇALIŞIR?",
-    "last_category": "TEKNOLOJİ",
+    "last_series": "DÜNYAYI ANLA",
+    "last_category": "DÜNYA",
     "republished": [
       "eko-enflasyon"
     ]
@@ -1489,8 +1496,8 @@
         "onay": 15
       },
       "2026-12-23": {
-        "onay": 29,
-        "engel": 4,
+        "onay": 31,
+        "engel": 5,
         "yeniden": {
           "try_house_special_card|23.12.2026": 1
         }
