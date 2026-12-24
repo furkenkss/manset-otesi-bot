@@ -155,16 +155,10 @@
     "https://www.trthaber.com/haber/ekonomi/memurlarin-zam-ve-tazminatlarina-iliskin-mevcut-duzenleme-2027de-de-uygulanacak-967721.html",
     "https://www.cnnturk.com/teknoloji/model-numarasi-gumruk-kayitlarinda-gorundu-3511579",
     "https://www.ekonomim.com/gundem/akomdan-istanbul-icin-yagis-uyarisi-4-gun-surecek-sicaklik-dusecek-haberi-939557",
-    "https://www.aa.com.tr/tr/ekonomi/bazi-sadakat-ve-kredi-kartlarindaki-para-puanlari-icin-son-haftaya-giriliyor/4169507"
+    "https://www.aa.com.tr/tr/ekonomi/bazi-sadakat-ve-kredi-kartlarindaki-para-puanlari-icin-son-haftaya-giriliyor/4169507",
+    "https://www.yenisafak.com/teknoloji/dijital-egemenlikte-yerli-yapay-zeka-donemi-4885575"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "Edirne’de riskli yapı olarak belirlenen 3 apartmanda tahliye",
-      "sum": "Edirne’de 2019 yılında merkez Kocasinan Mahallesi, Sadık Ahmet Caddesi üzerinde bulunan Orkide, Lale ve Gül apartmanları, 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanun kapsamında riskli yapı olarak belirlendi. Sit",
-      "d": "2026-12-23"
-    },
     {
       "category": "GÜNDEM",
       "source": "Ekonomim",
@@ -300,6 +294,13 @@
       "title": "Bazı sadakat ve kredi kartlarındaki para puanları için son haftaya giriliyor",
       "sum": "Tüketicilerin, bazı sadakat ve kredi kartlarında biriken para puanlarının yıl sonunda silinme ihtimaline karşı son kullanım tarihlerini kontrol etmeleri önem taşıyor.",
       "d": "2026-12-24"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "Yeni Şafak",
+      "title": "Dijital egemenlikte yerli yapay zekâ dönemi",
+      "sum": "Türkiye, dijital egemenlik hedefi doğrultusunda veri merkezi yatırımlarının ardından yapay zekâ teknolojilerinde yerlileşmeye odaklandı. TÜBİTAK BİLGEM tarafından geliştirilen BİLGE büyük dil modeli, ülkenin kendi verisini kendi teknolojisi",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -344,23 +345,23 @@
     },
     "2026-12-24": {
       "reels": 3,
-      "posts": 3,
+      "posts": 4,
       "stories": 4,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-24T11:30:58.432380+03:00",
+  "last_post_iso": "2026-12-24T12:01:50.526661+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "EKONOMİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "zoom_out",
@@ -435,7 +436,7 @@
     "breaking-14": 1798034528.9207337,
     "1715": 1798046196.9699738,
     "0730": 1798097501.9285357,
-    "0900": 1798016511.7123199,
+    "0900": 1798102910.5274923,
     "1840": 1798051280.208909
   },
   "account_guard": {
@@ -711,6 +712,10 @@
       [
         1798101662.1,
         "feed"
+      ],
+      [
+        1798103274.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -826,16 +831,20 @@
       [
         1798101662.1,
         "bazı sadakat ve kredi kartlarındaki para puanları için son haftaya giriliyor"
+      ],
+      [
+        1798103274.8,
+        "dijital egemenlikte yerli yapay zekâ dönemi"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -853,12 +862,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "Belgrad Belediye Başkanı, mal varlığını beyan etmediği nedeniyle gözaltına alındı",
-      "s": "Belgrad Belediye Başkanı Aleksandar Sapic, İtalya'daki gayrimenkulü ve banka hesaplarındaki paraları mal varlığı beyanında bildirmediği şüphesiyle gözaltına alındı. Gelişme, eski Sırbistan Başbakanı Milos Vucevic'in gözaltına alınmasından b",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-22",
       "t": "2027 asgari ücrette 3. toplantı başladı: Milyonlarca çalışanın gözü çıkacak rakamda",
@@ -1152,6 +1155,12 @@
       "t": "Bazı sadakat ve kredi kartlarındaki para puanları için son haftaya giriliyor",
       "s": "Tüketicilerin, bazı sadakat ve kredi kartlarında biriken para puanlarının yıl sonunda silinme ihtimaline karşı son kullanım tarihlerini kontrol etmeleri önem taşıyor.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Dijital egemenlikte yerli yapay zekâ dönemi",
+      "s": "Türkiye, dijital egemenlik hedefi doğrultusunda veri merkezi yatırımlarının ardından yapay zekâ teknolojilerinde yerlileşmeye odaklandı. TÜBİTAK BİLGEM tarafından geliştirilen BİLGE büyük dil modeli, ülkenin kendi verisini kendi teknolojisi",
+      "c": "TEKNOLOJİ"
     }
   ],
   "meta_api_calls": {
@@ -1175,7 +1184,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 70,
+      "publish": 78,
       "other": 12
     }
   },
@@ -1285,8 +1294,8 @@
       "g:ana akım": 2,
       "s:Dünya": 2,
       "g:ekonomi": 3,
-      "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1,
+      "s:Yeni Şafak": 2,
+      "g:hükümete yakın": 2,
       "s:Sözcü": 1,
       "g:muhalif": 1,
       "s:Ekonomim": 1,
@@ -1614,6 +1623,26 @@
       "author": "Kmeel_com",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-24T09:07:54Z",
+      "context": "Dijital egemenlikte yerli yapay zekâ dönemi",
+      "provider": "pixabay",
+      "id": "377880",
+      "page_url": "https://pixabay.com/videos/id-377880/",
+      "author": "mignic",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-24T09:07:54Z",
+      "context": "Dijital egemenlikte yerli yapay zekâ dönemi",
+      "provider": "pixabay",
+      "id": "14906",
+      "page_url": "https://pixabay.com/videos/id-14906/",
+      "author": "cipnt",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -1646,7 +1675,9 @@
     "coverr:yBYkTwhJge",
     "pixabay:3188",
     "pixabay:257163",
-    "pixabay:153986"
+    "pixabay:153986",
+    "pixabay:377880",
+    "pixabay:14906"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1667,7 +1698,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 14,
+        "onay": 15,
         "engel": 2
       }
     }
@@ -1730,6 +1761,10 @@
       [
         1798101681.6,
         "4838837229733369"
+      ],
+      [
+        1798103308.3,
+        "1629113742576334"
       ]
     ]
   }
