@@ -1,0 +1,14 @@
+{
+  "_not": "Yalnız RESMEN açıklanmış (Resmî Gazete ya da yetkili kurum) kalemler. Beklenti/tahmin EKLENMEZ. MTV ve harç oranı Cumhurbaşkanı kararıyla belli olunca, gelir vergisi dilimleri tebliğ yayımlanınca eklenir (31.12 sabahı kontrol).",
+  "items": [
+    {"kicker": "ASGARİ ÜCRET", "big": "36.521,10 TL", "head": "Net asgari ücret 2027'de bu olacak",
+     "rows": [["Brüt", "42.966 TL"], ["Artış", "%30,08"], ["2026 net", "28.075,50 TL"]],
+     "kaynak": "Asgari Ücret Tespit Komisyonu açıklaması, 22.12.2026"},
+    {"kicker": "CEZA VE HARÇLAR", "big": "%27,83", "head": "2027 yeniden değerleme oranı açıklandı",
+     "rows": [["Trafik cezaları", "%27,83 artar"], ["MTV ve harçlar", "Karar bekleniyor"]],
+     "kaynak": "Vergi Usul Kanunu Genel Tebliği, Resmî Gazete, Kasım 2026"},
+    {"kicker": "MOTORİN", "big": "13,90 TL", "head": "Motorinde litre başına ÖTV bu tutara çıkıyor",
+     "rows": [["Aralık 2026", "12 TL"], ["1 Ocak'tan itibaren", "13,90 TL"]],
+     "kaynak": "Cumhurbaşkanı Kararı, Resmî Gazete, Ağustos 2026"}
+  ]
+}
