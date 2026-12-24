@@ -164,16 +164,10 @@
     "https://www.cumhuriyet.com.tr/turkiye/iskenderun-da-kanalizasyon-kazisinda-gocuk-2-isci-yaralandi-2567755",
     "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-143-3-milyar-dolar-oldu/4169931",
     "https://www.ekonomim.com/foto-galeri/aktuel/devran-donuyor-yapay-zeka-bu-20-meslegi-bitiriyor-bu-meslek-yuzde-94-yok-oldu-galeri-939612",
-    "https://www.hurriyet.com.tr/gundem/rusya-peslerindeydi-3-isim-antalyada-yakalandi-43425620"
+    "https://www.hurriyet.com.tr/gundem/rusya-peslerindeydi-3-isim-antalyada-yakalandi-43425620",
+    "https://www.dunya.com/ekonomi/akkuyuda-kritik-asamaya-geciliyor-ilk-elektrik-2027de-uretilecek-haberi-852108"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Anadolu Ajansı",
-      "title": "60 saniyede ekonomide bugün (23 Aralık 2026)",
-      "sum": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
-      "d": "2026-12-23"
-    },
     {
       "category": "GÜNDEM",
       "source": "Medyascope",
@@ -308,6 +302,13 @@
       "title": "Rusya peşlerindeydi: 3 isim Antalya'da yakalandı",
       "sum": "İçişleri Bakanlığı'ndan yapılan açıklamaya göre Rusya adli makamlarınca kırmızı bültenle uluslararası seviyede aranan Albina Agaigeldieva ile difüzyonla uluslararası seviyede aranan İrina Khartaniuk ve Andrei Khartaniuk isimli şahıslar Anta",
       "d": "2026-12-24"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Akkuyu'da kritik aşamaya geçiliyor: İlk elektrik 2027'de üretilecek",
+      "sum": "Türkiye'nin ilk nükleer güç santrali Akkuyu'da elektrik üretimi öncesinde kritik bir aşamaya gelindi. Rusya Devlet Nükleer Enerji Kuruluşu Rosatom'un Genel Müdürü Aleksey Likhachev, ilk ünitede birkaç gün içinde fiziksel başlatma aşamasına ",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -352,26 +353,26 @@
     },
     "2026-12-24": {
       "reels": 6,
-      "posts": 5,
+      "posts": 6,
       "stories": 8,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-24T15:31:40.166739+03:00",
+  "last_post_iso": "2026-12-24T16:31:47.253471+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "İLGİNÇ",
     "GÜNDEM",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "morning_bright",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "night_news",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -416,7 +417,7 @@
     "0437": 1798087071.9686236,
     "1300": 1798117324.3748534,
     "0530": 1798090262.9303613,
-    "1330": 1798032716.2182343,
+    "1330": 1798119107.255005,
     "1345": 1798033654.5367894,
     "1415": 1798035390.4519799,
     "1500": 1798038089.6841612,
@@ -448,10 +449,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797946587.9,
-        "feed"
-      ],
       [
         1797947723.6,
         "feed"
@@ -727,6 +724,10 @@
       [
         1798117673.2,
         "story"
+      ],
+      [
+        1798119738.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -759,10 +760,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798033023.1,
-        "i̇kisi de altına bağlı ama sonuç farklı: 500 bin tl'de ayda 51 bin liralık fark oluştu"
-      ],
       [
         1798033985.3,
         "edirne’de riskli yapı olarak belirlenen 3 apartmanda tahliye"
@@ -842,16 +839,20 @@
       [
         1798115988.7,
         "devran dönüyor yapay zeka bu 20 mesleği bitiriyor. bu meslek yüzde 94 yok oldu"
+      ],
+      [
+        1798119738.4,
+        "akkuyu'da kritik aşamaya geçiliyor: i̇lk elektrik 2027'de üretilecek"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -869,12 +870,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "Cumhurbaşkanı Erdoğan: Türk ismi dar bir alana sıkıştırılamaz",
-      "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde \"Cumhurbaşkanlığı Kültür-Sanat Büyük Ödülleri Töreni\"nde konuştu. Cumhurbaşkanı Erdoğan'ın açıklamalarından öne çıkan başlıklar: Kültür ve sanat camiamızın kıym",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-22",
       "t": "60 saniyede ekonomide bugün (22 Aralık 2026)",
@@ -1168,6 +1163,12 @@
       "t": "Rusya peşlerindeydi: 3 isim Antalya'da yakalandı",
       "s": "İçişleri Bakanlığı'ndan yapılan açıklamaya göre Rusya adli makamlarınca kırmızı bültenle uluslararası seviyede aranan Albina Agaigeldieva ile difüzyonla uluslararası seviyede aranan İrina Khartaniuk ve Andrei Khartaniuk isimli şahıslar Anta",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Akkuyu'da kritik aşamaya geçiliyor: İlk elektrik 2027'de üretilecek",
+      "s": "Türkiye'nin ilk nükleer güç santrali Akkuyu'da elektrik üretimi öncesinde kritik bir aşamaya gelindi. Rusya Devlet Nükleer Enerji Kuruluşu Rosatom'un Genel Müdürü Aleksey Likhachev, ilk ünitede birkaç gün içinde fiziksel başlatma aşamasına",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1191,7 +1192,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 110,
+      "publish": 115,
       "other": 16
     }
   },
@@ -1299,8 +1300,8 @@
     "2026-12-24": {
       "s:CNN Türk": 3,
       "g:ana akım": 4,
-      "s:Dünya": 2,
-      "g:ekonomi": 4,
+      "s:Dünya": 3,
+      "g:ekonomi": 5,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 3,
       "s:Sözcü": 1,
@@ -1752,7 +1753,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 23,
+        "onay": 24,
         "engel": 2
       }
     }
@@ -1835,6 +1836,10 @@
       [
         1798116022.2,
         "1067345189717515"
+      ],
+      [
+        1798119771.9,
+        "2258587511699391"
       ]
     ]
   }
