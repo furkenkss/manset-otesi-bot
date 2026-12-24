@@ -180,16 +180,10 @@
     "https://www.sozcu.com.tr/ak-parti-sozcusu-omer-celik-ten-kilicdaroglu-na-tepki-p393402",
     "https://www.cumhuriyet.com.tr/turkiye/son-dakika-gazeteci-tugba-tekerek-ve-kaos-gl-uyelerine-tahliye-karari-2567826",
     "https://www.ntv.com.tr/turkiye/omer-celikten-kilicdarogluna-tepki-iftira-atmasi-kabul-edilemez-1757107",
-    "https://www.trthaber.com/haber/savunma/gok-vatanda-milli-gurur-kaan-1-ilk-ucusunu-basariyla-gerceklestirdi-967787.html"
+    "https://www.trthaber.com/haber/savunma/gok-vatanda-milli-gurur-kaan-1-ilk-ucusunu-basariyla-gerceklestirdi-967787.html",
+    "https://www.donanimhaber.com/guney-kore-den-2-tonluk-dev-insansi-robot-600-kg-kaldirabiliyor--214621"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "ABD duyurdu: Çin ile ticaret ateşkesi altı ay daha uzatılıyor",
-      "sum": "Washington yönetimi, Çin ile 10 Ocak'ta sona ermesi beklenen ticaret ateşkesinin altı ay daha uzatılacağını açıkladı. Yeni süre 10 Temmuz 2027'ye kadar devam ederken gelişmiş çipler ve nadir toprak elementleri üzerindeki gerilim sürüyor.",
-      "d": "2026-12-24"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -326,6 +320,13 @@
       "title": "Gök Vatanda milli gurur: KAAN 1 ilk uçuşunu başarıyla gerçekleştirdi",
       "sum": "TUSAŞ tarafından geliştirilen 5'inci nesil savaş uçağı KAAN, ilk uçuşunu başarıyla tamamladı. Hava-hava ve hava-yer muharebeleri için tasarlanan uçağın test süreçlerinin 2028 yılına kadar tamamlanması planlanıyor. KAAN, 2028 yılı sonunda Ha",
       "d": "2026-12-24"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "DonanımHaber",
+      "title": "Güney Kore'den 2 tonluk dev insansı robot: 600 kilogram kaldırabiliyor",
+      "sum": "Güney Koreli KNR Systems, ağır sanayi kullanımı için geliştirdiği 2.9 metre boyunda ve 2 ton ağırlığındaki Super Humanoid adlı robotu tanıttı. 23 Aralık'ta sergilenen robot, iki koluyla toplam 600 kilograma kadar yük kaldırabiliyor. Gemi ya",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -371,22 +372,22 @@
     "2026-12-24": {
       "reels": 8,
       "posts": 7,
-      "stories": 9,
+      "stories": 10,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-24T18:31:47.150807+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "GÜNDEM",
+  "last_source": "DonanımHaber",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "zoom_out",
@@ -438,7 +439,7 @@
     "1345": 1798119953.7591085,
     "1415": 1798121781.9093199,
     "1500": 1798124510.3424623,
-    "1545": 1798040784.4490469,
+    "1545": 1798127179.6085253,
     "breaking-16": 1798041814.5387475,
     "1630": 1798043486.946107,
     "0700": 1798095671.6916244,
@@ -749,6 +750,10 @@
       [
         1798126762.3,
         "feed"
+      ],
+      [
+        1798127570.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -895,12 +900,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "İzmir'de 4 şiddetinde deprem oldu",
-      "s": "Merkez üssü: Ege Denizi, Midilli Adası (Lesvos) - [28.42 km] Dikili (İzmir) • Derinlik: 16 km • Saat: 06:49. Son dakika... AFAD verilerine göre, Ege Denizi’nde Midilli Adası açıklarında 4.0 büyüklüğünde deprem meydana geldi.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-23",
       "t": "ABD Başkanı Trump: Erdoğan çok güçlü bir lider, büyük bir ordusu var",
@@ -1194,6 +1193,12 @@
       "t": "Gök Vatanda milli gurur: KAAN 1 ilk uçuşunu başarıyla gerçekleştirdi",
       "s": "TUSAŞ tarafından geliştirilen 5'inci nesil savaş uçağı KAAN, ilk uçuşunu başarıyla tamamladı. Hava-hava ve hava-yer muharebeleri için tasarlanan uçağın test süreçlerinin 2028 yılına kadar tamamlanması planlanıyor. KAAN, 2028 yılı sonunda Ha",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Güney Kore'den 2 tonluk dev insansı robot: 600 kilogram kaldırabiliyor",
+      "s": "Güney Koreli KNR Systems, ağır sanayi kullanımı için geliştirdiği 2.9 metre boyunda ve 2 ton ağırlığındaki Super Humanoid adlı robotu tanıttı. 23 Aralık'ta sergilenen robot, iki koluyla toplam 600 kilograma kadar yük kaldırabiliyor. Gemi ya",
+      "c": "TEKNOLOJİ"
     }
   ],
   "meta_api_calls": {
@@ -1217,7 +1222,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 138,
+      "publish": 141,
       "other": 19
     }
   },
@@ -1338,7 +1343,8 @@
       "s:Medyascope": 1,
       "s:Hürriyet": 1,
       "s:NTV": 1,
-      "s:TRT Haber": 1
+      "s:TRT Haber": 1,
+      "s:DonanımHaber": 1
     }
   },
   "video_specials": {
@@ -1780,11 +1786,11 @@
         }
       },
       "2026-12-24": {
-        "onay": 28,
+        "onay": 29,
         "engel": 2,
         "sonrasi": 3,
         "sonrasi_uyari": 1,
-        "ikinci": 1
+        "ikinci": 2
       }
     },
     "yayinlar": [
@@ -1807,6 +1813,11 @@
         "gun": "2026-12-24",
         "grup": "akis",
         "baslik": "Gök Vatanda milli gurur: KAAN 1 ilk uçuşunu başarıyla gerçekleştirdi"
+      },
+      {
+        "gun": "2026-12-24",
+        "grup": "story",
+        "baslik": "Güney Kore'den 2 tonluk dev insansı robot: 600 kilogram kaldırabiliyor"
       }
     ],
     "listeler": []
