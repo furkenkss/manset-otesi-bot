@@ -4244,13 +4244,13 @@ def try_daily_series_reel(now_tr: datetime, data: dict, demo: bool = False) -> b
 
 
 def _isim_tamam(article: dict, data: dict) -> bool:
-    """Başlıkta adı saklanan kişi varsa adını yazar (isimsiz.py). False: isim bulunamadı; link işaretlenir, haber atlanır."""
+    """Okur kim/ne olduğunu başlıktan öğrenmeli (isimsiz.py). False: öğrenemiyor, haber atlanır."""
     if isimsiz.apply(article, generate_content):
         return True
-    if article.get("link"):
+    if article.get("link") and not isimsiz.temporary():  # yapay zekâ yokken bekletilen haber sonra yeniden denenir
         data["urls"].append(article["link"])
         save_posted(data)
-    write_step_summary("ATLANDI", "Başlıkta isim yok", str(article.get("title", ""))[:120])
+    write_step_summary("ATLANDI", "Başlık kim/ne olduğunu söylemiyor", str(article.get("title", ""))[:120])
     return False
 
 
@@ -4503,6 +4503,27 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
     return False
 
 
+def run_clarity_demo(data: dict) -> None:
+    """Yalnız deneme modu: paylaşılmış ve akıştaki gerçek başlıkları "kim ve ne" ölçütünden geçirir (isimsiz.py)."""
+    seen, items = set(), []
+    pool = [{"title": x.get("title") or x.get("t", ""), "summary": x.get("sum") or x.get("s", ""), "link": x.get("link", "")}
+            for x in list(reversed(data.get("today_items", [])))[:25] + list(reversed(data.get("weekly_pool", [])))[:25]]
+    live = sorted(fetch_candidate_news(set()), key=lambda c: -float(c.get("pub_ts") or 0))
+    for art in pool + [dict(c) for c in live]:
+        key = re.sub(r"\W+", "", str(art.get("title", "")).lower())[:60]
+        if key and key not in seen:
+            seen.add(key)
+            items.append(art)
+    report = isimsiz.measure(items[:CLARITY_DEMO_MAX], generate_content)
+    print(report)
+    out = Path("dryrun_out")
+    out.mkdir(exist_ok=True)
+    (out / "anlasilirlik.txt").write_text(report, encoding="utf-8")
+
+
+CLARITY_DEMO_MAX = 80
+
+
 def main():
     if not IG_USER_ID or not IG_ACCESS_TOKEN:
         print("IG_USER_ID veya IG_ACCESS_TOKEN eksik.")
@@ -4523,6 +4544,12 @@ def main():
     account_guard.bind(data, POSTED_FILE)
     son_denetim.bind(data, save_posted)
     acil.bind(data)
+    if FORCE_MODE == "anlasilirlik":  # yalnız deneme modu
+        if DRY_RUN:
+            run_clarity_demo(data)
+        else:
+            print("::error::anlasilirlik modu yalnız deneme modunda (dry_run) çalışır.")
+        return
     if FORCE_MODE == "seri":  # yalnız deneme modu: günün seri bölümünü saatten bağımsız üretir
         if not DRY_RUN:
             print("::error::seri modu yalnız deneme modunda (dry_run) çalışır; canlıda seri akşam Reels turunda kendiliğinden çıkar.")

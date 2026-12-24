@@ -59,6 +59,7 @@ on:
           - story
           - breaking
           - original
+          - anlasilirlik  # yalnız dry_run ile: gerçek başlıklar "kim ve ne" ölçütünden geçirilir
           - seri  # yalnız dry_run ile: günlük seri Reels bölümü denemesi
           - asgari_ucret  # asgari_net boşsa toplantı, doluysa sonuç Reels'i
           - econ_flash  # ekonomi son dakika tarayıcısı tetikler (econ_flash_scan.yml); flash_topic ister
