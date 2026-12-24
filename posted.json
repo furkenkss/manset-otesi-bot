@@ -166,16 +166,10 @@
     "https://www.ekonomim.com/foto-galeri/aktuel/devran-donuyor-yapay-zeka-bu-20-meslegi-bitiriyor-bu-meslek-yuzde-94-yok-oldu-galeri-939612",
     "https://www.hurriyet.com.tr/gundem/rusya-peslerindeydi-3-isim-antalyada-yakalandi-43425620",
     "https://www.dunya.com/ekonomi/akkuyuda-kritik-asamaya-geciliyor-ilk-elektrik-2027de-uretilecek-haberi-852108",
-    "https://www.ntv.com.tr/turkiye/video-kalkinma-yolu-projesi-bakan-uraloglu-4-5-yilda-bitirilecek-bir-proje-1757084"
+    "https://www.ntv.com.tr/turkiye/video-kalkinma-yolu-projesi-bakan-uraloglu-4-5-yilda-bitirilecek-bir-proje-1757084",
+    "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-24-aralik-2026/4170016"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Avrupa borsaları günü yükselişle kapattı",
-      "sum": "Teknoloji ve finans şirketlerinin öncülüğünde Avrupa borsaları günü yükselişle tamamladı.",
-      "d": "2026-12-23"
-    },
     {
       "category": "EKONOMİ",
       "source": "CNN Türk",
@@ -311,6 +305,14 @@
       "title_orig": "Kalkınma Yolu Projesi",
       "sum": "Kalkınma Yolu Projesi’nde önemli bir aşama daha geçildi. Türkiye ile Irak arasında inşaat ve finansman ayrıntılarını içeren mutabakat zaptı imzalandı. Bakan Uraloğlu NTV'nin sorularını yanıtladı.",
       "d": "2026-12-24"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "24 Aralık 2026 tarihinde ekonomide öne çıkan gelişmeler",
+      "title_orig": "60 saniyede ekonomide bugün (24 Aralık 2026)",
+      "sum": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -356,22 +358,22 @@
     "2026-12-24": {
       "reels": 7,
       "posts": 6,
-      "stories": 8,
+      "stories": 9,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-24T16:45:53.757634+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "NTV",
-  "last_category": "GÜNDEM",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "İLGİNÇ",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_left",
@@ -421,7 +423,7 @@
     "0530": 1798090262.9303613,
     "1330": 1798119107.255005,
     "1345": 1798119953.7591085,
-    "1415": 1798035390.4519799,
+    "1415": 1798121781.9093199,
     "1500": 1798038089.6841612,
     "1545": 1798040784.4490469,
     "breaking-16": 1798041814.5387475,
@@ -730,6 +732,10 @@
       [
         1798120750.5,
         "feed"
+      ],
+      [
+        1798122304.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -872,12 +878,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Yapay zeka gündemini konuştuk: ChatGPT Skydive ve Siri AI",
-      "s": "ChatGPT Plus'a gelen haftalık limitten Gemini Helium'a, DeepSeek'in bilgisayar kullanabilen açık modelinden Basın İlan Kurumu'nun yapay zeka kararına kadar haftanın öne çıkan gelişmelerini Enes'le değerlendirdik.",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-23",
       "t": "2027 asgari ücretin işverene maliyeti belli oldu",
@@ -1171,6 +1171,12 @@
       "t": "Türkiye ile Irak arasında Kalkınma Yolu Projesi için inşaat ve finansman mutabakat zaptı imzalandı",
       "s": "Kalkınma Yolu Projesi’nde önemli bir aşama daha geçildi. Türkiye ile Irak arasında inşaat ve finansman ayrıntılarını içeren mutabakat zaptı imzalandı. Bakan Uraloğlu NTV'nin sorularını yanıtladı.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "24 Aralık 2026 tarihinde ekonomide öne çıkan gelişmeler",
+      "s": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1194,8 +1200,8 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 123,
-      "other": 17
+      "publish": 126,
+      "other": 18
     }
   },
   "original_content": {
@@ -1309,8 +1315,8 @@
       "s:Sözcü": 1,
       "g:muhalif": 4,
       "s:Ekonomim": 2,
-      "s:Anadolu Ajansı": 2,
-      "g:kamu": 2,
+      "s:Anadolu Ajansı": 3,
+      "g:kamu": 3,
       "s:Cumhuriyet": 2,
       "s:Medyascope": 1,
       "s:Hürriyet": 1,
@@ -1756,9 +1762,10 @@
         }
       },
       "2026-12-24": {
-        "onay": 25,
+        "onay": 26,
         "engel": 2,
-        "sonrasi": 1
+        "sonrasi": 2,
+        "sonrasi_uyari": 1
       }
     },
     "yayinlar": [
@@ -1766,8 +1773,14 @@
         "gun": "2026-12-24",
         "grup": "akis",
         "baslik": "Türkiye ile Irak arasında Kalkınma Yolu Projesi için inşaat ve finansman mutabakat zaptı imzalandı"
+      },
+      {
+        "gun": "2026-12-24",
+        "grup": "story",
+        "baslik": "24 Aralık 2026 tarihinde ekonomide öne çıkan gelişmeler"
       }
-    ]
+    ],
+    "listeler": []
   },
   "gunluk_seri": {
     "tries": {
