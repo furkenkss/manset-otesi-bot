@@ -158,16 +158,10 @@
     "https://www.aa.com.tr/tr/ekonomi/bazi-sadakat-ve-kredi-kartlarindaki-para-puanlari-icin-son-haftaya-giriliyor/4169507",
     "https://www.yenisafak.com/teknoloji/dijital-egemenlikte-yerli-yapay-zeka-donemi-4885575",
     "https://www.cumhuriyet.com.tr/turkiye/msb-den-s-400-aciklamasi-devir-sureci-basladi-f-35-icin-yeni-adim-2567722",
-    "https://www.yenisafak.com/ekonomi/borsa-istanbul-gune-yukselisle-basladi-bist-100-endeksi-11-bin-puani-asti-4885690"
+    "https://www.yenisafak.com/ekonomi/borsa-istanbul-gune-yukselisle-basladi-bist-100-endeksi-11-bin-puani-asti-4885690",
+    "https://medyascope.tv/2026/12/24/doktorlar-grip-salginina-karsi-ne-tavsiye-ediyor/"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sabah",
-      "title": "Bakan Gürlek Marmara Bölgesi milletvekilleri ile bir araya geldi",
-      "sum": "Adalet Bakanı Akın Gürlek, Ankara Hakimevi'nde Marmara Bölgesi milletvekilleri ile istişare toplantısında bir araya geldi. Milletvekilleriyle gerçekleştirilen istişare toplantılarının önemine değinen Bakan Gürlek, bölgelerde yaşanan sorunla",
-      "d": "2026-12-23"
-    },
     {
       "category": "GÜNDEM",
       "source": "TRT Haber",
@@ -303,6 +297,13 @@
       "title": "Borsa İstanbul güne yükselişle başladı: BIST 100 endeksi 11 bin puanı aştı",
       "sum": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,61 yükselişle 11.016,46 puandan başladı.",
       "d": "2026-12-24"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Medyascope",
+      "title": "Grip vakalarında artış, uzmanlardan aşı ve maske uyarısı: “Hasta olan bireylerin maske takması daha önemli”",
+      "sum": "Ankara'da artan influenza vakaları sonrası uzmanlar maske, hijyen, erken antiviral tedavi ve risk gruplarına grip aşısı çağrısı yapıyor. Grip vakalarında artış, uzmanlardan aşı ve maske uyarısı: “Hasta olan bireylerin maske takması daha öne",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -348,22 +349,22 @@
     "2026-12-24": {
       "reels": 4,
       "posts": 4,
-      "stories": 5,
+      "stories": 6,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-24T12:45:57.285144+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "Medyascope",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "zoom_out",
@@ -404,7 +405,7 @@
     "2105": 1798059971.774032,
     "breaking-04": 1798084911.1807,
     "0620": 1798093276.4164696,
-    "1045": 1798022780.8249028,
+    "1045": 1798109184.7286594,
     "1100": 1798023719.479047,
     "1115": 1798024549.7007926,
     "1145": 1798026410.5444973,
@@ -726,6 +727,10 @@
       [
         1798106011.9,
         "feed"
+      ],
+      [
+        1798109751.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -736,7 +741,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798104708.8,
+      "ts": 1798109184.2,
       "usage": 37,
       "total": 100
     },
@@ -868,12 +873,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "Bilim Üsküp kapılarını açtı",
-      "s": "HABER MERKEZİ Aralık 22, 2026 13:44 T3 Vakfı, 8 ülkede 34 merkeze ulaşan Bilim Türkiye projesinin yeni merkezini Kuzey Makedonya’nın başkenti Üsküp’te açtı. T3 Vakfı Mütevelli Heyeti Başkanı Selçuk Bayraktar’ın katılımıyla açılışı yapılan B",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-22",
       "t": "ABD savunma bakanı ifadeye çağrıldı: İran savaşının hesabını verecek",
@@ -1167,6 +1166,12 @@
       "t": "Borsa İstanbul güne yükselişle başladı: BIST 100 endeksi 11 bin puanı aştı",
       "s": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,61 yükselişle 11.016,46 puandan başladı.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Grip vakalarında artış, uzmanlardan aşı ve maske uyarısı: “Hasta olan bireylerin maske takması daha önemli”",
+      "s": "Ankara'da artan influenza vakaları sonrası uzmanlar maske, hijyen, erken antiviral tedavi ve risk gruplarına grip aşısı çağrısı yapıyor. Grip vakalarında artış, uzmanlardan aşı ve maske uyarısı: “Hasta olan bireylerin maske takması daha öne",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1190,8 +1195,8 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 86,
-      "other": 13
+      "publish": 89,
+      "other": 14
     }
   },
   "original_content": {
@@ -1303,11 +1308,12 @@
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 3,
       "s:Sözcü": 1,
-      "g:muhalif": 2,
+      "g:muhalif": 3,
       "s:Ekonomim": 1,
       "s:Anadolu Ajansı": 1,
       "g:kamu": 1,
-      "s:Cumhuriyet": 1
+      "s:Cumhuriyet": 1,
+      "s:Medyascope": 1
     }
   },
   "video_specials": {
@@ -1727,7 +1733,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 17,
+        "onay": 18,
         "engel": 2
       }
     }
