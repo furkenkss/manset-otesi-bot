@@ -382,14 +382,14 @@
       "originals": 2
     },
     "2026-12-24": {
-      "reels": 11,
+      "reels": 12,
       "posts": 7,
       "stories": 13,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-24T22:01:58.767995+03:00",
+  "last_post_iso": "2026-12-24T23:46:22.374011+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
   "last_source": "TRT Haber",
   "last_category": "EKONOMİ",
@@ -436,7 +436,7 @@
     "1900": 1798138918.7694514,
     "1930": 1798140702.2629373,
     "2010": 1798143083.2943342,
-    "2045": 1798058778.1321034,
+    "2045": 1798145182.3756447,
     "2105": 1798059971.774032,
     "breaking-04": 1798084911.1807,
     "0620": 1798093276.4164696,
@@ -480,10 +480,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797970895.4,
-        "feed"
-      ],
       [
         1797973793.9,
         "feed"
@@ -759,6 +755,10 @@
       [
         1798140883.4,
         "story"
+      ],
+      [
+        1798145756.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -791,10 +791,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798059300.8,
-        "avrupa borsaları günü yükselişle kapattı"
-      ],
       [
         1798063896.5,
         "rusya-ukrayna hattında noel molası: ateşkes yürürlüğe girdi"
@@ -874,16 +870,20 @@
       [
         1798139420.1,
         "son 24 saatte 4 deprem"
+      ],
+      [
+        1798145756.2,
+        "yarın ne var? 25 aralık cuma"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -1223,7 +1223,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 168,
+      "publish": 173,
       "other": 24
     }
   },
@@ -1790,14 +1790,15 @@
         }
       },
       "2026-12-24": {
-        "onay": 35,
+        "onay": 36,
         "engel": 4,
         "sonrasi": 3,
         "sonrasi_uyari": 1,
-        "ikinci": 9,
+        "ikinci": 10,
         "yeniden": {
           "try_video_special_reel|1. KOBİ'lerin toplam ihracattaki payı yüzde 33,8 olarak g": 1
-        }
+        },
+        "okunamadi": 1
       }
     },
     "yayinlar": [
@@ -1855,6 +1856,11 @@
         "gun": "2026-12-24",
         "grup": "story",
         "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme"
+      },
+      {
+        "gun": "2026-12-24",
+        "grup": "akis",
+        "baslik": "Yarın ne var? 25 Aralık Cuma"
       }
     ],
     "listeler": []
@@ -1881,10 +1887,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798059319.7,
-        "1158983283435180"
-      ],
       [
         1798063933.5,
         "1859640125245059"
@@ -1956,7 +1958,17 @@
       [
         1798139454.0,
         "2728289374259227"
+      ],
+      [
+        1798145773.8,
+        "2231401584462621"
       ]
     ]
+  },
+  "yarin": {
+    "tries": {
+      "2026-12-24": 1
+    },
+    "last": "2026-12-24"
   }
 }
