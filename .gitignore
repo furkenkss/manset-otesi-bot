@@ -6,6 +6,7 @@ __pycache__/
 latest_post.jpg
 latest_story.jpg
 latest_reel.mp4
+latest_cover.jpg
 
 # Telegram yerine kayıt (kayit.py): henüz gönderilmemiş notlar
 .bildirim_bekleyen.jsonl

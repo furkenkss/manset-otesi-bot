@@ -75,6 +75,8 @@ from category_desks import desk_review
 from neutral_headline import apply_neutral_title
 import isimsiz
 import account_guard
+import deneme_reels
+import kapak
 import original_content
 import facebook_reels
 import silinen_esitle
@@ -520,6 +522,7 @@ BED_WAV = Path("news_bed.wav")
 MUSIC_M4A = Path("news_music.m4a")
 STOCK_MP4 = Path("stock_bg.mp4")
 OUTPUT_REEL = Path("latest_reel.mp4")
+REEL_COVER = Path("latest_cover.jpg")
 
 IG_USER_ID = os.environ.get("IG_USER_ID", "").strip()
 IG_ACCESS_TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
@@ -3418,7 +3421,8 @@ def _acil_gate(caption: str) -> bool:
     return DRY_RUN or acil.before_publish(caption, son_denetim.current_article, _latest_media, _is_duplicate_event_24h)
 
 
-def _final_gate(kind: str, caption: str = "", urls: list | None = None, default: Path | None = None) -> str | None:
+def _final_gate(kind: str, caption: str = "", urls: list | None = None, default: Path | None = None,
+                cover: Path | None = None) -> str | None:
     """Her yayının zorunlu son kapısı (son_denetim.gate). None = denetim engelledi, yayın yapılmaz. Dönen açıklama düzeltilmiş
     olabilir. Yüklenen adreslerin yerel dosyaları denetlenir; bilinmiyorsa `default` (POST_IMAGE/STORY_IMAGE)."""
     if not _acil_gate("" if kind == "story" else caption):
@@ -3426,7 +3430,7 @@ def _final_gate(kind: str, caption: str = "", urls: list | None = None, default:
         return None
     images = [p for p in (_HOSTED_LOCAL_PATHS.get(u) or default for u in urls or []) if p]
     return son_denetim.gate(kind, images, caption, handle="@manset.otesi", video=OUTPUT_REEL if kind == "reel" else None,
-                            notify=send_ops_notification)
+                            notify=send_ops_notification, cover=cover)
 
 
 def _kart_reels(kind: str, image_urls: list, caption: str, default: Path | None = None) -> bool | None:
@@ -3681,33 +3685,57 @@ def publish_story(image_url: str):
 
 
 
-def publish_reel(video_url: str, caption: str, kart: tuple | None = None):
-    """kart=(tür, görsel adresleri, yedek dosya): video bir karttan üretildiyse son denetim kartın kendisini okur."""
+def publish_reel(video_url: str, caption: str, kart: tuple | None = None, cover: dict | None = None, trial: bool = False):
+    """kart=(tür, görsel adresleri, yedek dosya): video bir karttan üretildiyse son denetim kartın kendisini okur.
+    cover: kapak.build bilgileri (title, chip, photo, logos). trial: bir haftalık deneme Reels'i adayı (deneme_reels.py)."""
     if _publish_halted():
         print("Bu turda doğrulanmış yayın + soğuma var; yeni Reels başlatılmıyor.")
         return False
     caption = account_guard.finalize_caption(caption)
-    caption = _final_gate(kart[0], caption, kart[1], kart[2]) if kart else _final_gate("reel", caption)
+    if kart:  # liste kartında kapak, satırların hepsi dolu kare (kart zaten son denetimden geçer)
+        cover_file = post_reels.cover(_HOSTED_LOCAL_PATHS.get(kart[1][0]) or kart[2], REEL_COVER) if kart[1] else None
+    else:
+        cover_file = kapak.build(OUTPUT_REEL, REEL_COVER, profile="news", **cover) if cover else None
+    caption = _final_gate(kart[0], caption, kart[1], kart[2]) if kart else _final_gate("reel", caption, **({"cover": cover_file} if cover_file else {}))
     if caption is None:
         return False
-    c_resp = requests.post(
-        f"{GRAPH_BASE}/{IG_USER_ID}/media",
-        data={
-            "media_type": "REELS",
-            "video_url": video_url,
-            "caption": caption,
-            "share_to_feed": "true",
-            "thumb_offset": "500",
-            "access_token": IG_ACCESS_TOKEN,
-        },
-        timeout=30,
-    )
+    base = {"media_type": "REELS", "video_url": video_url, "caption": caption, "thumb_offset": "500",
+            "access_token": IG_ACCESS_TOKEN}
+    extra = {}
+    if cover_file and GITHUB_REPOSITORY:
+        try:
+            extra["cover_url"] = publish_media(cover_file, GITHUB_REPOSITORY)
+        except Exception as exc:
+            print(f"Kapak yüklenemedi ({str(exc)[:120]}); videodan kare kullanılacak.")
+    data = account_guard._bound["data"]
+    trial_fields = deneme_reels.params(data) if trial and data is not None else {}
+
+    def _create(fields: dict):
+        return requests.post(f"{GRAPH_BASE}/{IG_USER_ID}/media", data={**base, **fields}, timeout=30)
+
+    c_resp = _create({**extra, **(trial_fields or {"share_to_feed": "true"})})
+    if (extra or trial_fields) and deneme_reels.refused(c_resp):
+        # Meta ek alanı reddetti: aynı video sade hâliyle paylaşılır, tur boşa gitmez
+        print(f"::warning::Reels ek alanları reddedildi, sade paylaşılıyor: {c_resp.text[:220]}")
+        if trial_fields:
+            deneme_reels.note_refused(data, c_resp.text)
+            trial_fields = {}
+        c_resp = _create({"share_to_feed": "true"})
     creation_id = ig_check_response(c_resp, "reel_create")["id"]
-    wait_for_container(creation_id)
-    _set_publish_ctx("reel", caption)
-    p_resp = _post_media_publish(creation_id)
-    pub_id = ig_check_response(p_resp, "reel_publish").get("id", "")
+    try:
+        wait_for_container(creation_id)
+        _set_publish_ctx("reel", caption)
+        p_resp = _post_media_publish(creation_id)
+        pub_id = ig_check_response(p_resp, "reel_publish").get("id", "")
+    except SystemExit as exc:
+        if trial_fields and exc.code:  # deneme Reels'i işlenemedi/yayınlanamadı: sonraki turlar normal paylaşsın
+            deneme_reels.note_refused(data, "konteyner ya da yayın hatası")
+            save_posted(data)
+        raise
     print("Müzikli Reels başarıyla yayınlandı.")
+    if trial_fields:
+        deneme_reels.record(data, pub_id)
+        print("Deneme Reels'i: önce takipçi olmayanlara gösterilecek.")
     if not PUBLISH_HALT["on"]:  # Instagram bu turda kısıt bildirdiyse ek yükleme yapma
         facebook_reels.queue_reel(OUTPUT_REEL, caption,
                                   publisher_video=ALLOW_PUBLISHER_VIDEO and ARTICLE_VIDEO_MP4.exists())
@@ -4990,6 +5018,7 @@ def _publish_news_turn(mode, candidates, data, now_tr, today_key, date_str, forc
         return
 
     try:
+        ARTICLE_BG_IMG.unlink(missing_ok=True)  # kapağa yalnız bu haberin fotoğrafı girsin
         stock_video = build_reel_with_stock_video(article, date_str, candidates, data, is_breaking=is_breaking_run)
     except ReelImageError as _rie:
         # Görselsiz (üstü boş) Reels yayınlanmaz: haber işaretlenir (her turda takılmasın), sayaç artmaz
@@ -5013,7 +5042,8 @@ def _publish_news_turn(mode, candidates, data, now_tr, today_key, date_str, forc
     video_url = push_reel_to_github()
 
     son_denetim.current_article = article
-    reel_ok = publish_reel(video_url, caption)
+    cover = {"title": article["title"], "chip": article["category"], "photo": None if stock_video else ARTICLE_BG_IMG}
+    reel_ok = publish_reel(video_url, caption, cover=cover, trial=not is_breaking_run)
     if not reel_ok and son_denetim.turn_skipped():
         return  # denetlenemedi ya da akış duraklatılmış: haber işaretlenmez, sonra denenir
     if not reel_ok:
