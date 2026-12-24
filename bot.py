@@ -78,6 +78,7 @@ import account_guard
 import carousel_link
 import original_content
 import facebook_reels
+import silinen_esitle
 import post_reels
 import caption_label
 import selection_balance
@@ -1581,6 +1582,7 @@ def save_posted(data: dict):
     s_days = sorted(data.get("special_days", {}).keys())[-14:]
     data["special_days"] = {d: data["special_days"][d] for d in s_days}
     account_guard.flush_api_calls(data)
+    silinen_esitle.add_pairs(data)
     POSTED_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
@@ -3326,6 +3328,7 @@ def _post_media_publish(creation_id: str, max_attempts: int = 6, kind: str = "fe
             _PUBLISHED_IDS.add(str(resp.json().get("id")))
             acil.note_published(_cap)
             son_denetim.published(resp.json().get("id"))
+            silinen_esitle.note_publish(kind, resp.json().get("id"))
             account_guard.record_publish(
                 kind, caption=(_PUBLISH_CTX.get("caption", "") if kind != "story" else ""))
     except Exception:
