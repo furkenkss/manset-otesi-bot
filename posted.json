@@ -157,16 +157,10 @@
     "https://www.ekonomim.com/gundem/akomdan-istanbul-icin-yagis-uyarisi-4-gun-surecek-sicaklik-dusecek-haberi-939557",
     "https://www.aa.com.tr/tr/ekonomi/bazi-sadakat-ve-kredi-kartlarindaki-para-puanlari-icin-son-haftaya-giriliyor/4169507",
     "https://www.yenisafak.com/teknoloji/dijital-egemenlikte-yerli-yapay-zeka-donemi-4885575",
-    "https://www.cumhuriyet.com.tr/turkiye/msb-den-s-400-aciklamasi-devir-sureci-basladi-f-35-icin-yeni-adim-2567722"
+    "https://www.cumhuriyet.com.tr/turkiye/msb-den-s-400-aciklamasi-devir-sureci-basladi-f-35-icin-yeni-adim-2567722",
+    "https://www.yenisafak.com/ekonomi/borsa-istanbul-gune-yukselisle-basladi-bist-100-endeksi-11-bin-puani-asti-4885690"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "Webrazzi",
-      "title": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
-      "sum": "OpenAI, yapay zeka modellerinin geliştirilmesi ve kullanıma sunulması sürecinde uyguladığı güvenlik önlemlerine dair yeni detaylar paylaştı. Şirket, yapay zeka modellerinin çıkarım (inference) yaptığı tüm araştırma çalışmalarının onaylanmış",
-      "d": "2026-12-23"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sabah",
@@ -302,6 +296,13 @@
       "title": "MSB’den S-400 açıklaması: Devir süreci başladı, F-35 için yeni adım",
       "sum": "Milli Savunma Bakanlığı 'nda (MSB) düzenlenen haftalık basın bilgilendirme toplantısının ardından Bakanlık tarafından basın mensuplarının soruları yanıtlandı. S-400 hava savunma sistemlerinin mevcut durumu ve F-35 tedarikine ilişkin durumun",
       "d": "2026-12-24"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "Borsa İstanbul güne yükselişle başladı: BIST 100 endeksi 11 bin puanı aştı",
+      "sum": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,61 yükselişle 11.016,46 puandan başladı.",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -345,24 +346,24 @@
       "originals": 2
     },
     "2026-12-24": {
-      "reels": 3,
+      "reels": 4,
       "posts": 4,
       "stories": 5,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-24T12:01:50.526661+03:00",
+  "last_post_iso": "2026-12-24T12:45:57.285144+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "zoom_out",
@@ -425,7 +426,7 @@
     "0830": 1798101058.4332507,
     "1815": 1798049809.968108,
     "0930": 1798104709.2514033,
-    "0945": 1798019150.3009064,
+    "0945": 1798105557.2864332,
     "breaking-20": 1798056113.1901684,
     "1230": 1798029070.880013,
     "breaking-22": 1798063317.2135754,
@@ -721,6 +722,10 @@
       [
         1798105209.5,
         "story"
+      ],
+      [
+        1798106011.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -753,14 +758,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798017198.6,
-        "vali gül'den asgari ücret fırsatçılarına uyarı: denetimler artırılacak"
-      ],
-      [
-        1798019424.8,
-        "seyir halindeki otomobilin üzerinde çocukları taşıdı: sürücüye 11 bin tl ceza"
-      ],
       [
         1798024361.4,
         "bakan tekin: 20 yıl önce bize örnek gösterilen ülkeler şimdi randevu istiyor"
@@ -840,16 +837,20 @@
       [
         1798103274.8,
         "dijital egemenlikte yerli yapay zekâ dönemi"
+      ],
+      [
+        1798106011.9,
+        "borsa i̇stanbul güne yükselişle başladı: bist 100 endeksi 11 bin puanı aştı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -867,12 +868,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "TİM Başkanı Gültepe, Avrupa Parlamentosunun \"Made in EU\" kararını değerlendirdi",
-      "s": "TİM Başkanı Gültepe, AP'nin \"Made in EU\" düzenlemesine ilişkin, Türkiye'nin 30 yıldır Gümrük Birliği’nin ortağı olduğunu hatırlatarak \"Bugün Türkiye’yi bu ekosistemin dışında tutacak her adım, Avrupa sanayisinin rekabet gücünü zayıflatacakt",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-22",
       "t": "Bilim Üsküp kapılarını açtı",
@@ -1166,6 +1161,12 @@
       "t": "MSB’den S-400 açıklaması: Devir süreci başladı, F-35 için yeni adım",
       "s": "Milli Savunma Bakanlığı 'nda (MSB) düzenlenen haftalık basın bilgilendirme toplantısının ardından Bakanlık tarafından basın mensuplarının soruları yanıtlandı. S-400 hava savunma sistemlerinin mevcut durumu ve F-35 tedarikine ilişkin durumun",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Borsa İstanbul güne yükselişle başladı: BIST 100 endeksi 11 bin puanı aştı",
+      "s": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,61 yükselişle 11.016,46 puandan başladı.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1189,7 +1190,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 81,
+      "publish": 86,
       "other": 13
     }
   },
@@ -1299,8 +1300,8 @@
       "g:ana akım": 2,
       "s:Dünya": 2,
       "g:ekonomi": 3,
-      "s:Yeni Şafak": 2,
-      "g:hükümete yakın": 2,
+      "s:Yeni Şafak": 3,
+      "g:hükümete yakın": 3,
       "s:Sözcü": 1,
       "g:muhalif": 2,
       "s:Ekonomim": 1,
@@ -1649,6 +1650,26 @@
       "author": "cipnt",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-24T09:53:31Z",
+      "context": "Borsa İstanbul güne yükselişle başladı: BIST 100 endeksi 11 bin puanı aştı",
+      "provider": "pixabay",
+      "id": "308076",
+      "page_url": "https://pixabay.com/videos/id-308076/",
+      "author": "gofurxp",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-24T09:53:31Z",
+      "context": "Borsa İstanbul güne yükselişle başladı: BIST 100 endeksi 11 bin puanı aştı",
+      "provider": "pixabay",
+      "id": "349089",
+      "page_url": "https://pixabay.com/videos/id-349089/",
+      "author": "MuhammadAhmad10",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -1683,7 +1704,9 @@
     "pixabay:257163",
     "pixabay:153986",
     "pixabay:377880",
-    "pixabay:14906"
+    "pixabay:14906",
+    "pixabay:308076",
+    "pixabay:349089"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1704,7 +1727,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 16,
+        "onay": 17,
         "engel": 2
       }
     }
@@ -1771,6 +1794,10 @@
       [
         1798103308.3,
         "1629113742576334"
+      ],
+      [
+        1798106029.1,
+        "3160045274331348"
       ]
     ]
   }
