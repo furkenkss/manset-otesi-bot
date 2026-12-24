@@ -313,6 +313,7 @@ def stale(date_text: str, posted: datetime) -> bool:
     return False
 
 
+_PROMISE = re.compile(r"o anlar|anlar[ıi]\b|kamera|görüntü|video|izle|an ?be ?an|korku dolu|savaş alanı")
 _NOT_NEWS = re.compile(r"tarihte bugün|testi|bil bakalım|kim bu|puan durumu|bilgi kartı", re.I)
 
 
@@ -347,6 +348,9 @@ def audit(m: dict, pics: list, video: bool, others: list, urls: list, karne: dic
                 found.append({"tur": x["tur"], "ne": str(x.get("ne", ""))[:200]})
         except (TypeError, ValueError):
             continue
+    # "Görüntü yok" yalnız yazı görüntü vaat ediyorsa (24.12.2026: KAAN haberinde temsili görsel bu sayıldı)
+    if not _PROMISE.search(_low(title + " " + caption)):
+        found = [x for x in found if x["tur"] != "gorunmeyen_goruntu"]
     if res.get("baslik_tam") is False and not any(x["tur"] == "yarim_baslik" for x in found):
         found.append({"tur": "yarim_baslik", "ne": f"başlık yarım: \"{title[:120]}\""})
     old = str(res.get("olay_tarihi") or "")
