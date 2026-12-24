@@ -63,6 +63,7 @@ import acil_tarama
 import son_denetim
 import gorsel_secimi
 import konum_karti
+import yol_haritasi
 import serbest_foto
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from graph_config import GRAPH_BASE
@@ -2239,6 +2240,7 @@ def fetch_article_image(article: dict, out_img: Path) -> bool:
 
 
 ARTICLE_VIDEO_MP4 = Path("article_bg.mp4")
+ROUTE_MP4 = Path("route_bg.mp4")
 MOTION_STYLES = ["zoom_in", "zoom_out", "pan_left", "pan_right"]
 
 
@@ -2654,6 +2656,24 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
 
     serbest_foto.reset()
     _overlay()
+
+    # 0. Otoyol haberi: yapımı süren kesimin güzergâh animasyonu (yol_haritasi.py; eşleşme yoksa fotoğraf)
+    if yol_haritasi.build(article, ROUTE_MP4, REEL_DURATION_SEC, accent=accent):
+        subprocess.run([
+            "ffmpeg", "-y",
+            "-i", str(ROUTE_MP4),
+            "-i", str(OVERLAY_PNG),
+            "-i", str(MUSIC_M4A),
+            "-f", "lavfi", "-i", f"color=c={accent_hex}:s=1080x10:d={REEL_DURATION_SEC:.2f}",
+            "-t", f"{REEL_DURATION_SEC:.2f}",
+            "-filter_complex",
+            f"[0:v][1:v]overlay=0:0[v1];[v1][3:v]overlay=x='-W+(W*t/{REEL_DURATION_SEC:.2f})':y=H-10:shortest=1[v]",
+            "-map", "[v]", "-map", "2:a",
+            *kalite.VIDEO,
+            "-c:a", "aac", "-shortest", "-movflags", "+faststart",
+            str(OUTPUT_REEL),
+        ], check=True)
+        return
 
     # 1. Öncelik: Haberin doğrudan gömülü telifsiz/açık MP4 videosu
     if extract_article_direct_video(article, ARTICLE_VIDEO_MP4):
@@ -4093,7 +4113,8 @@ POST_AS_REEL_MIN_SCORE = int(os.environ.get("POST_AS_REEL_MIN_SCORE", "80") or 8
 def _is_high_interest_for_reel(article: dict, is_breaking: bool = False) -> bool:
     """Post turundaki haber videolu Reels'e değer mi: son dakika/afet masası, en az 2 kaynakta doğrulanmış ya da
     ilgi skoru yüksek haber. Hassas (ölüm/afet/suç) haberde de Reels çıkar ama stok değil haber fotoğrafıyla."""
-    if is_breaking or article.get("corroborations", 1) >= 2:
+    # Güzergâhı çizilebilen otoyol haberi Post turunda da videolu çıkar
+    if is_breaking or article.get("corroborations", 1) >= 2 or yol_haritasi.find_route(article):
         return True
     try:
         return int(article.get("score", 0)) >= POST_AS_REEL_MIN_SCORE
@@ -4121,7 +4142,7 @@ def build_reel_with_stock_video(article: dict, date_str: str, candidates: list, 
     lead = f"{article.get('title', '')} {first_sentence}".lower()
     res = None
     serbest_foto.reset()
-    if not is_breaking and not _STOCK_SENSITIVE_RE.search(lead):
+    if not is_breaking and not _STOCK_SENSITIVE_RE.search(lead) and not yol_haritasi.find_route(article):
         accent = get_news_accent(article["category"], article=article)
         show_src = should_show_source("news", article)
         archive_q = ["space", "rocket launch", "earth from space"] if _SPACE_RE.search(text) else None
