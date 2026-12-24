@@ -73,6 +73,7 @@ from media_host import publish_media
 from category_desks import desk_review
 from neutral_headline import apply_neutral_title
 import account_guard
+import original_content
 import facebook_reels
 import post_reels
 import caption_label
@@ -4512,6 +4513,11 @@ def main():
     guard_ok, guard_wait = account_guard_gate(mode, now_tr)
     if not guard_ok:
         return
+
+    # Özgün kart en fazla 3 günde bir; sırası değilse slot boş kalmasın, normal gönderi turu olsun
+    if mode == "original" and not SKIP_JITTER and not original_content.card_due(data, now_tr):
+        print("Özgün kart son günlerde çıktı; bu tur normal gönderi olarak sürüyor.")
+        mode = "post"
 
     # Zamanlı tur kilidi: aynı slot hem cron-job.org hem GitHub cron'u ile tetiklenirse ikinci tur hiçbir şey yapmaz
     if not claim_run_slot(data, mode):
