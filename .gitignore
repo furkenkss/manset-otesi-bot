@@ -7,6 +7,10 @@ latest_post.jpg
 latest_story.jpg
 latest_reel.mp4
 
+# Telegram yerine kayıt (kayit.py): henüz gönderilmemiş notlar
+.bildirim_bekleyen.jsonl
+.bildirim_yeni
+
 # Deneme modu ve ara çıktılar
 dryrun_out/
 dryrun_publish/

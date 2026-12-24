@@ -290,14 +290,7 @@ def dispatch(repo: str, token: str, ref: str, inputs: dict) -> None:
 
 
 def notify(text: str) -> None:
-    tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-    if not tok or not chat:
-        return
-    try:
-        import requests
-        requests.post(f"https://api.telegram.org/bot{tok}/sendMessage", json={"chat_id": chat, "text": text}, timeout=15)
-    except Exception as exc:  # noqa: BLE001
-        print(f"Telegram bildirimi gönderilemedi: {exc}")
+    print(text)
 
 
 def scan(dry: bool = False) -> int:
