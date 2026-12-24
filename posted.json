@@ -181,16 +181,10 @@
     "https://www.cumhuriyet.com.tr/turkiye/son-dakika-gazeteci-tugba-tekerek-ve-kaos-gl-uyelerine-tahliye-karari-2567826",
     "https://www.ntv.com.tr/turkiye/omer-celikten-kilicdarogluna-tepki-iftira-atmasi-kabul-edilemez-1757107",
     "https://www.trthaber.com/haber/savunma/gok-vatanda-milli-gurur-kaan-1-ilk-ucusunu-basariyla-gerceklestirdi-967787.html",
-    "https://www.donanimhaber.com/guney-kore-den-2-tonluk-dev-insansi-robot-600-kg-kaldirabiliyor--214621"
+    "https://www.donanimhaber.com/guney-kore-den-2-tonluk-dev-insansi-robot-600-kg-kaldirabiliyor--214621",
+    "https://www.yenisafak.com/video/gundem/vanda-deprem-aninda-nalbur-savas-alanina-dondu-korku-dolu-anlar-kamerada-4885806"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "İstanbul-Tekirdağ arası 1 saatin altına düşüyor",
-      "sum": "Kınalı-Malkara Otoyolu’nun tamamlanması ile Tekirdağ ve İstanbul arasındaki ulaşım süresi 1 saatin altına düşecek.",
-      "d": "2026-12-24"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sözcü",
@@ -327,6 +321,13 @@
       "title": "Güney Kore'den 2 tonluk dev insansı robot: 600 kilogram kaldırabiliyor",
       "sum": "Güney Koreli KNR Systems, ağır sanayi kullanımı için geliştirdiği 2.9 metre boyunda ve 2 ton ağırlığındaki Super Humanoid adlı robotu tanıttı. 23 Aralık'ta sergilenen robot, iki koluyla toplam 600 kilograma kadar yük kaldırabiliyor. Gemi ya",
       "d": "2026-12-24"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Van'da deprem anında nalbur savaş alanına döndü: Korku dolu",
+      "sum": "Van'ın Muradiye ilçesinde 20 Aralık'ta 5,7 ve 21 Aralık'ta 5,4 büyüklüğünde depremler meydana geldi. Sarsıntılar sırasında inşaat malzemelerinin satıldığı bir nalburda yaşanan panik ve eşyaların etrafa savrulduğu anlar güvenlik kamerasına y",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -370,27 +371,27 @@
       "originals": 2
     },
     "2026-12-24": {
-      "reels": 8,
+      "reels": 9,
       "posts": 7,
       "stories": 10,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-24T18:31:47.150807+03:00",
+  "last_post_iso": "2026-12-24T19:31:18.421866+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "DonanımHaber",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "tech_synth",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -441,7 +442,7 @@
     "1500": 1798124510.3424623,
     "1545": 1798127179.6085253,
     "breaking-16": 1798128117.4487448,
-    "1630": 1798043486.946107,
+    "1630": 1798129878.422771,
     "0700": 1798095671.6916244,
     "1700": 1798045319.1625786,
     "1745": 1798048044.3102937,
@@ -467,10 +468,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797957661.9,
-        "feed"
-      ],
       [
         1797959304.1,
         "story"
@@ -750,6 +747,10 @@
       [
         1798127570.8,
         "story"
+      ],
+      [
+        1798130551.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -782,10 +783,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798044043.0,
-        "1. kentsel dönüşüme 2026 yılında 887 milyar lira kaynak ayrıldı. yüzyılın konut projesi kapsamında i̇stanbul'da 1.071 kiralık sosyal konut tamamlandı."
-      ],
       [
         1798048320.3,
         "türk devletleri teşkilatı'na ilişkin anlaşmanın onaylanmasının uygun bulunduğuna dair kanun teklifi tbmm'de kabul edildi"
@@ -869,6 +866,10 @@
       [
         1798126762.3,
         "gök vatanda milli gurur: kaan 1 ilk uçuşunu başarıyla gerçekleştirdi"
+      ],
+      [
+        1798130551.5,
+        "van'da deprem anında nalbur savaş alanına döndü: korku dolu"
       ]
     ],
     "recent_variants": {
@@ -896,12 +897,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "ABD Başkanı Trump: Erdoğan çok güçlü bir lider, büyük bir ordusu var",
-      "s": "ABD Başkanı Donald Trump, İsrail'in yeni başbakanı Gadi Eisenkot ile ilk kez görüştü. İki liderin basın toplantısına Trump'ın yaptığı Türkiye vurguları damga vurdu.",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-23",
       "t": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
@@ -1195,6 +1190,12 @@
       "t": "Güney Kore'den 2 tonluk dev insansı robot: 600 kilogram kaldırabiliyor",
       "s": "Güney Koreli KNR Systems, ağır sanayi kullanımı için geliştirdiği 2.9 metre boyunda ve 2 ton ağırlığındaki Super Humanoid adlı robotu tanıttı. 23 Aralık'ta sergilenen robot, iki koluyla toplam 600 kilograma kadar yük kaldırabiliyor. Gemi ya",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Van'da deprem anında nalbur savaş alanına döndü: Korku dolu",
+      "s": "Van'ın Muradiye ilçesinde 20 Aralık'ta 5,7 ve 21 Aralık'ta 5,4 büyüklüğünde depremler meydana geldi. Sarsıntılar sırasında inşaat malzemelerinin satıldığı bir nalburda yaşanan panik ve eşyaların etrafa savrulduğu anlar güvenlik kamerasına y",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1218,7 +1219,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 141,
+      "publish": 149,
       "other": 20
     }
   },
@@ -1328,8 +1329,8 @@
       "g:ana akım": 5,
       "s:Dünya": 3,
       "g:ekonomi": 5,
-      "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 3,
+      "s:Yeni Şafak": 4,
+      "g:hükümete yakın": 4,
       "s:Sözcü": 1,
       "g:muhalif": 5,
       "s:Ekonomim": 2,
@@ -1782,11 +1783,14 @@
         }
       },
       "2026-12-24": {
-        "onay": 29,
-        "engel": 2,
+        "onay": 30,
+        "engel": 3,
         "sonrasi": 3,
         "sonrasi_uyari": 1,
-        "ikinci": 2
+        "ikinci": 3,
+        "yeniden": {
+          "try_video_special_reel|1. KOBİ'lerin toplam ihracattaki payı yüzde 33,8 olarak g": 1
+        }
       }
     },
     "yayinlar": [
@@ -1814,6 +1818,11 @@
         "gun": "2026-12-24",
         "grup": "story",
         "baslik": "Güney Kore'den 2 tonluk dev insansı robot: 600 kilogram kaldırabiliyor"
+      },
+      {
+        "gun": "2026-12-24",
+        "grup": "akis",
+        "baslik": "Van'da deprem anında nalbur savaş alanına döndü: Korku dolu"
       }
     ],
     "listeler": []
@@ -1837,10 +1846,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798044076.0,
-        "1576255644336223"
-      ],
       [
         1798048353.7,
         "1880559149634892"
@@ -1912,6 +1917,10 @@
       [
         1798126778.5,
         "1936785887758069"
+      ],
+      [
+        1798130587.3,
+        "4777871545873520"
       ]
     ]
   }
