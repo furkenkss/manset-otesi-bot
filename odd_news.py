@@ -41,6 +41,7 @@ _NEGATIVE = (
     # ölüm, şiddet, istismar, kaza magazini
     r"öldü", r"ölü ", r"ölüm", r"hayatını kaybet", r"can verdi", r"cinayet", r"öldür", r"cesed", r"ceset",
     r"cenaze", r"intihar", r"yaralan", r"göçük", r"taciz", r"istismar", r"tecavüz", r"bıçak", r"silahlı", r"vuruldu", r"yaralı",
+    r"toprak altında", r"hastaneye kaldır", r"iş kazası", r"enkaz",
     r"kaza", r"boğul", r"dehşet", r"vahşet", r"işkence", r"kaçırıl", r"rehin", r"savaş", r"saldırı",
     r"bomba", r"terör", r"deprem", r"yangın", r"sel ", r"felaket", r"facia",
     # tık tuzağı (bilgiyi saklayan başlık)
@@ -98,6 +99,12 @@ def refine_category(category: str, title: str, summary: str = "") -> str:
     if category == CATEGORY:
         return "GÜNDEM"
     return category
+
+
+def recheck(article: dict) -> None:
+    """Başlık/özet yeniden yazıldıktan sonra (isimsiz.py) İLGİNÇ etiketi hâlâ tutuyor mu (24.12.2026: yaralanmalı göçük)."""
+    if article.get("category") == CATEGORY and not is_odd(article.get("title", ""), article.get("summary", "")):
+        article["category"] = "GÜNDEM"
 
 
 def is_odd_article(article: dict) -> bool:

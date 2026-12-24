@@ -446,7 +446,6 @@ TOPIC_HASHTAGS = {
 }
 
 SHARE_CTAS = [
-    "Bu haberi görmesi gereken arkadaşına gönder.",
     "Önemli gelişmeleri kaçırmamak için gönderiyi kaydet ve @manset.otesi'ni takip et.",
     "Gündemden haberdar kalmak için kaydetmeyi unutma.",
     # Takip içeren seçenek 2/3 ağırlıkta çıksın (büyüme: izleyiciyi takipçiye çevirmek)
@@ -721,11 +720,26 @@ def detect_article_tone(article: dict) -> str:
         return "world"
     return "general"
 
+_MONEY_QUESTION_RE = re.compile(r"\b(?:zam|faiz|enflasyon|maaş|ücret|vergi|kredi|fiyat|emekli|dolar|euro|altın|akaryakıt|benzin|motorin|"
+                                r"kira|fatura|prim|ödeme)", re.IGNORECASE)
+ECONOMY_QUESTIONS = (
+    "Bu gelişme bütçenize nasıl yansır?",
+    "Sizce bunun cebe etkisi ne olur?",
+    "Siz bu kalemde bir değişiklik hissediyor musunuz?",
+    "Bu karar sizi etkiliyor mu?",
+    "Önümüzdeki aylar için beklentiniz ne?",
+)
+
+
 def build_contextual_cta(article: dict, tone: str) -> str:
     if tone == "sensitive":
         return ""
     if tone == "economy":
-        return "Bu gelişme ekonomiyi ve bütçenizi nasıl etkiler?"
+        # Aynı soru her gönderide tekrar etmesin, yalnız cebe dokunan haberde sorulsun (24.12.2026)
+        text = f"{article.get('title', '')} {article.get('summary', '')}"
+        if not _MONEY_QUESTION_RE.search(text):
+            return ""
+        return ECONOMY_QUESTIONS[sum(map(ord, str(article.get("title", "")))) % len(ECONOMY_QUESTIONS)]
     if tone == "tech":
         return "Bu teknoloji gelişmesi hakkında ne düşünüyorsunuz?"
     if tone == "world":
@@ -3886,7 +3900,7 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
             cap = sanitize_and_validate_caption(
                 f"[GÜNÜN MANŞETLERİ] {now_tr.strftime('%d.%m.%Y')}\n\n"
                 + "\n".join(f"{n}. {p['title']}" for n, p in enumerate(picked, 1))
-                + "\n\nHangisi sizin için günün en önemli haberi? Numarasını yorumlara yazın.\n\n"
+                + "\n\nHangisi sizin için günün en önemli haberi?\n\n"
                 "@manset.otesi\n#gündem #haber #günözeti #ekonomi #türkiye"
             )
             _top5_ok = publish_carousel_post([upload_to_imgbb(s) for s in slides], cap, review_image=slides[0])
@@ -4295,6 +4309,7 @@ def try_daily_series_reel(now_tr: datetime, data: dict, demo: bool = False) -> b
         if not verify_news_relevance(art) or not isimsiz.apply(art, generate_content):
             return False
         apply_neutral_title(art)
+        odd_news.recheck(art)
         return True
 
     items = gunluk_seri.pick_episode(
@@ -4308,6 +4323,7 @@ def try_daily_series_reel(now_tr: datetime, data: dict, demo: bool = False) -> b
 def _isim_tamam(article: dict, data: dict) -> bool:
     """Okur kim/ne olduğunu başlıktan öğrenmeli (isimsiz.py). False: öğrenemiyor, haber atlanır."""
     if isimsiz.apply(article, generate_content):
+        odd_news.recheck(article)
         return True
     if article.get("link") and not isimsiz.temporary():  # yapay zekâ yokken bekletilen haber sonra yeniden denenir
         data["urls"].append(article["link"])
@@ -4613,7 +4629,7 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
                 queries_for=_list_item_stock_queries)
             if res:
                 cap = ("[GÜNÜN ÖNE ÇIKANLARI]\n\n" + "\n".join(f"{n}. {it['title']}" for n, it in enumerate(items, 1))
-                       + "\n\nBugün sizin için en önemli gelişme hangisiydi? Numarasını yazın.\n\n"
+                       + "\n\nBugün sizin için en önemli gelişme hangisiydi?\n\n"
                        "@manset.otesi\n#gündem #haber #günözeti #türkiye")
                 if _publish_video_special(data, now_tr, cap, res, "day_list"):
                     write_step_summary("REEL - GÜNÜN LİSTESİ", f"{len(items)} manşet", "Telifsiz stok video")
