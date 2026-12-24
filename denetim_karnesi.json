@@ -1,7 +1,7 @@
 {
  "gemini": {
   "gun": "2026-12-24",
-  "toplam": 34,
+  "toplam": 40,
   "guclu": 9
  },
  "bakilan": {
@@ -101,16 +101,23 @@
   "17979162207188080": {
    "gun": "2026-12-24",
    "sorun": []
+  },
+  "17998820682066528": {
+   "gun": "2026-12-24",
+   "sorun": [
+    "yarim_baslik"
+   ]
   }
  },
  "gunler": {
   "2026-12-24": {
-   "denetlenen": 20,
-   "kacan": 6,
+   "denetlenen": 21,
+   "kacan": 7,
    "turler": {
     "tik_tuzagi": 2,
     "bilgi_yok": 1,
-    "ilgisiz_gorsel": 4
+    "ilgisiz_gorsel": 4,
+    "yarim_baslik": 1
    }
   },
   "2026-12-23": {
@@ -154,6 +161,11 @@
    "gun": "2026-12-24",
    "tur": "ilgisiz_gorsel",
    "ne": "Haber otoyol projesiyle ilgiliyken görselde borsa/grafik ekranı var."
+  },
+  {
+   "gun": "2026-12-24",
+   "tur": "yarim_baslik",
+   "ne": "Başlık 'Koreden' şeklinde yazım yanlışı içermekte ve 'Kore'den' olarak düzeltilmelidir."
   }
  ],
  "rapor_gunu": "2026-12-24"
