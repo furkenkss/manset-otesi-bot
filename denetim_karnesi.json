@@ -1,0 +1,58 @@
+{
+ "gemini": {
+  "gun": "2026-12-24",
+  "toplam": 7,
+  "guclu": 6
+ },
+ "bakilan": {
+  "18134264036490549": {
+   "gun": "2026-12-24",
+   "sorun": []
+  },
+  "18122690783014161": {
+   "gun": "2026-12-24",
+   "sorun": []
+  },
+  "18243467512321078": {
+   "gun": "2026-12-24",
+   "sorun": []
+  },
+  "18422514994080127": {
+   "gun": "2026-12-24",
+   "sorun": []
+  },
+  "18123199547080789": {
+   "gun": "2026-12-24",
+   "sorun": []
+  },
+  "18465311047193964": {
+   "gun": "2026-12-24",
+   "sorun": [
+    "tik_tuzagi",
+    "bilgi_yok"
+   ]
+  }
+ },
+ "gunler": {
+  "2026-12-24": {
+   "denetlenen": 6,
+   "kacan": 1,
+   "turler": {
+    "tik_tuzagi": 1,
+    "bilgi_yok": 1
+   }
+  }
+ },
+ "dersler": [
+  {
+   "gun": "2026-12-24",
+   "tur": "tik_tuzagi",
+   "ne": "Hangi 20 mesleğin bittiği veya yüzde 94 oranında azalan mesleğin ne olduğu belirtilmiyor."
+  },
+  {
+   "gun": "2026-12-24",
+   "tur": "bilgi_yok",
+   "ne": "Paylaşım, başlıkta iddia edilen somut verileri veya meslek isimlerini içermiyor."
+  }
+ ]
+}
