@@ -156,16 +156,10 @@
     "https://www.cnnturk.com/teknoloji/model-numarasi-gumruk-kayitlarinda-gorundu-3511579",
     "https://www.ekonomim.com/gundem/akomdan-istanbul-icin-yagis-uyarisi-4-gun-surecek-sicaklik-dusecek-haberi-939557",
     "https://www.aa.com.tr/tr/ekonomi/bazi-sadakat-ve-kredi-kartlarindaki-para-puanlari-icin-son-haftaya-giriliyor/4169507",
-    "https://www.yenisafak.com/teknoloji/dijital-egemenlikte-yerli-yapay-zeka-donemi-4885575"
+    "https://www.yenisafak.com/teknoloji/dijital-egemenlikte-yerli-yapay-zeka-donemi-4885575",
+    "https://www.cumhuriyet.com.tr/turkiye/msb-den-s-400-aciklamasi-devir-sureci-basladi-f-35-icin-yeni-adim-2567722"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Ekonomim",
-      "title": "Belçika, 2027’de İzlanda’ya 6 F-35 savaş uçağı gönderecek",
-      "sum": "Belçika Bakanlar Kurulu, 2027 yılı askeri operasyon planını kabul ederek İzlanda’ya 6 F-35 konuşlandırılmasını kararlaştırdı; adım, ABD’nin ilave uçak alımı konusundaki baskılarının gölgesinde atıldı.",
-      "d": "2026-12-23"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "Webrazzi",
@@ -301,6 +295,13 @@
       "title": "Dijital egemenlikte yerli yapay zekâ dönemi",
       "sum": "Türkiye, dijital egemenlik hedefi doğrultusunda veri merkezi yatırımlarının ardından yapay zekâ teknolojilerinde yerlileşmeye odaklandı. TÜBİTAK BİLGEM tarafından geliştirilen BİLGE büyük dil modeli, ülkenin kendi verisini kendi teknolojisi",
       "d": "2026-12-24"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "MSB’den S-400 açıklaması: Devir süreci başladı, F-35 için yeni adım",
+      "sum": "Milli Savunma Bakanlığı 'nda (MSB) düzenlenen haftalık basın bilgilendirme toplantısının ardından Bakanlık tarafından basın mensuplarının soruları yanıtlandı. S-400 hava savunma sistemlerinin mevcut durumu ve F-35 tedarikine ilişkin durumun",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -346,22 +347,22 @@
     "2026-12-24": {
       "reels": 3,
       "posts": 4,
-      "stories": 4,
+      "stories": 5,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-24T12:01:50.526661+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Cumhuriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
     "GÜNDEM",
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "zoom_out",
@@ -423,7 +424,7 @@
     "breaking-18": 1798048927.9518313,
     "0830": 1798101058.4332507,
     "1815": 1798049809.968108,
-    "0930": 1798018301.3047762,
+    "0930": 1798104709.2514033,
     "0945": 1798019150.3009064,
     "breaking-20": 1798056113.1901684,
     "1230": 1798029070.880013,
@@ -716,6 +717,10 @@
       [
         1798103274.8,
         "feed"
+      ],
+      [
+        1798105209.5,
+        "story"
       ]
     ],
     "blocks": [],
@@ -726,7 +731,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798099317.6,
+      "ts": 1798104708.8,
       "usage": 37,
       "total": 100
     },
@@ -862,12 +867,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "2027 asgari ücrette 3. toplantı başladı: Milyonlarca çalışanın gözü çıkacak rakamda",
-      "s": "Asgari Ücret Tespit Komisyonu'nun 2027 yılında geçerli olacak yeni asgari ücreti belirlemek üzere merakla beklenen 3. toplantısı başladı. İlk iki oturumda ekonomik verilerin masaya yatırılmasının ardından tüm gözler bu kritik görüşmeden çık",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-22",
       "t": "TİM Başkanı Gültepe, Avrupa Parlamentosunun \"Made in EU\" kararını değerlendirdi",
@@ -1161,6 +1160,12 @@
       "t": "Dijital egemenlikte yerli yapay zekâ dönemi",
       "s": "Türkiye, dijital egemenlik hedefi doğrultusunda veri merkezi yatırımlarının ardından yapay zekâ teknolojilerinde yerlileşmeye odaklandı. TÜBİTAK BİLGEM tarafından geliştirilen BİLGE büyük dil modeli, ülkenin kendi verisini kendi teknolojisi",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "MSB’den S-400 açıklaması: Devir süreci başladı, F-35 için yeni adım",
+      "s": "Milli Savunma Bakanlığı 'nda (MSB) düzenlenen haftalık basın bilgilendirme toplantısının ardından Bakanlık tarafından basın mensuplarının soruları yanıtlandı. S-400 hava savunma sistemlerinin mevcut durumu ve F-35 tedarikine ilişkin durumun",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1184,8 +1189,8 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 78,
-      "other": 12
+      "publish": 81,
+      "other": 13
     }
   },
   "original_content": {
@@ -1297,10 +1302,11 @@
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
       "s:Sözcü": 1,
-      "g:muhalif": 1,
+      "g:muhalif": 2,
       "s:Ekonomim": 1,
       "s:Anadolu Ajansı": 1,
-      "g:kamu": 1
+      "g:kamu": 1,
+      "s:Cumhuriyet": 1
     }
   },
   "video_specials": {
@@ -1698,7 +1704,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 15,
+        "onay": 16,
         "engel": 2
       }
     }
