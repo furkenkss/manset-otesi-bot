@@ -1,0 +1,27 @@
+# Yayınlanmış bir carousel'in linkini Telegram'a yeniden yollar (carousel_link.py). Yalnız elle çalışır, yalnız okur.
+name: Carousel linkini Telegram'a yolla
+on:
+  workflow_dispatch:
+    inputs:
+      ara:
+        description: 'Açıklamada aranacak sözcük (boş: son carousel)'
+        required: false
+        default: ''
+permissions:
+  contents: read
+jobs:
+  gonder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - name: Linki yolla
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ARA: ${{ inputs.ara }}
+        run: python3 carousel_link.py --ara "$ARA"
