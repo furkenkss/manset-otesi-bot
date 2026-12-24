@@ -163,16 +163,10 @@
     "https://www.cnnturk.com/ekonomi/kobiler-ihracatin-yuzde-33-8ini-gerceklestirdi-2025-verileri-aciklandi-3511740",
     "https://www.cumhuriyet.com.tr/turkiye/iskenderun-da-kanalizasyon-kazisinda-gocuk-2-isci-yaralandi-2567755",
     "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-143-3-milyar-dolar-oldu/4169931",
-    "https://www.ekonomim.com/foto-galeri/aktuel/devran-donuyor-yapay-zeka-bu-20-meslegi-bitiriyor-bu-meslek-yuzde-94-yok-oldu-galeri-939612"
+    "https://www.ekonomim.com/foto-galeri/aktuel/devran-donuyor-yapay-zeka-bu-20-meslegi-bitiriyor-bu-meslek-yuzde-94-yok-oldu-galeri-939612",
+    "https://www.hurriyet.com.tr/gundem/rusya-peslerindeydi-3-isim-antalyada-yakalandi-43425620"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sabah",
-      "title": "Bakan Fidan, bazı büyükelçilikler için yeni görevleri tebliğ etti",
-      "sum": "Diplomatik kaynaklardan edinilen bilgiye göre, Bakan Fidan, Türkiye'nin dış temsilciliklerinde görev alacak ve büyükelçilik yapacak isimlere yeni görevlerini bildirdi.",
-      "d": "2026-12-23"
-    },
     {
       "category": "EKONOMİ",
       "source": "Anadolu Ajansı",
@@ -307,6 +301,13 @@
       "title_orig": "Devran dönüyor yapay zeka bu 20 mesleği bitiriyor! Bu meslek yüzde 94 yok oldu",
       "sum": "Yapay zekânın hızla gelişmesi iş dünyasında dengeleri değiştiriyor. Bazı meslekler gelecekte önemini kaybetme riskiyle karşı karşıya kalırken, bir mesleğin yüzde 94 oranında gerilemesi dikkat çekti.",
       "d": "2026-12-24"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "Rusya peşlerindeydi: 3 isim Antalya'da yakalandı",
+      "sum": "İçişleri Bakanlığı'ndan yapılan açıklamaya göre Rusya adli makamlarınca kırmızı bültenle uluslararası seviyede aranan Albina Agaigeldieva ile difüzyonla uluslararası seviyede aranan İrina Khartaniuk ve Andrei Khartaniuk isimli şahıslar Anta",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -352,22 +353,22 @@
     "2026-12-24": {
       "reels": 6,
       "posts": 5,
-      "stories": 7,
+      "stories": 8,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-24T15:31:40.166739+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "İLGİNÇ",
     "GÜNDEM",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "zoom_in",
@@ -413,7 +414,7 @@
     "1115": 1798110961.2689707,
     "1145": 1798112780.1528404,
     "0437": 1798087071.9686236,
-    "1300": 1798030928.299037,
+    "1300": 1798117324.3748534,
     "0530": 1798090262.9303613,
     "1330": 1798032716.2182343,
     "1345": 1798033654.5367894,
@@ -447,18 +448,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797943318.7,
-        "feed"
-      ],
-      [
-        1797943791.7,
-        "feed"
-      ],
-      [
-        1797944747.1,
-        "story"
-      ],
       [
         1797946587.9,
         "feed"
@@ -734,6 +723,10 @@
       [
         1798115988.7,
         "feed"
+      ],
+      [
+        1798117673.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -876,12 +869,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "10 dakikalık yol 1 dakikaya düştü. Bakan Uraloğlu açıkladı: Yıllık 1,8 milyar TL tasarruf sağlanacak",
-      "s": "Antalya'da Duraliler, Uncalı ve Kocayatak farklı seviyeli kavşakları hizmete açıldı. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, üç kavşak sayesinde yıllık 1 milyar 880 milyon lira tasarruf edileceğini... Devamı için tıklayınız",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-22",
       "t": "Cumhurbaşkanı Erdoğan: Türk ismi dar bir alana sıkıştırılamaz",
@@ -1175,6 +1162,12 @@
       "t": "Devran dönüyor yapay zeka bu 20 mesleği bitiriyor. Bu meslek yüzde 94 yok oldu",
       "s": "Yapay zekânın hızla gelişmesi iş dünyasında dengeleri değiştiriyor. Bazı meslekler gelecekte önemini kaybetme riskiyle karşı karşıya kalırken, bir mesleğin yüzde 94 oranında gerilemesi dikkat çekti.",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Rusya peşlerindeydi: 3 isim Antalya'da yakalandı",
+      "s": "İçişleri Bakanlığı'ndan yapılan açıklamaya göre Rusya adli makamlarınca kırmızı bültenle uluslararası seviyede aranan Albina Agaigeldieva ile difüzyonla uluslararası seviyede aranan İrina Khartaniuk ve Andrei Khartaniuk isimli şahıslar Anta",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1198,7 +1191,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 107,
+      "publish": 110,
       "other": 16
     }
   },
@@ -1305,7 +1298,7 @@
     },
     "2026-12-24": {
       "s:CNN Türk": 3,
-      "g:ana akım": 3,
+      "g:ana akım": 4,
       "s:Dünya": 2,
       "g:ekonomi": 4,
       "s:Yeni Şafak": 3,
@@ -1316,7 +1309,8 @@
       "s:Anadolu Ajansı": 2,
       "g:kamu": 2,
       "s:Cumhuriyet": 2,
-      "s:Medyascope": 1
+      "s:Medyascope": 1,
+      "s:Hürriyet": 1
     }
   },
   "video_specials": {
@@ -1758,7 +1752,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 22,
+        "onay": 23,
         "engel": 2
       }
     }
