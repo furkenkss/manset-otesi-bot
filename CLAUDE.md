@@ -71,6 +71,9 @@ Pillow/ffmpeg ile kart, Story, Reels üret → medyayı herkese açık URL'ye ko
 - Kurulum `.github/scripts/kurulum.sh` (iki repoda aynı): paket indirme 90 sn'de bitmezse kesilir, ana Ubuntu sunucusuyla 2 kez daha denenir. Bottan önce çalışır, paylaşımı tekrarlatmaz. Yeni paket oraya eklenir.
 - Her ikisinde de `posted.json` commit adımı `if: always()` ve çakışmada uzak sürümle birleştirip yeniden dener. Bu, yayın sonrası hata olsa bile tekrar paylaşımı önler; bozma.
 
+## Telegram'a kendiliğinden bildirim yok (furkan 24.12.2026)
+furkan Telegram'a bakmıyor, bildirimleri kapalı. Yukarıda "Telegram" diye geçen kendiliğinden bildirimlerin hepsi artık `kayit.yaz()` ile repodaki `bildirim_kaydi.jsonl`'a düşer (`send_ops_notification` dahil; iş akışının son adımı `.github/scripts/kayit_gonder.sh` main'e ekler, son 500 satır). Sabah denetimi bu dosyayı okur; kullanıcıdan bir şey gerekiyorsa proje sohbetinde söylenir. Carousel linki gönderilmez. Telegram'a yalnız istenen şey gider: komut köprüsü, elle çalıştırılan gönderimler, Buffer yayını olmazsa TikTok yedek videosu (spor). Yeni bildirim eklerken Telegram'a istek atma. Test: `tests/test_kayit.py`
+
 ## Deneme modu (DRY_RUN) ve zamanlama
 - Actions > workflow > Run workflow > `dry_run` kutusu: bot gerçek RSS/ESPN/Gemini ile her şeyi üretir ama hiçbir şey yayınlamaz,
   `posted.json` commit edilmez; görseller ve açıklamalar (`log.jsonl`) `media` dalına `dryrun-*` adıyla konur (2 saat kalır).
