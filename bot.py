@@ -73,6 +73,7 @@ from media_host import publish_media
 from category_desks import desk_review
 from neutral_headline import apply_neutral_title
 import account_guard
+import carousel_link
 import original_content
 import facebook_reels
 import post_reels
@@ -3540,6 +3541,7 @@ def publish_carousel_post(image_urls: list[str], caption: str, review_image: Pat
     p_pub = _post_media_publish(parent_id)
     pub_id = ig_check_response(p_pub, "carousel_publish").get("id", "")
     print(f"Carousel ({len(child_ids)} slayt) başarıyla yayınlandı.")
+    carousel_link.send(pub_id, IG_ACCESS_TOKEN, caption, "@manset.otesi")
     return pub_id
 
 
@@ -3630,8 +3632,10 @@ def publish_reel(video_url: str, caption: str, kart: tuple | None = None):
     wait_for_container(creation_id)
     _set_publish_ctx("reel", caption)
     p_resp = _post_media_publish(creation_id)
-    ig_check_response(p_resp, "reel_publish")
+    pub_id = ig_check_response(p_resp, "reel_publish").get("id", "")
     print("Müzikli Reels başarıyla yayınlandı.")
+    if kart and kart[0] == "carousel":  # carousel videoya çevrildiyse de link gider
+        carousel_link.send(pub_id, IG_ACCESS_TOKEN, caption, "@manset.otesi")
     if not PUBLISH_HALT["on"]:  # Instagram bu turda kısıt bildirdiyse ek yükleme yapma
         facebook_reels.queue_reel(OUTPUT_REEL, caption,
                                   publisher_video=ALLOW_PUBLISHER_VIDEO and ARTICLE_VIDEO_MP4.exists())
