@@ -16,6 +16,7 @@ Masalar:
 from __future__ import annotations
 
 import re
+from datetime import date, datetime, timedelta, timezone
 
 # ----------------------------------------------------------------------------
 # Görüntü vaadi (video yokken "o anlar kamerada" demek)
@@ -50,6 +51,11 @@ _VP_TAIL_VERB_RE = re.compile(
     r"kameraya\s+takıldı|kameralara\s+takıldı|güvenlik\s+kamerasında|kayda\s+alındı)\s*[!.]*\s*$",
     re.IGNORECASE,
 )
+# Vaat silinince kalan başlık çekimli bir fiille bitiyorsa tam cümledir ("... döndü", "... kapattı")
+_FINITE_END_RE = re.compile(r"(?:dı|di|du|dü|tı|ti|tu|tü|yor|acak|ecek|mış|miş|muş|müş)(?:lar|ler)?[\s.!?,…]*$", re.IGNORECASE)
+# Abartı / görüntü vaadi taşıyan başlık: sade bir başlık yazılamadan paylaşılmaz (bkz. isimsiz.py)
+SENSATIONAL_RE = re.compile(r"savaş\s+alan|korku\s+dolu|dehşet|panik\s+an|şoke\s|yürek|film\s+gibi|nefes\s+kes|kamerada|kameraya|"
+                            r"kameralara|\bo\s+anlar", re.IGNORECASE)
 _VP_TAG_RE = re.compile(r"\s*[\(\[]\s*(?:video|görüntülü|izle|foto\s*galeri)\s*[\)\]]\s*", re.IGNORECASE)
 # Özetteki vaat cümleleri
 _VP_SENTENCE_RE = re.compile(
@@ -68,21 +74,29 @@ def _tr_lower(s: str) -> str:
     return (s or "").replace("İ", "i").replace("I", "ı").lower()
 
 
+def _strip_tail(text: str) -> str:
+    out = _VP_TAIL_RE.sub("", text).strip()
+    out = _VP_TAIL_VERB_RE.sub("", out).strip()
+    return re.sub(r"\s*[:\-–—|,]\s*$", "", out).strip()
+
+
 def strip_video_promise_title(title: str) -> str:
-    """Video olmayan paylaşımda başlıktaki görüntü vaadini temizler."""
+    """Video olmayan paylaşımda başlıktaki görüntü vaadini temizler. Yarım başlık bırakmaz (24.12.2026:
+    "...savaş alanına döndü: Korku dolu anlar kamerada" -> "...: Korku dolu" diye yayınlandı)."""
     t = _VP_TAG_RE.sub(" ", title or "")
     t = re.sub(r"\s+", " ", t).strip()
-    parts = _VP_SPLIT_RE.split(t)
-    # parts: [seg, sep, seg, sep, seg...]
-    segs = parts[0::2]
+    segs = [s.strip() for s in _VP_SPLIT_RE.split(t)[0::2] if s.strip()]
     if len(segs) > 1:
-        kept = [s for s in segs if s.strip() and not _VP_SEGMENT_RE.match(s)]
-        if kept and len(kept) < len(segs):
-            t = ": ".join(s.strip() for s in kept)
-            t = re.sub(r"[\s!:…]+$", "", t)
-    t = _VP_TAIL_RE.sub("", t).strip()
-    t = _VP_TAIL_VERB_RE.sub("", t).strip()
-    t = re.sub(r"\s*[:\-–—|,]\s*$", "", t).strip()
+        # Vaat taşıyan parça BÜTÜNÜYLE atılır; sonundan sözcük koparılmaz
+        kept = [s for s in segs if not (_VP_SEGMENT_RE.match(s) or _VP_TAIL_RE.search(s) or _VP_TAIL_VERB_RE.search(s))]
+        if len(kept) == len(segs):
+            return t
+        if kept:
+            return re.sub(r"[\s!:…]+$", "", ": ".join(kept))
+    cut = _strip_tail(t)
+    if cut == t or not cut or _FINITE_END_RE.search(cut):
+        return cut
+    # Kalan yarım kalacaksa ("Feci kazada dehşet") başlık olduğu gibi bırakılır; anlaşılırlık denetimi yeniden yazar
     return t
 
 
@@ -166,6 +180,23 @@ def is_real_earthquake_event(text: str) -> bool:
     return not any(x in tl for x in _QUAKE_NOT_EVENT)
 
 
+_MONTHS = ("ocak", "şubat", "mart", "nisan", "mayıs", "haziran", "temmuz", "ağustos", "eylül", "ekim", "kasım", "aralık")
+_DATE_RE = re.compile(r"(?<![\d.,])(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?\s+(" + "|".join(_MONTHS) + r")\b")
+
+
+def only_old_dates(text: str, today: date | None = None) -> bool:
+    """Metinde anılan günlerin hepsi 2 gün ya da daha eskiyse True (4 gün önceki deprem yeni SON DAKİKA olmasın)."""
+    today = today or datetime.now(timezone(timedelta(hours=3))).date()
+    ages = []
+    for m in _DATE_RE.finditer(_tr_lower(text)):
+        try:
+            day = date(today.year, _MONTHS.index(m.group(3)) + 1, int(m.group(2) or m.group(1)))
+        except ValueError:
+            continue
+        ages.append((today - day).days % 365)  # gelecek tarih büyük çıkmasın: aşağıda ayrıca elenir
+    return bool(ages) and all(2 <= a <= 60 for a in ages)
+
+
 def _is_turkey_related(text: str) -> bool:
     tl = _tr_lower(text)
     return any(re.search(r"\b" + re.escape(p), tl) for p in _TR_PLACES)
@@ -203,6 +234,8 @@ def desk_review(article: dict, allow_video_promise: bool = False) -> list[str]:
     summary = article.get("summary", "") or ""
 
     if not allow_video_promise:
+        if has_video_promise(title) or has_video_promise(summary) or _VP_TAIL_RE.search(title):
+            article["video_haberi"] = True  # haberin görüntüsü bizde yok: yalnız görüntüden ibaretse paylaşılmaz
         new_title = strip_video_promise_title(title)
         if new_title != title:
             if len(new_title) >= 20:
@@ -223,7 +256,7 @@ def desk_review(article: dict, allow_video_promise: bool = False) -> list[str]:
 
     blob = f"{article.get('title', '')} {article.get('summary', '')}"
     reason = major_earthquake_reason(blob, title=article.get("title", ""))
-    if reason:
+    if reason and not only_old_dates(blob):
         article["desk_major_event"] = reason
         notes.append(f"Afet Masası: {reason} → SON DAKİKA adayı")
     return notes
