@@ -165,16 +165,10 @@
     "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-143-3-milyar-dolar-oldu/4169931",
     "https://www.ekonomim.com/foto-galeri/aktuel/devran-donuyor-yapay-zeka-bu-20-meslegi-bitiriyor-bu-meslek-yuzde-94-yok-oldu-galeri-939612",
     "https://www.hurriyet.com.tr/gundem/rusya-peslerindeydi-3-isim-antalyada-yakalandi-43425620",
-    "https://www.dunya.com/ekonomi/akkuyuda-kritik-asamaya-geciliyor-ilk-elektrik-2027de-uretilecek-haberi-852108"
+    "https://www.dunya.com/ekonomi/akkuyuda-kritik-asamaya-geciliyor-ilk-elektrik-2027de-uretilecek-haberi-852108",
+    "https://www.ntv.com.tr/turkiye/video-kalkinma-yolu-projesi-bakan-uraloglu-4-5-yilda-bitirilecek-bir-proje-1757084"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Medyascope",
-      "title": "Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi",
-      "sum": "Tutuklanmasının ardından görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi. Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi Medyascope",
-      "d": "2026-12-23"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -309,6 +303,14 @@
       "title": "Akkuyu'da kritik aşamaya geçiliyor: İlk elektrik 2027'de üretilecek",
       "sum": "Türkiye'nin ilk nükleer güç santrali Akkuyu'da elektrik üretimi öncesinde kritik bir aşamaya gelindi. Rusya Devlet Nükleer Enerji Kuruluşu Rosatom'un Genel Müdürü Aleksey Likhachev, ilk ünitede birkaç gün içinde fiziksel başlatma aşamasına ",
       "d": "2026-12-24"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "NTV",
+      "title": "Türkiye ile Irak arasında Kalkınma Yolu Projesi için inşaat ve finansman mutabakat zaptı imzalandı",
+      "title_orig": "Kalkınma Yolu Projesi",
+      "sum": "Kalkınma Yolu Projesi’nde önemli bir aşama daha geçildi. Türkiye ile Irak arasında inşaat ve finansman ayrıntılarını içeren mutabakat zaptı imzalandı. Bakan Uraloğlu NTV'nin sorularını yanıtladı.",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -352,27 +354,27 @@
       "originals": 2
     },
     "2026-12-24": {
-      "reels": 6,
+      "reels": 7,
       "posts": 6,
       "stories": 8,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-24T16:31:47.253471+03:00",
+  "last_post_iso": "2026-12-24T16:45:53.757634+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "NTV",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "İLGİNÇ",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "night_news",
-  "last_motion_style": "pan_right",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -418,7 +420,7 @@
     "1300": 1798117324.3748534,
     "0530": 1798090262.9303613,
     "1330": 1798119107.255005,
-    "1345": 1798033654.5367894,
+    "1345": 1798119953.7591085,
     "1415": 1798035390.4519799,
     "1500": 1798038089.6841612,
     "1545": 1798040784.4490469,
@@ -449,10 +451,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797947723.6,
-        "feed"
-      ],
       [
         1797949592.4,
         "story"
@@ -728,6 +726,10 @@
       [
         1798119738.4,
         "feed"
+      ],
+      [
+        1798120750.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -760,10 +762,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798033985.3,
-        "edirne’de riskli yapı olarak belirlenen 3 apartmanda tahliye"
-      ],
       [
         1798038678.3,
         "openai, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi"
@@ -843,16 +841,20 @@
       [
         1798119738.4,
         "akkuyu'da kritik aşamaya geçiliyor: i̇lk elektrik 2027'de üretilecek"
+      ],
+      [
+        1798120750.5,
+        "türkiye ile irak arasında kalkınma yolu projesi için inşaat ve finansman mutabakat zaptı imzalandı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -870,12 +872,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "60 saniyede ekonomide bugün (22 Aralık 2026)",
-      "s": "Bir bakışta ekonomide günün gelişmeleri. Halkbank’ın katkılarıyla…",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-23",
       "t": "Yapay zeka gündemini konuştuk: ChatGPT Skydive ve Siri AI",
@@ -1169,6 +1165,12 @@
       "t": "Akkuyu'da kritik aşamaya geçiliyor: İlk elektrik 2027'de üretilecek",
       "s": "Türkiye'nin ilk nükleer güç santrali Akkuyu'da elektrik üretimi öncesinde kritik bir aşamaya gelindi. Rusya Devlet Nükleer Enerji Kuruluşu Rosatom'un Genel Müdürü Aleksey Likhachev, ilk ünitede birkaç gün içinde fiziksel başlatma aşamasına",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Türkiye ile Irak arasında Kalkınma Yolu Projesi için inşaat ve finansman mutabakat zaptı imzalandı",
+      "s": "Kalkınma Yolu Projesi’nde önemli bir aşama daha geçildi. Türkiye ile Irak arasında inşaat ve finansman ayrıntılarını içeren mutabakat zaptı imzalandı. Bakan Uraloğlu NTV'nin sorularını yanıtladı.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1192,7 +1194,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 115,
+      "publish": 123,
       "other": 16
     }
   },
@@ -1299,7 +1301,7 @@
     },
     "2026-12-24": {
       "s:CNN Türk": 3,
-      "g:ana akım": 4,
+      "g:ana akım": 5,
       "s:Dünya": 3,
       "g:ekonomi": 5,
       "s:Yeni Şafak": 3,
@@ -1311,7 +1313,8 @@
       "g:kamu": 2,
       "s:Cumhuriyet": 2,
       "s:Medyascope": 1,
-      "s:Hürriyet": 1
+      "s:Hürriyet": 1,
+      "s:NTV": 1
     }
   },
   "video_specials": {
@@ -1753,10 +1756,18 @@
         }
       },
       "2026-12-24": {
-        "onay": 24,
-        "engel": 2
+        "onay": 25,
+        "engel": 2,
+        "sonrasi": 1
       }
-    }
+    },
+    "yayinlar": [
+      {
+        "gun": "2026-12-24",
+        "grup": "akis",
+        "baslik": "Türkiye ile Irak arasında Kalkınma Yolu Projesi için inşaat ve finansman mutabakat zaptı imzalandı"
+      }
+    ]
   },
   "gunluk_seri": {
     "tries": {
@@ -1840,6 +1851,10 @@
       [
         1798119771.9,
         "2258587511699391"
+      ],
+      [
+        1798120786.1,
+        "1761269495423605"
       ]
     ]
   }
