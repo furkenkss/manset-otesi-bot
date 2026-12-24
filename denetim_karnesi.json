@@ -1,8 +1,8 @@
 {
  "gemini": {
   "gun": "2026-12-24",
-  "toplam": 7,
-  "guclu": 6
+  "toplam": 18,
+  "guclu": 9
  },
  "bakilan": {
   "18134264036490549": {
@@ -31,15 +31,38 @@
     "tik_tuzagi",
     "bilgi_yok"
    ]
+  },
+  "17980854642177618": {
+   "gun": "2026-12-24",
+   "sorun": [
+    "tik_tuzagi"
+   ]
+  },
+  "18037794776912863": {
+   "gun": "2026-12-24",
+   "sorun": [
+    "ilgisiz_gorsel"
+   ]
+  },
+  "18116933267233398": {
+   "gun": "2026-12-24",
+   "sorun": []
+  },
+  "18018225779760458": {
+   "gun": "2026-12-24",
+   "sorun": [
+    "ilgisiz_gorsel"
+   ]
   }
  },
  "gunler": {
   "2026-12-24": {
-   "denetlenen": 6,
-   "kacan": 1,
+   "denetlenen": 10,
+   "kacan": 4,
    "turler": {
-    "tik_tuzagi": 1,
-    "bilgi_yok": 1
+    "tik_tuzagi": 2,
+    "bilgi_yok": 1,
+    "ilgisiz_gorsel": 2
    }
   }
  },
@@ -53,6 +76,21 @@
    "gun": "2026-12-24",
    "tur": "bilgi_yok",
    "ne": "Paylaşım, başlıkta iddia edilen somut verileri veya meslek isimlerini içermiyor."
+  },
+  {
+   "gun": "2026-12-24",
+   "tur": "tik_tuzagi",
+   "ne": "Haberin içeriği sıradan bir iş kazası olmasına rağmen 'İLGİNÇ' etiketiyle sunulması."
+  },
+  {
+   "gun": "2026-12-24",
+   "tur": "ilgisiz_gorsel",
+   "ne": "Sunucu odası görüntüleri, yapay zeka modeli geliştirilmesiyle doğrudan ilgili olmayan stok görüntülerdir."
+  },
+  {
+   "gun": "2026-12-24",
+   "tur": "ilgisiz_gorsel",
+   "ne": "Haber Samsung'un yeni telefon modeliyle ilgiliyken, videoda bulanık bir ofis ortamı ve klavye görüntüleri yer alıyor."
   }
  ]
 }
