@@ -4525,7 +4525,7 @@ def run_clarity_demo(data: dict) -> None:
     (out / "anlasilirlik.txt").write_text(report, encoding="utf-8")
 
 
-CLARITY_DEMO_MAX = 80
+CLARITY_DEMO_MAX = 16
 
 
 def main():
@@ -5211,20 +5211,9 @@ def publishing_specialist_gate(
     return False, {}, "PAYLAŞIM UZMANI RED"
 
 
-def _post_publish_review() -> None:
-    """Tur sonunda yayınlananlar ikinci kez okunur (son_denetim.review_published). Sorun varsa yalnız Telegram."""
-    def link(media_id: str) -> str:
-        return carousel_link._permalink(media_id, IG_ACCESS_TOKEN) if account_guard.nonessential_api_allowed() else ""
-    try:
-        son_denetim.review_published("@manset.otesi", notify=send_ops_notification, link_fn=link)
-    except Exception as exc:  # noqa: BLE001
-        print(f"Yayın sonrası kontrol atlandı: {type(exc).__name__}")
-
-
 if __name__ == "__main__":
     try:
         main()
     finally:
-        _post_publish_review()
         # Instagram akışı ve posted.json kaydı bittikten sonra: Facebook hatası Instagram'ı etkileyemez
         facebook_reels.flush(POSTED_FILE, IG_USER_ID, send_ops_notification)
