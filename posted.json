@@ -154,16 +154,10 @@
     "https://www.aa.com.tr/tr/ekonomi/devlet-memurlarina-odenecek-zam-ve-tazminatlara-iliskin-mevcut-duzenleme-2027de-de-uygulanacak/4169336",
     "https://www.trthaber.com/haber/ekonomi/memurlarin-zam-ve-tazminatlarina-iliskin-mevcut-duzenleme-2027de-de-uygulanacak-967721.html",
     "https://www.cnnturk.com/teknoloji/model-numarasi-gumruk-kayitlarinda-gorundu-3511579",
-    "https://www.ekonomim.com/gundem/akomdan-istanbul-icin-yagis-uyarisi-4-gun-surecek-sicaklik-dusecek-haberi-939557"
+    "https://www.ekonomim.com/gundem/akomdan-istanbul-icin-yagis-uyarisi-4-gun-surecek-sicaklik-dusecek-haberi-939557",
+    "https://www.aa.com.tr/tr/ekonomi/bazi-sadakat-ve-kredi-kartlarindaki-para-puanlari-icin-son-haftaya-giriliyor/4169507"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "İkisi de altına bağlı ama sonuç farklı: 500 bin TL'de ayda 51 bin liralık fark oluştu",
-      "sum": "Gram altın, 24 Kasım-23 Aralık 2026 döneminde yüzde 2,97 değer kazanırken Borsa İstanbul'da işlem gören Darphane Altın Sertifikası yüzde 7,35 geriledi. Her iki yatırım aracına ayrı ayrı 500 bin TL yatırıldığı varsayıldığında, portföy değerl",
-      "d": "2026-12-23"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -299,6 +293,13 @@
       "title": "AKOM'dan İstanbul için yağış uyarısı: 4 gün sürecek, sıcaklık düşecek",
       "sum": "İstanbul'da yaşayanları önümüzdeki günlerde yağışlı ve soğuk hava bekliyor. İstanbul Büyükşehir Belediyesi Afet İşleri ve Risk Yönetimi Dairesi Başkanlığı (AKOM), yayımladığı hava tahmin raporunda kent genelinde 4 gün boyunca aralıklarla ya",
       "d": "2026-12-24"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "Bazı sadakat ve kredi kartlarındaki para puanları için son haftaya giriliyor",
+      "sum": "Tüketicilerin, bazı sadakat ve kredi kartlarında biriken para puanlarının yıl sonunda silinme ihtimaline karşı son kullanım tarihlerini kontrol etmeleri önem taşıyor.",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -342,24 +343,24 @@
       "originals": 2
     },
     "2026-12-24": {
-      "reels": 2,
+      "reels": 3,
       "posts": 3,
       "stories": 4,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-24T10:31:41.927624+03:00",
+  "last_post_iso": "2026-12-24T11:30:58.432380+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "GÜNDEM",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "DÜNYA",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "zoom_out",
@@ -419,7 +420,7 @@
     "1745": 1798048044.3102937,
     "0815": 1798100176.5402038,
     "breaking-18": 1798048927.9518313,
-    "0830": 1798014667.8723567,
+    "0830": 1798101058.4332507,
     "1815": 1798049809.968108,
     "0930": 1798018301.3047762,
     "0945": 1798019150.3009064,
@@ -439,10 +440,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797928730.4,
-        "feed"
-      ],
       [
         1797937399.4,
         "story"
@@ -710,6 +707,10 @@
       [
         1798100703.5,
         "story"
+      ],
+      [
+        1798101662.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -742,10 +743,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798015059.1,
-        "konya'da çöken binada can kaybı 3'e yükseldi"
-      ],
       [
         1798017198.6,
         "vali gül'den asgari ücret fırsatçılarına uyarı: denetimler artırılacak"
@@ -825,16 +822,20 @@
       [
         1798098229.6,
         "model numarası gümrük kayıtlarında göründü"
+      ],
+      [
+        1798101662.1,
+        "bazı sadakat ve kredi kartlarındaki para puanları için son haftaya giriliyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -852,12 +853,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "Böbrek nakli başvurularındaki usulsüzlük ortaya çıktı: İstanbul'da iki hastanede 8 gözaltı",
-      "s": "İstanbul'da böbrek nakli başvurularında ortaya çıkarılan usulsüzlükler üzerine Bağcılar ve Beylikdüzü'nde iki ayrı operasyon düzenlendi. Donörlerin kimlik bilgilerinin doğrulanmasında sahte fotoğraf ve pasaport kullanıldığı belirlenirken, 1",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-22",
       "t": "Belgrad Belediye Başkanı, mal varlığını beyan etmediği nedeniyle gözaltına alındı",
@@ -1151,6 +1146,12 @@
       "t": "AKOM'dan İstanbul için yağış uyarısı: 4 gün sürecek, sıcaklık düşecek",
       "s": "İstanbul'da yaşayanları önümüzdeki günlerde yağışlı ve soğuk hava bekliyor. İstanbul Büyükşehir Belediyesi Afet İşleri ve Risk Yönetimi Dairesi Başkanlığı (AKOM), yayımladığı hava tahmin raporunda kent genelinde 4 gün boyunca aralıklarla ya",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Bazı sadakat ve kredi kartlarındaki para puanları için son haftaya giriliyor",
+      "s": "Tüketicilerin, bazı sadakat ve kredi kartlarında biriken para puanlarının yıl sonunda silinme ihtimaline karşı son kullanım tarihlerini kontrol etmeleri önem taşıyor.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1174,7 +1175,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 65,
+      "publish": 70,
       "other": 12
     }
   },
@@ -1288,7 +1289,9 @@
       "g:hükümete yakın": 1,
       "s:Sözcü": 1,
       "g:muhalif": 1,
-      "s:Ekonomim": 1
+      "s:Ekonomim": 1,
+      "s:Anadolu Ajansı": 1,
+      "g:kamu": 1
     }
   },
   "video_specials": {
@@ -1591,6 +1594,26 @@
       "author": "Coverr-Free-Footage",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-24T08:41:02Z",
+      "context": "Bazı sadakat ve kredi kartlarındaki para puanları için son haftaya giriliyor",
+      "provider": "pixabay",
+      "id": "257163",
+      "page_url": "https://pixabay.com/videos/id-257163/",
+      "author": "u_kz48p64h9h",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-24T08:41:02Z",
+      "context": "Bazı sadakat ve kredi kartlarındaki para puanları için son haftaya giriliyor",
+      "provider": "pixabay",
+      "id": "153986",
+      "page_url": "https://pixabay.com/videos/id-153986/",
+      "author": "Kmeel_com",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -1621,7 +1644,9 @@
     "coverr:bNnPowVBVn",
     "coverr:76LTQwzDof",
     "coverr:yBYkTwhJge",
-    "pixabay:3188"
+    "pixabay:3188",
+    "pixabay:257163",
+    "pixabay:153986"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1642,7 +1667,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 13,
+        "onay": 14,
         "engel": 2
       }
     }
@@ -1701,6 +1726,10 @@
       [
         1798098268.0,
         "1056180453403147"
+      ],
+      [
+        1798101681.6,
+        "4838837229733369"
       ]
     ]
   }
