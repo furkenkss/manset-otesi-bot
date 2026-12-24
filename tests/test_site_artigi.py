@@ -81,3 +81,8 @@ for tail in (f"<span>SPONSORLU</span>{AD}", AD + AD, f"<h3>ÖNE ÇIKANLAR</h3>{A
 C.text = f"<title>Barış Göktürk istifa etti</title><article><h3>En Çok Okunanlar</h3>{BODY2}</article>"
 assert "Kararını" in bot.enrich_summary_from_url("https://x/5", RSS, title="Barış Göktürk istifa etti")
 print("TÜM TESTLER GEÇTİ")
+
+# 23.12.2026: AA bülten notunun son cümlesi açıklamada kalmıştı
+import site_artigi as _sa  # noqa: E402
+_t = "Göktürk istifa ettiğini açıkladı. Bu bir sıcak gelişme haberidir. 'de @anadoluajansi ve X’te @AACanli hesaplarını takip edebilirsiniz."
+assert _sa.strip_site_header(_t).strip() == "Göktürk istifa ettiğini açıkladı.", repr(_sa.strip_site_header(_t))

@@ -40,7 +40,7 @@ _POSITIVE_RE = re.compile(r"(?<!\w)(?:" + "|".join(_POSITIVE) + r")")
 _NEGATIVE = (
     # ölüm, şiddet, istismar, kaza magazini
     r"öldü", r"ölü ", r"ölüm", r"hayatını kaybet", r"can verdi", r"cinayet", r"öldür", r"cesed", r"ceset",
-    r"cenaze", r"intihar", r"taciz", r"istismar", r"tecavüz", r"bıçak", r"silahlı", r"vuruldu", r"yaralı",
+    r"cenaze", r"intihar", r"yaralan", r"göçük", r"taciz", r"istismar", r"tecavüz", r"bıçak", r"silahlı", r"vuruldu", r"yaralı",
     r"kaza", r"boğul", r"dehşet", r"vahşet", r"işkence", r"kaçırıl", r"rehin", r"savaş", r"saldırı",
     r"bomba", r"terör", r"deprem", r"yangın", r"sel ", r"felaket", r"facia",
     # tık tuzağı (bilgiyi saklayan başlık)
