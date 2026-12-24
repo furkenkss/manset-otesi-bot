@@ -182,17 +182,10 @@
     "https://www.ntv.com.tr/turkiye/omer-celikten-kilicdarogluna-tepki-iftira-atmasi-kabul-edilemez-1757107",
     "https://www.trthaber.com/haber/savunma/gok-vatanda-milli-gurur-kaan-1-ilk-ucusunu-basariyla-gerceklestirdi-967787.html",
     "https://www.donanimhaber.com/guney-kore-den-2-tonluk-dev-insansi-robot-600-kg-kaldirabiliyor--214621",
-    "https://www.yenisafak.com/video/gundem/vanda-deprem-aninda-nalbur-savas-alanina-dondu-korku-dolu-anlar-kamerada-4885806"
+    "https://www.yenisafak.com/video/gundem/vanda-deprem-aninda-nalbur-savas-alanina-dondu-korku-dolu-anlar-kamerada-4885806",
+    "https://www.sabah.com.tr/gundem/2026/12/24/baskan-erdogan-aym-baskani-inceyi-kabul-etti"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sözcü",
-      "title": "Asgari ücretle beraber her şey sil baştan: İşte 2027'nin yeni rakamları",
-      "title_orig": "Asgari ücretle beraber her şey sil baştan: İşte 2027'nin yeni rakamları!",
-      "sum": "Asgari ücretin yüzde 30,08 artışla brüt 42 bin 966 lira, net 36 bin 521 lira 10 kuruş olarak belirlenmesiyle, bu ücretin esas alındığı birçok ödeme kalemi de güncellenecek. Bu kapsamda, işsizlik maaşı, kıdem tazminatı, GSS primleri, askerli",
-      "d": "2026-12-24"
-    },
     {
       "category": "EKONOMİ",
       "source": "CNN Türk",
@@ -328,6 +321,13 @@
       "title": "Van'da deprem anında nalbur savaş alanına döndü: Korku dolu",
       "sum": "Van'ın Muradiye ilçesinde 20 Aralık'ta 5,7 ve 21 Aralık'ta 5,4 büyüklüğünde depremler meydana geldi. Sarsıntılar sırasında inşaat malzemelerinin satıldığı bir nalburda yaşanan panik ve eşyaların etrafa savrulduğu anlar güvenlik kamerasına y",
       "d": "2026-12-24"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sabah",
+      "title": "Başkan Erdoğan, AYM Başkanı İnce’yi kabul etti",
+      "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, Anayasa Mahkemesi Başkanı Muhterem İnce ile Cumhurbaşkanlığı Külliyesi'nde bir araya geldi. Görüşme, Erdoğan Dijital Medya'nın sosyal medya hesabından yapılan paylaşımla duyuruldu.",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -373,21 +373,21 @@
     "2026-12-24": {
       "reels": 9,
       "posts": 7,
-      "stories": 10,
+      "stories": 11,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-24T19:31:18.421866+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Yeni Şafak",
+  "last_source": "Sabah",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "TEKNOLOJİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
@@ -444,7 +444,7 @@
     "breaking-16": 1798128117.4487448,
     "1630": 1798129878.422771,
     "0700": 1798095671.6916244,
-    "1700": 1798045319.1625786,
+    "1700": 1798131718.1979067,
     "1745": 1798048044.3102937,
     "0815": 1798100176.5402038,
     "breaking-18": 1798048927.9518313,
@@ -468,10 +468,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797959304.1,
-        "story"
-      ],
       [
         1797961698.6,
         "story"
@@ -751,6 +747,10 @@
       [
         1798130551.5,
         "feed"
+      ],
+      [
+        1798132225.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -761,7 +761,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798128117.1,
+      "ts": 1798131717.9,
       "usage": 38,
       "total": 100
     },
@@ -897,12 +897,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
-      "s": "EPDK'nın konuya ilişkin kurul kararı, Resmi Gazete'nin bugünkü sayısında yayımlandı. Buna göre, aynı kişiye ait belirli şartları taşıyan elektrik üretim tesisleri ve tüketim tesisleri aynı grup altında toplanabilecek. Böylece bu tesislerde",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-23",
       "t": "Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor",
@@ -1196,6 +1190,12 @@
       "t": "Van'da deprem anında nalbur savaş alanına döndü: Korku dolu",
       "s": "Van'ın Muradiye ilçesinde 20 Aralık'ta 5,7 ve 21 Aralık'ta 5,4 büyüklüğünde depremler meydana geldi. Sarsıntılar sırasında inşaat malzemelerinin satıldığı bir nalburda yaşanan panik ve eşyaların etrafa savrulduğu anlar güvenlik kamerasına y",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Başkan Erdoğan, AYM Başkanı İnce’yi kabul etti",
+      "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, Anayasa Mahkemesi Başkanı Muhterem İnce ile Cumhurbaşkanlığı Külliyesi'nde bir araya geldi. Görüşme, Erdoğan Dijital Medya'nın sosyal medya hesabından yapılan paylaşımla duyuruldu.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1219,8 +1219,8 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 149,
-      "other": 20
+      "publish": 152,
+      "other": 21
     }
   },
   "original_content": {
@@ -1330,7 +1330,7 @@
       "s:Dünya": 3,
       "g:ekonomi": 5,
       "s:Yeni Şafak": 4,
-      "g:hükümete yakın": 4,
+      "g:hükümete yakın": 5,
       "s:Sözcü": 1,
       "g:muhalif": 5,
       "s:Ekonomim": 2,
@@ -1341,7 +1341,8 @@
       "s:Hürriyet": 1,
       "s:NTV": 1,
       "s:TRT Haber": 1,
-      "s:DonanımHaber": 1
+      "s:DonanımHaber": 1,
+      "s:Sabah": 1
     }
   },
   "video_specials": {
@@ -1783,11 +1784,11 @@
         }
       },
       "2026-12-24": {
-        "onay": 30,
+        "onay": 31,
         "engel": 3,
         "sonrasi": 3,
         "sonrasi_uyari": 1,
-        "ikinci": 3,
+        "ikinci": 4,
         "yeniden": {
           "try_video_special_reel|1. KOBİ'lerin toplam ihracattaki payı yüzde 33,8 olarak g": 1
         }
@@ -1823,6 +1824,11 @@
         "gun": "2026-12-24",
         "grup": "akis",
         "baslik": "Van'da deprem anında nalbur savaş alanına döndü: Korku dolu"
+      },
+      {
+        "gun": "2026-12-24",
+        "grup": "story",
+        "baslik": "Başkan Erdoğan, AYM Başkanı İnce’yi kabul etti"
       }
     ],
     "listeler": []
