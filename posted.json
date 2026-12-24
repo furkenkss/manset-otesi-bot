@@ -148,7 +148,8 @@
     "https://www.cnnturk.com/video/ekonomi/asgari-ucret-sonrasi-fiyat-denetimi-3511407",
     "https://www.dunya.com/dunya/rusya-ukrayna-hattinda-noel-molasi-ateskes-yururluge-girdi-haberi-852036",
     "https://www.dunya.com/ekonomi/abd-duyurdu-cin-ile-ticaret-ateskesi-alti-ay-daha-uzatiliyor-haberi-852042",
-    "https://www.yenisafak.com/galeri/ekonomi/istanbul-tekirdag-arasi-1-saatin-altina-dusuyor-4885607"
+    "https://www.yenisafak.com/galeri/ekonomi/istanbul-tekirdag-arasi-1-saatin-altina-dusuyor-4885607",
+    "https://www.ekonomim.com/dunya/trump-rusya-ukrayna-arasindaki-noel-ateskesi-basladi-taraflarin-taahhutlerine-uymasini-bekliyorum-haberi-939488"
   ],
   "today_items": [
     {
@@ -418,7 +419,7 @@
     "1230": 1798029070.880013,
     "breaking-22": 1798063317.2135754,
     "1530": 1798039996.432008,
-    "breaking-06": 1798005751.915617,
+    "breaking-06": 1798092111.43975,
     "breaking-08": 1798012849.8329074,
     "breaking-10": 1798020124.019542,
     "breaking-12": 1798027315.5942123,
@@ -430,10 +431,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797917844.7,
-        "feed"
-      ],
       [
         1797923312.2,
         "feed"
