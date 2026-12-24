@@ -161,16 +161,10 @@
     "https://www.yenisafak.com/ekonomi/borsa-istanbul-gune-yukselisle-basladi-bist-100-endeksi-11-bin-puani-asti-4885690",
     "https://medyascope.tv/2026/12/24/doktorlar-grip-salginina-karsi-ne-tavsiye-ediyor/",
     "https://www.cnnturk.com/ekonomi/kobiler-ihracatin-yuzde-33-8ini-gerceklestirdi-2025-verileri-aciklandi-3511740",
-    "https://www.cumhuriyet.com.tr/turkiye/iskenderun-da-kanalizasyon-kazisinda-gocuk-2-isci-yaralandi-2567755"
+    "https://www.cumhuriyet.com.tr/turkiye/iskenderun-da-kanalizasyon-kazisinda-gocuk-2-isci-yaralandi-2567755",
+    "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-143-3-milyar-dolar-oldu/4169931"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "TRT Haber",
-      "title": "Kuveyt İçişleri Bakanlığı, ülkede kritik bir tesise yönelik saldırı planının engellendiğini açıkladı",
-      "sum": "Kuveyt Enformasyon Bakanlığınca paylaşılan açıklamada, yürütülen yoğun çalışmalar, titiz takip ve uluslararası güvenlik işbirliği sonucunda saldırı planının engellendiği, bir Kuveyt vatandaşının ise kendisine verilen görevi yerine getiremed",
-      "d": "2026-12-23"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -304,6 +298,13 @@
       "title": "İskenderun'da kanalizasyon kazısında göçük: 2 işçi yaralandı",
       "sum": "Kanalizasyon hattı için kazı yapan işçilerin bulunduğu alanda henüz bilinmeyen nedenle göçük meydana geldi. İki işçi toprağın altında kaldı. İhbar üzerine bölgeye itfaiye, sağlık ve polis ekipleri sevk edildi. İtfaiye ekiplerinin iş makines",
       "d": "2026-12-24"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
+      "sum": "TCMB, haftalık para ve banka istatistiklerini açıkladı. Buna göre, 18 Aralık itibarıyla Merkez Bankasının brüt döviz rezervleri 382 milyon dolar artarak 57 milyar 78 milyon dolara çıktı. Brüt döviz rezervleri, 11 Aralık'ta 56 milyar 696 mil",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -349,22 +350,22 @@
     "2026-12-24": {
       "reels": 5,
       "posts": 5,
-      "stories": 6,
+      "stories": 7,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-24T14:16:01.267812+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "İLGİNÇ",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "İLGİNÇ"
+    "İLGİNÇ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "zoom_in",
@@ -408,7 +409,7 @@
     "1045": 1798109184.7286594,
     "1100": 1798110115.5273917,
     "1115": 1798110961.2689707,
-    "1145": 1798026410.5444973,
+    "1145": 1798112780.1528404,
     "0437": 1798087071.9686236,
     "1300": 1798030928.299037,
     "0530": 1798090262.9303613,
@@ -444,14 +445,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797938821.5,
-        "feed"
-      ],
-      [
-        1797940404.2,
-        "story"
-      ],
       [
         1797943318.7,
         "feed"
@@ -731,6 +724,10 @@
       [
         1798111453.7,
         "feed"
+      ],
+      [
+        1798113266.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -877,12 +874,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "AK Partili Eyyüp Kadir İnan’dan Özgür Özel’in iftiralarına yanıt: Sahibine aynı şekilde iade ediyorum",
-      "s": "AK Parti Genel Sekreteri Eyyüp Kadir İnan, Yeni Parti Genel Başkanı Özgür Özel’in Manisa’da bir AK Parti yöneticisinin tehditte bulunduğu yönündeki sözlerine tepki gösterdi. Özel’in açıklamalarını iftira olarak nitelendiren İnan, Özel",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-22",
       "t": "2027 asgari ücreti net 36.521 TL oldu",
@@ -1176,6 +1167,12 @@
       "t": "İskenderun'da kanalizasyon kazısında göçük: 2 işçi yaralandı",
       "s": "Kanalizasyon hattı için kazı yapan işçilerin bulunduğu alanda henüz bilinmeyen nedenle göçük meydana geldi. İki işçi toprağın altında kaldı. İhbar üzerine bölgeye itfaiye, sağlık ve polis ekipleri sevk edildi. İtfaiye ekiplerinin iş makines",
       "c": "İLGİNÇ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
+      "s": "TCMB, haftalık para ve banka istatistiklerini açıkladı. Buna göre, 18 Aralık itibarıyla Merkez Bankasının brüt döviz rezervleri 382 milyon dolar artarak 57 milyar 78 milyon dolara çıktı. Brüt döviz rezervleri, 11 Aralık'ta 56 milyar 696 mil",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1199,7 +1196,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 99,
+      "publish": 102,
       "other": 14
     }
   },
@@ -1314,8 +1311,8 @@
       "s:Sözcü": 1,
       "g:muhalif": 4,
       "s:Ekonomim": 1,
-      "s:Anadolu Ajansı": 1,
-      "g:kamu": 1,
+      "s:Anadolu Ajansı": 2,
+      "g:kamu": 2,
       "s:Cumhuriyet": 2,
       "s:Medyascope": 1
     }
@@ -1737,7 +1734,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 20,
+        "onay": 21,
         "engel": 2
       }
     }
