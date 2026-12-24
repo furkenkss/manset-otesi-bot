@@ -149,16 +149,10 @@
     "https://www.dunya.com/dunya/rusya-ukrayna-hattinda-noel-molasi-ateskes-yururluge-girdi-haberi-852036",
     "https://www.dunya.com/ekonomi/abd-duyurdu-cin-ile-ticaret-ateskesi-alti-ay-daha-uzatiliyor-haberi-852042",
     "https://www.yenisafak.com/galeri/ekonomi/istanbul-tekirdag-arasi-1-saatin-altina-dusuyor-4885607",
-    "https://www.ekonomim.com/dunya/trump-rusya-ukrayna-arasindaki-noel-ateskesi-basladi-taraflarin-taahhutlerine-uymasini-bekliyorum-haberi-939488"
+    "https://www.ekonomim.com/dunya/trump-rusya-ukrayna-arasindaki-noel-ateskesi-basladi-taraflarin-taahhutlerine-uymasini-bekliyorum-haberi-939488",
+    "https://www.sozcu.com.tr/asgari-ucretle-beraber-her-sey-sil-bastan-iste-2027-nin-yeni-rakamlari-p393225"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "Bursa'da okula kesici aletlerle girmeye çalışan öğrenci tutuklandı",
-      "sum": "Yıldırım ilçesinde beline bantladığı bıçaklar ve çantasındaki satırla ilkokula girmeye çalışan 14 yaşındaki lise öğrencisi A.U., okul güvenlik görevlisinin müdahalesiyle yakalandı. Polis ekiplerince gözaltına alınan öğrenci, çıkarıldığı mah",
-      "d": "2026-12-23"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -293,6 +287,14 @@
       "title": "İstanbul-Tekirdağ arası 1 saatin altına düşüyor",
       "sum": "Kınalı-Malkara Otoyolu’nun tamamlanması ile Tekirdağ ve İstanbul arasındaki ulaşım süresi 1 saatin altına düşecek.",
       "d": "2026-12-24"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sözcü",
+      "title": "Asgari ücretle beraber her şey sil baştan: İşte 2027'nin yeni rakamları",
+      "title_orig": "Asgari ücretle beraber her şey sil baştan: İşte 2027'nin yeni rakamları!",
+      "sum": "Asgari ücretin yüzde 30,08 artışla brüt 42 bin 966 lira, net 36 bin 521 lira 10 kuruş olarak belirlenmesiyle, bu ücretin esas alındığı birçok ödeme kalemi de güncellenecek. Bu kapsamda, işsizlik maaşı, kıdem tazminatı, GSS primleri, askerli",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -336,27 +338,27 @@
       "originals": 2
     },
     "2026-12-24": {
-      "reels": 1,
+      "reels": 2,
       "posts": 2,
       "stories": 3,
-      "breaking": 3,
+      "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-24T08:31:02.387972+03:00",
-  "last_breaking_iso": "2026-12-24T07:01:50.342244+03:00",
-  "last_source": "Yeni Şafak",
+  "last_post_iso": "2026-12-24T10:01:11.270807+03:00",
+  "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
+  "last_source": "Sözcü",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
     "DÜNYA",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
-  "last_music_style": "tech_synth",
-  "last_motion_style": "pan_right",
+  "last_music_style": "world_ambient",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -408,7 +410,7 @@
     "1545": 1798040784.4490469,
     "breaking-16": 1798041814.5387475,
     "1630": 1798043486.946107,
-    "0700": 1798009297.8956084,
+    "0700": 1798095671.6916244,
     "1700": 1798045319.1625786,
     "1745": 1798048044.3102937,
     "0815": 1798013813.529888,
@@ -433,10 +435,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797923312.2,
-        "feed"
-      ],
       [
         1797927876.8,
         "story"
@@ -700,6 +698,10 @@
       [
         1798093572.6,
         "story"
+      ],
+      [
+        1798096260.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -710,7 +712,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798090262.4,
+      "ts": 1798095671.3,
       "usage": 37,
       "total": 100
     },
@@ -732,10 +734,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798007272.9,
-        "yapay zeka cümleyi nasıl kuruyor?"
-      ],
       [
         1798009861.3,
         "epdk'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme"
@@ -819,16 +817,20 @@
       [
         1798093443.7,
         "deprem çantasında neler bulunmalı?"
+      ],
+      [
+        1798096260.1,
+        "asgari ücretle beraber her şey sil baştan: i̇şte 2027'nin yeni rakamları"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -846,12 +848,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "Suudi Arabistan ve Yemen'i hedef alan saldırılar: AK Parti Sözcüsü Çelik'ten kınama",
-      "s": "AK Parti Sözcüsü Ömer Çelik, Suudi Arabistan ve Yemen'i hedef alan saldırılar için kınama mesajı yayımladı. Devamı için tıklayınız",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-22",
       "t": "İsrail: İran'la savaş bitmedi, tüm cepheler açık",
@@ -1145,6 +1141,12 @@
       "t": "İstanbul-Tekirdağ arası 1 saatin altına düşüyor",
       "s": "Kınalı-Malkara Otoyolu’nun tamamlanması ile Tekirdağ ve İstanbul arasındaki ulaşım süresi 1 saatin altına düşecek.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Asgari ücretle beraber her şey sil baştan: İşte 2027'nin yeni rakamları",
+      "s": "Asgari ücretin yüzde 30,08 artışla brüt 42 bin 966 lira, net 36 bin 521 lira 10 kuruş olarak belirlenmesiyle, bu ücretin esas alındığı birçok ödeme kalemi de güncellenecek. Bu kapsamda, işsizlik maaşı, kıdem tazminatı, GSS primleri, askerli",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1168,8 +1170,8 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 52,
-      "other": 10
+      "publish": 57,
+      "other": 11
     }
   },
   "original_content": {
@@ -1279,7 +1281,9 @@
       "s:Dünya": 2,
       "g:ekonomi": 2,
       "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1
+      "g:hükümete yakın": 1,
+      "s:Sözcü": 1,
+      "g:muhalif": 1
     }
   },
   "video_specials": {
@@ -1611,7 +1615,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 10
+        "onay": 11
       }
     }
   },
@@ -1661,6 +1665,10 @@
       [
         1798090575.9,
         "29124936850535306"
+      ],
+      [
+        1798096276.6,
+        "2211317869744608"
       ]
     ]
   }
