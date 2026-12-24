@@ -183,30 +183,12 @@
     "https://www.trthaber.com/haber/savunma/gok-vatanda-milli-gurur-kaan-1-ilk-ucusunu-basariyla-gerceklestirdi-967787.html",
     "https://www.donanimhaber.com/guney-kore-den-2-tonluk-dev-insansi-robot-600-kg-kaldirabiliyor--214621",
     "https://www.yenisafak.com/video/gundem/vanda-deprem-aninda-nalbur-savas-alanina-dondu-korku-dolu-anlar-kamerada-4885806",
-    "https://www.sabah.com.tr/gundem/2026/12/24/baskan-erdogan-aym-baskani-inceyi-kabul-etti"
+    "https://www.sabah.com.tr/gundem/2026/12/24/baskan-erdogan-aym-baskani-inceyi-kabul-etti",
+    "https://www.ekonomim.com/ekonomi/bakan-simsekten-emekliye-zam-mesaji-haberi-939660",
+    "https://www.trthaber.com/haber/ekonomi/asgari-ucretteki-artis-bircok-odeme-kalemini-degistirecek-967728.html",
+    "https://www.sabah.com.tr/ekonomi/bakan-isikhan-acikladi-5-puanlik-prim-indiriminin-suresi-uzatildi-7728640"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "CNN Türk",
-      "title": "Model numarası gümrük kayıtlarında göründü",
-      "sum": "Ancak tedarik zinciri ve gümrük veritabanlarından gelen son kayıtlar, Güney Koreli teknoloji devinin serinin yeni üyesi üzerindeki geliştirme çalışmalarına şimdiden başladığına işaret ediyor. SM-S751U Model Kodu ABD Operatör Kilidi Sürümüne",
-      "d": "2026-12-24"
-    },
-    {
-      "category": "GÜNDEM",
-      "source": "Ekonomim",
-      "title": "AKOM'dan İstanbul için yağış uyarısı: 4 gün sürecek, sıcaklık düşecek",
-      "sum": "İstanbul'da yaşayanları önümüzdeki günlerde yağışlı ve soğuk hava bekliyor. İstanbul Büyükşehir Belediyesi Afet İşleri ve Risk Yönetimi Dairesi Başkanlığı (AKOM), yayımladığı hava tahmin raporunda kent genelinde 4 gün boyunca aralıklarla ya",
-      "d": "2026-12-24"
-    },
-    {
-      "category": "EKONOMİ",
-      "source": "Anadolu Ajansı",
-      "title": "Bazı sadakat ve kredi kartlarındaki para puanları için son haftaya giriliyor",
-      "sum": "Tüketicilerin, bazı sadakat ve kredi kartlarında biriken para puanlarının yıl sonunda silinme ihtimaline karşı son kullanım tarihlerini kontrol etmeleri önem taşıyor.",
-      "d": "2026-12-24"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "Yeni Şafak",
@@ -328,6 +310,30 @@
       "title": "Başkan Erdoğan, AYM Başkanı İnce’yi kabul etti",
       "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, Anayasa Mahkemesi Başkanı Muhterem İnce ile Cumhurbaşkanlığı Külliyesi'nde bir araya geldi. Görüşme, Erdoğan Dijital Medya'nın sosyal medya hesabından yapılan paylaşımla duyuruldu.",
       "d": "2026-12-24"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Bakan Şimşek'ten emekliye zam mesajı: Enflasyonun epey üzerinde tutacağız",
+      "sum": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılı emekli maaş zammı planlarına dair açıklamalarda bulundu. Şimşek, emekli maaş artış oranlarının enflasyonun epey üzerinde tutulacağını belirtti. Bu düzenlemenin hükümetin öncelikleri arasında ",
+      "d": "2026-12-24",
+      "seri": true
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "TRT Haber",
+      "title": "2027 yılı asgari ücreti yüzde 30,08 artışla net 36 bin 521 lira olarak belirlendi",
+      "sum": "2027 yılı asgari ücreti yüzde 30,08 artışla brüt 42 bin 966 lira, net 36 bin 521 lira 10 kuruş olarak belirlendi. Bu artışla birlikte işsizlik maaşı, kıdem tazminatı, GSS primleri, askerlik ve doğum borçlanması ile staj ücretleri gibi birço",
+      "d": "2026-12-24",
+      "seri": true
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Sabah",
+      "title": "Bakan Işıkhan açıkladı: 5 puanlık prim indiriminin süresi uzatıldı",
+      "sum": "Karar Resmi Gazete'de yayımlandı. Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 1 Ocak 2027 itibarıyla sigortalı başına aylık 2 bin 148 lira 30 kuruş ile 19 bin 334 lira 70 kuruş arasında indirim sağlanacağını açıkladı.",
+      "d": "2026-12-24",
+      "seri": true
     }
   ],
   "daily_counts": {
@@ -371,14 +377,14 @@
       "originals": 2
     },
     "2026-12-24": {
-      "reels": 9,
+      "reels": 10,
       "posts": 7,
       "stories": 11,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-24T19:31:18.421866+03:00",
+  "last_post_iso": "2026-12-24T20:46:08.123077+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
   "last_source": "Sabah",
   "last_category": "GÜNDEM",
@@ -445,7 +451,7 @@
     "1630": 1798129878.422771,
     "0700": 1798095671.6916244,
     "1700": 1798131718.1979067,
-    "1745": 1798048044.3102937,
+    "1745": 1798134368.1242166,
     "0815": 1798100176.5402038,
     "breaking-18": 1798048927.9518313,
     "0830": 1798101058.4332507,
@@ -468,14 +474,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797961698.6,
-        "story"
-      ],
-      [
-        1797961824.2,
-        "feed"
-      ],
       [
         1797962542.6,
         "feed"
@@ -751,6 +749,10 @@
       [
         1798132225.7,
         "story"
+      ],
+      [
+        1798134709.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -870,6 +872,10 @@
       [
         1798130551.5,
         "van'da deprem anında nalbur savaş alanına döndü: korku dolu"
+      ],
+      [
+        1798134709.4,
+        "1. bakan şimşek 2027 emekli maaş zammının enflasyon üzerinde olacağını belirtti. hazine ve maliye bakanı mehmet şimşek, emekli maaş artışlarının hükümetin öncel"
       ]
     ],
     "recent_variants": {
@@ -897,24 +903,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor",
-      "s": "Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor Güney Kore'de kriz çıkaran karar. Merkez Bankası dahil 174 kamu kurumu başkentten sürülüyor Altyapı ve Ulaştırma Bakanlığı bugün yaptığı açıklamada,",
-      "c": "DÜNYA"
-    },
-    {
-      "d": "2026-12-23",
-      "t": "Emekli promosyonunda 40 bin TL detayı: Uzman isimden banka değiştireceklere uyarı",
-      "s": "Emekli banka promosyonlarında rekabet devam ederken bankaların sunduğu kampanyalarda toplam kazanç 40 bin TL seviyesine kadar yükseldi. Emekli maaşını başka bankaya taşımayı düşünen vatandaşlar güncel promosyon tutarlarını araştırırken SGK",
-      "c": "EKONOMİ"
-    },
-    {
-      "d": "2026-12-23",
-      "t": "Konya'da çöken binada can kaybı 3'e yükseldi",
-      "s": "Konya'nın Karatay ilçesinde bir kısmı çöken 6 katlı binada yaşamını yitirenlerin sayısı 3'e yükseldi.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-23",
       "t": "Vali Gül'den asgari ücret fırsatçılarına uyarı: Denetimler artırılacak",
@@ -1196,6 +1184,24 @@
       "t": "Başkan Erdoğan, AYM Başkanı İnce’yi kabul etti",
       "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, Anayasa Mahkemesi Başkanı Muhterem İnce ile Cumhurbaşkanlığı Külliyesi'nde bir araya geldi. Görüşme, Erdoğan Dijital Medya'nın sosyal medya hesabından yapılan paylaşımla duyuruldu.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Bakan Şimşek'ten emekliye zam mesajı: Enflasyonun epey üzerinde tutacağız",
+      "s": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılı emekli maaş zammı planlarına dair açıklamalarda bulundu. Şimşek, emekli maaş artış oranlarının enflasyonun epey üzerinde tutulacağını belirtti. Bu düzenlemenin hükümetin öncelikleri arasında",
+      "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "2027 yılı asgari ücreti yüzde 30,08 artışla net 36 bin 521 lira olarak belirlendi",
+      "s": "2027 yılı asgari ücreti yüzde 30,08 artışla brüt 42 bin 966 lira, net 36 bin 521 lira 10 kuruş olarak belirlendi. Bu artışla birlikte işsizlik maaşı, kıdem tazminatı, GSS primleri, askerlik ve doğum borçlanması ile staj ücretleri gibi birço",
+      "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Bakan Işıkhan açıkladı: 5 puanlık prim indiriminin süresi uzatıldı",
+      "s": "Karar Resmi Gazete'de yayımlandı. Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 1 Ocak 2027 itibarıyla sigortalı başına aylık 2 bin 148 lira 30 kuruş ile 19 bin 334 lira 70 kuruş arasında indirim sağlanacağını açıkladı.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1219,7 +1225,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 152,
+      "publish": 157,
       "other": 21
     }
   },
@@ -1784,11 +1790,11 @@
         }
       },
       "2026-12-24": {
-        "onay": 31,
+        "onay": 32,
         "engel": 3,
         "sonrasi": 3,
         "sonrasi_uyari": 1,
-        "ikinci": 4,
+        "ikinci": 5,
         "yeniden": {
           "try_video_special_reel|1. KOBİ'lerin toplam ihracattaki payı yüzde 33,8 olarak g": 1
         }
@@ -1829,23 +1835,31 @@
         "gun": "2026-12-24",
         "grup": "story",
         "baslik": "Başkan Erdoğan, AYM Başkanı İnce’yi kabul etti"
+      },
+      {
+        "gun": "2026-12-24",
+        "grup": "akis",
+        "baslik": "1. Bakan Şimşek 2027 emekli maaş zammının enflasyon üzerinde olacağını belirtti. Hazine ve Maliye Bakanı Mehmet Şimşek, emekli maaş artışlar"
       }
     ],
     "listeler": []
   },
   "gunluk_seri": {
     "tries": {
-      "2026-12-23": 1
+      "2026-12-24": 1
     },
-    "no": 2,
-    "last": "2026-12-23",
+    "no": 3,
+    "last": "2026-12-24",
     "recent": [
       "2027 asgari ücrette 3. toplantı başladı: Milyonlarca çalışanın gözü çıkacak rakamda",
       "Sağlık Bakanlığı 8 bin 939 işçi alacak",
       "Dolar 51,46 TL, son bir haftada yüzde 0,41 arttı",
       "2026'da çevre ve şehircilik yatırımları 2,3 trilyon lirayı aştı",
       "Kırsal kalkınma alanında 157 projeye 2 milyar lira hibe",
-      "İkisi de altına bağlı ama sonuç farklı: 500 bin TL'de ayda 51 bin liralık fark oluştu"
+      "İkisi de altına bağlı ama sonuç farklı: 500 bin TL'de ayda 51 bin liralık fark oluştu",
+      "Bakan Şimşek'ten emekliye zam mesajı: Enflasyonun epey üzerinde tutacağız",
+      "2027 yılı asgari ücreti yüzde 30,08 artışla net 36 bin 521 lira olarak belirlendi",
+      "Bakan Işıkhan açıkladı: 5 puanlık prim indiriminin süresi uzatıldı"
     ]
   },
   "facebook_reels": {
@@ -1927,6 +1941,10 @@
       [
         1798130587.3,
         "4777871545873520"
+      ],
+      [
+        1798134742.4,
+        "2444933649378742"
       ]
     ]
   }
