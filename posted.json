@@ -162,23 +162,11 @@
     "https://medyascope.tv/2026/12/24/doktorlar-grip-salginina-karsi-ne-tavsiye-ediyor/",
     "https://www.cnnturk.com/ekonomi/kobiler-ihracatin-yuzde-33-8ini-gerceklestirdi-2025-verileri-aciklandi-3511740",
     "https://www.cumhuriyet.com.tr/turkiye/iskenderun-da-kanalizasyon-kazisinda-gocuk-2-isci-yaralandi-2567755",
-    "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-143-3-milyar-dolar-oldu/4169931"
+    "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-143-3-milyar-dolar-oldu/4169931",
+    "https://www.ekonomim.com/foto-galeri/aktuel/devran-donuyor-yapay-zeka-bu-20-meslegi-bitiriyor-bu-meslek-yuzde-94-yok-oldu-galeri-939612",
+    "https://www.hurriyet.com.tr/gundem/rusya-peslerindeydi-3-isim-antalyada-yakalandi-43425620"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Türk Devletleri Teşkilatı'na ilişkin anlaşmanın onaylanmasının uygun bulunduğuna dair kanun teklifi TBMM'de kabul edildi",
-      "sum": "TBMM Genel Kurulunda, Türk Devletleri Teşkilatı Sivil Koruma Mekanizmasının Kurulmasına İlişkin Anlaşmanın Onaylanmasının Uygun Bulunduğuna Dair Kanun Teklifi kabul edildi.",
-      "d": "2026-12-23"
-    },
-    {
-      "category": "GÜNDEM",
-      "source": "Sabah",
-      "title": "Bakan Fidan, bazı büyükelçilikler için yeni görevleri tebliğ etti",
-      "sum": "Diplomatik kaynaklardan edinilen bilgiye göre, Bakan Fidan, Türkiye'nin dış temsilciliklerinde görev alacak ve büyükelçilik yapacak isimlere yeni görevlerini bildirdi.",
-      "d": "2026-12-23"
-    },
     {
       "category": "EKONOMİ",
       "source": "Anadolu Ajansı",
@@ -305,6 +293,21 @@
       "title": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
       "sum": "TCMB, haftalık para ve banka istatistiklerini açıkladı. Buna göre, 18 Aralık itibarıyla Merkez Bankasının brüt döviz rezervleri 382 milyon dolar artarak 57 milyar 78 milyon dolara çıktı. Brüt döviz rezervleri, 11 Aralık'ta 56 milyar 696 mil",
       "d": "2026-12-24"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "Ekonomim",
+      "title": "Devran dönüyor yapay zeka bu 20 mesleği bitiriyor. Bu meslek yüzde 94 yok oldu",
+      "title_orig": "Devran dönüyor yapay zeka bu 20 mesleği bitiriyor! Bu meslek yüzde 94 yok oldu",
+      "sum": "Yapay zekânın hızla gelişmesi iş dünyasında dengeleri değiştiriyor. Bazı meslekler gelecekte önemini kaybetme riskiyle karşı karşıya kalırken, bir mesleğin yüzde 94 oranında gerilemesi dikkat çekti.",
+      "d": "2026-12-24"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "Rusya peşlerindeydi: 3 isim Antalya'da yakalandı",
+      "sum": "İçişleri Bakanlığı'ndan yapılan açıklamaya göre Rusya adli makamlarınca kırmızı bültenle uluslararası seviyede aranan Albina Agaigeldieva ile difüzyonla uluslararası seviyede aranan İrina Khartaniuk ve Andrei Khartaniuk isimli şahıslar Anta",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -348,23 +351,23 @@
       "originals": 2
     },
     "2026-12-24": {
-      "reels": 5,
+      "reels": 6,
       "posts": 5,
-      "stories": 7,
+      "stories": 8,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-24T14:16:01.267812+03:00",
+  "last_post_iso": "2026-12-24T15:31:40.166739+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Anadolu Ajansı",
+  "last_source": "Hürriyet",
   "last_category": "GÜNDEM",
   "recent_categories": [
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM",
-    "EKONOMİ",
     "İLGİNÇ",
+    "GÜNDEM",
+    "TEKNOLOJİ",
     "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
@@ -411,7 +414,7 @@
     "1115": 1798110961.2689707,
     "1145": 1798112780.1528404,
     "0437": 1798087071.9686236,
-    "1300": 1798030928.299037,
+    "1300": 1798117324.3748534,
     "0530": 1798090262.9303613,
     "1330": 1798032716.2182343,
     "1345": 1798033654.5367894,
@@ -430,7 +433,7 @@
     "0930": 1798104709.2514033,
     "0945": 1798105557.2864332,
     "breaking-20": 1798056113.1901684,
-    "1230": 1798029070.880013,
+    "1230": 1798115500.167798,
     "breaking-22": 1798063317.2135754,
     "1530": 1798039996.432008,
     "breaking-06": 1798092111.43975,
@@ -445,18 +448,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797943318.7,
-        "feed"
-      ],
-      [
-        1797943791.7,
-        "feed"
-      ],
-      [
-        1797944747.1,
-        "story"
-      ],
       [
         1797946587.9,
         "feed"
@@ -728,6 +719,14 @@
       [
         1798113266.8,
         "story"
+      ],
+      [
+        1798115988.7,
+        "feed"
+      ],
+      [
+        1798117673.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -738,7 +737,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798113355.3,
+      "ts": 1798117023.7,
       "usage": 37,
       "total": 100
     },
@@ -760,14 +759,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798025162.6,
-        "paribu'da sıcak cüzdanlardan çıkarılan miktar belli oldu: 13,6 milyon doların tamamı karşılanacak"
-      ],
-      [
-        1798029405.4,
-        "ülke benzinli araç satışına veda etti: elektrikli otomobil pazarında dengeler değişti"
-      ],
       [
         1798033023.1,
         "i̇kisi de altına bağlı ama sonuç farklı: 500 bin tl'de ayda 51 bin liralık fark oluştu"
@@ -847,16 +838,20 @@
       [
         1798111453.7,
         "i̇skenderun'da kanalizasyon kazısında göçük: 2 işçi yaralandı"
+      ],
+      [
+        1798115988.7,
+        "devran dönüyor yapay zeka bu 20 mesleği bitiriyor. bu meslek yüzde 94 yok oldu"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -874,18 +869,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "2027 asgari ücreti net 36.521 TL oldu",
-      "s": "2027'de geçerli olacak asgari ücret net 36.521 TL olarak açıklandı. Zam oranı %30.",
-      "c": "EKONOMİ"
-    },
-    {
-      "d": "2026-12-22",
-      "t": "10 dakikalık yol 1 dakikaya düştü. Bakan Uraloğlu açıkladı: Yıllık 1,8 milyar TL tasarruf sağlanacak",
-      "s": "Antalya'da Duraliler, Uncalı ve Kocayatak farklı seviyeli kavşakları hizmete açıldı. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, üç kavşak sayesinde yıllık 1 milyar 880 milyon lira tasarruf edileceğini... Devamı için tıklayınız",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-22",
       "t": "Cumhurbaşkanı Erdoğan: Türk ismi dar bir alana sıkıştırılamaz",
@@ -1173,6 +1156,18 @@
       "t": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
       "s": "TCMB, haftalık para ve banka istatistiklerini açıkladı. Buna göre, 18 Aralık itibarıyla Merkez Bankasının brüt döviz rezervleri 382 milyon dolar artarak 57 milyar 78 milyon dolara çıktı. Brüt döviz rezervleri, 11 Aralık'ta 56 milyar 696 mil",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Devran dönüyor yapay zeka bu 20 mesleği bitiriyor. Bu meslek yüzde 94 yok oldu",
+      "s": "Yapay zekânın hızla gelişmesi iş dünyasında dengeleri değiştiriyor. Bazı meslekler gelecekte önemini kaybetme riskiyle karşı karşıya kalırken, bir mesleğin yüzde 94 oranında gerilemesi dikkat çekti.",
+      "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Rusya peşlerindeydi: 3 isim Antalya'da yakalandı",
+      "s": "İçişleri Bakanlığı'ndan yapılan açıklamaya göre Rusya adli makamlarınca kırmızı bültenle uluslararası seviyede aranan Albina Agaigeldieva ile difüzyonla uluslararası seviyede aranan İrina Khartaniuk ve Andrei Khartaniuk isimli şahıslar Anta",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1196,8 +1191,8 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 102,
-      "other": 15
+      "publish": 110,
+      "other": 16
     }
   },
   "original_content": {
@@ -1303,18 +1298,19 @@
     },
     "2026-12-24": {
       "s:CNN Türk": 3,
-      "g:ana akım": 3,
+      "g:ana akım": 4,
       "s:Dünya": 2,
-      "g:ekonomi": 3,
+      "g:ekonomi": 4,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 3,
       "s:Sözcü": 1,
       "g:muhalif": 4,
-      "s:Ekonomim": 1,
+      "s:Ekonomim": 2,
       "s:Anadolu Ajansı": 2,
       "g:kamu": 2,
       "s:Cumhuriyet": 2,
-      "s:Medyascope": 1
+      "s:Medyascope": 1,
+      "s:Hürriyet": 1
     }
   },
   "video_specials": {
@@ -1677,6 +1673,26 @@
       "author": "MuhammadAhmad10",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-24T12:39:48Z",
+      "context": "Devran dönüyor yapay zeka bu 20 mesleği bitiriyor. Bu meslek yüzde 94 yok oldu",
+      "provider": "coverr",
+      "id": "WgBgQOQ6vP",
+      "page_url": "https://coverr.co/videos/swiping-on-iphone-with-green-screen-wgbgqoq6vp",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-24T12:39:48Z",
+      "context": "Devran dönüyor yapay zeka bu 20 mesleği bitiriyor. Bu meslek yüzde 94 yok oldu",
+      "provider": "pixabay",
+      "id": "39892",
+      "page_url": "https://pixabay.com/videos/id-39892/",
+      "author": "AlexKopeykin",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -1713,7 +1729,9 @@
     "pixabay:377880",
     "pixabay:14906",
     "pixabay:308076",
-    "pixabay:349089"
+    "pixabay:349089",
+    "coverr:WgBgQOQ6vP",
+    "pixabay:39892"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1734,7 +1752,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 21,
+        "onay": 23,
         "engel": 2
       }
     }
@@ -1813,6 +1831,10 @@
       [
         1798111487.9,
         "1744155617133348"
+      ],
+      [
+        1798116022.2,
+        "1067345189717515"
       ]
     ]
   }
