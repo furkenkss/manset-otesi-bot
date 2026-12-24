@@ -472,7 +472,7 @@
     "0945": 1798105557.2864332,
     "breaking-20": 1798142519.1093614,
     "1230": 1798115500.167798,
-    "breaking-22": 1798063317.2135754,
+    "breaking-22": 1798149715.6532893,
     "1530": 1798126307.1518812,
     "breaking-06": 1798092111.43975,
     "breaking-08": 1798099318.11161,
@@ -487,18 +487,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797973793.9,
-        "feed"
-      ],
-      [
-        1797974393.2,
-        "story"
-      ],
-      [
-        1797976872.3,
-        "feed"
-      ],
       [
         1798001374.0,
         "feed"
@@ -896,7 +884,8 @@
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
-        "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et."
+        "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
+        "Günün özeti için @manset.otesi'yi takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1812,7 +1801,7 @@
         "okunamadi": 1
       },
       "2026-12-25": {
-        "okunamadi": 1
+        "okunamadi": 3
       }
     },
     "yayinlar": [
