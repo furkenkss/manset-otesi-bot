@@ -387,6 +387,12 @@
       "stories": 13,
       "breaking": 4,
       "originals": 1
+    },
+    "2026-12-25": {
+      "reels": 0,
+      "posts": 0,
+      "stories": 0,
+      "breaking": 0
     }
   },
   "last_post_iso": "2026-12-24T23:46:22.374011+03:00",
@@ -425,9 +431,10 @@
     "2026-12-24": [
       "top5_morning",
       "original_am"
-    ]
+    ],
+    "2026-12-25": []
   },
-  "token_check_date": "2026-12-24",
+  "token_check_date": "2026-12-25",
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
@@ -437,7 +444,7 @@
     "1930": 1798140702.2629373,
     "2010": 1798143083.2943342,
     "2045": 1798145182.3756447,
-    "2105": 1798059971.774032,
+    "2105": 1798146380.7674973,
     "breaking-04": 1798084911.1807,
     "0620": 1798093276.4164696,
     "1045": 1798109184.7286594,
@@ -1225,6 +1232,10 @@
     "2026-12-24": {
       "publish": 173,
       "other": 24
+    },
+    "2026-12-25": {
+      "publish": 0,
+      "other": 1
     }
   },
   "original_content": {
@@ -1285,7 +1296,7 @@
       "note": "Not: erişim/kayıt verisi alınamadı (insights desteklenmedi ya da gecikmeli); yalnız beğeni/yorum var."
     }
   },
-  "channel_summary_sent": "2026-12-23",
+  "channel_summary_sent": "2026-12-24",
   "source_mix": {
     "2026-12-22": {
       "s:Yeni Şafak": 3,
@@ -1799,6 +1810,9 @@
           "try_video_special_reel|1. KOBİ'lerin toplam ihracattaki payı yüzde 33,8 olarak g": 1
         },
         "okunamadi": 1
+      },
+      "2026-12-25": {
+        "okunamadi": 1
       }
     },
     "yayinlar": [
@@ -1863,7 +1877,8 @@
         "baslik": "Yarın ne var? 25 Aralık Cuma"
       }
     ],
-    "listeler": []
+    "listeler": [],
+    "ulasilamadi_uyari": 1798146728.1950011
   },
   "gunluk_seri": {
     "tries": {
