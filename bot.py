@@ -295,6 +295,9 @@ def refine_news_category(category: str, title: str, summary: str = "") -> str:
     tl = _tr_lower(title)
     if category == "EKONOMİ":
         if not _NOT_ECON_RE.search(tl):
+            # "Model numarası gümrük kayıtlarında göründü" + özette telefon: tek ekonomi sözcüğü "gümrük" ise teknoloji
+            if set(_ECON_RE.findall(tl)) == {"gümrük"} and _TECH_STRICT_RE.search(_tr_lower(summary)):
+                return "TEKNOLOJİ"
             if _ECON_RE.search(tl):
                 return category
             if _TECH_STRICT_RE.search(tl):
@@ -335,6 +338,18 @@ def clean_seo_title(title: str) -> str:
     if t.count("?") >= 2:
         return ""
     return t
+
+
+def fit_title_lines(title: str, width: int, max_lines: int, size: int = 56, line_h: int = 68) -> tuple[list[str], int, int]:
+    """Başlık kartta "…" ile kesilmesin (24.12.2026): sığmazsa yazı küçültülür, ayrılan yükseklik aynı kalır.
+    Dönüş: (satırlar, punto, satır yüksekliği)."""
+    for sz in (size, size - 6, size - 12):
+        lh, w = round(line_h * sz / size), int(width * size / sz)
+        n = max_lines * line_h // lh
+        lines = textwrap.wrap(title or "", width=w)
+        if len(lines) <= n:
+            return lines, sz, lh
+    return wrap_title_lines(title, w, n), sz, lh
 
 
 def wrap_title_lines(title: str, width: int, max_lines: int) -> list[str]:
@@ -1864,6 +1879,9 @@ def verify_news_relevance(article: dict) -> bool:
     if any(kw in full_l for kw in NON_NEWS_BLOCKLIST):
         print(f"Doğrulama reddi [Haber Dışı/Magazin]: {article['title']}")
         return False
+    if isimsiz.is_sponsored(article.get("title", ""), article.get("summary", "")) or isimsiz.is_digest(article.get("title", "")):
+        print(f"Doğrulama reddi [Sponsorlu/Bülten]: {article['title']}")
+        return False
     title_l = (article.get("title") or "").lower()
     if (has_keyword(title_l, SKIP_KEYWORDS) or has_keyword(full_l, SKIP_BODY_KEYWORDS)
             or QUESTION_CLICKBAIT_RE.search(article["title"])):
@@ -2580,9 +2598,10 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
     draw.text((100, y_cursor + 4), category, font=font_cat, fill=(*readable_on_dark(accent), 255))
     y_cursor += 68
 
-    for line in wrap_title_lines(title, 25, 5):
-        draw.text((70, y_cursor), line, font=font_title, fill=(*TEXT_WHITE, 255))
-        y_cursor += 68
+    title_lines, title_sz, title_lh = fit_title_lines(title, 25, 5)
+    for line in title_lines:
+        draw.text((70, y_cursor), line, font=load_font(title_sz, bold=True), fill=(*TEXT_WHITE, 255))
+        y_cursor += title_lh
 
     clean_sum = build_direct_card_summary(title, summary, max_chars=210, wrap_width=42, max_lines=5)
     if clean_sum:
@@ -2851,9 +2870,10 @@ def build_feed_post_image(category: str, title: str, summary: str, source: str, 
     draw.text((110, y + 4), category, font=font_cat, fill=ACCENT_RED)
     y += 68
 
-    for line in wrap_title_lines(title, 25, 5):
-        draw.text((80, y), line, font=font_title, fill=TEXT_WHITE)
-        y += 68
+    title_lines, title_sz, title_lh = fit_title_lines(title, 25, 5)
+    for line in title_lines:
+        draw.text((80, y), line, font=load_font(title_sz, bold=True), fill=TEXT_WHITE)
+        y += title_lh
 
     clean_sum = build_direct_card_summary(title, summary, max_chars=210, wrap_width=42, max_lines=5)
     if clean_sum:
@@ -2912,9 +2932,10 @@ def build_single_story_image(article: dict, date_str: str, is_breaking: bool = F
     draw.text((116, y + 4), article["category"], font=font_cat, fill=ACCENT_RED)
     y += 80
 
-    for line in textwrap.wrap(article["title"], width=23)[:6]:
-        draw.text((80, y), line, font=font_title, fill=TEXT_WHITE)
-        y += 78
+    title_lines, title_sz, title_lh = fit_title_lines(article["title"], 23, 6, size=62, line_h=78)
+    for line in title_lines:
+        draw.text((80, y), line, font=load_font(title_sz, bold=True), fill=TEXT_WHITE)
+        y += title_lh
 
     clean_sum = build_direct_card_summary(article["title"], article["summary"], max_chars=210, wrap_width=38, max_lines=5)
     if clean_sum:
@@ -2956,9 +2977,10 @@ def build_story_image(today_items: list, fallback_article: dict, date_str: str):
         draw.rounded_rectangle([(80, y), (1000, y + 260)], radius=18, fill=CARD_DARK)
         draw.text((115, y + 28), f"{idx}. {item['category']}", font=font_src, fill=ACCENT_RED)
         line_y = y + 76
-        for line in textwrap.wrap(item["title"], width=34)[:3]:
-            draw.text((115, line_y), line, font=font_item, fill=TEXT_WHITE)
-            line_y += 50
+        item_lines, item_sz, item_lh = fit_title_lines(item["title"], 34, 3, size=38, line_h=50)
+        for line in item_lines:
+            draw.text((115, line_y), line, font=load_font(item_sz, bold=True), fill=TEXT_WHITE)
+            line_y += item_lh
         y += 295
 
     draw.text((80, 1760), "@manset.otesi  •  Güvenilir Haber Ağı", font=font_src, fill=TEXT_MUTED)
@@ -3773,17 +3795,20 @@ def build_house_card_image(badge: str, title: str, subtitle: str, rows: list[str
         fill_col = (18, 28, 48, 215) if idx % 2 == 0 else (14, 22, 39, 200)
         draw.rounded_rectangle([(76, y), (W - 76, y + ch)], radius=18, fill=fill_col, outline=(255, 255, 255, 26), width=1)
         draw.rounded_rectangle([(76, y + 18), (85, y + ch - 18)], radius=4, fill=(*accent, 255))
-        row_txt = str(r)[:56]
+        row_txt = str(r)
         row_f = fr
         max_rw = (W - 76) - 134
         for sz in (31, 29, 27, 25, 23):
-            cand_f = load_font(sz, bold=True)
-            bb = draw.textbbox((0, 0), row_txt, font=cand_f)
-            if (bb[2] - bb[0]) <= max_rw:
-                row_f = cand_f
+            row_f = load_font(sz, bold=True)
+            if draw.textlength(row_txt, font=row_f) <= max_rw:
                 break
-            row_f = cand_f
-        draw.text((112, y + ch // 2), row_txt, font=row_f, fill=TEXT_WHITE, anchor="lm")
+        # Tek satıra sığmayan başlık kesilmez: en çok üç satıra bölünür
+        row_lines = pixel_wrap(draw, row_txt, row_f, max_rw)[:3]
+        row_lh = row_f.size + 5
+        ly = y + ch // 2 - (len(row_lines) - 1) * row_lh // 2
+        for row_line in row_lines:
+            draw.text((112, ly), row_line, font=row_f, fill=TEXT_WHITE, anchor="lm")
+            ly += row_lh
         y += ch + gap
 
     fy = 1715 if is_story else 1218
@@ -3806,14 +3831,20 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
     if mode == "post" and 7 <= now_tr.hour <= 10 and "top5_morning" not in done and not markets_pending:
         cands = [c for c in fetch_candidate_news(set()) if verify_news_relevance(c)]
         picked = []
+        isimsiz.reset_state()
         for c in cands:
             if any(is_same_topic_within_24h(c["title"], [p["title"]])[0] for p in picked):
                 continue
+            # Tek haber turlarıyla aynı başlık hazırlığı (24.12.2026: kapakta "İşte ... fiyatları" rakamsız çıktı)
+            desk_review(c)
+            if not isimsiz.apply(c, generate_content):
+                continue
+            apply_neutral_title(c)
             picked.append(c)
             if len(picked) == 5:
                 break
         if len(picked) >= 3:
-            rows = [f"{n}. {wrap_title_lines(p['title'], 52, 1)[0]}" for n, p in enumerate(picked, 1)]
+            rows = [f"{n}. {p['title']}" for n, p in enumerate(picked, 1)]  # tam başlık; kart satıra böler
             cover = Path("top5_cover.jpg")
             build_house_card_image("GÜNÜN MANŞETLERİ", f"GÜNÜN {len(picked)} MANŞETİ", now_tr.strftime("%d.%m.%Y • Sabah özeti"),
                                    rows, date_str, cover, is_story=False, accent=CATEGORY_ACCENT_COLORS["GÜNDEM"])
@@ -3837,7 +3868,7 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
                 return True
             if _top5_ok:
                 if data["daily_counts"][today_key].get("stories", 0) < MAX_DAILY_STORIES:
-                    build_house_card_image("YENİ POST YAYINDA", f"GÜNÜN {len(picked)} MANŞETİ", post_reels.kaydir("Kaydır, hepsini oku", "Hepsi videoda"), rows,
+                    build_house_card_image("YENİ POST YAYINDA", f"GÜNÜN {len(picked)} MANŞETİ", post_reels.kaydir("Profilde: kaydır, hepsini oku", "Profilde: hepsi videoda"), rows,
                                            date_str, STORY_IMAGE, is_story=True, accent=CATEGORY_ACCENT_COLORS["GÜNDEM"])
                     if publish_story(upload_to_imgbb(STORY_IMAGE)):
                         data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
