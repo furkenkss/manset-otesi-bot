@@ -186,16 +186,13 @@
     "https://www.sabah.com.tr/gundem/2026/12/24/baskan-erdogan-aym-baskani-inceyi-kabul-etti",
     "https://www.ekonomim.com/ekonomi/bakan-simsekten-emekliye-zam-mesaji-haberi-939660",
     "https://www.trthaber.com/haber/ekonomi/asgari-ucretteki-artis-bircok-odeme-kalemini-degistirecek-967728.html",
-    "https://www.sabah.com.tr/ekonomi/bakan-isikhan-acikladi-5-puanlik-prim-indiriminin-suresi-uzatildi-7728640"
+    "https://www.sabah.com.tr/ekonomi/bakan-isikhan-acikladi-5-puanlik-prim-indiriminin-suresi-uzatildi-7728640",
+    "https://www.trthaber.com/haber/dunya/avrupanin-hizli-tren-isletmecisi-eurostarin-yolcularina-sahte-rezervasyon-iptal-e-postalari-gonderildi-967799.html",
+    "https://www.trthaber.com/haber/dunya/belcikada-yuzme-havuzunda-uygulanan-hasema-yasagi-ayrimcilik-olarak-nitelendirildi-967770.html",
+    "https://www.bloomberght.com/eurostar-yolcularina-sahte-rezervasyon-iptali-mesajlari-gonderildi-3798787",
+    "https://www.dunya.com/finans/haberler/avrupa-borsalari-yukselisle-kapandi-haberi-852133"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "Yeni Şafak",
-      "title": "Dijital egemenlikte yerli yapay zekâ dönemi",
-      "sum": "Türkiye, dijital egemenlik hedefi doğrultusunda veri merkezi yatırımlarının ardından yapay zekâ teknolojilerinde yerlileşmeye odaklandı. TÜBİTAK BİLGEM tarafından geliştirilen BİLGE büyük dil modeli, ülkenin kendi verisini kendi teknolojisi",
-      "d": "2026-12-24"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -334,6 +331,13 @@
       "sum": "Karar Resmi Gazete'de yayımlandı. Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 1 Ocak 2027 itibarıyla sigortalı başına aylık 2 bin 148 lira 30 kuruş ile 19 bin 334 lira 70 kuruş arasında indirim sağlanacağını açıkladı.",
       "d": "2026-12-24",
       "seri": true
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Avrupa borsaları yükselişle kapandı",
+      "sum": "Avrupa borsaları, Noel arifesi nedeniyle kısaltılan işlem gününü yükselişle tamamladı.",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -379,22 +383,22 @@
     "2026-12-24": {
       "reels": 10,
       "posts": 7,
-      "stories": 11,
+      "stories": 12,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-24T20:46:08.123077+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Sabah",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "zoom_in",
@@ -455,7 +459,7 @@
     "0815": 1798100176.5402038,
     "breaking-18": 1798135313.6121466,
     "0830": 1798101058.4332507,
-    "1815": 1798049809.968108,
+    "1815": 1798136180.6905797,
     "0930": 1798104709.2514033,
     "0945": 1798105557.2864332,
     "breaking-20": 1798056113.1901684,
@@ -474,14 +478,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797962542.6,
-        "feed"
-      ],
-      [
-        1797963748.3,
-        "story"
-      ],
       [
         1797968522.6,
         "story"
@@ -753,6 +749,10 @@
       [
         1798134709.4,
         "feed"
+      ],
+      [
+        1798136605.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -763,7 +763,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798131717.9,
+      "ts": 1798136179.7,
       "usage": 38,
       "total": 100
     },
@@ -903,12 +903,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Vali Gül'den asgari ücret fırsatçılarına uyarı: Denetimler artırılacak",
-      "s": "İstanbul Valisi Davut Gül, ramazan ayı hazırlıkları kapsamında esnaf ve iş dünyasıyla işbirliği içerisinde sektörlerin imkanlarına göre yüzde 10 ila yüzde 30 indirim kampanyaları düzenleyeceklerini, asgari ücret artışını fırsat görerek haks",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-23",
       "t": "HDR10+ gaming bulut oyun dünyasına taşınıyor",
@@ -1202,6 +1196,12 @@
       "t": "Bakan Işıkhan açıkladı: 5 puanlık prim indiriminin süresi uzatıldı",
       "s": "Karar Resmi Gazete'de yayımlandı. Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 1 Ocak 2027 itibarıyla sigortalı başına aylık 2 bin 148 lira 30 kuruş ile 19 bin 334 lira 70 kuruş arasında indirim sağlanacağını açıkladı.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Avrupa borsaları yükselişle kapandı",
+      "s": "Avrupa borsaları, Noel arifesi nedeniyle kısaltılan işlem gününü yükselişle tamamladı.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1225,8 +1225,8 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 157,
-      "other": 21
+      "publish": 160,
+      "other": 22
     }
   },
   "original_content": {
@@ -1333,8 +1333,8 @@
     "2026-12-24": {
       "s:CNN Türk": 3,
       "g:ana akım": 5,
-      "s:Dünya": 3,
-      "g:ekonomi": 5,
+      "s:Dünya": 4,
+      "g:ekonomi": 6,
       "s:Yeni Şafak": 4,
       "g:hükümete yakın": 5,
       "s:Sözcü": 1,
@@ -1790,11 +1790,11 @@
         }
       },
       "2026-12-24": {
-        "onay": 32,
-        "engel": 3,
+        "onay": 33,
+        "engel": 4,
         "sonrasi": 3,
         "sonrasi_uyari": 1,
-        "ikinci": 5,
+        "ikinci": 7,
         "yeniden": {
           "try_video_special_reel|1. KOBİ'lerin toplam ihracattaki payı yüzde 33,8 olarak g": 1
         }
@@ -1840,6 +1840,11 @@
         "gun": "2026-12-24",
         "grup": "akis",
         "baslik": "1. Bakan Şimşek 2027 emekli maaş zammının enflasyon üzerinde olacağını belirtti. Hazine ve Maliye Bakanı Mehmet Şimşek, emekli maaş artışlar"
+      },
+      {
+        "gun": "2026-12-24",
+        "grup": "story",
+        "baslik": "Avrupa borsaları yükselişle kapandı"
       }
     ],
     "listeler": []
