@@ -153,16 +153,10 @@
     "https://www.sozcu.com.tr/asgari-ucretle-beraber-her-sey-sil-bastan-iste-2027-nin-yeni-rakamlari-p393225",
     "https://www.aa.com.tr/tr/ekonomi/devlet-memurlarina-odenecek-zam-ve-tazminatlara-iliskin-mevcut-duzenleme-2027de-de-uygulanacak/4169336",
     "https://www.trthaber.com/haber/ekonomi/memurlarin-zam-ve-tazminatlarina-iliskin-mevcut-duzenleme-2027de-de-uygulanacak-967721.html",
-    "https://www.cnnturk.com/teknoloji/model-numarasi-gumruk-kayitlarinda-gorundu-3511579"
+    "https://www.cnnturk.com/teknoloji/model-numarasi-gumruk-kayitlarinda-gorundu-3511579",
+    "https://www.ekonomim.com/gundem/akomdan-istanbul-icin-yagis-uyarisi-4-gun-surecek-sicaklik-dusecek-haberi-939557"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasındaki mütalaada \"KİPTAŞ'a ilişkin eylemler\" anlatıldı",
-      "sum": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin davanın mütalaasında, İBB iştiraki KİPTAŞ bünyesindeki konut projelerinin satış ve devir işlemleri ile bir taşınmazın tahliye sürecine ilişkin rüşvet, irtikap ve nüfuz ticareti eylemleri anlatıld",
-      "d": "2026-12-23"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -298,6 +292,13 @@
       "title": "Model numarası gümrük kayıtlarında göründü",
       "sum": "Ancak tedarik zinciri ve gümrük veritabanlarından gelen son kayıtlar, Güney Koreli teknoloji devinin serinin yeni üyesi üzerindeki geliştirme çalışmalarına şimdiden başladığına işaret ediyor. SM-S751U Model Kodu ABD Operatör Kilidi Sürümüne",
       "d": "2026-12-24"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Ekonomim",
+      "title": "AKOM'dan İstanbul için yağış uyarısı: 4 gün sürecek, sıcaklık düşecek",
+      "sum": "İstanbul'da yaşayanları önümüzdeki günlerde yağışlı ve soğuk hava bekliyor. İstanbul Büyükşehir Belediyesi Afet İşleri ve Risk Yönetimi Dairesi Başkanlığı (AKOM), yayımladığı hava tahmin raporunda kent genelinde 4 gün boyunca aralıklarla ya",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -343,22 +344,22 @@
     "2026-12-24": {
       "reels": 2,
       "posts": 3,
-      "stories": 3,
+      "stories": 4,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-24T10:31:41.927624+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "CNN Türk",
-  "last_category": "EKONOMİ",
+  "last_source": "Ekonomim",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "DÜNYA",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "zoom_out",
@@ -416,7 +417,7 @@
     "0700": 1798095671.6916244,
     "1700": 1798045319.1625786,
     "1745": 1798048044.3102937,
-    "0815": 1798013813.529888,
+    "0815": 1798100176.5402038,
     "breaking-18": 1798048927.9518313,
     "0830": 1798014667.8723567,
     "1815": 1798049809.968108,
@@ -438,10 +439,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797927876.8,
-        "story"
-      ],
       [
         1797928730.4,
         "feed"
@@ -709,6 +706,10 @@
       [
         1798098229.6,
         "feed"
+      ],
+      [
+        1798100703.5,
+        "story"
       ]
     ],
     "blocks": [],
@@ -851,12 +852,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "TEB sendikasyon kredisini yükseltti",
-      "s": "TEB'in Kasım ayında 433 milyon dolar karşılığı imzaladığı sürdürülebilirlik temalı sendikasyon kredisi, akordiyon özelliği kapsamında IFC'nin 2 yıl vadeli 50 milyon ve 3 yıl vadeli 10 milyon olmak üzere toplam 60 milyon euro katılımıyla 500",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-22",
       "t": "Böbrek nakli başvurularındaki usulsüzlük ortaya çıktı: İstanbul'da iki hastanede 8 gözaltı",
@@ -1150,6 +1145,12 @@
       "t": "Model numarası gümrük kayıtlarında göründü",
       "s": "Ancak tedarik zinciri ve gümrük veritabanlarından gelen son kayıtlar, Güney Koreli teknoloji devinin serinin yeni üyesi üzerindeki geliştirme çalışmalarına şimdiden başladığına işaret ediyor. SM-S751U Model Kodu ABD Operatör Kilidi Sürümüne",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "AKOM'dan İstanbul için yağış uyarısı: 4 gün sürecek, sıcaklık düşecek",
+      "s": "İstanbul'da yaşayanları önümüzdeki günlerde yağışlı ve soğuk hava bekliyor. İstanbul Büyükşehir Belediyesi Afet İşleri ve Risk Yönetimi Dairesi Başkanlığı (AKOM), yayımladığı hava tahmin raporunda kent genelinde 4 gün boyunca aralıklarla ya",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1173,7 +1174,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 62,
+      "publish": 65,
       "other": 12
     }
   },
@@ -1282,11 +1283,12 @@
       "s:CNN Türk": 2,
       "g:ana akım": 2,
       "s:Dünya": 2,
-      "g:ekonomi": 2,
+      "g:ekonomi": 3,
       "s:Yeni Şafak": 1,
       "g:hükümete yakın": 1,
       "s:Sözcü": 1,
-      "g:muhalif": 1
+      "g:muhalif": 1,
+      "s:Ekonomim": 1
     }
   },
   "video_specials": {
@@ -1640,7 +1642,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 12,
+        "onay": 13,
         "engel": 2
       }
     }
