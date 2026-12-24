@@ -190,16 +190,10 @@
     "https://www.trthaber.com/haber/dunya/avrupanin-hizli-tren-isletmecisi-eurostarin-yolcularina-sahte-rezervasyon-iptal-e-postalari-gonderildi-967799.html",
     "https://www.trthaber.com/haber/dunya/belcikada-yuzme-havuzunda-uygulanan-hasema-yasagi-ayrimcilik-olarak-nitelendirildi-967770.html",
     "https://www.bloomberght.com/eurostar-yolcularina-sahte-rezervasyon-iptali-mesajlari-gonderildi-3798787",
-    "https://www.dunya.com/finans/haberler/avrupa-borsalari-yukselisle-kapandi-haberi-852133"
+    "https://www.dunya.com/finans/haberler/avrupa-borsalari-yukselisle-kapandi-haberi-852133",
+    "https://www.trthaber.com/haber/ekonomi/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-967805.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "MSB’den S-400 açıklaması: Devir süreci başladı, F-35 için yeni adım",
-      "sum": "Milli Savunma Bakanlığı 'nda (MSB) düzenlenen haftalık basın bilgilendirme toplantısının ardından Bakanlık tarafından basın mensuplarının soruları yanıtlandı. S-400 hava savunma sistemlerinin mevcut durumu ve F-35 tedarikine ilişkin durumun",
-      "d": "2026-12-24"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -338,6 +332,13 @@
       "title": "Avrupa borsaları yükselişle kapandı",
       "sum": "Avrupa borsaları, Noel arifesi nedeniyle kısaltılan işlem gününü yükselişle tamamladı.",
       "d": "2026-12-24"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "TRT Haber",
+      "title": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
+      "sum": "BDDK, kredi kartı limitlerinin kullanılmayan kısımlarının azaltılmasına yönelik hükümleri iptal etti. Basel III standartlarına uyum kapsamında, bireysel kredi kartı limitlerinin kullanılmayan kısımlarına yüzde 10 kredi dönüşüm oranı uygulan",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -383,21 +384,21 @@
     "2026-12-24": {
       "reels": 11,
       "posts": 7,
-      "stories": 12,
+      "stories": 13,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-24T22:01:58.767995+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Dünya",
+  "last_source": "TRT Haber",
   "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "GÜNDEM",
+    "EKONOMİ",
     "EKONOMİ"
   ],
   "last_music_style": "tech_synth",
@@ -433,7 +434,7 @@
   "daily_report_sent": "2026-12-23",
   "run_slots": {
     "1900": 1798138918.7694514,
-    "1930": 1798054300.9619348,
+    "1930": 1798140702.2629373,
     "2010": 1798056786.6496444,
     "2045": 1798058778.1321034,
     "2105": 1798059971.774032,
@@ -757,6 +758,10 @@
       [
         1798139420.1,
         "feed"
+      ],
+      [
+        1798140883.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -899,12 +904,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "HDR10+ gaming bulut oyun dünyasına taşınıyor",
-      "s": "GeForce Now, HDR10+ Gaming Desteği Sunan İlk Bulut Oyun Hizmeti Olacak Planlanan entegrasyon hayata geçtiğinde GeForce Now, hem HDR10+ Gaming hem de HDR10+ Adaptive standartlarını destekleyen dünyadaki ilk bulut oyun platformu unvanını kaza",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-23",
       "t": "Seyir halindeki otomobilin üzerinde çocukları taşıdı: Sürücüye 11 bin TL ceza",
@@ -1198,6 +1197,12 @@
       "t": "Avrupa borsaları yükselişle kapandı",
       "s": "Avrupa borsaları, Noel arifesi nedeniyle kısaltılan işlem gününü yükselişle tamamladı.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
+      "s": "BDDK, kredi kartı limitlerinin kullanılmayan kısımlarının azaltılmasına yönelik hükümleri iptal etti. Basel III standartlarına uyum kapsamında, bireysel kredi kartı limitlerinin kullanılmayan kısımlarına yüzde 10 kredi dönüşüm oranı uygulan",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1221,7 +1226,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 165,
+      "publish": 168,
       "other": 23
     }
   },
@@ -1337,12 +1342,12 @@
       "g:muhalif": 5,
       "s:Ekonomim": 2,
       "s:Anadolu Ajansı": 3,
-      "g:kamu": 4,
+      "g:kamu": 5,
       "s:Cumhuriyet": 3,
       "s:Medyascope": 1,
       "s:Hürriyet": 1,
       "s:NTV": 1,
-      "s:TRT Haber": 1,
+      "s:TRT Haber": 2,
       "s:DonanımHaber": 1,
       "s:Sabah": 1
     }
@@ -1788,11 +1793,11 @@
         }
       },
       "2026-12-24": {
-        "onay": 34,
+        "onay": 35,
         "engel": 4,
         "sonrasi": 3,
         "sonrasi_uyari": 1,
-        "ikinci": 8,
+        "ikinci": 9,
         "yeniden": {
           "try_video_special_reel|1. KOBİ'lerin toplam ihracattaki payı yüzde 33,8 olarak g": 1
         }
@@ -1848,6 +1853,11 @@
         "gun": "2026-12-24",
         "grup": "akis",
         "baslik": "Son 24 saatte 4 deprem"
+      },
+      {
+        "gun": "2026-12-24",
+        "grup": "story",
+        "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme"
       }
     ],
     "listeler": []
