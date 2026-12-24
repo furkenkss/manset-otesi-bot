@@ -146,16 +146,10 @@
     "https://medyascope.tv/2026/12/23/eyupsultan-belediye-baskani-mithat-bulent-ozmen-tahliye-edildi/",
     "https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-gunu-yukselisle-kapatti-haberi-939446",
     "https://www.cnnturk.com/video/ekonomi/asgari-ucret-sonrasi-fiyat-denetimi-3511407",
-    "https://www.dunya.com/dunya/rusya-ukrayna-hattinda-noel-molasi-ateskes-yururluge-girdi-haberi-852036"
+    "https://www.dunya.com/dunya/rusya-ukrayna-hattinda-noel-molasi-ateskes-yururluge-girdi-haberi-852036",
+    "https://www.dunya.com/ekonomi/abd-duyurdu-cin-ile-ticaret-ateskesi-alti-ay-daha-uzatiliyor-haberi-852042"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Bakan Tekin: 20 yıl önce bize örnek gösterilen ülkeler şimdi randevu istiyor",
-      "sum": "Milli Eğitim Bakanı Yusuf Tekin, \"Daha geçtiğimiz hafta, bundan 20 yıl kadar önce bize örnek gösterilen ülkelerin eğitim birimleri bizlerden randevu istedi\" dedi.",
-      "d": "2026-12-23"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -290,6 +284,13 @@
       "title": "Rusya-Ukrayna hattında Noel molası: Ateşkes yürürlüğe girdi",
       "sum": "Rusya ile Ukrayna arasında Noel dolayısıyla ilan edilen geçici ateşkes yürürlüğe girdi. Rusya'nın 26 Aralık'a kadar saldırıları durdurma kararı aldığı cephe hattında Ukrayna da ateşkese uyacağını duyururken, taraflar karşılıklı ihlal uyarıl",
       "d": "2026-12-23"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "ABD duyurdu: Çin ile ticaret ateşkesi altı ay daha uzatılıyor",
+      "sum": "Washington yönetimi, Çin ile 10 Ocak'ta sona ermesi beklenen ticaret ateşkesinin altı ay daha uzatılacağını açıkladı. Yeni süre 10 Temmuz 2027'ye kadar devam ederken gelişmiş çipler ve nadir toprak elementleri üzerindeki gerilim sürüyor.",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -336,20 +337,20 @@
       "reels": 0,
       "posts": 0,
       "stories": 1,
-      "breaking": 2
+      "breaking": 3
     }
   },
   "last_post_iso": "2026-12-23T23:46:18.130904+03:00",
-  "last_breaking_iso": "2026-12-24T01:08:48.425881+03:00",
+  "last_breaking_iso": "2026-12-24T07:01:50.342244+03:00",
   "last_source": "Dünya",
-  "last_category": "DÜNYA",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
-    "DÜNYA"
+    "DÜNYA",
+    "EKONOMİ"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -378,14 +379,14 @@
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
-  "daily_report_sent": "2026-12-22",
+  "daily_report_sent": "2026-12-23",
   "run_slots": {
     "1900": 1798052621.1203825,
     "1930": 1798054300.9619348,
     "2010": 1798056786.6496444,
     "2045": 1798058778.1321034,
     "2105": 1798059971.774032,
-    "breaking-04": 1797998519.7126918,
+    "breaking-04": 1798084911.1807,
     "0620": 1798006910.5176387,
     "1045": 1798022780.8249028,
     "1100": 1798023719.479047,
@@ -426,10 +427,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797893453.2,
-        "feed"
-      ],
       [
         1797914788.2,
         "feed"
@@ -677,6 +674,14 @@
       [
         1798063896.5,
         "feed"
+      ],
+      [
+        1798085032.6,
+        "story"
+      ],
+      [
+        1798085171.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -687,7 +692,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798074755.0,
+      "ts": 1798084910.8,
       "usage": 34,
       "total": 100
     },
@@ -788,6 +793,10 @@
       [
         1798063896.5,
         "rusya-ukrayna hattında noel molası: ateşkes yürürlüğe girdi"
+      ],
+      [
+        1798085171.2,
+        "abd duyurdu: çin ile ticaret ateşkesi altı ay daha uzatılıyor"
       ]
     ],
     "recent_variants": {
@@ -802,7 +811,8 @@
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
-        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet."
+        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
+        "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -814,12 +824,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "Condé Nast Gold List 2027: Dünyanın en iyi otellerinden 32'si Avrupa'da",
-      "s": "12. yüzyıldan kalma bir Toskana kalesinden İzlanda’daki Arktik bir kaçamağa uzanan bu tesisler, Condé Nast’ın 2027 Altın Listesi’ne alındı.",
-      "c": "İLGİNÇ"
-    },
     {
       "d": "2026-12-22",
       "t": "Bakan Kacır: ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır",
@@ -1113,6 +1117,12 @@
       "t": "Rusya-Ukrayna hattında Noel molası: Ateşkes yürürlüğe girdi",
       "s": "Rusya ile Ukrayna arasında Noel dolayısıyla ilan edilen geçici ateşkes yürürlüğe girdi. Rusya'nın 26 Aralık'a kadar saldırıları durdurma kararı aldığı cephe hattında Ukrayna da ateşkese uyacağını duyururken, taraflar karşılıklı ihlal uyarıl",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "ABD duyurdu: Çin ile ticaret ateşkesi altı ay daha uzatılıyor",
+      "s": "Washington yönetimi, Çin ile 10 Ocak'ta sona ermesi beklenen ticaret ateşkesinin altı ay daha uzatılacağını açıkladı. Yeni süre 10 Temmuz 2027'ye kadar devam ederken gelişmiş çipler ve nadir toprak elementleri üzerindeki gerilim sürüyor.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1136,8 +1146,8 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 11,
-      "other": 7
+      "publish": 22,
+      "other": 8
     }
   },
   "original_content": {
@@ -1243,8 +1253,8 @@
     "2026-12-24": {
       "s:CNN Türk": 1,
       "g:ana akım": 1,
-      "s:Dünya": 1,
-      "g:ekonomi": 1
+      "s:Dünya": 2,
+      "g:ekonomi": 2
     }
   },
   "video_specials": {
@@ -1553,7 +1563,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 3
+        "onay": 5
       }
     }
   },
@@ -1595,6 +1605,10 @@
       [
         1798063933.5,
         "1859640125245059"
+      ],
+      [
+        1798085204.1,
+        "4598502020392799"
       ]
     ]
   }
