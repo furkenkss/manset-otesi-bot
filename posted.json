@@ -159,17 +159,10 @@
     "https://www.yenisafak.com/teknoloji/dijital-egemenlikte-yerli-yapay-zeka-donemi-4885575",
     "https://www.cumhuriyet.com.tr/turkiye/msb-den-s-400-aciklamasi-devir-sureci-basladi-f-35-icin-yeni-adim-2567722",
     "https://www.yenisafak.com/ekonomi/borsa-istanbul-gune-yukselisle-basladi-bist-100-endeksi-11-bin-puani-asti-4885690",
-    "https://medyascope.tv/2026/12/24/doktorlar-grip-salginina-karsi-ne-tavsiye-ediyor/"
+    "https://medyascope.tv/2026/12/24/doktorlar-grip-salginina-karsi-ne-tavsiye-ediyor/",
+    "https://www.cnnturk.com/ekonomi/kobiler-ihracatin-yuzde-33-8ini-gerceklestirdi-2025-verileri-aciklandi-3511740"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "TRT Haber",
-      "title": "2026'da çevre ve şehircilik yatırımları 2,3 trilyon lirayı aştı",
-      "sum": "Cumhuriyet tarihinin en büyük projesi olarak başlatılan Ev Sahibi Türkiye sloganlı Yüzyılın Konut Projesi kapsamında 500 bin konutun vatandaşlara sunulacağını belirten Cumhurbaşkanı Erdoğan, bu yıl 107 bin konutun inşasının başladığını kayd",
-      "d": "2026-12-23",
-      "seri": true
-    },
     {
       "category": "EKONOMİ",
       "source": "TRT Haber",
@@ -304,6 +297,13 @@
       "title": "Grip vakalarında artış, uzmanlardan aşı ve maske uyarısı: “Hasta olan bireylerin maske takması daha önemli”",
       "sum": "Ankara'da artan influenza vakaları sonrası uzmanlar maske, hijyen, erken antiviral tedavi ve risk gruplarına grip aşısı çağrısı yapıyor. Grip vakalarında artış, uzmanlardan aşı ve maske uyarısı: “Hasta olan bireylerin maske takması daha öne",
       "d": "2026-12-24"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "CNN Türk",
+      "title": "KOBİ'ler ihracatın yüzde 33,8'ini gerçekleştirdi: 2025 verileri açıklandı",
+      "sum": "Türkiye İstatistik Kurumu (TÜİK), 2025 yılına ilişkin \"Küçük ve Orta Büyüklükteki Girişim İstatistikleri\" bültenini yayımladı. Verilere göre, yıllık çalışan sayısı 250 kişinin altında olan ve yıllık net satış hasılatı veya mali bilançosunda",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -348,26 +348,26 @@
     },
     "2026-12-24": {
       "reels": 4,
-      "posts": 4,
+      "posts": 5,
       "stories": 6,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-24T12:45:57.285144+03:00",
+  "last_post_iso": "2026-12-24T14:01:55.525936+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Medyascope",
-  "last_category": "GÜNDEM",
+  "last_source": "CNN Türk",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -406,7 +406,7 @@
     "breaking-04": 1798084911.1807,
     "0620": 1798093276.4164696,
     "1045": 1798109184.7286594,
-    "1100": 1798023719.479047,
+    "1100": 1798110115.5273917,
     "1115": 1798024549.7007926,
     "1145": 1798026410.5444973,
     "0437": 1798087071.9686236,
@@ -444,10 +444,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797937399.4,
-        "story"
-      ],
       [
         1797938013.8,
         "feed"
@@ -731,6 +727,10 @@
       [
         1798109751.2,
         "story"
+      ],
+      [
+        1798110648.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -846,16 +846,20 @@
       [
         1798106011.9,
         "borsa i̇stanbul güne yükselişle başladı: bist 100 endeksi 11 bin puanı aştı"
+      ],
+      [
+        1798110648.0,
+        "kobi̇'ler ihracatın yüzde 33,8'ini gerçekleştirdi: 2025 verileri açıklandı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -873,12 +877,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "ABD savunma bakanı ifadeye çağrıldı: İran savaşının hesabını verecek",
-      "s": "ABD Savunma Bakanı Pete Hegseth'in, İran'a yönelik saldırılarla ilgili Senatoda ifade vermesi talep edildi. Senato Silahlı Hizmetler Komitesi Başkanlığı görevini üstlenecek Demokrat Senatör Jack Reed, Hegseth'i 12 Ocak 2027'de düzenlenecek",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-22",
       "t": "83 yaşındaki kadın karınca yuvasına düşüp öldü, iki kişi tutuklandı",
@@ -1172,6 +1170,12 @@
       "t": "Grip vakalarında artış, uzmanlardan aşı ve maske uyarısı: “Hasta olan bireylerin maske takması daha önemli”",
       "s": "Ankara'da artan influenza vakaları sonrası uzmanlar maske, hijyen, erken antiviral tedavi ve risk gruplarına grip aşısı çağrısı yapıyor. Grip vakalarında artış, uzmanlardan aşı ve maske uyarısı: “Hasta olan bireylerin maske takması daha öne",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "KOBİ'ler ihracatın yüzde 33,8'ini gerçekleştirdi: 2025 verileri açıklandı",
+      "s": "Türkiye İstatistik Kurumu (TÜİK), 2025 yılına ilişkin \"Küçük ve Orta Büyüklükteki Girişim İstatistikleri\" bültenini yayımladı. Verilere göre, yıllık çalışan sayısı 250 kişinin altında olan ve yıllık net satış hasılatı veya mali bilançosunda",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1195,7 +1199,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 89,
+      "publish": 94,
       "other": 14
     }
   },
@@ -1301,8 +1305,8 @@
       "s:Medyascope": 1
     },
     "2026-12-24": {
-      "s:CNN Türk": 2,
-      "g:ana akım": 2,
+      "s:CNN Türk": 3,
+      "g:ana akım": 3,
       "s:Dünya": 2,
       "g:ekonomi": 3,
       "s:Yeni Şafak": 3,
@@ -1733,7 +1737,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 18,
+        "onay": 19,
         "engel": 2
       }
     }
@@ -1804,6 +1808,10 @@
       [
         1798106029.1,
         "3160045274331348"
+      ],
+      [
+        1798110681.7,
+        "1903503704403634"
       ]
     ]
   }
