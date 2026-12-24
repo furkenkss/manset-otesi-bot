@@ -1,7 +1,7 @@
 {
  "gemini": {
   "gun": "2026-12-24",
-  "toplam": 18,
+  "toplam": 27,
   "guclu": 9
  },
  "bakilan": {
@@ -53,16 +53,44 @@
    "sorun": [
     "ilgisiz_gorsel"
    ]
+  },
+  "18122446151045958": {
+   "gun": "2026-12-24",
+   "sorun": []
+  },
+  "17961002268295023": {
+   "gun": "2026-12-24",
+   "sorun": []
+  },
+  "17971425885247475": {
+   "gun": "2026-12-24",
+   "sorun": [
+    "ilgisiz_gorsel"
+   ]
+  },
+  "18031260290945490": {
+   "gun": "2026-12-24",
+   "sorun": []
+  },
+  "18113543468207964": {
+   "gun": "2026-12-24",
+   "sorun": []
+  },
+  "18120413990596008": {
+   "gun": "2026-12-24",
+   "sorun": [
+    "ilgisiz_gorsel"
+   ]
   }
  },
  "gunler": {
   "2026-12-24": {
-   "denetlenen": 10,
-   "kacan": 4,
+   "denetlenen": 16,
+   "kacan": 6,
    "turler": {
     "tik_tuzagi": 2,
     "bilgi_yok": 1,
-    "ilgisiz_gorsel": 2
+    "ilgisiz_gorsel": 4
    }
   }
  },
@@ -91,6 +119,16 @@
    "gun": "2026-12-24",
    "tur": "ilgisiz_gorsel",
    "ne": "Haber Samsung'un yeni telefon modeliyle ilgiliyken, videoda bulanık bir ofis ortamı ve klavye görüntüleri yer alıyor."
+  },
+  {
+   "gun": "2026-12-24",
+   "tur": "ilgisiz_gorsel",
+   "ne": "Borsa İstanbul haberi için kullanılan stok borsa/grafik görüntüleri konuyla doğrudan ilgili değil."
+  },
+  {
+   "gun": "2026-12-24",
+   "tur": "ilgisiz_gorsel",
+   "ne": "Haber otoyol projesiyle ilgiliyken görselde borsa/grafik ekranı var."
   }
  ]
 }
