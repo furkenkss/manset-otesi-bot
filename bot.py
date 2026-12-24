@@ -2060,6 +2060,11 @@ def _sport_stock_queries(article: dict) -> list:
     return _vr.sport_queries(_vr.detect_sport(f"{article.get('title', '')} {article.get('summary', '')}", default="football"))
 
 
+_ECON_STOCK_RE = re.compile(
+    r"\b(?:bitcoin|kripto|borsa|dolar|euro(?!vision|league)|faiz|enflasyon|emekli|maaş|asgari ücret|vergi|kredi|akaryakıt|benzin"
+    r"|zam(?:mı|mı?lar\w*|lar\w*|lı)?\b|altın(?!a\b|da|dan)\b)")
+
+
 def pick_pixabay_queries(article: dict, strict: bool = False) -> list:
     """Stok görüntü sorguları. strict=True: yalnız konuya gerçekten uyan sorgu (anahtar kelime eşleşmesi ya da
     ekonomi/teknoloji/spor kategorisi); GÜNDEM/DÜNYA genel haberinde boş döner ve Reels haberin kendi fotoğrafıyla
@@ -2067,8 +2072,8 @@ def pick_pixabay_queries(article: dict, strict: bool = False) -> list:
     lower = article["title"].lower()
     if article.get("category") == "SPOR":
         return _sport_stock_queries(article)
-    if any(k in lower for k in ("bitcoin", "kripto", "borsa", "dolar", "euro", "altın", "faiz", "enflasyon",
-                                "emekli", "maaş", "zam", "asgari ücret", "vergi", "kredi", "akaryakıt", "benzin")):
+    # Sözcük sınırıyla: "1 saatin altına" altın, "zaman" zam değildir (24.12.2026 otoyol haberine borsa klibi çıktı)
+    if _ECON_STOCK_RE.search(lower):
         return ["stock market chart", "gold coins money", "finance trading"]
     if any(k in lower for k in ("yapay zeka", "openai", "chatgpt", "iphone", "apple", "samsung", "uygulama")):
         return ["artificial intelligence technology", "smartphone screen", "futuristic data"]
@@ -2237,6 +2242,16 @@ ARTICLE_VIDEO_MP4 = Path("article_bg.mp4")
 MOTION_STYLES = ["zoom_in", "zoom_out", "pan_left", "pan_right"]
 
 
+def _publisher_video_fits(article: dict, path: Path, portrait_crop: bool) -> bool:
+    """Yayıncı videosu da net ve habere uygun olmalı (gorsel_secimi.check_videos); değilse fotoğraflı Reels."""
+    import video_reels as _vr
+    duration = (_vr.probe_media(path) or {}).get("duration", 0)
+    ok, why = gorsel_secimi.check_videos([(path, duration)], article, portrait_crop=portrait_crop)[0]
+    if not ok:
+        print(f"Yayıncı videosu kullanılmadı: {why}")
+    return ok
+
+
 def extract_article_direct_video(article: dict, out_mp4: Path) -> bool:
     """Haber sayfasında yayıncının doğrudan verdiği telifsiz/açık .mp4 video varsa indirir (m3u8/TV yayını atlanır)."""
     if not ALLOW_PUBLISHER_VIDEO or _media_blocked_for_source(article):
@@ -2263,6 +2278,8 @@ def extract_article_direct_video(article: dict, out_mp4: Path) -> bool:
                         break
                 if 150_000 <= len(buf) <= 15_000_000:
                     out_mp4.write_bytes(bytes(buf))
+                    if not _publisher_video_fits(article, out_mp4, portrait_crop=True):
+                        continue
                     print(f"Haberin orijinal doğrudan videosu bulundu ({len(buf)//1024} KB): {v_url}")
                     return True
     except Exception:
@@ -2301,6 +2318,17 @@ def _same_event_articles(article: dict, backup_articles: list | None) -> list:
     return out
 
 
+def _stock_photo_fits(article: dict, out_img: Path, rec: dict) -> bool:
+    """Temsili stok fotoğraf da habere uymalı; uymazsa atfı silinir ve sıradaki yedeğe (tasarım) geçilir."""
+    import video_reels as _vr
+    ok, why = gorsel_secimi.check_photo(out_img, article, requests)
+    if not ok:
+        print(f"Temsili fotoğraf kullanılmadı ({why})")
+        if rec in _vr.PENDING_LICENSES:
+            _vr.PENDING_LICENSES.remove(rec)
+    return ok
+
+
 def _unsplash_fallback_image(article: dict, out_img: Path) -> bool:
     """Haberin ve yedek haberlerin fotoğrafı yoksa/kalitesizse Unsplash'ten konuya uygun yüksek çözünürlüklü
     temsili fotoğraf (UNSPLASH_ACCESS_KEY varsa). Ölüm/afet/suç gibi hassas haberde temsili fotoğraf yanıltıcı
@@ -2310,7 +2338,8 @@ def _unsplash_fallback_image(article: dict, out_img: Path) -> bool:
         text = f"{article.get('title', '')} {article.get('summary', '')}".lower()
         if _STOCK_SENSITIVE_RE.search(text):
             return False
-        return _vr.fetch_unsplash_photo(pick_pixabay_queries(article), out_img) is not None
+        rec = _vr.fetch_unsplash_photo(pick_pixabay_queries(article, strict=True), out_img)
+        return rec is not None and _stock_photo_fits(article, out_img, rec)
     except Exception as exc:
         print(f"Unsplash yedeği atlandı: {exc}")
         return False
