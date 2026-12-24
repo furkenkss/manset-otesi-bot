@@ -247,7 +247,8 @@ SKIP_BODY_KEYWORDS = [
 
 
 QUESTION_CLICKBAIT_RE = re.compile(
-    r"\?\s*$|\b(?:mi|mı|mu|mü)\s+(?:oldu|var|yok|tatil|belli|açıklandı|hissedildi|sallandı)\b",
+    r"\?\s*$|\b(?:mi|mı|mu|mü)\s+(?:oldu|var|yok|tatil|belli|açıklandı|hissedildi|sallandı)\b|"
+    r"gözü\b.{0,20}\bçıkacak|gözler\b.{0,20}\brakamda",
     re.IGNORECASE,
 )
 
@@ -474,7 +475,8 @@ _FIRM_NEWS_TITLE_RE = re.compile(r"faiz karar(?!\w*\s+öncesi)|açıklandı|bell
 # Soru, hesap, liste ve "yeni görüntü" başlıkları hiçbir zaman son dakika değil (23.12.2026: "5 grafikte asgari ücret",
 # "asgari ücretle alınabilecek telefonlar" tekrar tekrar SON DAKİKA adayı olup gerçek haberin önünü kapatıyordu)
 _ROUNDUP_TITLE_RE = re.compile(r"\?|\d+ grafikte|grafiklerle|alınabilecek|ne kadar|hesaplan|görüntü(?:si|leri)\b|\bgörüntüler\b|"
-                               r"sonrası\b.*\b(?:uyarı|tepki|denetim|çağrı|protesto)|\btepkisi\b")
+                               r"sonrası\b.*\b(?:uyarı|tepki|denetim|çağrı|protesto)|\btepkisi\b|"
+                               r"\banlattı\b|resmi gazete.*\batama|\batama\w*\b.*resmi gazete")
 
 
 def is_commentary_title(title: str) -> bool:
@@ -4650,7 +4652,8 @@ def _report_unshared_urgent(reasons: list) -> None:
         send_ops_notification("Acil haber paylaşılamadı", f"{title}\nNeden: {why}", level="warn")
 
 
-def _publish_news_turn(mode, candidates, data, now_tr, today_key, date_str, forced: dict | None = None) -> None:
+def _publish_news_turn(mode, candidates, data, now_tr, today_key, date_str, forced: dict | None = None,
+                       image_tries: int = 0) -> None:
     """Haber turunun Post/Story/Reels yayını. forced: son denetim sonrası düzeltilmiş aynı haber (yeniden seçilmez)."""
     # Afet/Son Dakika Masası: normal turlarda da (Reels/Post/Story) taze büyük olay varsa önce o paylaşılır ve
     # SON DAKİKA etiketi alır. 2 saatlik tarama penceresini beklemeden ~45 dk içinde yayına girer.
@@ -4793,6 +4796,9 @@ def _publish_news_turn(mode, candidates, data, now_tr, today_key, date_str, forc
         data["urls"].append(article["link"])
         save_posted(data)
         write_step_summary("ATLANDI", "Görselsiz Reels engellendi", article["title"])
+        if not forced and image_tries < 2:  # turu boşa harcama: sıradaki haber
+            rest = [c for c in candidates if c.get("link") != article.get("link")]
+            _publish_news_turn(mode, rest, data, now_tr, today_key, date_str, image_tries=image_tries + 1)
         return
     if stock_video:
         caption = video_reels.append_credit(caption, stock_video["credit"])

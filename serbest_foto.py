@@ -41,8 +41,10 @@ def reset() -> None:
 
 def subjects(article: dict) -> list:
     """[(Wikipedia sayfa adı, kişi mi)] en çok 3 aday; kişi önce."""
-    text = f"{article.get('title', '')}. {article.get('summary', '')}"
-    out = [(n.strip(), True) for n in _PERSON_RE.findall(text)]
+    title = str(article.get("title", ""))
+    text = f"{title}. {article.get('summary', '')}"
+    # Yalnız başlıkta soyadı geçen kişi: özette anılan başka biri haberin yüzü olmasın (Zelenskiy haberine Putin çıkmıştı)
+    out = [(n.strip(), True) for n in _PERSON_RE.findall(text) if n.split()[-1] in title]
     out += [(page, False) for key, page in _INSTITUTIONS if key in text]
     return list(dict.fromkeys(out))[:3]
 
