@@ -72,6 +72,7 @@ from gemini_client import generate_content
 from media_host import publish_media
 from category_desks import desk_review
 from neutral_headline import apply_neutral_title
+import isimsiz
 import account_guard
 import original_content
 import facebook_reels
@@ -4175,7 +4176,7 @@ def try_daily_series_reel(now_tr: datetime, data: dict, demo: bool = False) -> b
         if _is_duplicate_event_24h(art["title"], art.get("summary", ""), data.get("today_items", [])):
             return False  # aynı olay zaten paylaşıldı; paylaşılan sürümü havuzda var
         art["summary"] = enrich_summary_from_url(art["link"], art["summary"], title=art.get("title", ""))
-        if not verify_news_relevance(art):
+        if not verify_news_relevance(art) or not isimsiz.apply(art, generate_content):
             return False
         apply_neutral_title(art)
         return True
@@ -4186,6 +4187,17 @@ def try_daily_series_reel(now_tr: datetime, data: dict, demo: bool = False) -> b
         is_world=local_focus.is_world, generate=generate_content,
         filler=lambda: gunluk_seri.fx_item(video_reels.fetch_fx_history("USD", 30), video_reels.fetch_fx_history("EUR", 30)))
     return _publish_daily_series("news", items, now_tr, data, dict(NEWS_VIDEO_BRAND, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"]))
+
+
+def _isim_tamam(article: dict, data: dict) -> bool:
+    """Başlıkta adı saklanan kişi varsa adını yazar (isimsiz.py). False: isim bulunamadı; link işaretlenir, haber atlanır."""
+    if isimsiz.apply(article, generate_content):
+        return True
+    if article.get("link"):
+        data["urls"].append(article["link"])
+        save_posted(data)
+    write_step_summary("ATLANDI", "Başlıkta isim yok", str(article.get("title", ""))[:120])
+    return False
 
 
 def _publish_breaking_article(b_article: dict, is_major: bool, data: dict, now_tr: datetime, today_key: str, date_str: str,
@@ -4271,7 +4283,7 @@ def run_econ_flash(now_tr: datetime, data: dict, date_str: str) -> bool:
         print(f"[KATEGORİ MASASI] {_n}")
     apply_neutral_title(art)
     art["summary"] = enrich_summary_from_url(art["link"], art["summary"], title=art.get("title", ""))
-    if not verify_news_relevance(art):
+    if not _isim_tamam(art, data) or not verify_news_relevance(art):
         print(f"::warning::{key}: haber özeti doğrulanamadı; paylaşılmadı.")
         return False
     if not _publish_breaking_article(art, True, data, now_tr, today_key, date_str, candidates):
@@ -4628,7 +4640,7 @@ def _run_breaking(candidates: list, data: dict, now_tr: datetime, today_key: str
             print(f"[KATEGORİ MASASI] {_n}")
         apply_neutral_title(art)  # tarafsız başlık; orijinal title_orig'te (tekrar kontrolü)
         art["summary"] = enrich_summary_from_url(link, art["summary"], title=art.get("title", ""))
-        if not verify_news_relevance(art):
+        if not _isim_tamam(art, data) or not verify_news_relevance(art):
             reasons.append(f"{art['source']}: içerik doğrulaması reddetti")
             continue
         if _publish_breaking_article(art, is_major, data, now_tr, today_key, date_str, candidates):
@@ -4691,6 +4703,11 @@ def _publish_news_turn(mode, candidates, data, now_tr, today_key, date_str, forc
         print(f"[KATEGORİ MASASI] {_n}")
         write_step_summary("KATEGORİ MASASI", article.get("title", "")[:60], _n)
     if not forced:
+        if not _isim_tamam(article, data):
+            if image_tries < 2:  # turu boşa harcama: sıradaki haber
+                rest = [c for c in candidates if c.get("link") != article.get("link")]
+                _publish_news_turn(mode, rest, data, now_tr, today_key, date_str, image_tries=image_tries + 1)
+            return
         apply_neutral_title(article)  # tarafsız başlık; orijinal title_orig'te (tekrar kontrolü)
 
     def _mark_breaking_used():
