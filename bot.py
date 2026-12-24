@@ -81,6 +81,7 @@ import original_content
 import facebook_reels
 import silinen_esitle
 import post_reels
+import dikey_kart
 import caption_label
 import selection_balance
 import local_focus
@@ -446,7 +447,6 @@ TOPIC_HASHTAGS = {
 }
 
 SHARE_CTAS = [
-    "Bu haberi görmesi gereken arkadaşına gönder.",
     "Önemli gelişmeleri kaçırmamak için gönderiyi kaydet ve @manset.otesi'ni takip et.",
     "Gündemden haberdar kalmak için kaydetmeyi unutma.",
     # Takip içeren seçenek 2/3 ağırlıkta çıksın (büyüme: izleyiciyi takipçiye çevirmek)
@@ -721,11 +721,26 @@ def detect_article_tone(article: dict) -> str:
         return "world"
     return "general"
 
+_MONEY_QUESTION_RE = re.compile(r"\b(?:zam|faiz|enflasyon|maaş|ücret|vergi|kredi|fiyat|emekli|dolar|euro|altın|akaryakıt|benzin|motorin|"
+                                r"kira|fatura|prim|ödeme)", re.IGNORECASE)
+ECONOMY_QUESTIONS = (
+    "Bu gelişme bütçenize nasıl yansır?",
+    "Sizce bunun cebe etkisi ne olur?",
+    "Siz bu kalemde bir değişiklik hissediyor musunuz?",
+    "Bu karar sizi etkiliyor mu?",
+    "Önümüzdeki aylar için beklentiniz ne?",
+)
+
+
 def build_contextual_cta(article: dict, tone: str) -> str:
     if tone == "sensitive":
         return ""
     if tone == "economy":
-        return "Bu gelişme ekonomiyi ve bütçenizi nasıl etkiler?"
+        # Aynı soru her gönderide tekrar etmesin, yalnız cebe dokunan haberde sorulsun (24.12.2026)
+        text = f"{article.get('title', '')} {article.get('summary', '')}"
+        if not _MONEY_QUESTION_RE.search(text):
+            return ""
+        return ECONOMY_QUESTIONS[sum(map(ord, str(article.get("title", "")))) % len(ECONOMY_QUESTIONS)]
     if tone == "tech":
         return "Bu teknoloji gelişmesi hakkında ne düşünüyorsunuz?"
     if tone == "world":
@@ -2850,7 +2865,7 @@ def compose_photo_background(W: int, H: int, bg_image: Path | None, photo_window
     return img
 
 
-def build_feed_post_image(category: str, title: str, summary: str, source: str, date_str: str, is_breaking: bool = False, bg_image: Path | None = None):
+def build_feed_post_image(category: str, title: str, summary: str, source: str, date_str: str, is_breaking: bool = False, bg_image: Path | None = None, article: dict | None = None):
     W, H = 1080, 1350
     img = compose_photo_background(W, H, bg_image, photo_window_end=0.28)
     draw = ImageDraw.Draw(img)
@@ -2909,54 +2924,27 @@ def build_feed_post_image(category: str, title: str, summary: str, source: str, 
     draw.text((80, 1245), _ft, font=font_credit, fill=TEXT_WHITE)
     draw_follow_pill(draw, W - 80, 1262, 80 + int(draw.textlength(_ft, font=font_credit)))
     img.save(POST_IMAGE, format="JPEG", **kalite.JPEG)
+    # Kart Reels'e çevrilirse küçülüp okunmuyordu: aynı haberin tam ekran dikey eşi (post_reels.py kullanır)
+    dikey = _build_dikey_haber({**(article or {}), "category": category, "title": title, "summary": summary, "source": source},
+                               date_str, is_breaking, bg_image, POST_IMAGE.with_name("latest_post_dikey.jpg"))
+    post_reels.dikey_kaydet(POST_IMAGE, dikey)
+
+
+def _build_dikey_haber(article: dict, date_str: str, is_breaking: bool, bg_image: Path | None, out: Path) -> Path:
+    """Haberin 9:16 kartı (Story ve karttan Reels; dikey_kart.py)."""
+    # Kendi haritalarımızın bu alana (1080x980) göre kadrajlanmış sürümü varsa o kullanılır
+    harita = article.get("_quake_map_reel")
+    photo = konum_karti.variant_path(article, "reel") or (Path(harita) if harita and Path(harita).exists() else bg_image)
+    return dikey_kart.draw_card(
+        out, photo=photo, badge="SON DAKİKA" if is_breaking else "MANŞET ÖTESİ", badge_fill=ACCENT_RED,
+        badge_text=TEXT_WHITE, label_color=readable_on_dark(ACCENT_RED), category=article["category"], title=article["title"],
+        summary=build_direct_card_summary(article["title"], article.get("summary", ""), max_chars=210, wrap_width=38, max_lines=5),
+        date_str=date_str, date_pill=draw_date_pill, credit=serbest_foto.credit, save_opts=kalite.JPEG,
+        handle=f"Kaynak: {article['source']}  •  @manset.otesi" if should_show_source("news", article) else "@manset.otesi")
 
 
 def build_single_story_image(article: dict, date_str: str, is_breaking: bool = False, bg_image: Path | None = None):
-    W, H = 1080, 1920
-    bg_image = konum_karti.variant_path(article, "story") or bg_image
-    img = compose_photo_background(W, H, bg_image, photo_window_end=0.35)
-    draw = ImageDraw.Draw(img)
-
-    font_brand = load_font(34, bold=True)
-    font_meta = load_font(28, bold=False)
-    font_cat = load_font(34, bold=True)
-    font_title = load_font(62, bold=True)
-    font_sum = load_font(36, bold=False)
-    font_credit = load_font(28, bold=True)
-
-    badge_text = "SON DAKİKA" if is_breaking else "MANŞET ÖTESİ"
-    draw.rounded_rectangle([(80, 140), (420, 212)], radius=10, fill=ACCENT_RED)
-    draw.text((250, 176), badge_text, font=font_brand, fill=TEXT_WHITE, anchor="mm")
-    draw_date_pill(img, (96, 266), date_str, font_meta)
-    draw = ImageDraw.Draw(img)
-
-    y = 740 if (bg_image and bg_image.exists()) else 480
-    draw.rectangle([(80, y), (94, y + 48)], fill=ACCENT_RED)
-    draw.text((116, y + 4), article["category"], font=font_cat, fill=ACCENT_RED)
-    y += 80
-
-    title_lines, title_sz, title_lh = fit_title_lines(article["title"], 23, 6, size=62, line_h=78)
-    for line in title_lines:
-        draw.text((80, y), line, font=load_font(title_sz, bold=True), fill=TEXT_WHITE)
-        y += title_lh
-
-    clean_sum = build_direct_card_summary(article["title"], article["summary"], max_chars=210, wrap_width=38, max_lines=5)
-    if clean_sum:
-        sum_lines = pixel_wrap(draw, clean_sum, font_sum, W - 80 - 116 - 32)
-        card_h = max(340, 76 + len(sum_lines) * 52)
-        y += 36
-        draw.rounded_rectangle([(80, y), (W - 80, y + card_h)], radius=16, fill=CARD_DARK)
-        sy = y + 38
-        for line in sum_lines:
-            draw.text((116, sy), line, font=font_sum, fill=TEXT_MUTED)
-            sy += 52
-
-    serbest_foto.stamp(draw, W - 80, 1686, load_font(20))
-    draw.line([(80, 1700), (W - 80, 1700)], fill=(51, 65, 85), width=2)
-    _ft = f"Kaynak: {article['source']}  •  @manset.otesi" if should_show_source("news", article) else "@manset.otesi"
-    draw.text((80, 1740), _ft, font=font_credit, fill=TEXT_WHITE)
-    draw_follow_pill(draw, W - 80, 1757, 80 + int(draw.textlength(_ft, font=font_credit)))
-    img.save(STORY_IMAGE, format="JPEG", **kalite.JPEG)
+    _build_dikey_haber(article, date_str, is_breaking, bg_image, STORY_IMAGE)
 
 
 def build_story_image(today_items: list, fallback_article: dict, date_str: str):
@@ -3440,6 +3428,10 @@ def _kart_reels(kind: str, image_urls: list, caption: str, default: Path | None 
     images = [_HOSTED_LOCAL_PATHS.get(u) or default for u in image_urls]
     if not GITHUB_REPOSITORY or not images or not all(p and Path(p).exists() for p in images):
         return None
+    reel_kart = (kind, image_urls, default)
+    esi = post_reels.dikey(images[0]) if len(images) == 1 else None
+    if esi:
+        images, reel_kart = [esi], (kind, [str(esi)], esi)
     data = account_guard._bound["data"]
     data = {} if data is None else data
     try:
@@ -3452,7 +3444,7 @@ def _kart_reels(kind: str, image_urls: list, caption: str, default: Path | None 
         return None
     if music:
         caption = video_reels.append_credit(caption, video_reels.credit_line([music]))
-    ok = publish_reel(video_url, caption, kart=(kind, image_urls, default))
+    ok = publish_reel(video_url, caption, kart=reel_kart)
     if ok and music:
         video_reels.record_licenses(data, [music], "kart Reels")
     return bool(ok)
@@ -3793,7 +3785,7 @@ def build_house_card_image(badge: str, title: str, subtitle: str, rows: list[str
     font_mono = load_font(26, bold=True)
     font_tag = load_font(22, bold=True)
 
-    top_y = 128 if is_story else 76
+    top_y = 260 if is_story else 76
     bbox = draw.textbbox((0, 0), badge, font=fb)
     badge_tw = bbox[2] - bbox[0]
     badge_x2 = min(W - 300, max(340, 76 + badge_tw + 62))
@@ -3819,25 +3811,26 @@ def build_house_card_image(badge: str, title: str, subtitle: str, rows: list[str
 
     ch = 116 if is_story else 96
     gap = 18 if is_story else 14
-    for idx, r in enumerate(rows[:7]):
+    fy = 1715 if is_story else 1218
+    # Satır metni KESİLMEZ: 2-3 satıra sarılır; sığmazsa bütün satırlar birlikte küçülür (24.12.2026: beş manşet "…")
+    rows = [str(r) for r in rows[:7]]
+    max_rw = (W - 76) - 134
+    for sz in ((44, 41, 38, 34, 31, 29, 27, 25, 23, 21, 19) if is_story else (31, 29, 27, 25, 23, 21, 19)):
+        row_f = load_font(sz, bold=True)
+        wrapped = [pixel_wrap(draw, r, row_f, max_rw) for r in rows]
+        lh = int(sz * 1.3)
+        heights = [max(ch, len(w) * lh + 36) for w in wrapped]
+        if all(len(w) <= 3 for w in wrapped) and y + sum(heights) + gap * len(rows) <= fy - 10:
+            break
+    for idx, (lines, rh) in enumerate(zip(wrapped, heights)):
         fill_col = (18, 28, 48, 215) if idx % 2 == 0 else (14, 22, 39, 200)
-        draw.rounded_rectangle([(76, y), (W - 76, y + ch)], radius=18, fill=fill_col, outline=(255, 255, 255, 26), width=1)
-        draw.rounded_rectangle([(76, y + 18), (85, y + ch - 18)], radius=4, fill=(*accent, 255))
-        row_txt = str(r)
-        row_f = fr
-        max_rw = (W - 76) - 134
-        for sz in (31, 29, 27, 25, 23):
-            row_f = load_font(sz, bold=True)
-            if draw.textlength(row_txt, font=row_f) <= max_rw:
-                break
-        # Tek satıra sığmayan başlık kesilmez: en çok üç satıra bölünür
-        row_lines = pixel_wrap(draw, row_txt, row_f, max_rw)[:3]
-        row_lh = row_f.size + 5
-        ly = y + ch // 2 - (len(row_lines) - 1) * row_lh // 2
-        for row_line in row_lines:
-            draw.text((112, ly), row_line, font=row_f, fill=TEXT_WHITE, anchor="lm")
-            ly += row_lh
-        y += ch + gap
+        draw.rounded_rectangle([(76, y), (W - 76, y + rh)], radius=18, fill=fill_col, outline=(255, 255, 255, 26), width=1)
+        draw.rounded_rectangle([(76, y + 18), (85, y + rh - 18)], radius=4, fill=(*accent, 255))
+        ty = y + rh // 2 - (len(lines) - 1) * lh // 2
+        for line in lines:
+            draw.text((112, ty), line, font=row_f, fill=TEXT_WHITE, anchor="lm")
+            ty += lh
+        y += rh + gap
 
     fy = 1715 if is_story else 1218
     draw.line([(76, fy), (W - 76, fy)], fill=(255, 255, 255, 36), width=1)
@@ -3872,7 +3865,7 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
             if len(picked) == 5:
                 break
         if len(picked) >= 3:
-            rows = [f"{n}. {p['title']}" for n, p in enumerate(picked, 1)]  # tam başlık; kart satıra böler
+            rows = [f"{n}. {p['title']}" for n, p in enumerate(picked, 1)]
             cover = Path("top5_cover.jpg")
             build_house_card_image("GÜNÜN MANŞETLERİ", f"GÜNÜN {len(picked)} MANŞETİ", now_tr.strftime("%d.%m.%Y • Sabah özeti"),
                                    rows, date_str, cover, is_story=False, accent=CATEGORY_ACCENT_COLORS["GÜNDEM"])
@@ -3886,7 +3879,7 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
             cap = sanitize_and_validate_caption(
                 f"[GÜNÜN MANŞETLERİ] {now_tr.strftime('%d.%m.%Y')}\n\n"
                 + "\n".join(f"{n}. {p['title']}" for n, p in enumerate(picked, 1))
-                + "\n\nHangisi sizin için günün en önemli haberi? Numarasını yorumlara yazın.\n\n"
+                + "\n\nHangisi sizin için günün en önemli haberi?\n\n"
                 "@manset.otesi\n#gündem #haber #günözeti #ekonomi #türkiye"
             )
             _top5_ok = publish_carousel_post([upload_to_imgbb(s) for s in slides], cap, review_image=slides[0])
@@ -4295,6 +4288,7 @@ def try_daily_series_reel(now_tr: datetime, data: dict, demo: bool = False) -> b
         if not verify_news_relevance(art) or not isimsiz.apply(art, generate_content):
             return False
         apply_neutral_title(art)
+        odd_news.recheck(art)
         return True
 
     items = gunluk_seri.pick_episode(
@@ -4308,6 +4302,7 @@ def try_daily_series_reel(now_tr: datetime, data: dict, demo: bool = False) -> b
 def _isim_tamam(article: dict, data: dict) -> bool:
     """Okur kim/ne olduğunu başlıktan öğrenmeli (isimsiz.py). False: öğrenemiyor, haber atlanır."""
     if isimsiz.apply(article, generate_content):
+        odd_news.recheck(article)
         return True
     if article.get("link") and not isimsiz.temporary():  # yapay zekâ yokken bekletilen haber sonra yeniden denenir
         data["urls"].append(article["link"])
@@ -4332,7 +4327,8 @@ def _publish_breaking_article(b_article: dict, is_major: bool, data: dict, now_t
     # Çok büyük Son Dakika ise ayrıca Normal Gönderi olarak da paylaş
     if is_major:
         build_feed_post_image(
-            b_article["category"], b_article["title"], b_article["summary"], b_article["source"], date_str, is_breaking=True, bg_image=b_bg
+            b_article["category"], b_article["title"], b_article["summary"], b_article["source"], date_str, is_breaking=True, bg_image=b_bg,
+            article=b_article
         )
         p_url = upload_to_imgbb(POST_IMAGE)
         b_ok = publish_feed_post(p_url, build_caption(b_article, is_breaking=True)) or b_ok
@@ -4613,7 +4609,7 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
                 queries_for=_list_item_stock_queries)
             if res:
                 cap = ("[GÜNÜN ÖNE ÇIKANLARI]\n\n" + "\n".join(f"{n}. {it['title']}" for n, it in enumerate(items, 1))
-                       + "\n\nBugün sizin için en önemli gelişme hangisiydi? Numarasını yazın.\n\n"
+                       + "\n\nBugün sizin için en önemli gelişme hangisiydi?\n\n"
                        "@manset.otesi\n#gündem #haber #günözeti #türkiye")
                 if _publish_video_special(data, now_tr, cap, res, "day_list"):
                     write_step_summary("REEL - GÜNÜN LİSTESİ", f"{len(items)} manşet", "Telifsiz stok video")
@@ -4974,7 +4970,7 @@ def _publish_news_turn(mode, candidates, data, now_tr, today_key, date_str, forc
             print(f"Editör reddi [POST]: {ed_reason}")
             return
         art_bg = ARTICLE_BG_IMG if fetch_article_image_with_backup(article, ARTICLE_BG_IMG, candidates, allow_stock=False) else None
-        build_feed_post_image(article["category"], article["title"], article["summary"], article["source"], date_str, is_breaking=is_breaking_run, bg_image=art_bg)
+        build_feed_post_image(article["category"], article["title"], article["summary"], article["source"], date_str, is_breaking=is_breaking_run, bg_image=art_bg, article=article)
         img_url = upload_to_imgbb(POST_IMAGE)
         son_denetim.current_article = article
         post_ok = publish_feed_post(img_url, caption)
