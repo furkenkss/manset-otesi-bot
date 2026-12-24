@@ -150,16 +150,12 @@
     "https://www.dunya.com/ekonomi/abd-duyurdu-cin-ile-ticaret-ateskesi-alti-ay-daha-uzatiliyor-haberi-852042",
     "https://www.yenisafak.com/galeri/ekonomi/istanbul-tekirdag-arasi-1-saatin-altina-dusuyor-4885607",
     "https://www.ekonomim.com/dunya/trump-rusya-ukrayna-arasindaki-noel-ateskesi-basladi-taraflarin-taahhutlerine-uymasini-bekliyorum-haberi-939488",
-    "https://www.sozcu.com.tr/asgari-ucretle-beraber-her-sey-sil-bastan-iste-2027-nin-yeni-rakamlari-p393225"
+    "https://www.sozcu.com.tr/asgari-ucretle-beraber-her-sey-sil-bastan-iste-2027-nin-yeni-rakamlari-p393225",
+    "https://www.aa.com.tr/tr/ekonomi/devlet-memurlarina-odenecek-zam-ve-tazminatlara-iliskin-mevcut-duzenleme-2027de-de-uygulanacak/4169336",
+    "https://www.trthaber.com/haber/ekonomi/memurlarin-zam-ve-tazminatlarina-iliskin-mevcut-duzenleme-2027de-de-uygulanacak-967721.html",
+    "https://www.cnnturk.com/teknoloji/model-numarasi-gumruk-kayitlarinda-gorundu-3511579"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "Ülke benzinli araç satışına veda etti: Elektrikli otomobil pazarında dengeler değişti",
-      "sum": "Avrupa'da elektrikli otomobillere geçiş hız kazanırken Danimarka, otomotiv pazarında dikkat çeken bir başarıya imza attı. Norveç'in ardından elektrikli araç dönüşümünde öne çıkan ülkeler arasına giren Danimarka, 2030 yılı için belirlediği h",
-      "d": "2026-12-23"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -295,6 +291,13 @@
       "title_orig": "Asgari ücretle beraber her şey sil baştan: İşte 2027'nin yeni rakamları!",
       "sum": "Asgari ücretin yüzde 30,08 artışla brüt 42 bin 966 lira, net 36 bin 521 lira 10 kuruş olarak belirlenmesiyle, bu ücretin esas alındığı birçok ödeme kalemi de güncellenecek. Bu kapsamda, işsizlik maaşı, kıdem tazminatı, GSS primleri, askerli",
       "d": "2026-12-24"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "CNN Türk",
+      "title": "Model numarası gümrük kayıtlarında göründü",
+      "sum": "Ancak tedarik zinciri ve gümrük veritabanlarından gelen son kayıtlar, Güney Koreli teknoloji devinin serinin yeni üyesi üzerindeki geliştirme çalışmalarına şimdiden başladığına işaret ediyor. SM-S751U Model Kodu ABD Operatör Kilidi Sürümüne",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -339,23 +342,23 @@
     },
     "2026-12-24": {
       "reels": 2,
-      "posts": 2,
+      "posts": 3,
       "stories": 3,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-24T10:01:11.270807+03:00",
+  "last_post_iso": "2026-12-24T10:31:41.927624+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Sözcü",
-  "last_category": "GÜNDEM",
+  "last_source": "CNN Türk",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "EKONOMİ",
     "DÜNYA",
     "EKONOMİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "zoom_out",
@@ -429,7 +432,7 @@
     "breaking-12": 1798027315.5942123,
     "breaking-14": 1798034528.9207337,
     "1715": 1798046196.9699738,
-    "0730": 1798011109.949987,
+    "0730": 1798097501.9285357,
     "0900": 1798016511.7123199,
     "1840": 1798051280.208909
   },
@@ -702,6 +705,10 @@
       [
         1798096260.1,
         "feed"
+      ],
+      [
+        1798098229.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -734,14 +741,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798009861.3,
-        "epdk'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme"
-      ],
-      [
-        1798011472.0,
-        "güney kore'de kriz çıkaran karar. merkez bankası dahil 174 kamu kurumu başkentten sürülüyor"
-      ],
       [
         1798015059.1,
         "konya'da çöken binada can kaybı 3'e yükseldi"
@@ -821,6 +820,10 @@
       [
         1798096260.1,
         "asgari ücretle beraber her şey sil baştan: i̇şte 2027'nin yeni rakamları"
+      ],
+      [
+        1798098229.6,
+        "model numarası gümrük kayıtlarında göründü"
       ]
     ],
     "recent_variants": {
@@ -848,12 +851,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "İsrail: İran'la savaş bitmedi, tüm cepheler açık",
-      "s": "İsrail Genelkurmay Başkanı Eyal Zamir, İran’a saldırıların yeniden başlatılması tartışmaları sürerken ‘savaşın bitmediğini, tüm cephelerde çatışmaların sürdüğünü’ söyledi. Yedioth Ahronot gazetesine göre Zamir, daha önce bu denli uzun ve ço",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-22",
       "t": "TEB sendikasyon kredisini yükseltti",
@@ -1147,6 +1144,12 @@
       "t": "Asgari ücretle beraber her şey sil baştan: İşte 2027'nin yeni rakamları",
       "s": "Asgari ücretin yüzde 30,08 artışla brüt 42 bin 966 lira, net 36 bin 521 lira 10 kuruş olarak belirlenmesiyle, bu ücretin esas alındığı birçok ödeme kalemi de güncellenecek. Bu kapsamda, işsizlik maaşı, kıdem tazminatı, GSS primleri, askerli",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Model numarası gümrük kayıtlarında göründü",
+      "s": "Ancak tedarik zinciri ve gümrük veritabanlarından gelen son kayıtlar, Güney Koreli teknoloji devinin serinin yeni üyesi üzerindeki geliştirme çalışmalarına şimdiden başladığına işaret ediyor. SM-S751U Model Kodu ABD Operatör Kilidi Sürümüne",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1170,7 +1173,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 57,
+      "publish": 62,
       "other": 11
     }
   },
@@ -1276,8 +1279,8 @@
       "s:Medyascope": 1
     },
     "2026-12-24": {
-      "s:CNN Türk": 1,
-      "g:ana akım": 1,
+      "s:CNN Türk": 2,
+      "g:ana akım": 2,
       "s:Dünya": 2,
       "g:ekonomi": 2,
       "s:Yeni Şafak": 1,
@@ -1566,6 +1569,26 @@
       "author": "",
       "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-24T07:43:49Z",
+      "context": "Model numarası gümrük kayıtlarında göründü",
+      "provider": "coverr",
+      "id": "yBYkTwhJge",
+      "page_url": "https://coverr.co/videos/focused-working-space-ybyktwhjge",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-24T07:43:49Z",
+      "context": "Model numarası gümrük kayıtlarında göründü",
+      "provider": "pixabay",
+      "id": "3188",
+      "page_url": "https://pixabay.com/videos/id-3188/",
+      "author": "Coverr-Free-Footage",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -1594,7 +1617,9 @@
     "pixabay:272639",
     "pixabay:265249",
     "coverr:bNnPowVBVn",
-    "coverr:76LTQwzDof"
+    "coverr:76LTQwzDof",
+    "coverr:yBYkTwhJge",
+    "pixabay:3188"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1615,7 +1640,8 @@
         }
       },
       "2026-12-24": {
-        "onay": 11
+        "onay": 12,
+        "engel": 2
       }
     }
   },
@@ -1669,6 +1695,10 @@
       [
         1798096276.6,
         "2211317869744608"
+      ],
+      [
+        1798098268.0,
+        "1056180453403147"
       ]
     ]
   }
