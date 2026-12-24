@@ -34,6 +34,25 @@ _INSTITUTIONS = (
 credit = ""  # kartlara yazılacak atıf (her yeni haberde sıfırlanır)
 
 
+def _words(s: str) -> str:
+    s = (s or "").replace("İ", "i").replace("I", "i").lower().translate(str.maketrans("çğıöşüâîû", "cgiosuaiu"))
+    return "".join(w for w in re.findall(r"[a-z]+", s) if len(w) > 1 and w not in {"jpg", "jpeg", "png", "webp", "cover", "thumb", "big", "foto"})
+
+
+def borrowable(article: dict, others: list) -> list:
+    """Haberde unvanıyla bir kişi geçiyorsa başka haberin fotoğrafı yalnız dosya adı o kişiyse ödünç alınır
+    (furkan 24.12.2026: spor botunda başka kaynağın fotoğrafı yanlış kişiydi; yüz tanımaya güvenilmez)."""
+    names = {_words(n) for n in _PERSON_RE.findall(f"{article.get('title', '')}. {article.get('summary', '')}")}
+    if not names:
+        return others
+    out = []
+    for o in others:
+        stem = str(o.get("image_url", "")).split("?")[0].rsplit("/", 1)[-1].rsplit(".", 1)[0]
+        if _words(stem) in names:
+            out.append(o)
+    return out
+
+
 def reset() -> None:
     global credit
     credit = ""
