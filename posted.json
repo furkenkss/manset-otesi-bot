@@ -337,9 +337,10 @@
     },
     "2026-12-24": {
       "reels": 1,
-      "posts": 1,
-      "stories": 2,
-      "breaking": 3
+      "posts": 2,
+      "stories": 3,
+      "breaking": 3,
+      "originals": 1
     }
   },
   "last_post_iso": "2026-12-24T08:31:02.387972+03:00",
@@ -376,7 +377,8 @@
       "original_pm"
     ],
     "2026-12-24": [
-      "top5_morning"
+      "top5_morning",
+      "original_am"
     ]
   },
   "token_check_date": "2026-12-24",
@@ -391,7 +393,7 @@
     "2045": 1798058778.1321034,
     "2105": 1798059971.774032,
     "breaking-04": 1798084911.1807,
-    "0620": 1798006910.5176387,
+    "0620": 1798093276.4164696,
     "1045": 1798022780.8249028,
     "1100": 1798023719.479047,
     "1115": 1798024549.7007926,
@@ -690,6 +692,14 @@
       [
         1798090542.2,
         "feed"
+      ],
+      [
+        1798093443.7,
+        "feed"
+      ],
+      [
+        1798093572.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -722,10 +732,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798004166.0,
-        "abd başkanı trump: erdoğan çok güçlü bir lider, büyük bir ordusu var"
-      ],
       [
         1798007272.9,
         "yapay zeka cümleyi nasıl kuruyor?"
@@ -809,6 +815,10 @@
       [
         1798090542.2,
         "i̇stanbul-tekirdağ arası 1 saatin altına düşüyor"
+      ],
+      [
+        1798093443.7,
+        "deprem çantasında neler bulunmalı?"
       ]
     ],
     "recent_variants": {
@@ -1158,8 +1168,8 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 40,
-      "other": 9
+      "publish": 52,
+      "other": 10
     }
   },
   "original_content": {
@@ -1168,10 +1178,11 @@
       "eko-enflasyon",
       "tek-yapay-zeka",
       "pk-butce-yapma",
-      "dun-bm-veto"
+      "dun-bm-veto",
+      "gun-deprem-cantasi"
     ],
-    "last_series": "DÜNYAYI ANLA",
-    "last_category": "DÜNYA",
+    "last_series": "GÜNDEM REHBERİ",
+    "last_category": "GÜNDEM",
     "republished": [
       "eko-enflasyon"
     ]
@@ -1600,7 +1611,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 8
+        "onay": 10
       }
     }
   },
