@@ -1,4 +1,4 @@
-"""geo/yollar.json üretir: Türkiye otoyolları (açık + yapımı süren), il kara sınırları ve yerleşim adları.
+"""geo/yollar.json üretir: Türkiye otoyolları (açık + yapımı süren), yapımı süren yol, tren, metro, tünel ve köprüler, il kara sınırları ve yerleşim adları.
 
 Kaynak: Overture Maps açık verisi (OpenStreetMap'ten derlenir, ODbL; videoda "© OpenStreetMap" yazılır), S3'ten
 anahtarsız okunur. Elle çalışır (pip install pyarrow): `python araclar/yol_verisi.py [sürüm]`.
@@ -81,19 +81,45 @@ def simplify(pts: list, tol: float) -> list:
     return [[round(pts[i][0], 4), round(pts[i][1], 4)] for i in sorted(keep)]
 
 
-def main() -> None:
-    release = sys.argv[1] if len(sys.argv) > 1 else latest_release()
-    roads, junctions = [], []
-    for r in read(release, "transportation", "segment", ["geometry", "names", "road_flags"], ds.field("class") == "motorway"):
+def _kind(name: str, cls: str, subtype: str) -> str:
+    """o: otoyol, y: öteki karayolu, r: demiryolu, m: metro, t: tünel/köprü."""
+    if subtype == "rail":
+        return "m" if cls == "subway" or "Metro" in name or "Bursaray" in name else "r"
+    if re.search(r"Tünel|Köprü(?!lü)|Viyadü", name) and not re.search(r"Cadde|Sokak|Bağlantı|Kavşağı", name):
+        return "t"
+    return "o" if cls == "motorway" else "y"
+
+
+def transport(release: str) -> tuple[list, list]:
+    """Otoyolların hepsi; öteki yol, tren ve metroda yalnız yapımı süren projeler (ve aynı adlı açık kesimleri)."""
+    rows = read(release, "transportation", "segment", ["geometry", "names", "road_flags", "rail_flags", "class", "subtype"],
+                (ds.field("subtype") == "rail") | ds.field("class").isin(["motorway", "trunk", "primary"]))
+    items = []
+    for r in rows:
         name = (r["names"] or {}).get("primary") or ""
-        if not re.search(r"[a-zçğıöşü]", name) or re.search(r"[^\x00-\u024f\s’]", name):
+        if not re.search(r"[a-zçğıöşü]", name) or re.search(r"[^\x00-\u024f\s’–]", name):
             name = ""  # adsız ya da komşu ülke alfabesi
-        pts = simplify(rings(r["geometry"])[0], 0.0004)
-        uc = any("is_under_construction" in f["values"] for f in (r["road_flags"] or []))
+        uc = any("is_under_construction" in f["values"] for k in ("road_flags", "rail_flags") for f in (r[k] or []))
+        items.append((name, uc, r["class"], r["subtype"], r["geometry"]))
+    projects = {n for n, uc, *_ in items if uc and n}
+    cells = {(round(x * 5), round(y * 5)) for n, uc, c, _s, g in items if uc and n and c != "motorway" for x, y in rings(g)[0]}
+    roads, junctions = [], []
+    for name, uc, cls, subtype, geom in items:
+        pts = rings(geom)[0]
+        near = cls == "trunk" and (round(pts[0][0] * 5), round(pts[0][1] * 5)) in cells  # harita bağlamı
+        if not (cls == "motorway" or name in projects or near):
+            continue
+        pts = simplify(pts, 0.0004 if uc else 0.0012)
         if "Kavşağı" in name:
             junctions.append([name.replace(" Kavşağı", ""), pts[0][0], pts[0][1]])
             name = ""
-        roads.append([name, 1 if uc else 0, pts])
+        roads.append([name, 1 if uc else 0, _kind(name, cls, subtype), pts])
+    return roads, junctions
+
+
+def main() -> None:
+    release = sys.argv[1] if len(sys.argv) > 1 else latest_release()
+    roads, junctions = transport(release)
     towns = []
     for r in read(release, "divisions", "division", ["geometry", "names", "subtype", "class", "country"],
                   ds.field("country") == "TR"):
@@ -105,7 +131,7 @@ def main() -> None:
                   (ds.field("country") == "TR") & (ds.field("subtype") == "region") & (ds.field("is_land") == True)):  # noqa: E712
         land += [s for s in (simplify(p, 0.002) for p in rings(r["geometry"])) if len(s) > 4]
     # Yalnız otoyola yakın yerleşimler tutulur (~15 km)
-    cells = {(round(x * 8), round(y * 8)) for _n, _uc, pts in roads for x, y in pts}
+    cells = {(round(x * 8), round(y * 8)) for _n, _uc, _k, pts in roads for x, y in pts}
     towns = [t for t in towns if any((round(t[1] * 8) + i, round(t[2] * 8) + j) in cells for i in (-1, 0, 1) for j in (-1, 0, 1))]
     out = {"_lisans": "© OpenStreetMap katkıcıları (ODbL), Overture Maps Foundation", "surum": release,
            "tarih": date.today().isoformat(), "yollar": roads, "kavsaklar": junctions, "yerler": towns, "kara": land}
