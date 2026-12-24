@@ -147,16 +147,10 @@
     "https://www.ekonomim.com/finans/haberler/borsa/avrupa-borsalari-gunu-yukselisle-kapatti-haberi-939446",
     "https://www.cnnturk.com/video/ekonomi/asgari-ucret-sonrasi-fiyat-denetimi-3511407",
     "https://www.dunya.com/dunya/rusya-ukrayna-hattinda-noel-molasi-ateskes-yururluge-girdi-haberi-852036",
-    "https://www.dunya.com/ekonomi/abd-duyurdu-cin-ile-ticaret-ateskesi-alti-ay-daha-uzatiliyor-haberi-852042"
+    "https://www.dunya.com/ekonomi/abd-duyurdu-cin-ile-ticaret-ateskesi-alti-ay-daha-uzatiliyor-haberi-852042",
+    "https://www.yenisafak.com/galeri/ekonomi/istanbul-tekirdag-arasi-1-saatin-altina-dusuyor-4885607"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Paribu'da sıcak cüzdanlardan çıkarılan miktar belli oldu: 13,6 milyon doların tamamı karşılanacak",
-      "sum": "Kripto varlık işlem platformu Paribu'nun sıcak cüzdanlarına yönelik gerçekleştirilen yetkisiz işlemlerin boyutu belli oldu. Paribu CEO'su Yasin Oral, 22 Aralık akşamı 12 dakika içerisinde 39 işlemle yaklaşık 13,6 milyon dolar değerinde varl",
-      "d": "2026-12-23"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -291,6 +285,13 @@
       "title": "ABD duyurdu: Çin ile ticaret ateşkesi altı ay daha uzatılıyor",
       "sum": "Washington yönetimi, Çin ile 10 Ocak'ta sona ermesi beklenen ticaret ateşkesinin altı ay daha uzatılacağını açıkladı. Yeni süre 10 Temmuz 2027'ye kadar devam ederken gelişmiş çipler ve nadir toprak elementleri üzerindeki gerilim sürüyor.",
       "d": "2026-12-24"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "İstanbul-Tekirdağ arası 1 saatin altına düşüyor",
+      "sum": "Kınalı-Malkara Otoyolu’nun tamamlanması ile Tekirdağ ve İstanbul arasındaki ulaşım süresi 1 saatin altına düşecek.",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -334,23 +335,23 @@
       "originals": 2
     },
     "2026-12-24": {
-      "reels": 0,
+      "reels": 1,
       "posts": 1,
       "stories": 2,
       "breaking": 3
     }
   },
-  "last_post_iso": "2026-12-23T23:46:18.130904+03:00",
+  "last_post_iso": "2026-12-24T08:31:02.387972+03:00",
   "last_breaking_iso": "2026-12-24T07:01:50.342244+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
     "DÜNYA",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -396,7 +397,7 @@
     "1145": 1798026410.5444973,
     "0437": 1798087071.9686236,
     "1300": 1798030928.299037,
-    "0530": 1798003878.321862,
+    "0530": 1798090262.9303613,
     "1330": 1798032716.2182343,
     "1345": 1798033654.5367894,
     "1415": 1798035390.4519799,
@@ -688,6 +689,10 @@
       [
         1798087852.0,
         "story"
+      ],
+      [
+        1798090542.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -698,8 +703,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798084910.8,
-      "usage": 34,
+      "ts": 1798090262.4,
+      "usage": 37,
       "total": 100
     },
     "feed_pauses": [
@@ -720,10 +725,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798001374.0,
-        "i̇zmir'de 4 şiddetinde deprem oldu"
-      ],
       [
         1798004166.0,
         "abd başkanı trump: erdoğan çok güçlü bir lider, büyük bir ordusu var"
@@ -807,16 +808,20 @@
       [
         1798087699.6,
         "24.12.2026"
+      ],
+      [
+        1798090542.2,
+        "i̇stanbul-tekirdağ arası 1 saatin altına düşüyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -834,12 +839,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-22",
-      "t": "Bakan Kacır: ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır",
-      "s": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Açıkça ifade ediyorum. ‘Made in Türkiye’yi kapsamayan ‘Made in Europe’ eksik kalır. Biz otomotivde, makinede, beyaz eşyada başardığımız iş birliğini elektrikli araçlarda, batarya teknolojileri",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-22",
       "t": "Suudi Arabistan ve Yemen'i hedef alan saldırılar: AK Parti Sözcüsü Çelik'ten kınama",
@@ -1133,6 +1132,12 @@
       "t": "ABD duyurdu: Çin ile ticaret ateşkesi altı ay daha uzatılıyor",
       "s": "Washington yönetimi, Çin ile 10 Ocak'ta sona ermesi beklenen ticaret ateşkesinin altı ay daha uzatılacağını açıkladı. Yeni süre 10 Temmuz 2027'ye kadar devam ederken gelişmiş çipler ve nadir toprak elementleri üzerindeki gerilim sürüyor.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "İstanbul-Tekirdağ arası 1 saatin altına düşüyor",
+      "s": "Kınalı-Malkara Otoyolu’nun tamamlanması ile Tekirdağ ve İstanbul arasındaki ulaşım süresi 1 saatin altına düşecek.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1156,8 +1161,8 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 34,
-      "other": 8
+      "publish": 40,
+      "other": 9
     }
   },
   "original_content": {
@@ -1264,7 +1269,9 @@
       "s:CNN Türk": 1,
       "g:ana akım": 1,
       "s:Dünya": 2,
-      "g:ekonomi": 2
+      "g:ekonomi": 2,
+      "s:Yeni Şafak": 1,
+      "g:hükümete yakın": 1
     }
   },
   "video_specials": {
@@ -1280,7 +1287,8 @@
     ],
     "2026-12-23": [
       "day_list"
-    ]
+    ],
+    "2026-12-24": []
   },
   "video_quakes_done": [
     "afad:738308",
@@ -1526,6 +1534,26 @@
       "author": "Graphitage1",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-24T05:35:42Z",
+      "context": "İstanbul-Tekirdağ arası 1 saatin altına düşüyor",
+      "provider": "coverr",
+      "id": "bNnPowVBVn",
+      "page_url": "https://coverr.co/videos/a-trader-analysing-the-cryptocurrency-market-bnnpowvbvn",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-24T05:35:42Z",
+      "context": "İstanbul-Tekirdağ arası 1 saatin altına düşüyor",
+      "provider": "coverr",
+      "id": "76LTQwzDof",
+      "page_url": "https://coverr.co/videos/a-businessman-makes-notes-in-a-notebook-76ltqwzdof",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
     }
   ],
   "video_clips_used": [
@@ -1552,7 +1580,9 @@
     "coverr:LzeclFTWXc",
     "pixabay:7269",
     "pixabay:272639",
-    "pixabay:265249"
+    "pixabay:265249",
+    "coverr:bNnPowVBVn",
+    "coverr:76LTQwzDof"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1573,7 +1603,7 @@
         }
       },
       "2026-12-24": {
-        "onay": 7
+        "onay": 8
       }
     }
   },
@@ -1619,6 +1649,10 @@
       [
         1798085204.1,
         "4598502020392799"
+      ],
+      [
+        1798090575.9,
+        "29124936850535306"
       ]
     ]
   }
