@@ -4124,6 +4124,9 @@ import data_reels
 import asgari_ucret
 import econ_flash
 import gunluk_seri
+import sahne_reels
+import yarin
+import yeni_yil
 
 NEWS_VIDEO_BRAND = {"label": "MANŞET ÖTESİ", "handle": "@manset.otesi"}
 _SPACE_RE = re.compile(r"\b(?:uzay|nasa|astronot|roket|uydu|mars|ay'a|ay yüzeyi|güneş tutulması|ay tutulması|gezegen|galaksi|teleskop|meteor|kuyruklu yıldız)")
@@ -4419,6 +4422,53 @@ def run_asgari_ucret(now_tr: datetime, data: dict) -> bool:
     return True
 
 
+def _publish_scene_reel(content: dict, now_tr: datetime, data: dict, accent: tuple, context: str) -> bool:
+    """Sahne sahne bilgi Reels'i (sahne_reels.py): üret, kapıdan geçir, yayınla. Yalnız yayın başarılıysa True."""
+    res = video_reels.render_data_reel(
+        sahne_reels.render_reel, OUTPUT_REEL, data=data, profile="news", synth_wav_fn=_video_synth_wav,
+        duration=sahne_reels.duration_of(content), content=content, brand=dict(NEWS_VIDEO_BRAND, accent=accent))
+    if not res:
+        save_posted(data)
+        return False
+    follow_outro.set_next_reason(content["outro"])
+    return _publish_video_special(data, now_tr, content["caption"], res, context)
+
+
+def try_new_year_reel(now_tr: datetime, data: dict, demo: bool = False) -> bool:
+    """"1 Ocak'ta neler değişiyor?" (yeni_yil.py): yılın son günü bir Reels turunun yerine, bir kez."""
+    if not demo and not yeni_yil.due(data, now_tr):
+        return False
+    content = yeni_yil.content()
+    if not content:
+        return False
+    yeni_yil.note_try(data)
+    if not _publish_scene_reel(content, now_tr, data, ACCENT_RED, "yeni yıl"):
+        save_posted(data)
+        return False
+    yeni_yil.mark_done(data, now_tr)
+    save_posted(data)
+    write_step_summary("REEL - 1 OCAK'TA NELER DEĞİŞİYOR", "Resmen açıklanan değişiklikler", "yeni_yil")
+    return True
+
+
+def try_tomorrow_reel(now_tr: datetime, data: dict, demo: bool = False) -> bool:
+    """"Yarın ne var?" (yarin.py): akşam bir Reels turunun yerine. Kesin takvimde yeterli olay yoksa False."""
+    if not demo and not yarin.due(data, now_tr):
+        return False
+    content = yarin.content(now_tr)
+    if not content:
+        print("[YARIN] Yarın için yeterli kesin olay yok; video yapılmıyor.")
+        return False
+    yarin.note_try(data, now_tr)
+    if not _publish_scene_reel(content, now_tr, data, CATEGORY_ACCENT_COLORS["EKONOMİ"], "yarın"):
+        save_posted(data)
+        return False
+    yarin.mark_done(data, now_tr)
+    save_posted(data)
+    write_step_summary("REEL - YARIN NE VAR", "Yarının takvimi", "yarin")
+    return True
+
+
 def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
     """Reels turunda sırayla: taze büyük deprem haritası > günlük deprem özeti (19-23) > dolar/euro grafiği
     (hafta içi 11-16, 30 günde bir) > günün manşetleri geri sayımı (21-02). Diğerleri günde bir kez; toplam günde en çok 3."""
@@ -4429,8 +4479,11 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
         vs.pop(k, None)
     done = vs.setdefault(day, [])
     series_due = gunluk_seri.due(data, now_tr, "news")
+    if try_new_year_reel(now_tr, data):
+        return True
     if len(done) >= MAX_DAILY_VIDEO_SPECIALS:
-        return series_due and try_daily_series_reel(now_tr, data)  # seri günlük özel video sınırına takılmaz
+        # seri ve "yarın ne var" günlük özel video sınırına takılmaz
+        return (series_due and try_daily_series_reel(now_tr, data)) or try_tomorrow_reel(now_tr, data)
     h = now_tr.hour
     brand = dict(NEWS_VIDEO_BRAND, accent=CATEGORY_ACCENT_COLORS["GÜNDEM"])
 
@@ -4483,6 +4536,10 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
 
     # Günlük seri: taze büyük deprem uyarısından sonra, diğer özel videolardan önce
     if series_due and try_daily_series_reel(now_tr, data):
+        return True
+
+    # "Yarın ne var?" (20-23, günde bir)
+    if try_tomorrow_reel(now_tr, data):
         return True
 
     # 3. Dolar/Euro grafiği (Avrupa Merkez Bankası referans kurları)
@@ -4589,6 +4646,12 @@ def main():
             print("::error::seri modu yalnız deneme modunda (dry_run) çalışır; canlıda seri akşam Reels turunda kendiliğinden çıkar.")
         elif not try_daily_series_reel(now_tr, data, demo=True):
             print("::warning::Deneme: seri bölümü üretilemedi.")
+        return
+    if FORCE_MODE in ("yilbasi", "yarin"):  # yalnız deneme modu
+        if not DRY_RUN:
+            print(f"::error::{FORCE_MODE} modu yalnız deneme modunda (dry_run) çalışır.")
+        elif not (try_new_year_reel if FORCE_MODE == "yilbasi" else try_tomorrow_reel)(now_tr, data, demo=True):
+            print(f"::warning::Deneme: {FORCE_MODE} videosu üretilemedi.")
         return
     try:
         account_guard.note_token(IG_ACCESS_TOKEN)
