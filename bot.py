@@ -2317,7 +2317,7 @@ def _same_event_articles(article: dict, backup_articles: list | None) -> list:
         shared = len(b_kw & art_kw)
         if b.get("link") != article.get("link") and (shared >= 4 or (shared >= 2 and shared * 2 >= min(len(b_kw), len(art_kw)))):
             out.append(b)
-    return out
+    return serbest_foto.borrowable(article, out)
 
 
 def _stock_photo_fits(article: dict, out_img: Path, rec: dict) -> bool:
