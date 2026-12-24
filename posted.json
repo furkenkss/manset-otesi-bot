@@ -381,14 +381,14 @@
       "originals": 2
     },
     "2026-12-24": {
-      "reels": 10,
+      "reels": 11,
       "posts": 7,
       "stories": 12,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-24T20:46:08.123077+03:00",
+  "last_post_iso": "2026-12-24T22:01:58.767995+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
   "last_source": "Dünya",
   "last_category": "EKONOMİ",
@@ -432,7 +432,7 @@
   ],
   "daily_report_sent": "2026-12-23",
   "run_slots": {
-    "1900": 1798052621.1203825,
+    "1900": 1798138918.7694514,
     "1930": 1798054300.9619348,
     "2010": 1798056786.6496444,
     "2045": 1798058778.1321034,
@@ -753,6 +753,10 @@
       [
         1798136605.8,
         "story"
+      ],
+      [
+        1798139420.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -785,18 +789,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798048320.3,
-        "türk devletleri teşkilatı'na ilişkin anlaşmanın onaylanmasının uygun bulunduğuna dair kanun teklifi tbmm'de kabul edildi"
-      ],
-      [
-        1798051466.0,
-        "tek bir ülke kararı nasıl durdurabilir?"
-      ],
-      [
-        1798052889.6,
-        "60 saniyede ekonomide bugün (23 aralık 2026)"
-      ],
       [
         1798059300.8,
         "avrupa borsaları günü yükselişle kapattı"
@@ -876,16 +868,20 @@
       [
         1798134709.4,
         "1. bakan şimşek 2027 emekli maaş zammının enflasyon üzerinde olacağını belirtti. hazine ve maliye bakanı mehmet şimşek, emekli maaş artışlarının hükümetin öncel"
+      ],
+      [
+        1798139420.1,
+        "son 24 saatte 4 deprem"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -1225,7 +1221,7 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 160,
+      "publish": 165,
       "other": 22
     }
   },
@@ -1365,7 +1361,9 @@
     "2026-12-23": [
       "day_list"
     ],
-    "2026-12-24": []
+    "2026-12-24": [
+      "quake_daily"
+    ]
   },
   "video_quakes_done": [
     "afad:738308",
@@ -1790,11 +1788,11 @@
         }
       },
       "2026-12-24": {
-        "onay": 33,
+        "onay": 34,
         "engel": 4,
         "sonrasi": 3,
         "sonrasi_uyari": 1,
-        "ikinci": 7,
+        "ikinci": 8,
         "yeniden": {
           "try_video_special_reel|1. KOBİ'lerin toplam ihracattaki payı yüzde 33,8 olarak g": 1
         }
@@ -1845,6 +1843,11 @@
         "gun": "2026-12-24",
         "grup": "story",
         "baslik": "Avrupa borsaları yükselişle kapandı"
+      },
+      {
+        "gun": "2026-12-24",
+        "grup": "akis",
+        "baslik": "Son 24 saatte 4 deprem"
       }
     ],
     "listeler": []
@@ -1871,14 +1874,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798048353.7,
-        "1880559149634892"
-      ],
-      [
-        1798052924.4,
-        "2336707763789559"
-      ],
       [
         1798059319.7,
         "1158983283435180"
@@ -1950,6 +1945,10 @@
       [
         1798134742.4,
         "2444933649378742"
+      ],
+      [
+        1798139454.0,
+        "2728289374259227"
       ]
     ]
   }
