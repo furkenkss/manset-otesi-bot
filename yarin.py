@@ -78,9 +78,9 @@ def events(day: date, cal: dict | None = None, econ: list | None = None) -> list
         if day.day == 15:
             out.append(("Memur maaşı", "Hesaplarda", True))
         if day.day in SSK:
-            out.append(("SSK emeklisi (4A)", f"Tahsis no sonu {SSK[day.day]}", False))
+            out.append(("SSK emeklisi (4A)", f"Son rakam {SSK[day.day]}", False))
         if day.day in BAGKUR:
-            out.append(("Bağ-Kur emeklisi (4B)", f"Tahsis no sonu {BAGKUR[day.day]}", False))
+            out.append(("Bağ-Kur emeklisi (4B)", f"Son rakam {BAGKUR[day.day]}", False))
     return out
 
 
@@ -100,5 +100,6 @@ def content(now_tr: datetime, cal: dict | None = None, econ: list | None = None)
     scenes = [{"kicker": "YARIN NE VAR?", "big": date_s.replace("i", "İ").upper(), "head": f"{DAYS[day.weekday()]}: {head}",
                "rows": rows}]
     caption = (f"Yarın ne var? {date_s} {DAYS[day.weekday()]}\n\n" + "\n".join(f"• {a}: {b}" for a, b in rows) +
+               ("\n\nSon rakam: tahsis numaranızın son hanesi." if any("Son rakam" in b for _a, b in rows) else "") +
                f"\n\n@manset.otesi\n#yarın {'#emekli' if pay else '#gündem'} #ekonomi")
     return {"scenes": scenes, "caption": caption, "outro": "Yarın ne olacak, her akşam burada"}
