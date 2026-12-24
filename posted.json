@@ -167,16 +167,20 @@
     "https://www.hurriyet.com.tr/gundem/rusya-peslerindeydi-3-isim-antalyada-yakalandi-43425620",
     "https://www.dunya.com/ekonomi/akkuyuda-kritik-asamaya-geciliyor-ilk-elektrik-2027de-uretilecek-haberi-852108",
     "https://www.ntv.com.tr/turkiye/video-kalkinma-yolu-projesi-bakan-uraloglu-4-5-yilda-bitirilecek-bir-proje-1757084",
-    "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-24-aralik-2026/4170016"
+    "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-24-aralik-2026/4170016",
+    "https://www.milliyet.com.tr/gundem/omer-celikten-kilicdarogluna-gercek-siyaset-boyle-yapilmaz-bu-sahte-siyasettir-7729847",
+    "https://www.milliyet.com.tr/gundem/omer-celikten-kilicdarogluna-gercek-siyaset-boyle-yapilmaz-bu-sahte-siyasettir-7729847",
+    "https://www.cnnturk.com/turkiye/omer-celikten-kilicdarogluna-tepki-bu-iftiralari-kiniyoruz-3511905",
+    "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celikten-kilicdarogluna-tepki-kabul-edilemez-43425872",
+    "https://www.yenisafak.com/gundem/omer-celikten-kilicdarogluna-tepki-iftiralari-kiniyoruz-4885792",
+    "https://www.sabah.com.tr/gundem/2026/12/24/ak-parti-sozcusu-omer-celik-kilicdaroglunun-il-ve-ilce-baskanlarimiza-iftira-atmasi-kabul-edilemez",
+    "https://www.sozcu.com.tr/ak-parti-sozcusu-omer-celik-ten-kilicdaroglu-na-tepki-p393402",
+    "https://www.sozcu.com.tr/ak-parti-sozcusu-omer-celik-ten-kilicdaroglu-na-tepki-p393402",
+    "https://www.sozcu.com.tr/ak-parti-sozcusu-omer-celik-ten-kilicdaroglu-na-tepki-p393402",
+    "https://www.sozcu.com.tr/ak-parti-sozcusu-omer-celik-ten-kilicdaroglu-na-tepki-p393402",
+    "https://www.cumhuriyet.com.tr/turkiye/son-dakika-gazeteci-tugba-tekerek-ve-kaos-gl-uyelerine-tahliye-karari-2567826"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "CNN Türk",
-      "title": "Asgari ücret sonrası fiyat denetimi",
-      "sum": "2027 yılı asgari ücretinin belirlenmesinin ardından Ticaret Bakanlığı yetkilileri fahiş fiyat artışı denetimlerine hız verdi. 81 ilde yapılan denetimlerde haksız fiyat artışı yapılıp yapılmadığı etiketler üzerinden inceleniyor. Ticaret Baka",
-      "d": "2026-12-23"
-    },
     {
       "category": "DÜNYA",
       "source": "Dünya",
@@ -313,6 +317,13 @@
       "title_orig": "60 saniyede ekonomide bugün (24 Aralık 2026)",
       "sum": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
       "d": "2026-12-24"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "Gazeteci Tuğba Tekerek ve Kaos GL üyelerine tahliye kararı",
+      "sum": "Ankara 27. Asliye Ceza Mahkemesi, LGBTİ+'lara yönelik \"Ailem Güvende\" operasyonları kapsamında tutuklanan gazeteci Tuğba Tekerek ile Kaos GL Yönetim Kurulu üyeleri Nedime Erdoğan, Janset Kalan, Umut Derin ve Baran Çağlar Çetinkaya hakkında ",
+      "d": "2026-12-24"
     }
   ],
   "daily_counts": {
@@ -356,27 +367,27 @@
       "originals": 2
     },
     "2026-12-24": {
-      "reels": 7,
+      "reels": 8,
       "posts": 6,
       "stories": 9,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-24T16:45:53.757634+03:00",
+  "last_post_iso": "2026-12-24T18:01:49.618950+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "EKONOMİ",
+  "last_source": "Cumhuriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "pan_left",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -424,7 +435,7 @@
     "1330": 1798119107.255005,
     "1345": 1798119953.7591085,
     "1415": 1798121781.9093199,
-    "1500": 1798038089.6841612,
+    "1500": 1798124510.3424623,
     "1545": 1798040784.4490469,
     "breaking-16": 1798041814.5387475,
     "1630": 1798043486.946107,
@@ -453,14 +464,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1797949592.4,
-        "story"
-      ],
-      [
-        1797951940.7,
-        "feed"
-      ],
       [
         1797954963.6,
         "story"
@@ -736,6 +739,10 @@
       [
         1798122304.8,
         "story"
+      ],
+      [
+        1798124842.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -746,7 +753,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798120823.5,
+      "ts": 1798124509.6,
       "usage": 37,
       "total": 100
     },
@@ -851,16 +858,20 @@
       [
         1798120750.5,
         "türkiye ile irak arasında kalkınma yolu projesi için inşaat ve finansman mutabakat zaptı imzalandı"
+      ],
+      [
+        1798124842.4,
+        "gazeteci tuğba tekerek ve kaos gl üyelerine tahliye kararı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -878,12 +889,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "2027 asgari ücretin işverene maliyeti belli oldu",
-      "s": "Çalışma ve Sosyal Güvenlik Bakanlığı Çalışma Genel Müdürlüğü 2027 yılı asgari ücret hesaplama tablosunu paylaştı. Buna göre, yeni yılda geçerli olacak asgari ücretin brüt tutarı 42 bin 966 lira, net tutarı ise 36 bin 521,10 lira olarak beli",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-23",
       "t": "Ekonomiye 2,5 milyar dolarlık TikTok katkısı",
@@ -1177,6 +1182,12 @@
       "t": "24 Aralık 2026 tarihinde ekonomide öne çıkan gelişmeler",
       "s": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Gazeteci Tuğba Tekerek ve Kaos GL üyelerine tahliye kararı",
+      "s": "Ankara 27. Asliye Ceza Mahkemesi, LGBTİ+'lara yönelik \"Ailem Güvende\" operasyonları kapsamında tutuklanan gazeteci Tuğba Tekerek ile Kaos GL Yönetim Kurulu üyeleri Nedime Erdoğan, Janset Kalan, Umut Derin ve Baran Çağlar Çetinkaya hakkında",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1200,8 +1211,8 @@
       "other": 22
     },
     "2026-12-24": {
-      "publish": 126,
-      "other": 18
+      "publish": 133,
+      "other": 19
     }
   },
   "original_content": {
@@ -1313,11 +1324,11 @@
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 3,
       "s:Sözcü": 1,
-      "g:muhalif": 4,
+      "g:muhalif": 5,
       "s:Ekonomim": 2,
       "s:Anadolu Ajansı": 3,
       "g:kamu": 3,
-      "s:Cumhuriyet": 2,
+      "s:Cumhuriyet": 3,
       "s:Medyascope": 1,
       "s:Hürriyet": 1,
       "s:NTV": 1
@@ -1762,9 +1773,9 @@
         }
       },
       "2026-12-24": {
-        "onay": 26,
+        "onay": 27,
         "engel": 2,
-        "sonrasi": 2,
+        "sonrasi": 3,
         "sonrasi_uyari": 1
       }
     },
@@ -1778,6 +1789,11 @@
         "gun": "2026-12-24",
         "grup": "story",
         "baslik": "24 Aralık 2026 tarihinde ekonomide öne çıkan gelişmeler"
+      },
+      {
+        "gun": "2026-12-24",
+        "grup": "akis",
+        "baslik": "Gazeteci Tuğba Tekerek ve Kaos GL üyelerine tahliye kararı"
       }
     ],
     "listeler": []
@@ -1868,6 +1884,10 @@
       [
         1798120786.1,
         "1761269495423605"
+      ],
+      [
+        1798124879.1,
+        "2383993499053424"
       ]
     ]
   }
