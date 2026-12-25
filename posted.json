@@ -219,17 +219,10 @@
     "https://www.aa.com.tr/tr/dunya/israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu/4170795",
     "https://www.cnnturk.com/ekonomi/gumruksuz-satis-magazalarinda-yeni-donem-esya-sevkiyatinda-memur-refakati-kaldirildi-3513141",
     "https://tr.euronews.com/2026/12/25/avengers-doomsday-gisede-rekor-kirdi-russolarin-cocuk-filmi-savunmasina-tepki",
-    "https://www.milliyet.com.tr/teknoloji/telif-davasi-acilan-metanin-sirket-ici-yazismalari-ortaya-cikti-7785288"
+    "https://www.milliyet.com.tr/teknoloji/telif-davasi-acilan-metanin-sirket-ici-yazismalari-ortaya-cikti-7785288",
+    "https://www.dunya.com/gundem/istanbulda-suruculere-uyari-mahmutbey-yonunde-ulasim-5-saat-duracak-haberi-852212"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "NTV",
-      "title": "Türkiye ile Irak arasında Kalkınma Yolu Projesi için inşaat ve finansman mutabakat zaptı imzalandı",
-      "title_orig": "Kalkınma Yolu Projesi",
-      "sum": "Kalkınma Yolu Projesi’nde önemli bir aşama daha geçildi. Türkiye ile Irak arasında inşaat ve finansman ayrıntılarını içeren mutabakat zaptı imzalandı. Bakan Uraloğlu NTV'nin sorularını yanıtladı.",
-      "d": "2026-12-24"
-    },
     {
       "category": "EKONOMİ",
       "source": "Anadolu Ajansı",
@@ -366,6 +359,13 @@
       "title": "Telif davası açılan Meta'nın şirket içi yazışmaları ortaya çıktı",
       "sum": "Entrepreneur dergisi tarafından Meta'ya karşı açılan telif hakkı davasında şirket içi yazışmalar ortaya çıktı. Mahkeme belgelerine göre Meta çalışanları, yapay zekanın dijital yayıncılara verebileceği zararları kendi aralarında tartıştış ve",
       "d": "2026-12-25"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Dünya",
+      "title": "İstanbul'da sürücülere uyarı: Mahmutbey yönünde ulaşım 5 saat duracak",
+      "sum": "İstanbul'da O-3 kara yolunun Mahmutbey istikameti, Bayrampaşa'da yürütülen kavşak çalışmaları sebebiyle 27 Aralık Pazar günü 00.00-05.00 saatleri arasında trafiğe kapatılacak. Ulaşım belirtilen 5 saatlik süre boyunca duracak.",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -418,21 +418,21 @@
     "2026-12-25": {
       "reels": 2,
       "posts": 4,
-      "stories": 5,
+      "stories": 6,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-25T14:20:15.381965+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Milliyet",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Dünya",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
     "EKONOMİ",
     "GÜNDEM",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -480,7 +480,7 @@
     "1045": 1798195578.2336702,
     "1100": 1798196520.6471536,
     "1115": 1798197615.3834774,
-    "1145": 1798112780.1528404,
+    "1145": 1798199175.937439,
     "0437": 1798173490.4933128,
     "1300": 1798117324.3748534,
     "0530": 1798176660.6514516,
@@ -518,10 +518,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798026630.7,
-        "story"
-      ],
       [
         1798029405.4,
         "feed"
@@ -777,6 +773,10 @@
       [
         1798198191.4,
         "feed"
+      ],
+      [
+        1798199491.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -901,12 +901,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Edirne’de riskli yapı olarak belirlenen 3 apartmanda tahliye",
-      "s": "Edirne’de 2019 yılında merkez Kocasinan Mahallesi, Sadık Ahmet Caddesi üzerinde bulunan Orkide, Lale ve Gül apartmanları, 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanun kapsamında riskli yapı olarak belirlendi. Sit",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-23",
       "t": "Belçika, 2027’de İzlanda’ya 6 F-35 savaş uçağı gönderecek",
@@ -1200,6 +1194,12 @@
       "t": "Telif davası açılan Meta'nın şirket içi yazışmaları ortaya çıktı",
       "s": "Entrepreneur dergisi tarafından Meta'ya karşı açılan telif hakkı davasında şirket içi yazışmalar ortaya çıktı. Mahkeme belgelerine göre Meta çalışanları, yapay zekanın dijital yayıncılara verebileceği zararları kendi aralarında tartıştış ve",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "İstanbul'da sürücülere uyarı: Mahmutbey yönünde ulaşım 5 saat duracak",
+      "s": "İstanbul'da O-3 kara yolunun Mahmutbey istikameti, Bayrampaşa'da yürütülen kavşak çalışmaları sebebiyle 27 Aralık Pazar günü 00.00-05.00 saatleri arasında trafiğe kapatılacak. Ulaşım belirtilen 5 saatlik süre boyunca duracak.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1227,7 +1227,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 56,
+      "publish": 59,
       "other": 12
     }
   },
@@ -1340,8 +1340,8 @@
       "s:Medyascope": 1,
       "s:TRT Haber": 1,
       "g:kamu": 2,
-      "s:Dünya": 1,
-      "g:ekonomi": 1,
+      "s:Dünya": 2,
+      "g:ekonomi": 2,
       "s:Anadolu Ajansı": 1,
       "s:Milliyet": 1,
       "g:ana akım": 1
@@ -1812,8 +1812,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 14,
-        "onay": 12,
+        "ikinci": 15,
+        "onay": 13,
         "engel": 2
       }
     },
@@ -1877,6 +1877,11 @@
         "gun": "2026-12-25",
         "grup": "akis",
         "baslik": "Telif davası açılan Meta'nın şirket içi yazışmaları ortaya çıktı"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "story",
+        "baslik": "İstanbul'da sürücülere uyarı: Mahmutbey yönünde ulaşım 5 saat duracak"
       }
     ],
     "listeler": [],
