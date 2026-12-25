@@ -251,16 +251,10 @@
     "https://tr.euronews.com/2026/12/25/fizikciler-dunyanin-en-kucuk-yilbasi-agacini-uretti-kuantum-fizigiyle-aydinlaniyor",
     "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-909-9-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4171177",
     "https://www.trthaber.com/haber/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-967876.html",
-    "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351"
+    "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351",
+    "https://www.trthaber.com/haber/bilim-teknoloji/teknolojiye-ilgi-duyan-cocuklar-icin-deneyap-kis-okulu-basvurulari-basladi-967926.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Medyascope",
-      "title": "“Sahte diploma” davasında altıncı duruşma: 29 Ocak 2027’ye ertelendi",
-      "sum": "İBB Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu'nun yargılandığı sahte diploma davasının altıncı duruşması görüldü. Dava 29 Ocak 2027 tarihine ertelendi.",
-      "d": "2026-12-25"
-    },
     {
       "category": "DÜNYA",
       "source": "TRT Haber",
@@ -397,6 +391,13 @@
       "title": "Mersin'de 4 kişilik aile evde ölü bulundu",
       "sum": "Mersin'in Çamlıyayla ilçesi Körmenlik Mahallesi'nde yaşayan Gün ailesinden haber alamayan yakınları durumu 112 Acil Çağrı Merkezine bildirdi. Eve giren sağlık ve jandarma ekipleri, baba Turgut, anne Elif ile çocukları Mustafa ve Hidayet Gün",
       "d": "2026-12-25"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "TRT Haber",
+      "title": "Teknolojiye ilgi duyan çocuklar için DENEYAP Kış Okulu başvuruları başladı",
+      "sum": "Sanayi ve Teknoloji Bakanlığı, teknoloji ve tasarıma ilgi duyan 5. ve 6. sınıf öğrencileri için DENEYAP Kış Okulu programını başlattı. Tüm illerden katılım sağlanabilecek olan program için son başvuru tarihi 4 Ocak 2027 olarak açıklandı. Ko",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -447,26 +448,26 @@
       "originals": 1
     },
     "2026-12-25": {
-      "reels": 8,
+      "reels": 9,
       "posts": 7,
       "stories": 11,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-25T22:01:52.373354+03:00",
+  "last_post_iso": "2026-12-25T23:46:29.110471+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "GÜNDEM",
+  "last_source": "TRT Haber",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "İLGİNÇ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "TEKNOLOJİ"
   ],
-  "last_music_style": "night_news",
-  "last_motion_style": "pan_right",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -505,7 +506,7 @@
     "1900": 1798225312.3745203,
     "1930": 1798227101.939124,
     "2010": 1798229487.453558,
-    "2045": 1798145182.3756447,
+    "2045": 1798231589.1116917,
     "2105": 1798146380.7674973,
     "breaking-04": 1798171314.950081,
     "0620": 1798179674.4125195,
@@ -550,10 +551,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798059300.8,
-        "feed"
-      ],
       [
         1798060531.8,
         "story"
@@ -805,6 +802,10 @@
       [
         1798227655.1,
         "story"
+      ],
+      [
+        1798232170.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -837,10 +838,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798145756.2,
-        "yarın ne var? 25 aralık cuma"
-      ],
       [
         1798174119.0,
         "25.12.2026"
@@ -904,16 +901,20 @@
       [
         1798225916.7,
         "1. bakan yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödeneceğini açıkladı."
+      ],
+      [
+        1798232170.4,
+        "teknolojiye ilgi duyan çocuklar için deneyap kış okulu başvuruları başladı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -933,12 +934,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "İstanbul-Tekirdağ arası 1 saatin altına düşüyor",
-      "s": "Kınalı-Malkara Otoyolu’nun tamamlanması ile Tekirdağ ve İstanbul arasındaki ulaşım süresi 1 saatin altına düşecek.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-24",
       "t": "Asgari ücretle beraber her şey sil baştan: İşte 2027'nin yeni rakamları",
@@ -1232,6 +1227,12 @@
       "t": "Mersin'de 4 kişilik aile evde ölü bulundu",
       "s": "Mersin'in Çamlıyayla ilçesi Körmenlik Mahallesi'nde yaşayan Gün ailesinden haber alamayan yakınları durumu 112 Acil Çağrı Merkezine bildirdi. Eve giren sağlık ve jandarma ekipleri, baba Turgut, anne Elif ile çocukları Mustafa ve Hidayet Gün",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Teknolojiye ilgi duyan çocuklar için DENEYAP Kış Okulu başvuruları başladı",
+      "s": "Sanayi ve Teknoloji Bakanlığı, teknoloji ve tasarıma ilgi duyan 5. ve 6. sınıf öğrencileri için DENEYAP Kış Okulu programını başlattı. Tüm illerden katılım sağlanabilecek olan program için son başvuru tarihi 4 Ocak 2027 olarak açıklandı. Ko",
+      "c": "TEKNOLOJİ"
     }
   ],
   "meta_api_calls": {
@@ -1259,7 +1260,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 123,
+      "publish": 130,
       "other": 19
     }
   },
@@ -1370,8 +1371,8 @@
       "g:muhalif": 4,
       "s:ShiftDelete": 1,
       "s:Medyascope": 2,
-      "s:TRT Haber": 1,
-      "g:kamu": 3,
+      "s:TRT Haber": 2,
+      "g:kamu": 4,
       "s:Dünya": 3,
       "g:ekonomi": 5,
       "s:Anadolu Ajansı": 2,
@@ -1399,7 +1400,9 @@
     "2026-12-24": [
       "quake_daily"
     ],
-    "2026-12-25": []
+    "2026-12-25": [
+      "day_list"
+    ]
   },
   "video_quakes_done": [
     "afad:738308",
@@ -1848,7 +1851,7 @@
       "2026-12-25": {
         "okunamadi": 7,
         "ikinci": 30,
-        "onay": 27,
+        "onay": 28,
         "engel": 11,
         "yeniden": {
           "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 2,
@@ -1992,6 +1995,11 @@
         "gun": "2026-12-25",
         "grup": "story",
         "baslik": "Mersin'de 4 kişilik aile evde ölü bulundu"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "Teknolojiye ilgi duyan çocuklar için DENEYAP Kış Okulu başvuruları başladı"
       }
     ],
     "listeler": [],
@@ -2085,6 +2093,10 @@
       [
         1798225952.0,
         "2985614745141805"
+      ],
+      [
+        1798232188.9,
+        "1222685710180983"
       ]
     ]
   },
