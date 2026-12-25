@@ -238,16 +238,10 @@
     "https://www.cnnturk.com/turkiye/25-aralik-2026-cuma-gununun-son-dakika-onemli-gelismeleri-cnn-turk-16-30-bulteni-3513247",
     "https://www.milliyet.com.tr/dunya/son-dakika-papa-14-leodan-dikkat-ceken-noel-mesaji-uyanis-gerekiyor-7794101",
     "https://www.bloomberght.com/brent-petrolde-2027-tahminleri-3798958",
-    "https://www.yenisafak.com/dunya/disisleri-bakanligindan-samdaki-bombali-saldiriya-kinama-4886002"
+    "https://www.yenisafak.com/dunya/disisleri-bakanligindan-samdaki-bombali-saldiriya-kinama-4886002",
+    "https://www.cumhuriyet.com.tr/turkiye/adreslere-baskin-yapildi-ankara-da-kacak-sigara-operasyonu-4-gozalti-2568087"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Van'da deprem anında nalbur savaş alanına döndü: Korku dolu",
-      "sum": "Van'ın Muradiye ilçesinde 20 Aralık'ta 5,7 ve 21 Aralık'ta 5,4 büyüklüğünde depremler meydana geldi. Sarsıntılar sırasında inşaat malzemelerinin satıldığı bir nalburda yaşanan panik ve eşyaların etrafa savrulduğu anlar güvenlik kamerasına y",
-      "d": "2026-12-24"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sabah",
@@ -384,6 +378,13 @@
       "title": "Dışişleri Bakanlığından Şam’daki bombalı saldırıya kınama",
       "sum": "Dışişleri Bakanlığı, Suriye'nin başkenti Şam'da 24 Aralık'ta gerçekleştirilen bombalı saldırıyı en güçlü şekilde kınadı. Bakanlık açıklamasında, saldırıda hayatını kaybedenlere başsağlığı, yaralılara acil şifalar dilerken Türkiye'nin Suriye",
       "d": "2026-12-25"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "Adreslere baskın yapıldı... Ankara'da 'kaçak sigara' operasyonu: 4 gözaltı",
+      "sum": "Ankara'da kaçak sigara imalatı ve ticaretine yönelik düzenlenen operasyonda 4 şüpheli gözaltına alındı. Şüphelilerin iş yeri ve evlerinde yapılan aramalarda 234 bin 515 adet içi kaçak tütün doldurulmuş makaron, 915 paket kaçak sigara, 400 p",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -434,26 +435,26 @@
       "originals": 1
     },
     "2026-12-25": {
-      "reels": 4,
+      "reels": 5,
       "posts": 5,
       "stories": 7,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-25T16:45:46.063748+03:00",
+  "last_post_iso": "2026-12-25T18:01:11.798003+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "DÜNYA",
+  "last_source": "Cumhuriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
     "EKONOMİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "pan_right",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -505,7 +506,7 @@
     "1330": 1798205497.021418,
     "1345": 1798206346.0647297,
     "1415": 1798208203.1342015,
-    "1500": 1798124510.3424623,
+    "1500": 1798210871.7993646,
     "1545": 1798127179.6085253,
     "breaking-16": 1798128117.4487448,
     "1630": 1798129878.422771,
@@ -536,10 +537,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798035845.3,
-        "story"
-      ],
       [
         1798038678.3,
         "feed"
@@ -795,6 +792,10 @@
       [
         1798208376.6,
         "story"
+      ],
+      [
+        1798211184.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -827,10 +828,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798120750.5,
-        "türkiye ile irak arasında kalkınma yolu projesi için inşaat ve finansman mutabakat zaptı imzalandı"
-      ],
       [
         1798124842.4,
         "gazeteci tuğba tekerek ve kaos gl üyelerine tahliye kararı"
@@ -894,16 +891,20 @@
       [
         1798206760.2,
         "yök başkanı özvar, burdur'da mehmet akif ersoy'u andı"
+      ],
+      [
+        1798211184.8,
+        "adreslere baskın yapıldı... ankara'da 'kaçak sigara' operasyonu: 4 gözaltı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -923,12 +924,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Kırsal kalkınma alanında 157 projeye 2 milyar lira hibe",
-      "s": "Tarım ve Orman Bakanı İbrahim Yumaklı, IPARD III Programı kapsamındaki destekleme ödemelerine ilişkin paylaşım yaptı. Programda 12. Başvuru Çağrı İlanı kapsamında kırsal kalkınma alanında sağlanacak desteğe ilişkin bilgi veren Yumaklı, şunl",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-23",
       "t": "Kuveyt İçişleri Bakanlığı, ülkede kritik bir tesise yönelik saldırı planının engellendiğini açıkladı",
@@ -1222,6 +1217,12 @@
       "t": "Dışişleri Bakanlığından Şam’daki bombalı saldırıya kınama",
       "s": "Dışişleri Bakanlığı, Suriye'nin başkenti Şam'da 24 Aralık'ta gerçekleştirilen bombalı saldırıyı en güçlü şekilde kınadı. Bakanlık açıklamasında, saldırıda hayatını kaybedenlere başsağlığı, yaralılara acil şifalar dilerken Türkiye'nin Suriye",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Adreslere baskın yapıldı... Ankara'da 'kaçak sigara' operasyonu: 4 gözaltı",
+      "s": "Ankara'da kaçak sigara imalatı ve ticaretine yönelik düzenlenen operasyonda 4 şüpheli gözaltına alındı. Şüphelilerin iş yeri ve evlerinde yapılan aramalarda 234 bin 515 adet içi kaçak tütün doldurulmuş makaron, 915 paket kaçak sigara, 400 p",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1249,7 +1250,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 80,
+      "publish": 85,
       "other": 15
     }
   },
@@ -1356,8 +1357,8 @@
     "2026-12-25": {
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 3,
-      "s:Cumhuriyet": 1,
-      "g:muhalif": 2,
+      "s:Cumhuriyet": 2,
+      "g:muhalif": 3,
       "s:ShiftDelete": 1,
       "s:Medyascope": 1,
       "s:TRT Haber": 1,
@@ -1836,8 +1837,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 22,
-        "onay": 17,
+        "ikinci": 23,
+        "onay": 18,
         "engel": 7,
         "yeniden": {
           "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 1
@@ -1929,6 +1930,11 @@
         "gun": "2026-12-25",
         "grup": "story",
         "baslik": "Dışişleri Bakanlığından Şam’daki bombalı saldırıya kınama"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "Adreslere baskın yapıldı... Ankara'da 'kaçak sigara' operasyonu: 4 gözaltı"
       }
     ],
     "listeler": [],
@@ -1956,10 +1962,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798120786.1,
-        "1761269495423605"
-      ],
       [
         1798124879.1,
         "2383993499053424"
@@ -2019,6 +2021,10 @@
       [
         1798206795.3,
         "30300583532873159"
+      ],
+      [
+        1798211216.6,
+        "1698580178293123"
       ]
     ]
   },
