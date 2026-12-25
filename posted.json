@@ -253,16 +253,10 @@
     "https://www.trthaber.com/haber/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-967876.html",
     "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351",
     "https://www.trthaber.com/haber/bilim-teknoloji/teknolojiye-ilgi-duyan-cocuklar-icin-deneyap-kis-okulu-basvurulari-basladi-967926.html",
-    "https://www.ekonomim.com/havacilik/sivil-havacilik-genel-muduru-kemal-yuksek-gorevden-alindi-haberi-939894"
+    "https://www.ekonomim.com/havacilik/sivil-havacilik-genel-muduru-kemal-yuksek-gorevden-alindi-haberi-939894",
+    "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi-967936.html"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "İkinci el otomobil satışında yeni dönem: 4 ay şartına sektörden destek",
-      "sum": "İkinci el araç ticaretinde 6 bin kilometre şartı kaldırıldı ve 6 aylık süre 4 aya indirildi. Otomotiv sektörü yeni düzenlemeyi olumlu karşıladı. MASFED Genel Başkanı Aydın Erkoç, yeni düzenlemenin işletmelere ticari esneklik kazandırmasını ",
-      "d": "2026-12-25"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -399,6 +393,13 @@
       "title": "Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı",
       "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla yayımlanan Resmi Gazete kararıyla Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı.",
       "d": "2026-12-25"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "TRT Haber",
+      "title": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
+      "sum": "ABD arabuluculuğuyla 24 Aralık'ta yürürlüğe giren Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi. Ateşkes süresince taraflar karşılıklı olarak birbirlerini ihlal etmekle suçladı. Rusya Savunma Bakanlığı Ukrayna'nın binlerce kez ihlal",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -458,20 +459,20 @@
       "reels": 0,
       "posts": 0,
       "stories": 1,
-      "breaking": 0
+      "breaking": 1
     }
   },
   "last_post_iso": "2026-12-25T23:46:29.110471+03:00",
-  "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "GÜNDEM",
+  "last_breaking_iso": "2026-12-26T01:01:56.499272+03:00",
+  "last_source": "TRT Haber",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "İLGİNÇ",
     "GÜNDEM",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_left",
@@ -543,7 +544,7 @@
     "0945": 1798191954.1115825,
     "breaking-20": 1798228917.5437,
     "1230": 1798201865.793404,
-    "breaking-22": 1798149715.6532893,
+    "breaking-22": 1798236117.1185148,
     "1530": 1798212701.2632744,
     "breaking-06": 1798178516.3008683,
     "breaking-08": 1798185720.33385,
@@ -559,10 +560,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798060531.8,
-        "story"
-      ],
       [
         1798063792.1,
         "story"
@@ -818,6 +815,14 @@
       [
         1798233164.2,
         "story"
+      ],
+      [
+        1798236256.5,
+        "story"
+      ],
+      [
+        1798236392.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -828,8 +833,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798232223.9,
-      "usage": 28,
+      "ts": 1798236116.5,
+      "usage": 29,
       "total": 100
     },
     "feed_pauses": [
@@ -917,6 +922,10 @@
       [
         1798232170.4,
         "teknolojiye ilgi duyan çocuklar için deneyap kış okulu başvuruları başladı"
+      ],
+      [
+        1798236392.4,
+        "rusya ile ukrayna arasındaki geçici ateşkes sona erdi"
       ]
     ],
     "recent_variants": {
@@ -929,12 +938,12 @@
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
-        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
-        "Günün özeti için @manset.otesi'yi takip et."
+        "Günün özeti için @manset.otesi'yi takip et.",
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -946,12 +955,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Model numarası gümrük kayıtlarında göründü",
-      "s": "Ancak tedarik zinciri ve gümrük veritabanlarından gelen son kayıtlar, Güney Koreli teknoloji devinin serinin yeni üyesi üzerindeki geliştirme çalışmalarına şimdiden başladığına işaret ediyor. SM-S751U Model Kodu ABD Operatör Kilidi Sürümüne",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-24",
       "t": "AKOM'dan İstanbul için yağış uyarısı: 4 gün sürecek, sıcaklık düşecek",
@@ -1245,6 +1248,12 @@
       "t": "Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı",
       "s": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla yayımlanan Resmi Gazete kararıyla Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
+      "s": "ABD arabuluculuğuyla 24 Aralık'ta yürürlüğe giren Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi. Ateşkes süresince taraflar karşılıklı olarak birbirlerini ihlal etmekle suçladı. Rusya Savunma Bakanlığı Ukrayna'nın binlerce kez ihlal",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -1276,8 +1285,8 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 3,
-      "other": 1
+      "publish": 11,
+      "other": 2
     }
   },
   "original_content": {
@@ -1380,7 +1389,9 @@
     },
     "2026-12-26": {
       "s:Ekonomim": 1,
-      "g:ekonomi": 1
+      "g:ekonomi": 1,
+      "s:TRT Haber": 1,
+      "g:kamu": 1
     }
   },
   "video_specials": {
@@ -1860,7 +1871,7 @@
         }
       },
       "2026-12-26": {
-        "onay": 1
+        "onay": 3
       }
     },
     "yayinlar": [
@@ -1868,6 +1879,16 @@
         "gun": "2026-12-26",
         "grup": "story",
         "baslik": "Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "story",
+        "baslik": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi"
       }
     ],
     "listeler": [],
@@ -1898,10 +1919,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798145773.8,
-        "2231401584462621"
-      ],
       [
         1798184528.8,
         "1019846500739647"
@@ -1965,6 +1982,10 @@
       [
         1798232188.9,
         "1222685710180983"
+      ],
+      [
+        1798236428.0,
+        "1776727234015606"
       ]
     ]
   },
@@ -1984,6 +2005,11 @@
       "17939709468144672",
       "18152403982721358",
       1798184497.0
+    ],
+    [
+      "18116277017262408",
+      "18118018877525194",
+      1798236256.5
     ]
   ],
   "piyasa_deneme": [
