@@ -243,17 +243,10 @@
     "https://www.yenisafak.com/video/gundem/hazirliktan-kalkisa-kaanin-tarihi-ucusu-tusas-yeni-goruntuleri-paylasti-simdi-onlar-dusunsun-4886060",
     "https://www.ekonomim.com/ekonomi/2027de-tuketici-ihlallerine-uygulanacak-cezalar-aciklandi-milyonluk-yaptirimlar-geliyor-haberi-939856",
     "https://www.hurriyet.com.tr/dunya/ukrayna-rusyayi-ateskesi-bozmakla-sucladi-43427080",
-    "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-evini-kaybetti-43427061"
+    "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-evini-kaybetti-43427061",
+    "https://medyascope.tv/2026/12/25/beykoz-belediyesi-davasi-alaattin-koseler-ve-3-kisinin-tutuklulugunun-devamina-karar-verildi/"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Bakan Şimşek'ten emekliye zam mesajı: Enflasyonun epey üzerinde tutacağız",
-      "sum": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılı emekli maaş zammı planlarına dair açıklamalarda bulundu. Şimşek, emekli maaş artış oranlarının enflasyonun epey üzerinde tutulacağını belirtti. Bu düzenlemenin hükümetin öncelikleri arasında ",
-      "d": "2026-12-24",
-      "seri": true
-    },
     {
       "category": "GÜNDEM",
       "source": "TRT Haber",
@@ -389,6 +382,13 @@
       "title": "TUSAŞ KAAN-1'in tarihi uçuşunun perde arkasını paylaştı: ‘Şimdi onlar düşünsün’",
       "sum": "Türk Havacılık ve Uzay Sanayii (TUSAŞ), milli muharip uçak KAAN-1'in seri üretime esas teşkil edecek ilk prototipinin başarılı test uçuşuna ilişkin yeni görüntüler paylaştı. Hazırlık aşamasından kalkışa kadar geçen süreci kapsayan videoda, ",
       "d": "2026-12-25"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Medyascope",
+      "title": "Beykoz Belediyesi davası: Alaattin Köseler ve 3 kişinin tutukluluğunun devamına karar verildi",
+      "sum": "Beykoz Belediyesi davasında, Beykoz Belediye Başkanı Alaattin Köseler'in ve dört kişinin tutukluluğunun devamına karar verildi.",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -439,26 +439,26 @@
       "originals": 1
     },
     "2026-12-25": {
-      "reels": 5,
+      "reels": 6,
       "posts": 6,
       "stories": 8,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-25T18:01:11.798003+03:00",
+  "last_post_iso": "2026-12-25T19:31:12.232492+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "Medyascope",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "breaking_pulse",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "tech_synth",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -514,7 +514,7 @@
     "1500": 1798210871.7993646,
     "1545": 1798213579.1732204,
     "breaking-16": 1798214516.4191408,
-    "1630": 1798129878.422771,
+    "1630": 1798216272.2338667,
     "0700": 1798182067.726596,
     "1700": 1798131718.1979067,
     "1745": 1798134368.1242166,
@@ -542,10 +542,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798044043.0,
-        "feed"
-      ],
       [
         1798045860.1,
         "story"
@@ -801,6 +797,10 @@
       [
         1798213867.3,
         "story"
+      ],
+      [
+        1798216882.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -833,10 +833,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798126762.3,
-        "gök vatanda milli gurur: kaan 1 ilk uçuşunu başarıyla gerçekleştirdi"
-      ],
       [
         1798130551.5,
         "van'da deprem anında nalbur savaş alanına döndü: korku dolu"
@@ -900,16 +896,20 @@
       [
         1798213162.1,
         "pi̇yasalar kapaniş özeti̇"
+      ],
+      [
+        1798216882.8,
+        "beykoz belediyesi davası: alaattin köseler ve 3 kişinin tutukluluğunun devamına karar verildi"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -929,12 +929,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Türk Devletleri Teşkilatı'na ilişkin anlaşmanın onaylanmasının uygun bulunduğuna dair kanun teklifi TBMM'de kabul edildi",
-      "s": "TBMM Genel Kurulunda, Türk Devletleri Teşkilatı Sivil Koruma Mekanizmasının Kurulmasına İlişkin Anlaşmanın Onaylanmasının Uygun Bulunduğuna Dair Kanun Teklifi kabul edildi.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-23",
       "t": "Bakan Fidan, bazı büyükelçilikler için yeni görevleri tebliğ etti",
@@ -1228,6 +1222,12 @@
       "t": "TUSAŞ KAAN-1'in tarihi uçuşunun perde arkasını paylaştı: ‘Şimdi onlar düşünsün’",
       "s": "Türk Havacılık ve Uzay Sanayii (TUSAŞ), milli muharip uçak KAAN-1'in seri üretime esas teşkil edecek ilk prototipinin başarılı test uçuşuna ilişkin yeni görüntüler paylaştı. Hazırlık aşamasından kalkışa kadar geçen süreci kapsayan videoda,",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Beykoz Belediyesi davası: Alaattin Köseler ve 3 kişinin tutukluluğunun devamına karar verildi",
+      "s": "Beykoz Belediyesi davasında, Beykoz Belediye Başkanı Alaattin Köseler'in ve dört kişinin tutukluluğunun devamına karar verildi.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1255,7 +1255,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 93,
+      "publish": 98,
       "other": 16
     }
   },
@@ -1363,9 +1363,9 @@
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 4,
       "s:Cumhuriyet": 2,
-      "g:muhalif": 3,
+      "g:muhalif": 4,
       "s:ShiftDelete": 1,
-      "s:Medyascope": 1,
+      "s:Medyascope": 2,
       "s:TRT Haber": 1,
       "g:kamu": 2,
       "s:Dünya": 3,
@@ -1842,11 +1842,12 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 27,
-        "onay": 20,
-        "engel": 9,
+        "ikinci": 28,
+        "onay": 21,
+        "engel": 10,
         "yeniden": {
-          "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 2
+          "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 2,
+          "try_video_special_reel|1. Ocak-Ekim döneminde 249 şirket iflas etti, 362 bin çal": 1
         }
       }
     },
@@ -1950,6 +1951,11 @@
         "gun": "2026-12-25",
         "grup": "story",
         "baslik": "TUSAŞ KAAN-1'in tarihi uçuşunun perde arkasını paylaştı: ‘Şimdi onlar düşünsün’"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "Beykoz Belediyesi davası: Alaattin Köseler ve 3 kişinin tutukluluğunun devamına karar verildi"
       }
     ],
     "listeler": [],
@@ -1977,10 +1983,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798126778.5,
-        "1936785887758069"
-      ],
       [
         1798130587.3,
         "4777871545873520"
@@ -2040,6 +2042,10 @@
       [
         1798213194.9,
         "2751883151901643"
+      ],
+      [
+        1798216916.8,
+        "2437194140358580"
       ]
     ]
   },
