@@ -75,6 +75,7 @@ from category_desks import desk_review
 from neutral_headline import apply_neutral_title
 import isimsiz
 import ozet_satiri
+import piyasa
 import account_guard
 import deneme_reels
 import kapak
@@ -3916,37 +3917,27 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
     slot = "markets_open" if 9 <= now_tr.hour <= 12 else ("markets_close" if 17 <= now_tr.hour <= 21 else "")
     if mode == "post" and slot:
         if slot not in done:
-            snap = fetch_live_market_snapshot()
-            if snap:
-                prev = data.get("prev_markets", {})
-                rows = []
-                new_prev = dict(prev)
-                for key, label in [("USD", "Dolar/TL"), ("EUR", "Euro/TL"), ("GOLD", "Altın"), ("BIST", "BIST 100")]:
-                    val = snap.get(key)
-                    if val is None:
-                        continue
-                    old_v = prev.get(key)
-                    arrow = "—" if old_v is None or val == old_v else ("▲" if val > old_v else "▼")
-                    new_prev[key] = val
-                    rows.append(f"{arrow} {label:<10} : {val:,.2f}".replace(",", "X").replace(".", ",").replace("X", "."))
-                if rows:
-                    data["prev_markets"] = new_prev
-                    head = "PİYASALAR AÇILIŞ ÖZETİ" if slot == "markets_open" else "PİYASALAR KAPANIŞ ÖZETİ"
-                    build_house_card_image("EKONOMİ ÖZETİ", head, now_tr.strftime("%d.%m.%Y • Güncel Rakamlar"), rows, date_str, POST_IMAGE, is_story=False, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"])
-                    cap = sanitize_and_validate_caption(f"[{head}]\n\n" + "\n".join(rows) + "\n\n@manset.otesi\n#ekonomi #piyasalar #döviz #altın #bist100")
-                    _mk_ok = publish_feed_post(upload_to_imgbb(POST_IMAGE), cap)
-                    if not _mk_ok and (_publish_halted() or _feed_paused()):
-                        # Bu turda başka yayın doğrulandı + soğuma: kart çıkmadı, slot "yapıldı" işaretlenmez
-                        return True
-                    if slot == "markets_open" and data["daily_counts"][today_key].get("stories", 0) < MAX_DAILY_STORIES:
-                        build_house_card_image("PİYASALAR", head, "Yeni post yayında!" if _mk_ok else "Güncel rakamlar", rows, date_str, STORY_IMAGE, is_story=True, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"])
-                        publish_story(upload_to_imgbb(STORY_IMAGE))
-                        data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
-                    done.append(slot)
-                    data["daily_counts"][today_key]["posts"] = data["daily_counts"][today_key].get("posts", 0) + 1
-                    save_posted(data)
-                    write_step_summary("POST - PİYASALAR", head, f"{len(rows)} veri")
+            rows = piyasa.rows(piyasa.fetch(), now_tr)
+            if rows:
+                head = "PİYASALAR AÇILIŞ ÖZETİ" if slot == "markets_open" else "PİYASALAR KAPANIŞ ÖZETİ"
+                build_house_card_image("EKONOMİ ÖZETİ", head, now_tr.strftime("Saat %H:%M itibarıyla"), rows, date_str, POST_IMAGE, is_story=False, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"])
+                cap = sanitize_and_validate_caption(f"[{head}]\n\n" + "\n".join(rows)
+                                                    + "\n\nYatırım tavsiyesi değildir.\n\n@manset.otesi\n#ekonomi #piyasalar #döviz #altın #bist100")
+                _mk_ok = publish_feed_post(upload_to_imgbb(POST_IMAGE), cap)
+                if not _mk_ok and (_publish_halted() or _feed_paused()):
+                    # Bu turda başka yayın doğrulandı + soğuma: kart çıkmadı, slot "yapıldı" işaretlenmez
                     return True
+                if slot == "markets_open" and data["daily_counts"][today_key].get("stories", 0) < MAX_DAILY_STORIES:
+                    build_house_card_image("PİYASALAR", head, "Yeni post yayında!" if _mk_ok else "Güncel rakamlar", rows, date_str, STORY_IMAGE, is_story=True, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"])
+                    publish_story(upload_to_imgbb(STORY_IMAGE))
+                    data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
+                done.append(slot)
+                if _mk_ok:  # 1 haftalık deneme (25.12.2026): 1.01'de normal haberle karşılaştırılacak
+                    data.setdefault("piyasa_deneme", []).append({"d": today_key, "slot": slot, "id": str(_mk_ok)})
+                data["daily_counts"][today_key]["posts"] = data["daily_counts"][today_key].get("posts", 0) + 1
+                save_posted(data)
+                write_step_summary("POST - PİYASALAR", head, f"{len(rows)} veri")
+                return True
 
     # 3. Pazartesi ekonomi takvimi carousel'ı (haftada bir; o hafta <2 olay varsa devreye girmez, normal Post sürer).
     #    Mevcut Post slotunun haberi yerine geçer: Post sayacı normal artar, yayın sayısı değişmez.
