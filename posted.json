@@ -250,16 +250,10 @@
     "https://www.ekonomim.com/ekonomi/uc-sirket-daha-temerrude-dustu-haberi-939875",
     "https://tr.euronews.com/2026/12/25/fizikciler-dunyanin-en-kucuk-yilbasi-agacini-uretti-kuantum-fizigiyle-aydinlaniyor",
     "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-909-9-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4171177",
-    "https://www.trthaber.com/haber/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-967876.html"
+    "https://www.trthaber.com/haber/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-967876.html",
+    "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "ShiftDelete",
-      "title": "Ekşi Sözlük'te veri sızıntısı yaşandı",
-      "sum": "Bir çalışanın oturumu ele geçirilen Ekşi Sözlük'te e-posta adresleri, IP kayıtları ve bazı özel mesajlar sızdı. Parolalara ve ödeme bilgilerine ise erişilmedi.",
-      "d": "2026-12-25"
-    },
     {
       "category": "GÜNDEM",
       "source": "Medyascope",
@@ -396,6 +390,13 @@
       "sum": "Tüketicinin Korunması Hakkında Kanun kapsamındaki idari para cezaları yeniden değerleme oranında artırılarak Ticaret Bakanlığının tebliğleriyle 1 Ocak 2027'den itibaren geçerli olmak üzere Resmi Gazete'de yayımlandı. Kanun ihlalleri, sözleş",
       "d": "2026-12-25",
       "seri": true
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Mersin'de 4 kişilik aile evde ölü bulundu",
+      "sum": "Mersin'in Çamlıyayla ilçesi Körmenlik Mahallesi'nde yaşayan Gün ailesinden haber alamayan yakınları durumu 112 Acil Çağrı Merkezine bildirdi. Eve giren sağlık ve jandarma ekipleri, baba Turgut, anne Elif ile çocukları Mustafa ve Hidayet Gün",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -448,21 +449,21 @@
     "2026-12-25": {
       "reels": 8,
       "posts": 7,
-      "stories": 10,
+      "stories": 11,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-25T22:01:52.373354+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Euronews Türkçe",
-  "last_category": "İLGİNÇ",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "İLGİNÇ"
+    "İLGİNÇ",
+    "GÜNDEM"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -502,7 +503,7 @@
   "daily_report_sent": "2026-12-24",
   "run_slots": {
     "1900": 1798225312.3745203,
-    "1930": 1798140702.2629373,
+    "1930": 1798227101.939124,
     "2010": 1798143083.2943342,
     "2045": 1798145182.3756447,
     "2105": 1798146380.7674973,
@@ -549,10 +550,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798054636.8,
-        "story"
-      ],
       [
         1798059300.8,
         "feed"
@@ -804,6 +801,10 @@
       [
         1798225916.7,
         "feed"
+      ],
+      [
+        1798227655.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -932,12 +933,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "ABD duyurdu: Çin ile ticaret ateşkesi altı ay daha uzatılıyor",
-      "s": "Washington yönetimi, Çin ile 10 Ocak'ta sona ermesi beklenen ticaret ateşkesinin altı ay daha uzatılacağını açıkladı. Yeni süre 10 Temmuz 2027'ye kadar devam ederken gelişmiş çipler ve nadir toprak elementleri üzerindeki gerilim sürüyor.",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-24",
       "t": "İstanbul-Tekirdağ arası 1 saatin altına düşüyor",
@@ -1231,6 +1226,12 @@
       "t": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
       "s": "Tüketicinin Korunması Hakkında Kanun kapsamındaki idari para cezaları yeniden değerleme oranında artırılarak Ticaret Bakanlığının tebliğleriyle 1 Ocak 2027'den itibaren geçerli olmak üzere Resmi Gazete'de yayımlandı. Kanun ihlalleri, sözleş",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Mersin'de 4 kişilik aile evde ölü bulundu",
+      "s": "Mersin'in Çamlıyayla ilçesi Körmenlik Mahallesi'nde yaşayan Gün ailesinden haber alamayan yakınları durumu 112 Acil Çağrı Merkezine bildirdi. Eve giren sağlık ve jandarma ekipleri, baba Turgut, anne Elif ile çocukları Mustafa ve Hidayet Gün",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1258,7 +1259,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 120,
+      "publish": 123,
       "other": 18
     }
   },
@@ -1370,10 +1371,10 @@
       "s:ShiftDelete": 1,
       "s:Medyascope": 2,
       "s:TRT Haber": 1,
-      "g:kamu": 2,
+      "g:kamu": 3,
       "s:Dünya": 3,
       "g:ekonomi": 5,
-      "s:Anadolu Ajansı": 1,
+      "s:Anadolu Ajansı": 2,
       "s:Milliyet": 1,
       "g:ana akım": 3,
       "s:Euronews Türkçe": 2,
@@ -1847,7 +1848,7 @@
       "2026-12-25": {
         "okunamadi": 7,
         "ikinci": 30,
-        "onay": 26,
+        "onay": 27,
         "engel": 11,
         "yeniden": {
           "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 2,
@@ -1986,6 +1987,11 @@
         "gun": "2026-12-25",
         "grup": "akis",
         "baslik": "1. Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödeneceğini açıkladı."
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "story",
+        "baslik": "Mersin'de 4 kişilik aile evde ölü bulundu"
       }
     ],
     "listeler": [],
