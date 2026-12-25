@@ -212,17 +212,11 @@
     "https://shiftdelete.net/eksi-sozluk-veri-sizintisi",
     "https://www.yenisafak.com/gundem/cemil-tugaydan-ozgur-ozele-cevap-ben-olmasam-izmiri-kaybederdiniz-4885966",
     "https://medyascope.tv/2026/12/25/sahte-diploma-davasinda-altinci-durusma-imamoglu-hakim-karsisinda/",
-    "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu-967867.html"
+    "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu-967867.html",
+    "https://www.yenisafak.com/gundem/sekiz-ilde-mali-suc-operasyonu-140-gozalti-55-tutuklama-4885968",
+    "https://www.dunya.com/sektorler/otomotiv/ikinci-el-otomobil-satisinda-yeni-donem-4-ay-sartina-sektorden-destek-haberi-852206"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "Ekonomim",
-      "title": "Devran dönüyor yapay zeka bu 20 mesleği bitiriyor. Bu meslek yüzde 94 yok oldu",
-      "title_orig": "Devran dönüyor yapay zeka bu 20 mesleği bitiriyor! Bu meslek yüzde 94 yok oldu",
-      "sum": "Yapay zekânın hızla gelişmesi iş dünyasında dengeleri değiştiriyor. Bazı meslekler gelecekte önemini kaybetme riskiyle karşı karşıya kalırken, bir mesleğin yüzde 94 oranında gerilemesi dikkat çekti.",
-      "d": "2026-12-24"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -360,6 +354,13 @@
       "title": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik hava saldırılarını sürdürdü",
       "sum": "İsrail uçakları Lübnan'ın güneyindeki Zıbkin Vadisi ile Nebatiye vilayetine bağlı Mifadun beldesini hedef aldı. Mifadun'da bir evin çatısına İsrail'e ait patlayıcı yüklü İHA ile saldırı düzenlendi. 17 Nisan'da yürürlüğe giren ve uzatılan at",
       "d": "2026-12-25"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "İkinci el otomobil satışında yeni dönem: 4 ay şartına sektörden destek",
+      "sum": "İkinci el araç ticaretinde 6 bin kilometre şartı kaldırıldı ve 6 aylık süre 4 aya indirildi. Otomotiv sektörü yeni düzenlemeyi olumlu karşıladı. MASFED Genel Başkanı Aydın Erkoç, yeni düzenlemenin işletmelere ticari esneklik kazandırmasını ",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -412,21 +413,21 @@
     "2026-12-25": {
       "reels": 1,
       "posts": 3,
-      "stories": 4,
+      "stories": 5,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-25T12:45:54.110273+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "DÜNYA",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "EKONOMİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_left",
@@ -471,7 +472,7 @@
     "2105": 1798146380.7674973,
     "breaking-04": 1798171314.950081,
     "0620": 1798179674.4125195,
-    "1045": 1798109184.7286594,
+    "1045": 1798195578.2336702,
     "1100": 1798110115.5273917,
     "1115": 1798110961.2689707,
     "1145": 1798112780.1528404,
@@ -770,6 +771,10 @@
       [
         1798193165.2,
         "feed"
+      ],
+      [
+        1798195873.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -894,12 +899,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Ülke benzinli araç satışına veda etti: Elektrikli otomobil pazarında dengeler değişti",
-      "s": "Avrupa'da elektrikli otomobillere geçiş hız kazanırken Danimarka, otomotiv pazarında dikkat çeken bir başarıya imza attı. Norveç'in ardından elektrikli araç dönüşümünde öne çıkan ülkeler arasına giren Danimarka, 2030 yılı için belirlediği h",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-23",
       "t": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasındaki mütalaada \"KİPTAŞ'a ilişkin eylemler\" anlatıldı",
@@ -1193,6 +1192,12 @@
       "t": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik hava saldırılarını sürdürdü",
       "s": "İsrail uçakları Lübnan'ın güneyindeki Zıbkin Vadisi ile Nebatiye vilayetine bağlı Mifadun beldesini hedef aldı. Mifadun'da bir evin çatısına İsrail'e ait patlayıcı yüklü İHA ile saldırı düzenlendi. 17 Nisan'da yürürlüğe giren ve uzatılan at",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "İkinci el otomobil satışında yeni dönem: 4 ay şartına sektörden destek",
+      "s": "İkinci el araç ticaretinde 6 bin kilometre şartı kaldırıldı ve 6 aylık süre 4 aya indirildi. Otomotiv sektörü yeni düzenlemeyi olumlu karşıladı. MASFED Genel Başkanı Aydın Erkoç, yeni düzenlemenin işletmelere ticari esneklik kazandırmasını",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1220,7 +1225,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 42,
+      "publish": 45,
       "other": 11
     }
   },
@@ -1332,7 +1337,9 @@
       "s:ShiftDelete": 1,
       "s:Medyascope": 1,
       "s:TRT Haber": 1,
-      "g:kamu": 1
+      "g:kamu": 1,
+      "s:Dünya": 1,
+      "g:ekonomi": 1
     }
   },
   "video_specials": {
@@ -1789,9 +1796,9 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 10,
-        "onay": 9,
-        "engel": 1
+        "ikinci": 12,
+        "onay": 10,
+        "engel": 2
       }
     },
     "yayinlar": [
@@ -1839,6 +1846,11 @@
         "gun": "2026-12-25",
         "grup": "akis",
         "baslik": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik hava saldırılarını sürdürdü"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "story",
+        "baslik": "İkinci el otomobil satışında yeni dönem: 4 ay şartına sektörden destek"
       }
     ],
     "listeler": [],
