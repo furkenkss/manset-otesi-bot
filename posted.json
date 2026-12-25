@@ -244,17 +244,10 @@
     "https://www.ekonomim.com/ekonomi/2027de-tuketici-ihlallerine-uygulanacak-cezalar-aciklandi-milyonluk-yaptirimlar-geliyor-haberi-939856",
     "https://www.hurriyet.com.tr/dunya/ukrayna-rusyayi-ateskesi-bozmakla-sucladi-43427080",
     "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-evini-kaybetti-43427061",
-    "https://medyascope.tv/2026/12/25/beykoz-belediyesi-davasi-alaattin-koseler-ve-3-kisinin-tutuklulugunun-devamina-karar-verildi/"
+    "https://medyascope.tv/2026/12/25/beykoz-belediyesi-davasi-alaattin-koseler-ve-3-kisinin-tutuklulugunun-devamina-karar-verildi/",
+    "https://www.ekonomim.com/finans/haberler/borsa/borsa-gunun-ilk-yarisinda-dustu-haberi-939745"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "TRT Haber",
-      "title": "2027 yılı asgari ücreti yüzde 30,08 artışla net 36 bin 521 lira olarak belirlendi",
-      "sum": "2027 yılı asgari ücreti yüzde 30,08 artışla brüt 42 bin 966 lira, net 36 bin 521 lira 10 kuruş olarak belirlendi. Bu artışla birlikte işsizlik maaşı, kıdem tazminatı, GSS primleri, askerlik ve doğum borçlanması ile staj ücretleri gibi birço",
-      "d": "2026-12-24",
-      "seri": true
-    },
     {
       "category": "EKONOMİ",
       "source": "Sabah",
@@ -389,6 +382,13 @@
       "title": "Beykoz Belediyesi davası: Alaattin Köseler ve 3 kişinin tutukluluğunun devamına karar verildi",
       "sum": "Beykoz Belediyesi davasında, Beykoz Belediye Başkanı Alaattin Köseler'in ve dört kişinin tutukluluğunun devamına karar verildi.",
       "d": "2026-12-25"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Borsa günü düşüşle kapattı",
+      "sum": "Borsa İstanbul'da BIST 100 endeksi günü yüzde 0,19 değer kaybederek 11.073,51 puandan tamamladı.",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -441,21 +441,21 @@
     "2026-12-25": {
       "reels": 6,
       "posts": 6,
-      "stories": 8,
+      "stories": 9,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-25T19:31:12.232492+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Medyascope",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_left",
@@ -516,7 +516,7 @@
     "breaking-16": 1798214516.4191408,
     "1630": 1798216272.2338667,
     "0700": 1798182067.726596,
-    "1700": 1798131718.1979067,
+    "1700": 1798218115.1757364,
     "1745": 1798134368.1242166,
     "0815": 1798186575.2610714,
     "breaking-18": 1798135313.6121466,
@@ -542,10 +542,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798045860.1,
-        "story"
-      ],
       [
         1798048320.3,
         "feed"
@@ -801,6 +797,10 @@
       [
         1798216882.8,
         "feed"
+      ],
+      [
+        1798218687.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -929,12 +929,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Bakan Fidan, bazı büyükelçilikler için yeni görevleri tebliğ etti",
-      "s": "Diplomatik kaynaklardan edinilen bilgiye göre, Bakan Fidan, Türkiye'nin dış temsilciliklerinde görev alacak ve büyükelçilik yapacak isimlere yeni görevlerini bildirdi.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-23",
       "t": "60 saniyede ekonomide bugün (23 Aralık 2026)",
@@ -1228,6 +1222,12 @@
       "t": "Beykoz Belediyesi davası: Alaattin Köseler ve 3 kişinin tutukluluğunun devamına karar verildi",
       "s": "Beykoz Belediyesi davasında, Beykoz Belediye Başkanı Alaattin Köseler'in ve dört kişinin tutukluluğunun devamına karar verildi.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Borsa günü düşüşle kapattı",
+      "s": "Borsa İstanbul'da BIST 100 endeksi günü yüzde 0,19 değer kaybederek 11.073,51 puandan tamamladı.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1255,7 +1255,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 98,
+      "publish": 101,
       "other": 16
     }
   },
@@ -1369,12 +1369,13 @@
       "s:TRT Haber": 1,
       "g:kamu": 2,
       "s:Dünya": 3,
-      "g:ekonomi": 3,
+      "g:ekonomi": 4,
       "s:Anadolu Ajansı": 1,
       "s:Milliyet": 1,
       "g:ana akım": 2,
       "s:Euronews Türkçe": 1,
-      "s:Sabah": 1
+      "s:Sabah": 1,
+      "s:Ekonomim": 1
     }
   },
   "video_specials": {
@@ -1842,8 +1843,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 28,
-        "onay": 21,
+        "ikinci": 29,
+        "onay": 22,
         "engel": 10,
         "yeniden": {
           "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 2,
@@ -1956,6 +1957,11 @@
         "gun": "2026-12-25",
         "grup": "akis",
         "baslik": "Beykoz Belediyesi davası: Alaattin Köseler ve 3 kişinin tutukluluğunun devamına karar verildi"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "story",
+        "baslik": "Borsa günü düşüşle kapattı"
       }
     ],
     "listeler": [],
