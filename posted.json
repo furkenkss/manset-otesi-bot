@@ -198,7 +198,13 @@
     "https://www.sozcu.com.tr/yeniden-refah-partisi-ndeki-kavganin-perde-arkasini-anlatti-darp-iddialarina-yanit-verdi-p393499",
     "https://www.sabah.com.tr/ekonomi/asgari-ucret-karari-resmi-gazetede-7729201",
     "https://www.yenisafak.com/ekonomi/asgari-ucret-kararina-iliskin-teblig-resmi-gazetede-4885898",
-    "https://www.dunya.com/ekonomi/asgari-ucret-karari-resmi-gazetede-1-ocakta-yururluge-girecek-haberi-852166"
+    "https://www.dunya.com/ekonomi/asgari-ucret-karari-resmi-gazetede-1-ocakta-yururluge-girecek-haberi-852166",
+    "https://www.yenisafak.com/ekonomi/1-gunluk-donem-basliyor-milyonlari-ilgilendiren-duzenleme-resmi-gazetede-yayimlandi-4885937",
+    "https://www.cumhuriyet.com.tr/ekonomi/ikinci-el-arac-satisinda-yeni-donem-resmi-gazete-de-yayimlandi-2567958",
+    "https://www.trthaber.com/haber/ekonomi/ikinci-el-arac-ticaretinde-6-bin-kilometre-sarti-kaldirildi-967845.html",
+    "https://www.cnnturk.com/turkiye/bilal-erdogan-1putin-ile-gorustu-3512962",
+    "https://www.dunya.com/ekonomi/abd-ile-cin-arasinda-cip-savasi-kizisiyor-trump-imzalayacak-pekin-misilleme-yapacak-haberi-852180",
+    "https://www.dunya.com/gundem/tuketici-hakem-heyetlerine-basvuruda-yeni-donem-sinir-237-bin-lira-oldu-haberi-852178"
   ],
   "today_items": [
     {
@@ -485,7 +491,7 @@
     "breaking-22": 1798149715.6532893,
     "1530": 1798126307.1518812,
     "breaking-06": 1798178516.3008683,
-    "breaking-08": 1798099318.11161,
+    "breaking-08": 1798185720.33385,
     "breaking-10": 1798106523.4496589,
     "breaking-12": 1798113715.8765552,
     "breaking-14": 1798120936.0268562,
@@ -766,7 +772,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798182067.5,
+      "ts": 1798185720.1,
       "usage": 28,
       "total": 100
     },
@@ -1210,7 +1216,7 @@
     },
     "2026-12-25": {
       "publish": 20,
-      "other": 8
+      "other": 9
     }
   },
   "original_content": {
