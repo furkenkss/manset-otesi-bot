@@ -239,16 +239,10 @@
     "https://www.milliyet.com.tr/dunya/son-dakika-papa-14-leodan-dikkat-ceken-noel-mesaji-uyanis-gerekiyor-7794101",
     "https://www.bloomberght.com/brent-petrolde-2027-tahminleri-3798958",
     "https://www.yenisafak.com/dunya/disisleri-bakanligindan-samdaki-bombali-saldiriya-kinama-4886002",
-    "https://www.cumhuriyet.com.tr/turkiye/adreslere-baskin-yapildi-ankara-da-kacak-sigara-operasyonu-4-gozalti-2568087"
+    "https://www.cumhuriyet.com.tr/turkiye/adreslere-baskin-yapildi-ankara-da-kacak-sigara-operasyonu-4-gozalti-2568087",
+    "https://www.yenisafak.com/video/gundem/hazirliktan-kalkisa-kaanin-tarihi-ucusu-tusas-yeni-goruntuleri-paylasti-simdi-onlar-dusunsun-4886060"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sabah",
-      "title": "Başkan Erdoğan, AYM Başkanı İnce’yi kabul etti",
-      "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, Anayasa Mahkemesi Başkanı Muhterem İnce ile Cumhurbaşkanlığı Külliyesi'nde bir araya geldi. Görüşme, Erdoğan Dijital Medya'nın sosyal medya hesabından yapılan paylaşımla duyuruldu.",
-      "d": "2026-12-24"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -385,6 +379,13 @@
       "title": "Adreslere baskın yapıldı... Ankara'da 'kaçak sigara' operasyonu: 4 gözaltı",
       "sum": "Ankara'da kaçak sigara imalatı ve ticaretine yönelik düzenlenen operasyonda 4 şüpheli gözaltına alındı. Şüphelilerin iş yeri ve evlerinde yapılan aramalarda 234 bin 515 adet içi kaçak tütün doldurulmuş makaron, 915 paket kaçak sigara, 400 p",
       "d": "2026-12-25"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "TUSAŞ KAAN-1'in tarihi uçuşunun perde arkasını paylaştı: ‘Şimdi onlar düşünsün’",
+      "sum": "Türk Havacılık ve Uzay Sanayii (TUSAŞ), milli muharip uçak KAAN-1'in seri üretime esas teşkil edecek ilk prototipinin başarılı test uçuşuna ilişkin yeni görüntüler paylaştı. Hazırlık aşamasından kalkışa kadar geçen süreci kapsayan videoda, ",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -437,21 +438,21 @@
     "2026-12-25": {
       "reels": 5,
       "posts": 6,
-      "stories": 7,
+      "stories": 8,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-25T18:01:11.798003+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "zoom_in",
@@ -508,7 +509,7 @@
     "1345": 1798206346.0647297,
     "1415": 1798208203.1342015,
     "1500": 1798210871.7993646,
-    "1545": 1798127179.6085253,
+    "1545": 1798213579.1732204,
     "breaking-16": 1798128117.4487448,
     "1630": 1798129878.422771,
     "0700": 1798182067.726596,
@@ -797,6 +798,10 @@
       [
         1798213162.1,
         "feed"
+      ],
+      [
+        1798213867.3,
+        "story"
       ]
     ],
     "blocks": [],
@@ -925,12 +930,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Kuveyt İçişleri Bakanlığı, ülkede kritik bir tesise yönelik saldırı planının engellendiğini açıkladı",
-      "s": "Kuveyt Enformasyon Bakanlığınca paylaşılan açıklamada, yürütülen yoğun çalışmalar, titiz takip ve uluslararası güvenlik işbirliği sonucunda saldırı planının engellendiği, bir Kuveyt vatandaşının ise kendisine verilen görevi yerine getiremed",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-23",
       "t": "Türk Devletleri Teşkilatı'na ilişkin anlaşmanın onaylanmasının uygun bulunduğuna dair kanun teklifi TBMM'de kabul edildi",
@@ -1224,6 +1223,12 @@
       "t": "Adreslere baskın yapıldı... Ankara'da 'kaçak sigara' operasyonu: 4 gözaltı",
       "s": "Ankara'da kaçak sigara imalatı ve ticaretine yönelik düzenlenen operasyonda 4 şüpheli gözaltına alındı. Şüphelilerin iş yeri ve evlerinde yapılan aramalarda 234 bin 515 adet içi kaçak tütün doldurulmuş makaron, 915 paket kaçak sigara, 400 p",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "TUSAŞ KAAN-1'in tarihi uçuşunun perde arkasını paylaştı: ‘Şimdi onlar düşünsün’",
+      "s": "Türk Havacılık ve Uzay Sanayii (TUSAŞ), milli muharip uçak KAAN-1'in seri üretime esas teşkil edecek ilk prototipinin başarılı test uçuşuna ilişkin yeni görüntüler paylaştı. Hazırlık aşamasından kalkışa kadar geçen süreci kapsayan videoda,",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1251,7 +1256,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 90,
+      "publish": 93,
       "other": 15
     }
   },
@@ -1356,8 +1361,8 @@
       "s:Sabah": 1
     },
     "2026-12-25": {
-      "s:Yeni Şafak": 2,
-      "g:hükümete yakın": 3,
+      "s:Yeni Şafak": 3,
+      "g:hükümete yakın": 4,
       "s:Cumhuriyet": 2,
       "g:muhalif": 3,
       "s:ShiftDelete": 1,
@@ -1838,8 +1843,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 24,
-        "onay": 19,
+        "ikinci": 25,
+        "onay": 20,
         "engel": 7,
         "yeniden": {
           "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 1
@@ -1941,6 +1946,11 @@
         "gun": "2026-12-25",
         "grup": "akis",
         "baslik": "PİYASALAR KAPANIŞ ÖZETİ"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "story",
+        "baslik": "TUSAŞ KAAN-1'in tarihi uçuşunun perde arkasını paylaştı: ‘Şimdi onlar düşünsün’"
       }
     ],
     "listeler": [],
