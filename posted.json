@@ -248,23 +248,11 @@
     "https://www.ekonomim.com/finans/haberler/borsa/borsa-gunun-ilk-yarisinda-dustu-haberi-939745",
     "https://www.sabah.com.tr/gundem/2026/12/25/bakan-kurumdan-deprem-bolgesi-paylasimi-hak-sahibi-gulturk-geldik-kocaman-bir-sehir-yapmislar",
     "https://www.ekonomim.com/ekonomi/uc-sirket-daha-temerrude-dustu-haberi-939875",
-    "https://tr.euronews.com/2026/12/25/fizikciler-dunyanin-en-kucuk-yilbasi-agacini-uretti-kuantum-fizigiyle-aydinlaniyor"
+    "https://tr.euronews.com/2026/12/25/fizikciler-dunyanin-en-kucuk-yilbasi-agacini-uretti-kuantum-fizigiyle-aydinlaniyor",
+    "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-909-9-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4171177",
+    "https://www.trthaber.com/haber/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-967876.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Konya'da 6 katlı binanın kısmen çökmesiyle ilgili 6 şüpheli adliyede",
-      "sum": "Konya'nın Karatay ilçesinde 21 Aralık'ta Talha Apartmanı'nın kısmen çökmesi sonucu 3 kişi hayatını kaybetti, 10 kişi yaralandı. Şüpheliler ifadelerinde suçlamaları kabul etmedi.",
-      "d": "2026-12-25"
-    },
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "Tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı Resmi Gazete'de",
-      "sum": "Türkiye Elektrik Dağıtım A.Ş.'nin enerji nakil hattı projeleri için 10 ilde acele kamulaştırma kararı alındı. 25 Aralık 2026 tarihli Resmi Gazete'de yayımlanan karar kapsamında Aksaray, Aydın, Bolu, Denizli, Düzce, Kırşehir, Kocaeli, Konya,",
-      "d": "2026-12-25"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "ShiftDelete",
@@ -392,6 +380,22 @@
       "title": "Fizikçiler dünyanın en küçük yılbaşı ağacını üretti: Kuantum fiziğiyle aydınlanıyor",
       "sum": "Uluslararası bir araştırma ekibi, yalnızca 39 karbon atomundan oluşan ve yaklaşık bir nanometre boyunda olan \"Christmascene\" adlı yılbaşı ağacı üretti. Portekiz, İsviçre ve Almanya'dan araştırmacıların geliştirdiği bu tek moleküllü yapının ",
       "d": "2026-12-25"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
+      "sum": "Paylaşılan bilgilere göre, hayvan gen kaynakları için 563 milyon 340 bin 140 lira, tasarruflu tarımsal sulama sistemleri için 148 milyon 691 bin 494 lira ve kırsal kalkınma yatırımları için 197 milyon 883 bin 494 lira destek ödemesi yapılac",
+      "d": "2026-12-25",
+      "seri": true
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "TRT Haber",
+      "title": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
+      "sum": "Tüketicinin Korunması Hakkında Kanun kapsamındaki idari para cezaları yeniden değerleme oranında artırılarak Ticaret Bakanlığının tebliğleriyle 1 Ocak 2027'den itibaren geçerli olmak üzere Resmi Gazete'de yayımlandı. Kanun ihlalleri, sözleş",
+      "d": "2026-12-25",
+      "seri": true
     }
   ],
   "daily_counts": {
@@ -442,13 +446,13 @@
       "originals": 1
     },
     "2026-12-25": {
-      "reels": 7,
+      "reels": 8,
       "posts": 7,
       "stories": 10,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-25T20:45:49.285644+03:00",
+  "last_post_iso": "2026-12-25T22:01:52.373354+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
   "last_source": "Euronews Türkçe",
   "last_category": "İLGİNÇ",
@@ -497,7 +501,7 @@
   ],
   "daily_report_sent": "2026-12-24",
   "run_slots": {
-    "1900": 1798138918.7694514,
+    "1900": 1798225312.3745203,
     "1930": 1798140702.2629373,
     "2010": 1798143083.2943342,
     "2045": 1798145182.3756447,
@@ -545,18 +549,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798051466.0,
-        "feed"
-      ],
-      [
-        1798051596.9,
-        "story"
-      ],
-      [
-        1798052889.6,
-        "feed"
-      ],
       [
         1798054636.8,
         "story"
@@ -808,6 +800,10 @@
       [
         1798223147.5,
         "story"
+      ],
+      [
+        1798225916.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -840,10 +836,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798139420.1,
-        "son 24 saatte 4 deprem"
-      ],
       [
         1798145756.2,
         "yarın ne var? 25 aralık cuma"
@@ -907,6 +899,10 @@
       [
         1798221505.5,
         "üç şirket daha temerrüde düştü"
+      ],
+      [
+        1798225916.7,
+        "1. bakan yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödeneceğini açıkladı."
       ]
     ],
     "recent_variants": {
@@ -936,18 +932,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Asgari ücret sonrası fiyat denetimi",
-      "s": "2027 yılı asgari ücretinin belirlenmesinin ardından Ticaret Bakanlığı yetkilileri fahiş fiyat artışı denetimlerine hız verdi. 81 ilde yapılan denetimlerde haksız fiyat artışı yapılıp yapılmadığı etiketler üzerinden inceleniyor. Ticaret Baka",
-      "c": "EKONOMİ"
-    },
-    {
-      "d": "2026-12-24",
-      "t": "Rusya-Ukrayna hattında Noel molası: Ateşkes yürürlüğe girdi",
-      "s": "Rusya ile Ukrayna arasında Noel dolayısıyla ilan edilen geçici ateşkes yürürlüğe girdi. Rusya'nın 26 Aralık'a kadar saldırıları durdurma kararı aldığı cephe hattında Ukrayna da ateşkese uyacağını duyururken, taraflar karşılıklı ihlal uyarıl",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-24",
       "t": "ABD duyurdu: Çin ile ticaret ateşkesi altı ay daha uzatılıyor",
@@ -1235,6 +1219,18 @@
       "t": "Fizikçiler dünyanın en küçük yılbaşı ağacını üretti: Kuantum fiziğiyle aydınlanıyor",
       "s": "Uluslararası bir araştırma ekibi, yalnızca 39 karbon atomundan oluşan ve yaklaşık bir nanometre boyunda olan \"Christmascene\" adlı yılbaşı ağacı üretti. Portekiz, İsviçre ve Almanya'dan araştırmacıların geliştirdiği bu tek moleküllü yapının",
       "c": "İLGİNÇ"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
+      "s": "Paylaşılan bilgilere göre, hayvan gen kaynakları için 563 milyon 340 bin 140 lira, tasarruflu tarımsal sulama sistemleri için 148 milyon 691 bin 494 lira ve kırsal kalkınma yatırımları için 197 milyon 883 bin 494 lira destek ödemesi yapılac",
+      "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
+      "s": "Tüketicinin Korunması Hakkında Kanun kapsamındaki idari para cezaları yeniden değerleme oranında artırılarak Ticaret Bakanlığının tebliğleriyle 1 Ocak 2027'den itibaren geçerli olmak üzere Resmi Gazete'de yayımlandı. Kanun ihlalleri, sözleş",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1262,7 +1258,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 115,
+      "publish": 120,
       "other": 18
     }
   },
@@ -1851,7 +1847,7 @@
       "2026-12-25": {
         "okunamadi": 7,
         "ikinci": 30,
-        "onay": 25,
+        "onay": 26,
         "engel": 11,
         "yeniden": {
           "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 2,
@@ -1985,6 +1981,11 @@
         "gun": "2026-12-25",
         "grup": "story",
         "baslik": "Fizikçiler dünyanın en küçük yılbaşı ağacını üretti: Kuantum fiziğiyle aydınlanıyor"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "1. Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödeneceğini açıkladı."
       }
     ],
     "listeler": [],
@@ -1992,10 +1993,10 @@
   },
   "gunluk_seri": {
     "tries": {
-      "2026-12-24": 1
+      "2026-12-25": 1
     },
-    "no": 3,
-    "last": "2026-12-24",
+    "no": 4,
+    "last": "2026-12-25",
     "recent": [
       "2027 asgari ücrette 3. toplantı başladı: Milyonlarca çalışanın gözü çıkacak rakamda",
       "Sağlık Bakanlığı 8 bin 939 işçi alacak",
@@ -2005,17 +2006,16 @@
       "İkisi de altına bağlı ama sonuç farklı: 500 bin TL'de ayda 51 bin liralık fark oluştu",
       "Bakan Şimşek'ten emekliye zam mesajı: Enflasyonun epey üzerinde tutacağız",
       "2027 yılı asgari ücreti yüzde 30,08 artışla net 36 bin 521 lira olarak belirlendi",
-      "Bakan Işıkhan açıkladı: 5 puanlık prim indiriminin süresi uzatıldı"
+      "Bakan Işıkhan açıkladı: 5 puanlık prim indiriminin süresi uzatıldı",
+      "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
+      "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
+      "Süt sektörü yeni yılda toparlanma bekliyor"
     ]
   },
   "facebook_reels": {
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798139454.0,
-        "2728289374259227"
-      ],
       [
         1798145773.8,
         "2231401584462621"
@@ -2075,6 +2075,10 @@
       [
         1798221524.4,
         "29616535264665023"
+      ],
+      [
+        1798225952.0,
+        "2985614745141805"
       ]
     ]
   },
