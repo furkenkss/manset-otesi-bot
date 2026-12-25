@@ -226,16 +226,16 @@
     "https://www.aa.com.tr/tr/dunya/rusya-ve-ukraynadan-ateskes-ihlali-aciklamalari/4170901",
     "https://www.aa.com.tr/tr/gundem/istanbul-bogazinda-gemi-trafigi-cift-yonlu-askiya-alindi/4171007",
     "https://www.cnnturk.com/turkiye/kreste-korkunc-darp-iddiasi-2-ogretmen-tutuklandi-3513216",
-    "https://www.cumhuriyet.com.tr/turkiye/kreste-cocuklara-siddet-goruntulerin-ardindan-gozaltina-alinan-iki-ogretmen-tutuklandi-2568027"
+    "https://www.cumhuriyet.com.tr/turkiye/kreste-cocuklara-siddet-goruntulerin-ardindan-gozaltina-alinan-iki-ogretmen-tutuklandi-2568027",
+    "https://www.ekonomim.com/gundem/mansur-yavastan-ak-partiye-katilacagi-iddialarina-yanit-geldi-haberi-939846",
+    "https://www.sozcu.com.tr/mansur-yavas-tan-ak-parti-ye-katilacagi-iddialarina-net-yanit-p393689",
+    "https://www.sozcu.com.tr/mansur-yavas-tan-ak-parti-ye-katilacagi-iddialarina-net-yanit-p393689",
+    "https://www.sozcu.com.tr/mansur-yavas-tan-ak-parti-ye-katilacagi-iddialarina-net-yanit-p393689",
+    "https://www.sozcu.com.tr/mansur-yavas-tan-ak-parti-ye-katilacagi-iddialarina-net-yanit-p393689",
+    "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiye-yuzyilini-bilimde-teknolojide-ve-sanayide-tam-bagimsizligin-yuzyili-yapacagiz/4170992",
+    "https://www.dunya.com/ekonomi/sut-sektoru-yeni-yilda-toparlanma-bekliyor-haberi-852221"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "Gazeteci Tuğba Tekerek ve Kaos GL üyelerine tahliye kararı",
-      "sum": "Ankara 27. Asliye Ceza Mahkemesi, LGBTİ+'lara yönelik \"Ailem Güvende\" operasyonları kapsamında tutuklanan gazeteci Tuğba Tekerek ile Kaos GL Yönetim Kurulu üyeleri Nedime Erdoğan, Janset Kalan, Umut Derin ve Baran Çağlar Çetinkaya hakkında ",
-      "d": "2026-12-24"
-    },
     {
       "category": "GÜNDEM",
       "source": "TRT Haber",
@@ -371,6 +371,13 @@
       "title": "Türkiye, Selçuklu ve İlhanlı dönemlerine ait 18 eseri İran’a iade ediyor",
       "sum": "İstanbul'da bir koleksiyonerin başvurusuyla ortaya çıkarılan Selçuklu ve İlhanlı dönemlerine ait 18 tarihî eser İran'a iade ediliyor. Eserlerin İran kökenli olduğu iki ülkenin uzmanlarınca yapılan incelemelerin ardından doğrulandı.",
       "d": "2026-12-25"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Süt sektörü yeni yılda toparlanma bekliyor",
+      "sum": "Ambalajlı Süt ve Süt Ürünleri Sanayicileri Derneği (ASÜD), süt piyasasındaki fiyat hareketleri nedeniyle sektör paydaşlarına sağduyu çağrısı yaptı. Dernek, enflasyonu artıracak spot fiyat uygulamalarına karşı olduklarını belirtti. 2027 yılı",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -422,25 +429,25 @@
     },
     "2026-12-25": {
       "reels": 3,
-      "posts": 4,
+      "posts": 5,
       "stories": 6,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-25T15:31:05.791727+03:00",
+  "last_post_iso": "2026-12-25T16:31:36.546715+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Euronews Türkçe",
-  "last_category": "DÜNYA",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "DÜNYA",
     "EKONOMİ",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "EKONOMİ"
   ],
-  "last_music_style": "morning_bright",
-  "last_motion_style": "pan_left",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -489,7 +496,7 @@
     "0437": 1798173490.4933128,
     "1300": 1798203709.8023129,
     "0530": 1798176660.6514516,
-    "1330": 1798119107.255005,
+    "1330": 1798205497.021418,
     "1345": 1798119953.7591085,
     "1415": 1798121781.9093199,
     "1500": 1798124510.3424623,
@@ -523,14 +530,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798031427.9,
-        "story"
-      ],
-      [
-        1798033023.1,
-        "feed"
-      ],
       [
         1798033985.3,
         "feed"
@@ -782,6 +781,10 @@
       [
         1798202537.0,
         "feed"
+      ],
+      [
+        1798205887.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -792,8 +795,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798201704.8,
-      "usage": 28,
+      "ts": 1798205496.5,
+      "usage": 27,
       "total": 100
     },
     "feed_pauses": [
@@ -877,16 +880,20 @@
       [
         1798202537.0,
         "türkiye, selçuklu ve i̇lhanlı dönemlerine ait 18 eseri i̇ran’a iade ediyor"
+      ],
+      [
+        1798205887.5,
+        "süt sektörü yeni yılda toparlanma bekliyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -906,12 +913,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
-      "s": "OpenAI, yapay zeka modellerinin geliştirilmesi ve kullanıma sunulması sürecinde uyguladığı güvenlik önlemlerine dair yeni detaylar paylaştı. Şirket, yapay zeka modellerinin çıkarım (inference) yaptığı tüm araştırma çalışmalarının onaylanmış",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-23",
       "t": "Bakan Gürlek Marmara Bölgesi milletvekilleri ile bir araya geldi",
@@ -1205,6 +1206,12 @@
       "t": "Türkiye, Selçuklu ve İlhanlı dönemlerine ait 18 eseri İran’a iade ediyor",
       "s": "İstanbul'da bir koleksiyonerin başvurusuyla ortaya çıkarılan Selçuklu ve İlhanlı dönemlerine ait 18 tarihî eser İran'a iade ediliyor. Eserlerin İran kökenli olduğu iki ülkenin uzmanlarınca yapılan incelemelerin ardından doğrulandı.",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Süt sektörü yeni yılda toparlanma bekliyor",
+      "s": "Ambalajlı Süt ve Süt Ürünleri Sanayicileri Derneği (ASÜD), süt piyasasındaki fiyat hareketleri nedeniyle sektör paydaşlarına sağduyu çağrısı yaptı. Dernek, enflasyonu artıracak spot fiyat uygulamalarına karşı olduklarını belirtti. 2027 yılı",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1232,8 +1239,8 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 64,
-      "other": 13
+      "publish": 69,
+      "other": 14
     }
   },
   "original_content": {
@@ -1345,8 +1352,8 @@
       "s:Medyascope": 1,
       "s:TRT Haber": 1,
       "g:kamu": 2,
-      "s:Dünya": 2,
-      "g:ekonomi": 2,
+      "s:Dünya": 3,
+      "g:ekonomi": 3,
       "s:Anadolu Ajansı": 1,
       "s:Milliyet": 1,
       "g:ana akım": 2,
@@ -1818,8 +1825,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 17,
-        "onay": 14,
+        "ikinci": 18,
+        "onay": 15,
         "engel": 5
       }
     },
@@ -1893,6 +1900,11 @@
         "gun": "2026-12-25",
         "grup": "akis",
         "baslik": "Türkiye, Selçuklu ve İlhanlı dönemlerine ait 18 eseri İran’a iade ediyor"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "Süt sektörü yeni yılda toparlanma bekliyor"
       }
     ],
     "listeler": [],
@@ -1979,6 +1991,10 @@
       [
         1798202572.2,
         "4335114290096995"
+      ],
+      [
+        1798205919.7,
+        "1159943330273726"
       ]
     ]
   },
