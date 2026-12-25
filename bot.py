@@ -74,6 +74,7 @@ from media_host import publish_media
 from category_desks import desk_review
 from neutral_headline import apply_neutral_title
 import isimsiz
+import ozet_satiri
 import account_guard
 import deneme_reels
 import kapak
@@ -3854,13 +3855,24 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
         picked = []
         isimsiz.reset_state()
         for c in cands:
-            if any(is_same_topic_within_24h(c["title"], [p["title"]])[0] for p in picked):
+            group = ozet_satiri.topic_group(c["title"])
+            if any(is_same_topic_within_24h(c["title"], [p["title"]])[0] or (group and group == ozet_satiri.topic_group(p["title"]))
+                   for p in picked):
                 continue
             # Tek haber turlarıyla aynı başlık hazırlığı (24.12.2026: kapakta "İşte ... fiyatları" rakamsız çıktı)
             desk_review(c)
             if not isimsiz.apply(c, generate_content):
                 continue
             apply_neutral_title(c)
+            full = isimsiz.full_text(c.get("link", "")) if group == "hava" else ""  # iller yalnız tam metinde olabilir
+            line = (ozet_satiri.content_line(c["title"], c.get("summary", ""), full)
+                    or ozet_satiri.content_line(c["title"], "", full or isimsiz.full_text(c.get("link", ""))))
+            if not line:
+                print(f"[ÖZET] atlandı (verilecek somut bilgi yok): {c['title'][:90]}")
+                continue
+            if line not in c.get("summary", ""):
+                c["summary"] = line
+            c["ozet_satiri"] = line
             picked.append(c)
             if len(picked) == 5:
                 break
@@ -3878,7 +3890,7 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
                 slides.append(sp)
             cap = sanitize_and_validate_caption(
                 f"[GÜNÜN MANŞETLERİ] {now_tr.strftime('%d.%m.%Y')}\n\n"
-                + "\n".join(f"{n}. {p['title']}" for n, p in enumerate(picked, 1))
+                + "\n\n".join(f"{n}. {p['title']}\n{p['ozet_satiri']}" for n, p in enumerate(picked, 1))
                 + "\n\nHangisi sizin için günün en önemli haberi?\n\n"
                 "@manset.otesi\n#gündem #haber #günözeti #ekonomi #türkiye"
             )
@@ -4599,8 +4611,9 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
     # 4. Günün manşetleri: hızlı geçişli geri sayım (her madde ayrı telifsiz klip)
     if (h >= 21 or h <= 2) and "day_list" not in done:
         # Seride çıkan yeni haberler ("seri") aynı gece listede ikinci kez gösterilmez
-        items = [it for it in [x for x in data.get("today_items", []) if not x.get("seri")][-8:] if it.get("title")]
-        items = list({it["title"]: it for it in items}.values())[-5:][::-1]
+        items = [it for it in [x for x in data.get("today_items", []) if not x.get("seri")][-10:] if it.get("title")]
+        items = list({it["title"]: it for it in items}.values())[::-1]
+        items = list({ozet_satiri.topic_group(it["title"]) or it["title"]: it for it in reversed(items)}.values())[::-1][:5]
         if len(items) >= 4:
             done.append("day_list")
             res = video_reels.build_list_reel(
@@ -4608,7 +4621,10 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
                 accent_hex=rgb_to_ffmpeg_hex(ACCENT_RED), data=data, profile="news", synth_wav_fn=_video_synth_wav,
                 queries_for=_list_item_stock_queries)
             if res:
-                cap = ("[GÜNÜN ÖNE ÇIKANLARI]\n\n" + "\n".join(f"{n}. {it['title']}" for n, it in enumerate(items, 1))
+                lines = [ozet_satiri.content_line(it["title"], it.get("sum") or it.get("summary", "")) for it in items]
+                cap = ("[GÜNÜN ÖNE ÇIKANLARI]\n\n" + "\n\n".join(
+                           f"{n}. {it['title']}" + (f"\n{line}" if line else "")
+                           for n, (it, line) in enumerate(zip(items, lines), 1))
                        + "\n\nBugün sizin için en önemli gelişme hangisiydi?\n\n"
                        "@manset.otesi\n#gündem #haber #günözeti #türkiye")
                 if _publish_video_special(data, now_tr, cap, res, "day_list"):
