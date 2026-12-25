@@ -436,7 +436,7 @@
     },
     "2026-12-25": {
       "reels": 5,
-      "posts": 5,
+      "posts": 6,
       "stories": 7,
       "breaking": 2
     }
@@ -480,7 +480,8 @@
     ],
     "2026-12-25": [
       "top5_morning",
-      "markets_open"
+      "markets_open",
+      "markets_close"
     ]
   },
   "token_check_date": "2026-12-25",
@@ -522,7 +523,7 @@
     "breaking-20": 1798142519.1093614,
     "1230": 1798201865.793404,
     "breaking-22": 1798149715.6532893,
-    "1530": 1798126307.1518812,
+    "1530": 1798212701.2632744,
     "breaking-06": 1798178516.3008683,
     "breaking-08": 1798185720.33385,
     "breaking-10": 1798192934.3934965,
@@ -537,10 +538,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798038678.3,
-        "feed"
-      ],
       [
         1798041328.4,
         "story"
@@ -796,6 +793,10 @@
       [
         1798211184.8,
         "feed"
+      ],
+      [
+        1798213162.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -828,10 +829,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798124842.4,
-        "gazeteci tuğba tekerek ve kaos gl üyelerine tahliye kararı"
-      ],
       [
         1798126762.3,
         "gök vatanda milli gurur: kaan 1 ilk uçuşunu başarıyla gerçekleştirdi"
@@ -895,6 +892,10 @@
       [
         1798211184.8,
         "adreslere baskın yapıldı... ankara'da 'kaçak sigara' operasyonu: 4 gözaltı"
+      ],
+      [
+        1798213162.1,
+        "pi̇yasalar kapaniş özeti̇"
       ]
     ],
     "recent_variants": {
@@ -1250,7 +1251,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 85,
+      "publish": 90,
       "other": 15
     }
   },
@@ -1837,8 +1838,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 23,
-        "onay": 18,
+        "ikinci": 24,
+        "onay": 19,
         "engel": 7,
         "yeniden": {
           "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 1
@@ -1935,6 +1936,11 @@
         "gun": "2026-12-25",
         "grup": "akis",
         "baslik": "Adreslere baskın yapıldı... Ankara'da 'kaçak sigara' operasyonu: 4 gözaltı"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "PİYASALAR KAPANIŞ ÖZETİ"
       }
     ],
     "listeler": [],
@@ -1962,10 +1968,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798124879.1,
-        "2383993499053424"
-      ],
       [
         1798126778.5,
         "1936785887758069"
@@ -2025,6 +2027,10 @@
       [
         1798211216.6,
         "1698580178293123"
+      ],
+      [
+        1798213194.9,
+        "2751883151901643"
       ]
     ]
   },
@@ -2050,6 +2056,11 @@
     {
       "d": "2026-12-25",
       "slot": "markets_open",
+      "id": "True"
+    },
+    {
+      "d": "2026-12-25",
+      "slot": "markets_close",
       "id": "True"
     }
   ]
