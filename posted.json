@@ -236,16 +236,11 @@
     "https://www.dunya.com/ekonomi/sut-sektoru-yeni-yilda-toparlanma-bekliyor-haberi-852221",
     "https://www.sabah.com.tr/gundem/2026/12/25/yok-baskani-ozvar-burdurda-mehmet-akif-ersoy-tarihimizin-bizlere-armagan-ettigi-mustesna-sahsiyetlerden-biridir",
     "https://www.cnnturk.com/turkiye/25-aralik-2026-cuma-gununun-son-dakika-onemli-gelismeleri-cnn-turk-16-30-bulteni-3513247",
-    "https://www.milliyet.com.tr/dunya/son-dakika-papa-14-leodan-dikkat-ceken-noel-mesaji-uyanis-gerekiyor-7794101"
+    "https://www.milliyet.com.tr/dunya/son-dakika-papa-14-leodan-dikkat-ceken-noel-mesaji-uyanis-gerekiyor-7794101",
+    "https://www.bloomberght.com/brent-petrolde-2027-tahminleri-3798958",
+    "https://www.yenisafak.com/dunya/disisleri-bakanligindan-samdaki-bombali-saldiriya-kinama-4886002"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "DonanımHaber",
-      "title": "Güney Kore'den 2 tonluk dev insansı robot: 600 kilogram kaldırabiliyor",
-      "sum": "Güney Koreli KNR Systems, ağır sanayi kullanımı için geliştirdiği 2.9 metre boyunda ve 2 ton ağırlığındaki Super Humanoid adlı robotu tanıttı. 23 Aralık'ta sergilenen robot, iki koluyla toplam 600 kilograma kadar yük kaldırabiliyor. Gemi ya",
-      "d": "2026-12-24"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -382,6 +377,13 @@
       "title_orig": "YÖK Başkanı Özvar Burdur'da! 'Mehmet Akif Ersoy, tarihimizin bizlere armağan ettiği müstesna şahsiyetlerden biridir'",
       "sum": "Mehmet Akif Ersoy Üniversitesi Uluslararası Mehmet Akif Ersoy Bilim ve Sanat Ödül Töreni'nin 7'ncisi MAKÜ Yerleşkesi'ndeki otelde gerçekleştirildi. Törene katılan Yükseköğretim Kurulu Başkanı Erol Özvar, Mehmet Akif Ersoy'un tarihin armağan",
       "d": "2026-12-25"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Yeni Şafak",
+      "title": "Dışişleri Bakanlığından Şam’daki bombalı saldırıya kınama",
+      "sum": "Dışişleri Bakanlığı, Suriye'nin başkenti Şam'da 24 Aralık'ta gerçekleştirilen bombalı saldırıyı en güçlü şekilde kınadı. Bakanlık açıklamasında, saldırıda hayatını kaybedenlere başsağlığı, yaralılara acil şifalar dilerken Türkiye'nin Suriye",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -434,21 +436,21 @@
     "2026-12-25": {
       "reels": 4,
       "posts": 5,
-      "stories": 6,
+      "stories": 7,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-25T16:45:46.063748+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Sabah",
-  "last_category": "GÜNDEM",
+  "last_source": "Yeni Şafak",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
@@ -502,7 +504,7 @@
     "0530": 1798176660.6514516,
     "1330": 1798205497.021418,
     "1345": 1798206346.0647297,
-    "1415": 1798121781.9093199,
+    "1415": 1798208203.1342015,
     "1500": 1798124510.3424623,
     "1545": 1798127179.6085253,
     "breaking-16": 1798128117.4487448,
@@ -789,6 +791,10 @@
       [
         1798206760.2,
         "feed"
+      ],
+      [
+        1798208376.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -917,12 +923,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "2026'da çevre ve şehircilik yatırımları 2,3 trilyon lirayı aştı",
-      "s": "Cumhuriyet tarihinin en büyük projesi olarak başlatılan Ev Sahibi Türkiye sloganlı Yüzyılın Konut Projesi kapsamında 500 bin konutun vatandaşlara sunulacağını belirten Cumhurbaşkanı Erdoğan, bu yıl 107 bin konutun inşasının başladığını kayd",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-23",
       "t": "Kırsal kalkınma alanında 157 projeye 2 milyar lira hibe",
@@ -1216,6 +1216,12 @@
       "t": "YÖK Başkanı Özvar, Burdur'da Mehmet Akif Ersoy'u andı",
       "s": "Mehmet Akif Ersoy Üniversitesi Uluslararası Mehmet Akif Ersoy Bilim ve Sanat Ödül Töreni'nin 7'ncisi MAKÜ Yerleşkesi'ndeki otelde gerçekleştirildi. Törene katılan Yükseköğretim Kurulu Başkanı Erol Özvar, Mehmet Akif Ersoy'un tarihin armağan",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Dışişleri Bakanlığından Şam’daki bombalı saldırıya kınama",
+      "s": "Dışişleri Bakanlığı, Suriye'nin başkenti Şam'da 24 Aralık'ta gerçekleştirilen bombalı saldırıyı en güçlü şekilde kınadı. Bakanlık açıklamasında, saldırıda hayatını kaybedenlere başsağlığı, yaralılara acil şifalar dilerken Türkiye'nin Suriye",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -1243,7 +1249,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 77,
+      "publish": 80,
       "other": 14
     }
   },
@@ -1348,8 +1354,8 @@
       "s:Sabah": 1
     },
     "2026-12-25": {
-      "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 2,
+      "s:Yeni Şafak": 2,
+      "g:hükümete yakın": 3,
       "s:Cumhuriyet": 1,
       "g:muhalif": 2,
       "s:ShiftDelete": 1,
@@ -1830,8 +1836,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 21,
-        "onay": 16,
+        "ikinci": 22,
+        "onay": 17,
         "engel": 7,
         "yeniden": {
           "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 1
@@ -1918,6 +1924,11 @@
         "gun": "2026-12-25",
         "grup": "akis",
         "baslik": "YÖK Başkanı Özvar, Burdur'da Mehmet Akif Ersoy'u andı"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "story",
+        "baslik": "Dışişleri Bakanlığından Şam’daki bombalı saldırıya kınama"
       }
     ],
     "listeler": [],
