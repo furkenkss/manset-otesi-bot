@@ -220,17 +220,11 @@
     "https://www.cnnturk.com/ekonomi/gumruksuz-satis-magazalarinda-yeni-donem-esya-sevkiyatinda-memur-refakati-kaldirildi-3513141",
     "https://tr.euronews.com/2026/12/25/avengers-doomsday-gisede-rekor-kirdi-russolarin-cocuk-filmi-savunmasina-tepki",
     "https://www.milliyet.com.tr/teknoloji/telif-davasi-acilan-metanin-sirket-ici-yazismalari-ortaya-cikti-7785288",
-    "https://www.dunya.com/gundem/istanbulda-suruculere-uyari-mahmutbey-yonunde-ulasim-5-saat-duracak-haberi-852212"
+    "https://www.dunya.com/gundem/istanbulda-suruculere-uyari-mahmutbey-yonunde-ulasim-5-saat-duracak-haberi-852212",
+    "https://www.cnnturk.com/video/dunya/lubnan-bu-aksam-karisacak-mi-cnn-turk-beyrutta-hizbullah-ve-hukumet-karsi-karsiya-3513146",
+    "https://tr.euronews.com/2026/12/25/turkiye-selcuklu-ve-ilhanli-donemlerine-ait-18-eseri-irana-iade-ediyor"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Anadolu Ajansı",
-      "title": "24 Aralık 2026 tarihinde ekonomide öne çıkan gelişmeler",
-      "title_orig": "60 saniyede ekonomide bugün (24 Aralık 2026)",
-      "sum": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
-      "d": "2026-12-24"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -366,6 +360,13 @@
       "title": "İstanbul'da sürücülere uyarı: Mahmutbey yönünde ulaşım 5 saat duracak",
       "sum": "İstanbul'da O-3 kara yolunun Mahmutbey istikameti, Bayrampaşa'da yürütülen kavşak çalışmaları sebebiyle 27 Aralık Pazar günü 00.00-05.00 saatleri arasında trafiğe kapatılacak. Ulaşım belirtilen 5 saatlik süre boyunca duracak.",
       "d": "2026-12-25"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Euronews Türkçe",
+      "title": "Türkiye, Selçuklu ve İlhanlı dönemlerine ait 18 eseri İran’a iade ediyor",
+      "sum": "İstanbul'da bir koleksiyonerin başvurusuyla ortaya çıkarılan Selçuklu ve İlhanlı dönemlerine ait 18 tarihî eser İran'a iade ediliyor. Eserlerin İran kökenli olduğu iki ülkenin uzmanlarınca yapılan incelemelerin ardından doğrulandı.",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -416,26 +417,26 @@
       "originals": 1
     },
     "2026-12-25": {
-      "reels": 2,
+      "reels": 3,
       "posts": 4,
       "stories": 6,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-25T14:20:15.381965+03:00",
+  "last_post_iso": "2026-12-25T15:31:05.791727+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Dünya",
-  "last_category": "GÜNDEM",
+  "last_source": "Euronews Türkçe",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "EKONOMİ",
     "GÜNDEM",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "pan_right",
+  "last_music_style": "morning_bright",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -501,7 +502,7 @@
     "0930": 1798191104.8303285,
     "0945": 1798191954.1115825,
     "breaking-20": 1798142519.1093614,
-    "1230": 1798115500.167798,
+    "1230": 1798201865.793404,
     "breaking-22": 1798149715.6532893,
     "1530": 1798126307.1518812,
     "breaking-06": 1798178516.3008683,
@@ -518,10 +519,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798029405.4,
-        "feed"
-      ],
       [
         1798031427.9,
         "story"
@@ -777,6 +774,10 @@
       [
         1798199491.2,
         "story"
+      ],
+      [
+        1798202537.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -809,10 +810,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798115988.7,
-        "devran dönüyor yapay zeka bu 20 mesleği bitiriyor. bu meslek yüzde 94 yok oldu"
-      ],
       [
         1798119738.4,
         "akkuyu'da kritik aşamaya geçiliyor: i̇lk elektrik 2027'de üretilecek"
@@ -872,16 +869,20 @@
       [
         1798198191.4,
         "telif davası açılan meta'nın şirket içi yazışmaları ortaya çıktı"
+      ],
+      [
+        1798202537.0,
+        "türkiye, selçuklu ve i̇lhanlı dönemlerine ait 18 eseri i̇ran’a iade ediyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -901,12 +902,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Belçika, 2027’de İzlanda’ya 6 F-35 savaş uçağı gönderecek",
-      "s": "Belçika Bakanlar Kurulu, 2027 yılı askeri operasyon planını kabul ederek İzlanda’ya 6 F-35 konuşlandırılmasını kararlaştırdı; adım, ABD’nin ilave uçak alımı konusundaki baskılarının gölgesinde atıldı.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-23",
       "t": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
@@ -1200,6 +1195,12 @@
       "t": "İstanbul'da sürücülere uyarı: Mahmutbey yönünde ulaşım 5 saat duracak",
       "s": "İstanbul'da O-3 kara yolunun Mahmutbey istikameti, Bayrampaşa'da yürütülen kavşak çalışmaları sebebiyle 27 Aralık Pazar günü 00.00-05.00 saatleri arasında trafiğe kapatılacak. Ulaşım belirtilen 5 saatlik süre boyunca duracak.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Türkiye, Selçuklu ve İlhanlı dönemlerine ait 18 eseri İran’a iade ediyor",
+      "s": "İstanbul'da bir koleksiyonerin başvurusuyla ortaya çıkarılan Selçuklu ve İlhanlı dönemlerine ait 18 tarihî eser İran'a iade ediliyor. Eserlerin İran kökenli olduğu iki ülkenin uzmanlarınca yapılan incelemelerin ardından doğrulandı.",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -1227,7 +1228,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 59,
+      "publish": 64,
       "other": 13
     }
   },
@@ -1344,7 +1345,8 @@
       "g:ekonomi": 2,
       "s:Anadolu Ajansı": 1,
       "s:Milliyet": 1,
-      "g:ana akım": 1
+      "g:ana akım": 2,
+      "s:Euronews Türkçe": 1
     }
   },
   "video_specials": {
@@ -1812,8 +1814,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 15,
-        "onay": 13,
+        "ikinci": 16,
+        "onay": 14,
         "engel": 2
       }
     },
@@ -1882,6 +1884,11 @@
         "gun": "2026-12-25",
         "grup": "story",
         "baslik": "İstanbul'da sürücülere uyarı: Mahmutbey yönünde ulaşım 5 saat duracak"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "Türkiye, Selçuklu ve İlhanlı dönemlerine ait 18 eseri İran’a iade ediyor"
       }
     ],
     "listeler": [],
@@ -1909,10 +1916,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798116022.2,
-        "1067345189717515"
-      ],
       [
         1798119771.9,
         "2258587511699391"
@@ -1968,6 +1971,10 @@
       [
         1798198223.6,
         "1215934014193937"
+      ],
+      [
+        1798202572.2,
+        "4335114290096995"
       ]
     ]
   },
