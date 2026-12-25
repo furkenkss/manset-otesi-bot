@@ -246,16 +246,10 @@
     "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-evini-kaybetti-43427061",
     "https://medyascope.tv/2026/12/25/beykoz-belediyesi-davasi-alaattin-koseler-ve-3-kisinin-tutuklulugunun-devamina-karar-verildi/",
     "https://www.ekonomim.com/finans/haberler/borsa/borsa-gunun-ilk-yarisinda-dustu-haberi-939745",
-    "https://www.sabah.com.tr/gundem/2026/12/25/bakan-kurumdan-deprem-bolgesi-paylasimi-hak-sahibi-gulturk-geldik-kocaman-bir-sehir-yapmislar"
+    "https://www.sabah.com.tr/gundem/2026/12/25/bakan-kurumdan-deprem-bolgesi-paylasimi-hak-sahibi-gulturk-geldik-kocaman-bir-sehir-yapmislar",
+    "https://www.ekonomim.com/ekonomi/uc-sirket-daha-temerrude-dustu-haberi-939875"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Avrupa borsaları yükselişle kapandı",
-      "sum": "Avrupa borsaları, Noel arifesi nedeniyle kısaltılan işlem gününü yükselişle tamamladı.",
-      "d": "2026-12-24"
-    },
     {
       "category": "EKONOMİ",
       "source": "TRT Haber",
@@ -390,6 +384,13 @@
       "title_orig": "Bakan Kurum’dan deprem bölgesi paylaşımı! Hak sahibi Gültürk: Geldik, kocaman bir şehir yapmışlar",
       "sum": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Gaziantep Kuzeyşehir'de TOKİ tarafından inşa edilen afet konutlarında yaşayan vatandaşların duygu ve düşüncelerini anlattığı görüntüleri paylaştı. Kahramanmaraş depremlerinden etkil",
       "d": "2026-12-25"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Üç şirket daha temerrüde düştü",
+      "sum": "Merkezi Kayıt Kuruluşu, Bulls Yatırım Menkul Değerler, Kayatur Filo Kiralama ve Uşak Seramik'in ihraç ettiği borçlanma araçlarına ilişkin ödemelerin gerçekleştirilemediğini duyurdu. Üç şirket daha temerrüde düştü.",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -440,26 +441,26 @@
       "originals": 1
     },
     "2026-12-25": {
-      "reels": 6,
+      "reels": 7,
       "posts": 7,
       "stories": 9,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-25T20:16:21.330617+03:00",
+  "last_post_iso": "2026-12-25T20:45:49.285644+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Sabah",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "breaking_pulse",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "night_news",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -518,7 +519,7 @@
     "1630": 1798216272.2338667,
     "0700": 1798182067.726596,
     "1700": 1798218115.1757364,
-    "1745": 1798134368.1242166,
+    "1745": 1798220749.2870324,
     "0815": 1798186575.2610714,
     "breaking-18": 1798135313.6121466,
     "0830": 1798187463.636125,
@@ -543,10 +544,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798048320.3,
-        "feed"
-      ],
       [
         1798050252.6,
         "story"
@@ -806,6 +803,10 @@
       [
         1798219355.2,
         "feed"
+      ],
+      [
+        1798221505.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -838,10 +839,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798134709.4,
-        "1. bakan şimşek 2027 emekli maaş zammının enflasyon üzerinde olacağını belirtti. hazine ve maliye bakanı mehmet şimşek, emekli maaş artışlarının hükümetin öncel"
-      ],
       [
         1798139420.1,
         "son 24 saatte 4 deprem"
@@ -905,16 +902,20 @@
       [
         1798219355.2,
         "bakan kurum’dan deprem bölgesi paylaşımı. hak sahibi gültürk: geldik, kocaman bir şehir yapmışlar"
+      ],
+      [
+        1798221505.5,
+        "üç şirket daha temerrüde düştü"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -934,12 +935,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi",
-      "s": "Tutuklanmasının ardından görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi. Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi Medyascope",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-23",
       "t": "Avrupa borsaları günü yükselişle kapattı",
@@ -1233,6 +1228,12 @@
       "t": "Bakan Kurum’dan deprem bölgesi paylaşımı. Hak sahibi Gültürk: Geldik, kocaman bir şehir yapmışlar",
       "s": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Gaziantep Kuzeyşehir'de TOKİ tarafından inşa edilen afet konutlarında yaşayan vatandaşların duygu ve düşüncelerini anlattığı görüntüleri paylaştı. Kahramanmaraş depremlerinden etkil",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Üç şirket daha temerrüde düştü",
+      "s": "Merkezi Kayıt Kuruluşu, Bulls Yatırım Menkul Değerler, Kayatur Filo Kiralama ve Uşak Seramik'in ihraç ettiği borçlanma araçlarına ilişkin ödemelerin gerçekleştirilemediğini duyurdu. Üç şirket daha temerrüde düştü.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1260,7 +1261,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 106,
+      "publish": 112,
       "other": 17
     }
   },
@@ -1374,13 +1375,13 @@
       "s:TRT Haber": 1,
       "g:kamu": 2,
       "s:Dünya": 3,
-      "g:ekonomi": 4,
+      "g:ekonomi": 5,
       "s:Anadolu Ajansı": 1,
       "s:Milliyet": 1,
       "g:ana akım": 2,
       "s:Euronews Türkçe": 1,
       "s:Sabah": 2,
-      "s:Ekonomim": 1
+      "s:Ekonomim": 2
     }
   },
   "video_specials": {
@@ -1849,11 +1850,12 @@
       "2026-12-25": {
         "okunamadi": 7,
         "ikinci": 30,
-        "onay": 23,
-        "engel": 10,
+        "onay": 24,
+        "engel": 11,
         "yeniden": {
           "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 2,
-          "try_video_special_reel|1. Ocak-Ekim döneminde 249 şirket iflas etti, 362 bin çal": 1
+          "try_video_special_reel|1. Ocak-Ekim döneminde 249 şirket iflas etti, 362 bin çal": 1,
+          "try_video_special_reel|1. Bakan Yumaklı, çiftçilere 909,9 milyon lira destek öde": 1
         }
       }
     },
@@ -1972,6 +1974,11 @@
         "gun": "2026-12-25",
         "grup": "akis",
         "baslik": "Bakan Kurum’dan deprem bölgesi paylaşımı. Hak sahibi Gültürk: Geldik, kocaman bir şehir yapmışlar"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "Üç şirket daha temerrüde düştü"
       }
     ],
     "listeler": [],
@@ -1999,10 +2006,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798134742.4,
-        "2444933649378742"
-      ],
       [
         1798139454.0,
         "2728289374259227"
@@ -2062,6 +2065,10 @@
       [
         1798219390.6,
         "1136183242735588"
+      ],
+      [
+        1798221524.4,
+        "29616535264665023"
       ]
     ]
   },
