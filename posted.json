@@ -247,16 +247,10 @@
     "https://medyascope.tv/2026/12/25/beykoz-belediyesi-davasi-alaattin-koseler-ve-3-kisinin-tutuklulugunun-devamina-karar-verildi/",
     "https://www.ekonomim.com/finans/haberler/borsa/borsa-gunun-ilk-yarisinda-dustu-haberi-939745",
     "https://www.sabah.com.tr/gundem/2026/12/25/bakan-kurumdan-deprem-bolgesi-paylasimi-hak-sahibi-gulturk-geldik-kocaman-bir-sehir-yapmislar",
-    "https://www.ekonomim.com/ekonomi/uc-sirket-daha-temerrude-dustu-haberi-939875"
+    "https://www.ekonomim.com/ekonomi/uc-sirket-daha-temerrude-dustu-haberi-939875",
+    "https://tr.euronews.com/2026/12/25/fizikciler-dunyanin-en-kucuk-yilbasi-agacini-uretti-kuantum-fizigiyle-aydinlaniyor"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "TRT Haber",
-      "title": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
-      "sum": "BDDK, kredi kartı limitlerinin kullanılmayan kısımlarının azaltılmasına yönelik hükümleri iptal etti. Basel III standartlarına uyum kapsamında, bireysel kredi kartı limitlerinin kullanılmayan kısımlarına yüzde 10 kredi dönüşüm oranı uygulan",
-      "d": "2026-12-24"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -391,6 +385,13 @@
       "title": "Üç şirket daha temerrüde düştü",
       "sum": "Merkezi Kayıt Kuruluşu, Bulls Yatırım Menkul Değerler, Kayatur Filo Kiralama ve Uşak Seramik'in ihraç ettiği borçlanma araçlarına ilişkin ödemelerin gerçekleştirilemediğini duyurdu. Üç şirket daha temerrüde düştü.",
       "d": "2026-12-25"
+    },
+    {
+      "category": "İLGİNÇ",
+      "source": "Euronews Türkçe",
+      "title": "Fizikçiler dünyanın en küçük yılbaşı ağacını üretti: Kuantum fiziğiyle aydınlanıyor",
+      "sum": "Uluslararası bir araştırma ekibi, yalnızca 39 karbon atomundan oluşan ve yaklaşık bir nanometre boyunda olan \"Christmascene\" adlı yılbaşı ağacı üretti. Portekiz, İsviçre ve Almanya'dan araştırmacıların geliştirdiği bu tek moleküllü yapının ",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -443,21 +444,21 @@
     "2026-12-25": {
       "reels": 7,
       "posts": 7,
-      "stories": 9,
+      "stories": 10,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-25T20:45:49.285644+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "Euronews Türkçe",
+  "last_category": "İLGİNÇ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "İLGİNÇ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -523,7 +524,7 @@
     "0815": 1798186575.2610714,
     "breaking-18": 1798221724.0860915,
     "0830": 1798187463.636125,
-    "1815": 1798136180.6905797,
+    "1815": 1798222573.8497503,
     "0930": 1798191104.8303285,
     "0945": 1798191954.1115825,
     "breaking-20": 1798142519.1093614,
@@ -544,10 +545,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798050252.6,
-        "story"
-      ],
       [
         1798051466.0,
         "feed"
@@ -807,6 +804,10 @@
       [
         1798221505.5,
         "feed"
+      ],
+      [
+        1798223147.5,
+        "story"
       ]
     ],
     "blocks": [],
@@ -935,12 +936,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Avrupa borsaları günü yükselişle kapattı",
-      "s": "Teknoloji ve finans şirketlerinin öncülüğünde Avrupa borsaları günü yükselişle tamamladı.",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-24",
       "t": "Asgari ücret sonrası fiyat denetimi",
@@ -1234,6 +1229,12 @@
       "t": "Üç şirket daha temerrüde düştü",
       "s": "Merkezi Kayıt Kuruluşu, Bulls Yatırım Menkul Değerler, Kayatur Filo Kiralama ve Uşak Seramik'in ihraç ettiği borçlanma araçlarına ilişkin ödemelerin gerçekleştirilemediğini duyurdu. Üç şirket daha temerrüde düştü.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Fizikçiler dünyanın en küçük yılbaşı ağacını üretti: Kuantum fiziğiyle aydınlanıyor",
+      "s": "Uluslararası bir araştırma ekibi, yalnızca 39 karbon atomundan oluşan ve yaklaşık bir nanometre boyunda olan \"Christmascene\" adlı yılbaşı ağacı üretti. Portekiz, İsviçre ve Almanya'dan araştırmacıların geliştirdiği bu tek moleküllü yapının",
+      "c": "İLGİNÇ"
     }
   ],
   "meta_api_calls": {
@@ -1261,7 +1262,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 112,
+      "publish": 115,
       "other": 17
     }
   },
@@ -1378,8 +1379,8 @@
       "g:ekonomi": 5,
       "s:Anadolu Ajansı": 1,
       "s:Milliyet": 1,
-      "g:ana akım": 2,
-      "s:Euronews Türkçe": 1,
+      "g:ana akım": 3,
+      "s:Euronews Türkçe": 2,
       "s:Sabah": 2,
       "s:Ekonomim": 2
     }
@@ -1850,7 +1851,7 @@
       "2026-12-25": {
         "okunamadi": 7,
         "ikinci": 30,
-        "onay": 24,
+        "onay": 25,
         "engel": 11,
         "yeniden": {
           "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 2,
@@ -1979,6 +1980,11 @@
         "gun": "2026-12-25",
         "grup": "akis",
         "baslik": "Üç şirket daha temerrüde düştü"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "story",
+        "baslik": "Fizikçiler dünyanın en küçük yılbaşı ağacını üretti: Kuantum fiziğiyle aydınlanıyor"
       }
     ],
     "listeler": [],
