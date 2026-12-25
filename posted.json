@@ -222,7 +222,11 @@
     "https://www.milliyet.com.tr/teknoloji/telif-davasi-acilan-metanin-sirket-ici-yazismalari-ortaya-cikti-7785288",
     "https://www.dunya.com/gundem/istanbulda-suruculere-uyari-mahmutbey-yonunde-ulasim-5-saat-duracak-haberi-852212",
     "https://www.cnnturk.com/video/dunya/lubnan-bu-aksam-karisacak-mi-cnn-turk-beyrutta-hizbullah-ve-hukumet-karsi-karsiya-3513146",
-    "https://tr.euronews.com/2026/12/25/turkiye-selcuklu-ve-ilhanli-donemlerine-ait-18-eseri-irana-iade-ediyor"
+    "https://tr.euronews.com/2026/12/25/turkiye-selcuklu-ve-ilhanli-donemlerine-ait-18-eseri-irana-iade-ediyor",
+    "https://www.aa.com.tr/tr/dunya/rusya-ve-ukraynadan-ateskes-ihlali-aciklamalari/4170901",
+    "https://www.aa.com.tr/tr/gundem/istanbul-bogazinda-gemi-trafigi-cift-yonlu-askiya-alindi/4171007",
+    "https://www.cnnturk.com/turkiye/kreste-korkunc-darp-iddiasi-2-ogretmen-tutuklandi-3513216",
+    "https://www.cumhuriyet.com.tr/turkiye/kreste-cocuklara-siddet-goruntulerin-ardindan-gozaltina-alinan-iki-ogretmen-tutuklandi-2568027"
   ],
   "today_items": [
     {
@@ -483,7 +487,7 @@
     "1115": 1798197615.3834774,
     "1145": 1798199175.937439,
     "0437": 1798173490.4933128,
-    "1300": 1798117324.3748534,
+    "1300": 1798203709.8023129,
     "0530": 1798176660.6514516,
     "1330": 1798119107.255005,
     "1345": 1798119953.7591085,
@@ -1814,9 +1818,9 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 16,
+        "ikinci": 17,
         "onay": 14,
-        "engel": 2
+        "engel": 5
       }
     },
     "yayinlar": [
