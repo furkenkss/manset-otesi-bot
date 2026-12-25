@@ -211,16 +211,10 @@
     "https://www.cumhuriyet.com.tr/ekonomi/tapu-sahiplerini-ilgilendiriyor-10-ilde-acele-kamulastirma-karari-resmi-gazete-de-2567988",
     "https://shiftdelete.net/eksi-sozluk-veri-sizintisi",
     "https://www.yenisafak.com/gundem/cemil-tugaydan-ozgur-ozele-cevap-ben-olmasam-izmiri-kaybederdiniz-4885966",
-    "https://medyascope.tv/2026/12/25/sahte-diploma-davasinda-altinci-durusma-imamoglu-hakim-karsisinda/"
+    "https://medyascope.tv/2026/12/25/sahte-diploma-davasinda-altinci-durusma-imamoglu-hakim-karsisinda/",
+    "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu-967867.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
-      "sum": "TCMB, haftalık para ve banka istatistiklerini açıkladı. Buna göre, 18 Aralık itibarıyla Merkez Bankasının brüt döviz rezervleri 382 milyon dolar artarak 57 milyar 78 milyon dolara çıktı. Brüt döviz rezervleri, 11 Aralık'ta 56 milyar 696 mil",
-      "d": "2026-12-24"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "Ekonomim",
@@ -359,6 +353,13 @@
       "title": "“Sahte diploma” davasında altıncı duruşma: 29 Ocak 2027’ye ertelendi",
       "sum": "İBB Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu'nun yargılandığı sahte diploma davasının altıncı duruşması görüldü. Dava 29 Ocak 2027 tarihine ertelendi.",
       "d": "2026-12-25"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "TRT Haber",
+      "title": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik hava saldırılarını sürdürdü",
+      "sum": "İsrail uçakları Lübnan'ın güneyindeki Zıbkin Vadisi ile Nebatiye vilayetine bağlı Mifadun beldesini hedef aldı. Mifadun'da bir evin çatısına İsrail'e ait patlayıcı yüklü İHA ile saldırı düzenlendi. 17 Nisan'da yürürlüğe giren ve uzatılan at",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -412,20 +413,20 @@
       "reels": 1,
       "posts": 3,
       "stories": 4,
-      "breaking": 1
+      "breaking": 2
     }
   },
   "last_post_iso": "2026-12-25T12:45:54.110273+03:00",
-  "last_breaking_iso": "2026-12-25T12:02:05.487323+03:00",
-  "last_source": "Medyascope",
-  "last_category": "GÜNDEM",
+  "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
+  "last_source": "TRT Haber",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "EKONOMİ",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_left",
@@ -499,7 +500,7 @@
     "1530": 1798126307.1518812,
     "breaking-06": 1798178516.3008683,
     "breaking-08": 1798185720.33385,
-    "breaking-10": 1798106523.4496589,
+    "breaking-10": 1798192934.3934965,
     "breaking-12": 1798113715.8765552,
     "breaking-14": 1798120936.0268562,
     "1715": 1798132578.016329,
@@ -765,6 +766,10 @@
       [
         1798192347.2,
         "feed"
+      ],
+      [
+        1798193165.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -775,7 +780,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798189325.5,
+      "ts": 1798192934.0,
       "usage": 27,
       "total": 100
     },
@@ -797,10 +802,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798106011.9,
-        "borsa i̇stanbul güne yükselişle başladı: bist 100 endeksi 11 bin puanı aştı"
-      ],
       [
         1798110648.0,
         "kobi̇'ler ihracatın yüzde 33,8'ini gerçekleştirdi: 2025 verileri açıklandı"
@@ -860,6 +861,10 @@
       [
         1798192347.2,
         "“sahte diploma” davasında altıncı duruşma: 29 ocak 2027’ye ertelendi"
+      ],
+      [
+        1798193165.2,
+        "i̇şgalci i̇srail ordusu ateşkese rağmen lübnan'ın güneyine yönelik hava saldırılarını sürdürdü"
       ]
     ],
     "recent_variants": {
@@ -876,7 +881,8 @@
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
-        "Günün özeti için @manset.otesi'yi takip et."
+        "Günün özeti için @manset.otesi'yi takip et.",
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -888,12 +894,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Bursa'da okula kesici aletlerle girmeye çalışan öğrenci tutuklandı",
-      "s": "Yıldırım ilçesinde beline bantladığı bıçaklar ve çantasındaki satırla ilkokula girmeye çalışan 14 yaşındaki lise öğrencisi A.U., okul güvenlik görevlisinin müdahalesiyle yakalandı. Polis ekiplerince gözaltına alınan öğrenci, çıkarıldığı mah",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-23",
       "t": "Ülke benzinli araç satışına veda etti: Elektrikli otomobil pazarında dengeler değişti",
@@ -1187,6 +1187,12 @@
       "t": "“Sahte diploma” davasında altıncı duruşma: 29 Ocak 2027’ye ertelendi",
       "s": "İBB Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu'nun yargılandığı sahte diploma davasının altıncı duruşması görüldü. Dava 29 Ocak 2027 tarihine ertelendi.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik hava saldırılarını sürdürdü",
+      "s": "İsrail uçakları Lübnan'ın güneyindeki Zıbkin Vadisi ile Nebatiye vilayetine bağlı Mifadun beldesini hedef aldı. Mifadun'da bir evin çatısına İsrail'e ait patlayıcı yüklü İHA ile saldırı düzenlendi. 17 Nisan'da yürürlüğe giren ve uzatılan at",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -1214,8 +1220,8 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 37,
-      "other": 10
+      "publish": 42,
+      "other": 11
     }
   },
   "original_content": {
@@ -1324,7 +1330,9 @@
       "s:Cumhuriyet": 1,
       "g:muhalif": 2,
       "s:ShiftDelete": 1,
-      "s:Medyascope": 1
+      "s:Medyascope": 1,
+      "s:TRT Haber": 1,
+      "g:kamu": 1
     }
   },
   "video_specials": {
@@ -1781,8 +1789,9 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 8,
-        "onay": 8
+        "ikinci": 10,
+        "onay": 9,
+        "engel": 1
       }
     },
     "yayinlar": [
@@ -1825,6 +1834,11 @@
         "gun": "2026-12-25",
         "grup": "akis",
         "baslik": "“Sahte diploma” davasında altıncı duruşma: 29 Ocak 2027’ye ertelendi"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik hava saldırılarını sürdürdü"
       }
     ],
     "listeler": [],
@@ -1852,10 +1866,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798106029.1,
-        "3160045274331348"
-      ],
       [
         1798110681.7,
         "1903503704403634"
@@ -1911,6 +1921,10 @@
       [
         1798192379.2,
         "1531826445537671"
+      ],
+      [
+        1798193199.5,
+        "1160992109877128"
       ]
     ]
   },
