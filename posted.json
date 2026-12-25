@@ -214,16 +214,10 @@
     "https://medyascope.tv/2026/12/25/sahte-diploma-davasinda-altinci-durusma-imamoglu-hakim-karsisinda/",
     "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu-967867.html",
     "https://www.yenisafak.com/gundem/sekiz-ilde-mali-suc-operasyonu-140-gozalti-55-tutuklama-4885968",
-    "https://www.dunya.com/sektorler/otomotiv/ikinci-el-otomobil-satisinda-yeni-donem-4-ay-sartina-sektorden-destek-haberi-852206"
+    "https://www.dunya.com/sektorler/otomotiv/ikinci-el-otomobil-satisinda-yeni-donem-4-ay-sartina-sektorden-destek-haberi-852206",
+    "https://www.aa.com.tr/tr/ekonomi/corendon-airlines-2027de-hava-koprusunu-yeni-hatlarla-genisletecek/4170723"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Hürriyet",
-      "title": "Rusya peşlerindeydi: 3 isim Antalya'da yakalandı",
-      "sum": "İçişleri Bakanlığı'ndan yapılan açıklamaya göre Rusya adli makamlarınca kırmızı bültenle uluslararası seviyede aranan Albina Agaigeldieva ile difüzyonla uluslararası seviyede aranan İrina Khartaniuk ve Andrei Khartaniuk isimli şahıslar Anta",
-      "d": "2026-12-24"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -361,6 +355,13 @@
       "title": "İkinci el otomobil satışında yeni dönem: 4 ay şartına sektörden destek",
       "sum": "İkinci el araç ticaretinde 6 bin kilometre şartı kaldırıldı ve 6 aylık süre 4 aya indirildi. Otomotiv sektörü yeni düzenlemeyi olumlu karşıladı. MASFED Genel Başkanı Aydın Erkoç, yeni düzenlemenin işletmelere ticari esneklik kazandırmasını ",
       "d": "2026-12-25"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Corendon Airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek",
+      "sum": "Corendon Airlines, 2027 yaz sezonunda uçuş ağını genişletmeyi planlıyor. Şirket, Almanya'dan Varna ve Burgaz'a, İstanbul'dan ise Köln ve Düsseldorf'a yeni seferler düzenleyecek. Plan, mevcut kaynakların daha etkin kullanılması hedefiyle haz",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -412,25 +413,25 @@
     },
     "2026-12-25": {
       "reels": 1,
-      "posts": 3,
+      "posts": 4,
       "stories": 5,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-25T12:45:54.110273+03:00",
+  "last_post_iso": "2026-12-25T14:02:00.645887+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "pan_left",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -473,7 +474,7 @@
     "breaking-04": 1798171314.950081,
     "0620": 1798179674.4125195,
     "1045": 1798195578.2336702,
-    "1100": 1798110115.5273917,
+    "1100": 1798196520.6471536,
     "1115": 1798110961.2689707,
     "1145": 1798112780.1528404,
     "0437": 1798173490.4933128,
@@ -512,10 +513,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798023160.2,
-        "story"
-      ],
       [
         1798024361.4,
         "feed"
@@ -775,6 +772,10 @@
       [
         1798195873.4,
         "story"
+      ],
+      [
+        1798196939.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -870,16 +871,20 @@
       [
         1798193165.2,
         "i̇şgalci i̇srail ordusu ateşkese rağmen lübnan'ın güneyine yönelik hava saldırılarını sürdürdü"
+      ],
+      [
+        1798196939.9,
+        "corendon airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -899,12 +904,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasındaki mütalaada \"KİPTAŞ'a ilişkin eylemler\" anlatıldı",
-      "s": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin davanın mütalaasında, İBB iştiraki KİPTAŞ bünyesindeki konut projelerinin satış ve devir işlemleri ile bir taşınmazın tahliye sürecine ilişkin rüşvet, irtikap ve nüfuz ticareti eylemleri anlatıld",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-23",
       "t": "İkisi de altına bağlı ama sonuç farklı: 500 bin TL'de ayda 51 bin liralık fark oluştu",
@@ -1198,6 +1197,12 @@
       "t": "İkinci el otomobil satışında yeni dönem: 4 ay şartına sektörden destek",
       "s": "İkinci el araç ticaretinde 6 bin kilometre şartı kaldırıldı ve 6 aylık süre 4 aya indirildi. Otomotiv sektörü yeni düzenlemeyi olumlu karşıladı. MASFED Genel Başkanı Aydın Erkoç, yeni düzenlemenin işletmelere ticari esneklik kazandırmasını",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Corendon Airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek",
+      "s": "Corendon Airlines, 2027 yaz sezonunda uçuş ağını genişletmeyi planlıyor. Şirket, Almanya'dan Varna ve Burgaz'a, İstanbul'dan ise Köln ve Düsseldorf'a yeni seferler düzenleyecek. Plan, mevcut kaynakların daha etkin kullanılması hedefiyle haz",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1225,7 +1230,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 45,
+      "publish": 51,
       "other": 11
     }
   },
@@ -1337,9 +1342,10 @@
       "s:ShiftDelete": 1,
       "s:Medyascope": 1,
       "s:TRT Haber": 1,
-      "g:kamu": 1,
+      "g:kamu": 2,
       "s:Dünya": 1,
-      "g:ekonomi": 1
+      "g:ekonomi": 1,
+      "s:Anadolu Ajansı": 1
     }
   },
   "video_specials": {
@@ -1796,8 +1802,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 12,
-        "onay": 10,
+        "ikinci": 13,
+        "onay": 11,
         "engel": 2
       }
     },
@@ -1851,6 +1857,11 @@
         "gun": "2026-12-25",
         "grup": "story",
         "baslik": "İkinci el otomobil satışında yeni dönem: 4 ay şartına sektörden destek"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "Corendon Airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek"
       }
     ],
     "listeler": [],
@@ -1937,6 +1948,10 @@
       [
         1798193199.5,
         "1160992109877128"
+      ],
+      [
+        1798196958.7,
+        "1500747372026103"
       ]
     ]
   },
