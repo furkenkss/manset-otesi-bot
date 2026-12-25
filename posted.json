@@ -245,17 +245,10 @@
     "https://www.hurriyet.com.tr/dunya/ukrayna-rusyayi-ateskesi-bozmakla-sucladi-43427080",
     "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-evini-kaybetti-43427061",
     "https://medyascope.tv/2026/12/25/beykoz-belediyesi-davasi-alaattin-koseler-ve-3-kisinin-tutuklulugunun-devamina-karar-verildi/",
-    "https://www.ekonomim.com/finans/haberler/borsa/borsa-gunun-ilk-yarisinda-dustu-haberi-939745"
+    "https://www.ekonomim.com/finans/haberler/borsa/borsa-gunun-ilk-yarisinda-dustu-haberi-939745",
+    "https://www.sabah.com.tr/gundem/2026/12/25/bakan-kurumdan-deprem-bolgesi-paylasimi-hak-sahibi-gulturk-geldik-kocaman-bir-sehir-yapmislar"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Sabah",
-      "title": "Bakan Işıkhan açıkladı: 5 puanlık prim indiriminin süresi uzatıldı",
-      "sum": "Karar Resmi Gazete'de yayımlandı. Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 1 Ocak 2027 itibarıyla sigortalı başına aylık 2 bin 148 lira 30 kuruş ile 19 bin 334 lira 70 kuruş arasında indirim sağlanacağını açıkladı.",
-      "d": "2026-12-24",
-      "seri": true
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -389,6 +382,14 @@
       "title": "Borsa günü düşüşle kapattı",
       "sum": "Borsa İstanbul'da BIST 100 endeksi günü yüzde 0,19 değer kaybederek 11.073,51 puandan tamamladı.",
       "d": "2026-12-25"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sabah",
+      "title": "Bakan Kurum’dan deprem bölgesi paylaşımı. Hak sahibi Gültürk: Geldik, kocaman bir şehir yapmışlar",
+      "title_orig": "Bakan Kurum’dan deprem bölgesi paylaşımı! Hak sahibi Gültürk: Geldik, kocaman bir şehir yapmışlar",
+      "sum": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Gaziantep Kuzeyşehir'de TOKİ tarafından inşa edilen afet konutlarında yaşayan vatandaşların duygu ve düşüncelerini anlattığı görüntüleri paylaştı. Kahramanmaraş depremlerinden etkil",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -440,25 +441,25 @@
     },
     "2026-12-25": {
       "reels": 6,
-      "posts": 6,
+      "posts": 7,
       "stories": 9,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-25T19:31:12.232492+03:00",
+  "last_post_iso": "2026-12-25T20:16:21.330617+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "Sabah",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "tech_synth",
-  "last_motion_style": "pan_left",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -533,7 +534,7 @@
     "breaking-10": 1798192934.3934965,
     "breaking-12": 1798200153.8575387,
     "breaking-14": 1798207310.5851564,
-    "1715": 1798132578.016329,
+    "1715": 1798218981.7432818,
     "0730": 1798183909.798632,
     "0900": 1798189326.0564103,
     "1840": 1798137678.7569616,
@@ -801,6 +802,10 @@
       [
         1798218687.6,
         "story"
+      ],
+      [
+        1798219355.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -811,7 +816,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798214516.0,
+      "ts": 1798218981.3,
       "usage": 27,
       "total": 100
     },
@@ -833,10 +838,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798130551.5,
-        "van'da deprem anında nalbur savaş alanına döndü: korku dolu"
-      ],
       [
         1798134709.4,
         "1. bakan şimşek 2027 emekli maaş zammının enflasyon üzerinde olacağını belirtti. hazine ve maliye bakanı mehmet şimşek, emekli maaş artışlarının hükümetin öncel"
@@ -900,6 +901,10 @@
       [
         1798216882.8,
         "beykoz belediyesi davası: alaattin köseler ve 3 kişinin tutukluluğunun devamına karar verildi"
+      ],
+      [
+        1798219355.2,
+        "bakan kurum’dan deprem bölgesi paylaşımı. hak sahibi gültürk: geldik, kocaman bir şehir yapmışlar"
       ]
     ],
     "recent_variants": {
@@ -929,12 +934,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "60 saniyede ekonomide bugün (23 Aralık 2026)",
-      "s": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-23",
       "t": "Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi",
@@ -1228,6 +1227,12 @@
       "t": "Borsa günü düşüşle kapattı",
       "s": "Borsa İstanbul'da BIST 100 endeksi günü yüzde 0,19 değer kaybederek 11.073,51 puandan tamamladı.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Bakan Kurum’dan deprem bölgesi paylaşımı. Hak sahibi Gültürk: Geldik, kocaman bir şehir yapmışlar",
+      "s": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Gaziantep Kuzeyşehir'de TOKİ tarafından inşa edilen afet konutlarında yaşayan vatandaşların duygu ve düşüncelerini anlattığı görüntüleri paylaştı. Kahramanmaraş depremlerinden etkil",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1255,8 +1260,8 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 101,
-      "other": 16
+      "publish": 106,
+      "other": 17
     }
   },
   "original_content": {
@@ -1361,7 +1366,7 @@
     },
     "2026-12-25": {
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 4,
+      "g:hükümete yakın": 5,
       "s:Cumhuriyet": 2,
       "g:muhalif": 4,
       "s:ShiftDelete": 1,
@@ -1374,7 +1379,7 @@
       "s:Milliyet": 1,
       "g:ana akım": 2,
       "s:Euronews Türkçe": 1,
-      "s:Sabah": 1,
+      "s:Sabah": 2,
       "s:Ekonomim": 1
     }
   },
@@ -1843,8 +1848,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 29,
-        "onay": 22,
+        "ikinci": 30,
+        "onay": 23,
         "engel": 10,
         "yeniden": {
           "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 2,
@@ -1962,6 +1967,11 @@
         "gun": "2026-12-25",
         "grup": "story",
         "baslik": "Borsa günü düşüşle kapattı"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "Bakan Kurum’dan deprem bölgesi paylaşımı. Hak sahibi Gültürk: Geldik, kocaman bir şehir yapmışlar"
       }
     ],
     "listeler": [],
@@ -1989,10 +1999,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798130587.3,
-        "4777871545873520"
-      ],
       [
         1798134742.4,
         "2444933649378742"
@@ -2052,6 +2058,10 @@
       [
         1798216916.8,
         "2437194140358580"
+      ],
+      [
+        1798219390.6,
+        "1136183242735588"
       ]
     ]
   },
