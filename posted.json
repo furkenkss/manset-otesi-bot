@@ -209,16 +209,11 @@
     "https://www.yenisafak.com/galeri/gundem/konyada-6-katli-binanin-kismen-cokmesiyle-ilgili-6-supheli-adliyede-4885946",
     "https://www.yenisafak.com/gundem/bakan-gurlekten-imamoglunun-sozde-diplomasina-sert-tepki-belcika-bu-diplomayi-sana-neyin-karsiliginda-verdi-4885953",
     "https://www.cumhuriyet.com.tr/ekonomi/tapu-sahiplerini-ilgilendiriyor-10-ilde-acele-kamulastirma-karari-resmi-gazete-de-2567988",
-    "https://shiftdelete.net/eksi-sozluk-veri-sizintisi"
+    "https://shiftdelete.net/eksi-sozluk-veri-sizintisi",
+    "https://www.yenisafak.com/gundem/cemil-tugaydan-ozgur-ozele-cevap-ben-olmasam-izmiri-kaybederdiniz-4885966",
+    "https://medyascope.tv/2026/12/25/sahte-diploma-davasinda-altinci-durusma-imamoglu-hakim-karsisinda/"
   ],
   "today_items": [
-    {
-      "category": "İLGİNÇ",
-      "source": "Cumhuriyet",
-      "title": "İskenderun'da kanalizasyon kazısında göçük: 2 işçi yaralandı",
-      "sum": "Kanalizasyon hattı için kazı yapan işçilerin bulunduğu alanda henüz bilinmeyen nedenle göçük meydana geldi. İki işçi toprağın altında kaldı. İhbar üzerine bölgeye itfaiye, sağlık ve polis ekipleri sevk edildi. İtfaiye ekiplerinin iş makines",
-      "d": "2026-12-24"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -357,6 +352,13 @@
       "title": "Ekşi Sözlük'te veri sızıntısı yaşandı",
       "sum": "Bir çalışanın oturumu ele geçirilen Ekşi Sözlük'te e-posta adresleri, IP kayıtları ve bazı özel mesajlar sızdı. Parolalara ve ödeme bilgilerine ise erişilmedi.",
       "d": "2026-12-25"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Medyascope",
+      "title": "“Sahte diploma” davasında altıncı duruşma: 29 Ocak 2027’ye ertelendi",
+      "sum": "İBB Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu'nun yargılandığı sahte diploma davasının altıncı duruşması görüldü. Dava 29 Ocak 2027 tarihine ertelendi.",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -407,26 +409,26 @@
       "originals": 1
     },
     "2026-12-25": {
-      "reels": 0,
+      "reels": 1,
       "posts": 3,
       "stories": 4,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-25T12:02:05.487323+03:00",
+  "last_post_iso": "2026-12-25T12:45:54.110273+03:00",
   "last_breaking_iso": "2026-12-25T12:02:05.487323+03:00",
-  "last_source": "ShiftDelete",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Medyascope",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "breaking_pulse",
-  "last_motion_style": "pan_right",
+  "last_music_style": "world_ambient",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -490,7 +492,7 @@
     "0830": 1798187463.636125,
     "1815": 1798136180.6905797,
     "0930": 1798191104.8303285,
-    "0945": 1798105557.2864332,
+    "0945": 1798191954.1115825,
     "breaking-20": 1798142519.1093614,
     "1230": 1798115500.167798,
     "breaking-22": 1798149715.6532893,
@@ -508,10 +510,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798019424.8,
-        "feed"
-      ],
       [
         1798023160.2,
         "story"
@@ -763,6 +761,10 @@
       [
         1798191669.7,
         "story"
+      ],
+      [
+        1798192347.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -795,10 +797,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798103274.8,
-        "dijital egemenlikte yerli yapay zekâ dönemi"
-      ],
       [
         1798106011.9,
         "borsa i̇stanbul güne yükselişle başladı: bist 100 endeksi 11 bin puanı aştı"
@@ -858,16 +856,20 @@
       [
         1798189652.5,
         "tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı resmi gazete'de"
+      ],
+      [
+        1798192347.2,
+        "“sahte diploma” davasında altıncı duruşma: 29 ocak 2027’ye ertelendi"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -886,12 +888,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Paribu'da sıcak cüzdanlardan çıkarılan miktar belli oldu: 13,6 milyon doların tamamı karşılanacak",
-      "s": "Kripto varlık işlem platformu Paribu'nun sıcak cüzdanlarına yönelik gerçekleştirilen yetkisiz işlemlerin boyutu belli oldu. Paribu CEO'su Yasin Oral, 22 Aralık akşamı 12 dakika içerisinde 39 işlemle yaklaşık 13,6 milyon dolar değerinde varl",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-23",
       "t": "Bursa'da okula kesici aletlerle girmeye çalışan öğrenci tutuklandı",
@@ -1185,6 +1181,12 @@
       "t": "Ekşi Sözlük'te veri sızıntısı yaşandı",
       "s": "Bir çalışanın oturumu ele geçirilen Ekşi Sözlük'te e-posta adresleri, IP kayıtları ve bazı özel mesajlar sızdı. Parolalara ve ödeme bilgilerine ise erişilmedi.",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "“Sahte diploma” davasında altıncı duruşma: 29 Ocak 2027’ye ertelendi",
+      "s": "İBB Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu'nun yargılandığı sahte diploma davasının altıncı duruşması görüldü. Dava 29 Ocak 2027 tarihine ertelendi.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1212,7 +1214,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 32,
+      "publish": 37,
       "other": 10
     }
   },
@@ -1320,8 +1322,9 @@
       "s:Yeni Şafak": 1,
       "g:hükümete yakın": 1,
       "s:Cumhuriyet": 1,
-      "g:muhalif": 1,
-      "s:ShiftDelete": 1
+      "g:muhalif": 2,
+      "s:ShiftDelete": 1,
+      "s:Medyascope": 1
     }
   },
   "video_specials": {
@@ -1778,8 +1781,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 7,
-        "onay": 7
+        "ikinci": 8,
+        "onay": 8
       }
     },
     "yayinlar": [
@@ -1817,6 +1820,11 @@
         "gun": "2026-12-25",
         "grup": "story",
         "baslik": "Ekşi Sözlük'te veri sızıntısı yaşandı"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "“Sahte diploma” davasında altıncı duruşma: 29 Ocak 2027’ye ertelendi"
       }
     ],
     "listeler": [],
@@ -1844,10 +1852,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798103308.3,
-        "1629113742576334"
-      ],
       [
         1798106029.1,
         "3160045274331348"
@@ -1903,6 +1907,10 @@
       [
         1798189688.2,
         "1176582108566705"
+      ],
+      [
+        1798192379.2,
+        "1531826445537671"
       ]
     ]
   },
