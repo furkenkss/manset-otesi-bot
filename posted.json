@@ -191,7 +191,11 @@
     "https://www.trthaber.com/haber/dunya/belcikada-yuzme-havuzunda-uygulanan-hasema-yasagi-ayrimcilik-olarak-nitelendirildi-967770.html",
     "https://www.bloomberght.com/eurostar-yolcularina-sahte-rezervasyon-iptali-mesajlari-gonderildi-3798787",
     "https://www.dunya.com/finans/haberler/avrupa-borsalari-yukselisle-kapandi-haberi-852133",
-    "https://www.trthaber.com/haber/ekonomi/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-967805.html"
+    "https://www.trthaber.com/haber/ekonomi/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-967805.html",
+    "https://www.sozcu.com.tr/yeniden-refah-partisi-ndeki-kavganin-perde-arkasini-anlatti-darp-iddialarina-yanit-verdi-p393499",
+    "https://www.sozcu.com.tr/yeniden-refah-partisi-ndeki-kavganin-perde-arkasini-anlatti-darp-iddialarina-yanit-verdi-p393499",
+    "https://www.sozcu.com.tr/yeniden-refah-partisi-ndeki-kavganin-perde-arkasini-anlatti-darp-iddialarina-yanit-verdi-p393499",
+    "https://www.sozcu.com.tr/yeniden-refah-partisi-ndeki-kavganin-perde-arkasini-anlatti-darp-iddialarina-yanit-verdi-p393499"
   ],
   "today_items": [
     {
@@ -390,8 +394,8 @@
     },
     "2026-12-25": {
       "reels": 0,
-      "posts": 0,
-      "stories": 0,
+      "posts": 1,
+      "stories": 1,
       "breaking": 0
     }
   },
@@ -432,7 +436,9 @@
       "top5_morning",
       "original_am"
     ],
-    "2026-12-25": []
+    "2026-12-25": [
+      "top5_morning"
+    ]
   },
   "token_check_date": "2026-12-25",
   "daily_summary_posted_dates": [
@@ -451,7 +457,7 @@
     "1100": 1798110115.5273917,
     "1115": 1798110961.2689707,
     "1145": 1798112780.1528404,
-    "0437": 1798087071.9686236,
+    "0437": 1798173490.4933128,
     "1300": 1798117324.3748534,
     "0530": 1798090262.9303613,
     "1330": 1798119107.255005,
@@ -487,10 +493,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798001374.0,
-        "feed"
-      ],
       [
         1798004166.0,
         "feed"
@@ -754,6 +756,14 @@
       [
         1798145756.2,
         "feed"
+      ],
+      [
+        1798174119.0,
+        "feed"
+      ],
+      [
+        1798174201.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -786,18 +796,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798063896.5,
-        "rusya-ukrayna hattında noel molası: ateşkes yürürlüğe girdi"
-      ],
-      [
-        1798085171.2,
-        "abd duyurdu: çin ile ticaret ateşkesi altı ay daha uzatılıyor"
-      ],
-      [
-        1798087699.6,
-        "24.12.2026"
-      ],
       [
         1798090542.2,
         "i̇stanbul-tekirdağ arası 1 saatin altına düşüyor"
@@ -869,6 +867,10 @@
       [
         1798145756.2,
         "yarın ne var? 25 aralık cuma"
+      ],
+      [
+        1798174119.0,
+        "25.12.2026"
       ]
     ],
     "recent_variants": {
@@ -1223,7 +1225,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 0,
+      "publish": 12,
       "other": 6
     }
   },
@@ -1801,69 +1803,21 @@
         "okunamadi": 1
       },
       "2026-12-25": {
-        "okunamadi": 3
+        "okunamadi": 5,
+        "ikinci": 2,
+        "onay": 2
       }
     },
     "yayinlar": [
       {
-        "gun": "2026-12-24",
+        "gun": "2026-12-25",
         "grup": "akis",
-        "baslik": "Türkiye ile Irak arasında Kalkınma Yolu Projesi için inşaat ve finansman mutabakat zaptı imzalandı"
+        "baslik": "25.12.2026"
       },
       {
-        "gun": "2026-12-24",
+        "gun": "2026-12-25",
         "grup": "story",
-        "baslik": "24 Aralık 2026 tarihinde ekonomide öne çıkan gelişmeler"
-      },
-      {
-        "gun": "2026-12-24",
-        "grup": "akis",
-        "baslik": "Gazeteci Tuğba Tekerek ve Kaos GL üyelerine tahliye kararı"
-      },
-      {
-        "gun": "2026-12-24",
-        "grup": "akis",
-        "baslik": "Gök Vatanda milli gurur: KAAN 1 ilk uçuşunu başarıyla gerçekleştirdi"
-      },
-      {
-        "gun": "2026-12-24",
-        "grup": "story",
-        "baslik": "Güney Kore'den 2 tonluk dev insansı robot: 600 kilogram kaldırabiliyor"
-      },
-      {
-        "gun": "2026-12-24",
-        "grup": "akis",
-        "baslik": "Van'da deprem anında nalbur savaş alanına döndü: Korku dolu"
-      },
-      {
-        "gun": "2026-12-24",
-        "grup": "story",
-        "baslik": "Başkan Erdoğan, AYM Başkanı İnce’yi kabul etti"
-      },
-      {
-        "gun": "2026-12-24",
-        "grup": "akis",
-        "baslik": "1. Bakan Şimşek 2027 emekli maaş zammının enflasyon üzerinde olacağını belirtti. Hazine ve Maliye Bakanı Mehmet Şimşek, emekli maaş artışlar"
-      },
-      {
-        "gun": "2026-12-24",
-        "grup": "story",
-        "baslik": "Avrupa borsaları yükselişle kapandı"
-      },
-      {
-        "gun": "2026-12-24",
-        "grup": "akis",
-        "baslik": "Son 24 saatte 4 deprem"
-      },
-      {
-        "gun": "2026-12-24",
-        "grup": "story",
-        "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme"
-      },
-      {
-        "gun": "2026-12-24",
-        "grup": "akis",
-        "baslik": "Yarın ne var? 25 Aralık Cuma"
+        "baslik": ""
       }
     ],
     "listeler": [],
@@ -1974,5 +1928,12 @@
       "2026-12-24": 1
     },
     "last": "2026-12-24"
-  }
+  },
+  "hikaye_ayna": [
+    [
+      "18664077172023437",
+      "17962710270323447",
+      1798174201.4
+    ]
+  ]
 }
