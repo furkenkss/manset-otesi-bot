@@ -234,7 +234,9 @@
     "https://www.sozcu.com.tr/mansur-yavas-tan-ak-parti-ye-katilacagi-iddialarina-net-yanit-p393689",
     "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiye-yuzyilini-bilimde-teknolojide-ve-sanayide-tam-bagimsizligin-yuzyili-yapacagiz/4170992",
     "https://www.dunya.com/ekonomi/sut-sektoru-yeni-yilda-toparlanma-bekliyor-haberi-852221",
-    "https://www.sabah.com.tr/gundem/2026/12/25/yok-baskani-ozvar-burdurda-mehmet-akif-ersoy-tarihimizin-bizlere-armagan-ettigi-mustesna-sahsiyetlerden-biridir"
+    "https://www.sabah.com.tr/gundem/2026/12/25/yok-baskani-ozvar-burdurda-mehmet-akif-ersoy-tarihimizin-bizlere-armagan-ettigi-mustesna-sahsiyetlerden-biridir",
+    "https://www.cnnturk.com/turkiye/25-aralik-2026-cuma-gununun-son-dakika-onemli-gelismeleri-cnn-turk-16-30-bulteni-3513247",
+    "https://www.milliyet.com.tr/dunya/son-dakika-papa-14-leodan-dikkat-ceken-noel-mesaji-uyanis-gerekiyor-7794101"
   ],
   "today_items": [
     {
@@ -522,7 +524,7 @@
     "breaking-08": 1798185720.33385,
     "breaking-10": 1798192934.3934965,
     "breaking-12": 1798200153.8575387,
-    "breaking-14": 1798120936.0268562,
+    "breaking-14": 1798207310.5851564,
     "1715": 1798132578.016329,
     "0730": 1798183909.798632,
     "0900": 1798189326.0564103,
@@ -532,10 +534,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798033985.3,
-        "feed"
-      ],
       [
         1798035845.3,
         "story"
@@ -902,12 +900,12 @@
         "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
-        "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
         "Günün özeti için @manset.otesi'yi takip et.",
-        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et."
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
+        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1832,9 +1830,12 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 19,
+        "ikinci": 21,
         "onay": 16,
-        "engel": 5
+        "engel": 7,
+        "yeniden": {
+          "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 1
+        }
       }
     },
     "yayinlar": [
