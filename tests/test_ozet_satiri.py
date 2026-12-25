@@ -16,6 +16,15 @@ assert oz.topic_group("Tüketici hakem heyeti başvuru sınırı 237 bin liraya 
 line = oz.content_line(b, "Bakanlık uyardı. Antalya, Muğla, Mersin ve Adana'da kuvvetli sağanak bekleniyor.")
 assert "Antalya" in line and "Adana" in line, line
 
+# İl listesi birkaç cümleye bölünebilir
+line = oz.content_line("Antalya ve İzmir dahil 12 il için sarı kodlu uyarı", "",
+                       "Antalya ve Muğla çevrelerinde sağanak bekleniyor. Sinop, Ordu ve Giresun'da fırtına olacak.")
+assert all(c in line for c in ("Antalya", "İzmir", "Muğla", "Sinop", "Giresun")), line
+# Alıntının ortasındaki cümle tek başına yayınlanmaz
+assert oz.content_line("Belçikalı diplomattan diploma açıklaması",
+                       "Diplomat şöyle konuştu: “Hükümet bu sürece hiçbir şekilde dahil olmamıştır. "
+                       "Rektör böyle bir karar almıştır ve saygı duyuyoruz.”") == ""
+
 # Soru ve merak cümlesi bilgi değildir
 assert oz.content_line("Dolar/TL bugün ne kadar?", "Peki, Dolar - Euro fiyatları bugün kaç lira? Güncel Dolar fiyatları ne?") == ""
 line = oz.content_line("Tüketici hakem heyeti başvuru sınırı yükseltildi",

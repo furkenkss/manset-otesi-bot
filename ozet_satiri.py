@@ -7,7 +7,7 @@ import re
 
 import isimsiz
 
-MAX_LINE = 200
+MAX_LINE = 240
 
 _PROVINCES = (
     "Adana Adıyaman Afyonkarahisar Ağrı Amasya Ankara Antalya Artvin Aydın Balıkesir Bilecik Bingöl Bitlis Bolu Burdur "
@@ -50,16 +50,28 @@ def _usable(sentence: str, title: str) -> bool:
     return len(words - _words(title)) >= 2  # başlığın tekrarı bilgi değildir
 
 
+def _outside_quotes(sentences: list[str]):
+    """Yarıda başlayan alıntı cümlesi ("Rektör böyle bir karar almıştır") kimin sözü olduğu belli olmadan yayınlanmaz."""
+    depth = 0
+    for sentence in sentences:
+        inside = depth > 0
+        depth = max(0, depth + sentence.count("“") - sentence.count("”"))
+        if sentence.count('"') % 2:
+            depth = 0 if inside else 1
+        if not inside and depth == 0:
+            yield sentence
+
+
 def content_line(title: str, summary: str, full: str = "") -> str:
     """Başlığın altında yayınlanacak bilgi cümlesi; yoksa ""."""
     if topic_group(title) == "hava":
-        # "Bazı iller" değil, hangi iller
-        best = max(_sentences(f"{summary} {full}"), key=lambda s: len(set(_PROVINCE_RE.findall(s))), default="")
-        cities = list(dict.fromkeys(_PROVINCE_RE.findall(best)))
-        if len(cities) >= 2:
-            return best if _usable(best, title) else "Uyarı verilen iller: " + ", ".join(cities[:15]) + "."
-    for sentence in _sentences(summary):
+        # "Bazı iller" değil, hangi iller: liste birkaç cümleye bölünebildiği için il sayan cümlelerin hepsi okunur
+        listed = [s for s in _sentences(f"{summary} {full}") if len(set(_PROVINCE_RE.findall(s))) >= 2]
+        cities = list(dict.fromkeys(_PROVINCE_RE.findall(" ".join([title] + listed))))
+        if listed and len(cities) >= 2:
+            return "Uyarıda adı geçen iller: " + ", ".join(cities[:20]) + "."
+    for sentence in _outside_quotes(_sentences(summary)):
         if _usable(sentence, title):
             return sentence
     stems = _words(title)
-    return next((s for s in _sentences(full)[:40] if _usable(s, title) and len(_words(s) & stems) >= 2), "")
+    return next((s for s in _outside_quotes(_sentences(full)[:40]) if _usable(s, title) and len(_words(s) & stems) >= 2), "")
