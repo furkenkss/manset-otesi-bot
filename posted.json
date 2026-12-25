@@ -208,16 +208,10 @@
     "https://www.cumhuriyet.com.tr/turkiye/imamoglu-nun-ikinci-diplomasina-yeni-aciklama-adalet-bakani-gurlek-imamoglu-nu-hedef-aldi-2567978",
     "https://www.yenisafak.com/galeri/gundem/konyada-6-katli-binanin-kismen-cokmesiyle-ilgili-6-supheli-adliyede-4885946",
     "https://www.yenisafak.com/gundem/bakan-gurlekten-imamoglunun-sozde-diplomasina-sert-tepki-belcika-bu-diplomayi-sana-neyin-karsiliginda-verdi-4885953",
-    "https://www.cumhuriyet.com.tr/ekonomi/tapu-sahiplerini-ilgilendiriyor-10-ilde-acele-kamulastirma-karari-resmi-gazete-de-2567988"
+    "https://www.cumhuriyet.com.tr/ekonomi/tapu-sahiplerini-ilgilendiriyor-10-ilde-acele-kamulastirma-karari-resmi-gazete-de-2567988",
+    "https://shiftdelete.net/eksi-sozluk-veri-sizintisi"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "CNN Türk",
-      "title": "KOBİ'ler ihracatın yüzde 33,8'ini gerçekleştirdi: 2025 verileri açıklandı",
-      "sum": "Türkiye İstatistik Kurumu (TÜİK), 2025 yılına ilişkin \"Küçük ve Orta Büyüklükteki Girişim İstatistikleri\" bültenini yayımladı. Verilere göre, yıllık çalışan sayısı 250 kişinin altında olan ve yıllık net satış hasılatı veya mali bilançosunda",
-      "d": "2026-12-24"
-    },
     {
       "category": "İLGİNÇ",
       "source": "Cumhuriyet",
@@ -356,6 +350,13 @@
       "title": "Tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı Resmi Gazete'de",
       "sum": "Türkiye Elektrik Dağıtım A.Ş.'nin enerji nakil hattı projeleri için 10 ilde acele kamulaştırma kararı alındı. 25 Aralık 2026 tarihli Resmi Gazete'de yayımlanan karar kapsamında Aksaray, Aydın, Bolu, Denizli, Düzce, Kırşehir, Kocaeli, Konya,",
       "d": "2026-12-25"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "ShiftDelete",
+      "title": "Ekşi Sözlük'te veri sızıntısı yaşandı",
+      "sum": "Bir çalışanın oturumu ele geçirilen Ekşi Sözlük'te e-posta adresleri, IP kayıtları ve bazı özel mesajlar sızdı. Parolalara ve ödeme bilgilerine ise erişilmedi.",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -408,21 +409,21 @@
     "2026-12-25": {
       "reels": 0,
       "posts": 3,
-      "stories": 3,
+      "stories": 4,
       "breaking": 1
     }
   },
   "last_post_iso": "2026-12-25T12:02:05.487323+03:00",
   "last_breaking_iso": "2026-12-25T12:02:05.487323+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "ShiftDelete",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
     "GÜNDEM",
-    "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
@@ -488,7 +489,7 @@
     "breaking-18": 1798135313.6121466,
     "0830": 1798187463.636125,
     "1815": 1798136180.6905797,
-    "0930": 1798104709.2514033,
+    "0930": 1798191104.8303285,
     "0945": 1798105557.2864332,
     "breaking-20": 1798142519.1093614,
     "1230": 1798115500.167798,
@@ -507,14 +508,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798017198.6,
-        "feed"
-      ],
-      [
-        1798018616.3,
-        "story"
-      ],
       [
         1798019424.8,
         "feed"
@@ -766,6 +759,10 @@
       [
         1798189652.5,
         "feed"
+      ],
+      [
+        1798191669.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -889,12 +886,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Bakan Tekin: 20 yıl önce bize örnek gösterilen ülkeler şimdi randevu istiyor",
-      "s": "Milli Eğitim Bakanı Yusuf Tekin, \"Daha geçtiğimiz hafta, bundan 20 yıl kadar önce bize örnek gösterilen ülkelerin eğitim birimleri bizlerden randevu istedi\" dedi.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-23",
       "t": "Paribu'da sıcak cüzdanlardan çıkarılan miktar belli oldu: 13,6 milyon doların tamamı karşılanacak",
@@ -1188,6 +1179,12 @@
       "t": "Tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı Resmi Gazete'de",
       "s": "Türkiye Elektrik Dağıtım A.Ş.'nin enerji nakil hattı projeleri için 10 ilde acele kamulaştırma kararı alındı. 25 Aralık 2026 tarihli Resmi Gazete'de yayımlanan karar kapsamında Aksaray, Aydın, Bolu, Denizli, Düzce, Kırşehir, Kocaeli, Konya,",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Ekşi Sözlük'te veri sızıntısı yaşandı",
+      "s": "Bir çalışanın oturumu ele geçirilen Ekşi Sözlük'te e-posta adresleri, IP kayıtları ve bazı özel mesajlar sızdı. Parolalara ve ödeme bilgilerine ise erişilmedi.",
+      "c": "TEKNOLOJİ"
     }
   ],
   "meta_api_calls": {
@@ -1215,7 +1212,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 29,
+      "publish": 32,
       "other": 10
     }
   },
@@ -1323,7 +1320,8 @@
       "s:Yeni Şafak": 1,
       "g:hükümete yakın": 1,
       "s:Cumhuriyet": 1,
-      "g:muhalif": 1
+      "g:muhalif": 1,
+      "s:ShiftDelete": 1
     }
   },
   "video_specials": {
@@ -1780,8 +1778,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 6,
-        "onay": 6
+        "ikinci": 7,
+        "onay": 7
       }
     },
     "yayinlar": [
@@ -1814,6 +1812,11 @@
         "gun": "2026-12-25",
         "grup": "akis",
         "baslik": "Tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı Resmi Gazete'de"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "story",
+        "baslik": "Ekşi Sözlük'te veri sızıntısı yaşandı"
       }
     ],
     "listeler": [],
