@@ -207,16 +207,10 @@
     "https://www.dunya.com/gundem/tuketici-hakem-heyetlerine-basvuruda-yeni-donem-sinir-237-bin-lira-oldu-haberi-852178",
     "https://www.cumhuriyet.com.tr/turkiye/imamoglu-nun-ikinci-diplomasina-yeni-aciklama-adalet-bakani-gurlek-imamoglu-nu-hedef-aldi-2567978",
     "https://www.yenisafak.com/galeri/gundem/konyada-6-katli-binanin-kismen-cokmesiyle-ilgili-6-supheli-adliyede-4885946",
-    "https://www.yenisafak.com/gundem/bakan-gurlekten-imamoglunun-sozde-diplomasina-sert-tepki-belcika-bu-diplomayi-sana-neyin-karsiliginda-verdi-4885953"
+    "https://www.yenisafak.com/gundem/bakan-gurlekten-imamoglunun-sozde-diplomasina-sert-tepki-belcika-bu-diplomayi-sana-neyin-karsiliginda-verdi-4885953",
+    "https://www.cumhuriyet.com.tr/ekonomi/tapu-sahiplerini-ilgilendiriyor-10-ilde-acele-kamulastirma-karari-resmi-gazete-de-2567988"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Medyascope",
-      "title": "Grip vakalarında artış, uzmanlardan aşı ve maske uyarısı: “Hasta olan bireylerin maske takması daha önemli”",
-      "sum": "Ankara'da artan influenza vakaları sonrası uzmanlar maske, hijyen, erken antiviral tedavi ve risk gruplarına grip aşısı çağrısı yapıyor. Grip vakalarında artış, uzmanlardan aşı ve maske uyarısı: “Hasta olan bireylerin maske takması daha öne",
-      "d": "2026-12-24"
-    },
     {
       "category": "EKONOMİ",
       "source": "CNN Türk",
@@ -355,6 +349,13 @@
       "title": "Konya'da 6 katlı binanın kısmen çökmesiyle ilgili 6 şüpheli adliyede",
       "sum": "Konya'nın Karatay ilçesinde 21 Aralık'ta Talha Apartmanı'nın kısmen çökmesi sonucu 3 kişi hayatını kaybetti, 10 kişi yaralandı. Şüpheliler ifadelerinde suçlamaları kabul etmedi.",
       "d": "2026-12-25"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "Tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı Resmi Gazete'de",
+      "sum": "Türkiye Elektrik Dağıtım A.Ş.'nin enerji nakil hattı projeleri için 10 ilde acele kamulaştırma kararı alındı. 25 Aralık 2026 tarihli Resmi Gazete'de yayımlanan karar kapsamında Aksaray, Aydın, Bolu, Denizli, Düzce, Kırşehir, Kocaeli, Konya,",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -406,25 +407,25 @@
     },
     "2026-12-25": {
       "reels": 0,
-      "posts": 2,
+      "posts": 3,
       "stories": 3,
-      "breaking": 0
+      "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-24T23:46:22.374011+03:00",
-  "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "Yeni Şafak",
+  "last_post_iso": "2026-12-25T12:02:05.487323+03:00",
+  "last_breaking_iso": "2026-12-25T12:02:05.487323+03:00",
+  "last_source": "Cumhuriyet",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
-  "last_music_style": "tech_synth",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -500,16 +501,12 @@
     "breaking-14": 1798120936.0268562,
     "1715": 1798132578.016329,
     "0730": 1798183909.798632,
-    "0900": 1798102910.5274923,
+    "0900": 1798189326.0564103,
     "1840": 1798137678.7569616,
     "breaking-19": 1798141435.6993668
   },
   "account_guard": {
     "log": [
-      [
-        1798015059.1,
-        "feed"
-      ],
       [
         1798017198.6,
         "feed"
@@ -765,6 +762,10 @@
       [
         1798186814.7,
         "story"
+      ],
+      [
+        1798189652.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -775,8 +776,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798185720.1,
-      "usage": 28,
+      "ts": 1798189325.5,
+      "usage": 27,
       "total": 100
     },
     "feed_pauses": [
@@ -797,14 +798,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798098229.6,
-        "model numarası gümrük kayıtlarında göründü"
-      ],
-      [
-        1798101662.1,
-        "bazı sadakat ve kredi kartlarındaki para puanları için son haftaya giriliyor"
-      ],
       [
         1798103274.8,
         "dijital egemenlikte yerli yapay zekâ dönemi"
@@ -864,16 +857,20 @@
       [
         1798184363.0,
         "pi̇yasalar açiliş özeti̇"
+      ],
+      [
+        1798189652.5,
+        "tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı resmi gazete'de"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -892,12 +889,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Fark edilmeden yayılıyor: Uzmanlardan 'büyük tehlike' uyarısı",
-      "s": "HABER MERKEZİ Çin'de kaynağı henüz belirlenemeyen Orta Doğu Solunum Sendromu (MERS) vakaları, sağlık uzmanlarının endişelerini artırdı. Araştırmacılar, virüsün küresel bir salgına dönüşmesinden ziyade hastanelerde fark edilmeden yayılmasını",
-      "c": "İLGİNÇ"
-    },
     {
       "d": "2026-12-23",
       "t": "Bakan Tekin: 20 yıl önce bize örnek gösterilen ülkeler şimdi randevu istiyor",
@@ -1191,6 +1182,12 @@
       "t": "Konya'da 6 katlı binanın kısmen çökmesiyle ilgili 6 şüpheli adliyede",
       "s": "Konya'nın Karatay ilçesinde 21 Aralık'ta Talha Apartmanı'nın kısmen çökmesi sonucu 3 kişi hayatını kaybetti, 10 kişi yaralandı. Şüpheliler ifadelerinde suçlamaları kabul etmedi.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı Resmi Gazete'de",
+      "s": "Türkiye Elektrik Dağıtım A.Ş.'nin enerji nakil hattı projeleri için 10 ilde acele kamulaştırma kararı alındı. 25 Aralık 2026 tarihli Resmi Gazete'de yayımlanan karar kapsamında Aksaray, Aydın, Bolu, Denizli, Düzce, Kırşehir, Kocaeli, Konya,",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1218,8 +1215,8 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 24,
-      "other": 9
+      "publish": 29,
+      "other": 10
     }
   },
   "original_content": {
@@ -1324,7 +1321,9 @@
     },
     "2026-12-25": {
       "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1
+      "g:hükümete yakın": 1,
+      "s:Cumhuriyet": 1,
+      "g:muhalif": 1
     }
   },
   "video_specials": {
@@ -1781,8 +1780,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 5,
-        "onay": 5
+        "ikinci": 6,
+        "onay": 6
       }
     },
     "yayinlar": [
@@ -1810,6 +1809,11 @@
         "gun": "2026-12-25",
         "grup": "story",
         "baslik": "Konya'da 6 katlı binanın kısmen çökmesiyle ilgili 6 şüpheli adliyede"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "Tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı Resmi Gazete'de"
       }
     ],
     "listeler": [],
@@ -1837,14 +1841,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798098268.0,
-        "1056180453403147"
-      ],
-      [
-        1798101681.6,
-        "4838837229733369"
-      ],
       [
         1798103308.3,
         "1629113742576334"
@@ -1900,6 +1896,10 @@
       [
         1798184528.8,
         "1019846500739647"
+      ],
+      [
+        1798189688.2,
+        "1176582108566705"
       ]
     ]
   },
