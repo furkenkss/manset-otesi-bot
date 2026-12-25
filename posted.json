@@ -252,16 +252,10 @@
     "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-909-9-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4171177",
     "https://www.trthaber.com/haber/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-967876.html",
     "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351",
-    "https://www.trthaber.com/haber/bilim-teknoloji/teknolojiye-ilgi-duyan-cocuklar-icin-deneyap-kis-okulu-basvurulari-basladi-967926.html"
+    "https://www.trthaber.com/haber/bilim-teknoloji/teknolojiye-ilgi-duyan-cocuklar-icin-deneyap-kis-okulu-basvurulari-basladi-967926.html",
+    "https://www.ekonomim.com/havacilik/sivil-havacilik-genel-muduru-kemal-yuksek-gorevden-alindi-haberi-939894"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "TRT Haber",
-      "title": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik hava saldırılarını sürdürdü",
-      "sum": "İsrail uçakları Lübnan'ın güneyindeki Zıbkin Vadisi ile Nebatiye vilayetine bağlı Mifadun beldesini hedef aldı. Mifadun'da bir evin çatısına İsrail'e ait patlayıcı yüklü İHA ile saldırı düzenlendi. 17 Nisan'da yürürlüğe giren ve uzatılan at",
-      "d": "2026-12-25"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -398,6 +392,13 @@
       "title": "Teknolojiye ilgi duyan çocuklar için DENEYAP Kış Okulu başvuruları başladı",
       "sum": "Sanayi ve Teknoloji Bakanlığı, teknoloji ve tasarıma ilgi duyan 5. ve 6. sınıf öğrencileri için DENEYAP Kış Okulu programını başlattı. Tüm illerden katılım sağlanabilecek olan program için son başvuru tarihi 4 Ocak 2027 olarak açıklandı. Ko",
       "d": "2026-12-25"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Ekonomim",
+      "title": "Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı",
+      "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla yayımlanan Resmi Gazete kararıyla Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı.",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -452,19 +453,25 @@
       "posts": 7,
       "stories": 11,
       "breaking": 2
+    },
+    "2026-12-26": {
+      "reels": 0,
+      "posts": 0,
+      "stories": 1,
+      "breaking": 0
     }
   },
   "last_post_iso": "2026-12-25T23:46:29.110471+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Ekonomim",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "İLGİNÇ",
     "GÜNDEM",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_left",
@@ -495,9 +502,10 @@
       "top5_morning",
       "markets_open",
       "markets_close"
-    ]
+    ],
+    "2026-12-26": []
   },
-  "token_check_date": "2026-12-25",
+  "token_check_date": "2026-12-26",
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
@@ -507,7 +515,7 @@
     "1930": 1798227101.939124,
     "2010": 1798229487.453558,
     "2045": 1798231589.1116917,
-    "2105": 1798146380.7674973,
+    "2105": 1798232759.0584326,
     "breaking-04": 1798171314.950081,
     "0620": 1798179674.4125195,
     "1045": 1798195578.2336702,
@@ -806,6 +814,10 @@
       [
         1798232170.4,
         "feed"
+      ],
+      [
+        1798233164.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -934,12 +946,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Asgari ücretle beraber her şey sil baştan: İşte 2027'nin yeni rakamları",
-      "s": "Asgari ücretin yüzde 30,08 artışla brüt 42 bin 966 lira, net 36 bin 521 lira 10 kuruş olarak belirlenmesiyle, bu ücretin esas alındığı birçok ödeme kalemi de güncellenecek. Bu kapsamda, işsizlik maaşı, kıdem tazminatı, GSS primleri, askerli",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-24",
       "t": "Model numarası gümrük kayıtlarında göründü",
@@ -1233,6 +1239,12 @@
       "t": "Teknolojiye ilgi duyan çocuklar için DENEYAP Kış Okulu başvuruları başladı",
       "s": "Sanayi ve Teknoloji Bakanlığı, teknoloji ve tasarıma ilgi duyan 5. ve 6. sınıf öğrencileri için DENEYAP Kış Okulu programını başlattı. Tüm illerden katılım sağlanabilecek olan program için son başvuru tarihi 4 Ocak 2027 olarak açıklandı. Ko",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı",
+      "s": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla yayımlanan Resmi Gazete kararıyla Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1262,6 +1274,10 @@
     "2026-12-25": {
       "publish": 130,
       "other": 20
+    },
+    "2026-12-26": {
+      "publish": 3,
+      "other": 1
     }
   },
   "original_content": {
@@ -1322,28 +1338,8 @@
       "note": "Not: erişim/kayıt verisi alınamadı (insights desteklenmedi ya da gecikmeli); yalnız beğeni/yorum var."
     }
   },
-  "channel_summary_sent": "2026-12-24",
+  "channel_summary_sent": "2026-12-25",
   "source_mix": {
-    "2026-12-23": {
-      "s:Sözcü": 2,
-      "g:muhalif": 6,
-      "s:Dünya": 3,
-      "g:ekonomi": 6,
-      "s:NTV": 3,
-      "g:ana akım": 5,
-      "s:TRT Haber": 2,
-      "g:kamu": 5,
-      "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 5,
-      "s:CNN Türk": 1,
-      "s:Cumhuriyet": 3,
-      "s:Hürriyet": 1,
-      "s:Ekonomim": 3,
-      "s:Anadolu Ajansı": 3,
-      "s:Webrazzi": 1,
-      "s:Sabah": 2,
-      "s:Medyascope": 1
-    },
     "2026-12-24": {
       "s:CNN Türk": 3,
       "g:ana akım": 5,
@@ -1381,6 +1377,10 @@
       "s:Euronews Türkçe": 2,
       "s:Sabah": 2,
       "s:Ekonomim": 2
+    },
+    "2026-12-26": {
+      "s:Ekonomim": 1,
+      "g:ekonomi": 1
     }
   },
   "video_specials": {
@@ -1858,148 +1858,16 @@
           "try_video_special_reel|1. Ocak-Ekim döneminde 249 şirket iflas etti, 362 bin çal": 1,
           "try_video_special_reel|1. Bakan Yumaklı, çiftçilere 909,9 milyon lira destek öde": 1
         }
+      },
+      "2026-12-26": {
+        "onay": 1
       }
     },
     "yayinlar": [
       {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "25.12.2026"
-      },
-      {
-        "gun": "2026-12-25",
+        "gun": "2026-12-26",
         "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "PİYASALAR AÇILIŞ ÖZETİ"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "story",
-        "baslik": "Konya'da 6 katlı binanın kısmen çökmesiyle ilgili 6 şüpheli adliyede"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "Tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı Resmi Gazete'de"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "story",
-        "baslik": "Ekşi Sözlük'te veri sızıntısı yaşandı"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "“Sahte diploma” davasında altıncı duruşma: 29 Ocak 2027’ye ertelendi"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik hava saldırılarını sürdürdü"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "story",
-        "baslik": "İkinci el otomobil satışında yeni dönem: 4 ay şartına sektörden destek"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "Corendon Airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "Telif davası açılan Meta'nın şirket içi yazışmaları ortaya çıktı"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "story",
-        "baslik": "İstanbul'da sürücülere uyarı: Mahmutbey yönünde ulaşım 5 saat duracak"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "Türkiye, Selçuklu ve İlhanlı dönemlerine ait 18 eseri İran’a iade ediyor"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "Süt sektörü yeni yılda toparlanma bekliyor"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "YÖK Başkanı Özvar, Burdur'da Mehmet Akif Ersoy'u andı"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "story",
-        "baslik": "Dışişleri Bakanlığından Şam’daki bombalı saldırıya kınama"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "Adreslere baskın yapıldı... Ankara'da 'kaçak sigara' operasyonu: 4 gözaltı"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "PİYASALAR KAPANIŞ ÖZETİ"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "story",
-        "baslik": "TUSAŞ KAAN-1'in tarihi uçuşunun perde arkasını paylaştı: ‘Şimdi onlar düşünsün’"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "Beykoz Belediyesi davası: Alaattin Köseler ve 3 kişinin tutukluluğunun devamına karar verildi"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "story",
-        "baslik": "Borsa günü düşüşle kapattı"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "Bakan Kurum’dan deprem bölgesi paylaşımı. Hak sahibi Gültürk: Geldik, kocaman bir şehir yapmışlar"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "Üç şirket daha temerrüde düştü"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "story",
-        "baslik": "Fizikçiler dünyanın en küçük yılbaşı ağacını üretti: Kuantum fiziğiyle aydınlanıyor"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "1. Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödeneceğini açıkladı."
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "story",
-        "baslik": "Mersin'de 4 kişilik aile evde ölü bulundu"
-      },
-      {
-        "gun": "2026-12-25",
-        "grup": "akis",
-        "baslik": "Teknolojiye ilgi duyan çocuklar için DENEYAP Kış Okulu başvuruları başladı"
+        "baslik": "Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı"
       }
     ],
     "listeler": [],
