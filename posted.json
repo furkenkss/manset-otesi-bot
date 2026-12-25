@@ -215,7 +215,9 @@
     "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu-967867.html",
     "https://www.yenisafak.com/gundem/sekiz-ilde-mali-suc-operasyonu-140-gozalti-55-tutuklama-4885968",
     "https://www.dunya.com/sektorler/otomotiv/ikinci-el-otomobil-satisinda-yeni-donem-4-ay-sartina-sektorden-destek-haberi-852206",
-    "https://www.aa.com.tr/tr/ekonomi/corendon-airlines-2027de-hava-koprusunu-yeni-hatlarla-genisletecek/4170723"
+    "https://www.aa.com.tr/tr/ekonomi/corendon-airlines-2027de-hava-koprusunu-yeni-hatlarla-genisletecek/4170723",
+    "https://www.aa.com.tr/tr/dunya/israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu/4170795",
+    "https://www.cnnturk.com/ekonomi/gumruksuz-satis-magazalarinda-yeni-donem-esya-sevkiyatinda-memur-refakati-kaldirildi-3513141"
   ],
   "today_items": [
     {
@@ -509,14 +511,11 @@
     "0730": 1798183909.798632,
     "0900": 1798189326.0564103,
     "1840": 1798137678.7569616,
-    "breaking-19": 1798141435.6993668
+    "breaking-19": 1798141435.6993668,
+    "breaking-11": 1798197307.5290298
   },
   "account_guard": {
     "log": [
-      [
-        1798024361.4,
-        "feed"
-      ],
       [
         1798025162.6,
         "feed"
@@ -786,8 +785,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798192934.0,
-      "usage": 27,
+      "ts": 1798197307.3,
+      "usage": 28,
       "total": 100
     },
     "feed_pauses": [
@@ -1231,7 +1230,7 @@
     },
     "2026-12-25": {
       "publish": 51,
-      "other": 11
+      "other": 12
     }
   },
   "original_content": {
