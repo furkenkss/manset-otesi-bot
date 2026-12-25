@@ -233,16 +233,10 @@
     "https://www.sozcu.com.tr/mansur-yavas-tan-ak-parti-ye-katilacagi-iddialarina-net-yanit-p393689",
     "https://www.sozcu.com.tr/mansur-yavas-tan-ak-parti-ye-katilacagi-iddialarina-net-yanit-p393689",
     "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiye-yuzyilini-bilimde-teknolojide-ve-sanayide-tam-bagimsizligin-yuzyili-yapacagiz/4170992",
-    "https://www.dunya.com/ekonomi/sut-sektoru-yeni-yilda-toparlanma-bekliyor-haberi-852221"
+    "https://www.dunya.com/ekonomi/sut-sektoru-yeni-yilda-toparlanma-bekliyor-haberi-852221",
+    "https://www.sabah.com.tr/gundem/2026/12/25/yok-baskani-ozvar-burdurda-mehmet-akif-ersoy-tarihimizin-bizlere-armagan-ettigi-mustesna-sahsiyetlerden-biridir"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "TRT Haber",
-      "title": "Gök Vatanda milli gurur: KAAN 1 ilk uçuşunu başarıyla gerçekleştirdi",
-      "sum": "TUSAŞ tarafından geliştirilen 5'inci nesil savaş uçağı KAAN, ilk uçuşunu başarıyla tamamladı. Hava-hava ve hava-yer muharebeleri için tasarlanan uçağın test süreçlerinin 2028 yılına kadar tamamlanması planlanıyor. KAAN, 2028 yılı sonunda Ha",
-      "d": "2026-12-24"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "DonanımHaber",
@@ -378,6 +372,14 @@
       "title": "Süt sektörü yeni yılda toparlanma bekliyor",
       "sum": "Ambalajlı Süt ve Süt Ürünleri Sanayicileri Derneği (ASÜD), süt piyasasındaki fiyat hareketleri nedeniyle sektör paydaşlarına sağduyu çağrısı yaptı. Dernek, enflasyonu artıracak spot fiyat uygulamalarına karşı olduklarını belirtti. 2027 yılı",
       "d": "2026-12-25"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sabah",
+      "title": "YÖK Başkanı Özvar, Burdur'da Mehmet Akif Ersoy'u andı",
+      "title_orig": "YÖK Başkanı Özvar Burdur'da! 'Mehmet Akif Ersoy, tarihimizin bizlere armağan ettiği müstesna şahsiyetlerden biridir'",
+      "sum": "Mehmet Akif Ersoy Üniversitesi Uluslararası Mehmet Akif Ersoy Bilim ve Sanat Ödül Töreni'nin 7'ncisi MAKÜ Yerleşkesi'ndeki otelde gerçekleştirildi. Törene katılan Yükseköğretim Kurulu Başkanı Erol Özvar, Mehmet Akif Ersoy'un tarihin armağan",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -428,26 +430,26 @@
       "originals": 1
     },
     "2026-12-25": {
-      "reels": 3,
+      "reels": 4,
       "posts": 5,
       "stories": 6,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-25T16:31:36.546715+03:00",
+  "last_post_iso": "2026-12-25T16:45:46.063748+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Sabah",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "world_ambient",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -497,7 +499,7 @@
     "1300": 1798203709.8023129,
     "0530": 1798176660.6514516,
     "1330": 1798205497.021418,
-    "1345": 1798119953.7591085,
+    "1345": 1798206346.0647297,
     "1415": 1798121781.9093199,
     "1500": 1798124510.3424623,
     "1545": 1798127179.6085253,
@@ -785,6 +787,10 @@
       [
         1798205887.5,
         "feed"
+      ],
+      [
+        1798206760.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -817,10 +823,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798119738.4,
-        "akkuyu'da kritik aşamaya geçiliyor: i̇lk elektrik 2027'de üretilecek"
-      ],
       [
         1798120750.5,
         "türkiye ile irak arasında kalkınma yolu projesi için inşaat ve finansman mutabakat zaptı imzalandı"
@@ -884,16 +886,20 @@
       [
         1798205887.5,
         "süt sektörü yeni yılda toparlanma bekliyor"
+      ],
+      [
+        1798206760.2,
+        "yök başkanı özvar, burdur'da mehmet akif ersoy'u andı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -913,12 +919,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Bakan Gürlek Marmara Bölgesi milletvekilleri ile bir araya geldi",
-      "s": "Adalet Bakanı Akın Gürlek, Ankara Hakimevi'nde Marmara Bölgesi milletvekilleri ile istişare toplantısında bir araya geldi. Milletvekilleriyle gerçekleştirilen istişare toplantılarının önemine değinen Bakan Gürlek, bölgelerde yaşanan sorunla",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-23",
       "t": "2026'da çevre ve şehircilik yatırımları 2,3 trilyon lirayı aştı",
@@ -1212,6 +1212,12 @@
       "t": "Süt sektörü yeni yılda toparlanma bekliyor",
       "s": "Ambalajlı Süt ve Süt Ürünleri Sanayicileri Derneği (ASÜD), süt piyasasındaki fiyat hareketleri nedeniyle sektör paydaşlarına sağduyu çağrısı yaptı. Dernek, enflasyonu artıracak spot fiyat uygulamalarına karşı olduklarını belirtti. 2027 yılı",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "YÖK Başkanı Özvar, Burdur'da Mehmet Akif Ersoy'u andı",
+      "s": "Mehmet Akif Ersoy Üniversitesi Uluslararası Mehmet Akif Ersoy Bilim ve Sanat Ödül Töreni'nin 7'ncisi MAKÜ Yerleşkesi'ndeki otelde gerçekleştirildi. Törene katılan Yükseköğretim Kurulu Başkanı Erol Özvar, Mehmet Akif Ersoy'un tarihin armağan",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1239,7 +1245,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 69,
+      "publish": 77,
       "other": 14
     }
   },
@@ -1345,7 +1351,7 @@
     },
     "2026-12-25": {
       "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1,
+      "g:hükümete yakın": 2,
       "s:Cumhuriyet": 1,
       "g:muhalif": 2,
       "s:ShiftDelete": 1,
@@ -1357,7 +1363,8 @@
       "s:Anadolu Ajansı": 1,
       "s:Milliyet": 1,
       "g:ana akım": 2,
-      "s:Euronews Türkçe": 1
+      "s:Euronews Türkçe": 1,
+      "s:Sabah": 1
     }
   },
   "video_specials": {
@@ -1825,8 +1832,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 18,
-        "onay": 15,
+        "ikinci": 19,
+        "onay": 16,
         "engel": 5
       }
     },
@@ -1905,6 +1912,11 @@
         "gun": "2026-12-25",
         "grup": "akis",
         "baslik": "Süt sektörü yeni yılda toparlanma bekliyor"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "YÖK Başkanı Özvar, Burdur'da Mehmet Akif Ersoy'u andı"
       }
     ],
     "listeler": [],
@@ -1932,10 +1944,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798119771.9,
-        "2258587511699391"
-      ],
       [
         1798120786.1,
         "1761269495423605"
@@ -1995,6 +2003,10 @@
       [
         1798205919.7,
         "1159943330273726"
+      ],
+      [
+        1798206795.3,
+        "30300583532873159"
       ]
     ]
   },
