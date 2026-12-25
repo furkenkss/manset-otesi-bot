@@ -240,7 +240,10 @@
     "https://www.bloomberght.com/brent-petrolde-2027-tahminleri-3798958",
     "https://www.yenisafak.com/dunya/disisleri-bakanligindan-samdaki-bombali-saldiriya-kinama-4886002",
     "https://www.cumhuriyet.com.tr/turkiye/adreslere-baskin-yapildi-ankara-da-kacak-sigara-operasyonu-4-gozalti-2568087",
-    "https://www.yenisafak.com/video/gundem/hazirliktan-kalkisa-kaanin-tarihi-ucusu-tusas-yeni-goruntuleri-paylasti-simdi-onlar-dusunsun-4886060"
+    "https://www.yenisafak.com/video/gundem/hazirliktan-kalkisa-kaanin-tarihi-ucusu-tusas-yeni-goruntuleri-paylasti-simdi-onlar-dusunsun-4886060",
+    "https://www.ekonomim.com/ekonomi/2027de-tuketici-ihlallerine-uygulanacak-cezalar-aciklandi-milyonluk-yaptirimlar-geliyor-haberi-939856",
+    "https://www.hurriyet.com.tr/dunya/ukrayna-rusyayi-ateskesi-bozmakla-sucladi-43427080",
+    "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-evini-kaybetti-43427061"
   ],
   "today_items": [
     {
@@ -510,7 +513,7 @@
     "1415": 1798208203.1342015,
     "1500": 1798210871.7993646,
     "1545": 1798213579.1732204,
-    "breaking-16": 1798128117.4487448,
+    "breaking-16": 1798214516.4191408,
     "1630": 1798129878.422771,
     "0700": 1798182067.726596,
     "1700": 1798131718.1979067,
@@ -539,10 +542,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798041328.4,
-        "story"
-      ],
       [
         1798044043.0,
         "feed"
@@ -812,7 +811,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798210718.3,
+      "ts": 1798214516.0,
       "usage": 27,
       "total": 100
     },
@@ -913,12 +912,12 @@
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
-        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
-        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet."
+        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
+        "Günün özeti için @manset.otesi'yi takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1257,7 +1256,7 @@
     },
     "2026-12-25": {
       "publish": 93,
-      "other": 15
+      "other": 16
     }
   },
   "original_content": {
@@ -1843,11 +1842,11 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 25,
+        "ikinci": 27,
         "onay": 20,
-        "engel": 7,
+        "engel": 9,
         "yeniden": {
-          "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 1
+          "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-": 2
         }
       }
     },
