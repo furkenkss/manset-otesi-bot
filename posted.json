@@ -206,7 +206,8 @@
     "https://www.dunya.com/ekonomi/abd-ile-cin-arasinda-cip-savasi-kizisiyor-trump-imzalayacak-pekin-misilleme-yapacak-haberi-852180",
     "https://www.dunya.com/gundem/tuketici-hakem-heyetlerine-basvuruda-yeni-donem-sinir-237-bin-lira-oldu-haberi-852178",
     "https://www.cumhuriyet.com.tr/turkiye/imamoglu-nun-ikinci-diplomasina-yeni-aciklama-adalet-bakani-gurlek-imamoglu-nu-hedef-aldi-2567978",
-    "https://www.yenisafak.com/galeri/gundem/konyada-6-katli-binanin-kismen-cokmesiyle-ilgili-6-supheli-adliyede-4885946"
+    "https://www.yenisafak.com/galeri/gundem/konyada-6-katli-binanin-kismen-cokmesiyle-ilgili-6-supheli-adliyede-4885946",
+    "https://www.yenisafak.com/gundem/bakan-gurlekten-imamoglunun-sozde-diplomasina-sert-tepki-belcika-bu-diplomayi-sana-neyin-karsiliginda-verdi-4885953"
   ],
   "today_items": [
     {
@@ -484,7 +485,7 @@
     "1745": 1798134368.1242166,
     "0815": 1798186575.2610714,
     "breaking-18": 1798135313.6121466,
-    "0830": 1798101058.4332507,
+    "0830": 1798187463.636125,
     "1815": 1798136180.6905797,
     "0930": 1798104709.2514033,
     "0945": 1798105557.2864332,
@@ -505,10 +506,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798014150.6,
-        "story"
-      ],
       [
         1798015059.1,
         "feed"
@@ -1221,7 +1218,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 23,
+      "publish": 24,
       "other": 9
     }
   },
@@ -1346,7 +1343,8 @@
     ],
     "2026-12-24": [
       "quake_daily"
-    ]
+    ],
+    "2026-12-25": []
   },
   "video_quakes_done": [
     "afad:738308",
