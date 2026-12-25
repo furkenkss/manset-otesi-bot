@@ -204,16 +204,11 @@
     "https://www.trthaber.com/haber/ekonomi/ikinci-el-arac-ticaretinde-6-bin-kilometre-sarti-kaldirildi-967845.html",
     "https://www.cnnturk.com/turkiye/bilal-erdogan-1putin-ile-gorustu-3512962",
     "https://www.dunya.com/ekonomi/abd-ile-cin-arasinda-cip-savasi-kizisiyor-trump-imzalayacak-pekin-misilleme-yapacak-haberi-852180",
-    "https://www.dunya.com/gundem/tuketici-hakem-heyetlerine-basvuruda-yeni-donem-sinir-237-bin-lira-oldu-haberi-852178"
+    "https://www.dunya.com/gundem/tuketici-hakem-heyetlerine-basvuruda-yeni-donem-sinir-237-bin-lira-oldu-haberi-852178",
+    "https://www.cumhuriyet.com.tr/turkiye/imamoglu-nun-ikinci-diplomasina-yeni-aciklama-adalet-bakani-gurlek-imamoglu-nu-hedef-aldi-2567978",
+    "https://www.yenisafak.com/galeri/gundem/konyada-6-katli-binanin-kismen-cokmesiyle-ilgili-6-supheli-adliyede-4885946"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "Borsa İstanbul güne yükselişle başladı: BIST 100 endeksi 11 bin puanı aştı",
-      "sum": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,61 yükselişle 11.016,46 puandan başladı.",
-      "d": "2026-12-24"
-    },
     {
       "category": "GÜNDEM",
       "source": "Medyascope",
@@ -352,6 +347,13 @@
       "title": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
       "sum": "BDDK, kredi kartı limitlerinin kullanılmayan kısımlarının azaltılmasına yönelik hükümleri iptal etti. Basel III standartlarına uyum kapsamında, bireysel kredi kartı limitlerinin kullanılmayan kısımlarına yüzde 10 kredi dönüşüm oranı uygulan",
       "d": "2026-12-24"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Konya'da 6 katlı binanın kısmen çökmesiyle ilgili 6 şüpheli adliyede",
+      "sum": "Konya'nın Karatay ilçesinde 21 Aralık'ta Talha Apartmanı'nın kısmen çökmesi sonucu 3 kişi hayatını kaybetti, 10 kişi yaralandı. Şüpheliler ifadelerinde suçlamaları kabul etmedi.",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -404,21 +406,21 @@
     "2026-12-25": {
       "reels": 0,
       "posts": 2,
-      "stories": 2,
+      "stories": 3,
       "breaking": 0
     }
   },
   "last_post_iso": "2026-12-24T23:46:22.374011+03:00",
   "last_breaking_iso": "2026-12-24T10:01:11.270807+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "EKONOMİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "zoom_in",
@@ -480,7 +482,7 @@
     "0700": 1798182067.726596,
     "1700": 1798131718.1979067,
     "1745": 1798134368.1242166,
-    "0815": 1798100176.5402038,
+    "0815": 1798186575.2610714,
     "breaking-18": 1798135313.6121466,
     "0830": 1798101058.4332507,
     "1815": 1798136180.6905797,
@@ -762,6 +764,10 @@
       [
         1798184497.0,
         "story"
+      ],
+      [
+        1798186814.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -889,12 +895,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "Seyir halindeki otomobilin üzerinde çocukları taşıdı: Sürücüye 11 bin TL ceza",
-      "s": "Tekirdağ'da seyir halindeki otomobilin üzerinde çocukların bulunduğunu gören yurttaşlar polise ihbarda bulundu. Trafik ekiplerince durdurulan otomobilin sürücüsüne 11 bin TL para cezası uygulandı.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-23",
       "t": "Fark edilmeden yayılıyor: Uzmanlardan 'büyük tehlike' uyarısı",
@@ -1188,6 +1188,12 @@
       "t": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
       "s": "BDDK, kredi kartı limitlerinin kullanılmayan kısımlarının azaltılmasına yönelik hükümleri iptal etti. Basel III standartlarına uyum kapsamında, bireysel kredi kartı limitlerinin kullanılmayan kısımlarına yüzde 10 kredi dönüşüm oranı uygulan",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Konya'da 6 katlı binanın kısmen çökmesiyle ilgili 6 şüpheli adliyede",
+      "s": "Konya'nın Karatay ilçesinde 21 Aralık'ta Talha Apartmanı'nın kısmen çökmesi sonucu 3 kişi hayatını kaybetti, 10 kişi yaralandı. Şüpheliler ifadelerinde suçlamaları kabul etmedi.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1215,7 +1221,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 20,
+      "publish": 23,
       "other": 9
     }
   },
@@ -1279,27 +1285,6 @@
   },
   "channel_summary_sent": "2026-12-24",
   "source_mix": {
-    "2026-12-22": {
-      "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 5,
-      "s:NTV": 2,
-      "g:ana akım": 5,
-      "s:Dünya": 1,
-      "g:ekonomi": 5,
-      "s:Ekonomim": 3,
-      "s:Sözcü": 3,
-      "g:muhalif": 5,
-      "s:Euronews Türkçe": 2,
-      "s:Sabah": 2,
-      "s:Diken": 1,
-      "s:Bloomberg HT": 1,
-      "s:Cumhuriyet": 1,
-      "s:Anadolu Ajansı": 2,
-      "g:kamu": 3,
-      "s:Hürriyet": 1,
-      "s:TRT Haber": 1,
-      "s:ShiftDelete": 1
-    },
     "2026-12-23": {
       "s:Sözcü": 2,
       "g:muhalif": 6,
@@ -1339,6 +1324,10 @@
       "s:TRT Haber": 2,
       "s:DonanımHaber": 1,
       "s:Sabah": 1
+    },
+    "2026-12-25": {
+      "s:Yeni Şafak": 1,
+      "g:hükümete yakın": 1
     }
   },
   "video_specials": {
@@ -1794,8 +1783,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 4,
-        "onay": 4
+        "ikinci": 5,
+        "onay": 5
       }
     },
     "yayinlar": [
@@ -1818,6 +1807,11 @@
         "gun": "2026-12-25",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "story",
+        "baslik": "Konya'da 6 katlı binanın kısmen çökmesiyle ilgili 6 şüpheli adliyede"
       }
     ],
     "listeler": [],
