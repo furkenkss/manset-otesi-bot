@@ -217,16 +217,11 @@
     "https://www.dunya.com/sektorler/otomotiv/ikinci-el-otomobil-satisinda-yeni-donem-4-ay-sartina-sektorden-destek-haberi-852206",
     "https://www.aa.com.tr/tr/ekonomi/corendon-airlines-2027de-hava-koprusunu-yeni-hatlarla-genisletecek/4170723",
     "https://www.aa.com.tr/tr/dunya/israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu/4170795",
-    "https://www.cnnturk.com/ekonomi/gumruksuz-satis-magazalarinda-yeni-donem-esya-sevkiyatinda-memur-refakati-kaldirildi-3513141"
+    "https://www.cnnturk.com/ekonomi/gumruksuz-satis-magazalarinda-yeni-donem-esya-sevkiyatinda-memur-refakati-kaldirildi-3513141",
+    "https://tr.euronews.com/2026/12/25/avengers-doomsday-gisede-rekor-kirdi-russolarin-cocuk-filmi-savunmasina-tepki",
+    "https://www.milliyet.com.tr/teknoloji/telif-davasi-acilan-metanin-sirket-ici-yazismalari-ortaya-cikti-7785288"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Akkuyu'da kritik aşamaya geçiliyor: İlk elektrik 2027'de üretilecek",
-      "sum": "Türkiye'nin ilk nükleer güç santrali Akkuyu'da elektrik üretimi öncesinde kritik bir aşamaya gelindi. Rusya Devlet Nükleer Enerji Kuruluşu Rosatom'un Genel Müdürü Aleksey Likhachev, ilk ünitede birkaç gün içinde fiziksel başlatma aşamasına ",
-      "d": "2026-12-24"
-    },
     {
       "category": "GÜNDEM",
       "source": "NTV",
@@ -364,6 +359,13 @@
       "title": "Corendon Airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek",
       "sum": "Corendon Airlines, 2027 yaz sezonunda uçuş ağını genişletmeyi planlıyor. Şirket, Almanya'dan Varna ve Burgaz'a, İstanbul'dan ise Köln ve Düsseldorf'a yeni seferler düzenleyecek. Plan, mevcut kaynakların daha etkin kullanılması hedefiyle haz",
       "d": "2026-12-25"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "Milliyet",
+      "title": "Telif davası açılan Meta'nın şirket içi yazışmaları ortaya çıktı",
+      "sum": "Entrepreneur dergisi tarafından Meta'ya karşı açılan telif hakkı davasında şirket içi yazışmalar ortaya çıktı. Mahkeme belgelerine göre Meta çalışanları, yapay zekanın dijital yayıncılara verebileceği zararları kendi aralarında tartıştış ve",
+      "d": "2026-12-25"
     }
   ],
   "daily_counts": {
@@ -414,26 +416,26 @@
       "originals": 1
     },
     "2026-12-25": {
-      "reels": 1,
+      "reels": 2,
       "posts": 4,
       "stories": 5,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-25T14:02:00.645887+03:00",
+  "last_post_iso": "2026-12-25T14:20:15.381965+03:00",
   "last_breaking_iso": "2026-12-25T13:02:13.984543+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "GÜNDEM",
+  "last_source": "Milliyet",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "TEKNOLOJİ"
   ],
-  "last_music_style": "breaking_pulse",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -477,7 +479,7 @@
     "0620": 1798179674.4125195,
     "1045": 1798195578.2336702,
     "1100": 1798196520.6471536,
-    "1115": 1798110961.2689707,
+    "1115": 1798197615.3834774,
     "1145": 1798112780.1528404,
     "0437": 1798173490.4933128,
     "1300": 1798117324.3748534,
@@ -516,10 +518,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798025162.6,
-        "feed"
-      ],
       [
         1798026630.7,
         "story"
@@ -775,6 +773,10 @@
       [
         1798196939.9,
         "feed"
+      ],
+      [
+        1798198191.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -807,14 +809,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798110648.0,
-        "kobi̇'ler ihracatın yüzde 33,8'ini gerçekleştirdi: 2025 verileri açıklandı"
-      ],
-      [
-        1798111453.7,
-        "i̇skenderun'da kanalizasyon kazısında göçük: 2 işçi yaralandı"
-      ],
       [
         1798115988.7,
         "devran dönüyor yapay zeka bu 20 mesleği bitiriyor. bu meslek yüzde 94 yok oldu"
@@ -874,16 +868,20 @@
       [
         1798196939.9,
         "corendon airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek"
+      ],
+      [
+        1798198191.4,
+        "telif davası açılan meta'nın şirket içi yazışmaları ortaya çıktı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -903,12 +901,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-23",
-      "t": "İkisi de altına bağlı ama sonuç farklı: 500 bin TL'de ayda 51 bin liralık fark oluştu",
-      "s": "Gram altın, 24 Kasım-23 Aralık 2026 döneminde yüzde 2,97 değer kazanırken Borsa İstanbul'da işlem gören Darphane Altın Sertifikası yüzde 7,35 geriledi. Her iki yatırım aracına ayrı ayrı 500 bin TL yatırıldığı varsayıldığında, portföy değerl",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-23",
       "t": "Edirne’de riskli yapı olarak belirlenen 3 apartmanda tahliye",
@@ -1202,6 +1194,12 @@
       "t": "Corendon Airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek",
       "s": "Corendon Airlines, 2027 yaz sezonunda uçuş ağını genişletmeyi planlıyor. Şirket, Almanya'dan Varna ve Burgaz'a, İstanbul'dan ise Köln ve Düsseldorf'a yeni seferler düzenleyecek. Plan, mevcut kaynakların daha etkin kullanılması hedefiyle haz",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-25",
+      "t": "Telif davası açılan Meta'nın şirket içi yazışmaları ortaya çıktı",
+      "s": "Entrepreneur dergisi tarafından Meta'ya karşı açılan telif hakkı davasında şirket içi yazışmalar ortaya çıktı. Mahkeme belgelerine göre Meta çalışanları, yapay zekanın dijital yayıncılara verebileceği zararları kendi aralarında tartıştış ve",
+      "c": "TEKNOLOJİ"
     }
   ],
   "meta_api_calls": {
@@ -1229,7 +1227,7 @@
       "other": 24
     },
     "2026-12-25": {
-      "publish": 51,
+      "publish": 56,
       "other": 12
     }
   },
@@ -1344,7 +1342,9 @@
       "g:kamu": 2,
       "s:Dünya": 1,
       "g:ekonomi": 1,
-      "s:Anadolu Ajansı": 1
+      "s:Anadolu Ajansı": 1,
+      "s:Milliyet": 1,
+      "g:ana akım": 1
     }
   },
   "video_specials": {
@@ -1730,6 +1730,16 @@
       "author": "AlexKopeykin",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-25T11:29:51Z",
+      "context": "foto yedek",
+      "provider": "unsplash",
+      "id": "vSprjjDbu60",
+      "page_url": "https://unsplash.com/photos/a-close-up-of-a-server-in-a-server-room-vSprjjDbu60?utm_source=manset_otesi&utm_medium=referral",
+      "author": "Tyler",
+      "license": "Unsplash Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://unsplash.com/license"
     }
   ],
   "video_clips_used": [
@@ -1768,7 +1778,8 @@
     "pixabay:308076",
     "pixabay:349089",
     "coverr:WgBgQOQ6vP",
-    "pixabay:39892"
+    "pixabay:39892",
+    "unsplash:vSprjjDbu60"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1801,8 +1812,8 @@
       },
       "2026-12-25": {
         "okunamadi": 7,
-        "ikinci": 13,
-        "onay": 11,
+        "ikinci": 14,
+        "onay": 12,
         "engel": 2
       }
     },
@@ -1861,6 +1872,11 @@
         "gun": "2026-12-25",
         "grup": "akis",
         "baslik": "Corendon Airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek"
+      },
+      {
+        "gun": "2026-12-25",
+        "grup": "akis",
+        "baslik": "Telif davası açılan Meta'nın şirket içi yazışmaları ortaya çıktı"
       }
     ],
     "listeler": [],
@@ -1888,14 +1904,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798110681.7,
-        "1903503704403634"
-      ],
-      [
-        1798111487.9,
-        "1744155617133348"
-      ],
       [
         1798116022.2,
         "1067345189717515"
@@ -1951,6 +1959,10 @@
       [
         1798196958.7,
         "1500747372026103"
+      ],
+      [
+        1798198223.6,
+        "1215934014193937"
       ]
     ]
   },
