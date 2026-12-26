@@ -304,17 +304,11 @@
     "https://www.bloomberght.com/turk-sirketlerinin-2027-refinansman-sinavi-3798985",
     "https://tr.euronews.com/2026/12/26/torinodaki-molinette-hastanesi-18-yasindaki-gence-kisiye-ozel-titanyum-cene-takildi",
     "https://www.yenisafak.com/galeri/gundem/elazigda-korkunc-olay-uzerine-bahce-duvari-yikildi-4886301",
-    "https://www.ntv.com.tr/turkiye/denize-dusen-bebegin-pesine-buz-gibi-suya-atladi-1757404"
+    "https://www.ntv.com.tr/turkiye/denize-dusen-bebegin-pesine-buz-gibi-suya-atladi-1757404",
+    "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogandan-turkan-bebek-paylasimi-7827494",
+    "https://www.milliyet.com.tr/dunya/omer-celik-caddaki-boko-haram-saldirisini-kinadi-7827489"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Cumhuriyet",
-      "title": "İstanbul, Ankara ve İzmir'de 26 Aralık 2026 güncel akaryakıt fiyatları belli oldu",
-      "title_orig": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "sum": "26 Aralık 2026 tarihinde İstanbul, Ankara ve İzmir'de güncel akaryakıt litre fiyatları açıklandı. İstanbul Avrupa Yakası'nda benzin 77,40 TL, motorin 89,20 TL, LPG 46,50 TL oldu. İstanbul Anadolu Yakası'nda benzin 77,20 TL, motorin 89,10 TL",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sabah",
@@ -457,6 +451,13 @@
       "title_orig": "Denize düşen bebeğin peşine buz gibi suya atladı",
       "sum": "Fatih Cibali Mahallesi'ndeki Şair Nedim Parkı'nda Dilan M.'nin bir yaşındaki bebeği Erdem Uzda bebek arabasıyla denize düştü. Çevrede bulunan Kadir Özkaya suya atlayarak bebeği çıkardı. Sağlık ekiplerince hastaneye kaldırılan bebeğin hayati",
       "d": "2026-12-26"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Milliyet",
+      "title": "Ömer Çelik Çad'daki Boko Haram saldırısını kınadı",
+      "sum": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Çad'da terör örgütü Boko Haram'ın düzenlediği saldırıyı kınadı. Çelik sosyal medya hesabından yaptığı açıklamada \"Çad Gölü bölgesinde Boko Haram terör örgütünün gerçekleştirdiği ",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -522,19 +523,19 @@
       "reels": 0,
       "posts": 0,
       "stories": 1,
-      "breaking": 0
+      "breaking": 1
     }
   },
   "last_post_iso": "2026-12-26T23:46:17.191514+03:00",
-  "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "NTV",
+  "last_breaking_iso": "2026-12-27T00:13:53.424838+03:00",
+  "last_source": "Milliyet",
   "last_category": "GÜNDEM",
   "recent_categories": [
     "GÜNDEM",
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "DÜNYA",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
@@ -622,7 +623,8 @@
     "0900": 1798275715.9013846,
     "1840": 1798310502.2807565,
     "breaking-11": 1798197307.5290298,
-    "breaking-17": 1798304885.6863167
+    "breaking-17": 1798304885.6863167,
+    "breaking-21": 1798319633.4262912
   },
   "account_guard": {
     "log": [
@@ -877,6 +879,10 @@
       [
         1798319596.1,
         "story"
+      ],
+      [
+        1798320213.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1021,12 +1027,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Corendon Airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek",
-      "s": "Corendon Airlines, 2027 yaz sezonunda uçuş ağını genişletmeyi planlıyor. Şirket, Almanya'dan Varna ve Burgaz'a, İstanbul'dan ise Köln ve Düsseldorf'a yeni seferler düzenleyecek. Plan, mevcut kaynakların daha etkin kullanılması hedefiyle haz",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-25",
       "t": "Telif davası açılan Meta'nın şirket içi yazışmaları ortaya çıktı",
@@ -1320,6 +1320,12 @@
       "t": "Fatih'te bebek arabasıyla denize düşen 1 yaşındaki Erdem Uzda'yı Kadir Özkaya kurtardı",
       "s": "Fatih Cibali Mahallesi'ndeki Şair Nedim Parkı'nda Dilan M.'nin bir yaşındaki bebeği Erdem Uzda bebek arabasıyla denize düştü. Çevrede bulunan Kadir Özkaya suya atlayarak bebeği çıkardı. Sağlık ekiplerince hastaneye kaldırılan bebeğin hayati",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Ömer Çelik Çad'daki Boko Haram saldırısını kınadı",
+      "s": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Çad'da terör örgütü Boko Haram'ın düzenlediği saldırıyı kınadı. Çelik sosyal medya hesabından yaptığı açıklamada \"Çad Gölü bölgesinde Boko Haram terör örgütünün gerçekleştirdiği",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1355,7 +1361,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 3,
+      "publish": 6,
       "other": 2
     }
   },
@@ -1462,7 +1468,8 @@
     },
     "2026-12-27": {
       "s:NTV": 1,
-      "g:ana akım": 1
+      "g:ana akım": 2,
+      "s:Milliyet": 1
     }
   },
   "video_specials": {
@@ -1994,7 +2001,7 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 1
+        "onay": 2
       }
     },
     "yayinlar": [
@@ -2002,6 +2009,11 @@
         "gun": "2026-12-27",
         "grup": "story",
         "baslik": "Fatih'te bebek arabasıyla denize düşen 1 yaşındaki Erdem Uzda'yı Kadir Özkaya kurtardı"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "story",
+        "baslik": "Ömer Çelik Çad'daki Boko Haram saldırısını kınadı"
       }
     ],
     "listeler": [],
