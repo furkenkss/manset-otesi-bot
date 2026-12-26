@@ -268,16 +268,10 @@
     "https://www.milliyet.com.tr/dunya/son-dakika-noel-ateskesi-sona-erdi-rusyadan-ukraynaya-bombardiman-7827255",
     "https://www.sabah.com.tr/ekonomi/2027-bilirkisi-ucretleri-belli-oldu-iste-yeni-tarife-7729899",
     "https://www.trthaber.com/haber/ekonomi/2027-yili-bilirkisilik-ucretleri-belli-oldu-967950.html",
-    "https://www.yenisafak.com/galeri/ekonomi/ev-sahibine-1-milyon-875-bin-tl-kiraciya-125-bin-tl-karsiliksiz-destek-izmirde-dev-donusum-paketi-yururluge-girdi-4886148"
+    "https://www.yenisafak.com/galeri/ekonomi/ev-sahibine-1-milyon-875-bin-tl-kiraciya-125-bin-tl-karsiliksiz-destek-izmirde-dev-donusum-paketi-yururluge-girdi-4886148",
+    "https://www.bloomberght.com/iran-ateskes-konusunda-abd-den-ciddi-bir-girisim-yok-3798982"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Süt sektörü yeni yılda toparlanma bekliyor",
-      "sum": "Ambalajlı Süt ve Süt Ürünleri Sanayicileri Derneği (ASÜD), süt piyasasındaki fiyat hareketleri nedeniyle sektör paydaşlarına sağduyu çağrısı yaptı. Dernek, enflasyonu artıracak spot fiyat uygulamalarına karşı olduklarını belirtti. 2027 yılı",
-      "d": "2026-12-25"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sabah",
@@ -414,6 +408,13 @@
       "title": "Ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı değişebilir",
       "sum": "Ocak ayı maaş artışları öncesinde emeklilere yönelik ek iyileştirme düzenlemesini de kapsadığı belirtilen 10 maddelik torba kanun teklifinin Meclis gündemine taşınması bekleniyor. Kulislerde, 800 milyar liralık kaynak üzerinden yüzde 60, 30",
       "d": "2026-12-26"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Bloomberg HT",
+      "title": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok",
+      "sum": "İran Dışişleri Bakanı Abbas Erakçi, Rus haber ajansı TASS'a yaptığı açıklamada ABD'nin askeri eylemlerinden sonuç alamayınca yaptırımlara ve ekonomik baskıya yöneldiğini belirtti. Erakçi, mevcut durumda ABD ile müzakerelerin söz konusu olma",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -472,21 +473,21 @@
     "2026-12-26": {
       "reels": 1,
       "posts": 3,
-      "stories": 2,
-      "breaking": 2
+      "stories": 3,
+      "breaking": 3
     }
   },
   "last_post_iso": "2026-12-26T10:31:35.774356+03:00",
-  "last_breaking_iso": "2026-12-26T09:01:48.442748+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_breaking_iso": "2026-12-26T11:16:51.570979+03:00",
+  "last_source": "Bloomberg HT",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "DÜNYA",
     "GÜNDEM",
     "İLGİNÇ",
-    "EKONOMİ"
+    "EKONOMİ",
+    "DÜNYA"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "zoom_out",
@@ -552,7 +553,7 @@
     "0700": 1798268471.4027715,
     "1700": 1798218115.1757364,
     "1745": 1798220749.2870324,
-    "0815": 1798186575.2610714,
+    "0815": 1798273011.572248,
     "breaking-18": 1798221724.0860915,
     "0830": 1798187463.636125,
     "1815": 1798222573.8497503,
@@ -823,6 +824,10 @@
       [
         1798270629.2,
         "feed"
+      ],
+      [
+        1798273265.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -971,12 +976,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Borsa İstanbul güne yükselişle başladı: BIST 100 endeksi 11 bin puanı aştı",
-      "s": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,61 yükselişle 11.016,46 puandan başladı.",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-24",
       "t": "Grip vakalarında artış, uzmanlardan aşı ve maske uyarısı: “Hasta olan bireylerin maske takması daha önemli”",
@@ -1270,6 +1269,12 @@
       "t": "Ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı değişebilir",
       "s": "Ocak ayı maaş artışları öncesinde emeklilere yönelik ek iyileştirme düzenlemesini de kapsadığı belirtilen 10 maddelik torba kanun teklifinin Meclis gündemine taşınması bekleniyor. Kulislerde, 800 milyar liralık kaynak üzerinden yüzde 60, 30",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok",
+      "s": "İran Dışişleri Bakanı Abbas Erakçi, Rus haber ajansı TASS'a yaptığı açıklamada ABD'nin askeri eylemlerinden sonuç alamayınca yaptırımlara ve ekonomik baskıya yöneldiğini belirtti. Erakçi, mevcut durumda ABD ile müzakerelerin söz konusu olma",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -1301,7 +1306,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 46,
+      "publish": 49,
       "other": 9
     }
   },
@@ -1405,12 +1410,13 @@
     },
     "2026-12-26": {
       "s:Ekonomim": 2,
-      "g:ekonomi": 3,
+      "g:ekonomi": 4,
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
-      "s:Dünya": 1
+      "s:Dünya": 1,
+      "s:Bloomberg HT": 1
     }
   },
   "video_specials": {
@@ -1913,7 +1919,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 10
+        "onay": 11,
+        "ikinci": 1
       }
     },
     "yayinlar": [
@@ -1966,6 +1973,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "Ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı değişebilir"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "story",
+        "baslik": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok"
       }
     ],
     "listeler": [],
