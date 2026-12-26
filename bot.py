@@ -509,6 +509,15 @@ def is_commentary_title(title: str) -> bool:
     return bool(_NOT_BREAKING_TITLE_RE.search(tl)) and not _FIRM_NEWS_TITLE_RE.search(tl)
 
 
+def is_small_foreign_quake(title: str, text: str) -> bool:
+    """Yurt dışında 6,5 altı deprem SON DAKİKA değildir (26.12.2026: can kaybı olmayan Endonezya 5,5'i)."""
+    from category_desks import _is_turkey_related, earthquake_magnitude
+    if "deprem" not in _tr_lower(title) or _is_turkey_related(text):
+        return False
+    mag = earthquake_magnitude(text)
+    return mag is not None and mag < 6.5
+
+
 TURKISH_STOPWORDS = {
     "ve", "ile", "için", "bir", "bu", "da", "de", "mi", "mu", "mı", "mü",
     "son", "dakika", "yeni", "göre", "kadar", "olan", "oldu", "olarak",
@@ -2065,6 +2074,8 @@ def pick_breaking_article(candidates: list, max_age_minutes: int | None = None, 
         if any(bad in text for bad in LOW_IMPACT_BREAKING_BLOCKLIST):
             continue
         if "deprem" in text and not is_confirmed_earthquake_news(text):
+            continue
+        if is_small_foreign_quake(c["title"], text):
             continue
         if is_commentary_title(c["title"]):
             continue
