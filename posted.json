@@ -275,17 +275,10 @@
     "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-2-filistinli-hayatini-kaybetti-/4171605",
     "https://www.yenisafak.com/ekonomi/burger-king-dominos-starbucks-27-sirkete-sorusturma-4886184",
     "https://www.milliyet.com.tr/gundem/son-dakika-cumhurbaskani-erdogandan-izmirde-onemli-aciklamalar-7827336",
-    "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176"
+    "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176",
+    "https://www.sabah.com.tr/gundem/2026/12/26/gok-vatanda-milli-gurur-gokyuzunu-susleyen-kaanin-yeni-goruntuleri-paylasildi"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sabah",
-      "title": "Bakan Kurum’dan deprem bölgesi paylaşımı. Hak sahibi Gültürk: Geldik, kocaman bir şehir yapmışlar",
-      "title_orig": "Bakan Kurum’dan deprem bölgesi paylaşımı! Hak sahibi Gültürk: Geldik, kocaman bir şehir yapmışlar",
-      "sum": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Gaziantep Kuzeyşehir'de TOKİ tarafından inşa edilen afet konutlarında yaşayan vatandaşların duygu ve düşüncelerini anlattığı görüntüleri paylaştı. Kahramanmaraş depremlerinden etkil",
-      "d": "2026-12-25"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -423,6 +416,14 @@
       "title_orig": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "sum": "26 Aralık 2026 tarihinde İstanbul, Ankara ve İzmir'de güncel akaryakıt litre fiyatları açıklandı. İstanbul Avrupa Yakası'nda benzin 77,40 TL, motorin 89,20 TL, LPG 46,50 TL oldu. İstanbul Anadolu Yakası'nda benzin 77,20 TL, motorin 89,10 TL",
       "d": "2026-12-26"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sabah",
+      "title": "Gök Vatan’da milli gurur: Gökyüzünü süsleyen KAAN'ın yeni görüntüleri paylaşıldı",
+      "title_orig": "Gök Vatan’da milli gurur: Gökyüzünü süsleyen KAAN'ın yeni görüntüleri paylaşıldı!",
+      "sum": "Savunma Sanayii Başkanlığı, Türkiye'nin milli muharip uçağı KAAN'ın seri üretime esas teşkil edecek ilk prototipi olan KAAN-1'in yeni görüntülerini paylaştı. KAAN'ın P1 prototipi ilk uçuşunu başarıyla gerçekleştirmişti. Uçağın 2028'de seri ",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -479,26 +480,26 @@
       "breaking": 2
     },
     "2026-12-26": {
-      "reels": 3,
+      "reels": 4,
       "posts": 5,
       "stories": 5,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-26T14:02:13.924435+03:00",
+  "last_post_iso": "2026-12-26T14:16:22.169271+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "EKONOMİ",
+  "last_source": "Sabah",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "breaking_pulse",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -546,7 +547,7 @@
     "0620": 1798266080.3823888,
     "1045": 1798281974.6624475,
     "1100": 1798282933.9258103,
-    "1115": 1798197615.3834774,
+    "1115": 1798283782.1706111,
     "1145": 1798199175.937439,
     "0437": 1798259866.1882832,
     "1300": 1798203709.8023129,
@@ -585,10 +586,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798110648.0,
-        "feed"
-      ],
       [
         1798111453.7,
         "feed"
@@ -836,6 +833,10 @@
       [
         1798283378.2,
         "feed"
+      ],
+      [
+        1798284158.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -951,16 +952,20 @@
       [
         1798283378.2,
         "i̇stanbul, ankara ve i̇zmir'de 26 aralık 2026 güncel akaryakıt fiyatları belli oldu"
+      ],
+      [
+        1798284158.5,
+        "gök vatan’da milli gurur: gökyüzünü süsleyen kaan'ın yeni görüntüleri paylaşıldı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -980,12 +985,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Akkuyu'da kritik aşamaya geçiliyor: İlk elektrik 2027'de üretilecek",
-      "s": "Türkiye'nin ilk nükleer güç santrali Akkuyu'da elektrik üretimi öncesinde kritik bir aşamaya gelindi. Rusya Devlet Nükleer Enerji Kuruluşu Rosatom'un Genel Müdürü Aleksey Likhachev, ilk ünitede birkaç gün içinde fiziksel başlatma aşamasına",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-24",
       "t": "Türkiye ile Irak arasında Kalkınma Yolu Projesi için inşaat ve finansman mutabakat zaptı imzalandı",
@@ -1279,6 +1278,12 @@
       "t": "İstanbul, Ankara ve İzmir'de 26 Aralık 2026 güncel akaryakıt fiyatları belli oldu",
       "s": "26 Aralık 2026 tarihinde İstanbul, Ankara ve İzmir'de güncel akaryakıt litre fiyatları açıklandı. İstanbul Avrupa Yakası'nda benzin 77,40 TL, motorin 89,20 TL, LPG 46,50 TL oldu. İstanbul Anadolu Yakası'nda benzin 77,20 TL, motorin 89,10 TL",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Gök Vatan’da milli gurur: Gökyüzünü süsleyen KAAN'ın yeni görüntüleri paylaşıldı",
+      "s": "Savunma Sanayii Başkanlığı, Türkiye'nin milli muharip uçağı KAAN'ın seri üretime esas teşkil edecek ilk prototipi olan KAAN-1'in yeni görüntülerini paylaştı. KAAN'ın P1 prototipi ilk uçuşunu başarıyla gerçekleştirmişti. Uçağın 2028'de seri",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1310,7 +1315,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 75,
+      "publish": 80,
       "other": 11
     }
   },
@@ -1418,7 +1423,7 @@
       "s:TRT Haber": 1,
       "g:kamu": 2,
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 3,
+      "g:hükümete yakın": 4,
       "s:Dünya": 1,
       "s:Bloomberg HT": 1,
       "s:CNN Türk": 2,
@@ -1426,7 +1431,8 @@
       "s:Anadolu Ajansı": 1,
       "s:Milliyet": 1,
       "s:Cumhuriyet": 1,
-      "g:muhalif": 1
+      "g:muhalif": 1,
+      "s:Sabah": 1
     }
   },
   "video_specials": {
@@ -1940,8 +1946,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 17,
-        "ikinci": 7
+        "onay": 18,
+        "ikinci": 8
       }
     },
     "yayinlar": [
@@ -2029,6 +2035,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "İstanbul, Ankara ve İzmir'de 26 Aralık 2026 güncel akaryakıt fiyatları belli oldu"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "Gök Vatan’da milli gurur: Gökyüzünü süsleyen KAAN'ın yeni görüntüleri paylaşıldı"
       }
     ],
     "listeler": [],
@@ -2138,6 +2149,10 @@
       [
         1798283411.8,
         "2195489784386889"
+      ],
+      [
+        1798284190.1,
+        "1953730169320376"
       ]
     ]
   },
@@ -2193,6 +2208,10 @@
     "log": [
       [
         1798283429.2,
+        "ok"
+      ],
+      [
+        1798284196.2,
         "ok"
       ]
     ],
