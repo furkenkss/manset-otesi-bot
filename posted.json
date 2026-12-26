@@ -302,16 +302,11 @@
     "https://www.sozcu.com.tr/cemil-tugay-dan-ozgur-ozel-e-sert-tepki-p393924",
     "https://www.sozcu.com.tr/cemil-tugay-dan-ozgur-ozel-e-sert-tepki-p393924",
     "https://www.bloomberght.com/turk-sirketlerinin-2027-refinansman-sinavi-3798985",
-    "https://tr.euronews.com/2026/12/26/torinodaki-molinette-hastanesi-18-yasindaki-gence-kisiye-ozel-titanyum-cene-takildi"
+    "https://tr.euronews.com/2026/12/26/torinodaki-molinette-hastanesi-18-yasindaki-gence-kisiye-ozel-titanyum-cene-takildi",
+    "https://www.yenisafak.com/galeri/gundem/elazigda-korkunc-olay-uzerine-bahce-duvari-yikildi-4886301",
+    "https://www.ntv.com.tr/turkiye/denize-dusen-bebegin-pesine-buz-gibi-suya-atladi-1757404"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Milliyet",
-      "title": "Cumhurbaşkanı Erdoğan'dan İzmir'de önemli açıklamalar",
-      "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Eğitim Yatırımları Toplu Açılış Töreni'nde konuştu. İzmir'e oy oranı üzerinden bakmadıklarını belirten Erdoğan, şehre son 24 yılda güncel rakamlarla 1 trilyon 985 milyar liralık kamu yatırımı yaptık",
-      "d": "2026-12-26"
-    },
     {
       "category": "EKONOMİ",
       "source": "Cumhuriyet",
@@ -454,6 +449,14 @@
       "title": "Torino'daki Molinette hastanesi: 18 yaşındaki gence kişiye özel titanyum çene takıldı",
       "sum": "Torino'daki Molinette Hastanesi'nde, nadir bir çene malformasyonu bulunan 18 yaşındaki bir hastaya kişiye özel üretilen titanyum çene protezi başarıyla takıldı. Operasyon sayesinde hasta yeniden ağzını açabilme yetisini kazandı.",
       "d": "2026-12-26"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "NTV",
+      "title": "Fatih'te bebek arabasıyla denize düşen 1 yaşındaki Erdem Uzda'yı Kadir Özkaya kurtardı",
+      "title_orig": "Denize düşen bebeğin peşine buz gibi suya atladı",
+      "sum": "Fatih Cibali Mahallesi'ndeki Şair Nedim Parkı'nda Dilan M.'nin bir yaşındaki bebeği Erdem Uzda bebek arabasıyla denize düştü. Çevrede bulunan Kadir Özkaya suya atlayarak bebeği çıkardı. Sağlık ekiplerince hastaneye kaldırılan bebeğin hayati",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -514,19 +517,25 @@
       "posts": 7,
       "stories": 12,
       "breaking": 4
+    },
+    "2026-12-27": {
+      "reels": 0,
+      "posts": 0,
+      "stories": 1,
+      "breaking": 0
     }
   },
   "last_post_iso": "2026-12-26T23:46:17.191514+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Euronews Türkçe",
-  "last_category": "DÜNYA",
+  "last_source": "NTV",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "zoom_in",
@@ -560,7 +569,8 @@
     ],
     "2026-12-26": [
       "top5_morning"
-    ]
+    ],
+    "2026-12-27": []
   },
   "token_check_date": "2026-12-27",
   "daily_summary_posted_dates": [
@@ -572,7 +582,7 @@
     "1930": 1798313519.34058,
     "2010": 1798315881.5417433,
     "2045": 1798317977.1929564,
-    "2105": 1798232759.0584326,
+    "2105": 1798319161.4369445,
     "breaking-04": 1798257715.8909543,
     "0620": 1798266080.3823888,
     "1045": 1798281974.6624475,
@@ -616,10 +626,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798145756.2,
-        "feed"
-      ],
       [
         1798174119.0,
         "feed"
@@ -867,6 +873,10 @@
       [
         1798318353.2,
         "feed"
+      ],
+      [
+        1798319596.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1011,12 +1021,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "İkinci el otomobil satışında yeni dönem: 4 ay şartına sektörden destek",
-      "s": "İkinci el araç ticaretinde 6 bin kilometre şartı kaldırıldı ve 6 aylık süre 4 aya indirildi. Otomotiv sektörü yeni düzenlemeyi olumlu karşıladı. MASFED Genel Başkanı Aydın Erkoç, yeni düzenlemenin işletmelere ticari esneklik kazandırmasını",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-25",
       "t": "Corendon Airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek",
@@ -1310,6 +1314,12 @@
       "t": "Torino'daki Molinette hastanesi: 18 yaşındaki gence kişiye özel titanyum çene takıldı",
       "s": "Torino'daki Molinette Hastanesi'nde, nadir bir çene malformasyonu bulunan 18 yaşındaki bir hastaya kişiye özel üretilen titanyum çene protezi başarıyla takıldı. Operasyon sayesinde hasta yeniden ağzını açabilme yetisini kazandı.",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Fatih'te bebek arabasıyla denize düşen 1 yaşındaki Erdem Uzda'yı Kadir Özkaya kurtardı",
+      "s": "Fatih Cibali Mahallesi'ndeki Şair Nedim Parkı'nda Dilan M.'nin bir yaşındaki bebeği Erdem Uzda bebek arabasıyla denize düştü. Çevrede bulunan Kadir Özkaya suya atlayarak bebeği çıkardı. Sağlık ekiplerince hastaneye kaldırılan bebeğin hayati",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1345,7 +1355,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 0,
+      "publish": 3,
       "other": 2
     }
   },
@@ -1409,26 +1419,6 @@
   },
   "channel_summary_sent": "2026-12-26",
   "source_mix": {
-    "2026-12-24": {
-      "s:CNN Türk": 3,
-      "g:ana akım": 5,
-      "s:Dünya": 4,
-      "g:ekonomi": 6,
-      "s:Yeni Şafak": 4,
-      "g:hükümete yakın": 5,
-      "s:Sözcü": 1,
-      "g:muhalif": 5,
-      "s:Ekonomim": 2,
-      "s:Anadolu Ajansı": 3,
-      "g:kamu": 5,
-      "s:Cumhuriyet": 3,
-      "s:Medyascope": 1,
-      "s:Hürriyet": 1,
-      "s:NTV": 1,
-      "s:TRT Haber": 2,
-      "s:DonanımHaber": 1,
-      "s:Sabah": 1
-    },
     "2026-12-25": {
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 5,
@@ -1469,6 +1459,10 @@
       "s:Medyascope": 1,
       "s:Diken": 1,
       "s:Euronews Türkçe": 1
+    },
+    "2026-12-27": {
+      "s:NTV": 1,
+      "g:ana akım": 1
     }
   },
   "video_specials": {
@@ -1998,178 +1992,16 @@
         "onay": 34,
         "ikinci": 25,
         "engel": 3
+      },
+      "2026-12-27": {
+        "onay": 1
       }
     },
     "yayinlar": [
       {
-        "gun": "2026-12-26",
+        "gun": "2026-12-27",
         "grup": "story",
-        "baslik": "Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "story",
-        "baslik": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "26.12.2026"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "story",
-        "baslik": "Endonezya'da 5,5 büyüklüğünde deprem"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "Endonezya'da 5,5 büyüklüğünde deprem"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "9 kişi ve 11 kuruluşun mal varlığı donduruldu"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "Uzayda tarihi keşif: Bir ötegezegenden ilk kez doğrudan radyo sinyali alındı"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "Ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı değişebilir"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "story",
-        "baslik": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "Dünyada sadece Antalya'da yetişiyorlar 4 bitki için zamanla yarış başladı"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "Apple, iOS 27.3.1 ve iPadOS 27.3.1 güncellemeleriyle kritik bir sıfır gün açığını kapattı"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "story",
-        "baslik": "İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda 2 Filistinli hayatını kaybetti"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "Rekabet Kurumu'ndan Burger King, Domino's ve Starbucks'ın da aralarında olduğu 27 şirkete soruşturma"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "story",
-        "baslik": "Cumhurbaşkanı Erdoğan'dan İzmir'de önemli açıklamalar"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "İstanbul, Ankara ve İzmir'de 26 Aralık 2026 güncel akaryakıt fiyatları belli oldu"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "Gök Vatan’da milli gurur: Gökyüzünü süsleyen KAAN'ın yeni görüntüleri paylaşıldı"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "story",
-        "baslik": "Uludağ’da telesiyej arızası: Bakan Çiftçi: 64 kişiden 48'i kurtarıldı"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "Bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "story",
-        "baslik": "Sahte ve kaçak alkol operasyonu: 122 şüpheli hakkında işlem yapıldı"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "Kemal Kılıçdaroğlu’ndan Özgür Özel’e arınma mesajı: İradeyi satın alanlar partiden tasfiye edilecek"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "story",
-        "baslik": "GKRY'deki Ağrotur Hava Üssü'nde bulunan Türk vakıf arazileri belirlendi"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "HASAT 2026 etkinliğinde Türkiye'nin teknoloji girişimlerine 141,5 milyon TL destek sağlandı"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "Zehir ticaretinde 'hava yolu' denemesi polise takıldı"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "story",
-        "baslik": "İddia: Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "1. Halkbank esnafa 11 ayda 211 bin kredi kullandırdı. Çalışmalar 2,3 milyon esnafı temsil eden yapı içinde yürütülüyor."
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "story",
-        "baslik": "İddia: YENİ Parti kurmayları bazı bağımsız belediye başkanlarının partilerine katılacağını belirtti"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "Van Muradiye’de okullara deprem tatili: Eğitime 4 gün ara verildi"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "story",
-        "baslik": "Elazığ'da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "İddia: ABD’den Küba’ya askeri harekat hazırlığı mı? Florida’da dikkat çeken hareketlilik"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "story",
-        "baslik": "Ankara Emniyet Müdürü Yüksek, yılbaşı öncesi güvenlik uygulamalarını denetledi"
-      },
-      {
-        "gun": "2026-12-26",
-        "grup": "akis",
-        "baslik": "Torino'daki Molinette hastanesi: 18 yaşındaki gence kişiye özel titanyum çene takıldı"
+        "baslik": "Fatih'te bebek arabasıyla denize düşen 1 yaşındaki Erdem Uzda'yı Kadir Özkaya kurtardı"
       }
     ],
     "listeler": [],
