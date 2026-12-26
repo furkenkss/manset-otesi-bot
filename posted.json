@@ -273,16 +273,10 @@
     "https://www.cnnturk.com/turkiye/dunyada-sadece-antalyada-yetisiyorlar-4-bitki-icin-zamanla-yaris-basladi-3513924",
     "https://www.cnnturk.com/teknoloji/casus-yazilim-suphesi-var-3513919",
     "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-2-filistinli-hayatini-kaybetti-/4171605",
-    "https://www.yenisafak.com/ekonomi/burger-king-dominos-starbucks-27-sirkete-sorusturma-4886184"
+    "https://www.yenisafak.com/ekonomi/burger-king-dominos-starbucks-27-sirkete-sorusturma-4886184",
+    "https://www.milliyet.com.tr/gundem/son-dakika-cumhurbaskani-erdogandan-izmirde-onemli-aciklamalar-7827336"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Medyascope",
-      "title": "Beykoz Belediyesi davası: Alaattin Köseler ve 3 kişinin tutukluluğunun devamına karar verildi",
-      "sum": "Beykoz Belediyesi davasında, Beykoz Belediye Başkanı Alaattin Köseler'in ve dört kişinin tutukluluğunun devamına karar verildi.",
-      "d": "2026-12-25"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -420,6 +414,13 @@
       "title": "Rekabet Kurumu'ndan Burger King, Domino's ve Starbucks'ın da aralarında olduğu 27 şirkete soruşturma",
       "sum": "Rekabet Kurumu, Burger King, Domino's, Simit Sarayı ve Starbucks'ın da aralarında bulunduğu 27 teşebbüs hakkında soruşturma başlattı. İncelemede merkezden fiyat belirleme, franchise işletmelerine yönelik satış kısıtlamaları ve rakipler aras",
       "d": "2026-12-26"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Milliyet",
+      "title": "Cumhurbaşkanı Erdoğan'dan İzmir'de önemli açıklamalar",
+      "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Eğitim Yatırımları Toplu Açılış Töreni'nde konuştu. İzmir'e oy oranı üzerinden bakmadıklarını belirten Erdoğan, şehre son 24 yılda güncel rakamlarla 1 trilyon 985 milyar liralık kamu yatırımı yaptık",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -478,21 +479,21 @@
     "2026-12-26": {
       "reels": 3,
       "posts": 4,
-      "stories": 4,
+      "stories": 5,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-26T12:45:57.973010+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "Milliyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "DÜNYA",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_left",
@@ -541,7 +542,7 @@
     "2105": 1798232759.0584326,
     "breaking-04": 1798257715.8909543,
     "0620": 1798266080.3823888,
-    "1045": 1798195578.2336702,
+    "1045": 1798281974.6624475,
     "1100": 1798196520.6471536,
     "1115": 1798197615.3834774,
     "1145": 1798199175.937439,
@@ -829,6 +830,10 @@
       [
         1798278733.6,
         "feed"
+      ],
+      [
+        1798282417.9,
+        "story"
       ]
     ],
     "blocks": [],
@@ -981,12 +986,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Devran dönüyor yapay zeka bu 20 mesleği bitiriyor. Bu meslek yüzde 94 yok oldu",
-      "s": "Yapay zekânın hızla gelişmesi iş dünyasında dengeleri değiştiriyor. Bazı meslekler gelecekte önemini kaybetme riskiyle karşı karşıya kalırken, bir mesleğin yüzde 94 oranında gerilemesi dikkat çekti.",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-24",
       "t": "Rusya peşlerindeydi: 3 isim Antalya'da yakalandı",
@@ -1280,6 +1279,12 @@
       "t": "Rekabet Kurumu'ndan Burger King, Domino's ve Starbucks'ın da aralarında olduğu 27 şirkete soruşturma",
       "s": "Rekabet Kurumu, Burger King, Domino's, Simit Sarayı ve Starbucks'ın da aralarında bulunduğu 27 teşebbüs hakkında soruşturma başlattı. İncelemede merkezden fiyat belirleme, franchise işletmelerine yönelik satış kısıtlamaları ve rakipler aras",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Cumhurbaşkanı Erdoğan'dan İzmir'de önemli açıklamalar",
+      "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Eğitim Yatırımları Toplu Açılış Töreni'nde konuştu. İzmir'e oy oranı üzerinden bakmadıklarını belirten Erdoğan, şehre son 24 yılda güncel rakamlarla 1 trilyon 985 milyar liralık kamu yatırımı yaptık",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1311,7 +1316,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 67,
+      "publish": 70,
       "other": 11
     }
   },
@@ -1423,8 +1428,9 @@
       "s:Dünya": 1,
       "s:Bloomberg HT": 1,
       "s:CNN Türk": 2,
-      "g:ana akım": 2,
-      "s:Anadolu Ajansı": 1
+      "g:ana akım": 3,
+      "s:Anadolu Ajansı": 1,
+      "s:Milliyet": 1
     }
   },
   "video_specials": {
@@ -1927,8 +1933,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 15,
-        "ikinci": 5
+        "onay": 16,
+        "ikinci": 6
       }
     },
     "yayinlar": [
@@ -2006,6 +2012,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "Rekabet Kurumu'ndan Burger King, Domino's ve Starbucks'ın da aralarında olduğu 27 şirkete soruşturma"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "story",
+        "baslik": "Cumhurbaşkanı Erdoğan'dan İzmir'de önemli açıklamalar"
       }
     ],
     "listeler": [],
