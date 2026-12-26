@@ -296,16 +296,15 @@
     "https://www.cumhuriyet.com.tr/turkiye/van-muradiye-de-okullara-deprem-tatili-egitime-4-gun-ara-verildi-2568320",
     "https://www.diken.com.tr/elazigda-sinifa-silah-getirdigi-iddia-edilen-ogretmen-aciga-alindi/?utm_source=rss&utm_medium=rss&utm_campaign=elazigda-sinifa-silah-getirdigi-iddia-edilen-ogretmen-aciga-alindi",
     "https://www.cumhuriyet.com.tr/dunya/abd-den-kuba-ya-askeri-harekat-hazirligi-mi-florida-da-dikkat-ceken-hareketlilik-2568334",
-    "https://www.aa.com.tr/tr/gundem/ankara-emniyet-muduru-yuksek-yilbasi-oncesi-guvenlik-uygulamalarini-denetledi/4172040"
+    "https://www.aa.com.tr/tr/gundem/ankara-emniyet-muduru-yuksek-yilbasi-oncesi-guvenlik-uygulamalarini-denetledi/4172040",
+    "https://www.sozcu.com.tr/cemil-tugay-dan-ozgur-ozel-e-sert-tepki-p393924",
+    "https://www.sozcu.com.tr/cemil-tugay-dan-ozgur-ozel-e-sert-tepki-p393924",
+    "https://www.sozcu.com.tr/cemil-tugay-dan-ozgur-ozel-e-sert-tepki-p393924",
+    "https://www.sozcu.com.tr/cemil-tugay-dan-ozgur-ozel-e-sert-tepki-p393924",
+    "https://www.bloomberght.com/turk-sirketlerinin-2027-refinansman-sinavi-3798985",
+    "https://tr.euronews.com/2026/12/26/torinodaki-molinette-hastanesi-18-yasindaki-gence-kisiye-ozel-titanyum-cene-takildi"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "Rekabet Kurumu'ndan Burger King, Domino's ve Starbucks'ın da aralarında olduğu 27 şirkete soruşturma",
-      "sum": "Rekabet Kurumu, Burger King, Domino's, Simit Sarayı ve Starbucks'ın da aralarında bulunduğu 27 teşebbüs hakkında soruşturma başlattı. İncelemede merkezden fiyat belirleme, franchise işletmelerine yönelik satış kısıtlamaları ve rakipler aras",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "Milliyet",
@@ -448,6 +447,13 @@
       "title": "Ankara Emniyet Müdürü Yüksek, yılbaşı öncesi güvenlik uygulamalarını denetledi",
       "sum": "Ankara Emniyet Müdürü Maksut Yüksek, yılbaşı öncesi Çankaya ilçesinde gerçekleştirilen asayiş ve huzur uygulamalarını denetledi. Sahadaki incelemelerinin ardından Yüksek, 15 Temmuz Kızılay Milli İrade Meydanı başta olmak üzere kutlama yapıl",
       "d": "2026-12-26"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Euronews Türkçe",
+      "title": "Torino'daki Molinette hastanesi: 18 yaşındaki gence kişiye özel titanyum çene takıldı",
+      "sum": "Torino'daki Molinette Hastanesi'nde, nadir bir çene malformasyonu bulunan 18 yaşındaki bir hastaya kişiye özel üretilen titanyum çene protezi başarıyla takıldı. Operasyon sayesinde hasta yeniden ağzını açabilme yetisini kazandı.",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -504,26 +510,26 @@
       "breaking": 2
     },
     "2026-12-26": {
-      "reels": 10,
+      "reels": 11,
       "posts": 7,
       "stories": 12,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-26T22:02:13.784349+03:00",
+  "last_post_iso": "2026-12-26T23:46:17.191514+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "GÜNDEM",
+  "last_source": "Euronews Türkçe",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
-  "last_music_style": "breaking_pulse",
-  "last_motion_style": "pan_right",
+  "last_music_style": "tech_synth",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -565,7 +571,7 @@
     "1900": 1798311733.78568,
     "1930": 1798313519.34058,
     "2010": 1798315881.5417433,
-    "2045": 1798231589.1116917,
+    "2045": 1798317977.1929564,
     "2105": 1798232759.0584326,
     "breaking-04": 1798257715.8909543,
     "0620": 1798266080.3823888,
@@ -857,6 +863,10 @@
       [
         1798314120.6,
         "story"
+      ],
+      [
+        1798318353.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -889,10 +899,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798225916.7,
-        "1. bakan yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödeneceğini açıkladı."
-      ],
       [
         1798232170.4,
         "teknolojiye ilgi duyan çocuklar için deneyap kış okulu başvuruları başladı"
@@ -972,16 +978,20 @@
       [
         1798312186.8,
         "i̇ddia: abd’den küba’ya askeri harekat hazırlığı mı? florida’da dikkat çeken hareketlilik"
+      ],
+      [
+        1798318353.2,
+        "torino'daki molinette hastanesi: 18 yaşındaki gence kişiye özel titanyum çene takıldı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1001,12 +1011,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik hava saldırılarını sürdürdü",
-      "s": "İsrail uçakları Lübnan'ın güneyindeki Zıbkin Vadisi ile Nebatiye vilayetine bağlı Mifadun beldesini hedef aldı. Mifadun'da bir evin çatısına İsrail'e ait patlayıcı yüklü İHA ile saldırı düzenlendi. 17 Nisan'da yürürlüğe giren ve uzatılan at",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-25",
       "t": "İkinci el otomobil satışında yeni dönem: 4 ay şartına sektörden destek",
@@ -1300,6 +1304,12 @@
       "t": "Ankara Emniyet Müdürü Yüksek, yılbaşı öncesi güvenlik uygulamalarını denetledi",
       "s": "Ankara Emniyet Müdürü Maksut Yüksek, yılbaşı öncesi Çankaya ilçesinde gerçekleştirilen asayiş ve huzur uygulamalarını denetledi. Sahadaki incelemelerinin ardından Yüksek, 15 Temmuz Kızılay Milli İrade Meydanı başta olmak üzere kutlama yapıl",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Torino'daki Molinette hastanesi: 18 yaşındaki gence kişiye özel titanyum çene takıldı",
+      "s": "Torino'daki Molinette Hastanesi'nde, nadir bir çene malformasyonu bulunan 18 yaşındaki bir hastaya kişiye özel üretilen titanyum çene protezi başarıyla takıldı. Operasyon sayesinde hasta yeniden ağzını açabilme yetisini kazandı.",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -1331,7 +1341,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 143,
+      "publish": 148,
       "other": 19
     }
   },
@@ -1443,7 +1453,7 @@
       "s:Dünya": 1,
       "s:Bloomberg HT": 1,
       "s:CNN Türk": 2,
-      "g:ana akım": 5,
+      "g:ana akım": 6,
       "s:Anadolu Ajansı": 4,
       "s:Milliyet": 1,
       "s:Cumhuriyet": 3,
@@ -1453,7 +1463,8 @@
       "s:ShiftDelete": 1,
       "s:DonanımHaber": 1,
       "s:Medyascope": 1,
-      "s:Diken": 1
+      "s:Diken": 1,
+      "s:Euronews Türkçe": 1
     }
   },
   "video_specials": {
@@ -1980,8 +1991,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 33,
-        "ikinci": 24,
+        "onay": 34,
+        "ikinci": 25,
         "engel": 3
       }
     },
@@ -2150,6 +2161,11 @@
         "gun": "2026-12-26",
         "grup": "story",
         "baslik": "Ankara Emniyet Müdürü Yüksek, yılbaşı öncesi güvenlik uygulamalarını denetledi"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "Torino'daki Molinette hastanesi: 18 yaşındaki gence kişiye özel titanyum çene takıldı"
       }
     ],
     "listeler": [],
@@ -2183,10 +2199,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798225952.0,
-        "2985614745141805"
-      ],
       [
         1798232188.9,
         "1222685710180983"
@@ -2262,6 +2274,10 @@
       [
         1798312207.2,
         "2283490992572743"
+      ],
+      [
+        1798318373.0,
+        "2250185005931633"
       ]
     ]
   },
@@ -2353,6 +2369,10 @@
       ],
       [
         1798312214.2,
+        "ok"
+      ],
+      [
+        1798318377.8,
         "ok"
       ]
     ],
