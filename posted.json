@@ -282,16 +282,12 @@
     "https://www.aa.com.tr/tr/ekonomi/bitkisel-uretim-rekorunda-yuzde-100un-uzerinde-artis-yasanan-meyveler-one-cikti/4171566",
     "https://www.hurriyet.com.tr/gundem/sahte-ve-kacak-alkol-operasyonu-122-supheli-hakkinda-islem-yapildi-43427952",
     "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-halkbank-esnafimiza-11-ayda-211-bin-kredi-kullandirdi/4171806",
-    "https://www.sabah.com.tr/gundem/2026/12/26/son-dakika-kemal-kilicdaroglundan-ozgur-ozele-arinma-mesaji-iradeyi-satin-alanlar-partiden-tasfiye-edilecek"
+    "https://www.sabah.com.tr/gundem/2026/12/26/son-dakika-kemal-kilicdaroglundan-ozgur-ozele-arinma-mesaji-iradeyi-satin-alanlar-partiden-tasfiye-edilecek",
+    "https://www.sozcu.com.tr/istanbul-havalimani-nda-unutulan-esya-gorevlileri-saskina-cevirdi-p393891",
+    "https://www.sozcu.com.tr/istanbul-havalimani-nda-unutulan-esya-gorevlileri-saskina-cevirdi-p393891",
+    "https://www.hurriyet.com.tr/dunya/gkrydeki-agrotur-hava-ussunde-bulunan-turk-vakif-arazileri-belirlendi-43427503"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "TRT Haber",
-      "title": "Teknolojiye ilgi duyan çocuklar için DENEYAP Kış Okulu başvuruları başladı",
-      "sum": "Sanayi ve Teknoloji Bakanlığı, teknoloji ve tasarıma ilgi duyan 5. ve 6. sınıf öğrencileri için DENEYAP Kış Okulu programını başlattı. Tüm illerden katılım sağlanabilecek olan program için son başvuru tarihi 4 Ocak 2027 olarak açıklandı. Ko",
-      "d": "2026-12-25"
-    },
     {
       "category": "GÜNDEM",
       "source": "Ekonomim",
@@ -430,6 +426,13 @@
       "title_orig": "Kemal Kılıçdaroğlu’ndan Özgür Özel’e arınma mesajı: İradeyi satın alanlar partiden tasfiye edilecek!",
       "sum": "Mutlak butlan davası sonrası görevine iade edilen CHP Genel Başkanı Kemal Kılıçdaroğlu, Adana İl Başkanlığı'ndaki toplantıda açıklamalarda bulundu. Kılıçdaroğlu, partinin kirliliklerden arınması gerektiğini belirterek iradeyi satın alan güç",
       "d": "2026-12-26"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Hürriyet",
+      "title": "GKRY'deki Ağrotur Hava Üssü'nde bulunan Türk vakıf arazileri belirlendi",
+      "sum": "Kıbrıs Vakıflar İdaresi tarafından Güney Kıbrıs Rum Yönetimi'ndeki İngiltere'ye bağlı Ağrotur Hava Üssü'nde Türk vakıflarına ait 3 bin 300 dönümden fazla tapulu arazi belirlendi ve haritaları çıkarıldı. EVKAF Genel Müdürü Mustafa Tümer, üss",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -488,21 +491,21 @@
     "2026-12-26": {
       "reels": 6,
       "posts": 6,
-      "stories": 7,
+      "stories": 8,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-26T16:45:52.459599+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Sabah",
-  "last_category": "GÜNDEM",
+  "last_source": "Hürriyet",
+  "last_category": "DÜNYA",
   "recent_categories": [
     "GÜNDEM",
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "zoom_in",
@@ -560,7 +563,7 @@
     "0530": 1798263160.9935539,
     "1330": 1798291900.7845755,
     "1345": 1798292752.4612918,
-    "1415": 1798208203.1342015,
+    "1415": 1798294579.3222106,
     "1500": 1798210871.7993646,
     "1545": 1798213579.1732204,
     "breaking-16": 1798214516.4191408,
@@ -839,6 +842,10 @@
       [
         1798293199.3,
         "feed"
+      ],
+      [
+        1798294994.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -849,8 +856,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798290154.1,
-      "usage": 34,
+      "ts": 1798294579.0,
+      "usage": 35,
       "total": 100
     },
     "feed_pauses": [
@@ -983,12 +990,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Van'da deprem anında nalbur savaş alanına döndü: Korku dolu",
-      "s": "Van'ın Muradiye ilçesinde 20 Aralık'ta 5,7 ve 21 Aralık'ta 5,4 büyüklüğünde depremler meydana geldi. Sarsıntılar sırasında inşaat malzemelerinin satıldığı bir nalburda yaşanan panik ve eşyaların etrafa savrulduğu anlar güvenlik kamerasına y",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-24",
       "t": "Başkan Erdoğan, AYM Başkanı İnce’yi kabul etti",
@@ -1282,6 +1283,12 @@
       "t": "Kemal Kılıçdaroğlu’ndan Özgür Özel’e arınma mesajı: İradeyi satın alanlar partiden tasfiye edilecek",
       "s": "Mutlak butlan davası sonrası görevine iade edilen CHP Genel Başkanı Kemal Kılıçdaroğlu, Adana İl Başkanlığı'ndaki toplantıda açıklamalarda bulundu. Kılıçdaroğlu, partinin kirliliklerden arınması gerektiğini belirterek iradeyi satın alan güç",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "GKRY'deki Ağrotur Hava Üssü'nde bulunan Türk vakıf arazileri belirlendi",
+      "s": "Kıbrıs Vakıflar İdaresi tarafından Güney Kıbrıs Rum Yönetimi'ndeki İngiltere'ye bağlı Ağrotur Hava Üssü'nde Türk vakıflarına ait 3 bin 300 dönümden fazla tapulu arazi belirlendi ve haritaları çıkarıldı. EVKAF Genel Müdürü Mustafa Tümer, üss",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -1313,8 +1320,8 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 101,
-      "other": 13
+      "publish": 104,
+      "other": 14
     }
   },
   "original_content": {
@@ -1425,13 +1432,13 @@
       "s:Dünya": 1,
       "s:Bloomberg HT": 1,
       "s:CNN Türk": 2,
-      "g:ana akım": 4,
+      "g:ana akım": 5,
       "s:Anadolu Ajansı": 3,
       "s:Milliyet": 1,
       "s:Cumhuriyet": 1,
       "g:muhalif": 1,
       "s:Sabah": 2,
-      "s:Hürriyet": 1
+      "s:Hürriyet": 2
     }
   },
   "video_specials": {
@@ -1945,9 +1952,9 @@
         }
       },
       "2026-12-26": {
-        "onay": 23,
-        "ikinci": 13,
-        "engel": 1
+        "onay": 24,
+        "ikinci": 15,
+        "engel": 3
       }
     },
     "yayinlar": [
@@ -2065,6 +2072,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "Kemal Kılıçdaroğlu’ndan Özgür Özel’e arınma mesajı: İradeyi satın alanlar partiden tasfiye edilecek"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "story",
+        "baslik": "GKRY'deki Ağrotur Hava Üssü'nde bulunan Türk vakıf arazileri belirlendi"
       }
     ],
     "listeler": [],
