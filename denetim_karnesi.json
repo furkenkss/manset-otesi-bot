@@ -1,7 +1,7 @@
 {
  "gemini": {
   "gun": "2026-12-26",
-  "toplam": 6,
+  "toplam": 10,
   "guclu": 2
  },
  "bakilan": {
@@ -125,6 +125,14 @@
   "18035860847688264": {
    "gun": "2026-12-26",
    "sorun": []
+  },
+  "18116277017262408": {
+   "gun": "2026-12-26",
+   "sorun": []
+  },
+  "17879265396639387": {
+   "gun": "2026-12-25",
+   "sorun": []
   }
  },
  "gunler": {
@@ -144,11 +152,16 @@
    "turler": {}
   },
   "2026-12-26": {
-   "denetlenen": 4,
+   "denetlenen": 5,
    "kacan": 1,
    "turler": {
     "bozuk": 1
    }
+  },
+  "2026-12-25": {
+   "denetlenen": 1,
+   "kacan": 0,
+   "turler": {}
   }
  },
  "dersler": [
@@ -198,5 +211,5 @@
    "ne": "Görseldeki Resmi Gazete görselinde '28 Nisan 2021' tarihi okunuyor, güncel haberle çelişkili bir arşiv görseli kullanılmış."
   }
  ],
- "rapor_gunu": "2026-12-25"
+ "rapor_gunu": "2026-12-26"
 }
