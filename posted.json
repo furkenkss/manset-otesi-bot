@@ -270,16 +270,10 @@
     "https://www.trthaber.com/haber/ekonomi/2027-yili-bilirkisilik-ucretleri-belli-oldu-967950.html",
     "https://www.yenisafak.com/galeri/ekonomi/ev-sahibine-1-milyon-875-bin-tl-kiraciya-125-bin-tl-karsiliksiz-destek-izmirde-dev-donusum-paketi-yururluge-girdi-4886148",
     "https://www.bloomberght.com/iran-ateskes-konusunda-abd-den-ciddi-bir-girisim-yok-3798982",
-    "https://www.cnnturk.com/turkiye/dunyada-sadece-antalyada-yetisiyorlar-4-bitki-icin-zamanla-yaris-basladi-3513924"
+    "https://www.cnnturk.com/turkiye/dunyada-sadece-antalyada-yetisiyorlar-4-bitki-icin-zamanla-yaris-basladi-3513924",
+    "https://www.cnnturk.com/teknoloji/casus-yazilim-suphesi-var-3513919"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Yeni Şafak",
-      "title": "Dışişleri Bakanlığından Şam’daki bombalı saldırıya kınama",
-      "sum": "Dışişleri Bakanlığı, Suriye'nin başkenti Şam'da 24 Aralık'ta gerçekleştirilen bombalı saldırıyı en güçlü şekilde kınadı. Bakanlık açıklamasında, saldırıda hayatını kaybedenlere başsağlığı, yaralılara acil şifalar dilerken Türkiye'nin Suriye",
-      "d": "2026-12-25"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -416,6 +410,14 @@
       "title_orig": "Dünyada sadece Antalya'da yetişiyorlar! 4 bitki için zamanla yarış başladı",
       "sum": "Yalnızca Beydağları Sahil Milli Parkı ve yakın çevresinde yetişen bu bitkilerin yayılış alanları GPS ile belirlenip haritalandırılıyor. Proje sorumlusu Pınar Kınıklı, iklim değişikliğinin etkilerinin de araştırıldığı çalışmanın Şubat 2027'd",
       "d": "2026-12-26"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "CNN Türk",
+      "title": "Apple, iOS 27.3.1 ve iPadOS 27.3.1 güncellemeleriyle kritik bir sıfır gün açığını kapattı",
+      "title_orig": "Casus Yazılım Şüphesi Var",
+      "sum": "Apple, CVE-2026-145459 kodlu kritik sıfır gün açığını kapatmak için iOS 27.3.1 ve iPadOS 27.3.1 güncellemelerini yayınladı. Şirket, bu açığın belirli kişilere yönelik gelişmiş bir saldırıda kullanılmış olabileceğini açıkladı. Güvenlik açığı",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -473,22 +475,22 @@
     },
     "2026-12-26": {
       "reels": 2,
-      "posts": 3,
+      "posts": 4,
       "stories": 3,
       "breaking": 3
     }
   },
-  "last_post_iso": "2026-12-26T11:31:01.422830+03:00",
+  "last_post_iso": "2026-12-26T12:01:55.370254+03:00",
   "last_breaking_iso": "2026-12-26T11:16:51.570979+03:00",
   "last_source": "CNN Türk",
-  "last_category": "GÜNDEM",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "İLGİNÇ",
     "EKONOMİ",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -571,21 +573,13 @@
     "breaking-14": 1798207310.5851564,
     "1715": 1798218981.7432818,
     "0730": 1798270295.7756944,
-    "0900": 1798189326.0564103,
+    "0900": 1798275715.9013846,
     "1840": 1798224081.421009,
     "breaking-19": 1798141435.6993668,
     "breaking-11": 1798197307.5290298
   },
   "account_guard": {
     "log": [
-      [
-        1798101662.1,
-        "feed"
-      ],
-      [
-        1798103274.8,
-        "feed"
-      ],
       [
         1798105209.5,
         "story"
@@ -829,6 +823,10 @@
       [
         1798274396.8,
         "feed"
+      ],
+      [
+        1798276306.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -839,8 +837,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798272114.7,
-      "usage": 34,
+      "ts": 1798275715.4,
+      "usage": 35,
       "total": 100
     },
     "feed_pauses": [
@@ -861,10 +859,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798189652.5,
-        "tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı resmi gazete'de"
-      ],
       [
         1798192347.2,
         "“sahte diploma” davasında altıncı duruşma: 29 ocak 2027’ye ertelendi"
@@ -948,6 +942,10 @@
       [
         1798274396.8,
         "dünyada sadece antalya'da yetişiyorlar 4 bitki için zamanla yarış başladı"
+      ],
+      [
+        1798276306.7,
+        "apple, ios 27.3.1 ve ipados 27.3.1 güncellemeleriyle kritik bir sıfır gün açığını kapattı"
       ]
     ],
     "recent_variants": {
@@ -960,12 +958,12 @@
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
-        "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
-        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et."
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
+        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -977,12 +975,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "KOBİ'ler ihracatın yüzde 33,8'ini gerçekleştirdi: 2025 verileri açıklandı",
-      "s": "Türkiye İstatistik Kurumu (TÜİK), 2025 yılına ilişkin \"Küçük ve Orta Büyüklükteki Girişim İstatistikleri\" bültenini yayımladı. Verilere göre, yıllık çalışan sayısı 250 kişinin altında olan ve yıllık net satış hasılatı veya mali bilançosunda",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-24",
       "t": "İskenderun'da kanalizasyon kazısında göçük: 2 işçi yaralandı",
@@ -1276,6 +1268,12 @@
       "t": "Dünyada sadece Antalya'da yetişiyorlar 4 bitki için zamanla yarış başladı",
       "s": "Yalnızca Beydağları Sahil Milli Parkı ve yakın çevresinde yetişen bu bitkilerin yayılış alanları GPS ile belirlenip haritalandırılıyor. Proje sorumlusu Pınar Kınıklı, iklim değişikliğinin etkilerinin de araştırıldığı çalışmanın Şubat 2027'd",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Apple, iOS 27.3.1 ve iPadOS 27.3.1 güncellemeleriyle kritik bir sıfır gün açığını kapattı",
+      "s": "Apple, CVE-2026-145459 kodlu kritik sıfır gün açığını kapatmak için iOS 27.3.1 ve iPadOS 27.3.1 güncellemelerini yayınladı. Şirket, bu açığın belirli kişilere yönelik gelişmiş bir saldırıda kullanılmış olabileceğini açıkladı. Güvenlik açığı",
+      "c": "TEKNOLOJİ"
     }
   ],
   "meta_api_calls": {
@@ -1307,8 +1305,8 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 54,
-      "other": 9
+      "publish": 59,
+      "other": 10
     }
   },
   "original_content": {
@@ -1418,8 +1416,8 @@
       "g:hükümete yakın": 2,
       "s:Dünya": 1,
       "s:Bloomberg HT": 1,
-      "s:CNN Türk": 1,
-      "g:ana akım": 1
+      "s:CNN Türk": 2,
+      "g:ana akım": 2
     }
   },
   "video_specials": {
@@ -1922,8 +1920,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 12,
-        "ikinci": 2
+        "onay": 13,
+        "ikinci": 3
       }
     },
     "yayinlar": [
@@ -1986,6 +1984,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "Dünyada sadece Antalya'da yetişiyorlar 4 bitki için zamanla yarış başladı"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "Apple, iOS 27.3.1 ve iPadOS 27.3.1 güncellemeleriyle kritik bir sıfır gün açığını kapattı"
       }
     ],
     "listeler": [],
@@ -2016,10 +2019,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798189688.2,
-        "1176582108566705"
-      ],
       [
         1798192379.2,
         "1531826445537671"
@@ -2099,6 +2098,10 @@
       [
         1798274418.2,
         "29859183483712701"
+      ],
+      [
+        1798276341.1,
+        "1855974349044123"
       ]
     ]
   },
