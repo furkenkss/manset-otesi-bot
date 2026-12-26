@@ -262,7 +262,13 @@
     "https://www.yenisafak.com/dunya/endonezyada-55-buyuklugunde-deprem-4886144",
     "https://www.dunya.com/gundem/9-kisi-ve-11-kurulusun-mal-varligi-donduruldu-haberi-852261",
     "https://www.ekonomim.com/sektorler/teknoloji/uzayda-tarihi-kesif-bir-otegezegenden-ilk-kez-dogrudan-radyo-sinyali-alindi-haberi-939925",
-    "https://www.yenisafak.com/galeri/ekonomi/ankara-kulislerinde-uc-kademeli-emekli-zammi-iddiasi-60-30-10-formuluyle-maas-hesabi-degisebilir-4886164"
+    "https://www.yenisafak.com/galeri/ekonomi/ankara-kulislerinde-uc-kademeli-emekli-zammi-iddiasi-60-30-10-formuluyle-maas-hesabi-degisebilir-4886164",
+    "https://www.hurriyet.com.tr/dunya/ateskes-bitti-rusya-fuze-yagdirdi-43427600",
+    "https://tr.euronews.com/2026/12/26/rusya-noel-ateskesi-biter-birmez-kievi-vurdu-en-az-11-kisi-yaralandi",
+    "https://www.milliyet.com.tr/dunya/son-dakika-noel-ateskesi-sona-erdi-rusyadan-ukraynaya-bombardiman-7827255",
+    "https://www.sabah.com.tr/ekonomi/2027-bilirkisi-ucretleri-belli-oldu-iste-yeni-tarife-7729899",
+    "https://www.trthaber.com/haber/ekonomi/2027-yili-bilirkisilik-ucretleri-belli-oldu-967950.html",
+    "https://www.yenisafak.com/galeri/ekonomi/ev-sahibine-1-milyon-875-bin-tl-kiraciya-125-bin-tl-karsiliksiz-destek-izmirde-dev-donusum-paketi-yururluge-girdi-4886148"
   ],
   "today_items": [
     {
@@ -557,7 +563,7 @@
     "breaking-22": 1798236117.1185148,
     "1530": 1798212701.2632744,
     "breaking-06": 1798264908.44369,
-    "breaking-08": 1798185720.33385,
+    "breaking-08": 1798272115.1246064,
     "breaking-10": 1798192934.3934965,
     "breaking-12": 1798200153.8575387,
     "breaking-14": 1798207310.5851564,
@@ -570,10 +576,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798098229.6,
-        "feed"
-      ],
       [
         1798100703.5,
         "story"
@@ -831,7 +833,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798268470.3,
+      "ts": 1798272114.7,
       "usage": 34,
       "total": 100
     },
@@ -1300,7 +1302,7 @@
     },
     "2026-12-26": {
       "publish": 46,
-      "other": 8
+      "other": 9
     }
   },
   "original_content": {
