@@ -281,16 +281,10 @@
     "https://www.ekonomim.com/gundem/son-dakika-uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-haberi-939951",
     "https://www.aa.com.tr/tr/ekonomi/bitkisel-uretim-rekorunda-yuzde-100un-uzerinde-artis-yasanan-meyveler-one-cikti/4171566",
     "https://www.hurriyet.com.tr/gundem/sahte-ve-kacak-alkol-operasyonu-122-supheli-hakkinda-islem-yapildi-43427952",
-    "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-halkbank-esnafimiza-11-ayda-211-bin-kredi-kullandirdi/4171806"
+    "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-halkbank-esnafimiza-11-ayda-211-bin-kredi-kullandirdi/4171806",
+    "https://www.sabah.com.tr/gundem/2026/12/26/son-dakika-kemal-kilicdaroglundan-ozgur-ozele-arinma-mesaji-iradeyi-satin-alanlar-partiden-tasfiye-edilecek"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Mersin'de 4 kişilik aile evde ölü bulundu",
-      "sum": "Mersin'in Çamlıyayla ilçesi Körmenlik Mahallesi'nde yaşayan Gün ailesinden haber alamayan yakınları durumu 112 Acil Çağrı Merkezine bildirdi. Eve giren sağlık ve jandarma ekipleri, baba Turgut, anne Elif ile çocukları Mustafa ve Hidayet Gün",
-      "d": "2026-12-25"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "TRT Haber",
@@ -428,6 +422,14 @@
       "title": "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı",
       "sum": "Ticaret Bakanı Ömer Bolat, İstanbul'da düzenlenen 3. Türkiye Ahilik Buluşması-Ahi Esnaf Beratı Takdim Töreni'nde konuştu. Bakan Bolat, yılın 11 ayında Halkbank aracılığıyla esnafa 211 bin kredi kullandırıldığını ve kredi tutarının 194 milya",
       "d": "2026-12-26"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sabah",
+      "title": "Kemal Kılıçdaroğlu’ndan Özgür Özel’e arınma mesajı: İradeyi satın alanlar partiden tasfiye edilecek",
+      "title_orig": "Kemal Kılıçdaroğlu’ndan Özgür Özel’e arınma mesajı: İradeyi satın alanlar partiden tasfiye edilecek!",
+      "sum": "Mutlak butlan davası sonrası görevine iade edilen CHP Genel Başkanı Kemal Kılıçdaroğlu, Adana İl Başkanlığı'ndaki toplantıda açıklamalarda bulundu. Kılıçdaroğlu, partinin kirliliklerden arınması gerektiğini belirterek iradeyi satın alan güç",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -484,26 +486,26 @@
       "breaking": 2
     },
     "2026-12-26": {
-      "reels": 5,
+      "reels": 6,
       "posts": 6,
       "stories": 7,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-26T16:31:40.782896+03:00",
+  "last_post_iso": "2026-12-26T16:45:52.459599+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "EKONOMİ",
+  "last_source": "Sabah",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "pan_left",
+  "last_music_style": "morning_bright",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -557,7 +559,7 @@
     "1300": 1798290154.9364636,
     "0530": 1798263160.9935539,
     "1330": 1798291900.7845755,
-    "1345": 1798206346.0647297,
+    "1345": 1798292752.4612918,
     "1415": 1798208203.1342015,
     "1500": 1798210871.7993646,
     "1545": 1798213579.1732204,
@@ -590,10 +592,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798119738.4,
-        "feed"
-      ],
       [
         1798120750.5,
         "feed"
@@ -841,6 +839,10 @@
       [
         1798292252.6,
         "feed"
+      ],
+      [
+        1798293199.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -873,14 +875,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798205887.5,
-        "süt sektörü yeni yılda toparlanma bekliyor"
-      ],
-      [
-        1798206760.2,
-        "yök başkanı özvar, burdur'da mehmet akif ersoy'u andı"
-      ],
       [
         1798211184.8,
         "adreslere baskın yapıldı... ankara'da 'kaçak sigara' operasyonu: 4 gözaltı"
@@ -960,16 +954,20 @@
       [
         1798292252.6,
         "ticaret bakanı bolat: halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı"
+      ],
+      [
+        1798293199.3,
+        "kemal kılıçdaroğlu’ndan özgür özel’e arınma mesajı: i̇radeyi satın alanlar partiden tasfiye edilecek"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -989,12 +987,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Güney Kore'den 2 tonluk dev insansı robot: 600 kilogram kaldırabiliyor",
-      "s": "Güney Koreli KNR Systems, ağır sanayi kullanımı için geliştirdiği 2.9 metre boyunda ve 2 ton ağırlığındaki Super Humanoid adlı robotu tanıttı. 23 Aralık'ta sergilenen robot, iki koluyla toplam 600 kilograma kadar yük kaldırabiliyor. Gemi ya",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-24",
       "t": "Van'da deprem anında nalbur savaş alanına döndü: Korku dolu",
@@ -1288,6 +1280,12 @@
       "t": "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı",
       "s": "Ticaret Bakanı Ömer Bolat, İstanbul'da düzenlenen 3. Türkiye Ahilik Buluşması-Ahi Esnaf Beratı Takdim Töreni'nde konuştu. Bakan Bolat, yılın 11 ayında Halkbank aracılığıyla esnafa 211 bin kredi kullandırıldığını ve kredi tutarının 194 milya",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Kemal Kılıçdaroğlu’ndan Özgür Özel’e arınma mesajı: İradeyi satın alanlar partiden tasfiye edilecek",
+      "s": "Mutlak butlan davası sonrası görevine iade edilen CHP Genel Başkanı Kemal Kılıçdaroğlu, Adana İl Başkanlığı'ndaki toplantıda açıklamalarda bulundu. Kılıçdaroğlu, partinin kirliliklerden arınması gerektiğini belirterek iradeyi satın alan güç",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1319,7 +1317,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 96,
+      "publish": 101,
       "other": 13
     }
   },
@@ -1427,7 +1425,7 @@
       "s:TRT Haber": 1,
       "g:kamu": 4,
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 4,
+      "g:hükümete yakın": 5,
       "s:Dünya": 1,
       "s:Bloomberg HT": 1,
       "s:CNN Türk": 2,
@@ -1436,7 +1434,7 @@
       "s:Milliyet": 1,
       "s:Cumhuriyet": 1,
       "g:muhalif": 1,
-      "s:Sabah": 1,
+      "s:Sabah": 2,
       "s:Hürriyet": 1
     }
   },
@@ -1951,8 +1949,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 22,
-        "ikinci": 12,
+        "onay": 23,
+        "ikinci": 13,
         "engel": 1
       }
     },
@@ -2066,6 +2064,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "Kemal Kılıçdaroğlu’ndan Özgür Özel’e arınma mesajı: İradeyi satın alanlar partiden tasfiye edilecek"
       }
     ],
     "listeler": [],
@@ -2096,14 +2099,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798205919.7,
-        "1159943330273726"
-      ],
-      [
-        1798206795.3,
-        "30300583532873159"
-      ],
       [
         1798211216.6,
         "1698580178293123"
@@ -2179,6 +2174,10 @@
       [
         1798292287.0,
         "1331112982534009"
+      ],
+      [
+        1798293232.6,
+        "1190502893945858"
       ]
     ]
   },
@@ -2246,6 +2245,10 @@
       ],
       [
         1798292297.3,
+        "ok"
+      ],
+      [
+        1798293239.4,
         "ok"
       ]
     ],
