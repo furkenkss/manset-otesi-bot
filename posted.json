@@ -274,16 +274,10 @@
     "https://www.cnnturk.com/teknoloji/casus-yazilim-suphesi-var-3513919",
     "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-2-filistinli-hayatini-kaybetti-/4171605",
     "https://www.yenisafak.com/ekonomi/burger-king-dominos-starbucks-27-sirkete-sorusturma-4886184",
-    "https://www.milliyet.com.tr/gundem/son-dakika-cumhurbaskani-erdogandan-izmirde-onemli-aciklamalar-7827336"
+    "https://www.milliyet.com.tr/gundem/son-dakika-cumhurbaskani-erdogandan-izmirde-onemli-aciklamalar-7827336",
+    "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Borsa günü düşüşle kapattı",
-      "sum": "Borsa İstanbul'da BIST 100 endeksi günü yüzde 0,19 değer kaybederek 11.073,51 puandan tamamladı.",
-      "d": "2026-12-25"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sabah",
@@ -421,6 +415,14 @@
       "title": "Cumhurbaşkanı Erdoğan'dan İzmir'de önemli açıklamalar",
       "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Eğitim Yatırımları Toplu Açılış Töreni'nde konuştu. İzmir'e oy oranı üzerinden bakmadıklarını belirten Erdoğan, şehre son 24 yılda güncel rakamlarla 1 trilyon 985 milyar liralık kamu yatırımı yaptık",
       "d": "2026-12-26"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Cumhuriyet",
+      "title": "İstanbul, Ankara ve İzmir'de 26 Aralık 2026 güncel akaryakıt fiyatları belli oldu",
+      "title_orig": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "sum": "26 Aralık 2026 tarihinde İstanbul, Ankara ve İzmir'de güncel akaryakıt litre fiyatları açıklandı. İstanbul Avrupa Yakası'nda benzin 77,40 TL, motorin 89,20 TL, LPG 46,50 TL oldu. İstanbul Anadolu Yakası'nda benzin 77,20 TL, motorin 89,10 TL",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -478,25 +480,25 @@
     },
     "2026-12-26": {
       "reels": 3,
-      "posts": 4,
+      "posts": 5,
       "stories": 5,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-26T12:45:57.973010+03:00",
+  "last_post_iso": "2026-12-26T14:02:13.924435+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Milliyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Cumhuriyet",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "tech_synth",
-  "last_motion_style": "pan_left",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -543,7 +545,7 @@
     "breaking-04": 1798257715.8909543,
     "0620": 1798266080.3823888,
     "1045": 1798281974.6624475,
-    "1100": 1798196520.6471536,
+    "1100": 1798282933.9258103,
     "1115": 1798197615.3834774,
     "1145": 1798199175.937439,
     "0437": 1798259866.1882832,
@@ -583,10 +585,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798109751.2,
-        "story"
-      ],
       [
         1798110648.0,
         "feed"
@@ -834,6 +832,10 @@
       [
         1798282417.9,
         "story"
+      ],
+      [
+        1798283378.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -866,18 +868,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798192347.2,
-        "“sahte diploma” davasında altıncı duruşma: 29 ocak 2027’ye ertelendi"
-      ],
-      [
-        1798193165.2,
-        "i̇şgalci i̇srail ordusu ateşkese rağmen lübnan'ın güneyine yönelik hava saldırılarını sürdürdü"
-      ],
-      [
-        1798196939.9,
-        "corendon airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek"
-      ],
       [
         1798198191.4,
         "telif davası açılan meta'nın şirket içi yazışmaları ortaya çıktı"
@@ -957,16 +947,20 @@
       [
         1798278733.6,
         "rekabet kurumu'ndan burger king, domino's ve starbucks'ın da aralarında olduğu 27 şirkete soruşturma"
+      ],
+      [
+        1798283378.2,
+        "i̇stanbul, ankara ve i̇zmir'de 26 aralık 2026 güncel akaryakıt fiyatları belli oldu"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -986,12 +980,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Rusya peşlerindeydi: 3 isim Antalya'da yakalandı",
-      "s": "İçişleri Bakanlığı'ndan yapılan açıklamaya göre Rusya adli makamlarınca kırmızı bültenle uluslararası seviyede aranan Albina Agaigeldieva ile difüzyonla uluslararası seviyede aranan İrina Khartaniuk ve Andrei Khartaniuk isimli şahıslar Anta",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-24",
       "t": "Akkuyu'da kritik aşamaya geçiliyor: İlk elektrik 2027'de üretilecek",
@@ -1285,6 +1273,12 @@
       "t": "Cumhurbaşkanı Erdoğan'dan İzmir'de önemli açıklamalar",
       "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Eğitim Yatırımları Toplu Açılış Töreni'nde konuştu. İzmir'e oy oranı üzerinden bakmadıklarını belirten Erdoğan, şehre son 24 yılda güncel rakamlarla 1 trilyon 985 milyar liralık kamu yatırımı yaptık",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "İstanbul, Ankara ve İzmir'de 26 Aralık 2026 güncel akaryakıt fiyatları belli oldu",
+      "s": "26 Aralık 2026 tarihinde İstanbul, Ankara ve İzmir'de güncel akaryakıt litre fiyatları açıklandı. İstanbul Avrupa Yakası'nda benzin 77,40 TL, motorin 89,20 TL, LPG 46,50 TL oldu. İstanbul Anadolu Yakası'nda benzin 77,20 TL, motorin 89,10 TL",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1316,7 +1310,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 70,
+      "publish": 75,
       "other": 11
     }
   },
@@ -1430,7 +1424,9 @@
       "s:CNN Türk": 2,
       "g:ana akım": 3,
       "s:Anadolu Ajansı": 1,
-      "s:Milliyet": 1
+      "s:Milliyet": 1,
+      "s:Cumhuriyet": 1,
+      "g:muhalif": 1
     }
   },
   "video_specials": {
@@ -1849,6 +1845,16 @@
       "author": "",
       "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-26T11:09:38Z",
+      "context": "foto yedek",
+      "provider": "unsplash",
+      "id": "ip7GFn5JqX8",
+      "page_url": "https://unsplash.com/photos/smartphone-calculator-on-desk-with-financial-charts-behind-ip7GFn5JqX8?utm_source=manset_otesi&utm_medium=referral",
+      "author": "Jakub Żerdzicki",
+      "license": "Unsplash Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://unsplash.com/license"
     }
   ],
   "video_clips_used": [
@@ -1890,7 +1896,8 @@
     "pixabay:39892",
     "unsplash:vSprjjDbu60",
     "pixabay:68559",
-    "coverr:ZegvenqeRc"
+    "coverr:ZegvenqeRc",
+    "unsplash:ip7GFn5JqX8"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1933,8 +1940,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 16,
-        "ikinci": 6
+        "onay": 17,
+        "ikinci": 7
       }
     },
     "yayinlar": [
@@ -2017,6 +2024,11 @@
         "gun": "2026-12-26",
         "grup": "story",
         "baslik": "Cumhurbaşkanı Erdoğan'dan İzmir'de önemli açıklamalar"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "İstanbul, Ankara ve İzmir'de 26 Aralık 2026 güncel akaryakıt fiyatları belli oldu"
       }
     ],
     "listeler": [],
@@ -2047,18 +2059,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798192379.2,
-        "1531826445537671"
-      ],
-      [
-        1798193199.5,
-        "1160992109877128"
-      ],
-      [
-        1798196958.7,
-        "1500747372026103"
-      ],
       [
         1798198223.6,
         "1215934014193937"
@@ -2134,6 +2134,10 @@
       [
         1798278751.7,
         "2225111131752211"
+      ],
+      [
+        1798283411.8,
+        "2195489784386889"
       ]
     ]
   },
@@ -2181,5 +2185,36 @@
       "slot": "markets_close",
       "id": "True"
     }
-  ]
+  ],
+  "x_paylasim": {
+    "token_fp": "d2945c53fe6a",
+    "pause_until": 0,
+    "notified_at": 0,
+    "log": [
+      [
+        1798283429.2,
+        "ok"
+      ]
+    ],
+    "org": "6b2d7a75d217bde0f077f06e",
+    "channel": "6b2f8ef301be4a856c055062",
+    "handle": "mansetotesitr",
+    "analiz": {
+      "date": "2026-12-26",
+      "notes": "1. İlk cümle, haberin öznesini ve okurun doğrudan cebini veya günlük yaşamını etkileyen en somut bilgiyi içermeli; dolaylı girişlerden kaçınılmalı.\n\n2. Metinler, okurun hızlıca tarayabileceği şekilde en fazla iki kısa paragraf veya üç maddelik bir yapıdan oluşmalı; detaylar \"neden\" ve \"nasıl\" sorularını yanıtlayacak şekilde veriden süzülmeli.\n\n3. Okurun bugün en çok aradığı konu başlıklarıyla (ekonomi, sağlık, güncel yaşam) bağlantılı veriler, haberin merkezine yerleştirilmeli; spekülasyona yer vermeden sadece mevcut durumun fotoğrafı çekilmeli.\n\n4. Dil, tarafsız ve soğukkanlı bir tonla kurulmalı; okurun ilgisini çekmek için sıfatlara veya duygusal ifadelere değil, haberin yarattığı somut et",
+      "trends": [
+        "is bankası emekli promosyonu (200+)",
+        "banka (500+)",
+        "atlético madrid (1000+)",
+        "telesiyej (2000+)",
+        "covid salgını (2000+)",
+        "milot rashica (1000+)",
+        "bakan (200+)",
+        "sebze (1000+)",
+        "fuat tosyalı (200+)",
+        "bir başkadır (200+)"
+      ],
+      "measured": 0
+    }
+  }
 }
