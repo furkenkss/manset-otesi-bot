@@ -294,17 +294,10 @@
     "https://www.bloomberght.com/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun-3798990",
     "https://medyascope.tv/2026/12/26/yeni-partiye-bagimsiz-belediye-baskanlarindan-katilim-bekleniyor-gozler-bagimsiz-devam-edecegiz-diyen-mansur-yavasta/",
     "https://www.cumhuriyet.com.tr/turkiye/van-muradiye-de-okullara-deprem-tatili-egitime-4-gun-ara-verildi-2568320",
-    "https://www.diken.com.tr/elazigda-sinifa-silah-getirdigi-iddia-edilen-ogretmen-aciga-alindi/?utm_source=rss&utm_medium=rss&utm_campaign=elazigda-sinifa-silah-getirdigi-iddia-edilen-ogretmen-aciga-alindi"
+    "https://www.diken.com.tr/elazigda-sinifa-silah-getirdigi-iddia-edilen-ogretmen-aciga-alindi/?utm_source=rss&utm_medium=rss&utm_campaign=elazigda-sinifa-silah-getirdigi-iddia-edilen-ogretmen-aciga-alindi",
+    "https://www.cumhuriyet.com.tr/dunya/abd-den-kuba-ya-askeri-harekat-hazirligi-mi-florida-da-dikkat-ceken-hareketlilik-2568334"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "CNN Türk",
-      "title": "Apple, iOS 27.3.1 ve iPadOS 27.3.1 güncellemeleriyle kritik bir sıfır gün açığını kapattı",
-      "title_orig": "Casus Yazılım Şüphesi Var",
-      "sum": "Apple, CVE-2026-145459 kodlu kritik sıfır gün açığını kapatmak için iOS 27.3.1 ve iPadOS 27.3.1 güncellemelerini yayınladı. Şirket, bu açığın belirli kişilere yönelik gelişmiş bir saldırıda kullanılmış olabileceğini açıkladı. Güvenlik açığı",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -446,6 +439,14 @@
       "title": "Elazığ'da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı",
       "sum": "Elazığ'daki bir ortaokulda görevli öğretmen, sınıfa silah getirip öğrencileri tehdit ettiği iddiaları üzerine İl Milli Eğitim Müdürlüğü tarafından açığa alındı. Öğretmen hakkında adli ve idari soruşturma başlatılırken, jandarma ekipleri evi",
       "d": "2026-12-26"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Cumhuriyet",
+      "title": "İddia: ABD’den Küba’ya askeri harekat hazırlığı mı? Florida’da dikkat çeken hareketlilik",
+      "title_orig": "ABD’den Küba’ya askeri harekat hazırlığı mı? Florida’da dikkat çeken hareketlilik",
+      "sum": "ABD Hava Kuvvetleri 25-26 Aralık tarihlerinde Florida'ya 16 ila 20 yakıt ikmal uçağı gönderdi ve bölgede E-3 AWACS radar uçağı görüntülendi. Federal Havacılık İdaresi Florida'nın güneyine giden bazı uçuşların rotasını değiştirdi. Uluslarara",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -502,26 +503,26 @@
       "breaking": 2
     },
     "2026-12-26": {
-      "reels": 9,
+      "reels": 10,
       "posts": 7,
       "stories": 11,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-26T20:45:50.490377+03:00",
+  "last_post_iso": "2026-12-26T22:02:13.784349+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Diken",
-  "last_category": "GÜNDEM",
+  "last_source": "Cumhuriyet",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "breaking_pulse",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -560,7 +561,7 @@
   ],
   "daily_report_sent": "2026-12-25",
   "run_slots": {
-    "1900": 1798225312.3745203,
+    "1900": 1798311733.78568,
     "1930": 1798227101.939124,
     "2010": 1798229487.453558,
     "2045": 1798231589.1116917,
@@ -856,6 +857,10 @@
       [
         1798309514.1,
         "story"
+      ],
+      [
+        1798312186.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -888,10 +893,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798221505.5,
-        "üç şirket daha temerrüde düştü"
-      ],
       [
         1798225916.7,
         "1. bakan yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödeneceğini açıkladı."
@@ -971,16 +972,20 @@
       [
         1798307623.7,
         "van muradiye’de okullara deprem tatili: eğitime 4 gün ara verildi"
+      ],
+      [
+        1798312186.8,
+        "i̇ddia: abd’den küba’ya askeri harekat hazırlığı mı? florida’da dikkat çeken hareketlilik"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1000,12 +1005,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Ekşi Sözlük'te veri sızıntısı yaşandı",
-      "s": "Bir çalışanın oturumu ele geçirilen Ekşi Sözlük'te e-posta adresleri, IP kayıtları ve bazı özel mesajlar sızdı. Parolalara ve ödeme bilgilerine ise erişilmedi.",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-25",
       "t": "“Sahte diploma” davasında altıncı duruşma: 29 Ocak 2027’ye ertelendi",
@@ -1299,6 +1298,12 @@
       "t": "Elazığ'da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı",
       "s": "Elazığ'daki bir ortaokulda görevli öğretmen, sınıfa silah getirip öğrencileri tehdit ettiği iddiaları üzerine İl Milli Eğitim Müdürlüğü tarafından açığa alındı. Öğretmen hakkında adli ve idari soruşturma başlatılırken, jandarma ekipleri evi",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "İddia: ABD’den Küba’ya askeri harekat hazırlığı mı? Florida’da dikkat çeken hareketlilik",
+      "s": "ABD Hava Kuvvetleri 25-26 Aralık tarihlerinde Florida'ya 16 ila 20 yakıt ikmal uçağı gönderdi ve bölgede E-3 AWACS radar uçağı görüntülendi. Federal Havacılık İdaresi Florida'nın güneyine giden bazı uçuşların rotasını değiştirdi. Uluslarara",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -1330,7 +1335,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 135,
+      "publish": 140,
       "other": 18
     }
   },
@@ -1445,8 +1450,8 @@
       "g:ana akım": 5,
       "s:Anadolu Ajansı": 3,
       "s:Milliyet": 1,
-      "s:Cumhuriyet": 2,
-      "g:muhalif": 4,
+      "s:Cumhuriyet": 3,
+      "g:muhalif": 5,
       "s:Sabah": 2,
       "s:Hürriyet": 2,
       "s:ShiftDelete": 1,
@@ -1475,7 +1480,9 @@
     "2026-12-25": [
       "day_list"
     ],
-    "2026-12-26": []
+    "2026-12-26": [
+      "day_list"
+    ]
   },
   "video_quakes_done": [
     "afad:738308",
@@ -1977,8 +1984,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 31,
-        "ikinci": 22,
+        "onay": 32,
+        "ikinci": 23,
         "engel": 3
       }
     },
@@ -2137,6 +2144,11 @@
         "gun": "2026-12-26",
         "grup": "story",
         "baslik": "Elazığ'da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "İddia: ABD’den Küba’ya askeri harekat hazırlığı mı? Florida’da dikkat çeken hareketlilik"
       }
     ],
     "listeler": [],
@@ -2170,10 +2182,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798221524.4,
-        "29616535264665023"
-      ],
       [
         1798225952.0,
         "2985614745141805"
@@ -2249,6 +2257,10 @@
       [
         1798307643.1,
         "1762127742097010"
+      ],
+      [
+        1798312207.2,
+        "2283490992572743"
       ]
     ]
   },
@@ -2336,6 +2348,10 @@
       ],
       [
         1798307648.8,
+        "ok"
+      ],
+      [
+        1798312214.2,
         "ok"
       ]
     ],
