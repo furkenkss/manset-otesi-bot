@@ -278,16 +278,10 @@
     "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176",
     "https://www.sabah.com.tr/gundem/2026/12/26/gok-vatanda-milli-gurur-gokyuzunu-susleyen-kaanin-yeni-goruntuleri-paylasildi",
     "https://www.ekonomim.com/gundem/son-dakika-uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-haberi-939951",
-    "https://www.ekonomim.com/gundem/son-dakika-uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-haberi-939951"
+    "https://www.ekonomim.com/gundem/son-dakika-uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-haberi-939951",
+    "https://www.aa.com.tr/tr/ekonomi/bitkisel-uretim-rekorunda-yuzde-100un-uzerinde-artis-yasanan-meyveler-one-cikti/4171566"
   ],
   "today_items": [
-    {
-      "category": "İLGİNÇ",
-      "source": "Euronews Türkçe",
-      "title": "Fizikçiler dünyanın en küçük yılbaşı ağacını üretti: Kuantum fiziğiyle aydınlanıyor",
-      "sum": "Uluslararası bir araştırma ekibi, yalnızca 39 karbon atomundan oluşan ve yaklaşık bir nanometre boyunda olan \"Christmascene\" adlı yılbaşı ağacı üretti. Portekiz, İsviçre ve Almanya'dan araştırmacıların geliştirdiği bu tek moleküllü yapının ",
-      "d": "2026-12-25"
-    },
     {
       "category": "EKONOMİ",
       "source": "Anadolu Ajansı",
@@ -427,6 +421,13 @@
       "title_orig": "Uludağ’da telesiyej arızası! Bakan Çiftçi: 64 kişiden 48'i kurtarıldı",
       "sum": "Uludağ'daki Birinci Oteller Bölgesi'nde bulunan Fahri Otel telesiyejinde teknik arıza meydana geldi ve 64 tatilci mahsur kaldı. İçişleri Bakanı Mustafa Çiftçi, mahsur kalan 64 kişiden 48'inin kurtarıldığını açıkladı. Kalan vatandaşların kur",
       "d": "2026-12-26"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "Bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı",
+      "sum": "Türkiye İstatistik Kurumu verilerine göre bitkisel üretim bu yıl geçen yıla kıyasla yüzde 19,8 artarak 143,6 milyon tonla rekor kırdı. Tahıl grubunda buğday üretimi yüzde 37,9 artışla 24,8 milyon ton, arpa üretimi yüzde 66,7 artışla 10 mily",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -483,26 +484,26 @@
       "breaking": 2
     },
     "2026-12-26": {
-      "reels": 4,
+      "reels": 5,
       "posts": 5,
       "stories": 6,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-26T14:16:22.169271+03:00",
+  "last_post_iso": "2026-12-26T15:31:18.016500+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "GÜNDEM",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "pan_left",
+  "last_music_style": "tech_synth",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -572,7 +573,7 @@
     "0930": 1798277507.4999099,
     "0945": 1798278357.974766,
     "breaking-20": 1798228917.5437,
-    "1230": 1798201865.793404,
+    "1230": 1798288278.0179355,
     "breaking-22": 1798236117.1185148,
     "1530": 1798212701.2632744,
     "breaking-06": 1798264908.44369,
@@ -589,10 +590,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798115988.7,
-        "feed"
-      ],
       [
         1798117673.2,
         "story"
@@ -836,6 +833,10 @@
       [
         1798285951.5,
         "story"
+      ],
+      [
+        1798288904.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -868,10 +869,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798198191.4,
-        "telif davası açılan meta'nın şirket içi yazışmaları ortaya çıktı"
-      ],
       [
         1798202537.0,
         "türkiye, selçuklu ve i̇lhanlı dönemlerine ait 18 eseri i̇ran’a iade ediyor"
@@ -955,16 +952,20 @@
       [
         1798284158.5,
         "gök vatan’da milli gurur: gökyüzünü süsleyen kaan'ın yeni görüntüleri paylaşıldı"
+      ],
+      [
+        1798288904.3,
+        "bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -984,12 +985,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "24 Aralık 2026 tarihinde ekonomide öne çıkan gelişmeler",
-      "s": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-24",
       "t": "Gazeteci Tuğba Tekerek ve Kaos GL üyelerine tahliye kararı",
@@ -1283,6 +1278,12 @@
       "t": "Uludağ’da telesiyej arızası: Bakan Çiftçi: 64 kişiden 48'i kurtarıldı",
       "s": "Uludağ'daki Birinci Oteller Bölgesi'nde bulunan Fahri Otel telesiyejinde teknik arıza meydana geldi ve 64 tatilci mahsur kaldı. İçişleri Bakanı Mustafa Çiftçi, mahsur kalan 64 kişiden 48'inin kurtarıldığını açıkladı. Kalan vatandaşların kur",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı",
+      "s": "Türkiye İstatistik Kurumu verilerine göre bitkisel üretim bu yıl geçen yıla kıyasla yüzde 19,8 artarak 143,6 milyon tonla rekor kırdı. Tahıl grubunda buğday üretimi yüzde 37,9 artışla 24,8 milyon ton, arpa üretimi yüzde 66,7 artışla 10 mily",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1314,7 +1315,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 83,
+      "publish": 88,
       "other": 12
     }
   },
@@ -1420,14 +1421,14 @@
       "s:Ekonomim": 3,
       "g:ekonomi": 5,
       "s:TRT Haber": 1,
-      "g:kamu": 2,
+      "g:kamu": 3,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 4,
       "s:Dünya": 1,
       "s:Bloomberg HT": 1,
       "s:CNN Türk": 2,
       "g:ana akım": 3,
-      "s:Anadolu Ajansı": 1,
+      "s:Anadolu Ajansı": 2,
       "s:Milliyet": 1,
       "s:Cumhuriyet": 1,
       "g:muhalif": 1,
@@ -1945,8 +1946,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 19,
-        "ikinci": 9,
+        "onay": 20,
+        "ikinci": 10,
         "engel": 1
       }
     },
@@ -2045,6 +2046,11 @@
         "gun": "2026-12-26",
         "grup": "story",
         "baslik": "Uludağ’da telesiyej arızası: Bakan Çiftçi: 64 kişiden 48'i kurtarıldı"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "Bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı"
       }
     ],
     "listeler": [],
@@ -2075,10 +2081,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798198223.6,
-        "1215934014193937"
-      ],
       [
         1798202572.2,
         "4335114290096995"
@@ -2158,6 +2160,10 @@
       [
         1798284190.1,
         "1953730169320376"
+      ],
+      [
+        1798288923.3,
+        "1750954023054538"
       ]
     ]
   },
@@ -2217,6 +2223,10 @@
       ],
       [
         1798284196.2,
+        "ok"
+      ],
+      [
+        1798288930.8,
         "ok"
       ]
     ],
