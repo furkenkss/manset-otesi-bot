@@ -56,7 +56,7 @@ from editorial_team import (
 
 import feedparser
 import requests
-from site_artigi import strip_site_header
+from site_artigi import clean_title, strip_site_header
 import aciklama_denetcisi
 import acil
 import acil_tarama
@@ -1829,7 +1829,7 @@ def fetch_candidate_news(posted_urls: set):
             # Son dakikada tarayıcı 15 başlık okur; bot daha azını okursa bulunan haber adaylarda yoktur
             for idx, entry in enumerate(feed.entries[:15 if FORCE_MODE == "breaking" else 8]):
                 link = (entry.get("link") or "").strip()
-                title = clean_html(entry.get("title", ""))
+                title = clean_title(clean_html(entry.get("title", "")))
                 summary = clean_html(entry.get("summary") or entry.get("description") or "")
                 if not link or not title or link in posted_urls:
                     continue
