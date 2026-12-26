@@ -259,16 +259,10 @@
     "https://www.dunya.com/dunya/abd-savas-gemisi-kuba-aciklarinda-gerilim-tirmaniyor-haberi-852256",
     "https://www.dunya.com/foto-galeri/ekonomi/dev-bankalardan-2027-doviz-kehaneti-eurodolarda-dev-makas-dolartlde-yeni-zirve-galeri-852255",
     "https://www.yenisafak.com/ekonomi/esnafa-194-milyarlik-kredi-destegi-4886106",
-    "https://www.yenisafak.com/dunya/endonezyada-55-buyuklugunde-deprem-4886144"
+    "https://www.yenisafak.com/dunya/endonezyada-55-buyuklugunde-deprem-4886144",
+    "https://www.dunya.com/gundem/9-kisi-ve-11-kurulusun-mal-varligi-donduruldu-haberi-852261"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "Milliyet",
-      "title": "Telif davası açılan Meta'nın şirket içi yazışmaları ortaya çıktı",
-      "sum": "Entrepreneur dergisi tarafından Meta'ya karşı açılan telif hakkı davasında şirket içi yazışmalar ortaya çıktı. Mahkeme belgelerine göre Meta çalışanları, yapay zekanın dijital yayıncılara verebileceği zararları kendi aralarında tartıştış ve",
-      "d": "2026-12-25"
-    },
     {
       "category": "GÜNDEM",
       "source": "Dünya",
@@ -405,6 +399,13 @@
       "title": "Endonezya'da 5,5 büyüklüğünde deprem",
       "sum": "Endonezya'nın Sulawesi Adası açıklarındaki Minahasa bölgesinde 5,5 büyüklüğünde deprem meydana geldi. İlk belirlemelere göre olayda can kaybı veya yaralanma yaşanmadı. Bölgede artçı sarsıntılar devam ediyor.",
       "d": "2026-12-26"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Dünya",
+      "title": "9 kişi ve 11 kuruluşun mal varlığı donduruldu",
+      "sum": "Hazine ve Maliye Bakanlığı, terörizmin finansmanının önlenmesine yönelik düzenlemeler kapsamında 9 kişi ve 11 kuruluşun Türkiye'deki mal varlıklarının dondurulmasına karar verdi. Daha önce mal varlıkları dondurulan 11 kişi hakkındaki karar ",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -462,25 +463,25 @@
     },
     "2026-12-26": {
       "reels": 0,
-      "posts": 1,
+      "posts": 2,
       "stories": 2,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-25T23:46:29.110471+03:00",
+  "last_post_iso": "2026-12-26T09:21:20.372176+03:00",
   "last_breaking_iso": "2026-12-26T09:01:48.442748+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "DÜNYA",
+  "last_source": "Dünya",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "İLGİNÇ",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "pan_left",
+  "last_music_style": "world_ambient",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -525,7 +526,7 @@
     "2045": 1798231589.1116917,
     "2105": 1798232759.0584326,
     "breaking-04": 1798257715.8909543,
-    "0620": 1798179674.4125195,
+    "0620": 1798266080.3823888,
     "1045": 1798195578.2336702,
     "1100": 1798196520.6471536,
     "1115": 1798197615.3834774,
@@ -567,14 +568,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798093443.7,
-        "feed"
-      ],
-      [
-        1798093572.6,
-        "story"
-      ],
       [
         1798096260.1,
         "feed"
@@ -818,6 +811,10 @@
       [
         1798265158.9,
         "feed"
+      ],
+      [
+        1798266593.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -925,16 +922,20 @@
       [
         1798265158.9,
         "endonezya'da 5,5 büyüklüğünde deprem"
+      ],
+      [
+        1798266593.3,
+        "9 kişi ve 11 kuruluşun mal varlığı donduruldu"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -954,12 +955,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Bazı sadakat ve kredi kartlarındaki para puanları için son haftaya giriliyor",
-      "s": "Tüketicilerin, bazı sadakat ve kredi kartlarında biriken para puanlarının yıl sonunda silinme ihtimaline karşı son kullanım tarihlerini kontrol etmeleri önem taşıyor.",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-24",
       "t": "Dijital egemenlikte yerli yapay zekâ dönemi",
@@ -1253,6 +1248,12 @@
       "t": "Endonezya'da 5,5 büyüklüğünde deprem",
       "s": "Endonezya'nın Sulawesi Adası açıklarındaki Minahasa bölgesinde 5,5 büyüklüğünde deprem meydana geldi. İlk belirlemelere göre olayda can kaybı veya yaralanma yaşanmadı. Bölgede artçı sarsıntılar devam ediyor.",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "9 kişi ve 11 kuruluşun mal varlığı donduruldu",
+      "s": "Hazine ve Maliye Bakanlığı, terörizmin finansmanının önlenmesine yönelik düzenlemeler kapsamında 9 kişi ve 11 kuruluşun Türkiye'deki mal varlıklarının dondurulmasına karar verdi. Daha önce mal varlıkları dondurulan 11 kişi hakkındaki karar",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1284,7 +1285,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 31,
+      "publish": 36,
       "other": 7
     }
   },
@@ -1388,11 +1389,12 @@
     },
     "2026-12-26": {
       "s:Ekonomim": 1,
-      "g:ekonomi": 1,
+      "g:ekonomi": 2,
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1
+      "g:hükümete yakın": 1,
+      "s:Dünya": 1
     }
   },
   "video_specials": {
@@ -1873,7 +1875,7 @@
         }
       },
       "2026-12-26": {
-        "onay": 7
+        "onay": 8
       }
     },
     "yayinlar": [
@@ -1911,6 +1913,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "Endonezya'da 5,5 büyüklüğünde deprem"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "9 kişi ve 11 kuruluşun mal varlığı donduruldu"
       }
     ],
     "listeler": [],
@@ -2012,6 +2019,10 @@
       [
         1798265176.8,
         "2669016876844077"
+      ],
+      [
+        1798266611.5,
+        "2654426925061716"
       ]
     ]
   },
