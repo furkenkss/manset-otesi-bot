@@ -24,6 +24,8 @@ VARIANTS = {"story": (Path("konum_karti_story.png"), (1080, 1920), 0.26), "reel"
 _KEY = "_konum_karti"
 
 _TOPICS = tuple((n, re.compile(rx)) for n, rx in (
+    # savaş haberine ekonomi grafiği çıkmasın (25.12.2026: Sudan iç savaşı); küre simgesi
+    ("savas", r"\b(?:iç savaş|savaşın|savaşta|ateşkes|mülteci|yerinden edil)"),
     ("adalet", r"\b(?:adalet|yargı|mahkeme|savcı|iddianame|dava|hapis|tutuklan|gözaltı|nafaka|anayasa mahkemesi|hukuk)"),
     ("saglik", r"\b(?:sağlık|hastane|doktor|hekim|hasta\b|ilaç|aşı|salgın|virüs)"),
     ("egitim", r"\b(?:okul|öğrenci|öğretmen|üniversite|sınav|yks|lgs|meb\b|eğitim)"),
@@ -121,7 +123,7 @@ def topic_of(article: dict) -> str:
         for low in texts:
             for name, rx in group:
                 if rx.search(low):
-                    return name
+                    return "dunya" if name == "savas" else name
     return "dunya" if article.get("category") == "DÜNYA" or local_focus.is_world(article) else "gundem"
 
 
