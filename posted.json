@@ -272,16 +272,10 @@
     "https://www.bloomberght.com/iran-ateskes-konusunda-abd-den-ciddi-bir-girisim-yok-3798982",
     "https://www.cnnturk.com/turkiye/dunyada-sadece-antalyada-yetisiyorlar-4-bitki-icin-zamanla-yaris-basladi-3513924",
     "https://www.cnnturk.com/teknoloji/casus-yazilim-suphesi-var-3513919",
-    "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-2-filistinli-hayatini-kaybetti-/4171605"
+    "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-2-filistinli-hayatini-kaybetti-/4171605",
+    "https://www.yenisafak.com/ekonomi/burger-king-dominos-starbucks-27-sirkete-sorusturma-4886184"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "TUSAŞ KAAN-1'in tarihi uçuşunun perde arkasını paylaştı: ‘Şimdi onlar düşünsün’",
-      "sum": "Türk Havacılık ve Uzay Sanayii (TUSAŞ), milli muharip uçak KAAN-1'in seri üretime esas teşkil edecek ilk prototipinin başarılı test uçuşuna ilişkin yeni görüntüler paylaştı. Hazırlık aşamasından kalkışa kadar geçen süreci kapsayan videoda, ",
-      "d": "2026-12-25"
-    },
     {
       "category": "GÜNDEM",
       "source": "Medyascope",
@@ -419,6 +413,13 @@
       "title": "İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda 2 Filistinli hayatını kaybetti",
       "sum": "İsrail ordusunun Gazze Şeridi'nin kuzeyindeki Beyt Lahiya beldesine düzenlediği topçu saldırısında 2 Filistinli yaşamını yitirdi, aynı bölgede bir çocuk yaralandı. Deyr el-Belah kentinin doğusunda açılan ateş sonucu ise bir kadın yaralandı.",
       "d": "2026-12-26"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "Rekabet Kurumu'ndan Burger King, Domino's ve Starbucks'ın da aralarında olduğu 27 şirkete soruşturma",
+      "sum": "Rekabet Kurumu, Burger King, Domino's, Simit Sarayı ve Starbucks'ın da aralarında bulunduğu 27 teşebbüs hakkında soruşturma başlattı. İncelemede merkezden fiyat belirleme, franchise işletmelerine yönelik satış kısıtlamaları ve rakipler aras",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -475,26 +476,26 @@
       "breaking": 2
     },
     "2026-12-26": {
-      "reels": 2,
+      "reels": 3,
       "posts": 4,
       "stories": 4,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-26T12:01:55.370254+03:00",
+  "last_post_iso": "2026-12-26T12:45:57.973010+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "GÜNDEM",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "İLGİNÇ",
     "EKONOMİ",
     "DÜNYA",
     "GÜNDEM",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "night_news",
-  "last_motion_style": "pan_right",
+  "last_music_style": "tech_synth",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -562,7 +563,7 @@
     "0830": 1798273861.4242923,
     "1815": 1798222573.8497503,
     "0930": 1798277507.4999099,
-    "0945": 1798191954.1115825,
+    "0945": 1798278357.974766,
     "breaking-20": 1798228917.5437,
     "1230": 1798201865.793404,
     "breaking-22": 1798236117.1185148,
@@ -581,10 +582,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798105209.5,
-        "story"
-      ],
       [
         1798106011.9,
         "feed"
@@ -832,6 +829,10 @@
       [
         1798277959.8,
         "story"
+      ],
+      [
+        1798278733.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -951,16 +952,20 @@
       [
         1798276306.7,
         "apple, ios 27.3.1 ve ipados 27.3.1 güncellemeleriyle kritik bir sıfır gün açığını kapattı"
+      ],
+      [
+        1798278733.6,
+        "rekabet kurumu'ndan burger king, domino's ve starbucks'ın da aralarında olduğu 27 şirkete soruşturma"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -980,12 +985,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
-      "s": "TCMB, haftalık para ve banka istatistiklerini açıkladı. Buna göre, 18 Aralık itibarıyla Merkez Bankasının brüt döviz rezervleri 382 milyon dolar artarak 57 milyar 78 milyon dolara çıktı. Brüt döviz rezervleri, 11 Aralık'ta 56 milyar 696 mil",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-24",
       "t": "Devran dönüyor yapay zeka bu 20 mesleği bitiriyor. Bu meslek yüzde 94 yok oldu",
@@ -1279,6 +1278,12 @@
       "t": "İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda 2 Filistinli hayatını kaybetti",
       "s": "İsrail ordusunun Gazze Şeridi'nin kuzeyindeki Beyt Lahiya beldesine düzenlediği topçu saldırısında 2 Filistinli yaşamını yitirdi, aynı bölgede bir çocuk yaralandı. Deyr el-Belah kentinin doğusunda açılan ateş sonucu ise bir kadın yaralandı.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Rekabet Kurumu'ndan Burger King, Domino's ve Starbucks'ın da aralarında olduğu 27 şirkete soruşturma",
+      "s": "Rekabet Kurumu, Burger King, Domino's, Simit Sarayı ve Starbucks'ın da aralarında bulunduğu 27 teşebbüs hakkında soruşturma başlattı. İncelemede merkezden fiyat belirleme, franchise işletmelerine yönelik satış kısıtlamaları ve rakipler aras",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1310,7 +1315,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 62,
+      "publish": 67,
       "other": 10
     }
   },
@@ -1417,8 +1422,8 @@
       "g:ekonomi": 4,
       "s:TRT Haber": 1,
       "g:kamu": 2,
-      "s:Yeni Şafak": 2,
-      "g:hükümete yakın": 2,
+      "s:Yeni Şafak": 3,
+      "g:hükümete yakın": 3,
       "s:Dünya": 1,
       "s:Bloomberg HT": 1,
       "s:CNN Türk": 2,
@@ -1926,8 +1931,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 14,
-        "ikinci": 4
+        "onay": 15,
+        "ikinci": 5
       }
     },
     "yayinlar": [
@@ -2000,6 +2005,11 @@
         "gun": "2026-12-26",
         "grup": "story",
         "baslik": "İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda 2 Filistinli hayatını kaybetti"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "Rekabet Kurumu'ndan Burger King, Domino's ve Starbucks'ın da aralarında olduğu 27 şirkete soruşturma"
       }
     ],
     "listeler": [],
@@ -2113,6 +2123,10 @@
       [
         1798276341.1,
         "1855974349044123"
+      ],
+      [
+        1798278751.7,
+        "2225111131752211"
       ]
     ]
   },
