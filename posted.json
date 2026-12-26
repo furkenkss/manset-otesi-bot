@@ -295,16 +295,10 @@
     "https://medyascope.tv/2026/12/26/yeni-partiye-bagimsiz-belediye-baskanlarindan-katilim-bekleniyor-gozler-bagimsiz-devam-edecegiz-diyen-mansur-yavasta/",
     "https://www.cumhuriyet.com.tr/turkiye/van-muradiye-de-okullara-deprem-tatili-egitime-4-gun-ara-verildi-2568320",
     "https://www.diken.com.tr/elazigda-sinifa-silah-getirdigi-iddia-edilen-ogretmen-aciga-alindi/?utm_source=rss&utm_medium=rss&utm_campaign=elazigda-sinifa-silah-getirdigi-iddia-edilen-ogretmen-aciga-alindi",
-    "https://www.cumhuriyet.com.tr/dunya/abd-den-kuba-ya-askeri-harekat-hazirligi-mi-florida-da-dikkat-ceken-hareketlilik-2568334"
+    "https://www.cumhuriyet.com.tr/dunya/abd-den-kuba-ya-askeri-harekat-hazirligi-mi-florida-da-dikkat-ceken-hareketlilik-2568334",
+    "https://www.aa.com.tr/tr/gundem/ankara-emniyet-muduru-yuksek-yilbasi-oncesi-guvenlik-uygulamalarini-denetledi/4172040"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda 2 Filistinli hayatını kaybetti",
-      "sum": "İsrail ordusunun Gazze Şeridi'nin kuzeyindeki Beyt Lahiya beldesine düzenlediği topçu saldırısında 2 Filistinli yaşamını yitirdi, aynı bölgede bir çocuk yaralandı. Deyr el-Belah kentinin doğusunda açılan ateş sonucu ise bir kadın yaralandı.",
-      "d": "2026-12-26"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -447,6 +441,13 @@
       "title_orig": "ABD’den Küba’ya askeri harekat hazırlığı mı? Florida’da dikkat çeken hareketlilik",
       "sum": "ABD Hava Kuvvetleri 25-26 Aralık tarihlerinde Florida'ya 16 ila 20 yakıt ikmal uçağı gönderdi ve bölgede E-3 AWACS radar uçağı görüntülendi. Federal Havacılık İdaresi Florida'nın güneyine giden bazı uçuşların rotasını değiştirdi. Uluslarara",
       "d": "2026-12-26"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Ankara Emniyet Müdürü Yüksek, yılbaşı öncesi güvenlik uygulamalarını denetledi",
+      "sum": "Ankara Emniyet Müdürü Maksut Yüksek, yılbaşı öncesi Çankaya ilçesinde gerçekleştirilen asayiş ve huzur uygulamalarını denetledi. Sahadaki incelemelerinin ardından Yüksek, 15 Temmuz Kızılay Milli İrade Meydanı başta olmak üzere kutlama yapıl",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -505,21 +506,21 @@
     "2026-12-26": {
       "reels": 10,
       "posts": 7,
-      "stories": 11,
+      "stories": 12,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-26T22:02:13.784349+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "DÜNYA",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
@@ -562,7 +563,7 @@
   "daily_report_sent": "2026-12-25",
   "run_slots": {
     "1900": 1798311733.78568,
-    "1930": 1798227101.939124,
+    "1930": 1798313519.34058,
     "2010": 1798229487.453558,
     "2045": 1798231589.1116917,
     "2105": 1798232759.0584326,
@@ -610,14 +611,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798139420.1,
-        "feed"
-      ],
-      [
-        1798140883.4,
-        "story"
-      ],
       [
         1798145756.2,
         "feed"
@@ -861,6 +854,10 @@
       [
         1798312186.8,
         "feed"
+      ],
+      [
+        1798314120.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1005,12 +1002,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "“Sahte diploma” davasında altıncı duruşma: 29 Ocak 2027’ye ertelendi",
-      "s": "İBB Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu'nun yargılandığı sahte diploma davasının altıncı duruşması görüldü. Dava 29 Ocak 2027 tarihine ertelendi.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-25",
       "t": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik hava saldırılarını sürdürdü",
@@ -1304,6 +1295,12 @@
       "t": "İddia: ABD’den Küba’ya askeri harekat hazırlığı mı? Florida’da dikkat çeken hareketlilik",
       "s": "ABD Hava Kuvvetleri 25-26 Aralık tarihlerinde Florida'ya 16 ila 20 yakıt ikmal uçağı gönderdi ve bölgede E-3 AWACS radar uçağı görüntülendi. Federal Havacılık İdaresi Florida'nın güneyine giden bazı uçuşların rotasını değiştirdi. Uluslarara",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Ankara Emniyet Müdürü Yüksek, yılbaşı öncesi güvenlik uygulamalarını denetledi",
+      "s": "Ankara Emniyet Müdürü Maksut Yüksek, yılbaşı öncesi Çankaya ilçesinde gerçekleştirilen asayiş ve huzur uygulamalarını denetledi. Sahadaki incelemelerinin ardından Yüksek, 15 Temmuz Kızılay Milli İrade Meydanı başta olmak üzere kutlama yapıl",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1335,7 +1332,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 140,
+      "publish": 143,
       "other": 18
     }
   },
@@ -1441,14 +1438,14 @@
       "s:Ekonomim": 3,
       "g:ekonomi": 5,
       "s:TRT Haber": 2,
-      "g:kamu": 5,
+      "g:kamu": 6,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 5,
       "s:Dünya": 1,
       "s:Bloomberg HT": 1,
       "s:CNN Türk": 2,
       "g:ana akım": 5,
-      "s:Anadolu Ajansı": 3,
+      "s:Anadolu Ajansı": 4,
       "s:Milliyet": 1,
       "s:Cumhuriyet": 3,
       "g:muhalif": 5,
@@ -1984,8 +1981,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 32,
-        "ikinci": 23,
+        "onay": 33,
+        "ikinci": 24,
         "engel": 3
       }
     },
@@ -2149,6 +2146,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "İddia: ABD’den Küba’ya askeri harekat hazırlığı mı? Florida’da dikkat çeken hareketlilik"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "story",
+        "baslik": "Ankara Emniyet Müdürü Yüksek, yılbaşı öncesi güvenlik uygulamalarını denetledi"
       }
     ],
     "listeler": [],
