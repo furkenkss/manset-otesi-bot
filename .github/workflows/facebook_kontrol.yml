@@ -24,4 +24,5 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_X_HANDLE: ${{ vars.BUFFER_X_HANDLE }}
           GITHUB_REPOSITORY: ${{ github.repository }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 x_paylasim.py --kontrol
