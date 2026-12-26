@@ -258,16 +258,10 @@
     "https://www.ntv.com.tr/dunya/noel-ateskesi-bitti-rusya-kievi-fuzelerle-vurdu-1757269",
     "https://www.dunya.com/dunya/abd-savas-gemisi-kuba-aciklarinda-gerilim-tirmaniyor-haberi-852256",
     "https://www.dunya.com/foto-galeri/ekonomi/dev-bankalardan-2027-doviz-kehaneti-eurodolarda-dev-makas-dolartlde-yeni-zirve-galeri-852255",
-    "https://www.yenisafak.com/ekonomi/esnafa-194-milyarlik-kredi-destegi-4886106"
+    "https://www.yenisafak.com/ekonomi/esnafa-194-milyarlik-kredi-destegi-4886106",
+    "https://www.yenisafak.com/dunya/endonezyada-55-buyuklugunde-deprem-4886144"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Corendon Airlines 2027'de \"hava köprüsünü\" yeni hatlarla genişletecek",
-      "sum": "Corendon Airlines, 2027 yaz sezonunda uçuş ağını genişletmeyi planlıyor. Şirket, Almanya'dan Varna ve Burgaz'a, İstanbul'dan ise Köln ve Düsseldorf'a yeni seferler düzenleyecek. Plan, mevcut kaynakların daha etkin kullanılması hedefiyle haz",
-      "d": "2026-12-25"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "Milliyet",
@@ -404,6 +398,13 @@
       "title": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
       "sum": "ABD arabuluculuğuyla 24 Aralık'ta yürürlüğe giren Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi. Ateşkes süresince taraflar karşılıklı olarak birbirlerini ihlal etmekle suçladı. Rusya Savunma Bakanlığı Ukrayna'nın binlerce kez ihlal",
       "d": "2026-12-25"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Yeni Şafak",
+      "title": "Endonezya'da 5,5 büyüklüğünde deprem",
+      "sum": "Endonezya'nın Sulawesi Adası açıklarındaki Minahasa bölgesinde 5,5 büyüklüğünde deprem meydana geldi. İlk belirlemelere göre olayda can kaybı veya yaralanma yaşanmadı. Bölgede artçı sarsıntılar devam ediyor.",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -463,19 +464,19 @@
       "reels": 0,
       "posts": 1,
       "stories": 2,
-      "breaking": 1
+      "breaking": 2
     }
   },
   "last_post_iso": "2026-12-25T23:46:29.110471+03:00",
-  "last_breaking_iso": "2026-12-26T01:01:56.499272+03:00",
-  "last_source": "TRT Haber",
+  "last_breaking_iso": "2026-12-26T09:01:48.442748+03:00",
+  "last_source": "Yeni Şafak",
   "last_category": "DÜNYA",
   "recent_categories": [
-    "EKONOMİ",
     "İLGİNÇ",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
+    "DÜNYA",
     "DÜNYA"
   ],
   "last_music_style": "economy_clean",
@@ -552,7 +553,7 @@
     "1230": 1798201865.793404,
     "breaking-22": 1798236117.1185148,
     "1530": 1798212701.2632744,
-    "breaking-06": 1798178516.3008683,
+    "breaking-06": 1798264908.44369,
     "breaking-08": 1798185720.33385,
     "breaking-10": 1798192934.3934965,
     "breaking-12": 1798200153.8575387,
@@ -566,10 +567,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798090542.2,
-        "feed"
-      ],
       [
         1798093443.7,
         "feed"
@@ -813,6 +810,14 @@
       [
         1798260373.0,
         "story"
+      ],
+      [
+        1798265066.0,
+        "story"
+      ],
+      [
+        1798265158.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -845,10 +850,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798174119.0,
-        "25.12.2026"
-      ],
       [
         1798184363.0,
         "pi̇yasalar açiliş özeti̇"
@@ -920,6 +921,10 @@
       [
         1798260277.6,
         "26.12.2026"
+      ],
+      [
+        1798265158.9,
+        "endonezya'da 5,5 büyüklüğünde deprem"
       ]
     ],
     "recent_variants": {
@@ -949,12 +954,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "AKOM'dan İstanbul için yağış uyarısı: 4 gün sürecek, sıcaklık düşecek",
-      "s": "İstanbul'da yaşayanları önümüzdeki günlerde yağışlı ve soğuk hava bekliyor. İstanbul Büyükşehir Belediyesi Afet İşleri ve Risk Yönetimi Dairesi Başkanlığı (AKOM), yayımladığı hava tahmin raporunda kent genelinde 4 gün boyunca aralıklarla ya",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-24",
       "t": "Bazı sadakat ve kredi kartlarındaki para puanları için son haftaya giriliyor",
@@ -1248,6 +1247,12 @@
       "t": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
       "s": "ABD arabuluculuğuyla 24 Aralık'ta yürürlüğe giren Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi. Ateşkes süresince taraflar karşılıklı olarak birbirlerini ihlal etmekle suçladı. Rusya Savunma Bakanlığı Ukrayna'nın binlerce kez ihlal",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Endonezya'da 5,5 büyüklüğünde deprem",
+      "s": "Endonezya'nın Sulawesi Adası açıklarındaki Minahasa bölgesinde 5,5 büyüklüğünde deprem meydana geldi. İlk belirlemelere göre olayda can kaybı veya yaralanma yaşanmadı. Bölgede artçı sarsıntılar devam ediyor.",
+      "c": "DÜNYA"
     }
   ],
   "meta_api_calls": {
@@ -1279,7 +1284,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 23,
+      "publish": 31,
       "other": 7
     }
   },
@@ -1385,7 +1390,9 @@
       "s:Ekonomim": 1,
       "g:ekonomi": 1,
       "s:TRT Haber": 1,
-      "g:kamu": 1
+      "g:kamu": 1,
+      "s:Yeni Şafak": 1,
+      "g:hükümete yakın": 1
     }
   },
   "video_specials": {
@@ -1866,7 +1873,7 @@
         }
       },
       "2026-12-26": {
-        "onay": 5
+        "onay": 7
       }
     },
     "yayinlar": [
@@ -1894,6 +1901,16 @@
         "gun": "2026-12-26",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "story",
+        "baslik": "Endonezya'da 5,5 büyüklüğünde deprem"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "Endonezya'da 5,5 büyüklüğünde deprem"
       }
     ],
     "listeler": [],
@@ -1991,6 +2008,10 @@
       [
         1798236428.0,
         "1776727234015606"
+      ],
+      [
+        1798265176.8,
+        "2669016876844077"
       ]
     ]
   },
@@ -2020,6 +2041,11 @@
       "18128254009820607",
       "17908710852608300",
       1798260373.0
+    ],
+    [
+      "18035860847688264",
+      "18073237412787549",
+      1798265066.0
     ]
   ],
   "piyasa_deneme": [
