@@ -293,17 +293,10 @@
     "https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
     "https://www.bloomberght.com/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun-3798990",
     "https://medyascope.tv/2026/12/26/yeni-partiye-bagimsiz-belediye-baskanlarindan-katilim-bekleniyor-gozler-bagimsiz-devam-edecegiz-diyen-mansur-yavasta/",
-    "https://www.cumhuriyet.com.tr/turkiye/van-muradiye-de-okullara-deprem-tatili-egitime-4-gun-ara-verildi-2568320"
+    "https://www.cumhuriyet.com.tr/turkiye/van-muradiye-de-okullara-deprem-tatili-egitime-4-gun-ara-verildi-2568320",
+    "https://www.diken.com.tr/elazigda-sinifa-silah-getirdigi-iddia-edilen-ogretmen-aciga-alindi/?utm_source=rss&utm_medium=rss&utm_campaign=elazigda-sinifa-silah-getirdigi-iddia-edilen-ogretmen-aciga-alindi"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "CNN Türk",
-      "title": "Dünyada sadece Antalya'da yetişiyorlar 4 bitki için zamanla yarış başladı",
-      "title_orig": "Dünyada sadece Antalya'da yetişiyorlar! 4 bitki için zamanla yarış başladı",
-      "sum": "Yalnızca Beydağları Sahil Milli Parkı ve yakın çevresinde yetişen bu bitkilerin yayılış alanları GPS ile belirlenip haritalandırılıyor. Proje sorumlusu Pınar Kınıklı, iklim değişikliğinin etkilerinin de araştırıldığı çalışmanın Şubat 2027'd",
-      "d": "2026-12-26"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "CNN Türk",
@@ -446,6 +439,13 @@
       "title": "Van Muradiye’de okullara deprem tatili: Eğitime 4 gün ara verildi",
       "sum": "Van'ın Muradiye ilçesinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle okullarda eğitime 4 gün ara verildi. Muradiye Kaymakamlığından yapılan duyuruya göre, ilçedeki okullar 28, 29, 30 ve 31 Aralık tarihlerinde tatil edildi. ",
       "d": "2026-12-26"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Diken",
+      "title": "Elazığ'da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı",
+      "sum": "Elazığ'daki bir ortaokulda görevli öğretmen, sınıfa silah getirip öğrencileri tehdit ettiği iddiaları üzerine İl Milli Eğitim Müdürlüğü tarafından açığa alındı. Öğretmen hakkında adli ve idari soruşturma başlatılırken, jandarma ekipleri evi",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -504,19 +504,19 @@
     "2026-12-26": {
       "reels": 9,
       "posts": 7,
-      "stories": 10,
+      "stories": 11,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-26T20:45:50.490377+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Cumhuriyet",
+  "last_source": "Diken",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "TEKNOLOJİ",
     "GÜNDEM",
     "TEKNOLOJİ",
+    "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM"
   ],
@@ -587,7 +587,7 @@
     "0815": 1798273011.572248,
     "breaking-18": 1798308120.1741378,
     "0830": 1798273861.4242923,
-    "1815": 1798222573.8497503,
+    "1815": 1798308989.176421,
     "0930": 1798277507.4999099,
     "0945": 1798278357.974766,
     "breaking-20": 1798228917.5437,
@@ -609,10 +609,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798136605.8,
-        "story"
-      ],
       [
         1798139420.1,
         "feed"
@@ -856,6 +852,10 @@
       [
         1798307623.7,
         "feed"
+      ],
+      [
+        1798309514.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1000,12 +1000,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı Resmi Gazete'de",
-      "s": "Türkiye Elektrik Dağıtım A.Ş.'nin enerji nakil hattı projeleri için 10 ilde acele kamulaştırma kararı alındı. 25 Aralık 2026 tarihli Resmi Gazete'de yayımlanan karar kapsamında Aksaray, Aydın, Bolu, Denizli, Düzce, Kırşehir, Kocaeli, Konya,",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-25",
       "t": "Ekşi Sözlük'te veri sızıntısı yaşandı",
@@ -1299,6 +1293,12 @@
       "t": "Van Muradiye’de okullara deprem tatili: Eğitime 4 gün ara verildi",
       "s": "Van'ın Muradiye ilçesinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle okullarda eğitime 4 gün ara verildi. Muradiye Kaymakamlığından yapılan duyuruya göre, ilçedeki okullar 28, 29, 30 ve 31 Aralık tarihlerinde tatil edildi.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Elazığ'da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı",
+      "s": "Elazığ'daki bir ortaokulda görevli öğretmen, sınıfa silah getirip öğrencileri tehdit ettiği iddiaları üzerine İl Milli Eğitim Müdürlüğü tarafından açığa alındı. Öğretmen hakkında adli ve idari soruşturma başlatılırken, jandarma ekipleri evi",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1330,7 +1330,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 132,
+      "publish": 135,
       "other": 17
     }
   },
@@ -1446,12 +1446,13 @@
       "s:Anadolu Ajansı": 3,
       "s:Milliyet": 1,
       "s:Cumhuriyet": 2,
-      "g:muhalif": 3,
+      "g:muhalif": 4,
       "s:Sabah": 2,
       "s:Hürriyet": 2,
       "s:ShiftDelete": 1,
       "s:DonanımHaber": 1,
-      "s:Medyascope": 1
+      "s:Medyascope": 1,
+      "s:Diken": 1
     }
   },
   "video_specials": {
@@ -1976,8 +1977,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 30,
-        "ikinci": 21,
+        "onay": 31,
+        "ikinci": 22,
         "engel": 3
       }
     },
@@ -2131,6 +2132,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "Van Muradiye’de okullara deprem tatili: Eğitime 4 gün ara verildi"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "story",
+        "baslik": "Elazığ'da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı"
       }
     ],
     "listeler": [],
