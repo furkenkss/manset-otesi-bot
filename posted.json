@@ -289,23 +289,11 @@
     "https://shiftdelete.net/hasat-2026-teknopark-istanbul-girisim-destegi",
     "https://www.diken.com.tr/cumhuriyet-fazilet-ve-tayfun-kahramanin-yasadigi/?utm_source=rss&utm_medium=rss&utm_campaign=cumhuriyet-fazilet-ve-tayfun-kahramanin-yasadigi",
     "https://www.trthaber.com/haber/turkiye/zehir-ticaretinde-hava-yolu-denemesi-polise-takildi-967958.html",
-    "https://www.donanimhaber.com/samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor--214694"
+    "https://www.donanimhaber.com/samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor--214694",
+    "https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
+    "https://www.bloomberght.com/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun-3798990"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Dünya",
-      "title": "9 kişi ve 11 kuruluşun mal varlığı donduruldu",
-      "sum": "Hazine ve Maliye Bakanlığı, terörizmin finansmanının önlenmesine yönelik düzenlemeler kapsamında 9 kişi ve 11 kuruluşun Türkiye'deki mal varlıklarının dondurulmasına karar verdi. Daha önce mal varlıkları dondurulan 11 kişi hakkındaki karar ",
-      "d": "2026-12-26"
-    },
-    {
-      "category": "İLGİNÇ",
-      "source": "Ekonomim",
-      "title": "Uzayda tarihi keşif: Bir ötegezegenden ilk kez doğrudan radyo sinyali alındı",
-      "sum": "Gökbilimciler, Güneş Sistemi dışındaki bir gezegenden kaynaklanan radyo sinyalini ilk kez doğrudan tespit etti. Harvard & Smithsonian Astrofizik Merkezi ile Oregon Üniversitesi'nden araştırmacılar, yaklaşık 64 ışık yılı uzaklıktaki Beta Pic",
-      "d": "2026-12-26"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -439,6 +427,22 @@
       "title_orig": "Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
       "sum": "Samsung, Galaxy Store üzerindeki uygulamaların daha kolay anlaşılması için yapay zeka destekli yeni bir özellik geliştiriyor. One UI 9.5 beta sürümünde tespit edilen ve Uygulama Özeti olarak adlandırılması beklenen özellik, uzun uygulama aç",
       "d": "2026-12-26"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "TRT Haber",
+      "title": "İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek",
+      "sum": "Resmi Gazete'de yayımlanan kararla İzmir'deki kentsel dönüşüm projelerinde hak sahiplerine konut için 875 bin liraya kadar hibe ve 875 bin liraya kadar kredi desteği sağlanacak. İş yerleri için ise 437 bin 500'er lira hibe ve kredi imkanı s",
+      "d": "2026-12-26",
+      "seri": true
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Bloomberg HT",
+      "title": "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
+      "sum": "Tarım ve Orman Bakanlığı Hayvancılık Genel Müdürlüğü, çiğ süt alım satımında kullanılan iki tip sözleşmeyi güncelledi. 20 Aralık'tan itibaren geçerli olan yeni sözleşmelerde üreticinin eline geçecek net fiyat açıkça yazılacak ve sözleşmeler",
+      "d": "2026-12-26",
+      "seri": true
     }
   ],
   "daily_counts": {
@@ -495,13 +499,13 @@
       "breaking": 2
     },
     "2026-12-26": {
-      "reels": 7,
+      "reels": 8,
       "posts": 7,
       "stories": 9,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-26T18:33:49.920653+03:00",
+  "last_post_iso": "2026-12-26T19:31:02.932881+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
   "last_source": "DonanımHaber",
   "last_category": "TEKNOLOJİ",
@@ -573,7 +577,7 @@
     "1500": 1798297274.1246738,
     "1545": 1798300008.6482959,
     "breaking-16": 1798300922.0569723,
-    "1630": 1798216272.2338667,
+    "1630": 1798302663.5704992,
     "0700": 1798268471.4027715,
     "1700": 1798218115.1757364,
     "1745": 1798220749.2870324,
@@ -848,6 +852,10 @@
       [
         1798300397.7,
         "story"
+      ],
+      [
+        1798303191.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -858,7 +866,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798298703.1,
+      "ts": 1798302662.9,
       "usage": 35,
       "total": 100
     },
@@ -963,6 +971,10 @@
       [
         1798299813.9,
         "zehir ticaretinde 'hava yolu' denemesi polise takıldı"
+      ],
+      [
+        1798303191.1,
+        "1. halkbank esnafa 11 ayda 211 bin kredi kullandırdı. çalışmalar 2,3 milyon esnafı temsil eden yapı içinde yürütülüyor."
       ]
     ],
     "recent_variants": {
@@ -992,18 +1004,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Bakan Işıkhan açıkladı: 5 puanlık prim indiriminin süresi uzatıldı",
-      "s": "Karar Resmi Gazete'de yayımlandı. Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 1 Ocak 2027 itibarıyla sigortalı başına aylık 2 bin 148 lira 30 kuruş ile 19 bin 334 lira 70 kuruş arasında indirim sağlanacağını açıkladı.",
-      "c": "EKONOMİ"
-    },
-    {
-      "d": "2026-12-24",
-      "t": "Avrupa borsaları yükselişle kapandı",
-      "s": "Avrupa borsaları, Noel arifesi nedeniyle kısaltılan işlem gününü yükselişle tamamladı.",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-24",
       "t": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
@@ -1291,6 +1291,18 @@
       "t": "İddia: Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
       "s": "Samsung, Galaxy Store üzerindeki uygulamaların daha kolay anlaşılması için yapay zeka destekli yeni bir özellik geliştiriyor. One UI 9.5 beta sürümünde tespit edilen ve Uygulama Özeti olarak adlandırılması beklenen özellik, uzun uygulama aç",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek",
+      "s": "Resmi Gazete'de yayımlanan kararla İzmir'deki kentsel dönüşüm projelerinde hak sahiplerine konut için 875 bin liraya kadar hibe ve 875 bin liraya kadar kredi desteği sağlanacak. İş yerleri için ise 437 bin 500'er lira hibe ve kredi imkanı s",
+      "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
+      "s": "Tarım ve Orman Bakanlığı Hayvancılık Genel Müdürlüğü, çiğ süt alım satımında kullanılan iki tip sözleşmeyi güncelledi. 20 Aralık'tan itibaren geçerli olan yeni sözleşmelerde üreticinin eline geçecek net fiyat açıkça yazılacak ve sözleşmeler",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1322,8 +1334,8 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 119,
-      "other": 15
+      "publish": 124,
+      "other": 16
     }
   },
   "original_content": {
@@ -1967,8 +1979,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 27,
-        "ikinci": 18,
+        "onay": 28,
+        "ikinci": 19,
         "engel": 3
       }
     },
@@ -2107,6 +2119,11 @@
         "gun": "2026-12-26",
         "grup": "story",
         "baslik": "İddia: Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "1. Halkbank esnafa 11 ayda 211 bin kredi kullandırdı. Çalışmalar 2,3 milyon esnafı temsil eden yapı içinde yürütülüyor."
       }
     ],
     "listeler": [],
@@ -2114,10 +2131,10 @@
   },
   "gunluk_seri": {
     "tries": {
-      "2026-12-25": 1
+      "2026-12-26": 1
     },
-    "no": 4,
-    "last": "2026-12-25",
+    "no": 5,
+    "last": "2026-12-26",
     "recent": [
       "2027 asgari ücrette 3. toplantı başladı: Milyonlarca çalışanın gözü çıkacak rakamda",
       "Sağlık Bakanlığı 8 bin 939 işçi alacak",
@@ -2130,7 +2147,10 @@
       "Bakan Işıkhan açıkladı: 5 puanlık prim indiriminin süresi uzatıldı",
       "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
       "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
-      "Süt sektörü yeni yılda toparlanma bekliyor"
+      "Süt sektörü yeni yılda toparlanma bekliyor",
+      "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı",
+      "İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek",
+      "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun"
     ]
   },
   "facebook_reels": {
@@ -2216,6 +2236,10 @@
       [
         1798299832.2,
         "30477610678510985"
+      ],
+      [
+        1798303223.5,
+        "1178937138181919"
       ]
     ]
   },
@@ -2295,6 +2319,10 @@
       ],
       [
         1798299838.3,
+        "ok"
+      ],
+      [
+        1798303236.2,
         "ok"
       ]
     ],
