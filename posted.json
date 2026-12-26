@@ -291,16 +291,10 @@
     "https://www.trthaber.com/haber/turkiye/zehir-ticaretinde-hava-yolu-denemesi-polise-takildi-967958.html",
     "https://www.donanimhaber.com/samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor--214694",
     "https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
-    "https://www.bloomberght.com/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun-3798990"
+    "https://www.bloomberght.com/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun-3798990",
+    "https://medyascope.tv/2026/12/26/yeni-partiye-bagimsiz-belediye-baskanlarindan-katilim-bekleniyor-gozler-bagimsiz-devam-edecegiz-diyen-mansur-yavasta/"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "Ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı değişebilir",
-      "sum": "Ocak ayı maaş artışları öncesinde emeklilere yönelik ek iyileştirme düzenlemesini de kapsadığı belirtilen 10 maddelik torba kanun teklifinin Meclis gündemine taşınması bekleniyor. Kulislerde, 800 milyar liralık kaynak üzerinden yüzde 60, 30",
-      "d": "2026-12-26"
-    },
     {
       "category": "DÜNYA",
       "source": "Bloomberg HT",
@@ -443,6 +437,14 @@
       "sum": "Tarım ve Orman Bakanlığı Hayvancılık Genel Müdürlüğü, çiğ süt alım satımında kullanılan iki tip sözleşmeyi güncelledi. 20 Aralık'tan itibaren geçerli olan yeni sözleşmelerde üreticinin eline geçecek net fiyat açıkça yazılacak ve sözleşmeler",
       "d": "2026-12-26",
       "seri": true
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Medyascope",
+      "title": "İddia: YENİ Parti kurmayları bazı bağımsız belediye başkanlarının partilerine katılacağını belirtti",
+      "title_orig": "YENİ Parti’ye bağımsız belediye başkanlarından katılım bekleniyor: Gözler “Bağımsız devam edeceğiz” diyen Mansur Yavaş’ta",
+      "sum": "YENİ Parti kurmayları, bağımsız olan belediye başkanlarının bir kısmının YENİ Parti ile yola devam edeceğini belirtti. Gözler \"Bağımsız devam edeceğiz\" diyen Mansur Yavaş'ta çevrildi.",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -501,21 +503,21 @@
     "2026-12-26": {
       "reels": 8,
       "posts": 7,
-      "stories": 9,
+      "stories": 10,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-26T19:31:02.932881+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "DonanımHaber",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Medyascope",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_left",
@@ -579,7 +581,7 @@
     "breaking-16": 1798300922.0569723,
     "1630": 1798302663.5704992,
     "0700": 1798268471.4027715,
-    "1700": 1798218115.1757364,
+    "1700": 1798304516.8146315,
     "1745": 1798220749.2870324,
     "0815": 1798273011.572248,
     "breaking-18": 1798221724.0860915,
@@ -605,10 +607,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798130551.5,
-        "feed"
-      ],
       [
         1798132225.7,
         "story"
@@ -856,6 +854,10 @@
       [
         1798303191.1,
         "feed"
+      ],
+      [
+        1798304840.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1004,12 +1006,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
-      "s": "BDDK, kredi kartı limitlerinin kullanılmayan kısımlarının azaltılmasına yönelik hükümleri iptal etti. Basel III standartlarına uyum kapsamında, bireysel kredi kartı limitlerinin kullanılmayan kısımlarına yüzde 10 kredi dönüşüm oranı uygulan",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-25",
       "t": "Konya'da 6 katlı binanın kısmen çökmesiyle ilgili 6 şüpheli adliyede",
@@ -1303,6 +1299,12 @@
       "t": "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
       "s": "Tarım ve Orman Bakanlığı Hayvancılık Genel Müdürlüğü, çiğ süt alım satımında kullanılan iki tip sözleşmeyi güncelledi. 20 Aralık'tan itibaren geçerli olan yeni sözleşmelerde üreticinin eline geçecek net fiyat açıkça yazılacak ve sözleşmeler",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "İddia: YENİ Parti kurmayları bazı bağımsız belediye başkanlarının partilerine katılacağını belirtti",
+      "s": "YENİ Parti kurmayları, bağımsız olan belediye başkanlarının bir kısmının YENİ Parti ile yola devam edeceğini belirtti. Gözler \"Bağımsız devam edeceğiz\" diyen Mansur Yavaş'ta çevrildi.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1334,7 +1336,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 124,
+      "publish": 127,
       "other": 16
     }
   },
@@ -1450,11 +1452,12 @@
       "s:Anadolu Ajansı": 3,
       "s:Milliyet": 1,
       "s:Cumhuriyet": 1,
-      "g:muhalif": 1,
+      "g:muhalif": 2,
       "s:Sabah": 2,
       "s:Hürriyet": 2,
       "s:ShiftDelete": 1,
-      "s:DonanımHaber": 1
+      "s:DonanımHaber": 1,
+      "s:Medyascope": 1
     }
   },
   "video_specials": {
@@ -1979,8 +1982,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 28,
-        "ikinci": 19,
+        "onay": 29,
+        "ikinci": 20,
         "engel": 3
       }
     },
@@ -2124,6 +2127,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "1. Halkbank esnafa 11 ayda 211 bin kredi kullandırdı. Çalışmalar 2,3 milyon esnafı temsil eden yapı içinde yürütülüyor."
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "story",
+        "baslik": "İddia: YENİ Parti kurmayları bazı bağımsız belediye başkanlarının partilerine katılacağını belirtti"
       }
     ],
     "listeler": [],
