@@ -254,7 +254,8 @@
     "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351",
     "https://www.trthaber.com/haber/bilim-teknoloji/teknolojiye-ilgi-duyan-cocuklar-icin-deneyap-kis-okulu-basvurulari-basladi-967926.html",
     "https://www.ekonomim.com/havacilik/sivil-havacilik-genel-muduru-kemal-yuksek-gorevden-alindi-haberi-939894",
-    "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi-967936.html"
+    "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi-967936.html",
+    "https://www.ntv.com.tr/dunya/noel-ateskesi-bitti-rusya-kievi-fuzelerle-vurdu-1757269"
   ],
   "today_items": [
     {
@@ -510,14 +511,14 @@
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
-  "daily_report_sent": "2026-12-24",
+  "daily_report_sent": "2026-12-25",
   "run_slots": {
     "1900": 1798225312.3745203,
     "1930": 1798227101.939124,
     "2010": 1798229487.453558,
     "2045": 1798231589.1116917,
     "2105": 1798232759.0584326,
-    "breaking-04": 1798171314.950081,
+    "breaking-04": 1798257715.8909543,
     "0620": 1798179674.4125195,
     "1045": 1798195578.2336702,
     "1100": 1798196520.6471536,
@@ -560,14 +561,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798063792.1,
-        "story"
-      ],
-      [
-        1798063896.5,
-        "feed"
-      ],
       [
         1798085032.6,
         "story"
