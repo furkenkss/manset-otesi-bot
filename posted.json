@@ -271,16 +271,10 @@
     "https://www.yenisafak.com/galeri/ekonomi/ev-sahibine-1-milyon-875-bin-tl-kiraciya-125-bin-tl-karsiliksiz-destek-izmirde-dev-donusum-paketi-yururluge-girdi-4886148",
     "https://www.bloomberght.com/iran-ateskes-konusunda-abd-den-ciddi-bir-girisim-yok-3798982",
     "https://www.cnnturk.com/turkiye/dunyada-sadece-antalyada-yetisiyorlar-4-bitki-icin-zamanla-yaris-basladi-3513924",
-    "https://www.cnnturk.com/teknoloji/casus-yazilim-suphesi-var-3513919"
+    "https://www.cnnturk.com/teknoloji/casus-yazilim-suphesi-var-3513919",
+    "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-2-filistinli-hayatini-kaybetti-/4171605"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "Adreslere baskın yapıldı... Ankara'da 'kaçak sigara' operasyonu: 4 gözaltı",
-      "sum": "Ankara'da kaçak sigara imalatı ve ticaretine yönelik düzenlenen operasyonda 4 şüpheli gözaltına alındı. Şüphelilerin iş yeri ve evlerinde yapılan aramalarda 234 bin 515 adet içi kaçak tütün doldurulmuş makaron, 915 paket kaçak sigara, 400 p",
-      "d": "2026-12-25"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -418,6 +412,13 @@
       "title_orig": "Casus Yazılım Şüphesi Var",
       "sum": "Apple, CVE-2026-145459 kodlu kritik sıfır gün açığını kapatmak için iOS 27.3.1 ve iPadOS 27.3.1 güncellemelerini yayınladı. Şirket, bu açığın belirli kişilere yönelik gelişmiş bir saldırıda kullanılmış olabileceğini açıkladı. Güvenlik açığı",
       "d": "2026-12-26"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda 2 Filistinli hayatını kaybetti",
+      "sum": "İsrail ordusunun Gazze Şeridi'nin kuzeyindeki Beyt Lahiya beldesine düzenlediği topçu saldırısında 2 Filistinli yaşamını yitirdi, aynı bölgede bir çocuk yaralandı. Deyr el-Belah kentinin doğusunda açılan ateş sonucu ise bir kadın yaralandı.",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -476,21 +477,21 @@
     "2026-12-26": {
       "reels": 2,
       "posts": 4,
-      "stories": 3,
-      "breaking": 3
+      "stories": 4,
+      "breaking": 4
     }
   },
   "last_post_iso": "2026-12-26T12:01:55.370254+03:00",
-  "last_breaking_iso": "2026-12-26T11:16:51.570979+03:00",
-  "last_source": "CNN Türk",
-  "last_category": "TEKNOLOJİ",
+  "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "İLGİNÇ",
     "EKONOMİ",
     "DÜNYA",
     "GÜNDEM",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -560,7 +561,7 @@
     "breaking-18": 1798221724.0860915,
     "0830": 1798273861.4242923,
     "1815": 1798222573.8497503,
-    "0930": 1798191104.8303285,
+    "0930": 1798277507.4999099,
     "0945": 1798191954.1115825,
     "breaking-20": 1798228917.5437,
     "1230": 1798201865.793404,
@@ -827,6 +828,10 @@
       [
         1798276306.7,
         "feed"
+      ],
+      [
+        1798277959.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -975,12 +980,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "İskenderun'da kanalizasyon kazısında göçük: 2 işçi yaralandı",
-      "s": "Kanalizasyon hattı için kazı yapan işçilerin bulunduğu alanda henüz bilinmeyen nedenle göçük meydana geldi. İki işçi toprağın altında kaldı. İhbar üzerine bölgeye itfaiye, sağlık ve polis ekipleri sevk edildi. İtfaiye ekiplerinin iş makines",
-      "c": "İLGİNÇ"
-    },
     {
       "d": "2026-12-24",
       "t": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
@@ -1274,6 +1273,12 @@
       "t": "Apple, iOS 27.3.1 ve iPadOS 27.3.1 güncellemeleriyle kritik bir sıfır gün açığını kapattı",
       "s": "Apple, CVE-2026-145459 kodlu kritik sıfır gün açığını kapatmak için iOS 27.3.1 ve iPadOS 27.3.1 güncellemelerini yayınladı. Şirket, bu açığın belirli kişilere yönelik gelişmiş bir saldırıda kullanılmış olabileceğini açıkladı. Güvenlik açığı",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda 2 Filistinli hayatını kaybetti",
+      "s": "İsrail ordusunun Gazze Şeridi'nin kuzeyindeki Beyt Lahiya beldesine düzenlediği topçu saldırısında 2 Filistinli yaşamını yitirdi, aynı bölgede bir çocuk yaralandı. Deyr el-Belah kentinin doğusunda açılan ateş sonucu ise bir kadın yaralandı.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1305,7 +1310,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 59,
+      "publish": 62,
       "other": 10
     }
   },
@@ -1411,13 +1416,14 @@
       "s:Ekonomim": 2,
       "g:ekonomi": 4,
       "s:TRT Haber": 1,
-      "g:kamu": 1,
+      "g:kamu": 2,
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
       "s:Dünya": 1,
       "s:Bloomberg HT": 1,
       "s:CNN Türk": 2,
-      "g:ana akım": 2
+      "g:ana akım": 2,
+      "s:Anadolu Ajansı": 1
     }
   },
   "video_specials": {
@@ -1920,8 +1926,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 13,
-        "ikinci": 3
+        "onay": 14,
+        "ikinci": 4
       }
     },
     "yayinlar": [
@@ -1989,6 +1995,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "Apple, iOS 27.3.1 ve iPadOS 27.3.1 güncellemeleriyle kritik bir sıfır gün açığını kapattı"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "story",
+        "baslik": "İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda 2 Filistinli hayatını kaybetti"
       }
     ],
     "listeler": [],
