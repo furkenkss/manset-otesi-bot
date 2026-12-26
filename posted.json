@@ -279,17 +279,10 @@
     "https://www.sabah.com.tr/gundem/2026/12/26/gok-vatanda-milli-gurur-gokyuzunu-susleyen-kaanin-yeni-goruntuleri-paylasildi",
     "https://www.ekonomim.com/gundem/son-dakika-uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-haberi-939951",
     "https://www.ekonomim.com/gundem/son-dakika-uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-haberi-939951",
-    "https://www.aa.com.tr/tr/ekonomi/bitkisel-uretim-rekorunda-yuzde-100un-uzerinde-artis-yasanan-meyveler-one-cikti/4171566"
+    "https://www.aa.com.tr/tr/ekonomi/bitkisel-uretim-rekorunda-yuzde-100un-uzerinde-artis-yasanan-meyveler-one-cikti/4171566",
+    "https://www.hurriyet.com.tr/gundem/sahte-ve-kacak-alkol-operasyonu-122-supheli-hakkinda-islem-yapildi-43427952"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Anadolu Ajansı",
-      "title": "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
-      "sum": "Paylaşılan bilgilere göre, hayvan gen kaynakları için 563 milyon 340 bin 140 lira, tasarruflu tarımsal sulama sistemleri için 148 milyon 691 bin 494 lira ve kırsal kalkınma yatırımları için 197 milyon 883 bin 494 lira destek ödemesi yapılac",
-      "d": "2026-12-25",
-      "seri": true
-    },
     {
       "category": "EKONOMİ",
       "source": "TRT Haber",
@@ -428,6 +421,13 @@
       "title": "Bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı",
       "sum": "Türkiye İstatistik Kurumu verilerine göre bitkisel üretim bu yıl geçen yıla kıyasla yüzde 19,8 artarak 143,6 milyon tonla rekor kırdı. Tahıl grubunda buğday üretimi yüzde 37,9 artışla 24,8 milyon ton, arpa üretimi yüzde 66,7 artışla 10 mily",
       "d": "2026-12-26"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "Sahte ve kaçak alkol operasyonu: 122 şüpheli hakkında işlem yapıldı",
+      "sum": "Ülke genelinde kaçak ve sahte alkollü içki ile etil alkol ticaretine yönelik operasyonlar düzenlendi. Düzenlenen operasyonlarda 35 bin 920 litre etil alkol, 32 bin 890 litre kaçak ve sahte alkollü içki ile 24 bin 423 adet bandrol ele geçiri",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -486,21 +486,21 @@
     "2026-12-26": {
       "reels": 5,
       "posts": 5,
-      "stories": 6,
+      "stories": 7,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-26T15:31:18.016500+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "EKONOMİ",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "zoom_out",
@@ -554,7 +554,7 @@
     "1115": 1798283782.1706111,
     "1145": 1798285588.1214163,
     "0437": 1798259866.1882832,
-    "1300": 1798203709.8023129,
+    "1300": 1798290154.9364636,
     "0530": 1798263160.9935539,
     "1330": 1798205497.021418,
     "1345": 1798206346.0647297,
@@ -590,10 +590,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798117673.2,
-        "story"
-      ],
       [
         1798119738.4,
         "feed"
@@ -837,6 +833,10 @@
       [
         1798288904.3,
         "feed"
+      ],
+      [
+        1798290515.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -847,7 +847,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798285587.8,
+      "ts": 1798290154.1,
       "usage": 34,
       "total": 100
     },
@@ -985,12 +985,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Gazeteci Tuğba Tekerek ve Kaos GL üyelerine tahliye kararı",
-      "s": "Ankara 27. Asliye Ceza Mahkemesi, LGBTİ+'lara yönelik \"Ailem Güvende\" operasyonları kapsamında tutuklanan gazeteci Tuğba Tekerek ile Kaos GL Yönetim Kurulu üyeleri Nedime Erdoğan, Janset Kalan, Umut Derin ve Baran Çağlar Çetinkaya hakkında",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-24",
       "t": "Gök Vatanda milli gurur: KAAN 1 ilk uçuşunu başarıyla gerçekleştirdi",
@@ -1284,6 +1278,12 @@
       "t": "Bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı",
       "s": "Türkiye İstatistik Kurumu verilerine göre bitkisel üretim bu yıl geçen yıla kıyasla yüzde 19,8 artarak 143,6 milyon tonla rekor kırdı. Tahıl grubunda buğday üretimi yüzde 37,9 artışla 24,8 milyon ton, arpa üretimi yüzde 66,7 artışla 10 mily",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Sahte ve kaçak alkol operasyonu: 122 şüpheli hakkında işlem yapıldı",
+      "s": "Ülke genelinde kaçak ve sahte alkollü içki ile etil alkol ticaretine yönelik operasyonlar düzenlendi. Düzenlenen operasyonlarda 35 bin 920 litre etil alkol, 32 bin 890 litre kaçak ve sahte alkollü içki ile 24 bin 423 adet bandrol ele geçiri",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1315,8 +1315,8 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 88,
-      "other": 12
+      "publish": 91,
+      "other": 13
     }
   },
   "original_content": {
@@ -1427,12 +1427,13 @@
       "s:Dünya": 1,
       "s:Bloomberg HT": 1,
       "s:CNN Türk": 2,
-      "g:ana akım": 3,
+      "g:ana akım": 4,
       "s:Anadolu Ajansı": 2,
       "s:Milliyet": 1,
       "s:Cumhuriyet": 1,
       "g:muhalif": 1,
-      "s:Sabah": 1
+      "s:Sabah": 1,
+      "s:Hürriyet": 1
     }
   },
   "video_specials": {
@@ -1946,8 +1947,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 20,
-        "ikinci": 10,
+        "onay": 21,
+        "ikinci": 11,
         "engel": 1
       }
     },
@@ -2051,6 +2052,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "Bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "story",
+        "baslik": "Sahte ve kaçak alkol operasyonu: 122 şüpheli hakkında işlem yapıldı"
       }
     ],
     "listeler": [],
