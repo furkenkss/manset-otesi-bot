@@ -269,17 +269,10 @@
     "https://www.sabah.com.tr/ekonomi/2027-bilirkisi-ucretleri-belli-oldu-iste-yeni-tarife-7729899",
     "https://www.trthaber.com/haber/ekonomi/2027-yili-bilirkisilik-ucretleri-belli-oldu-967950.html",
     "https://www.yenisafak.com/galeri/ekonomi/ev-sahibine-1-milyon-875-bin-tl-kiraciya-125-bin-tl-karsiliksiz-destek-izmirde-dev-donusum-paketi-yururluge-girdi-4886148",
-    "https://www.bloomberght.com/iran-ateskes-konusunda-abd-den-ciddi-bir-girisim-yok-3798982"
+    "https://www.bloomberght.com/iran-ateskes-konusunda-abd-den-ciddi-bir-girisim-yok-3798982",
+    "https://www.cnnturk.com/turkiye/dunyada-sadece-antalyada-yetisiyorlar-4-bitki-icin-zamanla-yaris-basladi-3513924"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sabah",
-      "title": "YÖK Başkanı Özvar, Burdur'da Mehmet Akif Ersoy'u andı",
-      "title_orig": "YÖK Başkanı Özvar Burdur'da! 'Mehmet Akif Ersoy, tarihimizin bizlere armağan ettiği müstesna şahsiyetlerden biridir'",
-      "sum": "Mehmet Akif Ersoy Üniversitesi Uluslararası Mehmet Akif Ersoy Bilim ve Sanat Ödül Töreni'nin 7'ncisi MAKÜ Yerleşkesi'ndeki otelde gerçekleştirildi. Törene katılan Yükseköğretim Kurulu Başkanı Erol Özvar, Mehmet Akif Ersoy'un tarihin armağan",
-      "d": "2026-12-25"
-    },
     {
       "category": "DÜNYA",
       "source": "Yeni Şafak",
@@ -415,6 +408,14 @@
       "title": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok",
       "sum": "İran Dışişleri Bakanı Abbas Erakçi, Rus haber ajansı TASS'a yaptığı açıklamada ABD'nin askeri eylemlerinden sonuç alamayınca yaptırımlara ve ekonomik baskıya yöneldiğini belirtti. Erakçi, mevcut durumda ABD ile müzakerelerin söz konusu olma",
       "d": "2026-12-26"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "CNN Türk",
+      "title": "Dünyada sadece Antalya'da yetişiyorlar 4 bitki için zamanla yarış başladı",
+      "title_orig": "Dünyada sadece Antalya'da yetişiyorlar! 4 bitki için zamanla yarış başladı",
+      "sum": "Yalnızca Beydağları Sahil Milli Parkı ve yakın çevresinde yetişen bu bitkilerin yayılış alanları GPS ile belirlenip haritalandırılıyor. Proje sorumlusu Pınar Kınıklı, iklim değişikliğinin etkilerinin de araştırıldığı çalışmanın Şubat 2027'd",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -471,26 +472,26 @@
       "breaking": 2
     },
     "2026-12-26": {
-      "reels": 1,
+      "reels": 2,
       "posts": 3,
       "stories": 3,
       "breaking": 3
     }
   },
-  "last_post_iso": "2026-12-26T10:31:35.774356+03:00",
+  "last_post_iso": "2026-12-26T11:31:01.422830+03:00",
   "last_breaking_iso": "2026-12-26T11:16:51.570979+03:00",
-  "last_source": "Bloomberg HT",
-  "last_category": "DÜNYA",
+  "last_source": "CNN Türk",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "DÜNYA",
     "GÜNDEM",
     "İLGİNÇ",
     "EKONOMİ",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
-  "last_music_style": "morning_bright",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "night_news",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -555,7 +556,7 @@
     "1745": 1798220749.2870324,
     "0815": 1798273011.572248,
     "breaking-18": 1798221724.0860915,
-    "0830": 1798187463.636125,
+    "0830": 1798273861.4242923,
     "1815": 1798222573.8497503,
     "0930": 1798191104.8303285,
     "0945": 1798191954.1115825,
@@ -577,10 +578,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798100703.5,
-        "story"
-      ],
       [
         1798101662.1,
         "feed"
@@ -828,6 +825,10 @@
       [
         1798273265.4,
         "story"
+      ],
+      [
+        1798274396.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -860,10 +861,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798184363.0,
-        "pi̇yasalar açiliş özeti̇"
-      ],
       [
         1798189652.5,
         "tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı resmi gazete'de"
@@ -947,16 +944,20 @@
       [
         1798270629.2,
         "ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı değişebilir"
+      ],
+      [
+        1798274396.8,
+        "dünyada sadece antalya'da yetişiyorlar 4 bitki için zamanla yarış başladı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -976,12 +977,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Grip vakalarında artış, uzmanlardan aşı ve maske uyarısı: “Hasta olan bireylerin maske takması daha önemli”",
-      "s": "Ankara'da artan influenza vakaları sonrası uzmanlar maske, hijyen, erken antiviral tedavi ve risk gruplarına grip aşısı çağrısı yapıyor. Grip vakalarında artış, uzmanlardan aşı ve maske uyarısı: “Hasta olan bireylerin maske takması daha öne",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-24",
       "t": "KOBİ'ler ihracatın yüzde 33,8'ini gerçekleştirdi: 2025 verileri açıklandı",
@@ -1275,6 +1270,12 @@
       "t": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok",
       "s": "İran Dışişleri Bakanı Abbas Erakçi, Rus haber ajansı TASS'a yaptığı açıklamada ABD'nin askeri eylemlerinden sonuç alamayınca yaptırımlara ve ekonomik baskıya yöneldiğini belirtti. Erakçi, mevcut durumda ABD ile müzakerelerin söz konusu olma",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Dünyada sadece Antalya'da yetişiyorlar 4 bitki için zamanla yarış başladı",
+      "s": "Yalnızca Beydağları Sahil Milli Parkı ve yakın çevresinde yetişen bu bitkilerin yayılış alanları GPS ile belirlenip haritalandırılıyor. Proje sorumlusu Pınar Kınıklı, iklim değişikliğinin etkilerinin de araştırıldığı çalışmanın Şubat 2027'd",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1306,7 +1307,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 49,
+      "publish": 54,
       "other": 9
     }
   },
@@ -1416,7 +1417,9 @@
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
       "s:Dünya": 1,
-      "s:Bloomberg HT": 1
+      "s:Bloomberg HT": 1,
+      "s:CNN Türk": 1,
+      "g:ana akım": 1
     }
   },
   "video_specials": {
@@ -1919,8 +1922,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 11,
-        "ikinci": 1
+        "onay": 12,
+        "ikinci": 2
       }
     },
     "yayinlar": [
@@ -1978,6 +1981,11 @@
         "gun": "2026-12-26",
         "grup": "story",
         "baslik": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "Dünyada sadece Antalya'da yetişiyorlar 4 bitki için zamanla yarış başladı"
       }
     ],
     "listeler": [],
@@ -2008,10 +2016,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798184528.8,
-        "1019846500739647"
-      ],
       [
         1798189688.2,
         "1176582108566705"
@@ -2091,6 +2095,10 @@
       [
         1798270662.8,
         "1204387808757523"
+      ],
+      [
+        1798274418.2,
+        "29859183483712701"
       ]
     ]
   },
