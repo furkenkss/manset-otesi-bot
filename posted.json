@@ -260,16 +260,10 @@
     "https://www.dunya.com/foto-galeri/ekonomi/dev-bankalardan-2027-doviz-kehaneti-eurodolarda-dev-makas-dolartlde-yeni-zirve-galeri-852255",
     "https://www.yenisafak.com/ekonomi/esnafa-194-milyarlik-kredi-destegi-4886106",
     "https://www.yenisafak.com/dunya/endonezyada-55-buyuklugunde-deprem-4886144",
-    "https://www.dunya.com/gundem/9-kisi-ve-11-kurulusun-mal-varligi-donduruldu-haberi-852261"
+    "https://www.dunya.com/gundem/9-kisi-ve-11-kurulusun-mal-varligi-donduruldu-haberi-852261",
+    "https://www.ekonomim.com/sektorler/teknoloji/uzayda-tarihi-kesif-bir-otegezegenden-ilk-kez-dogrudan-radyo-sinyali-alindi-haberi-939925"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Dünya",
-      "title": "İstanbul'da sürücülere uyarı: Mahmutbey yönünde ulaşım 5 saat duracak",
-      "sum": "İstanbul'da O-3 kara yolunun Mahmutbey istikameti, Bayrampaşa'da yürütülen kavşak çalışmaları sebebiyle 27 Aralık Pazar günü 00.00-05.00 saatleri arasında trafiğe kapatılacak. Ulaşım belirtilen 5 saatlik süre boyunca duracak.",
-      "d": "2026-12-25"
-    },
     {
       "category": "DÜNYA",
       "source": "Euronews Türkçe",
@@ -406,6 +400,13 @@
       "title": "9 kişi ve 11 kuruluşun mal varlığı donduruldu",
       "sum": "Hazine ve Maliye Bakanlığı, terörizmin finansmanının önlenmesine yönelik düzenlemeler kapsamında 9 kişi ve 11 kuruluşun Türkiye'deki mal varlıklarının dondurulmasına karar verdi. Daha önce mal varlıkları dondurulan 11 kişi hakkındaki karar ",
       "d": "2026-12-26"
+    },
+    {
+      "category": "İLGİNÇ",
+      "source": "Ekonomim",
+      "title": "Uzayda tarihi keşif: Bir ötegezegenden ilk kez doğrudan radyo sinyali alındı",
+      "sum": "Gökbilimciler, Güneş Sistemi dışındaki bir gezegenden kaynaklanan radyo sinyalini ilk kez doğrudan tespit etti. Harvard & Smithsonian Astrofizik Merkezi ile Oregon Üniversitesi'nden araştırmacılar, yaklaşık 64 ışık yılı uzaklıktaki Beta Pic",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -462,26 +463,26 @@
       "breaking": 2
     },
     "2026-12-26": {
-      "reels": 0,
+      "reels": 1,
       "posts": 2,
       "stories": 2,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-26T09:21:20.372176+03:00",
+  "last_post_iso": "2026-12-26T10:01:10.330023+03:00",
   "last_breaking_iso": "2026-12-26T09:01:48.442748+03:00",
-  "last_source": "Dünya",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "İLGİNÇ",
   "recent_categories": [
-    "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "İLGİNÇ"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "pan_right",
+  "last_music_style": "morning_bright",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -541,7 +542,7 @@
     "1545": 1798213579.1732204,
     "breaking-16": 1798214516.4191408,
     "1630": 1798216272.2338667,
-    "0700": 1798182067.726596,
+    "0700": 1798268471.4027715,
     "1700": 1798218115.1757364,
     "1745": 1798220749.2870324,
     "0815": 1798186575.2610714,
@@ -815,6 +816,10 @@
       [
         1798266593.3,
         "feed"
+      ],
+      [
+        1798268807.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -825,8 +830,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798263160.4,
-      "usage": 31,
+      "ts": 1798268470.3,
+      "usage": 34,
       "total": 100
     },
     "feed_pauses": [
@@ -926,16 +931,20 @@
       [
         1798266593.3,
         "9 kişi ve 11 kuruluşun mal varlığı donduruldu"
+      ],
+      [
+        1798268807.5,
+        "uzayda tarihi keşif: bir ötegezegenden ilk kez doğrudan radyo sinyali alındı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -955,12 +964,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Dijital egemenlikte yerli yapay zekâ dönemi",
-      "s": "Türkiye, dijital egemenlik hedefi doğrultusunda veri merkezi yatırımlarının ardından yapay zekâ teknolojilerinde yerlileşmeye odaklandı. TÜBİTAK BİLGEM tarafından geliştirilen BİLGE büyük dil modeli, ülkenin kendi verisini kendi teknolojisi",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-24",
       "t": "MSB’den S-400 açıklaması: Devir süreci başladı, F-35 için yeni adım",
@@ -1254,6 +1257,12 @@
       "t": "9 kişi ve 11 kuruluşun mal varlığı donduruldu",
       "s": "Hazine ve Maliye Bakanlığı, terörizmin finansmanının önlenmesine yönelik düzenlemeler kapsamında 9 kişi ve 11 kuruluşun Türkiye'deki mal varlıklarının dondurulmasına karar verdi. Daha önce mal varlıkları dondurulan 11 kişi hakkındaki karar",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Uzayda tarihi keşif: Bir ötegezegenden ilk kez doğrudan radyo sinyali alındı",
+      "s": "Gökbilimciler, Güneş Sistemi dışındaki bir gezegenden kaynaklanan radyo sinyalini ilk kez doğrudan tespit etti. Harvard & Smithsonian Astrofizik Merkezi ile Oregon Üniversitesi'nden araştırmacılar, yaklaşık 64 ışık yılı uzaklıktaki Beta Pic",
+      "c": "İLGİNÇ"
     }
   ],
   "meta_api_calls": {
@@ -1285,8 +1294,8 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 36,
-      "other": 7
+      "publish": 41,
+      "other": 8
     }
   },
   "original_content": {
@@ -1388,8 +1397,8 @@
       "s:Ekonomim": 2
     },
     "2026-12-26": {
-      "s:Ekonomim": 1,
-      "g:ekonomi": 2,
+      "s:Ekonomim": 2,
+      "g:ekonomi": 3,
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:Yeni Şafak": 1,
@@ -1875,7 +1884,7 @@
         }
       },
       "2026-12-26": {
-        "onay": 8
+        "onay": 9
       }
     },
     "yayinlar": [
@@ -1918,6 +1927,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "9 kişi ve 11 kuruluşun mal varlığı donduruldu"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "Uzayda tarihi keşif: Bir ötegezegenden ilk kez doğrudan radyo sinyali alındı"
       }
     ],
     "listeler": [],
@@ -2023,6 +2037,10 @@
       [
         1798266611.5,
         "2654426925061716"
+      ],
+      [
+        1798268839.9,
+        "1721861688989653"
       ]
     ]
   },
