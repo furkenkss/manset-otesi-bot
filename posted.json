@@ -280,17 +280,10 @@
     "https://www.ekonomim.com/gundem/son-dakika-uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-haberi-939951",
     "https://www.ekonomim.com/gundem/son-dakika-uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-haberi-939951",
     "https://www.aa.com.tr/tr/ekonomi/bitkisel-uretim-rekorunda-yuzde-100un-uzerinde-artis-yasanan-meyveler-one-cikti/4171566",
-    "https://www.hurriyet.com.tr/gundem/sahte-ve-kacak-alkol-operasyonu-122-supheli-hakkinda-islem-yapildi-43427952"
+    "https://www.hurriyet.com.tr/gundem/sahte-ve-kacak-alkol-operasyonu-122-supheli-hakkinda-islem-yapildi-43427952",
+    "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-halkbank-esnafimiza-11-ayda-211-bin-kredi-kullandirdi/4171806"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "TRT Haber",
-      "title": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
-      "sum": "Tüketicinin Korunması Hakkında Kanun kapsamındaki idari para cezaları yeniden değerleme oranında artırılarak Ticaret Bakanlığının tebliğleriyle 1 Ocak 2027'den itibaren geçerli olmak üzere Resmi Gazete'de yayımlandı. Kanun ihlalleri, sözleş",
-      "d": "2026-12-25",
-      "seri": true
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -428,6 +421,13 @@
       "title": "Sahte ve kaçak alkol operasyonu: 122 şüpheli hakkında işlem yapıldı",
       "sum": "Ülke genelinde kaçak ve sahte alkollü içki ile etil alkol ticaretine yönelik operasyonlar düzenlendi. Düzenlenen operasyonlarda 35 bin 920 litre etil alkol, 32 bin 890 litre kaçak ve sahte alkollü içki ile 24 bin 423 adet bandrol ele geçiri",
       "d": "2026-12-26"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı",
+      "sum": "Ticaret Bakanı Ömer Bolat, İstanbul'da düzenlenen 3. Türkiye Ahilik Buluşması-Ahi Esnaf Beratı Takdim Töreni'nde konuştu. Bakan Bolat, yılın 11 ayında Halkbank aracılığıyla esnafa 211 bin kredi kullandırıldığını ve kredi tutarının 194 milya",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -485,25 +485,25 @@
     },
     "2026-12-26": {
       "reels": 5,
-      "posts": 5,
+      "posts": 6,
       "stories": 7,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-26T15:31:18.016500+03:00",
+  "last_post_iso": "2026-12-26T16:31:40.782896+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "tech_synth",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "world_ambient",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -556,7 +556,7 @@
     "0437": 1798259866.1882832,
     "1300": 1798290154.9364636,
     "0530": 1798263160.9935539,
-    "1330": 1798205497.021418,
+    "1330": 1798291900.7845755,
     "1345": 1798206346.0647297,
     "1415": 1798208203.1342015,
     "1500": 1798210871.7993646,
@@ -837,6 +837,10 @@
       [
         1798290515.6,
         "story"
+      ],
+      [
+        1798292252.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -869,10 +873,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798202537.0,
-        "türkiye, selçuklu ve i̇lhanlı dönemlerine ait 18 eseri i̇ran’a iade ediyor"
-      ],
       [
         1798205887.5,
         "süt sektörü yeni yılda toparlanma bekliyor"
@@ -956,16 +956,20 @@
       [
         1798288904.3,
         "bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı"
+      ],
+      [
+        1798292252.6,
+        "ticaret bakanı bolat: halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -985,12 +989,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Gök Vatanda milli gurur: KAAN 1 ilk uçuşunu başarıyla gerçekleştirdi",
-      "s": "TUSAŞ tarafından geliştirilen 5'inci nesil savaş uçağı KAAN, ilk uçuşunu başarıyla tamamladı. Hava-hava ve hava-yer muharebeleri için tasarlanan uçağın test süreçlerinin 2028 yılına kadar tamamlanması planlanıyor. KAAN, 2028 yılı sonunda Ha",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-24",
       "t": "Güney Kore'den 2 tonluk dev insansı robot: 600 kilogram kaldırabiliyor",
@@ -1284,6 +1282,12 @@
       "t": "Sahte ve kaçak alkol operasyonu: 122 şüpheli hakkında işlem yapıldı",
       "s": "Ülke genelinde kaçak ve sahte alkollü içki ile etil alkol ticaretine yönelik operasyonlar düzenlendi. Düzenlenen operasyonlarda 35 bin 920 litre etil alkol, 32 bin 890 litre kaçak ve sahte alkollü içki ile 24 bin 423 adet bandrol ele geçiri",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı",
+      "s": "Ticaret Bakanı Ömer Bolat, İstanbul'da düzenlenen 3. Türkiye Ahilik Buluşması-Ahi Esnaf Beratı Takdim Töreni'nde konuştu. Bakan Bolat, yılın 11 ayında Halkbank aracılığıyla esnafa 211 bin kredi kullandırıldığını ve kredi tutarının 194 milya",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1315,7 +1319,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 91,
+      "publish": 96,
       "other": 13
     }
   },
@@ -1421,14 +1425,14 @@
       "s:Ekonomim": 3,
       "g:ekonomi": 5,
       "s:TRT Haber": 1,
-      "g:kamu": 3,
+      "g:kamu": 4,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 4,
       "s:Dünya": 1,
       "s:Bloomberg HT": 1,
       "s:CNN Türk": 2,
       "g:ana akım": 4,
-      "s:Anadolu Ajansı": 2,
+      "s:Anadolu Ajansı": 3,
       "s:Milliyet": 1,
       "s:Cumhuriyet": 1,
       "g:muhalif": 1,
@@ -1947,8 +1951,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 21,
-        "ikinci": 11,
+        "onay": 22,
+        "ikinci": 12,
         "engel": 1
       }
     },
@@ -2057,6 +2061,11 @@
         "gun": "2026-12-26",
         "grup": "story",
         "baslik": "Sahte ve kaçak alkol operasyonu: 122 şüpheli hakkında işlem yapıldı"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı"
       }
     ],
     "listeler": [],
@@ -2087,10 +2096,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798202572.2,
-        "4335114290096995"
-      ],
       [
         1798205919.7,
         "1159943330273726"
@@ -2170,6 +2175,10 @@
       [
         1798288923.3,
         "1750954023054538"
+      ],
+      [
+        1798292287.0,
+        "1331112982534009"
       ]
     ]
   },
@@ -2233,6 +2242,10 @@
       ],
       [
         1798288930.8,
+        "ok"
+      ],
+      [
+        1798292297.3,
         "ok"
       ]
     ],
