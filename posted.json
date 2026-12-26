@@ -286,16 +286,11 @@
     "https://www.sozcu.com.tr/istanbul-havalimani-nda-unutulan-esya-gorevlileri-saskina-cevirdi-p393891",
     "https://www.sozcu.com.tr/istanbul-havalimani-nda-unutulan-esya-gorevlileri-saskina-cevirdi-p393891",
     "https://www.hurriyet.com.tr/dunya/gkrydeki-agrotur-hava-ussunde-bulunan-turk-vakif-arazileri-belirlendi-43427503",
-    "https://shiftdelete.net/hasat-2026-teknopark-istanbul-girisim-destegi"
+    "https://shiftdelete.net/hasat-2026-teknopark-istanbul-girisim-destegi",
+    "https://www.diken.com.tr/cumhuriyet-fazilet-ve-tayfun-kahramanin-yasadigi/?utm_source=rss&utm_medium=rss&utm_campaign=cumhuriyet-fazilet-ve-tayfun-kahramanin-yasadigi",
+    "https://www.trthaber.com/haber/turkiye/zehir-ticaretinde-hava-yolu-denemesi-polise-takildi-967958.html"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "TRT Haber",
-      "title": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
-      "sum": "ABD arabuluculuğuyla 24 Aralık'ta yürürlüğe giren Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi. Ateşkes süresince taraflar karşılıklı olarak birbirlerini ihlal etmekle suçladı. Rusya Savunma Bakanlığı Ukrayna'nın binlerce kez ihlal",
-      "d": "2026-12-25"
-    },
     {
       "category": "DÜNYA",
       "source": "Yeni Şafak",
@@ -435,6 +430,13 @@
       "title_orig": "141,5 Milyon TL'lik Destek! Türkiye'nin Teknoloji Girişimleri HASAT 2026'da Buluştu!",
       "sum": "Türkiye'nin teknoloji girişimleri HASAT 2026'da buluştu ve 141,5 milyon TL'lik destek açıklandı. Paketin 75,5 milyon TL'si yedi girişime yatırım olarak ayrıldı.",
       "d": "2026-12-26"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "TRT Haber",
+      "title": "Zehir ticaretinde 'hava yolu' denemesi polise takıldı",
+      "sum": "Yapılan aramalarda 536 gram sentetik uyuşturucu, 1 hassas terazi, kurusıkı tabanca, mühimmat ve bir güvercinin sırtında 9 gram sentetik uyuşturucu ele geçirildi. Gözaltına alınan şüphelinin emniyetteki işlemleri sürüyor.",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -492,25 +494,25 @@
     },
     "2026-12-26": {
       "reels": 7,
-      "posts": 6,
+      "posts": 7,
       "stories": 8,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-26T18:01:14.123062+03:00",
+  "last_post_iso": "2026-12-26T18:33:49.920653+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "ShiftDelete",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "TRT Haber",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "morning_bright",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -582,7 +584,7 @@
     "breaking-20": 1798228917.5437,
     "1230": 1798288278.0179355,
     "breaking-22": 1798236117.1185148,
-    "1530": 1798212701.2632744,
+    "1530": 1798299229.921978,
     "breaking-06": 1798264908.44369,
     "breaking-08": 1798272115.1246064,
     "breaking-10": 1798279315.3432045,
@@ -597,10 +599,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798126762.3,
-        "feed"
-      ],
       [
         1798127570.8,
         "story"
@@ -844,6 +842,10 @@
       [
         1798297777.0,
         "feed"
+      ],
+      [
+        1798299813.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -876,10 +878,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798213162.1,
-        "pi̇yasalar kapaniş özeti̇"
-      ],
       [
         1798216882.8,
         "beykoz belediyesi davası: alaattin köseler ve 3 kişinin tutukluluğunun devamına karar verildi"
@@ -959,16 +957,20 @@
       [
         1798297777.0,
         "hasat 2026 etkinliğinde türkiye'nin teknoloji girişimlerine 141,5 milyon tl destek sağlandı"
+      ],
+      [
+        1798299813.9,
+        "zehir ticaretinde 'hava yolu' denemesi polise takıldı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -988,12 +990,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Bakan Şimşek'ten emekliye zam mesajı: Enflasyonun epey üzerinde tutacağız",
-      "s": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılı emekli maaş zammı planlarına dair açıklamalarda bulundu. Şimşek, emekli maaş artış oranlarının enflasyonun epey üzerinde tutulacağını belirtti. Bu düzenlemenin hükümetin öncelikleri arasında",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-24",
       "t": "2027 yılı asgari ücreti yüzde 30,08 artışla net 36 bin 521 lira olarak belirlendi",
@@ -1287,6 +1283,12 @@
       "t": "HASAT 2026 etkinliğinde Türkiye'nin teknoloji girişimlerine 141,5 milyon TL destek sağlandı",
       "s": "Türkiye'nin teknoloji girişimleri HASAT 2026'da buluştu ve 141,5 milyon TL'lik destek açıklandı. Paketin 75,5 milyon TL'si yedi girişime yatırım olarak ayrıldı.",
       "c": "TEKNOLOJİ"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Zehir ticaretinde 'hava yolu' denemesi polise takıldı",
+      "s": "Yapılan aramalarda 536 gram sentetik uyuşturucu, 1 hassas terazi, kurusıkı tabanca, mühimmat ve bir güvercinin sırtında 9 gram sentetik uyuşturucu ele geçirildi. Gözaltına alınan şüphelinin emniyetteki işlemleri sürüyor.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1318,7 +1320,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 112,
+      "publish": 116,
       "other": 15
     }
   },
@@ -1423,8 +1425,8 @@
     "2026-12-26": {
       "s:Ekonomim": 3,
       "g:ekonomi": 5,
-      "s:TRT Haber": 1,
-      "g:kamu": 4,
+      "s:TRT Haber": 2,
+      "g:kamu": 5,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 5,
       "s:Dünya": 1,
@@ -1962,8 +1964,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 25,
-        "ikinci": 16,
+        "onay": 26,
+        "ikinci": 17,
         "engel": 3
       }
     },
@@ -2092,6 +2094,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "HASAT 2026 etkinliğinde Türkiye'nin teknoloji girişimlerine 141,5 milyon TL destek sağlandı"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "Zehir ticaretinde 'hava yolu' denemesi polise takıldı"
       }
     ],
     "listeler": [],
@@ -2122,10 +2129,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798213194.9,
-        "2751883151901643"
-      ],
       [
         1798216916.8,
         "2437194140358580"
@@ -2201,6 +2204,10 @@
       [
         1798297809.6,
         "1873170233929464"
+      ],
+      [
+        1798299832.2,
+        "30477610678510985"
       ]
     ]
   },
@@ -2276,6 +2283,10 @@
       ],
       [
         1798297817.1,
+        "ok"
+      ],
+      [
+        1798299838.3,
         "ok"
       ]
     ],
