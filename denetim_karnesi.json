@@ -1,8 +1,8 @@
 {
  "gemini": {
-  "gun": "2026-12-25",
-  "toplam": 40,
-  "guclu": 8
+  "gun": "2026-12-26",
+  "toplam": 6,
+  "guclu": 2
  },
  "bakilan": {
   "18134264036490549": {
@@ -107,6 +107,24 @@
    "sorun": [
     "yarim_baslik"
    ]
+  },
+  "18117769877628273": {
+   "gun": "2026-12-26",
+   "sorun": []
+  },
+  "18181331182455613": {
+   "gun": "2026-12-26",
+   "sorun": []
+  },
+  "17925395985540148": {
+   "gun": "2026-12-26",
+   "sorun": [
+    "bozuk"
+   ]
+  },
+  "18035860847688264": {
+   "gun": "2026-12-26",
+   "sorun": []
   }
  },
  "gunler": {
@@ -124,6 +142,13 @@
    "denetlenen": 1,
    "kacan": 0,
    "turler": {}
+  },
+  "2026-12-26": {
+   "denetlenen": 4,
+   "kacan": 1,
+   "turler": {
+    "bozuk": 1
+   }
   }
  },
  "dersler": [
@@ -166,6 +191,11 @@
    "gun": "2026-12-24",
    "tur": "yarim_baslik",
    "ne": "Başlık 'Koreden' şeklinde yazım yanlışı içermekte ve 'Kore'den' olarak düzeltilmelidir."
+  },
+  {
+   "gun": "2026-12-26",
+   "tur": "bozuk",
+   "ne": "Görseldeki Resmi Gazete görselinde '28 Nisan 2021' tarihi okunuyor, güncel haberle çelişkili bir arşiv görseli kullanılmış."
   }
  ],
  "rapor_gunu": "2026-12-25"
