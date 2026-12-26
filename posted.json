@@ -288,16 +288,10 @@
     "https://www.hurriyet.com.tr/dunya/gkrydeki-agrotur-hava-ussunde-bulunan-turk-vakif-arazileri-belirlendi-43427503",
     "https://shiftdelete.net/hasat-2026-teknopark-istanbul-girisim-destegi",
     "https://www.diken.com.tr/cumhuriyet-fazilet-ve-tayfun-kahramanin-yasadigi/?utm_source=rss&utm_medium=rss&utm_campaign=cumhuriyet-fazilet-ve-tayfun-kahramanin-yasadigi",
-    "https://www.trthaber.com/haber/turkiye/zehir-ticaretinde-hava-yolu-denemesi-polise-takildi-967958.html"
+    "https://www.trthaber.com/haber/turkiye/zehir-ticaretinde-hava-yolu-denemesi-polise-takildi-967958.html",
+    "https://www.donanimhaber.com/samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor--214694"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Yeni Şafak",
-      "title": "Endonezya'da 5,5 büyüklüğünde deprem",
-      "sum": "Endonezya'nın Sulawesi Adası açıklarındaki Minahasa bölgesinde 5,5 büyüklüğünde deprem meydana geldi. İlk belirlemelere göre olayda can kaybı veya yaralanma yaşanmadı. Bölgede artçı sarsıntılar devam ediyor.",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "Dünya",
@@ -437,6 +431,14 @@
       "title": "Zehir ticaretinde 'hava yolu' denemesi polise takıldı",
       "sum": "Yapılan aramalarda 536 gram sentetik uyuşturucu, 1 hassas terazi, kurusıkı tabanca, mühimmat ve bir güvercinin sırtında 9 gram sentetik uyuşturucu ele geçirildi. Gözaltına alınan şüphelinin emniyetteki işlemleri sürüyor.",
       "d": "2026-12-26"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "DonanımHaber",
+      "title": "İddia: Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
+      "title_orig": "Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
+      "sum": "Samsung, Galaxy Store üzerindeki uygulamaların daha kolay anlaşılması için yapay zeka destekli yeni bir özellik geliştiriyor. One UI 9.5 beta sürümünde tespit edilen ve Uygulama Özeti olarak adlandırılması beklenen özellik, uzun uygulama aç",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -495,21 +497,21 @@
     "2026-12-26": {
       "reels": 7,
       "posts": 7,
-      "stories": 8,
+      "stories": 9,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-26T18:33:49.920653+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "GÜNDEM",
+  "last_source": "DonanımHaber",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_left",
@@ -569,7 +571,7 @@
     "1345": 1798292752.4612918,
     "1415": 1798294579.3222106,
     "1500": 1798297274.1246738,
-    "1545": 1798213579.1732204,
+    "1545": 1798300008.6482959,
     "breaking-16": 1798214516.4191408,
     "1630": 1798216272.2338667,
     "0700": 1798268471.4027715,
@@ -599,10 +601,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798127570.8,
-        "story"
-      ],
       [
         1798130551.5,
         "feed"
@@ -846,6 +844,10 @@
       [
         1798299813.9,
         "feed"
+      ],
+      [
+        1798300397.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -990,12 +992,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "2027 yılı asgari ücreti yüzde 30,08 artışla net 36 bin 521 lira olarak belirlendi",
-      "s": "2027 yılı asgari ücreti yüzde 30,08 artışla brüt 42 bin 966 lira, net 36 bin 521 lira 10 kuruş olarak belirlendi. Bu artışla birlikte işsizlik maaşı, kıdem tazminatı, GSS primleri, askerlik ve doğum borçlanması ile staj ücretleri gibi birço",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-24",
       "t": "Bakan Işıkhan açıkladı: 5 puanlık prim indiriminin süresi uzatıldı",
@@ -1289,6 +1285,12 @@
       "t": "Zehir ticaretinde 'hava yolu' denemesi polise takıldı",
       "s": "Yapılan aramalarda 536 gram sentetik uyuşturucu, 1 hassas terazi, kurusıkı tabanca, mühimmat ve bir güvercinin sırtında 9 gram sentetik uyuşturucu ele geçirildi. Gözaltına alınan şüphelinin emniyetteki işlemleri sürüyor.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "İddia: Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
+      "s": "Samsung, Galaxy Store üzerindeki uygulamaların daha kolay anlaşılması için yapay zeka destekli yeni bir özellik geliştiriyor. One UI 9.5 beta sürümünde tespit edilen ve Uygulama Özeti olarak adlandırılması beklenen özellik, uzun uygulama aç",
+      "c": "TEKNOLOJİ"
     }
   ],
   "meta_api_calls": {
@@ -1320,7 +1322,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 116,
+      "publish": 119,
       "other": 15
     }
   },
@@ -1439,7 +1441,8 @@
       "g:muhalif": 1,
       "s:Sabah": 2,
       "s:Hürriyet": 2,
-      "s:ShiftDelete": 1
+      "s:ShiftDelete": 1,
+      "s:DonanımHaber": 1
     }
   },
   "video_specials": {
@@ -1964,8 +1967,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 26,
-        "ikinci": 17,
+        "onay": 27,
+        "ikinci": 18,
         "engel": 3
       }
     },
@@ -2099,6 +2102,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "Zehir ticaretinde 'hava yolu' denemesi polise takıldı"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "story",
+        "baslik": "İddia: Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor"
       }
     ],
     "listeler": [],
