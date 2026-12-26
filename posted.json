@@ -255,7 +255,10 @@
     "https://www.trthaber.com/haber/bilim-teknoloji/teknolojiye-ilgi-duyan-cocuklar-icin-deneyap-kis-okulu-basvurulari-basladi-967926.html",
     "https://www.ekonomim.com/havacilik/sivil-havacilik-genel-muduru-kemal-yuksek-gorevden-alindi-haberi-939894",
     "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi-967936.html",
-    "https://www.ntv.com.tr/dunya/noel-ateskesi-bitti-rusya-kievi-fuzelerle-vurdu-1757269"
+    "https://www.ntv.com.tr/dunya/noel-ateskesi-bitti-rusya-kievi-fuzelerle-vurdu-1757269",
+    "https://www.dunya.com/dunya/abd-savas-gemisi-kuba-aciklarinda-gerilim-tirmaniyor-haberi-852256",
+    "https://www.dunya.com/foto-galeri/ekonomi/dev-bankalardan-2027-doviz-kehaneti-eurodolarda-dev-makas-dolartlde-yeni-zirve-galeri-852255",
+    "https://www.yenisafak.com/ekonomi/esnafa-194-milyarlik-kredi-destegi-4886106"
   ],
   "today_items": [
     {
@@ -528,7 +531,7 @@
     "1145": 1798199175.937439,
     "0437": 1798259866.1882832,
     "1300": 1798203709.8023129,
-    "0530": 1798176660.6514516,
+    "0530": 1798263160.9935539,
     "1330": 1798205497.021418,
     "1345": 1798206346.0647297,
     "1415": 1798208203.1342015,
@@ -563,14 +566,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798087699.6,
-        "feed"
-      ],
-      [
-        1798087852.0,
-        "story"
-      ],
       [
         1798090542.2,
         "feed"
@@ -828,7 +823,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798256883.5,
+      "ts": 1798263160.4,
       "usage": 31,
       "total": 100
     },
@@ -1285,7 +1280,7 @@
     },
     "2026-12-26": {
       "publish": 23,
-      "other": 6
+      "other": 7
     }
   },
   "original_content": {
@@ -1412,7 +1407,8 @@
     ],
     "2026-12-25": [
       "day_list"
-    ]
+    ],
+    "2026-12-26": []
   },
   "video_quakes_done": [
     "afad:738308",
