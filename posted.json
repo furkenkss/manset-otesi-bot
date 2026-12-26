@@ -261,16 +261,10 @@
     "https://www.yenisafak.com/ekonomi/esnafa-194-milyarlik-kredi-destegi-4886106",
     "https://www.yenisafak.com/dunya/endonezyada-55-buyuklugunde-deprem-4886144",
     "https://www.dunya.com/gundem/9-kisi-ve-11-kurulusun-mal-varligi-donduruldu-haberi-852261",
-    "https://www.ekonomim.com/sektorler/teknoloji/uzayda-tarihi-kesif-bir-otegezegenden-ilk-kez-dogrudan-radyo-sinyali-alindi-haberi-939925"
+    "https://www.ekonomim.com/sektorler/teknoloji/uzayda-tarihi-kesif-bir-otegezegenden-ilk-kez-dogrudan-radyo-sinyali-alindi-haberi-939925",
+    "https://www.yenisafak.com/galeri/ekonomi/ankara-kulislerinde-uc-kademeli-emekli-zammi-iddiasi-60-30-10-formuluyle-maas-hesabi-degisebilir-4886164"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Euronews Türkçe",
-      "title": "Türkiye, Selçuklu ve İlhanlı dönemlerine ait 18 eseri İran’a iade ediyor",
-      "sum": "İstanbul'da bir koleksiyonerin başvurusuyla ortaya çıkarılan Selçuklu ve İlhanlı dönemlerine ait 18 tarihî eser İran'a iade ediliyor. Eserlerin İran kökenli olduğu iki ülkenin uzmanlarınca yapılan incelemelerin ardından doğrulandı.",
-      "d": "2026-12-25"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -407,6 +401,13 @@
       "title": "Uzayda tarihi keşif: Bir ötegezegenden ilk kez doğrudan radyo sinyali alındı",
       "sum": "Gökbilimciler, Güneş Sistemi dışındaki bir gezegenden kaynaklanan radyo sinyalini ilk kez doğrudan tespit etti. Harvard & Smithsonian Astrofizik Merkezi ile Oregon Üniversitesi'nden araştırmacılar, yaklaşık 64 ışık yılı uzaklıktaki Beta Pic",
       "d": "2026-12-26"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "Ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı değişebilir",
+      "sum": "Ocak ayı maaş artışları öncesinde emeklilere yönelik ek iyileştirme düzenlemesini de kapsadığı belirtilen 10 maddelik torba kanun teklifinin Meclis gündemine taşınması bekleniyor. Kulislerde, 800 milyar liralık kaynak üzerinden yüzde 60, 30",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -464,22 +465,22 @@
     },
     "2026-12-26": {
       "reels": 1,
-      "posts": 2,
+      "posts": 3,
       "stories": 2,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-26T10:01:10.330023+03:00",
+  "last_post_iso": "2026-12-26T10:31:35.774356+03:00",
   "last_breaking_iso": "2026-12-26T09:01:48.442748+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "İLGİNÇ",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
     "DÜNYA",
     "GÜNDEM",
-    "İLGİNÇ"
+    "İLGİNÇ",
+    "EKONOMİ"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "zoom_out",
@@ -561,7 +562,7 @@
     "breaking-12": 1798200153.8575387,
     "breaking-14": 1798207310.5851564,
     "1715": 1798218981.7432818,
-    "0730": 1798183909.798632,
+    "0730": 1798270295.7756944,
     "0900": 1798189326.0564103,
     "1840": 1798224081.421009,
     "breaking-19": 1798141435.6993668,
@@ -569,10 +570,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798096260.1,
-        "feed"
-      ],
       [
         1798098229.6,
         "feed"
@@ -820,6 +817,10 @@
       [
         1798268807.5,
         "feed"
+      ],
+      [
+        1798270629.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -935,16 +936,20 @@
       [
         1798268807.5,
         "uzayda tarihi keşif: bir ötegezegenden ilk kez doğrudan radyo sinyali alındı"
+      ],
+      [
+        1798270629.2,
+        "ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı değişebilir"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Bu haberi bilmesi gereken birine gönder; günün özeti için @manset.otesi'yi takip et.",
@@ -964,12 +969,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "MSB’den S-400 açıklaması: Devir süreci başladı, F-35 için yeni adım",
-      "s": "Milli Savunma Bakanlığı 'nda (MSB) düzenlenen haftalık basın bilgilendirme toplantısının ardından Bakanlık tarafından basın mensuplarının soruları yanıtlandı. S-400 hava savunma sistemlerinin mevcut durumu ve F-35 tedarikine ilişkin durumun",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-24",
       "t": "Borsa İstanbul güne yükselişle başladı: BIST 100 endeksi 11 bin puanı aştı",
@@ -1263,6 +1262,12 @@
       "t": "Uzayda tarihi keşif: Bir ötegezegenden ilk kez doğrudan radyo sinyali alındı",
       "s": "Gökbilimciler, Güneş Sistemi dışındaki bir gezegenden kaynaklanan radyo sinyalini ilk kez doğrudan tespit etti. Harvard & Smithsonian Astrofizik Merkezi ile Oregon Üniversitesi'nden araştırmacılar, yaklaşık 64 ışık yılı uzaklıktaki Beta Pic",
       "c": "İLGİNÇ"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı değişebilir",
+      "s": "Ocak ayı maaş artışları öncesinde emeklilere yönelik ek iyileştirme düzenlemesini de kapsadığı belirtilen 10 maddelik torba kanun teklifinin Meclis gündemine taşınması bekleniyor. Kulislerde, 800 milyar liralık kaynak üzerinden yüzde 60, 30",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1294,7 +1299,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 41,
+      "publish": 46,
       "other": 8
     }
   },
@@ -1401,8 +1406,8 @@
       "g:ekonomi": 3,
       "s:TRT Haber": 1,
       "g:kamu": 1,
-      "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1,
+      "s:Yeni Şafak": 2,
+      "g:hükümete yakın": 2,
       "s:Dünya": 1
     }
   },
@@ -1802,6 +1807,26 @@
       "author": "Tyler",
       "license": "Unsplash Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://unsplash.com/license"
+    },
+    {
+      "at": "2026-12-26T07:37:09Z",
+      "context": "Ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı deği",
+      "provider": "pixabay",
+      "id": "68559",
+      "page_url": "https://pixabay.com/videos/id-68559/",
+      "author": "Kmeel_com",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-26T07:37:09Z",
+      "context": "Ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı deği",
+      "provider": "coverr",
+      "id": "ZegvenqeRc",
+      "page_url": "https://coverr.co/videos/a-heap-of-old-coins-from-different-countries-zegvenqerc",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
     }
   ],
   "video_clips_used": [
@@ -1841,7 +1866,9 @@
     "pixabay:349089",
     "coverr:WgBgQOQ6vP",
     "pixabay:39892",
-    "unsplash:vSprjjDbu60"
+    "unsplash:vSprjjDbu60",
+    "pixabay:68559",
+    "coverr:ZegvenqeRc"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1884,7 +1911,7 @@
         }
       },
       "2026-12-26": {
-        "onay": 9
+        "onay": 10
       }
     },
     "yayinlar": [
@@ -1932,6 +1959,11 @@
         "gun": "2026-12-26",
         "grup": "akis",
         "baslik": "Uzayda tarihi keşif: Bir ötegezegenden ilk kez doğrudan radyo sinyali alındı"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "Ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı değişebilir"
       }
     ],
     "listeler": [],
@@ -2041,6 +2073,10 @@
       [
         1798268839.9,
         "1721861688989653"
+      ],
+      [
+        1798270662.8,
+        "1204387808757523"
       ]
     ]
   },
