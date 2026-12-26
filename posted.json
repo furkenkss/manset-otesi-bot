@@ -292,16 +292,10 @@
     "https://www.donanimhaber.com/samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor--214694",
     "https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html",
     "https://www.bloomberght.com/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun-3798990",
-    "https://medyascope.tv/2026/12/26/yeni-partiye-bagimsiz-belediye-baskanlarindan-katilim-bekleniyor-gozler-bagimsiz-devam-edecegiz-diyen-mansur-yavasta/"
+    "https://medyascope.tv/2026/12/26/yeni-partiye-bagimsiz-belediye-baskanlarindan-katilim-bekleniyor-gozler-bagimsiz-devam-edecegiz-diyen-mansur-yavasta/",
+    "https://www.cumhuriyet.com.tr/turkiye/van-muradiye-de-okullara-deprem-tatili-egitime-4-gun-ara-verildi-2568320"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Bloomberg HT",
-      "title": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok",
-      "sum": "İran Dışişleri Bakanı Abbas Erakçi, Rus haber ajansı TASS'a yaptığı açıklamada ABD'nin askeri eylemlerinden sonuç alamayınca yaptırımlara ve ekonomik baskıya yöneldiğini belirtti. Erakçi, mevcut durumda ABD ile müzakerelerin söz konusu olma",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "CNN Türk",
@@ -445,6 +439,13 @@
       "title_orig": "YENİ Parti’ye bağımsız belediye başkanlarından katılım bekleniyor: Gözler “Bağımsız devam edeceğiz” diyen Mansur Yavaş’ta",
       "sum": "YENİ Parti kurmayları, bağımsız olan belediye başkanlarının bir kısmının YENİ Parti ile yola devam edeceğini belirtti. Gözler \"Bağımsız devam edeceğiz\" diyen Mansur Yavaş'ta çevrildi.",
       "d": "2026-12-26"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "Van Muradiye’de okullara deprem tatili: Eğitime 4 gün ara verildi",
+      "sum": "Van'ın Muradiye ilçesinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle okullarda eğitime 4 gün ara verildi. Muradiye Kaymakamlığından yapılan duyuruya göre, ilçedeki okullar 28, 29, 30 ve 31 Aralık tarihlerinde tatil edildi. ",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -501,26 +502,26 @@
       "breaking": 2
     },
     "2026-12-26": {
-      "reels": 8,
+      "reels": 9,
       "posts": 7,
       "stories": 10,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-26T19:31:02.932881+03:00",
+  "last_post_iso": "2026-12-26T20:45:50.490377+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Medyascope",
+  "last_source": "Cumhuriyet",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "TEKNOLOJİ",
     "GÜNDEM",
     "TEKNOLOJİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
-  "last_music_style": "morning_bright",
-  "last_motion_style": "pan_left",
+  "last_music_style": "world_ambient",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -582,7 +583,7 @@
     "1630": 1798302663.5704992,
     "0700": 1798268471.4027715,
     "1700": 1798304516.8146315,
-    "1745": 1798220749.2870324,
+    "1745": 1798307151.4350796,
     "0815": 1798273011.572248,
     "breaking-18": 1798221724.0860915,
     "0830": 1798273861.4242923,
@@ -608,10 +609,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798134709.4,
-        "feed"
-      ],
       [
         1798136605.8,
         "story"
@@ -855,6 +852,10 @@
       [
         1798304840.4,
         "story"
+      ],
+      [
+        1798307623.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -865,8 +866,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798302662.9,
-      "usage": 35,
+      "ts": 1798307150.5,
+      "usage": 34,
       "total": 100
     },
     "feed_pauses": [
@@ -887,14 +888,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798216882.8,
-        "beykoz belediyesi davası: alaattin köseler ve 3 kişinin tutukluluğunun devamına karar verildi"
-      ],
-      [
-        1798219355.2,
-        "bakan kurum’dan deprem bölgesi paylaşımı. hak sahibi gültürk: geldik, kocaman bir şehir yapmışlar"
-      ],
       [
         1798221505.5,
         "üç şirket daha temerrüde düştü"
@@ -974,6 +967,10 @@
       [
         1798303191.1,
         "1. halkbank esnafa 11 ayda 211 bin kredi kullandırdı. çalışmalar 2,3 milyon esnafı temsil eden yapı içinde yürütülüyor."
+      ],
+      [
+        1798307623.7,
+        "van muradiye’de okullara deprem tatili: eğitime 4 gün ara verildi"
       ]
     ],
     "recent_variants": {
@@ -1003,12 +1000,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Konya'da 6 katlı binanın kısmen çökmesiyle ilgili 6 şüpheli adliyede",
-      "s": "Konya'nın Karatay ilçesinde 21 Aralık'ta Talha Apartmanı'nın kısmen çökmesi sonucu 3 kişi hayatını kaybetti, 10 kişi yaralandı. Şüpheliler ifadelerinde suçlamaları kabul etmedi.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-25",
       "t": "Tapu sahiplerini ilgilendiriyor: 10 ilde acele kamulaştırma kararı Resmi Gazete'de",
@@ -1302,6 +1293,12 @@
       "t": "İddia: YENİ Parti kurmayları bazı bağımsız belediye başkanlarının partilerine katılacağını belirtti",
       "s": "YENİ Parti kurmayları, bağımsız olan belediye başkanlarının bir kısmının YENİ Parti ile yola devam edeceğini belirtti. Gözler \"Bağımsız devam edeceğiz\" diyen Mansur Yavaş'ta çevrildi.",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "Van Muradiye’de okullara deprem tatili: Eğitime 4 gün ara verildi",
+      "s": "Van'ın Muradiye ilçesinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle okullarda eğitime 4 gün ara verildi. Muradiye Kaymakamlığından yapılan duyuruya göre, ilçedeki okullar 28, 29, 30 ve 31 Aralık tarihlerinde tatil edildi.",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1333,8 +1330,8 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 127,
-      "other": 16
+      "publish": 132,
+      "other": 17
     }
   },
   "original_content": {
@@ -1448,8 +1445,8 @@
       "g:ana akım": 5,
       "s:Anadolu Ajansı": 3,
       "s:Milliyet": 1,
-      "s:Cumhuriyet": 1,
-      "g:muhalif": 2,
+      "s:Cumhuriyet": 2,
+      "g:muhalif": 3,
       "s:Sabah": 2,
       "s:Hürriyet": 2,
       "s:ShiftDelete": 1,
@@ -1979,8 +1976,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 29,
-        "ikinci": 20,
+        "onay": 30,
+        "ikinci": 21,
         "engel": 3
       }
     },
@@ -2129,6 +2126,11 @@
         "gun": "2026-12-26",
         "grup": "story",
         "baslik": "İddia: YENİ Parti kurmayları bazı bağımsız belediye başkanlarının partilerine katılacağını belirtti"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "Van Muradiye’de okullara deprem tatili: Eğitime 4 gün ara verildi"
       }
     ],
     "listeler": [],
@@ -2162,14 +2164,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798216916.8,
-        "2437194140358580"
-      ],
-      [
-        1798219390.6,
-        "1136183242735588"
-      ],
       [
         1798221524.4,
         "29616535264665023"
@@ -2245,6 +2239,10 @@
       [
         1798303223.5,
         "1178937138181919"
+      ],
+      [
+        1798307643.1,
+        "1762127742097010"
       ]
     ]
   },
@@ -2328,6 +2326,10 @@
       ],
       [
         1798303236.2,
+        "ok"
+      ],
+      [
+        1798307648.8,
         "ok"
       ]
     ],
