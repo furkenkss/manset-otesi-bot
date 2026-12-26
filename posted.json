@@ -285,16 +285,10 @@
     "https://www.sabah.com.tr/gundem/2026/12/26/son-dakika-kemal-kilicdaroglundan-ozgur-ozele-arinma-mesaji-iradeyi-satin-alanlar-partiden-tasfiye-edilecek",
     "https://www.sozcu.com.tr/istanbul-havalimani-nda-unutulan-esya-gorevlileri-saskina-cevirdi-p393891",
     "https://www.sozcu.com.tr/istanbul-havalimani-nda-unutulan-esya-gorevlileri-saskina-cevirdi-p393891",
-    "https://www.hurriyet.com.tr/dunya/gkrydeki-agrotur-hava-ussunde-bulunan-turk-vakif-arazileri-belirlendi-43427503"
+    "https://www.hurriyet.com.tr/dunya/gkrydeki-agrotur-hava-ussunde-bulunan-turk-vakif-arazileri-belirlendi-43427503",
+    "https://shiftdelete.net/hasat-2026-teknopark-istanbul-girisim-destegi"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Ekonomim",
-      "title": "Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı",
-      "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla yayımlanan Resmi Gazete kararıyla Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı.",
-      "d": "2026-12-25"
-    },
     {
       "category": "DÜNYA",
       "source": "TRT Haber",
@@ -433,6 +427,14 @@
       "title": "GKRY'deki Ağrotur Hava Üssü'nde bulunan Türk vakıf arazileri belirlendi",
       "sum": "Kıbrıs Vakıflar İdaresi tarafından Güney Kıbrıs Rum Yönetimi'ndeki İngiltere'ye bağlı Ağrotur Hava Üssü'nde Türk vakıflarına ait 3 bin 300 dönümden fazla tapulu arazi belirlendi ve haritaları çıkarıldı. EVKAF Genel Müdürü Mustafa Tümer, üss",
       "d": "2026-12-26"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "ShiftDelete",
+      "title": "HASAT 2026 etkinliğinde Türkiye'nin teknoloji girişimlerine 141,5 milyon TL destek sağlandı",
+      "title_orig": "141,5 Milyon TL'lik Destek! Türkiye'nin Teknoloji Girişimleri HASAT 2026'da Buluştu!",
+      "sum": "Türkiye'nin teknoloji girişimleri HASAT 2026'da buluştu ve 141,5 milyon TL'lik destek açıklandı. Paketin 75,5 milyon TL'si yedi girişime yatırım olarak ayrıldı.",
+      "d": "2026-12-26"
     }
   ],
   "daily_counts": {
@@ -489,26 +491,26 @@
       "breaking": 2
     },
     "2026-12-26": {
-      "reels": 6,
+      "reels": 7,
       "posts": 6,
       "stories": 8,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-26T16:45:52.459599+03:00",
+  "last_post_iso": "2026-12-26T18:01:14.123062+03:00",
   "last_breaking_iso": "2026-12-26T12:31:47.498278+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "DÜNYA",
+  "last_source": "ShiftDelete",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "TEKNOLOJİ"
   ],
-  "last_music_style": "morning_bright",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -564,7 +566,7 @@
     "1330": 1798291900.7845755,
     "1345": 1798292752.4612918,
     "1415": 1798294579.3222106,
-    "1500": 1798210871.7993646,
+    "1500": 1798297274.1246738,
     "1545": 1798213579.1732204,
     "breaking-16": 1798214516.4191408,
     "1630": 1798216272.2338667,
@@ -595,14 +597,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798122304.8,
-        "story"
-      ],
-      [
-        1798124842.4,
-        "feed"
-      ],
       [
         1798126762.3,
         "feed"
@@ -846,6 +840,10 @@
       [
         1798294994.8,
         "story"
+      ],
+      [
+        1798297777.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -878,10 +876,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798211184.8,
-        "adreslere baskın yapıldı... ankara'da 'kaçak sigara' operasyonu: 4 gözaltı"
-      ],
       [
         1798213162.1,
         "pi̇yasalar kapaniş özeti̇"
@@ -961,16 +955,20 @@
       [
         1798293199.3,
         "kemal kılıçdaroğlu’ndan özgür özel’e arınma mesajı: i̇radeyi satın alanlar partiden tasfiye edilecek"
+      ],
+      [
+        1798297777.0,
+        "hasat 2026 etkinliğinde türkiye'nin teknoloji girişimlerine 141,5 milyon tl destek sağlandı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -990,12 +988,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-24",
-      "t": "Başkan Erdoğan, AYM Başkanı İnce’yi kabul etti",
-      "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, Anayasa Mahkemesi Başkanı Muhterem İnce ile Cumhurbaşkanlığı Külliyesi'nde bir araya geldi. Görüşme, Erdoğan Dijital Medya'nın sosyal medya hesabından yapılan paylaşımla duyuruldu.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-24",
       "t": "Bakan Şimşek'ten emekliye zam mesajı: Enflasyonun epey üzerinde tutacağız",
@@ -1289,6 +1281,12 @@
       "t": "GKRY'deki Ağrotur Hava Üssü'nde bulunan Türk vakıf arazileri belirlendi",
       "s": "Kıbrıs Vakıflar İdaresi tarafından Güney Kıbrıs Rum Yönetimi'ndeki İngiltere'ye bağlı Ağrotur Hava Üssü'nde Türk vakıflarına ait 3 bin 300 dönümden fazla tapulu arazi belirlendi ve haritaları çıkarıldı. EVKAF Genel Müdürü Mustafa Tümer, üss",
       "c": "DÜNYA"
+    },
+    {
+      "d": "2026-12-26",
+      "t": "HASAT 2026 etkinliğinde Türkiye'nin teknoloji girişimlerine 141,5 milyon TL destek sağlandı",
+      "s": "Türkiye'nin teknoloji girişimleri HASAT 2026'da buluştu ve 141,5 milyon TL'lik destek açıklandı. Paketin 75,5 milyon TL'si yedi girişime yatırım olarak ayrıldı.",
+      "c": "TEKNOLOJİ"
     }
   ],
   "meta_api_calls": {
@@ -1320,7 +1318,7 @@
       "other": 20
     },
     "2026-12-26": {
-      "publish": 104,
+      "publish": 112,
       "other": 14
     }
   },
@@ -1438,7 +1436,8 @@
       "s:Cumhuriyet": 1,
       "g:muhalif": 1,
       "s:Sabah": 2,
-      "s:Hürriyet": 2
+      "s:Hürriyet": 2,
+      "s:ShiftDelete": 1
     }
   },
   "video_specials": {
@@ -1867,6 +1866,16 @@
       "author": "Jakub Żerdzicki",
       "license": "Unsplash Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://unsplash.com/license"
+    },
+    {
+      "at": "2026-12-26T15:09:37Z",
+      "context": "foto yedek",
+      "provider": "unsplash",
+      "id": "eqd0f78u9nI",
+      "page_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=manset_otesi&utm_medium=referral",
+      "author": "Tyler",
+      "license": "Unsplash Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://unsplash.com/license"
     }
   ],
   "video_clips_used": [
@@ -1909,7 +1918,8 @@
     "unsplash:vSprjjDbu60",
     "pixabay:68559",
     "coverr:ZegvenqeRc",
-    "unsplash:ip7GFn5JqX8"
+    "unsplash:ip7GFn5JqX8",
+    "unsplash:eqd0f78u9nI"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -1952,8 +1962,8 @@
         }
       },
       "2026-12-26": {
-        "onay": 24,
-        "ikinci": 15,
+        "onay": 25,
+        "ikinci": 16,
         "engel": 3
       }
     },
@@ -2077,6 +2087,11 @@
         "gun": "2026-12-26",
         "grup": "story",
         "baslik": "GKRY'deki Ağrotur Hava Üssü'nde bulunan Türk vakıf arazileri belirlendi"
+      },
+      {
+        "gun": "2026-12-26",
+        "grup": "akis",
+        "baslik": "HASAT 2026 etkinliğinde Türkiye'nin teknoloji girişimlerine 141,5 milyon TL destek sağlandı"
       }
     ],
     "listeler": [],
@@ -2107,10 +2122,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798211216.6,
-        "1698580178293123"
-      ],
       [
         1798213194.9,
         "2751883151901643"
@@ -2186,6 +2197,10 @@
       [
         1798293232.6,
         "1190502893945858"
+      ],
+      [
+        1798297809.6,
+        "1873170233929464"
       ]
     ]
   },
@@ -2257,6 +2272,10 @@
       ],
       [
         1798293239.4,
+        "ok"
+      ],
+      [
+        1798297817.1,
         "ok"
       ]
     ],
