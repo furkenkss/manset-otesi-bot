@@ -307,17 +307,12 @@
     "https://www.ntv.com.tr/turkiye/denize-dusen-bebegin-pesine-buz-gibi-suya-atladi-1757404",
     "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogandan-turkan-bebek-paylasimi-7827494",
     "https://www.milliyet.com.tr/dunya/omer-celik-caddaki-boko-haram-saldirisini-kinadi-7827489",
-    "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-izmirde-konustu-yeni-donemin-kapilari-acildi-7827542"
+    "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-izmirde-konustu-yeni-donemin-kapilari-acildi-7827542",
+    "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-ya-da-indirim-var-mi-iste-27-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-940040",
+    "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-27-aralik-2026-haberi-852308",
+    "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-27-aralik-2026-dolar-euro-fiyatlari-haberi-940038"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sabah",
-      "title": "Gök Vatan’da milli gurur: Gökyüzünü süsleyen KAAN'ın yeni görüntüleri paylaşıldı",
-      "title_orig": "Gök Vatan’da milli gurur: Gökyüzünü süsleyen KAAN'ın yeni görüntüleri paylaşıldı!",
-      "sum": "Savunma Sanayii Başkanlığı, Türkiye'nin milli muharip uçağı KAAN'ın seri üretime esas teşkil edecek ilk prototipi olan KAAN-1'in yeni görüntülerini paylaştı. KAAN'ın P1 prototipi ilk uçuşunu başarıyla gerçekleştirmişti. Uçağın 2028'de seri ",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "Ekonomim",
@@ -459,6 +454,14 @@
       "title": "Ömer Çelik Çad'daki Boko Haram saldırısını kınadı",
       "sum": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Çad'da terör örgütü Boko Haram'ın düzenlediği saldırıyı kınadı. Çelik sosyal medya hesabından yaptığı açıklamada \"Çad Gölü bölgesinde Boko Haram terör örgütünün gerçekleştirdiği ",
       "d": "2026-12-26"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "27 Aralık güncel kur: Dolar 51,62 TL, euro 55,30 TL",
+      "title_orig": "Dolar/TL bugün ne kadar? (27 Aralık 2026 dolar - Euro fiyatları)",
+      "sum": "27 Aralık güncel döviz kuruna göre 1 dolar 51,62 TL, 1 euro 55,30 TL. Banka ve döviz bürosu fiyatları küçük farklar gösterebilir.",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -521,26 +524,26 @@
       "breaking": 4
     },
     "2026-12-27": {
-      "reels": 0,
+      "reels": 1,
       "posts": 1,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-26T23:46:17.191514+03:00",
+  "last_post_iso": "2026-12-27T08:31:06.675127+03:00",
   "last_breaking_iso": "2026-12-27T00:13:53.424838+03:00",
-  "last_source": "Milliyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "tech_synth",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -595,7 +598,7 @@
     "1145": 1798285588.1214163,
     "0437": 1798346294.9570024,
     "1300": 1798290154.9364636,
-    "0530": 1798263160.9935539,
+    "0530": 1798349467.2319846,
     "1330": 1798291900.7845755,
     "1345": 1798292752.4612918,
     "1415": 1798294579.3222106,
@@ -631,10 +634,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798174201.4,
-        "story"
-      ],
       [
         1798184363.0,
         "feed"
@@ -890,6 +889,10 @@
       [
         1798346956.1,
         "story"
+      ],
+      [
+        1798350122.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -900,7 +903,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798344118.6,
+      "ts": 1798349466.7,
       "usage": 33,
       "total": 100
     },
@@ -997,16 +1000,20 @@
       [
         1798346810.2,
         "27.12.2026"
+      ],
+      [
+        1798350122.9,
+        "27 aralık güncel kur: dolar 51,62 tl, euro 55,30 tl"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1026,12 +1033,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Telif davası açılan Meta'nın şirket içi yazışmaları ortaya çıktı",
-      "s": "Entrepreneur dergisi tarafından Meta'ya karşı açılan telif hakkı davasında şirket içi yazışmalar ortaya çıktı. Mahkeme belgelerine göre Meta çalışanları, yapay zekanın dijital yayıncılara verebileceği zararları kendi aralarında tartıştış ve",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-25",
       "t": "İstanbul'da sürücülere uyarı: Mahmutbey yönünde ulaşım 5 saat duracak",
@@ -1325,6 +1326,12 @@
       "t": "Ömer Çelik Çad'daki Boko Haram saldırısını kınadı",
       "s": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Çad'da terör örgütü Boko Haram'ın düzenlediği saldırıyı kınadı. Çelik sosyal medya hesabından yaptığı açıklamada \"Çad Gölü bölgesinde Boko Haram terör örgütünün gerçekleştirdiği",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "27 Aralık güncel kur: Dolar 51,62 TL, euro 55,30 TL",
+      "s": "27 Aralık güncel döviz kuruna göre 1 dolar 51,62 TL, 1 euro 55,30 TL. Banka ve döviz bürosu fiyatları küçük farklar gösterebilir.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1360,8 +1367,8 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 18,
-      "other": 6
+      "publish": 23,
+      "other": 7
     }
   },
   "original_content": {
@@ -1468,7 +1475,9 @@
     "2026-12-27": {
       "s:NTV": 1,
       "g:ana akım": 2,
-      "s:Milliyet": 1
+      "s:Milliyet": 1,
+      "s:Ekonomim": 1,
+      "g:ekonomi": 1
     }
   },
   "video_specials": {
@@ -1493,7 +1502,8 @@
     ],
     "2026-12-26": [
       "day_list"
-    ]
+    ],
+    "2026-12-27": []
   },
   "video_quakes_done": [
     "afad:738308",
@@ -2000,7 +2010,7 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 4
+        "onay": 5
       }
     },
     "yayinlar": [
@@ -2023,6 +2033,11 @@
         "gun": "2026-12-27",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "27 Aralık güncel kur: Dolar 51,62 TL, euro 55,30 TL"
       }
     ],
     "listeler": [],
@@ -2056,14 +2071,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798232188.9,
-        "1222685710180983"
-      ],
-      [
-        1798236428.0,
-        "1776727234015606"
-      ],
       [
         1798265176.8,
         "2669016876844077"
@@ -2135,6 +2142,10 @@
       [
         1798318373.0,
         "2250185005931633"
+      ],
+      [
+        1798350157.0,
+        "1511372540876487"
       ]
     ]
   },
@@ -2145,11 +2156,6 @@
     "last": "2026-12-24"
   },
   "hikaye_ayna": [
-    [
-      "18664077172023437",
-      "17962710270323447",
-      1798174201.4
-    ],
     [
       "17939709468144672",
       "18152403982721358",
@@ -2239,6 +2245,10 @@
       ],
       [
         1798346963.1,
+        "ok"
+      ],
+      [
+        1798350164.1,
         "ok"
       ]
     ],
