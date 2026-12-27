@@ -348,17 +348,10 @@
     "https://www.aa.com.tr/tr/ekonomi/turkiye-seker-fabrikalari-as-259-surekli-isci-alacak/4172584",
     "https://www.hurriyet.com.tr/gundem/ankarada-uyusturucu-operasyonlarinda-31-supheli-tutuklandi-43428966",
     "https://www.diken.com.tr/antalyayi-saganak-vurdu-mahsur-kalan-22-kisi-kurtarildi/?utm_source=rss&utm_medium=rss&utm_campaign=antalyayi-saganak-vurdu-mahsur-kalan-22-kisi-kurtarildi",
-    "https://www.ntv.com.tr/teknoloji/yapay-zekanin-babasindan-korkutan-senaryo-insanligin-kontrolunu-ele-gecirebilir-1757528"
+    "https://www.ntv.com.tr/teknoloji/yapay-zekanin-babasindan-korkutan-senaryo-insanligin-kontrolunu-ele-gecirebilir-1757528",
+    "https://www.ntv.com.tr/teknoloji/hackerlar-hacklendi-binlerce-kisiye-sahte-e-posta-gonderildi-1757533"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Z kuşağı haftada dört veya beş gün ofise giderken şirketler beklentileri karşılamıyor",
-      "title_orig": "Z kuşağı ofise gitmek istemiyor mu? İşte şirketlerin yaptığı 5 büyük hata",
-      "sum": "Z kuşağı çalışanların yarısından fazlası haftada dört veya beş gün ofiste zaman geçiriyor. Şirketlerin oyun odaları ve spor salonları gibi sunduğu imkanlar gençlerin asıl beklentilerini karşılamakta yetersiz kalıyor. İşverenler genç çalışan",
-      "d": "2026-12-27"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -497,6 +490,13 @@
       "title": "Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''",
       "sum": "Nobel ödüllü bilgisayar bilimci Geoffrey Hinton, yapay zekanın insan zekasını aşması durumunda kontrolü tamamen ele geçirebileceği uyarısında bulundu. Amerikan ABC News kanalına konuk olan Hinton, yapay zekanın siber saldırılar, biyolojik t",
       "d": "2026-12-27"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "NTV",
+      "title": "Hackerlar hacklendi: Binlerce kişiye sahte e-posta gönderildi",
+      "sum": "Avrupa'nın en büyük hacker derneği olan Chaos Computer Club'ın etkinlik iletişim sistemi siber saldırıya uğradı. Yaklaşık 18 dakika süren saldırıda 5 bin 144 kişiye, konferans için geldikleri Hamburg'u terk etmelerini isteyen asılsız e-post",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -561,7 +561,7 @@
     "2026-12-27": {
       "reels": 11,
       "posts": 8,
-      "stories": 12,
+      "stories": 13,
       "breaking": 4,
       "originals": 1
     }
@@ -571,11 +571,11 @@
   "last_source": "NTV",
   "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
+    "TEKNOLOJİ",
     "TEKNOLOJİ"
   ],
   "last_music_style": "world_ambient",
@@ -623,7 +623,7 @@
   "daily_report_sent": "2026-12-26",
   "run_slots": {
     "1900": 1798398128.3765686,
-    "1930": 1798313519.34058,
+    "1930": 1798399939.1906059,
     "2010": 1798315881.5417433,
     "2045": 1798317977.1929564,
     "2105": 1798319161.4369445,
@@ -672,10 +672,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798225916.7,
-        "feed"
-      ],
       [
         1798227655.1,
         "story"
@@ -955,6 +951,10 @@
       [
         1798398664.8,
         "feed"
+      ],
+      [
+        1798400432.3,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1095,12 +1095,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Rekabet Kurumu'ndan Burger King, Domino's ve Starbucks'ın da aralarında olduğu 27 şirkete soruşturma",
-      "s": "Rekabet Kurumu, Burger King, Domino's, Simit Sarayı ve Starbucks'ın da aralarında bulunduğu 27 teşebbüs hakkında soruşturma başlattı. İncelemede merkezden fiyat belirleme, franchise işletmelerine yönelik satış kısıtlamaları ve rakipler aras",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-26",
       "t": "Cumhurbaşkanı Erdoğan'dan İzmir'de önemli açıklamalar",
@@ -1413,6 +1407,13 @@
       "s": "Nobel ödüllü bilgisayar bilimci Geoffrey Hinton, yapay zekanın insan zekasını aşması durumunda kontrolü tamamen ele geçirebileceği uyarısında bulundu. Amerikan ABC News kanalına konuk olan Hinton, yapay zekanın siber saldırılar, biyolojik t",
       "c": "TEKNOLOJİ",
       "src": "NTV"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Hackerlar hacklendi: Binlerce kişiye sahte e-posta gönderildi",
+      "s": "Avrupa'nın en büyük hacker derneği olan Chaos Computer Club'ın etkinlik iletişim sistemi siber saldırıya uğradı. Yaklaşık 18 dakika süren saldırıda 5 bin 144 kişiye, konferans için geldikleri Hamburg'u terk etmelerini isteyen asılsız e-post",
+      "c": "TEKNOLOJİ",
+      "src": "NTV"
     }
   ],
   "meta_api_calls": {
@@ -1448,7 +1449,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 164,
+      "publish": 169,
       "other": 20
     }
   },
@@ -1558,8 +1559,8 @@
       "s:Euronews Türkçe": 1
     },
     "2026-12-27": {
-      "s:NTV": 2,
-      "g:ana akım": 9,
+      "s:NTV": 3,
+      "g:ana akım": 10,
       "s:Milliyet": 1,
       "s:Ekonomim": 3,
       "g:ekonomi": 5,
@@ -2177,8 +2178,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 34,
-        "ikinci": 25,
+        "onay": 35,
+        "ikinci": 26,
         "engel": 1
       }
     },
@@ -2352,6 +2353,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "story",
+        "baslik": "Hackerlar hacklendi: Binlerce kişiye sahte e-posta gönderildi"
       }
     ],
     "listeler": [],
