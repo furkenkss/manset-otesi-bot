@@ -4584,7 +4584,7 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
 
     # 1-2. Deprem haritası
     want_daily = 19 <= h <= 23 and "quake_daily" not in done and not series_due  # seri önce; özet sonraki tura kalır
-    quakes, src = video_reels.fetch_recent_quakes(hours=24, min_mag=3.0)
+    quakes, src = video_reels.fetch_recent_quakes(hours=24, min_mag=4.0)  # furkan 27.12.2026: altı gösterilmez
     if quakes:
         seen = set(data.get("video_quakes_done", []))
         fresh_big = [q for q in quakes if q["mag"] >= 4.5 and q["ts"] >= time.time() - 6 * 3600 and q["id"] not in seen]
@@ -4603,11 +4603,11 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
             main_q = max(fresh_big or quakes, key=lambda q: q["mag"])
             if fresh_big:
                 title = f"{main_q['place']}: {_fmt_mag(main_q['mag'])} büyüklüğünde deprem"
-                subtitle = f"{main_q['time_tr']} TSİ • Son 24 saatte {len(quakes)} deprem (3,0 ve üzeri)"
+                subtitle = f"{main_q['time_tr']} TSİ • Son 24 saatte {len(quakes)} deprem (4,0 ve üzeri)"
                 tag = "quake_alert"
             else:
                 title = f"Son 24 saatte {len(quakes)} deprem"
-                subtitle = "Türkiye ve çevresi, büyüklüğü 3,0 ve üzeri"
+                subtitle = "Türkiye ve çevresi, büyüklüğü 4,0 ve üzeri"
                 tag = "quake_daily"
             res = video_reels.render_data_reel(
                 data_reels.render_quake_map_reel, OUTPUT_REEL, data=data, profile="news", synth_wav_fn=_video_synth_wav,

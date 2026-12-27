@@ -1129,6 +1129,8 @@ def render_quake_map_reel(out_path, quakes, title, subtitle, source_note, brand,
     # Renk açıklaması (harita sağ alt)
     lf = _font(22, False)
     items_ = [("< 4", YELLOW), ("4 – 5", ORANGE), ("≥ 5", RED)]
+    if min(q["mag"] for q in qs) >= 4:
+        items_ = items_[1:]
     lx = W - SAFE_X
     ly = my + MH - 22
     for txt, col in reversed(items_):
