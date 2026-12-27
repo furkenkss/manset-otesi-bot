@@ -335,17 +335,10 @@
     "https://www.diken.com.tr/eskipazar-belediye-baskani-serkan-civa-bu-da-gecer-yahu/?utm_source=rss&utm_medium=rss&utm_campaign=eskipazar-belediye-baskani-serkan-civa-bu-da-gecer-yahu",
     "https://www.sozcu.com.tr/istanbul-da-korkutan-goruntu-deredeki-kopukler-cocuk-parkina-kadar-ulasti-p394080",
     "https://www.sozcu.com.tr/istanbul-da-korkutan-goruntu-deredeki-kopukler-cocuk-parkina-kadar-ulasti-p394080",
-    "https://www.cnnturk.com/ekonomi/bakan-kurum-detaylari-acikladi-yarisi-bizden-kampanyasi-izmirde-3514167"
+    "https://www.cnnturk.com/ekonomi/bakan-kurum-detaylari-acikladi-yarisi-bizden-kampanyasi-izmirde-3514167",
+    "https://www.aa.com.tr/tr/ekonomi/kalkinma-yolu-projesi-ile-turkiye-ve-korfez-ulkeleri-arasinda-ortak-yatirimlar-bekleniyor/4172265"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Cumhuriyet",
-      "title": "İddia: ABD’den Küba’ya askeri harekat hazırlığı mı? Florida’da dikkat çeken hareketlilik",
-      "title_orig": "ABD’den Küba’ya askeri harekat hazırlığı mı? Florida’da dikkat çeken hareketlilik",
-      "sum": "ABD Hava Kuvvetleri 25-26 Aralık tarihlerinde Florida'ya 16 ila 20 yakıt ikmal uçağı gönderdi ve bölgede E-3 AWACS radar uçağı görüntülendi. Federal Havacılık İdaresi Florida'nın güneyine giden bazı uçuşların rotasını değiştirdi. Uluslarara",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -483,6 +476,14 @@
       "title": "Bakan Kurum detayları açıkladı: \"Yarısı Bizden\" kampanyası İzmir'de",
       "sum": "Kentsel dönüşümü hızlandırmak amacıyla hazırlanan \"Yarısı Bizden\" kampanyası İzmir'de de başlatıldı ve karar Resmi Gazete'de yayımlandı. İzmir'de bir konut için hibe, kredi ve taşınma yardımını içeren toplam 1 milyon 875 bin TL, bir iş yeri",
       "d": "2026-12-27"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "Kalkınma Yolu Projesi ile gıda işleme, ambalaj ve soğuk zincir alanlarında ortak yatırımlar bekleniyor",
+      "title_orig": "Kalkınma Yolu Projesi ile Türkiye ve Körfez ülkeleri arasında ortak yatırımlar bekleniyor",
+      "sum": "Prof. Dr. Arzu Al, Kalkınma Yolu Projesi sayesinde gıda işleme, ambalaj ve soğuk zincir alanlarında ortak yatırımlar beklendiğini söyledi. Türkiye üzerinden yapılacak ticaretin Türkiye'ye, Körfez'e ve Avrupa'ya yüksek fayda sağlayacağı beli",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -545,23 +546,23 @@
       "breaking": 4
     },
     "2026-12-27": {
-      "reels": 5,
+      "reels": 6,
       "posts": 5,
       "stories": 6,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-27T14:15:58.107034+03:00",
+  "last_post_iso": "2026-12-27T15:31:28.474314+03:00",
   "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
-  "last_source": "CNN Türk",
-  "last_category": "GÜNDEM",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "DÜNYA",
     "DÜNYA",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_left",
@@ -637,7 +638,7 @@
     "0930": 1798363902.155207,
     "0945": 1798364754.8076851,
     "breaking-20": 1798315313.74668,
-    "1230": 1798288278.0179355,
+    "1230": 1798374689.226675,
     "breaking-22": 1798322512.42398,
     "1530": 1798299229.921978,
     "breaking-06": 1798351344.7655866,
@@ -926,6 +927,10 @@
       [
         1798373144.9,
         "story"
+      ],
+      [
+        1798375172.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -936,8 +941,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798370158.1,
-      "usage": 33,
+      "ts": 1798374688.5,
+      "usage": 34,
       "total": 100
     },
     "feed_pauses": [
@@ -1033,16 +1038,20 @@
       [
         1798370818.9,
         "eskipazar belediye başkanı serkan civa: bu da geçer yahu"
+      ],
+      [
+        1798375172.0,
+        "kalkınma yolu projesi ile gıda işleme, ambalaj ve soğuk zincir alanlarında ortak yatırımlar bekleniyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1062,12 +1071,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Mersin'de 4 kişilik aile evde ölü bulundu",
-      "s": "Mersin'in Çamlıyayla ilçesi Körmenlik Mahallesi'nde yaşayan Gün ailesinden haber alamayan yakınları durumu 112 Acil Çağrı Merkezine bildirdi. Eve giren sağlık ve jandarma ekipleri, baba Turgut, anne Elif ile çocukları Mustafa ve Hidayet Gün",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-25",
       "t": "Teknolojiye ilgi duyan çocuklar için DENEYAP Kış Okulu başvuruları başladı",
@@ -1368,6 +1371,13 @@
       "s": "Kentsel dönüşümü hızlandırmak amacıyla hazırlanan \"Yarısı Bizden\" kampanyası İzmir'de de başlatıldı ve karar Resmi Gazete'de yayımlandı. İzmir'de bir konut için hibe, kredi ve taşınma yardımını içeren toplam 1 milyon 875 bin TL, bir iş yeri",
       "c": "GÜNDEM",
       "src": "CNN Türk"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Kalkınma Yolu Projesi ile gıda işleme, ambalaj ve soğuk zincir alanlarında ortak yatırımlar bekleniyor",
+      "s": "Prof. Dr. Arzu Al, Kalkınma Yolu Projesi sayesinde gıda işleme, ambalaj ve soğuk zincir alanlarında ortak yatırımlar beklendiğini söyledi. Türkiye üzerinden yapılacak ticaretin Türkiye'ye, Körfez'e ve Avrupa'ya yüksek fayda sağlayacağı beli",
+      "c": "EKONOMİ",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1403,8 +1413,8 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 86,
-      "other": 12
+      "publish": 92,
+      "other": 13
     }
   },
   "original_content": {
@@ -1519,8 +1529,8 @@
       "s:CNN Türk": 3,
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
-      "s:Anadolu Ajansı": 1,
-      "g:kamu": 1,
+      "s:Anadolu Ajansı": 2,
+      "g:kamu": 2,
       "s:DW Türkçe": 1,
       "s:Diken": 1,
       "g:muhalif": 2,
@@ -2006,6 +2016,26 @@
       "author": "Roque_dg",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-27T12:39:42Z",
+      "context": "Kalkınma Yolu Projesi ile gıda işleme, ambalaj ve soğuk zincir alanlarında ortak yatırımla",
+      "provider": "pixabay",
+      "id": "209086",
+      "page_url": "https://pixabay.com/videos/id-209086/",
+      "author": "Meldys1973",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-27T12:39:42Z",
+      "context": "Kalkınma Yolu Projesi ile gıda işleme, ambalaj ve soğuk zincir alanlarında ortak yatırımla",
+      "provider": "pixabay",
+      "id": "121981",
+      "page_url": "https://pixabay.com/videos/id-121981/",
+      "author": "adamixx",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2053,7 +2083,9 @@
     "pixabay:12564",
     "pixabay:138317",
     "unsplash:llEjCH71E9o",
-    "pixabay:198888"
+    "pixabay:198888",
+    "pixabay:209086",
+    "pixabay:121981"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2101,8 +2133,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 19,
-        "ikinci": 10,
+        "onay": 20,
+        "ikinci": 11,
         "engel": 1
       }
     },
@@ -2201,6 +2233,11 @@
         "gun": "2026-12-27",
         "grup": "story",
         "baslik": "Bakan Kurum detayları açıkladı: \"Yarısı Bizden\" kampanyası İzmir'de"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "Kalkınma Yolu Projesi ile gıda işleme, ambalaj ve soğuk zincir alanlarında ortak yatırımlar bekleniyor"
       }
     ],
     "listeler": [],
@@ -2305,6 +2342,10 @@
       [
         1798370858.5,
         "2251488705711897"
+      ],
+      [
+        1798375216.5,
+        "30950872764512762"
       ]
     ]
   },
@@ -2435,6 +2476,10 @@
       ],
       [
         1798370864.1,
+        "ok"
+      ],
+      [
+        1798375244.2,
         "ok"
       ]
     ],
