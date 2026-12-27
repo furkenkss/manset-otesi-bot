@@ -321,17 +321,17 @@
     "https://www.yenisafak.com/gundem/ak-parti-izmir-buyuksehir-belediye-baskani-cemil-tugaydan-secim-iddialarina-sert-tepki-alnini-karislarim-4886393",
     "https://www.dunya.com/gundem/z-kusagi-ofise-gitmek-istemiyor-mu-iste-sirketlerin-yaptigi-5-buyuk-hata-haberi-852328",
     "https://www.yenisafak.com/video/gundem/cemil-tugay-ozgur-ozele-ates-puskurdu-terbiyesizligin-de-bir-siniri-vardir-4886402",
-    "https://www.yenisafak.com/galeri/gundem/eksi-20-derecede-buzu-kirip-hasat-ediyorlar-o-ilden-dunyaya-ihrac-ediliyor-4886389"
+    "https://www.yenisafak.com/galeri/gundem/eksi-20-derecede-buzu-kirip-hasat-ediyorlar-o-ilden-dunyaya-ihrac-ediliyor-4886389",
+    "https://www.sozcu.com.tr/kiyiya-vuran-balinanin-bagirsagindan-9-5-kilogram-yuzen-altin-cikti-servet-degerinde-p394059",
+    "https://www.aa.com.tr/tr/dunya/kibrista-rum-katliamlarinda-40-yakinini-yitiren-hasan-ergec-52-yil-onceki-zulmu-anlatti/4172240",
+    "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremin-vurdugu-muradiye-icin-yeni-karar-afet-bolgesi-ilan-edildi-2568420",
+    "https://www.dunya.com/gundem/vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-haberi-852331",
+    "https://www.cnnturk.com/turkiye/son-dakika-vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-3514130",
+    "https://www.sabah.com.tr/gundem/2026/12/27/muradiye-afet-bolgesi-ilan-edildi",
+    "https://www.ekonomim.com/gundem/vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-haberi-940070",
+    "https://www.yenisafak.com/gundem/son-dakika-gelismesi-vanin-muradiye-ilcesi-genel-hayata-etkili-afet-bolgesi-ilan-edildi-4886387"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "DonanımHaber",
-      "title": "İddia: Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
-      "title_orig": "Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
-      "sum": "Samsung, Galaxy Store üzerindeki uygulamaların daha kolay anlaşılması için yapay zeka destekli yeni bir özellik geliştiriyor. One UI 9.5 beta sürümünde tespit edilen ve Uygulama Özeti olarak adlandırılması beklenen özellik, uzun uygulama aç",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "TRT Haber",
@@ -472,6 +472,13 @@
       "title": "Eksi 20 derecede buzu kırıp hasat ediyorlar: O ilden dünyaya ihraç ediliyor",
       "sum": "Erzincan’daki Tercan Baraj Gölü’nde hava sıcaklığı sıfırın altında 20 dereceye kadar düştü. Dondurucu soğuğa rağmen yüzeydeki kalın buz tabakasını teknelerle kıran üreticiler, dünya pazarlarına ihraç edilen Türk somonunun yolculuğunu işte b",
       "d": "2026-12-27"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Anadolu Ajansı",
+      "title": "Kıbrıs'ta Rum katliamlarında 40 yakınını yitiren Hasan Ergeç, 52 yıl önceki zulmü anlattı",
+      "sum": "Kıbrıs'ta 52 yıl önce Rumlar tarafından gerçekleştirilen Muratağa, Sandallar ve Atlılar Katliamı'nda anne babası ve kardeşlerinin de aralarında bulunduğu 40 akrabasını kaybeden 71 yaşındaki Hasan Ergeç, o dönem yaşadıklarını anlattı. Olay t",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -534,26 +541,26 @@
       "breaking": 4
     },
     "2026-12-27": {
-      "reels": 3,
+      "reels": 4,
       "posts": 4,
       "stories": 4,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-27T12:02:05.384497+03:00",
+  "last_post_iso": "2026-12-27T12:45:54.805966+03:00",
   "last_breaking_iso": "2026-12-27T10:57:57.261548+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "DÜNYA",
   "recent_categories": [
     "GÜNDEM",
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
-  "last_music_style": "tech_synth",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -624,14 +631,14 @@
     "0830": 1798360264.1331024,
     "1815": 1798308989.176421,
     "0930": 1798363902.155207,
-    "0945": 1798278357.974766,
+    "0945": 1798364754.8076851,
     "breaking-20": 1798315313.74668,
     "1230": 1798288278.0179355,
     "breaking-22": 1798322512.42398,
     "1530": 1798299229.921978,
     "breaking-06": 1798351344.7655866,
     "breaking-08": 1798358514.7279663,
-    "breaking-10": 1798279315.3432045,
+    "breaking-10": 1798365738.8296607,
     "breaking-12": 1798286527.0302446,
     "breaking-14": 1798293720.9948385,
     "1715": 1798305382.9576955,
@@ -645,14 +652,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798191669.7,
-        "story"
-      ],
-      [
-        1798192347.2,
-        "feed"
-      ],
       [
         1798193165.2,
         "feed"
@@ -920,6 +919,10 @@
       [
         1798364314.1,
         "story"
+      ],
+      [
+        1798365193.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -930,7 +933,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798362125.4,
+      "ts": 1798365738.1,
       "usage": 33,
       "total": 100
     },
@@ -952,10 +955,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798278733.6,
-        "rekabet kurumu'ndan burger king, domino's ve starbucks'ın da aralarında olduğu 27 şirkete soruşturma"
-      ],
       [
         1798283378.2,
         "i̇stanbul, ankara ve i̇zmir'de 26 aralık 2026 güncel akaryakıt fiyatları belli oldu"
@@ -1027,6 +1026,10 @@
       [
         1798362847.4,
         "z kuşağı haftada dört veya beş gün ofise giderken şirketler beklentileri karşılamıyor"
+      ],
+      [
+        1798365193.6,
+        "kıbrıs'ta rum katliamlarında 40 yakınını yitiren hasan ergeç, 52 yıl önceki zulmü anlattı"
       ]
     ],
     "recent_variants": {
@@ -1056,12 +1059,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Borsa günü düşüşle kapattı",
-      "s": "Borsa İstanbul'da BIST 100 endeksi günü yüzde 0,19 değer kaybederek 11.073,51 puandan tamamladı.",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-25",
       "t": "Bakan Kurum’dan deprem bölgesi paylaşımı. Hak sahibi Gültürk: Geldik, kocaman bir şehir yapmışlar",
@@ -1356,6 +1353,13 @@
       "s": "Erzincan’daki Tercan Baraj Gölü’nde hava sıcaklığı sıfırın altında 20 dereceye kadar düştü. Dondurucu soğuğa rağmen yüzeydeki kalın buz tabakasını teknelerle kıran üreticiler, dünya pazarlarına ihraç edilen Türk somonunun yolculuğunu işte b",
       "c": "GÜNDEM",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Kıbrıs'ta Rum katliamlarında 40 yakınını yitiren Hasan Ergeç, 52 yıl önceki zulmü anlattı",
+      "s": "Kıbrıs'ta 52 yıl önce Rumlar tarafından gerçekleştirilen Muratağa, Sandallar ve Atlılar Katliamı'nda anne babası ve kardeşlerinin de aralarında bulunduğu 40 akrabasını kaybeden 71 yaşındaki Hasan Ergeç, o dönem yaşadıklarını anlattı. Olay t",
+      "c": "DÜNYA",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1391,8 +1395,8 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 59,
-      "other": 10
+      "publish": 66,
+      "other": 11
     }
   },
   "original_content": {
@@ -1506,7 +1510,9 @@
       "s:Hürriyet": 1,
       "s:CNN Türk": 2,
       "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1
+      "g:hükümete yakın": 1,
+      "s:Anadolu Ajansı": 1,
+      "g:kamu": 1
     }
   },
   "video_specials": {
@@ -2072,8 +2078,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 13,
-        "ikinci": 4
+        "onay": 14,
+        "ikinci": 5
       }
     },
     "yayinlar": [
@@ -2141,6 +2147,11 @@
         "gun": "2026-12-27",
         "grup": "story",
         "baslik": "Eksi 20 derecede buzu kırıp hasat ediyorlar: O ilden dünyaya ihraç ediliyor"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "Kıbrıs'ta Rum katliamlarında 40 yakınını yitiren Hasan Ergeç, 52 yıl önceki zulmü anlattı"
       }
     ],
     "listeler": [],
@@ -2174,10 +2185,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798278751.7,
-        "2225111131752211"
-      ],
       [
         1798283411.8,
         "2195489784386889"
@@ -2245,6 +2252,10 @@
       [
         1798362890.3,
         "1022637540459208"
+      ],
+      [
+        1798365236.8,
+        "1817938909317513"
       ]
     ]
   },
@@ -2363,6 +2374,10 @@
       ],
       [
         1798362896.3,
+        "ok"
+      ],
+      [
+        1798365243.7,
         "ok"
       ]
     ],
