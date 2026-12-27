@@ -1213,7 +1213,7 @@ def render_data_reel(render_fn, out_mp4: Path, *, data: dict, profile: str, synt
 # ==========================================================
 # Veri kaynakları (ücretsiz, anahtarsız)
 # ==========================================================
-def fetch_recent_quakes(hours: float = 24.0, min_mag: float = 3.0) -> tuple[list[dict], str]:
+def fetch_recent_quakes(hours: float = 24.0, min_mag: float = 4.0) -> tuple[list[dict], str]:
     """Türkiye ve çevresi depremleri. Önce AFAD, olmazsa USGS. Saatler TSİ. Dönen: (liste, kaynak notu)."""
     now = datetime.now(timezone.utc)
     start = now - timedelta(hours=hours)
