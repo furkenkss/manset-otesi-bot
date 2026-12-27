@@ -125,6 +125,13 @@ jobs:
       - name: Install dependencies
         run: bash .github/scripts/kurulum.sh  # takılan indirmeyi kesip yeniden dener
 
+      - name: Node (haber kartı videosu, opsiyonel)
+        # HyperFrames Node 22 ister; paketler yalnız kart videosu çizilirken kurulur (hf_kart.py), olmazsa eski video
+        continue-on-error: true
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
       - name: Determine mode
         id: meta
         env:
