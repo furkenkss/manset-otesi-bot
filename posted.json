@@ -332,16 +332,11 @@
     "https://www.yenisafak.com/gundem/son-dakika-gelismesi-vanin-muradiye-ilcesi-genel-hayata-etkili-afet-bolgesi-ilan-edildi-4886387",
     "https://www.dw.com/tr/i̇srail-de-protestolarda-şiddet-i̇ç-savaş-uyarısı/a-80300177?maca=tur-rss-tur-all-1495-rdf",
     "https://www.yenisafak.com/galeri/ekonomi/toki-kahramanmaras-kura-sonuclari-isim-listesi-2026-dulkadiroglu-onikisubat-elbistan-pazarcik-nurhak-goksun-afsin-konut-belirleme-kurasi-isim-sorgulama-ekrani-4886388",
-    "https://www.diken.com.tr/eskipazar-belediye-baskani-serkan-civa-bu-da-gecer-yahu/?utm_source=rss&utm_medium=rss&utm_campaign=eskipazar-belediye-baskani-serkan-civa-bu-da-gecer-yahu"
+    "https://www.diken.com.tr/eskipazar-belediye-baskani-serkan-civa-bu-da-gecer-yahu/?utm_source=rss&utm_medium=rss&utm_campaign=eskipazar-belediye-baskani-serkan-civa-bu-da-gecer-yahu",
+    "https://www.sozcu.com.tr/istanbul-da-korkutan-goruntu-deredeki-kopukler-cocuk-parkina-kadar-ulasti-p394080",
+    "https://www.sozcu.com.tr/istanbul-da-korkutan-goruntu-deredeki-kopukler-cocuk-parkina-kadar-ulasti-p394080"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "Van Muradiye’de okullara deprem tatili: Eğitime 4 gün ara verildi",
-      "sum": "Van'ın Muradiye ilçesinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle okullarda eğitime 4 gün ara verildi. Muradiye Kaymakamlığından yapılan duyuruya göre, ilçedeki okullar 28, 29, 30 ve 31 Aralık tarihlerinde tatil edildi. ",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "Diken",
@@ -479,6 +474,14 @@
       "title": "Eskipazar Belediye Başkanı Serkan Civa: Bu da geçer yahu",
       "sum": "Karabük'te yoksul bir ailenin evini ziyaret edip yardım götüren AKP'li Eskipazar Belediye Başkanı Serkan Civa, paylaşılan görüntülerdeki ifadeleri nedeniyle özür diledi. Civa X hesabından, \"Paylaşımlarımızı da yalnızca hayrı yaymak, iyilikl",
       "d": "2026-12-27"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sözcü",
+      "title": "Deliklikaya Mahallesi'ndeki derede oluşan yoğun köpük çocuk parkına ulaştı",
+      "title_orig": "İstanbul'da korkutan görüntü! Deredeki köpükler çocuk parkına kadar ulaştı",
+      "sum": "İstanbul'da fabrikaların bulunduğu bölgeden gelen atık suyun karıştığı derede yoğun köpük oluştu. Rüzgarın etkisiyle yayılan köpükler yürüyüş yollarına ve çocuk parkına kadar ulaştı. Mahalle sakinleri, atık su bırakan fabrikalar hakkında ar",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -543,20 +546,20 @@
     "2026-12-27": {
       "reels": 5,
       "posts": 5,
-      "stories": 5,
+      "stories": 6,
       "breaking": 3
     }
   },
   "last_post_iso": "2026-12-27T14:15:58.107034+03:00",
   "last_breaking_iso": "2026-12-27T13:46:18.100053+03:00",
-  "last_source": "Diken",
+  "last_source": "Sözcü",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "DÜNYA",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
@@ -612,7 +615,7 @@
     "1045": 1798368378.1019123,
     "1100": 1798369319.2179022,
     "1115": 1798370158.5410926,
-    "1145": 1798285588.1214163,
+    "1145": 1798371975.7309036,
     "0437": 1798346294.9570024,
     "1300": 1798290154.9364636,
     "0530": 1798349467.2319846,
@@ -651,14 +654,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798198191.4,
-        "feed"
-      ],
-      [
-        1798199491.2,
-        "story"
-      ],
       [
         1798202537.0,
         "feed"
@@ -922,6 +917,10 @@
       [
         1798370818.9,
         "feed"
+      ],
+      [
+        1798372491.0,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1058,12 +1057,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
-      "s": "Paylaşılan bilgilere göre, hayvan gen kaynakları için 563 milyon 340 bin 140 lira, tasarruflu tarımsal sulama sistemleri için 148 milyon 691 bin 494 lira ve kırsal kalkınma yatırımları için 197 milyon 883 bin 494 lira destek ödemesi yapılac",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-25",
       "t": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
@@ -1362,6 +1355,13 @@
       "s": "Karabük'te yoksul bir ailenin evini ziyaret edip yardım götüren AKP'li Eskipazar Belediye Başkanı Serkan Civa, paylaşılan görüntülerdeki ifadeleri nedeniyle özür diledi. Civa X hesabından, \"Paylaşımlarımızı da yalnızca hayrı yaymak, iyilikl",
       "c": "GÜNDEM",
       "src": "Diken"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Deliklikaya Mahallesi'ndeki derede oluşan yoğun köpük çocuk parkına ulaştı",
+      "s": "İstanbul'da fabrikaların bulunduğu bölgeden gelen atık suyun karıştığı derede yoğun köpük oluştu. Rüzgarın etkisiyle yayılan köpükler yürüyüş yollarına ve çocuk parkına kadar ulaştı. Mahalle sakinleri, atık su bırakan fabrikalar hakkında ar",
+      "c": "GÜNDEM",
+      "src": "Sözcü"
     }
   ],
   "meta_api_calls": {
@@ -1397,7 +1397,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 80,
+      "publish": 83,
       "other": 12
     }
   },
@@ -1517,7 +1517,8 @@
       "g:kamu": 1,
       "s:DW Türkçe": 1,
       "s:Diken": 1,
-      "g:muhalif": 1
+      "g:muhalif": 2,
+      "s:Sözcü": 1
     }
   },
   "video_specials": {
@@ -2094,8 +2095,9 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 17,
-        "ikinci": 8
+        "onay": 18,
+        "ikinci": 9,
+        "engel": 1
       }
     },
     "yayinlar": [
@@ -2183,6 +2185,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "Eskipazar Belediye Başkanı Serkan Civa: Bu da geçer yahu"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "story",
+        "baslik": "Deliklikaya Mahallesi'ndeki derede oluşan yoğun köpük çocuk parkına ulaştı"
       }
     ],
     "listeler": [],
