@@ -84,6 +84,7 @@ import facebook_reels
 import x_paylasim
 import silinen_esitle
 import post_reels
+import tema
 import dikey_kart
 import caption_label
 import selection_balance
@@ -3471,6 +3472,31 @@ def _skip_feed_turn() -> None:
     son_denetim.skip_turn()
 
 
+def _tema_text(caption: str) -> str:
+    """Özel gün çerçevesinin hassas haber denetimine bakacağı metin."""
+    a = son_denetim.current_article or {}
+    return f"{caption} {a.get('title', '')} {a.get('summary', '')}"
+
+
+def _tema_url(url: str, caption: str = "", default: Path | None = None) -> str:
+    """Özel gün teması (tema.py): görseli ve varsa 9:16 eşini temalayıp yeniden yükler. Tema yoksa adres aynen döner."""
+    local = _HOSTED_LOCAL_PATHS.get(url) or default
+    text = _tema_text(caption)
+    if not local or not tema.current(text):
+        return url
+    twin = post_reels.dikey(local)
+    if not tema.image(local, text) and not tema.done(local):
+        return url
+    if twin:
+        tema.image(twin, text)
+        post_reels.dikey_kaydet(local, twin)
+    try:
+        return upload_to_imgbb(Path(local))
+    except Exception as exc:  # tema yayını düşürmez
+        print(f"::warning::Temalı görsel yüklenemedi, temasız adresle devam: {str(exc)[:160]}")
+        return url
+
+
 def publish_feed_post(image_url: str, caption: str):
     if _publish_halted():
         print("Bu turda doğrulanmış yayın + soğuma var; yeni gönderi başlatılmıyor.")
@@ -3495,6 +3521,8 @@ def publish_feed_post(image_url: str, caption: str):
             caption = _board["caption"]
     except Exception as _be:
         print(f"Yönetim Kurulu (Post) yedek geçiş: {_be}")
+    image_url = _tema_url(image_url, caption, POST_IMAGE)
+    image_url = _tema_url(image_url, caption, POST_IMAGE)
     _reels = _kart_reels("post", [image_url], caption, POST_IMAGE)  # her tek Post Reels olarak çıkar
     if _reels is not None:
         return _reels
@@ -3568,6 +3596,7 @@ def publish_carousel_post(image_urls: list[str], caption: str, review_image: Pat
             caption = _cboard["caption"]
     except Exception as _cbe:
         print(f"Yönetim Kurulu (Carousel) yedek geçiş: {_cbe}")
+    image_urls = [_tema_url(u, caption) for u in image_urls]
     if _feed_paused():
         # Akış duraklatılmış: carousel atlanmaz, slaytlar sırayla gösterilen Reels olarak çıkar
         _reels = _kart_reels("carousel", image_urls[:10], account_guard.finalize_caption(caption))
@@ -3652,6 +3681,7 @@ def publish_story(image_url: str):
             return False
     except Exception as _sbe:
         print(f"Yönetim Kurulu (Story) yedek geçiş: {_sbe}")
+    image_url = _tema_url(image_url, "", STORY_IMAGE)
     if _final_gate("story", "", [image_url], STORY_IMAGE) is None:
         return False
     target_url = image_url
@@ -3705,6 +3735,13 @@ def publish_reel(video_url: str, caption: str, kart: tuple | None = None, cover:
         cover_file = post_reels.cover(_HOSTED_LOCAL_PATHS.get(kart[1][0]) or kart[2], REEL_COVER) if kart[1] else None
     else:
         cover_file = kapak.build(OUTPUT_REEL, REEL_COVER, profile="news", **cover) if cover else None
+    if not kart:  # özel gün çerçevesi; karttan üretilen videoda kartlar zaten temalı
+        _text = _tema_text(caption or "")
+        if caption is not None and GITHUB_REPOSITORY and (tema.video(OUTPUT_REEL, _text) or tema.done(OUTPUT_REEL)):
+            video_url = publish_media(OUTPUT_REEL, GITHUB_REPOSITORY)
+            time.sleep(15)
+            if cover_file:
+                tema.image(cover_file, _text)
     caption = _final_gate(kart[0], caption, kart[1], kart[2]) if kart else _final_gate("reel", caption, **({"cover": cover_file} if cover_file else {}))
     if caption is None:
         return False
