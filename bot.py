@@ -3999,7 +3999,9 @@ def maybe_send_daily_report(data: dict, now_tr: datetime) -> None:
         data["daily_report_sent"] = y_key
         return
     done = (data.get("special_days") or {}).get(y_key, [])
-    missed = [s for s in DAILY_EXPECTED_SPECIALS if s not in done]
+    y = now_tr - timedelta(days=1)
+    closed = y.weekday() >= 5 or (y.month, y.day) == (1, 1)  # piyasa kapalıyken kart zaten çıkmaz (piyasa.py)
+    missed = [s for s in DAILY_EXPECTED_SPECIALS if s not in done and not (closed and s.startswith("markets_"))]
     lines = [
         f"Tarih: {y_key}",
         f"Reels: {counts.get('reels', 0)} • Post: {counts.get('posts', 0)} • Story: {counts.get('stories', 0)} • Son dakika: {counts.get('breaking', 0)}",
