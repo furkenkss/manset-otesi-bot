@@ -314,17 +314,11 @@
     "https://www.dunya.com/ekonomi/elektrik-faturalarinda-yeni-donem-1-ocakta-basliyor-820-tl-siniri-uygulanacak-haberi-852316",
     "https://www.ekonomim.com/foto-galeri/ekonomi/2027-sonunda-enflasyon-ve-dolartl-ne-olacak-ekonomistlerin-beklentileri-belli-oldu-galeri-940051",
     "https://www.hurriyet.com.tr/gundem/saganak-kuvvetli-ruzgar-ve-kar-geliyor-5-ile-sari-kodlu-uyari-43428371",
-    "https://www.cnnturk.com/turkiye/bakan-kurum-duyurdu-vanda-hasar-tespit-calismalari-tamamlandi-3514076"
+    "https://www.cnnturk.com/turkiye/bakan-kurum-duyurdu-vanda-hasar-tespit-calismalari-tamamlandi-3514076",
+    "https://www.ekonomim.com/foto-galeri/ekonomi/300-bin-tl-ihtiyac-kredisinin-geri-odemesi-ne-kadar-oldu-iste-banka-banka-guncel-oranlar-galeri-940059",
+    "https://www.ekonomim.com/ekonomi/yilbasina-gunler-kala-kokina-fiyatlari-artti-demeti-cep-yakiyor-haberi-940063"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sabah",
-      "title": "Kemal Kılıçdaroğlu’ndan Özgür Özel’e arınma mesajı: İradeyi satın alanlar partiden tasfiye edilecek",
-      "title_orig": "Kemal Kılıçdaroğlu’ndan Özgür Özel’e arınma mesajı: İradeyi satın alanlar partiden tasfiye edilecek!",
-      "sum": "Mutlak butlan davası sonrası görevine iade edilen CHP Genel Başkanı Kemal Kılıçdaroğlu, Adana İl Başkanlığı'ndaki toplantıda açıklamalarda bulundu. Kılıçdaroğlu, partinin kirliliklerden arınması gerektiğini belirterek iradeyi satın alan güç",
-      "d": "2026-12-26"
-    },
     {
       "category": "DÜNYA",
       "source": "Hürriyet",
@@ -466,6 +460,13 @@
       "title": "Bakan Kurum duyurdu: Van'da hasar tespit çalışmaları tamamlandı",
       "sum": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından hasar tespit çalışmalarının bittiğini duyurdu. Kurum, 19 bin 403 bağımsız bölümün incelendiğini ve ağırlıklı olarak kırs",
       "d": "2026-12-27"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor",
+      "sum": "Yılbaşına sayılı günler kala kokinaya olan talep artarken, demet fiyatları da yükselişe geçti. Geçen yıl 200 ila 400 lira arasında satılan kokinanın fiyatı bu yıl 300 ila 500 lira aralığında değişiyor. Çiçekçi Ender Selvi, piyasada kokina m",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -530,21 +531,21 @@
     "2026-12-27": {
       "reels": 2,
       "posts": 3,
-      "stories": 2,
+      "stories": 3,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-27T10:32:10.095494+03:00",
   "last_breaking_iso": "2026-12-27T10:57:57.261548+03:00",
-  "last_source": "CNN Türk",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -613,7 +614,7 @@
     "0700": 1798354876.424457,
     "1700": 1798304516.8146315,
     "1745": 1798307151.4350796,
-    "0815": 1798273011.572248,
+    "0815": 1798359381.2831736,
     "breaking-18": 1798308120.1741378,
     "0830": 1798273861.4242923,
     "1815": 1798308989.176421,
@@ -639,10 +640,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798186814.7,
-        "story"
-      ],
       [
         1798189652.5,
         "feed"
@@ -906,6 +903,10 @@
       [
         1798358409.7,
         "story"
+      ],
+      [
+        1798359667.3,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1042,12 +1043,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Dışişleri Bakanlığından Şam’daki bombalı saldırıya kınama",
-      "s": "Dışişleri Bakanlığı, Suriye'nin başkenti Şam'da 24 Aralık'ta gerçekleştirilen bombalı saldırıyı en güçlü şekilde kınadı. Bakanlık açıklamasında, saldırıda hayatını kaybedenlere başsağlığı, yaralılara acil şifalar dilerken Türkiye'nin Suriye",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-25",
       "t": "Adreslere baskın yapıldı... Ankara'da 'kaçak sigara' operasyonu: 4 gözaltı",
@@ -1341,6 +1336,12 @@
       "t": "Bakan Kurum duyurdu: Van'da hasar tespit çalışmaları tamamlandı",
       "s": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından hasar tespit çalışmalarının bittiğini duyurdu. Kurum, 19 bin 403 bağımsız bölümün incelendiğini ve ağırlıklı olarak kırs",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor",
+      "s": "Yılbaşına sayılı günler kala kokinaya olan talep artarken, demet fiyatları da yükselişe geçti. Geçen yıl 200 ila 400 lira arasında satılan kokinanın fiyatı bu yıl 300 ila 500 lira aralığında değişiyor. Çiçekçi Ender Selvi, piyasada kokina m",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1376,7 +1377,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 41,
+      "publish": 44,
       "other": 9
     }
   },
@@ -1485,8 +1486,8 @@
       "s:NTV": 1,
       "g:ana akım": 4,
       "s:Milliyet": 1,
-      "s:Ekonomim": 2,
-      "g:ekonomi": 3,
+      "s:Ekonomim": 3,
+      "g:ekonomi": 4,
       "s:Dünya": 1,
       "s:Hürriyet": 1,
       "s:CNN Türk": 1
@@ -2055,7 +2056,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 9
+        "onay": 10,
+        "ikinci": 1
       }
     },
     "yayinlar": [
@@ -2103,6 +2105,11 @@
         "gun": "2026-12-27",
         "grup": "story",
         "baslik": "Bakan Kurum duyurdu: Van'da hasar tespit çalışmaları tamamlandı"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "story",
+        "baslik": "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor"
       }
     ],
     "listeler": [],
