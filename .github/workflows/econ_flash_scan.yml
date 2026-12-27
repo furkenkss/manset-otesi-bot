@@ -30,7 +30,7 @@ jobs:
   scan:
     concurrency:
       group: econ-flash-scan
-      cancel-in-progress: true
+      cancel-in-progress: false  # yarıda iptal GitHub'da "iptal edildi" e-postası üretiyordu; tarama kısa sürer
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
