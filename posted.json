@@ -340,16 +340,10 @@
     "https://www.cumhuriyet.com.tr/dunya/guney-kibris-ta-korkutan-grip-ve-covid-19-yogunlugu-hastaneler-alarma-gecti-2568440",
     "https://www.sozcu.com.tr/mustehcenlikten-gozaltina-alinan-fenomen-zelal-in-ifadesi-ortaya-cikti-p394096",
     "https://www.sabah.com.tr/dunya/fransiz-rapci-tiakolanin-konseri-faciaya-donustu-en-az-10-kisi-hayatini-kaybetti-cok-sayida-yarali-var-7730540",
-    "https://www.yenisafak.com/gundem/ak-partide-yilin-son-myksi-emekli-maasi-s-400-ve-made-in-eu-masada-4886446"
+    "https://www.yenisafak.com/gundem/ak-partide-yilin-son-myksi-emekli-maasi-s-400-ve-made-in-eu-masada-4886446",
+    "https://www.trthaber.com/haber/kultur-sanat/bir-dava-adami-mehmet-akif-ersoy-968017.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Milliyet",
-      "title": "Ömer Çelik Çad'daki Boko Haram saldırısını kınadı",
-      "sum": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Çad'da terör örgütü Boko Haram'ın düzenlediği saldırıyı kınadı. Çelik sosyal medya hesabından yaptığı açıklamada \"Çad Gölü bölgesinde Boko Haram terör örgütünün gerçekleştirdiği ",
-      "d": "2026-12-26"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -489,6 +483,13 @@
       "title": "AK Parti’de yılın son MYK’sı: Emekli maaşı S-400 ve Made in Eu masada",
       "sum": "AK Parti'nin 2026 yılındaki son Merkez Yürütme Kurulu toplantısı Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığında gerçekleştirilecek. Toplantıda yeni yılda hayata geçirilmesi beklenen emekli maaşı düzenlemesi, Terörsüz Türkiye süreci ve Avr",
       "d": "2026-12-27"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "TRT Haber",
+      "title": "Bir dava adamı: Mehmet Akif Ersoy",
+      "sum": "İstiklal Marşı'nın yazarı Mehmet Akif Ersoy, vefatının 90. yılında çeşitli etkinliklerle anılıyor. 20 Aralık 1873'te İstanbul'un Fatih ilçesinde doğan Ersoy; veteriner hekimlik, öğretmenlik, gazetecilik ve milletvekilliği yaptı. Toplumun so",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -553,20 +554,20 @@
     "2026-12-27": {
       "reels": 7,
       "posts": 6,
-      "stories": 7,
+      "stories": 8,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-27T16:46:20.047151+03:00",
   "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
-  "last_source": "Yeni Şafak",
+  "last_source": "TRT Haber",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
@@ -628,7 +629,7 @@
     "0530": 1798349467.2319846,
     "1330": 1798378298.8089967,
     "1345": 1798379180.048519,
-    "1415": 1798294579.3222106,
+    "1415": 1798380978.477326,
     "1500": 1798297274.1246738,
     "1545": 1798300008.6482959,
     "breaking-16": 1798300922.0569723,
@@ -661,10 +662,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798208376.6,
-        "story"
-      ],
       [
         1798211184.8,
         "feed"
@@ -936,6 +933,10 @@
       [
         1798379884.9,
         "feed"
+      ],
+      [
+        1798381470.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1072,12 +1073,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Endonezya'da 5,5 büyüklüğünde deprem",
-      "s": "Endonezya'nın Sulawesi Adası açıklarındaki Minahasa bölgesinde 5,5 büyüklüğünde deprem meydana geldi. İlk belirlemelere göre olayda can kaybı veya yaralanma yaşanmadı. Bölgede artçı sarsıntılar devam ediyor.",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-26",
       "t": "9 kişi ve 11 kuruluşun mal varlığı donduruldu",
@@ -1382,6 +1377,13 @@
       "s": "AK Parti'nin 2026 yılındaki son Merkez Yürütme Kurulu toplantısı Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığında gerçekleştirilecek. Toplantıda yeni yılda hayata geçirilmesi beklenen emekli maaşı düzenlemesi, Terörsüz Türkiye süreci ve Avr",
       "c": "GÜNDEM",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Bir dava adamı: Mehmet Akif Ersoy",
+      "s": "İstiklal Marşı'nın yazarı Mehmet Akif Ersoy, vefatının 90. yılında çeşitli etkinliklerle anılıyor. 20 Aralık 1873'te İstanbul'un Fatih ilçesinde doğan Ersoy; veteriner hekimlik, öğretmenlik, gazetecilik ve milletvekilliği yaptı. Toplumun so",
+      "c": "GÜNDEM",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1417,7 +1419,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 107,
+      "publish": 110,
       "other": 14
     }
   },
@@ -1534,12 +1536,13 @@
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 4,
       "s:Anadolu Ajansı": 2,
-      "g:kamu": 2,
+      "g:kamu": 3,
       "s:DW Türkçe": 1,
       "s:Diken": 1,
       "g:muhalif": 3,
       "s:Sözcü": 2,
-      "s:Sabah": 1
+      "s:Sabah": 1,
+      "s:TRT Haber": 1
     }
   },
   "video_specials": {
@@ -2138,8 +2141,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 23,
-        "ikinci": 14,
+        "onay": 24,
+        "ikinci": 15,
         "engel": 1
       }
     },
@@ -2258,6 +2261,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "AK Parti’de yılın son MYK’sı: Emekli maaşı S-400 ve Made in Eu masada"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "story",
+        "baslik": "Bir dava adamı: Mehmet Akif Ersoy"
       }
     ],
     "listeler": [],
