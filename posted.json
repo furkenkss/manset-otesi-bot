@@ -319,16 +319,11 @@
     "https://www.ekonomim.com/ekonomi/yilbasina-gunler-kala-kokina-fiyatlari-artti-demeti-cep-yakiyor-haberi-940063",
     "https://www.cnnturk.com/video/turkiye/okul-saldirilarina-karsi-yeni-plan-ogrencilere-3-asamali-takip-sistemi-geliyor-3514094",
     "https://www.yenisafak.com/gundem/ak-parti-izmir-buyuksehir-belediye-baskani-cemil-tugaydan-secim-iddialarina-sert-tepki-alnini-karislarim-4886393",
-    "https://www.dunya.com/gundem/z-kusagi-ofise-gitmek-istemiyor-mu-iste-sirketlerin-yaptigi-5-buyuk-hata-haberi-852328"
+    "https://www.dunya.com/gundem/z-kusagi-ofise-gitmek-istemiyor-mu-iste-sirketlerin-yaptigi-5-buyuk-hata-haberi-852328",
+    "https://www.yenisafak.com/video/gundem/cemil-tugay-ozgur-ozele-ates-puskurdu-terbiyesizligin-de-bir-siniri-vardir-4886402",
+    "https://www.yenisafak.com/galeri/gundem/eksi-20-derecede-buzu-kirip-hasat-ediyorlar-o-ilden-dunyaya-ihrac-ediliyor-4886389"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "TRT Haber",
-      "title": "Zehir ticaretinde 'hava yolu' denemesi polise takıldı",
-      "sum": "Yapılan aramalarda 536 gram sentetik uyuşturucu, 1 hassas terazi, kurusıkı tabanca, mühimmat ve bir güvercinin sırtında 9 gram sentetik uyuşturucu ele geçirildi. Gözaltına alınan şüphelinin emniyetteki işlemleri sürüyor.",
-      "d": "2026-12-26"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "DonanımHaber",
@@ -470,6 +465,13 @@
       "title_orig": "Z kuşağı ofise gitmek istemiyor mu? İşte şirketlerin yaptığı 5 büyük hata",
       "sum": "Z kuşağı çalışanların yarısından fazlası haftada dört veya beş gün ofiste zaman geçiriyor. Şirketlerin oyun odaları ve spor salonları gibi sunduğu imkanlar gençlerin asıl beklentilerini karşılamakta yetersiz kalıyor. İşverenler genç çalışan",
       "d": "2026-12-27"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Eksi 20 derecede buzu kırıp hasat ediyorlar: O ilden dünyaya ihraç ediliyor",
+      "sum": "Erzincan’daki Tercan Baraj Gölü’nde hava sıcaklığı sıfırın altında 20 dereceye kadar düştü. Dondurucu soğuğa rağmen yüzeydeki kalın buz tabakasını teknelerle kıran üreticiler, dünya pazarlarına ihraç edilen Türk somonunun yolculuğunu işte b",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -534,21 +536,21 @@
     "2026-12-27": {
       "reels": 3,
       "posts": 4,
-      "stories": 3,
+      "stories": 4,
       "breaking": 2
     }
   },
   "last_post_iso": "2026-12-27T12:02:05.384497+03:00",
   "last_breaking_iso": "2026-12-27T10:57:57.261548+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "zoom_in",
@@ -621,7 +623,7 @@
     "breaking-18": 1798308120.1741378,
     "0830": 1798360264.1331024,
     "1815": 1798308989.176421,
-    "0930": 1798277507.4999099,
+    "0930": 1798363902.155207,
     "0945": 1798278357.974766,
     "breaking-20": 1798315313.74668,
     "1230": 1798288278.0179355,
@@ -914,6 +916,10 @@
       [
         1798362847.4,
         "feed"
+      ],
+      [
+        1798364314.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1050,12 +1056,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Beykoz Belediyesi davası: Alaattin Köseler ve 3 kişinin tutukluluğunun devamına karar verildi",
-      "s": "Beykoz Belediyesi davasında, Beykoz Belediye Başkanı Alaattin Köseler'in ve dört kişinin tutukluluğunun devamına karar verildi.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-25",
       "t": "Borsa günü düşüşle kapattı",
@@ -1349,6 +1349,13 @@
       "t": "Z kuşağı haftada dört veya beş gün ofise giderken şirketler beklentileri karşılamıyor",
       "s": "Z kuşağı çalışanların yarısından fazlası haftada dört veya beş gün ofiste zaman geçiriyor. Şirketlerin oyun odaları ve spor salonları gibi sunduğu imkanlar gençlerin asıl beklentilerini karşılamakta yetersiz kalıyor. İşverenler genç çalışan",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Eksi 20 derecede buzu kırıp hasat ediyorlar: O ilden dünyaya ihraç ediliyor",
+      "s": "Erzincan’daki Tercan Baraj Gölü’nde hava sıcaklığı sıfırın altında 20 dereceye kadar düştü. Dondurucu soğuğa rağmen yüzeydeki kalın buz tabakasını teknelerle kıran üreticiler, dünya pazarlarına ihraç edilen Türk somonunun yolculuğunu işte b",
+      "c": "GÜNDEM",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1384,7 +1391,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 56,
+      "publish": 59,
       "other": 10
     }
   },
@@ -1497,7 +1504,9 @@
       "g:ekonomi": 5,
       "s:Dünya": 2,
       "s:Hürriyet": 1,
-      "s:CNN Türk": 2
+      "s:CNN Türk": 2,
+      "s:Yeni Şafak": 1,
+      "g:hükümete yakın": 1
     }
   },
   "video_specials": {
@@ -2063,8 +2072,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 12,
-        "ikinci": 3
+        "onay": 13,
+        "ikinci": 4
       }
     },
     "yayinlar": [
@@ -2127,6 +2136,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "Z kuşağı haftada dört veya beş gün ofise giderken şirketler beklentileri karşılamıyor"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "story",
+        "baslik": "Eksi 20 derecede buzu kırıp hasat ediyorlar: O ilden dünyaya ihraç ediliyor"
       }
     ],
     "listeler": [],
