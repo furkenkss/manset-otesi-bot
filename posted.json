@@ -306,7 +306,8 @@
     "https://www.yenisafak.com/galeri/gundem/elazigda-korkunc-olay-uzerine-bahce-duvari-yikildi-4886301",
     "https://www.ntv.com.tr/turkiye/denize-dusen-bebegin-pesine-buz-gibi-suya-atladi-1757404",
     "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogandan-turkan-bebek-paylasimi-7827494",
-    "https://www.milliyet.com.tr/dunya/omer-celik-caddaki-boko-haram-saldirisini-kinadi-7827489"
+    "https://www.milliyet.com.tr/dunya/omer-celik-caddaki-boko-haram-saldirisini-kinadi-7827489",
+    "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-izmirde-konustu-yeni-donemin-kapilari-acildi-7827542"
   ],
   "today_items": [
     {
@@ -577,14 +578,14 @@
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
-  "daily_report_sent": "2026-12-25",
+  "daily_report_sent": "2026-12-26",
   "run_slots": {
     "1900": 1798311733.78568,
     "1930": 1798313519.34058,
     "2010": 1798315881.5417433,
     "2045": 1798317977.1929564,
     "2105": 1798319161.4369445,
-    "breaking-04": 1798257715.8909543,
+    "breaking-04": 1798344119.065081,
     "0620": 1798266080.3823888,
     "1045": 1798281974.6624475,
     "1100": 1798282933.9258103,
@@ -893,7 +894,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798333597.4,
+      "ts": 1798344118.6,
       "usage": 33,
       "total": 100
     },
@@ -1362,7 +1363,7 @@
     },
     "2026-12-27": {
       "publish": 6,
-      "other": 5
+      "other": 6
     }
   },
   "original_content": {
