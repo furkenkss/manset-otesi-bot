@@ -334,16 +334,10 @@
     "https://www.yenisafak.com/galeri/ekonomi/toki-kahramanmaras-kura-sonuclari-isim-listesi-2026-dulkadiroglu-onikisubat-elbistan-pazarcik-nurhak-goksun-afsin-konut-belirleme-kurasi-isim-sorgulama-ekrani-4886388",
     "https://www.diken.com.tr/eskipazar-belediye-baskani-serkan-civa-bu-da-gecer-yahu/?utm_source=rss&utm_medium=rss&utm_campaign=eskipazar-belediye-baskani-serkan-civa-bu-da-gecer-yahu",
     "https://www.sozcu.com.tr/istanbul-da-korkutan-goruntu-deredeki-kopukler-cocuk-parkina-kadar-ulasti-p394080",
-    "https://www.sozcu.com.tr/istanbul-da-korkutan-goruntu-deredeki-kopukler-cocuk-parkina-kadar-ulasti-p394080"
+    "https://www.sozcu.com.tr/istanbul-da-korkutan-goruntu-deredeki-kopukler-cocuk-parkina-kadar-ulasti-p394080",
+    "https://www.cnnturk.com/ekonomi/bakan-kurum-detaylari-acikladi-yarisi-bizden-kampanyasi-izmirde-3514167"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Diken",
-      "title": "Elazığ'da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı",
-      "sum": "Elazığ'daki bir ortaokulda görevli öğretmen, sınıfa silah getirip öğrencileri tehdit ettiği iddiaları üzerine İl Milli Eğitim Müdürlüğü tarafından açığa alındı. Öğretmen hakkında adli ve idari soruşturma başlatılırken, jandarma ekipleri evi",
-      "d": "2026-12-26"
-    },
     {
       "category": "DÜNYA",
       "source": "Cumhuriyet",
@@ -482,6 +476,13 @@
       "title_orig": "İstanbul'da korkutan görüntü! Deredeki köpükler çocuk parkına kadar ulaştı",
       "sum": "İstanbul'da fabrikaların bulunduğu bölgeden gelen atık suyun karıştığı derede yoğun köpük oluştu. Rüzgarın etkisiyle yayılan köpükler yürüyüş yollarına ve çocuk parkına kadar ulaştı. Mahalle sakinleri, atık su bırakan fabrikalar hakkında ar",
       "d": "2026-12-27"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "CNN Türk",
+      "title": "Bakan Kurum detayları açıkladı: \"Yarısı Bizden\" kampanyası İzmir'de",
+      "sum": "Kentsel dönüşümü hızlandırmak amacıyla hazırlanan \"Yarısı Bizden\" kampanyası İzmir'de de başlatıldı ve karar Resmi Gazete'de yayımlandı. İzmir'de bir konut için hibe, kredi ve taşınma yardımını içeren toplam 1 milyon 875 bin TL, bir iş yeri",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -547,18 +548,18 @@
       "reels": 5,
       "posts": 5,
       "stories": 6,
-      "breaking": 3
+      "breaking": 4
     }
   },
   "last_post_iso": "2026-12-27T14:15:58.107034+03:00",
-  "last_breaking_iso": "2026-12-27T13:46:18.100053+03:00",
-  "last_source": "Sözcü",
+  "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
+  "last_source": "CNN Türk",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "DÜNYA",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM"
   ],
@@ -642,7 +643,7 @@
     "breaking-06": 1798351344.7655866,
     "breaking-08": 1798358514.7279663,
     "breaking-10": 1798365738.8296607,
-    "breaking-12": 1798286527.0302446,
+    "breaking-12": 1798372917.9482763,
     "breaking-14": 1798293720.9948385,
     "1715": 1798305382.9576955,
     "0730": 1798356730.0971665,
@@ -921,6 +922,10 @@
       [
         1798372491.0,
         "story"
+      ],
+      [
+        1798373144.9,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1057,12 +1062,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
-      "s": "Tüketicinin Korunması Hakkında Kanun kapsamındaki idari para cezaları yeniden değerleme oranında artırılarak Ticaret Bakanlığının tebliğleriyle 1 Ocak 2027'den itibaren geçerli olmak üzere Resmi Gazete'de yayımlandı. Kanun ihlalleri, sözleş",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-25",
       "t": "Mersin'de 4 kişilik aile evde ölü bulundu",
@@ -1362,6 +1361,13 @@
       "s": "İstanbul'da fabrikaların bulunduğu bölgeden gelen atık suyun karıştığı derede yoğun köpük oluştu. Rüzgarın etkisiyle yayılan köpükler yürüyüş yollarına ve çocuk parkına kadar ulaştı. Mahalle sakinleri, atık su bırakan fabrikalar hakkında ar",
       "c": "GÜNDEM",
       "src": "Sözcü"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Bakan Kurum detayları açıkladı: \"Yarısı Bizden\" kampanyası İzmir'de",
+      "s": "Kentsel dönüşümü hızlandırmak amacıyla hazırlanan \"Yarısı Bizden\" kampanyası İzmir'de de başlatıldı ve karar Resmi Gazete'de yayımlandı. İzmir'de bir konut için hibe, kredi ve taşınma yardımını içeren toplam 1 milyon 875 bin TL, bir iş yeri",
+      "c": "GÜNDEM",
+      "src": "CNN Türk"
     }
   ],
   "meta_api_calls": {
@@ -1397,7 +1403,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 83,
+      "publish": 86,
       "other": 12
     }
   },
@@ -1504,13 +1510,13 @@
     },
     "2026-12-27": {
       "s:NTV": 1,
-      "g:ana akım": 6,
+      "g:ana akım": 7,
       "s:Milliyet": 1,
       "s:Ekonomim": 3,
       "g:ekonomi": 5,
       "s:Dünya": 2,
       "s:Hürriyet": 1,
-      "s:CNN Türk": 2,
+      "s:CNN Türk": 3,
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
       "s:Anadolu Ajansı": 1,
@@ -2095,8 +2101,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 18,
-        "ikinci": 9,
+        "onay": 19,
+        "ikinci": 10,
         "engel": 1
       }
     },
@@ -2190,6 +2196,11 @@
         "gun": "2026-12-27",
         "grup": "story",
         "baslik": "Deliklikaya Mahallesi'ndeki derede oluşan yoğun köpük çocuk parkına ulaştı"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "story",
+        "baslik": "Bakan Kurum detayları açıkladı: \"Yarısı Bizden\" kampanyası İzmir'de"
       }
     ],
     "listeler": [],
