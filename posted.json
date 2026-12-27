@@ -330,17 +330,10 @@
     "https://www.sabah.com.tr/gundem/2026/12/27/muradiye-afet-bolgesi-ilan-edildi",
     "https://www.ekonomim.com/gundem/vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-haberi-940070",
     "https://www.yenisafak.com/gundem/son-dakika-gelismesi-vanin-muradiye-ilcesi-genel-hayata-etkili-afet-bolgesi-ilan-edildi-4886387",
-    "https://www.dw.com/tr/i̇srail-de-protestolarda-şiddet-i̇ç-savaş-uyarısı/a-80300177?maca=tur-rss-tur-all-1495-rdf"
+    "https://www.dw.com/tr/i̇srail-de-protestolarda-şiddet-i̇ç-savaş-uyarısı/a-80300177?maca=tur-rss-tur-all-1495-rdf",
+    "https://www.yenisafak.com/galeri/ekonomi/toki-kahramanmaras-kura-sonuclari-isim-listesi-2026-dulkadiroglu-onikisubat-elbistan-pazarcik-nurhak-goksun-afsin-konut-belirleme-kurasi-isim-sorgulama-ekrani-4886388"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Bloomberg HT",
-      "title": "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
-      "sum": "Tarım ve Orman Bakanlığı Hayvancılık Genel Müdürlüğü, çiğ süt alım satımında kullanılan iki tip sözleşmeyi güncelledi. 20 Aralık'tan itibaren geçerli olan yeni sözleşmelerde üreticinin eline geçecek net fiyat açıkça yazılacak ve sözleşmeler",
-      "d": "2026-12-26",
-      "seri": true
-    },
     {
       "category": "GÜNDEM",
       "source": "Medyascope",
@@ -479,6 +472,13 @@
       "title": "İsrail'de protestolarda şiddet: İç savaş uyarısı",
       "sum": "İsrail'de eski Başbakan Benyamin Netanyahu'nun destekçilerinin yeni hükümete karşı düzenlediği protestolar üçüncü haftasında da şiddet olaylarına sahne oldu. Tel Aviv'deki gösterilerde göstericiler polisle çatıştı, yolları kapattı ve bir po",
       "d": "2026-12-27"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "TOKİ Kahramanmaraş kura sonuçları isim listesi 2026: Dulkadiroğlu, Onikişubat, Elbistan, Pazarcık, Nurhak, Göksun, Afşin konut belirleme kurası isim sorgulama ekranı",
+      "sum": "Toplam 7 bin 664 hak sahibinin daire yerlerinin belirleneceği kura çekilişi 28 Aralık 2026 Pazartesi günü saat 13.30'da gerçekleştiriliyor ve TOKİ'nin YouTube hesabından canlı yayınlanıyor. Hak sahipleri gayrimenkul satış sözleşmelerini ilç",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -542,22 +542,22 @@
     },
     "2026-12-27": {
       "reels": 4,
-      "posts": 4,
+      "posts": 5,
       "stories": 5,
       "breaking": 3
     }
   },
-  "last_post_iso": "2026-12-27T12:45:54.805966+03:00",
+  "last_post_iso": "2026-12-27T14:01:59.216225+03:00",
   "last_breaking_iso": "2026-12-27T13:46:18.100053+03:00",
-  "last_source": "DW Türkçe",
-  "last_category": "DÜNYA",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
-    "DÜNYA"
+    "DÜNYA",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -610,7 +610,7 @@
     "breaking-04": 1798344119.065081,
     "0620": 1798352497.6591613,
     "1045": 1798368378.1019123,
-    "1100": 1798282933.9258103,
+    "1100": 1798369319.2179022,
     "1115": 1798283782.1706111,
     "1145": 1798285588.1214163,
     "0437": 1798346294.9570024,
@@ -919,6 +919,10 @@
       [
         1798368685.2,
         "story"
+      ],
+      [
+        1798369703.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1026,16 +1030,20 @@
       [
         1798365193.6,
         "kıbrıs'ta rum katliamlarında 40 yakınını yitiren hasan ergeç, 52 yıl önceki zulmü anlattı"
+      ],
+      [
+        1798369703.3,
+        "toki̇ kahramanmaraş kura sonuçları isim listesi 2026: dulkadiroğlu, onikişubat, elbistan, pazarcık, nurhak, göksun, afşin konut belirleme kurası isim sorgulama "
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1055,12 +1063,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Üç şirket daha temerrüde düştü",
-      "s": "Merkezi Kayıt Kuruluşu, Bulls Yatırım Menkul Değerler, Kayatur Filo Kiralama ve Uşak Seramik'in ihraç ettiği borçlanma araçlarına ilişkin ödemelerin gerçekleştirilemediğini duyurdu. Üç şirket daha temerrüde düştü.",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-25",
       "t": "Fizikçiler dünyanın en küçük yılbaşı ağacını üretti: Kuantum fiziğiyle aydınlanıyor",
@@ -1357,6 +1359,13 @@
       "s": "İsrail'de eski Başbakan Benyamin Netanyahu'nun destekçilerinin yeni hükümete karşı düzenlediği protestolar üçüncü haftasında da şiddet olaylarına sahne oldu. Tel Aviv'deki gösterilerde göstericiler polisle çatıştı, yolları kapattı ve bir po",
       "c": "DÜNYA",
       "src": "DW Türkçe"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "TOKİ Kahramanmaraş kura sonuçları isim listesi 2026: Dulkadiroğlu, Onikişubat, Elbistan, Pazarcık, Nurhak, Göksun, Afşin konut belirleme kurası isim sorgulama ekranı",
+      "s": "Toplam 7 bin 664 hak sahibinin daire yerlerinin belirleneceği kura çekilişi 28 Aralık 2026 Pazartesi günü saat 13.30'da gerçekleştiriliyor ve TOKİ'nin YouTube hesabından canlı yayınlanıyor. Hak sahipleri gayrimenkul satış sözleşmelerini ilç",
+      "c": "EKONOMİ",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1392,7 +1401,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 69,
+      "publish": 74,
       "other": 11
     }
   },
@@ -1506,8 +1515,8 @@
       "s:Dünya": 2,
       "s:Hürriyet": 1,
       "s:CNN Türk": 2,
-      "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1,
+      "s:Yeni Şafak": 2,
+      "g:hükümete yakın": 2,
       "s:Anadolu Ajansı": 1,
       "g:kamu": 1,
       "s:DW Türkçe": 1
@@ -1982,6 +1991,16 @@
       "author": "Dave Hoefler",
       "license": "Unsplash Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://unsplash.com/license"
+    },
+    {
+      "at": "2026-12-27T11:08:31Z",
+      "context": "TOKİ Kahramanmaraş kura sonuçları isim listesi 2026: Dulkadiroğlu, Onikişubat, Elbistan, P",
+      "provider": "pixabay",
+      "id": "198888",
+      "page_url": "https://pixabay.com/videos/id-198888/",
+      "author": "Roque_dg",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2028,7 +2047,8 @@
     "unsplash:eqd0f78u9nI",
     "pixabay:12564",
     "pixabay:138317",
-    "unsplash:llEjCH71E9o"
+    "unsplash:llEjCH71E9o",
+    "pixabay:198888"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2076,8 +2096,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 15,
-        "ikinci": 6
+        "onay": 16,
+        "ikinci": 7
       }
     },
     "yayinlar": [
@@ -2155,6 +2175,11 @@
         "gun": "2026-12-27",
         "grup": "story",
         "baslik": "İsrail'de protestolarda şiddet: İç savaş uyarısı"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "TOKİ Kahramanmaraş kura sonuçları isim listesi 2026: Dulkadiroğlu, Onikişubat, Elbistan, Pazarcık, Nurhak, Göksun, Afşin konut belirleme kur"
       }
     ],
     "listeler": [],
@@ -2259,6 +2284,10 @@
       [
         1798365236.8,
         "1817938909317513"
+      ],
+      [
+        1798369745.2,
+        "1824133165341909"
       ]
     ]
   },
@@ -2381,6 +2410,10 @@
       ],
       [
         1798365243.7,
+        "ok"
+      ],
+      [
+        1798369755.4,
         "ok"
       ]
     ],
