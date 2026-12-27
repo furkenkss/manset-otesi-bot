@@ -537,7 +537,9 @@ def fetch_stock_clips(queries: list[str], out_dir: Path = WORK_DIR, need: int = 
             break
         # Çeşitlilik: aynı sorgudan en fazla 2 klip
         if used_queries.get(c["query"], 0) >= 2 and len(pool) > need * 2:
-            continue
+            check()  # elenen varsa sorgunun hakkı geri gelir
+            if len(clips) >= need or used_queries.get(c["query"], 0) >= 2:
+                continue
         dest = out_dir / f"clip_{downloaded}_{c['provider']}.mp4"
         try:
             with requests.get(c["download_url"], headers={"User-Agent": UA}, timeout=60, stream=True) as resp:
