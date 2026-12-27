@@ -346,16 +346,10 @@
     "https://www.trthaber.com/haber/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-968039.html",
     "https://www.sabah.com.tr/dunya/kuba-lideri-diaz-canelden-abdnin-olasi-mudahalesine-iliskin-aciklama-tehditlerin-farkindayiz-7730658",
     "https://www.aa.com.tr/tr/ekonomi/turkiye-seker-fabrikalari-as-259-surekli-isci-alacak/4172584",
-    "https://www.hurriyet.com.tr/gundem/ankarada-uyusturucu-operasyonlarinda-31-supheli-tutuklandi-43428966"
+    "https://www.hurriyet.com.tr/gundem/ankarada-uyusturucu-operasyonlarinda-31-supheli-tutuklandi-43428966",
+    "https://www.diken.com.tr/antalyayi-saganak-vurdu-mahsur-kalan-22-kisi-kurtarildi/?utm_source=rss&utm_medium=rss&utm_campaign=antalyayi-saganak-vurdu-mahsur-kalan-22-kisi-kurtarildi"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor",
-      "sum": "Yılbaşına sayılı günler kala kokinaya olan talep artarken, demet fiyatları da yükselişe geçti. Geçen yıl 200 ila 400 lira arasında satılan kokinanın fiyatı bu yıl 300 ila 500 lira aralığında değişiyor. Çiçekçi Ender Selvi, piyasada kokina m",
-      "d": "2026-12-27"
-    },
     {
       "category": "GÜNDEM",
       "source": "CNN Türk",
@@ -495,6 +489,13 @@
       "title": "Ankara'da uyuşturucu operasyonlarında 31 şüpheli tutuklandı",
       "sum": "Ankara Emniyet Müdürlüğü Narkotik Suçlarla Mücadele Şube Müdürlüğü ekiplerince 20-26 Aralık tarihlerinde uyuşturucu operasyonları düzenlendi. Çalışmalar kapsamında gözaltına alınan 77 şüpheliden 31'i çıkarıldıkları mahkemece tutuklandı. Ope",
       "d": "2026-12-27"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Diken",
+      "title": "Antalya'yı sağanak vurdu: Mahsur kalan 22 kişi kurtarıldı",
+      "sum": "Antalya'da etkili olan kuvvetli sağanak yağmur ve fırtına nedeniyle yollarda su birikintileri oluştu, araçlar mahsur kaldı, seralar ve tarım arazileri zarar gördü. Muratpaşa ilçesinde toprak kayması sonucu iki bina tahliye edilirken, Serik ",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -559,20 +560,20 @@
     "2026-12-27": {
       "reels": 10,
       "posts": 7,
-      "stories": 10,
+      "stories": 11,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-27T20:45:50.332530+03:00",
   "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
-  "last_source": "Hürriyet",
+  "last_source": "Diken",
   "last_category": "GÜNDEM",
   "recent_categories": [
     "GÜNDEM",
     "GÜNDEM",
+    "DÜNYA",
+    "DÜNYA",
     "GÜNDEM",
-    "DÜNYA",
-    "DÜNYA",
     "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
@@ -645,7 +646,7 @@
     "0815": 1798359381.2831736,
     "breaking-18": 1798394530.7303894,
     "0830": 1798360264.1331024,
-    "1815": 1798308989.176421,
+    "1815": 1798395377.769407,
     "0930": 1798363902.155207,
     "0945": 1798364754.8076851,
     "breaking-20": 1798315313.74668,
@@ -939,6 +940,10 @@
       [
         1798394158.3,
         "feed"
+      ],
+      [
+        1798395861.9,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1075,12 +1080,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Apple, iOS 27.3.1 ve iPadOS 27.3.1 güncellemeleriyle kritik bir sıfır gün açığını kapattı",
-      "s": "Apple, CVE-2026-145459 kodlu kritik sıfır gün açığını kapatmak için iOS 27.3.1 ve iPadOS 27.3.1 güncellemelerini yayınladı. Şirket, bu açığın belirli kişilere yönelik gelişmiş bir saldırıda kullanılmış olabileceğini açıkladı. Güvenlik açığı",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-26",
       "t": "İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda 2 Filistinli hayatını kaybetti",
@@ -1391,6 +1390,13 @@
       "s": "Ankara Emniyet Müdürlüğü Narkotik Suçlarla Mücadele Şube Müdürlüğü ekiplerince 20-26 Aralık tarihlerinde uyuşturucu operasyonları düzenlendi. Çalışmalar kapsamında gözaltına alınan 77 şüpheliden 31'i çıkarıldıkları mahkemece tutuklandı. Ope",
       "c": "GÜNDEM",
       "src": "Hürriyet"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Antalya'yı sağanak vurdu: Mahsur kalan 22 kişi kurtarıldı",
+      "s": "Antalya'da etkili olan kuvvetli sağanak yağmur ve fırtına nedeniyle yollarda su birikintileri oluştu, araçlar mahsur kaldı, seralar ve tarım arazileri zarar gördü. Muratpaşa ilçesinde toprak kayması sonucu iki bina tahliye edilirken, Serik",
+      "c": "GÜNDEM",
+      "src": "Diken"
     }
   ],
   "meta_api_calls": {
@@ -1426,7 +1432,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 142,
+      "publish": 145,
       "other": 18
     }
   },
@@ -1545,8 +1551,8 @@
       "s:Anadolu Ajansı": 3,
       "g:kamu": 5,
       "s:DW Türkçe": 1,
-      "s:Diken": 1,
-      "g:muhalif": 3,
+      "s:Diken": 2,
+      "g:muhalif": 4,
       "s:Sözcü": 2,
       "s:Sabah": 2,
       "s:TRT Haber": 2
@@ -2150,8 +2156,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 30,
-        "ikinci": 21,
+        "onay": 31,
+        "ikinci": 22,
         "engel": 1
       }
     },
@@ -2305,6 +2311,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "Son 24 saatte 5 deprem"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "story",
+        "baslik": "Antalya'yı sağanak vurdu: Mahsur kalan 22 kişi kurtarıldı"
       }
     ],
     "listeler": [],
