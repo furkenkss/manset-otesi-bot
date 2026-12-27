@@ -312,16 +312,10 @@
     "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-27-aralik-2026-haberi-852308",
     "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-27-aralik-2026-dolar-euro-fiyatlari-haberi-940038",
     "https://www.dunya.com/ekonomi/elektrik-faturalarinda-yeni-donem-1-ocakta-basliyor-820-tl-siniri-uygulanacak-haberi-852316",
-    "https://www.ekonomim.com/foto-galeri/ekonomi/2027-sonunda-enflasyon-ve-dolartl-ne-olacak-ekonomistlerin-beklentileri-belli-oldu-galeri-940051"
+    "https://www.ekonomim.com/foto-galeri/ekonomi/2027-sonunda-enflasyon-ve-dolartl-ne-olacak-ekonomistlerin-beklentileri-belli-oldu-galeri-940051",
+    "https://www.hurriyet.com.tr/gundem/saganak-kuvvetli-ruzgar-ve-kar-geliyor-5-ile-sari-kodlu-uyari-43428371"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Hürriyet",
-      "title": "Sahte ve kaçak alkol operasyonu: 122 şüpheli hakkında işlem yapıldı",
-      "sum": "Ülke genelinde kaçak ve sahte alkollü içki ile etil alkol ticaretine yönelik operasyonlar düzenlendi. Düzenlenen operasyonlarda 35 bin 920 litre etil alkol, 32 bin 890 litre kaçak ve sahte alkollü içki ile 24 bin 423 adet bandrol ele geçiri",
-      "d": "2026-12-26"
-    },
     {
       "category": "EKONOMİ",
       "source": "Anadolu Ajansı",
@@ -464,6 +458,13 @@
       "title_orig": "2027 sonunda enflasyon ve dolar/TL ne olacak? Ekonomistlerin beklentileri belli oldu",
       "sum": "Ekonomistlerin 2026 yıl sonu enflasyon beklentisi yüzde 29,84'e gerilerken, 2027 sonu tahmini yüzde 24,50'ye yükseldi. Dolar/TL beklentisi ise 2027 sonu için 62,50'ye, 2028 sonu için 73,00'e geriledi.",
       "d": "2026-12-27"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "Sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı",
+      "sum": "Meteoroloji Genel Müdürlüğü, Antalya, Burdur, Isparta, Mersin ve Muğla illeri için sarı kodlu uyarı yayınladı. Muğla ve Antalya çevrelerinde yerel kuvvetli yağış, Marmara'nın batısı ile Doğu Karadeniz'in iç kesimlerinde ise 40-60 km/saat hı",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -527,25 +528,25 @@
     },
     "2026-12-27": {
       "reels": 2,
-      "posts": 2,
+      "posts": 3,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-27T10:01:16.080831+03:00",
+  "last_post_iso": "2026-12-27T10:32:10.095494+03:00",
   "last_breaking_iso": "2026-12-27T00:13:53.424838+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "morning_bright",
-  "last_motion_style": "zoom_in",
+  "last_music_style": "tech_synth",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -627,7 +628,7 @@
     "breaking-12": 1798286527.0302446,
     "breaking-14": 1798293720.9948385,
     "1715": 1798305382.9576955,
-    "0730": 1798270295.7756944,
+    "0730": 1798356730.0971665,
     "0900": 1798275715.9013846,
     "1840": 1798310502.2807565,
     "breaking-11": 1798197307.5290298,
@@ -636,10 +637,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798184363.0,
-        "feed"
-      ],
       [
         1798184497.0,
         "story"
@@ -903,6 +900,10 @@
       [
         1798355350.7,
         "feed"
+      ],
+      [
+        1798357230.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -935,10 +936,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798270629.2,
-        "ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı değişebilir"
-      ],
       [
         1798274396.8,
         "dünyada sadece antalya'da yetişiyorlar 4 bitki için zamanla yarış başladı"
@@ -1010,16 +1007,20 @@
       [
         1798355350.7,
         "ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/tl beklentileri açıklandı"
+      ],
+      [
+        1798357230.6,
+        "sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1039,12 +1040,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Süt sektörü yeni yılda toparlanma bekliyor",
-      "s": "Ambalajlı Süt ve Süt Ürünleri Sanayicileri Derneği (ASÜD), süt piyasasındaki fiyat hareketleri nedeniyle sektör paydaşlarına sağduyu çağrısı yaptı. Dernek, enflasyonu artıracak spot fiyat uygulamalarına karşı olduklarını belirtti. 2027 yılı",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-25",
       "t": "YÖK Başkanı Özvar, Burdur'da Mehmet Akif Ersoy'u andı",
@@ -1338,6 +1333,12 @@
       "t": "Ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/TL beklentileri açıklandı",
       "s": "Ekonomistlerin 2026 yıl sonu enflasyon beklentisi yüzde 29,84'e gerilerken, 2027 sonu tahmini yüzde 24,50'ye yükseldi. Dolar/TL beklentisi ise 2027 sonu için 62,50'ye, 2028 sonu için 73,00'e geriledi.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı",
+      "s": "Meteoroloji Genel Müdürlüğü, Antalya, Burdur, Isparta, Mersin ve Muğla illeri için sarı kodlu uyarı yayınladı. Muğla ve Antalya çevrelerinde yerel kuvvetli yağış, Marmara'nın batısı ile Doğu Karadeniz'in iç kesimlerinde ise 40-60 km/saat hı",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1373,7 +1374,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 33,
+      "publish": 38,
       "other": 8
     }
   },
@@ -1480,11 +1481,12 @@
     },
     "2026-12-27": {
       "s:NTV": 1,
-      "g:ana akım": 2,
+      "g:ana akım": 3,
       "s:Milliyet": 1,
       "s:Ekonomim": 2,
       "g:ekonomi": 3,
-      "s:Dünya": 1
+      "s:Dünya": 1,
+      "s:Hürriyet": 1
     }
   },
   "video_specials": {
@@ -1946,6 +1948,16 @@
       "author": "NickyPe",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-27T07:40:36Z",
+      "context": "foto yedek",
+      "provider": "unsplash",
+      "id": "llEjCH71E9o",
+      "page_url": "https://unsplash.com/photos/storm-cloud-over-green-field-llEjCH71E9o?utm_source=manset_otesi&utm_medium=referral",
+      "author": "Dave Hoefler",
+      "license": "Unsplash Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://unsplash.com/license"
     }
   ],
   "video_clips_used": [
@@ -1991,7 +2003,8 @@
     "unsplash:ip7GFn5JqX8",
     "unsplash:eqd0f78u9nI",
     "pixabay:12564",
-    "pixabay:138317"
+    "pixabay:138317",
+    "unsplash:llEjCH71E9o"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2039,7 +2052,7 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 7
+        "onay": 8
       }
     },
     "yayinlar": [
@@ -2077,6 +2090,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "Ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/TL beklentileri açıklandı"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "Sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı"
       }
     ],
     "listeler": [],
@@ -2110,10 +2128,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798270662.8,
-        "1204387808757523"
-      ],
       [
         1798274418.2,
         "29859183483712701"
@@ -2181,6 +2195,10 @@
       [
         1798355369.0,
         "1541045647898080"
+      ],
+      [
+        1798357269.1,
+        "1500614125470022"
       ]
     ]
   },
@@ -2292,6 +2310,10 @@
       ],
       [
         1798355376.3,
+        "ok"
+      ],
+      [
+        1798357276.0,
         "ok"
       ]
     ],
