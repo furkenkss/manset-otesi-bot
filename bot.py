@@ -2677,6 +2677,16 @@ def _render_static_photo_reel(use_bg: Path, accent_hex: str) -> tuple[bool, str]
     return ok, why
 
 
+def _card_reel(article: dict, date_str: str, is_breaking: bool, photo: Path) -> bool:
+    """Fotoğraflı haber Reels'i: 9:16 haber kartı HyperFrames ile hareketli. False: eski fotoğraflı Reels yapılır."""
+    try:
+        card = _build_dikey_haber(article, date_str, is_breaking, photo, ARTICLE_BG_IMG.with_name("reel_card.jpg"))
+        return hf_kart.reel(card, MUSIC_M4A, OUTPUT_REEL, REEL_DURATION_SEC)
+    except Exception as exc:
+        print(f"::warning::Haber kartı Reels'i üretilemedi, eski sahne: {str(exc)[:200]}")
+        return False
+
+
 def build_reel_video(article: dict, date_str: str, backup_articles: list | None = None, data: dict | None = None, is_breaking: bool = False):
     last_music = data.get("last_music_style", "") if data is not None else ""
     chosen_music = generate_news_music(BED_WAV, duration_sec=REEL_DURATION_SEC, last_style=last_music)
@@ -2742,6 +2752,9 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
 
     # 2. Öncelik: Haberin veya yedek haberin fotoğrafı + dönüşümlü kamera hareketi (sürekli zoom değil!)
     if fetch_article_image_with_backup(article, ARTICLE_BG_IMG, backup_articles):
+        # deprem haritalı Reels şimdilik eski sahnede
+        if not article.get("_quake_map_reel") and _card_reel(article, date_str, is_breaking, ARTICLE_BG_IMG):
+            return
         # Deprem haritasıysa Reels'e özel kadraj (üs, marka şeridinin altında ortada)
         from quake_map import use_reel_variant
         use_reel_variant(article, ARTICLE_BG_IMG)
