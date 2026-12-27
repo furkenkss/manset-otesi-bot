@@ -331,17 +331,10 @@
     "https://www.ekonomim.com/gundem/vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-haberi-940070",
     "https://www.yenisafak.com/gundem/son-dakika-gelismesi-vanin-muradiye-ilcesi-genel-hayata-etkili-afet-bolgesi-ilan-edildi-4886387",
     "https://www.dw.com/tr/i̇srail-de-protestolarda-şiddet-i̇ç-savaş-uyarısı/a-80300177?maca=tur-rss-tur-all-1495-rdf",
-    "https://www.yenisafak.com/galeri/ekonomi/toki-kahramanmaras-kura-sonuclari-isim-listesi-2026-dulkadiroglu-onikisubat-elbistan-pazarcik-nurhak-goksun-afsin-konut-belirleme-kurasi-isim-sorgulama-ekrani-4886388"
+    "https://www.yenisafak.com/galeri/ekonomi/toki-kahramanmaras-kura-sonuclari-isim-listesi-2026-dulkadiroglu-onikisubat-elbistan-pazarcik-nurhak-goksun-afsin-konut-belirleme-kurasi-isim-sorgulama-ekrani-4886388",
+    "https://www.diken.com.tr/eskipazar-belediye-baskani-serkan-civa-bu-da-gecer-yahu/?utm_source=rss&utm_medium=rss&utm_campaign=eskipazar-belediye-baskani-serkan-civa-bu-da-gecer-yahu"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Medyascope",
-      "title": "İddia: YENİ Parti kurmayları bazı bağımsız belediye başkanlarının partilerine katılacağını belirtti",
-      "title_orig": "YENİ Parti’ye bağımsız belediye başkanlarından katılım bekleniyor: Gözler “Bağımsız devam edeceğiz” diyen Mansur Yavaş’ta",
-      "sum": "YENİ Parti kurmayları, bağımsız olan belediye başkanlarının bir kısmının YENİ Parti ile yola devam edeceğini belirtti. Gözler \"Bağımsız devam edeceğiz\" diyen Mansur Yavaş'ta çevrildi.",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -479,6 +472,13 @@
       "title": "TOKİ Kahramanmaraş kura sonuçları isim listesi 2026: Dulkadiroğlu, Onikişubat, Elbistan, Pazarcık, Nurhak, Göksun, Afşin konut belirleme kurası isim sorgulama ekranı",
       "sum": "Toplam 7 bin 664 hak sahibinin daire yerlerinin belirleneceği kura çekilişi 28 Aralık 2026 Pazartesi günü saat 13.30'da gerçekleştiriliyor ve TOKİ'nin YouTube hesabından canlı yayınlanıyor. Hak sahipleri gayrimenkul satış sözleşmelerini ilç",
       "d": "2026-12-27"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Diken",
+      "title": "Eskipazar Belediye Başkanı Serkan Civa: Bu da geçer yahu",
+      "sum": "Karabük'te yoksul bir ailenin evini ziyaret edip yardım götüren AKP'li Eskipazar Belediye Başkanı Serkan Civa, paylaşılan görüntülerdeki ifadeleri nedeniyle özür diledi. Civa X hesabından, \"Paylaşımlarımızı da yalnızca hayrı yaymak, iyilikl",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -541,26 +541,26 @@
       "breaking": 4
     },
     "2026-12-27": {
-      "reels": 4,
+      "reels": 5,
       "posts": 5,
       "stories": 5,
       "breaking": 3
     }
   },
-  "last_post_iso": "2026-12-27T14:01:59.216225+03:00",
+  "last_post_iso": "2026-12-27T14:15:58.107034+03:00",
   "last_breaking_iso": "2026-12-27T13:46:18.100053+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "Diken",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "DÜNYA",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "pan_right",
+  "last_music_style": "morning_bright",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -611,7 +611,7 @@
     "0620": 1798352497.6591613,
     "1045": 1798368378.1019123,
     "1100": 1798369319.2179022,
-    "1115": 1798283782.1706111,
+    "1115": 1798370158.5410926,
     "1145": 1798285588.1214163,
     "0437": 1798346294.9570024,
     "1300": 1798290154.9364636,
@@ -645,17 +645,12 @@
     "0730": 1798356730.0971665,
     "0900": 1798362125.7856143,
     "1840": 1798310502.2807565,
-    "breaking-11": 1798197307.5290298,
     "breaking-17": 1798304885.6863167,
     "breaking-21": 1798319633.4262912,
     "breaking-07": 1798358277.2632616
   },
   "account_guard": {
     "log": [
-      [
-        1798196939.9,
-        "feed"
-      ],
       [
         1798198191.4,
         "feed"
@@ -923,6 +918,10 @@
       [
         1798369703.3,
         "feed"
+      ],
+      [
+        1798370818.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -933,7 +932,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798365738.1,
+      "ts": 1798370158.1,
       "usage": 33,
       "total": 100
     },
@@ -955,14 +954,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798283378.2,
-        "i̇stanbul, ankara ve i̇zmir'de 26 aralık 2026 güncel akaryakıt fiyatları belli oldu"
-      ],
-      [
-        1798284158.5,
-        "gök vatan’da milli gurur: gökyüzünü süsleyen kaan'ın yeni görüntüleri paylaşıldı"
-      ],
       [
         1798288904.3,
         "bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı"
@@ -1034,16 +1025,20 @@
       [
         1798369703.3,
         "toki̇ kahramanmaraş kura sonuçları isim listesi 2026: dulkadiroğlu, onikişubat, elbistan, pazarcık, nurhak, göksun, afşin konut belirleme kurası isim sorgulama "
+      ],
+      [
+        1798370818.9,
+        "eskipazar belediye başkanı serkan civa: bu da geçer yahu"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1063,12 +1058,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Fizikçiler dünyanın en küçük yılbaşı ağacını üretti: Kuantum fiziğiyle aydınlanıyor",
-      "s": "Uluslararası bir araştırma ekibi, yalnızca 39 karbon atomundan oluşan ve yaklaşık bir nanometre boyunda olan \"Christmascene\" adlı yılbaşı ağacı üretti. Portekiz, İsviçre ve Almanya'dan araştırmacıların geliştirdiği bu tek moleküllü yapının",
-      "c": "İLGİNÇ"
-    },
     {
       "d": "2026-12-25",
       "t": "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
@@ -1366,6 +1355,13 @@
       "s": "Toplam 7 bin 664 hak sahibinin daire yerlerinin belirleneceği kura çekilişi 28 Aralık 2026 Pazartesi günü saat 13.30'da gerçekleştiriliyor ve TOKİ'nin YouTube hesabından canlı yayınlanıyor. Hak sahipleri gayrimenkul satış sözleşmelerini ilç",
       "c": "EKONOMİ",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Eskipazar Belediye Başkanı Serkan Civa: Bu da geçer yahu",
+      "s": "Karabük'te yoksul bir ailenin evini ziyaret edip yardım götüren AKP'li Eskipazar Belediye Başkanı Serkan Civa, paylaşılan görüntülerdeki ifadeleri nedeniyle özür diledi. Civa X hesabından, \"Paylaşımlarımızı da yalnızca hayrı yaymak, iyilikl",
+      "c": "GÜNDEM",
+      "src": "Diken"
     }
   ],
   "meta_api_calls": {
@@ -1401,8 +1397,8 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 74,
-      "other": 11
+      "publish": 80,
+      "other": 12
     }
   },
   "original_content": {
@@ -1519,7 +1515,9 @@
       "g:hükümete yakın": 2,
       "s:Anadolu Ajansı": 1,
       "g:kamu": 1,
-      "s:DW Türkçe": 1
+      "s:DW Türkçe": 1,
+      "s:Diken": 1,
+      "g:muhalif": 1
     }
   },
   "video_specials": {
@@ -2096,8 +2094,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 16,
-        "ikinci": 7
+        "onay": 17,
+        "ikinci": 8
       }
     },
     "yayinlar": [
@@ -2180,6 +2178,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "TOKİ Kahramanmaraş kura sonuçları isim listesi 2026: Dulkadiroğlu, Onikişubat, Elbistan, Pazarcık, Nurhak, Göksun, Afşin konut belirleme kur"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "Eskipazar Belediye Başkanı Serkan Civa: Bu da geçer yahu"
       }
     ],
     "listeler": [],
@@ -2213,14 +2216,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798283411.8,
-        "2195489784386889"
-      ],
-      [
-        1798284190.1,
-        "1953730169320376"
-      ],
       [
         1798288923.3,
         "1750954023054538"
@@ -2288,6 +2283,10 @@
       [
         1798369745.2,
         "1824133165341909"
+      ],
+      [
+        1798370858.5,
+        "2251488705711897"
       ]
     ]
   },
@@ -2414,6 +2413,10 @@
       ],
       [
         1798369755.4,
+        "ok"
+      ],
+      [
+        1798370864.1,
         "ok"
       ]
     ],
