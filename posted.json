@@ -316,16 +316,10 @@
     "https://www.hurriyet.com.tr/gundem/saganak-kuvvetli-ruzgar-ve-kar-geliyor-5-ile-sari-kodlu-uyari-43428371",
     "https://www.cnnturk.com/turkiye/bakan-kurum-duyurdu-vanda-hasar-tespit-calismalari-tamamlandi-3514076",
     "https://www.ekonomim.com/foto-galeri/ekonomi/300-bin-tl-ihtiyac-kredisinin-geri-odemesi-ne-kadar-oldu-iste-banka-banka-guncel-oranlar-galeri-940059",
-    "https://www.ekonomim.com/ekonomi/yilbasina-gunler-kala-kokina-fiyatlari-artti-demeti-cep-yakiyor-haberi-940063"
+    "https://www.ekonomim.com/ekonomi/yilbasina-gunler-kala-kokina-fiyatlari-artti-demeti-cep-yakiyor-haberi-940063",
+    "https://www.cnnturk.com/video/turkiye/okul-saldirilarina-karsi-yeni-plan-ogrencilere-3-asamali-takip-sistemi-geliyor-3514094"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Hürriyet",
-      "title": "GKRY'deki Ağrotur Hava Üssü'nde bulunan Türk vakıf arazileri belirlendi",
-      "sum": "Kıbrıs Vakıflar İdaresi tarafından Güney Kıbrıs Rum Yönetimi'ndeki İngiltere'ye bağlı Ağrotur Hava Üssü'nde Türk vakıflarına ait 3 bin 300 dönümden fazla tapulu arazi belirlendi ve haritaları çıkarıldı. EVKAF Genel Müdürü Mustafa Tümer, üss",
-      "d": "2026-12-26"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "ShiftDelete",
@@ -467,6 +461,13 @@
       "title": "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor",
       "sum": "Yılbaşına sayılı günler kala kokinaya olan talep artarken, demet fiyatları da yükselişe geçti. Geçen yıl 200 ila 400 lira arasında satılan kokinanın fiyatı bu yıl 300 ila 500 lira aralığında değişiyor. Çiçekçi Ender Selvi, piyasada kokina m",
       "d": "2026-12-27"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "CNN Türk",
+      "title": "Okul saldırılarına karşı yeni plan: Öğrencilere 3 aşamalı takip sistemi geliyor",
+      "sum": "Meclis Araştırma Komisyonu'nun hazırladığı okul saldırılarını önlemeye yönelik taslak raporda sona gelindi. Raporda öğrenciler için öğretmen, psikolojik danışman ve çocuk psikiyatristinden oluşan üç aşamalı takip sistemi kurulması planlanıy",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -529,26 +530,26 @@
       "breaking": 4
     },
     "2026-12-27": {
-      "reels": 2,
+      "reels": 3,
       "posts": 3,
       "stories": 3,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-27T10:32:10.095494+03:00",
+  "last_post_iso": "2026-12-27T11:31:04.132023+03:00",
   "last_breaking_iso": "2026-12-27T10:57:57.261548+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "CNN Türk",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "tech_synth",
-  "last_motion_style": "pan_right",
+  "last_music_style": "world_ambient",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -616,7 +617,7 @@
     "1745": 1798307151.4350796,
     "0815": 1798359381.2831736,
     "breaking-18": 1798308120.1741378,
-    "0830": 1798273861.4242923,
+    "0830": 1798360264.1331024,
     "1815": 1798308989.176421,
     "0930": 1798277507.4999099,
     "0945": 1798278357.974766,
@@ -907,6 +908,10 @@
       [
         1798359667.3,
         "story"
+      ],
+      [
+        1798360726.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1014,16 +1019,20 @@
       [
         1798357230.6,
         "sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı"
+      ],
+      [
+        1798360726.8,
+        "okul saldırılarına karşı yeni plan: öğrencilere 3 aşamalı takip sistemi geliyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1043,12 +1052,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Adreslere baskın yapıldı... Ankara'da 'kaçak sigara' operasyonu: 4 gözaltı",
-      "s": "Ankara'da kaçak sigara imalatı ve ticaretine yönelik düzenlenen operasyonda 4 şüpheli gözaltına alındı. Şüphelilerin iş yeri ve evlerinde yapılan aramalarda 234 bin 515 adet içi kaçak tütün doldurulmuş makaron, 915 paket kaçak sigara, 400 p",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-25",
       "t": "TUSAŞ KAAN-1'in tarihi uçuşunun perde arkasını paylaştı: ‘Şimdi onlar düşünsün’",
@@ -1342,6 +1345,12 @@
       "t": "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor",
       "s": "Yılbaşına sayılı günler kala kokinaya olan talep artarken, demet fiyatları da yükselişe geçti. Geçen yıl 200 ila 400 lira arasında satılan kokinanın fiyatı bu yıl 300 ila 500 lira aralığında değişiyor. Çiçekçi Ender Selvi, piyasada kokina m",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Okul saldırılarına karşı yeni plan: Öğrencilere 3 aşamalı takip sistemi geliyor",
+      "s": "Meclis Araştırma Komisyonu'nun hazırladığı okul saldırılarını önlemeye yönelik taslak raporda sona gelindi. Raporda öğrenciler için öğretmen, psikolojik danışman ve çocuk psikiyatristinden oluşan üç aşamalı takip sistemi kurulması planlanıy",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1377,7 +1386,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 44,
+      "publish": 49,
       "other": 9
     }
   },
@@ -1484,13 +1493,13 @@
     },
     "2026-12-27": {
       "s:NTV": 1,
-      "g:ana akım": 4,
+      "g:ana akım": 5,
       "s:Milliyet": 1,
       "s:Ekonomim": 3,
       "g:ekonomi": 4,
       "s:Dünya": 1,
       "s:Hürriyet": 1,
-      "s:CNN Türk": 1
+      "s:CNN Türk": 2
     }
   },
   "video_specials": {
@@ -2056,8 +2065,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 10,
-        "ikinci": 1
+        "onay": 11,
+        "ikinci": 2
       }
     },
     "yayinlar": [
@@ -2110,6 +2119,11 @@
         "gun": "2026-12-27",
         "grup": "story",
         "baslik": "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "Okul saldırılarına karşı yeni plan: Öğrencilere 3 aşamalı takip sistemi geliyor"
       }
     ],
     "listeler": [],
@@ -2214,6 +2228,10 @@
       [
         1798357269.1,
         "1500614125470022"
+      ],
+      [
+        1798360764.3,
+        "2016474696424308"
       ]
     ]
   },
@@ -2324,6 +2342,10 @@
       ],
       [
         1798357276.0,
+        "ok"
+      ],
+      [
+        1798360770.7,
         "ok"
       ]
     ],
