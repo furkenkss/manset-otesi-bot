@@ -557,13 +557,13 @@
       "breaking": 4
     },
     "2026-12-27": {
-      "reels": 9,
+      "reels": 10,
       "posts": 7,
       "stories": 10,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-27T19:31:08.653888+03:00",
+  "last_post_iso": "2026-12-27T20:45:50.332530+03:00",
   "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
   "last_source": "Hürriyet",
   "last_category": "GÜNDEM",
@@ -641,7 +641,7 @@
     "1630": 1798389068.6553116,
     "0700": 1798354876.424457,
     "1700": 1798390914.1346014,
-    "1745": 1798307151.4350796,
+    "1745": 1798393550.3344085,
     "0815": 1798359381.2831736,
     "breaking-18": 1798308120.1741378,
     "0830": 1798360264.1331024,
@@ -668,10 +668,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798219355.2,
-        "feed"
-      ],
       [
         1798221505.5,
         "feed"
@@ -943,6 +939,10 @@
       [
         1798391476.8,
         "story"
+      ],
+      [
+        1798394158.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -975,10 +975,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798307623.7,
-        "van muradiye’de okullara deprem tatili: eğitime 4 gün ara verildi"
-      ],
       [
         1798312186.8,
         "i̇ddia: abd’den küba’ya askeri harekat hazırlığı mı? florida’da dikkat çeken hareketlilik"
@@ -1050,16 +1046,20 @@
       [
         1798389612.2,
         "1. türkiye şeker fabrikaları aş 259 sürekli işçi alacak. en fazla kadro 26 kişiyle ereğli şeker fabrikasına ayrıldı."
+      ],
+      [
+        1798394158.3,
+        "son 24 saatte 5 deprem"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1430,7 +1430,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 137,
+      "publish": 142,
       "other": 17
     }
   },
@@ -1579,7 +1579,9 @@
     "2026-12-26": [
       "day_list"
     ],
-    "2026-12-27": []
+    "2026-12-27": [
+      "quake_daily"
+    ]
   },
   "video_quakes_done": [
     "afad:738308",
@@ -2152,8 +2154,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 29,
-        "ikinci": 20,
+        "onay": 30,
+        "ikinci": 21,
         "engel": 1
       }
     },
@@ -2302,6 +2304,11 @@
         "gun": "2026-12-27",
         "grup": "story",
         "baslik": "Ankara'da uyuşturucu operasyonlarında 31 şüpheli tutuklandı"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "Son 24 saatte 5 deprem"
       }
     ],
     "listeler": [],
@@ -2544,6 +2551,10 @@
       ],
       [
         1798389618.8,
+        "ok"
+      ],
+      [
+        1798394183.5,
         "ok"
       ]
     ],
