@@ -121,7 +121,7 @@ Opsiyonel repo değişkenleri (Settings > Secrets and variables > Actions > Vari
 - `GEMINI_MODEL`: virgüllü model listesi, başa eklenir (varsayılan zincir `gemini-3.5-flash-lite` → `gemini-3.1-flash-lite` → `gemini-3.8-flash`; `gemini-2.5-flash` Aralık 2026 itibarıyla 404 veriyor)
 - `GRAPH_API_VERSION`: varsayılan `v25.0` (v21.0 21 Ocak 2027'de kapanıyor)
 - `MEDIA_BLOCKLIST_SOURCES`: virgüllü kaynak adları; bu yayıncıların fotoğraf/videosu kullanılmaz (itiraz gelirse)
-- `SHOW_SOURCE_CREDIT`: `1` ise kart/açıklamalarda `Kaynak:` satırı geri gelir (varsayılan kapalı, kullanıcı isteği)
+- `SHOW_SOURCE_CREDIT`: kart/açıklamalarda küçük `Kaynak:` satırı (varsayılan AÇIK, furkan 27.12.2026); `0` kapatır
 - `ALLOW_PUBLISHER_VIDEO`: `1` ise haber sayfasındaki yayıncı .mp4'ü Reels'te kullanılır (varsayılan kapalı: TRT vb. videolar telifli)
 Secret değerlerini sohbete/loga yazma.
 
@@ -143,5 +143,5 @@ Secret değerlerini sohbete/loga yazma.
 - `normalize_tr_sports_name`, `sort_and_validate_schedule_rows` bu botta tanımlı değil; `globals()` koruması arkasında ölü kod (spor botunda tanımlı).
 - `editorial_team.py` / `media_hd.py` içinde bot.py'de yeniden tanımlandığı için kullanılmayan kopyalar var (`strip_ui_junk` vb.). Çalışan sürüm `bot.py`'dekidir.
 - Instagram token'ı elle yenileniyor (otomatik yenileme yok); `main()` günde bir kez kalan süreyi kontrol edip ≤7 günde bildirim gönderir.
-- Haber fotoğrafları yayıncı sitelerinden çekilir; lisans yok ve `Kaynak:` satırı artık varsayılan kapalı. Risk için `MEDIA_BLOCKLIST_SOURCES`.
+- Haber fotoğrafları yayıncı sitelerinden çekilir; lisans yok (`Kaynak:` satırı izin yerine geçmez). Risk için `MEDIA_BLOCKLIST_SOURCES`.
 - Repo public olmak zorunda: Instagram, `raw.githubusercontent.com` URL'lerinden medya indirir.
