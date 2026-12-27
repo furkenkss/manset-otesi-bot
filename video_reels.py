@@ -526,6 +526,7 @@ def fetch_stock_clips(queries: list[str], out_dir: Path = WORK_DIR, need: int = 
                 if ok:
                     clips.append(c)
                 else:
+                    used_queries[c["query"]] -= 1  # elenen klip sorgu hakkını harcamasın
                     print(f"Klip reddedildi ({_clip_key(c)}, {c.get('tags', '')[:60]}): {why}")
         waiting.clear()
 
