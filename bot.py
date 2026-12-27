@@ -4219,7 +4219,7 @@ import yeni_yil
 
 NEWS_VIDEO_BRAND = {"label": "MANŞET ÖTESİ", "handle": "@manset.otesi"}
 _SPACE_RE = re.compile(r"\b(?:uzay|nasa|astronot|roket|uydu|mars|ay'a|ay yüzeyi|güneş tutulması|ay tutulması|gezegen|galaksi|teleskop|meteor|kuyruklu yıldız)")
-_STOCK_SENSITIVE_RE = re.compile(r"\b(?:öldü|ölü|hayatını kaybetti|yaralı|yaralandı|cinayet|saldırı|patlama|yangın|kaza|sel\b|deprem|şehit|cenaze|tutuklandı|gözaltı|istismar|intihar)")
+_STOCK_SENSITIVE_RE = re.compile(r"\b(?:öldü|ölü|hayatını kaybetti|yaralı|yaralandı|cinayet|saldırı|patlama|yangın|kaza|sel\b|deprem|göçük|çökme|çöktü|can verdi|can kaybı|facia|şehit|cenaze|tutuklandı|gözaltı|istismar|intihar)")
 MAX_DAILY_VIDEO_SPECIALS = 3
 # Dolar/euro grafiği son 30 günü gösterir: daha sık çıkarsa neredeyse aynı grafik tekrarlanır (kullanıcı 22.12.2026)
 FX_CHART_MIN_DAYS = 30
