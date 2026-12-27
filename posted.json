@@ -965,8 +965,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798394530.3,
-      "usage": 34,
+      "ts": 1798399048.8,
+      "usage": 36,
       "total": 100
     },
     "feed_pauses": [
@@ -1449,7 +1449,7 @@
     },
     "2026-12-27": {
       "publish": 164,
-      "other": 19
+      "other": 20
     }
   },
   "original_content": {
