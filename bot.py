@@ -2643,14 +2643,7 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
             y_cursor += 44
 
     serbest_foto.stamp(draw, W - 70, 1676, load_font(20))
-    draw.line([(70, 1690), (W - 70, 1690)], fill=(255, 255, 255, 36), width=1)
-    draw.rounded_rectangle([(70, 1712), (120, 1762)], radius=12, fill=(*accent, 255))
-    _fg = (*text_on(accent), 255)
-    draw.text((95, 1737), "MÖ", font=load_font(26, bold=True), fill=_fg, anchor="mm")
-    draw.text((138, 1737), "@manset.otesi", font=font_credit, fill=(*TEXT_WHITE, 245), anchor="lm")
-    # İlk karede marka etiketi: izleyici videonun kimin olduğunu hemen görsün (küçük ve okunur)
-    draw.text((72, 212), "@manset.otesi", font=load_font(30, bold=True), fill=(*TEXT_WHITE, 245), anchor="lm",
-              stroke_width=2, stroke_fill=(7, 11, 22, 220))
+    # Sayfa adı yazılmaz: Reels'te Instagram kendi menüsünü ve profil adını bunun üstüne bindiriyor (27.12.2026)
     if show_src and source:
         draw.text((W - 70, 1737), f"Kaynak: {source}", font=load_font(24, bold=False), fill=(180, 194, 214, 255), anchor="rm")
     img.save(out_png, format="PNG")
@@ -2954,7 +2947,7 @@ def _build_dikey_haber(article: dict, date_str: str, is_breaking: bool, bg_image
         badge_text=TEXT_WHITE, label_color=readable_on_dark(ACCENT_RED), category=article["category"], title=article["title"],
         summary=build_direct_card_summary(article["title"], article.get("summary", ""), max_chars=210, wrap_width=38, max_lines=5),
         date_str=date_str, date_pill=draw_date_pill, credit=serbest_foto.credit, save_opts=kalite.JPEG,
-        handle=f"Kaynak: {article['source']}  •  @manset.otesi" if should_show_source("news", article) else "@manset.otesi")
+        note=f"Kaynak: {article['source']}" if should_show_source("news", article) else "")
 
 
 def build_single_story_image(article: dict, date_str: str, is_breaking: bool = False, bg_image: Path | None = None):
@@ -2988,7 +2981,6 @@ def build_story_image(today_items: list, fallback_article: dict, date_str: str):
             line_y += item_lh
         y += 295
 
-    draw.text((80, 1760), "@manset.otesi  •  Güvenilir Haber Ağı", font=font_src, fill=TEXT_MUTED)
     img.save(STORY_IMAGE, format="JPEG", **kalite.JPEG)
 
 
@@ -3863,12 +3855,13 @@ def build_house_card_image(badge: str, title: str, subtitle: str, rows: list[str
             ty += lh
         y += rh + gap
 
-    fy = 1715 if is_story else 1218
-    draw.line([(76, fy), (W - 76, fy)], fill=(255, 255, 255, 36), width=1)
-    draw.rounded_rectangle([(76, fy + 24), (126, fy + 74)], radius=12, fill=(*accent, 255))
-    draw.text((101, fy + 49), "MÖ", font=font_mono, fill=_badge_fg, anchor="mm")
-    draw.text((144, fy + 49), "@manset.otesi", font=load_font(26, bold=True), fill=TEXT_WHITE, anchor="lm")
-    draw.text((W - 76, fy + 49), "MANŞET ÖTESİ", font=font_tag, fill=(148, 163, 184), anchor="rm")
+    if not is_story:  # Story'de sayfa adı yazılmaz (Instagram kendi adını gösterir)
+        fy = 1218
+        draw.line([(76, fy), (W - 76, fy)], fill=(255, 255, 255, 36), width=1)
+        draw.rounded_rectangle([(76, fy + 24), (126, fy + 74)], radius=12, fill=(*accent, 255))
+        draw.text((101, fy + 49), "MÖ", font=font_mono, fill=_badge_fg, anchor="mm")
+        draw.text((144, fy + 49), "@manset.otesi", font=load_font(26, bold=True), fill=TEXT_WHITE, anchor="lm")
+        draw.text((W - 76, fy + 49), "MANŞET ÖTESİ", font=font_tag, fill=(148, 163, 184), anchor="rm")
     canvas.convert("RGB").save(out_path, format="JPEG", **kalite.JPEG)
 
 
