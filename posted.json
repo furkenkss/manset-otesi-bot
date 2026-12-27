@@ -329,17 +329,10 @@
     "https://www.cnnturk.com/turkiye/son-dakika-vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-3514130",
     "https://www.sabah.com.tr/gundem/2026/12/27/muradiye-afet-bolgesi-ilan-edildi",
     "https://www.ekonomim.com/gundem/vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-haberi-940070",
-    "https://www.yenisafak.com/gundem/son-dakika-gelismesi-vanin-muradiye-ilcesi-genel-hayata-etkili-afet-bolgesi-ilan-edildi-4886387"
+    "https://www.yenisafak.com/gundem/son-dakika-gelismesi-vanin-muradiye-ilcesi-genel-hayata-etkili-afet-bolgesi-ilan-edildi-4886387",
+    "https://www.dw.com/tr/i̇srail-de-protestolarda-şiddet-i̇ç-savaş-uyarısı/a-80300177?maca=tur-rss-tur-all-1495-rdf"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "TRT Haber",
-      "title": "İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek",
-      "sum": "Resmi Gazete'de yayımlanan kararla İzmir'deki kentsel dönüşüm projelerinde hak sahiplerine konut için 875 bin liraya kadar hibe ve 875 bin liraya kadar kredi desteği sağlanacak. İş yerleri için ise 437 bin 500'er lira hibe ve kredi imkanı s",
-      "d": "2026-12-26",
-      "seri": true
-    },
     {
       "category": "EKONOMİ",
       "source": "Bloomberg HT",
@@ -479,6 +472,13 @@
       "title": "Kıbrıs'ta Rum katliamlarında 40 yakınını yitiren Hasan Ergeç, 52 yıl önceki zulmü anlattı",
       "sum": "Kıbrıs'ta 52 yıl önce Rumlar tarafından gerçekleştirilen Muratağa, Sandallar ve Atlılar Katliamı'nda anne babası ve kardeşlerinin de aralarında bulunduğu 40 akrabasını kaybeden 71 yaşındaki Hasan Ergeç, o dönem yaşadıklarını anlattı. Olay t",
       "d": "2026-12-27"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "DW Türkçe",
+      "title": "İsrail'de protestolarda şiddet: İç savaş uyarısı",
+      "sum": "İsrail'de eski Başbakan Benyamin Netanyahu'nun destekçilerinin yeni hükümete karşı düzenlediği protestolar üçüncü haftasında da şiddet olaylarına sahne oldu. Tel Aviv'deki gösterilerde göstericiler polisle çatıştı, yolları kapattı ve bir po",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -543,20 +543,20 @@
     "2026-12-27": {
       "reels": 4,
       "posts": 4,
-      "stories": 4,
-      "breaking": 2
+      "stories": 5,
+      "breaking": 3
     }
   },
   "last_post_iso": "2026-12-27T12:45:54.805966+03:00",
-  "last_breaking_iso": "2026-12-27T10:57:57.261548+03:00",
-  "last_source": "Anadolu Ajansı",
+  "last_breaking_iso": "2026-12-27T13:46:18.100053+03:00",
+  "last_source": "DW Türkçe",
   "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
+    "DÜNYA",
     "DÜNYA"
   ],
   "last_music_style": "economy_clean",
@@ -609,7 +609,7 @@
     "2105": 1798319161.4369445,
     "breaking-04": 1798344119.065081,
     "0620": 1798352497.6591613,
-    "1045": 1798281974.6624475,
+    "1045": 1798368378.1019123,
     "1100": 1798282933.9258103,
     "1115": 1798283782.1706111,
     "1145": 1798285588.1214163,
@@ -652,14 +652,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798193165.2,
-        "feed"
-      ],
-      [
-        1798195873.4,
-        "story"
-      ],
       [
         1798196939.9,
         "feed"
@@ -923,6 +915,10 @@
       [
         1798365193.6,
         "feed"
+      ],
+      [
+        1798368685.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1059,12 +1055,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Bakan Kurum’dan deprem bölgesi paylaşımı. Hak sahibi Gültürk: Geldik, kocaman bir şehir yapmışlar",
-      "s": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Gaziantep Kuzeyşehir'de TOKİ tarafından inşa edilen afet konutlarında yaşayan vatandaşların duygu ve düşüncelerini anlattığı görüntüleri paylaştı. Kahramanmaraş depremlerinden etkil",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-25",
       "t": "Üç şirket daha temerrüde düştü",
@@ -1360,6 +1350,13 @@
       "s": "Kıbrıs'ta 52 yıl önce Rumlar tarafından gerçekleştirilen Muratağa, Sandallar ve Atlılar Katliamı'nda anne babası ve kardeşlerinin de aralarında bulunduğu 40 akrabasını kaybeden 71 yaşındaki Hasan Ergeç, o dönem yaşadıklarını anlattı. Olay t",
       "c": "DÜNYA",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "İsrail'de protestolarda şiddet: İç savaş uyarısı",
+      "s": "İsrail'de eski Başbakan Benyamin Netanyahu'nun destekçilerinin yeni hükümete karşı düzenlediği protestolar üçüncü haftasında da şiddet olaylarına sahne oldu. Tel Aviv'deki gösterilerde göstericiler polisle çatıştı, yolları kapattı ve bir po",
+      "c": "DÜNYA",
+      "src": "DW Türkçe"
     }
   ],
   "meta_api_calls": {
@@ -1395,7 +1392,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 66,
+      "publish": 69,
       "other": 11
     }
   },
@@ -1502,7 +1499,7 @@
     },
     "2026-12-27": {
       "s:NTV": 1,
-      "g:ana akım": 5,
+      "g:ana akım": 6,
       "s:Milliyet": 1,
       "s:Ekonomim": 3,
       "g:ekonomi": 5,
@@ -1512,7 +1509,8 @@
       "s:Yeni Şafak": 1,
       "g:hükümete yakın": 1,
       "s:Anadolu Ajansı": 1,
-      "g:kamu": 1
+      "g:kamu": 1,
+      "s:DW Türkçe": 1
     }
   },
   "video_specials": {
@@ -2078,8 +2076,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 14,
-        "ikinci": 5
+        "onay": 15,
+        "ikinci": 6
       }
     },
     "yayinlar": [
@@ -2152,6 +2150,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "Kıbrıs'ta Rum katliamlarında 40 yakınını yitiren Hasan Ergeç, 52 yıl önceki zulmü anlattı"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "story",
+        "baslik": "İsrail'de protestolarda şiddet: İç savaş uyarısı"
       }
     ],
     "listeler": [],
