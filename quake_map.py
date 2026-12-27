@@ -265,20 +265,34 @@ def render_quake_map(event: dict, out_path: Path, size: tuple = (1080, 1350), ma
     pw, ph = max(d.textlength(big, font=f_big), d.textlength(lbl, font=f_lbl)) + 10, 124
 
     # Şehirler (rozet, halkalar ve alt metin bölgesine yazı düşmesin)
-    shown = 0
+    shown, taken = 0, []  # taken: yazılmış şehirlerin kutuları (üst üste binmesin)
     for name, lat, lon, rank, _adm1 in sorted(geo.get("cities", []), key=lambda c: (c[3] or 9)):
         if (rank or 9) > 7:
             continue
         x, y = Q(lon, lat)
         tw = d.textlength(name, font=f_city) + 24
-        if not (30 < x < W - 30 - tw and 30 < y < H * 0.62) or math.hypot(x - ex, y - ey) < 125:
-            continue
-        if px - 20 < x + tw and x - 10 < px + pw + 20 and py - 24 < y < py + ph + 24:
+        if not (30 < x < W - 30 and 30 < y < H * 0.62) or math.hypot(x - ex, y - ey) < 125:
             continue
         if marker_y > 0.4 and 0.22 * H < y < 0.36 * H:
             continue  # Reels kadrajı: marka şeridi/tarih bu bantta
+        for left in (False, True):  # ad noktanın sağında; yer yoksa solunda
+            x0, x1 = (x - tw, x + 8) if left else (x - 8, x + tw)
+            box = (x0, y - 20, x1, y + 20)
+            if x0 < 20 or x1 > W - 20:
+                continue
+            if px - 12 < x1 and x0 < px + pw + 12 and py - 24 < y < py + ph + 24:
+                continue
+            if x0 < ex + 110 and ex - 110 < x1 and box[1] < ey + 110 and ey - 110 < box[3]:
+                continue  # merkez üssü halkaları
+            if any(box[0] < b[2] and b[0] < box[2] and box[1] < b[3] and b[1] < box[3] for b in taken):
+                continue
+            break
+        else:
+            continue
+        taken.append(box)
         d.ellipse([x - 6, y - 6, x + 6, y + 6], fill=WHITE)
-        d.text((x + 12, y), name, font=f_city, fill=(226, 232, 240), anchor="lm", stroke_width=3, stroke_fill=SEA)
+        d.text((x - 12 if left else x + 12, y), name, font=f_city, fill=(226, 232, 240),
+               anchor="rm" if left else "lm", stroke_width=3, stroke_fill=SEA)
         shown += 1
         if shown >= 8:
             break
@@ -302,10 +316,25 @@ def render_quake_map(event: dict, out_path: Path, size: tuple = (1080, 1350), ma
     return True
 
 
+# Harita yalnız depremin kendisini bildiren haberde çıkar; sonrasındaki gelişme (tatil, yardım, hasar tespiti, ziyaret)
+# normal görsel akışına gider (27.12.2026: "okullara deprem tatili" haberine büyüklük haritası çıktı)
+_QUAKE_HEADLINE_RE = re.compile(r"deprem|sarsıntı|sallan|sarsıl|artçı|\b[4-9][.,]\d\b")
+_AFTERMATH_RE = re.compile(
+    r"tatil|ara veril|\beğitime\b|\bokul|\bders(?:ler\w*)?\b|\bsınav|yardım|bağış|kampanya|\bdestek|çadır|konteyner|"
+    r"hasar tespit|taziye|geçmiş olsun|ziyaret|depremzede|depremden|\bsonrası|\bardından")
+
+
+def reports_quake_itself(title: str) -> bool:
+    """Başlık depremin kendisini mi bildiriyor?"""
+    t = (title or "").replace("İ", "i").replace("I", "ı").lower()
+    return bool(_QUAKE_HEADLINE_RE.search(t)) and not _AFTERMATH_RE.search(t)
+
+
 def quake_map_for_article(article: dict, out_img: Path, requests_mod=None) -> bool:
     """Deprem haberiyse harita kartını out_img'ye yazar ve True döner. Aynı haber için bir kez üretilir."""
     text = f"{article.get('title', '')} {article.get('summary', '')}"
-    if not is_real_earthquake_event(text):
+    titles = [t for t in (article.get("title_orig"), article.get("title")) if t]
+    if not is_real_earthquake_event(text) or not titles or not all(map(reports_quake_itself, titles)):
         return False
     mag = earthquake_magnitude(text)
     if mag is None or mag < MIN_MAP_MAGNITUDE:
