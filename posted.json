@@ -352,16 +352,11 @@
     "https://www.ntv.com.tr/teknoloji/hackerlar-hacklendi-binlerce-kisiye-sahte-e-posta-gonderildi-1757533",
     "https://www.cumhuriyet.com.tr/turkiye/aslan-park-ta-mevzuata-aykiriliklar-tespit-edildi-hayvanlar-baska-tesislere-nakledilecek-2568541",
     "https://www.dunya.com/ekonomi/bitcoinde-kritik-esik-asildi-yeniden-50-bin-dolarin-uzerine-cikti-haberi-852376",
-    "https://www.ntv.com.tr/turkiye/yariyil-tatili-ertelenecek-mi-milli-egitim-bakani-tekin-gundemimizde-yok-1757538"
+    "https://www.ntv.com.tr/turkiye/yariyil-tatili-ertelenecek-mi-milli-egitim-bakani-tekin-gundemimizde-yok-1757538",
+    "https://www.milliyet.com.tr/gundem/afad-sicak-gelismeyi-duyurdu-mugla-aciklarinda-deprem-7828067",
+    "https://www.sozcu.com.tr/egitime-kar-engeli-5-ilcede-okullar-tatil-p394179"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "DW Türkçe",
-      "title": "İsrail'de protestolarda şiddet: İç savaş uyarısı",
-      "sum": "İsrail'de eski Başbakan Benyamin Netanyahu'nun destekçilerinin yeni hükümete karşı düzenlediği protestolar üçüncü haftasında da şiddet olaylarına sahne oldu. Tel Aviv'deki gösterilerde göstericiler polisle çatıştı, yolları kapattı ve bir po",
-      "d": "2026-12-27"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -500,6 +495,13 @@
       "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
       "sum": "Milli Eğitim Bakanı Yusuf Tekin, yarıyıl tatilinin ramazan dolayısıyla erteleneceği iddialarına ilişkin \"Bizim şu anda ara tatilin erkene alınması ya da değiştirilmesi gibi bir gündemimiz yok\" dedi. Bakan Tekin, LGS ve YKS sınav sisteminde ",
       "d": "2026-12-27"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sözcü",
+      "title": "Eğitime kar engeli: 5 ilçede okullar tatil",
+      "sum": "Konya ve Isparta'da etkili olan kar yağışı ve buzlanma nedeniyle 28 Aralık Pazartesi günü bazı yerlerde okullar tatil edildi. Konya'nın Taşkent ve Derebucak ilçelerinde tüm okullar, Hüyük ilçesinde ise sadece ilk ve ortaokullar bir gün süre",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -572,19 +574,19 @@
       "reels": 0,
       "posts": 0,
       "stories": 1,
-      "breaking": 0
+      "breaking": 1
     }
   },
   "last_post_iso": "2026-12-27T23:46:36.558780+03:00",
-  "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
-  "last_source": "NTV",
+  "last_breaking_iso": "2026-12-28T01:01:49.761396+03:00",
+  "last_source": "Sözcü",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "TEKNOLOJİ",
     "TEKNOLOJİ",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "world_ambient",
@@ -664,7 +666,7 @@
     "0945": 1798364754.8076851,
     "breaking-20": 1798401718.4137697,
     "1230": 1798374689.226675,
-    "breaking-22": 1798322512.42398,
+    "breaking-22": 1798408910.0948586,
     "1530": 1798385502.3522954,
     "breaking-06": 1798351344.7655866,
     "breaking-08": 1798358514.7279663,
@@ -682,14 +684,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798236256.5,
-        "story"
-      ],
-      [
-        1798236392.4,
-        "feed"
-      ],
       [
         1798260277.6,
         "feed"
@@ -961,6 +955,14 @@
       [
         1798406110.2,
         "story"
+      ],
+      [
+        1798409173.5,
+        "story"
+      ],
+      [
+        1798409340.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -971,8 +973,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798404396.6,
-      "usage": 36,
+      "ts": 1798408909.8,
+      "usage": 35,
       "total": 100
     },
     "feed_pauses": [
@@ -1072,6 +1074,10 @@
       [
         1798405033.1,
         "bitcoin'de kritik eşik aşıldı: yeniden 50 bin doların üzerine çıktı"
+      ],
+      [
+        1798409340.6,
+        "eğitime kar engeli: 5 ilçede okullar tatil"
       ]
     ],
     "recent_variants": {
@@ -1084,12 +1090,12 @@
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
-        "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
-        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet."
+        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
+        "Günün özeti için @manset.otesi'yi takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1101,12 +1107,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Gök Vatan’da milli gurur: Gökyüzünü süsleyen KAAN'ın yeni görüntüleri paylaşıldı",
-      "s": "Savunma Sanayii Başkanlığı, Türkiye'nin milli muharip uçağı KAAN'ın seri üretime esas teşkil edecek ilk prototipi olan KAAN-1'in yeni görüntülerini paylaştı. KAAN'ın P1 prototipi ilk uçuşunu başarıyla gerçekleştirmişti. Uçağın 2028'de seri",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-26",
       "t": "Uludağ’da telesiyej arızası: Bakan Çiftçi: 64 kişiden 48'i kurtarıldı",
@@ -1422,6 +1422,13 @@
       "s": "Milli Eğitim Bakanı Yusuf Tekin, yarıyıl tatilinin ramazan dolayısıyla erteleneceği iddialarına ilişkin \"Bizim şu anda ara tatilin erkene alınması ya da değiştirilmesi gibi bir gündemimiz yok\" dedi. Bakan Tekin, LGS ve YKS sınav sisteminde",
       "c": "GÜNDEM",
       "src": "NTV"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Eğitime kar engeli: 5 ilçede okullar tatil",
+      "s": "Konya ve Isparta'da etkili olan kar yağışı ve buzlanma nedeniyle 28 Aralık Pazartesi günü bazı yerlerde okullar tatil edildi. Konya'nın Taşkent ve Derebucak ilçelerinde tüm okullar, Hüyük ilçesinde ise sadece ilk ve ortaokullar bir gün süre",
+      "c": "GÜNDEM",
+      "src": "Sözcü"
     }
   ],
   "meta_api_calls": {
@@ -1461,8 +1468,8 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 5,
-      "other": 3
+      "publish": 15,
+      "other": 4
     }
   },
   "original_content": {
@@ -1696,7 +1703,9 @@
     },
     "2026-12-28": {
       "s:NTV": 1,
-      "g:ana akım": 1
+      "g:ana akım": 1,
+      "s:Sözcü": 1,
+      "g:muhalif": 1
     }
   },
   "video_specials": {
@@ -2314,7 +2323,7 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 1
+        "onay": 3
       }
     },
     "yayinlar": [
@@ -2322,6 +2331,16 @@
         "gun": "2026-12-28",
         "grup": "story",
         "baslik": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": "Eğitime kar engeli: 5 ilçede okullar tatil"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Eğitime kar engeli: 5 ilçede okullar tatil"
       }
     ],
     "listeler": [],
@@ -2405,11 +2424,6 @@
   },
   "hikaye_ayna": [
     [
-      "18116277017262408",
-      "18118018877525194",
-      1798236256.5
-    ],
-    [
       "18128254009820607",
       "17908710852608300",
       1798260373.0
@@ -2428,6 +2442,11 @@
       "18116152667569473",
       "18304501348288006",
       1798397301.3
+    ],
+    [
+      "18124790987104587",
+      "18162668995516643",
+      1798409173.5
     ]
   ],
   "piyasa_deneme": [
@@ -2554,27 +2573,31 @@
       [
         1798394183.5,
         "ok"
+      ],
+      [
+        1798409356.0,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
     "channel": "6b2f8ef301be4a856c055062",
     "handle": "mansetotesitr",
     "analiz": {
-      "date": "2026-12-27",
-      "notes": "1. İlk cümle, haberin öznesini ve gerçekleşen olayı doğrudan veren, yorumsuz bir yargı cümlesiyle başlamalıdır.\n2. Metinler, okurun hızlıca tarayabileceği şekilde en fazla iki kısa paragraftan oluşmalı ve toplamda 280 karakter sınırını aşmamalıdır.\n3. Haberin içeriğinde; okurun günlük yaşamını doğrudan etkileyen (fiyat, güvenlik, ulaşım, hava durumu gibi) somut veriler ve sonuçlar önceliklendirilmelidir.\n4. Bilgi aktarımı, yalnızca doğrulanmış veriye dayanmalı; tahmin, kişisel yorum veya metinde yer almayan bir çıkarım asla eklenmemelidir.",
+      "date": "2026-12-28",
+      "notes": "1. Metne doğrudan haberin öznesi veya gerçekleşen ana olayla başlayın; giriş cümlesini bağlaçlarla veya dolaylı ifadelerle başlatmaktan kaçının.\n\n2. Cümleleri 280 karakter sınırını zorlamayacak şekilde kısa tutun; tek bir tweet içinde en fazla iki net bilgiye yer verin.\n\n3. Okurun günlük yaşamına doğrudan dokunan (ekonomi, hava durumu, resmi düzenlemeler) veya somut sonuç doğuran gelişmeleri, soyut açıklamaların önüne alın.\n\n4. Haberi aktarırken sadece doğrulanmış veriye sadık kalın; yorum, tahmin veya metinle ilgisi olmayan kişisel çıkarımlara yer vermeyin.",
       "trends": [
-        "meteoroloji (500+)",
-        "wetter (100+)",
-        "akaryakıt (2000+)",
-        "malatya namaz vakitleri (200+)",
-        "deprem (2000+)",
-        "elektrik tüketimi (100+)",
-        "mavericks - suns (100+)",
-        "sara (200+)",
-        "jazz - pacers (100+)",
-        "bulgaristan covid salgını (200+)"
+        "alperen şengün (200+)",
+        "merkezi atama sonuçları (200+)",
+        "oryantiring (200+)",
+        "masterchef kim kazandı (1000+)",
+        "adana hava durumu (2000+)",
+        "aday mara (200+)",
+        "estevao (100+)",
+        "resmi gazete (2000+)",
+        "ömür usta fragman (5000+)",
+        "van dijk (200+)"
       ],
-      "measured": 0
+      "measured": 12
     }
   }
 }
