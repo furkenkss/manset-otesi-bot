@@ -339,17 +339,10 @@
     "https://www.aa.com.tr/tr/ekonomi/kalkinma-yolu-projesi-ile-turkiye-ve-korfez-ulkeleri-arasinda-ortak-yatirimlar-bekleniyor/4172265",
     "https://www.cumhuriyet.com.tr/dunya/guney-kibris-ta-korkutan-grip-ve-covid-19-yogunlugu-hastaneler-alarma-gecti-2568440",
     "https://www.sozcu.com.tr/mustehcenlikten-gozaltina-alinan-fenomen-zelal-in-ifadesi-ortaya-cikti-p394096",
-    "https://www.sabah.com.tr/dunya/fransiz-rapci-tiakolanin-konseri-faciaya-donustu-en-az-10-kisi-hayatini-kaybetti-cok-sayida-yarali-var-7730540"
+    "https://www.sabah.com.tr/dunya/fransiz-rapci-tiakolanin-konseri-faciaya-donustu-en-az-10-kisi-hayatini-kaybetti-cok-sayida-yarali-var-7730540",
+    "https://www.yenisafak.com/gundem/ak-partide-yilin-son-myksi-emekli-maasi-s-400-ve-made-in-eu-masada-4886446"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "NTV",
-      "title": "Fatih'te bebek arabasıyla denize düşen 1 yaşındaki Erdem Uzda'yı Kadir Özkaya kurtardı",
-      "title_orig": "Denize düşen bebeğin peşine buz gibi suya atladı",
-      "sum": "Fatih Cibali Mahallesi'ndeki Şair Nedim Parkı'nda Dilan M.'nin bir yaşındaki bebeği Erdem Uzda bebek arabasıyla denize düştü. Çevrede bulunan Kadir Özkaya suya atlayarak bebeği çıkardı. Sağlık ekiplerince hastaneye kaldırılan bebeğin hayati",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "Milliyet",
@@ -489,6 +482,13 @@
       "title_orig": "Fransız rapçi Tiakola’nın konseri faciaya dönüştü! En az 10 kişi hayatını kaybetti! Çok sayıda yaralı var",
       "sum": "Kamerun'un başkenti Yaounde'de Fransız rap sanatçısı Tiakola'nın konserinde çıkan izdihamda en az 10 kişi hayatını kaybetti, çok sayıda kişi yaralandı. Ngoa Ekele Askeri Stadı'ndaki konser için girişinde toplanan binlerce kişinin kalabalık ",
       "d": "2026-12-27"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "AK Parti’de yılın son MYK’sı: Emekli maaşı S-400 ve Made in Eu masada",
+      "sum": "AK Parti'nin 2026 yılındaki son Merkez Yürütme Kurulu toplantısı Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığında gerçekleştirilecek. Toplantıda yeni yılda hayata geçirilmesi beklenen emekli maaşı düzenlemesi, Terörsüz Türkiye süreci ve Avr",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -551,26 +551,26 @@
       "breaking": 4
     },
     "2026-12-27": {
-      "reels": 6,
+      "reels": 7,
       "posts": 6,
       "stories": 7,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-27T16:31:38.396934+03:00",
+  "last_post_iso": "2026-12-27T16:46:20.047151+03:00",
   "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
-  "last_source": "Sabah",
-  "last_category": "DÜNYA",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "economy_clean",
+  "last_motion_style": "pan_left",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -627,7 +627,7 @@
     "1300": 1798376517.755455,
     "0530": 1798349467.2319846,
     "1330": 1798378298.8089967,
-    "1345": 1798292752.4612918,
+    "1345": 1798379180.048519,
     "1415": 1798294579.3222106,
     "1500": 1798297274.1246738,
     "1545": 1798300008.6482959,
@@ -661,10 +661,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798206760.2,
-        "feed"
-      ],
       [
         1798208376.6,
         "story"
@@ -936,6 +932,10 @@
       [
         1798378834.8,
         "feed"
+      ],
+      [
+        1798379884.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -968,10 +968,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798293199.3,
-        "kemal kılıçdaroğlu’ndan özgür özel’e arınma mesajı: i̇radeyi satın alanlar partiden tasfiye edilecek"
-      ],
       [
         1798297777.0,
         "hasat 2026 etkinliğinde türkiye'nin teknoloji girişimlerine 141,5 milyon tl destek sağlandı"
@@ -1043,16 +1039,20 @@
       [
         1798378834.8,
         "fransız rapçi tiakola’nın konseri faciaya dönüştü. en az 10 kişi hayatını kaybetti. çok sayıda yaralı var"
+      ],
+      [
+        1798379884.9,
+        "ak parti’de yılın son myk’sı: emekli maaşı s-400 ve made in eu masada"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1072,12 +1072,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
-      "s": "ABD arabuluculuğuyla 24 Aralık'ta yürürlüğe giren Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi. Ateşkes süresince taraflar karşılıklı olarak birbirlerini ihlal etmekle suçladı. Rusya Savunma Bakanlığı Ukrayna'nın binlerce kez ihlal",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-26",
       "t": "Endonezya'da 5,5 büyüklüğünde deprem",
@@ -1381,6 +1375,13 @@
       "s": "Kamerun'un başkenti Yaounde'de Fransız rap sanatçısı Tiakola'nın konserinde çıkan izdihamda en az 10 kişi hayatını kaybetti, çok sayıda kişi yaralandı. Ngoa Ekele Askeri Stadı'ndaki konser için girişinde toplanan binlerce kişinin kalabalık",
       "c": "DÜNYA",
       "src": "Sabah"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "AK Parti’de yılın son MYK’sı: Emekli maaşı S-400 ve Made in Eu masada",
+      "s": "AK Parti'nin 2026 yılındaki son Merkez Yürütme Kurulu toplantısı Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığında gerçekleştirilecek. Toplantıda yeni yılda hayata geçirilmesi beklenen emekli maaşı düzenlemesi, Terörsüz Türkiye süreci ve Avr",
+      "c": "GÜNDEM",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1416,7 +1417,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 102,
+      "publish": 107,
       "other": 14
     }
   },
@@ -1530,8 +1531,8 @@
       "s:Dünya": 2,
       "s:Hürriyet": 1,
       "s:CNN Türk": 3,
-      "s:Yeni Şafak": 2,
-      "g:hükümete yakın": 3,
+      "s:Yeni Şafak": 3,
+      "g:hükümete yakın": 4,
       "s:Anadolu Ajansı": 2,
       "g:kamu": 2,
       "s:DW Türkçe": 1,
@@ -2137,8 +2138,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 22,
-        "ikinci": 13,
+        "onay": 23,
+        "ikinci": 14,
         "engel": 1
       }
     },
@@ -2252,6 +2253,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "Fransız rapçi Tiakola’nın konseri faciaya dönüştü. En az 10 kişi hayatını kaybetti. Çok sayıda yaralı var"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "AK Parti’de yılın son MYK’sı: Emekli maaşı S-400 ve Made in Eu masada"
       }
     ],
     "listeler": [],
@@ -2285,10 +2291,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798293232.6,
-        "1190502893945858"
-      ],
       [
         1798297809.6,
         "1873170233929464"
@@ -2490,6 +2492,10 @@
       ],
       [
         1798378846.7,
+        "ok"
+      ],
+      [
+        1798379915.2,
         "ok"
       ]
     ],
