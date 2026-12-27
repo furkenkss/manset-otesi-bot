@@ -310,17 +310,10 @@
     "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-izmirde-konustu-yeni-donemin-kapilari-acildi-7827542",
     "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-ya-da-indirim-var-mi-iste-27-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-940040",
     "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-27-aralik-2026-haberi-852308",
-    "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-27-aralik-2026-dolar-euro-fiyatlari-haberi-940038"
+    "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-27-aralik-2026-dolar-euro-fiyatlari-haberi-940038",
+    "https://www.dunya.com/ekonomi/elektrik-faturalarinda-yeni-donem-1-ocakta-basliyor-820-tl-siniri-uygulanacak-haberi-852316"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Ekonomim",
-      "title": "Uludağ’da telesiyej arızası: Bakan Çiftçi: 64 kişiden 48'i kurtarıldı",
-      "title_orig": "Uludağ’da telesiyej arızası! Bakan Çiftçi: 64 kişiden 48'i kurtarıldı",
-      "sum": "Uludağ'daki Birinci Oteller Bölgesi'nde bulunan Fahri Otel telesiyejinde teknik arıza meydana geldi ve 64 tatilci mahsur kaldı. İçişleri Bakanı Mustafa Çiftçi, mahsur kalan 64 kişiden 48'inin kurtarıldığını açıkladı. Kalan vatandaşların kur",
-      "d": "2026-12-26"
-    },
     {
       "category": "EKONOMİ",
       "source": "Anadolu Ajansı",
@@ -462,6 +455,13 @@
       "title_orig": "Dolar/TL bugün ne kadar? (27 Aralık 2026 dolar - Euro fiyatları)",
       "sum": "27 Aralık güncel döviz kuruna göre 1 dolar 51,62 TL, 1 euro 55,30 TL. Banka ve döviz bürosu fiyatları küçük farklar gösterebilir.",
       "d": "2026-12-27"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Dünya",
+      "title": "Elektrik faturalarında yeni dönem 1 Ocak’ta başlıyor: 820 TL sınırı uygulanacak",
+      "sum": "Elektrik faturalarında devlet desteğine ilişkin yeni düzenleme 1 Ocak 2027 tarihinde yürürlüğe girecek. Yıllık elektrik tüketimi 3 bin kilovatsaati aşan ve aylık ortalama 820 TL ile üzerinde fatura ödeyen aboneler elektrik desteğinden yarar",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -525,25 +525,25 @@
     },
     "2026-12-27": {
       "reels": 1,
-      "posts": 1,
+      "posts": 2,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-27T08:31:06.675127+03:00",
+  "last_post_iso": "2026-12-27T09:21:37.652657+03:00",
   "last_breaking_iso": "2026-12-27T00:13:53.424838+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "Dünya",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
-  "last_motion_style": "pan_right",
+  "last_music_style": "morning_bright",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -591,7 +591,7 @@
     "2045": 1798317977.1929564,
     "2105": 1798319161.4369445,
     "breaking-04": 1798344119.065081,
-    "0620": 1798266080.3823888,
+    "0620": 1798352497.6591613,
     "1045": 1798281974.6624475,
     "1100": 1798282933.9258103,
     "1115": 1798283782.1706111,
@@ -893,6 +893,10 @@
       [
         1798350122.9,
         "feed"
+      ],
+      [
+        1798353079.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -925,14 +929,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798265158.9,
-        "endonezya'da 5,5 büyüklüğünde deprem"
-      ],
-      [
-        1798266593.3,
-        "9 kişi ve 11 kuruluşun mal varlığı donduruldu"
-      ],
       [
         1798268807.5,
         "uzayda tarihi keşif: bir ötegezegenden ilk kez doğrudan radyo sinyali alındı"
@@ -1004,16 +1000,20 @@
       [
         1798350122.9,
         "27 aralık güncel kur: dolar 51,62 tl, euro 55,30 tl"
+      ],
+      [
+        1798353079.3,
+        "elektrik faturalarında yeni dönem 1 ocak’ta başlıyor: 820 tl sınırı uygulanacak"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1033,12 +1033,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "İstanbul'da sürücülere uyarı: Mahmutbey yönünde ulaşım 5 saat duracak",
-      "s": "İstanbul'da O-3 kara yolunun Mahmutbey istikameti, Bayrampaşa'da yürütülen kavşak çalışmaları sebebiyle 27 Aralık Pazar günü 00.00-05.00 saatleri arasında trafiğe kapatılacak. Ulaşım belirtilen 5 saatlik süre boyunca duracak.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-25",
       "t": "Türkiye, Selçuklu ve İlhanlı dönemlerine ait 18 eseri İran’a iade ediyor",
@@ -1332,6 +1326,12 @@
       "t": "27 Aralık güncel kur: Dolar 51,62 TL, euro 55,30 TL",
       "s": "27 Aralık güncel döviz kuruna göre 1 dolar 51,62 TL, 1 euro 55,30 TL. Banka ve döviz bürosu fiyatları küçük farklar gösterebilir.",
       "c": "EKONOMİ"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Elektrik faturalarında yeni dönem 1 Ocak’ta başlıyor: 820 TL sınırı uygulanacak",
+      "s": "Elektrik faturalarında devlet desteğine ilişkin yeni düzenleme 1 Ocak 2027 tarihinde yürürlüğe girecek. Yıllık elektrik tüketimi 3 bin kilovatsaati aşan ve aylık ortalama 820 TL ile üzerinde fatura ödeyen aboneler elektrik desteğinden yarar",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1367,7 +1367,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 23,
+      "publish": 28,
       "other": 7
     }
   },
@@ -1477,7 +1477,8 @@
       "g:ana akım": 2,
       "s:Milliyet": 1,
       "s:Ekonomim": 1,
-      "g:ekonomi": 1
+      "g:ekonomi": 2,
+      "s:Dünya": 1
     }
   },
   "video_specials": {
@@ -2010,7 +2011,7 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 5
+        "onay": 6
       }
     },
     "yayinlar": [
@@ -2038,6 +2039,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "27 Aralık güncel kur: Dolar 51,62 TL, euro 55,30 TL"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "Elektrik faturalarında yeni dönem 1 Ocak’ta başlıyor: 820 TL sınırı uygulanacak"
       }
     ],
     "listeler": [],
@@ -2071,14 +2077,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798265176.8,
-        "2669016876844077"
-      ],
-      [
-        1798266611.5,
-        "2654426925061716"
-      ],
       [
         1798268839.9,
         "1721861688989653"
@@ -2146,6 +2144,10 @@
       [
         1798350157.0,
         "1511372540876487"
+      ],
+      [
+        1798353096.7,
+        "1217350044092384"
       ]
     ]
   },
@@ -2249,6 +2251,10 @@
       ],
       [
         1798350164.1,
+        "ok"
+      ],
+      [
+        1798353102.9,
         "ok"
       ]
     ],
