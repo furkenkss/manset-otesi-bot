@@ -311,16 +311,10 @@
     "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-ya-da-indirim-var-mi-iste-27-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-940040",
     "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-27-aralik-2026-haberi-852308",
     "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-27-aralik-2026-dolar-euro-fiyatlari-haberi-940038",
-    "https://www.dunya.com/ekonomi/elektrik-faturalarinda-yeni-donem-1-ocakta-basliyor-820-tl-siniri-uygulanacak-haberi-852316"
+    "https://www.dunya.com/ekonomi/elektrik-faturalarinda-yeni-donem-1-ocakta-basliyor-820-tl-siniri-uygulanacak-haberi-852316",
+    "https://www.ekonomim.com/foto-galeri/ekonomi/2027-sonunda-enflasyon-ve-dolartl-ne-olacak-ekonomistlerin-beklentileri-belli-oldu-galeri-940051"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Anadolu Ajansı",
-      "title": "Bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı",
-      "sum": "Türkiye İstatistik Kurumu verilerine göre bitkisel üretim bu yıl geçen yıla kıyasla yüzde 19,8 artarak 143,6 milyon tonla rekor kırdı. Tahıl grubunda buğday üretimi yüzde 37,9 artışla 24,8 milyon ton, arpa üretimi yüzde 66,7 artışla 10 mily",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -462,6 +456,14 @@
       "title": "Elektrik faturalarında yeni dönem 1 Ocak’ta başlıyor: 820 TL sınırı uygulanacak",
       "sum": "Elektrik faturalarında devlet desteğine ilişkin yeni düzenleme 1 Ocak 2027 tarihinde yürürlüğe girecek. Yıllık elektrik tüketimi 3 bin kilovatsaati aşan ve aylık ortalama 820 TL ile üzerinde fatura ödeyen aboneler elektrik desteğinden yarar",
       "d": "2026-12-27"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/TL beklentileri açıklandı",
+      "title_orig": "2027 sonunda enflasyon ve dolar/TL ne olacak? Ekonomistlerin beklentileri belli oldu",
+      "sum": "Ekonomistlerin 2026 yıl sonu enflasyon beklentisi yüzde 29,84'e gerilerken, 2027 sonu tahmini yüzde 24,50'ye yükseldi. Dolar/TL beklentisi ise 2027 sonu için 62,50'ye, 2028 sonu için 73,00'e geriledi.",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -524,23 +526,23 @@
       "breaking": 4
     },
     "2026-12-27": {
-      "reels": 1,
+      "reels": 2,
       "posts": 2,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-27T09:21:37.652657+03:00",
+  "last_post_iso": "2026-12-27T10:01:16.080831+03:00",
   "last_breaking_iso": "2026-12-27T00:13:53.424838+03:00",
-  "last_source": "Dünya",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "zoom_in",
@@ -606,7 +608,7 @@
     "1545": 1798300008.6482959,
     "breaking-16": 1798300922.0569723,
     "1630": 1798302663.5704992,
-    "0700": 1798268471.4027715,
+    "0700": 1798354876.424457,
     "1700": 1798304516.8146315,
     "1745": 1798307151.4350796,
     "0815": 1798273011.572248,
@@ -897,6 +899,10 @@
       [
         1798353079.3,
         "feed"
+      ],
+      [
+        1798355350.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -907,8 +913,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798349466.7,
-      "usage": 33,
+      "ts": 1798354876.1,
+      "usage": 32,
       "total": 100
     },
     "feed_pauses": [
@@ -929,10 +935,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798268807.5,
-        "uzayda tarihi keşif: bir ötegezegenden ilk kez doğrudan radyo sinyali alındı"
-      ],
       [
         1798270629.2,
         "ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı değişebilir"
@@ -1004,16 +1006,20 @@
       [
         1798353079.3,
         "elektrik faturalarında yeni dönem 1 ocak’ta başlıyor: 820 tl sınırı uygulanacak"
+      ],
+      [
+        1798355350.7,
+        "ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/tl beklentileri açıklandı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1033,12 +1039,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "Türkiye, Selçuklu ve İlhanlı dönemlerine ait 18 eseri İran’a iade ediyor",
-      "s": "İstanbul'da bir koleksiyonerin başvurusuyla ortaya çıkarılan Selçuklu ve İlhanlı dönemlerine ait 18 tarihî eser İran'a iade ediliyor. Eserlerin İran kökenli olduğu iki ülkenin uzmanlarınca yapılan incelemelerin ardından doğrulandı.",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-25",
       "t": "Süt sektörü yeni yılda toparlanma bekliyor",
@@ -1332,6 +1332,12 @@
       "t": "Elektrik faturalarında yeni dönem 1 Ocak’ta başlıyor: 820 TL sınırı uygulanacak",
       "s": "Elektrik faturalarında devlet desteğine ilişkin yeni düzenleme 1 Ocak 2027 tarihinde yürürlüğe girecek. Yıllık elektrik tüketimi 3 bin kilovatsaati aşan ve aylık ortalama 820 TL ile üzerinde fatura ödeyen aboneler elektrik desteğinden yarar",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/TL beklentileri açıklandı",
+      "s": "Ekonomistlerin 2026 yıl sonu enflasyon beklentisi yüzde 29,84'e gerilerken, 2027 sonu tahmini yüzde 24,50'ye yükseldi. Dolar/TL beklentisi ise 2027 sonu için 62,50'ye, 2028 sonu için 73,00'e geriledi.",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1367,8 +1373,8 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 28,
-      "other": 7
+      "publish": 33,
+      "other": 8
     }
   },
   "original_content": {
@@ -1476,8 +1482,8 @@
       "s:NTV": 1,
       "g:ana akım": 2,
       "s:Milliyet": 1,
-      "s:Ekonomim": 1,
-      "g:ekonomi": 2,
+      "s:Ekonomim": 2,
+      "g:ekonomi": 3,
       "s:Dünya": 1
     }
   },
@@ -1920,6 +1926,26 @@
       "author": "Tyler",
       "license": "Unsplash Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://unsplash.com/license"
+    },
+    {
+      "at": "2026-12-27T07:09:10Z",
+      "context": "Ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/TL beklentileri açıklandı",
+      "provider": "pixabay",
+      "id": "12564",
+      "page_url": "https://pixabay.com/videos/id-12564/",
+      "author": "ARTXROOM",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-27T07:09:10Z",
+      "context": "Ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/TL beklentileri açıklandı",
+      "provider": "pixabay",
+      "id": "138317",
+      "page_url": "https://pixabay.com/videos/id-138317/",
+      "author": "NickyPe",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -1963,7 +1989,9 @@
     "pixabay:68559",
     "coverr:ZegvenqeRc",
     "unsplash:ip7GFn5JqX8",
-    "unsplash:eqd0f78u9nI"
+    "unsplash:eqd0f78u9nI",
+    "pixabay:12564",
+    "pixabay:138317"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2011,7 +2039,7 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 6
+        "onay": 7
       }
     },
     "yayinlar": [
@@ -2044,6 +2072,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "Elektrik faturalarında yeni dönem 1 Ocak’ta başlıyor: 820 TL sınırı uygulanacak"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "Ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/TL beklentileri açıklandı"
       }
     ],
     "listeler": [],
@@ -2077,10 +2110,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798268839.9,
-        "1721861688989653"
-      ],
       [
         1798270662.8,
         "1204387808757523"
@@ -2148,6 +2177,10 @@
       [
         1798353096.7,
         "1217350044092384"
+      ],
+      [
+        1798355369.0,
+        "1541045647898080"
       ]
     ]
   },
@@ -2255,6 +2288,10 @@
       ],
       [
         1798353102.9,
+        "ok"
+      ],
+      [
+        1798355376.3,
         "ok"
       ]
     ],
