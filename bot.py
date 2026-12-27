@@ -4219,7 +4219,7 @@ import yeni_yil
 
 NEWS_VIDEO_BRAND = {"label": "MANŞET ÖTESİ", "handle": "@manset.otesi"}
 _SPACE_RE = re.compile(r"\b(?:uzay|nasa|astronot|roket|uydu|mars|ay'a|ay yüzeyi|güneş tutulması|ay tutulması|gezegen|galaksi|teleskop|meteor|kuyruklu yıldız)")
-_STOCK_SENSITIVE_RE = re.compile(r"\b(?:öldü|ölü|hayatını kaybetti|yaralı|yaralandı|cinayet|saldırı|patlama|yangın|kaza|sel\b|deprem|şehit|cenaze|tutuklandı|gözaltı|istismar|intihar)")
+_STOCK_SENSITIVE_RE = re.compile(r"\b(?:öldü|ölü|hayatını kaybetti|yaralı|yaralandı|cinayet|saldırı|patlama|yangın|kaza|sel\b|deprem|göçük|çökme|çöktü|can verdi|can kaybı|facia|şehit|cenaze|tutuklandı|gözaltı|istismar|intihar)")
 MAX_DAILY_VIDEO_SPECIALS = 3
 # Dolar/euro grafiği son 30 günü gösterir: daha sık çıkarsa neredeyse aynı grafik tekrarlanır (kullanıcı 22.12.2026)
 FX_CHART_MIN_DAYS = 30
@@ -4268,12 +4268,15 @@ def build_reel_with_stock_video(article: dict, date_str: str, candidates: list, 
     if not is_breaking and not _STOCK_SENSITIVE_RE.search(lead) and not yol_haritasi.find_route(article):
         accent = get_news_accent(article["category"], article=article)
         show_src = should_show_source("news", article)
-        archive_q = ["space", "rocket launch", "earth from space"] if _SPACE_RE.search(text) else None
+        queries, place = video_reels.article_queries(article)
+        queries = queries or pick_pixabay_queries(article, strict=True)
+        archive_q = ["space", "rocket launch", "earth from space"] if _SPACE_RE.search(text) else [place] if place else None
+        print(f"Stok video sorguları: {queries} | arşiv: {archive_q}")
         res = video_reels.build_stock_news_reel(
             article, OUTPUT_REEL,
             text_overlay_fn=lambda p: create_reel_overlay_png(article["category"], article["title"], article["summary"],
                                                               article["source"], date_str, p, accent=accent, show_src=show_src),
-            queries=pick_pixabay_queries(article, strict=True), duration=REEL_DURATION_SEC, accent_hex=rgb_to_ffmpeg_hex(accent),
+            queries=queries, duration=REEL_DURATION_SEC, accent_hex=rgb_to_ffmpeg_hex(accent),
             data=data, profile="news", synth_wav_fn=_video_synth_wav, archive_queries=archive_q,
         )
     if res is None:
@@ -4711,6 +4714,46 @@ def run_clarity_demo(data: dict) -> None:
 CLARITY_DEMO_MAX = 16
 
 
+def run_video_trial(data: dict, date_str: str, want: int = 5) -> None:
+    """Deneme modu: güncel haberlerden gerçek videolu Reels örnekleri (fotoğrafa dönmeden) ve rapor üretir."""
+    out = Path("dryrun_out")
+    out.mkdir(exist_ok=True)
+    report, made, tried = [], 0, 0
+    for article in sorted(fetch_candidate_news(set()), key=lambda c: -c.get("score", 0)):
+        if made >= want or tried >= 20:
+            break
+        article["summary"] = enrich_summary_from_url(article["link"], article["summary"], title=article["title"])
+        first = re.split(r"(?<=[.!?])\s", str(article.get("summary", "")).strip(), 1)[0]
+        if _STOCK_SENSITIVE_RE.search(f"{article['title']} {first}".lower()):
+            report.append(f"hassas, stok görüntü kullanılmaz: {article['title']}")
+            continue
+        tried += 1
+        queries, place = video_reels.article_queries(article)
+        queries = queries or pick_pixabay_queries(article, strict=True)
+        if not queries and not place:
+            report.append(f"somut görüntü yok: {article['title']}")
+            continue
+        print(f"--- {article['title']} | {queries} | {place}")
+        accent = get_news_accent(article["category"], article=article)
+        dest = out / f"video_{made + 1}.mp4"
+        res = video_reels.build_stock_news_reel(
+            article, dest,
+            text_overlay_fn=lambda p: create_reel_overlay_png(article["category"], article["title"], article["summary"],
+                                                              article["source"], date_str, p, accent=accent,
+                                                              show_src=should_show_source("news", article)),
+            queries=queries, duration=REEL_DURATION_SEC, accent_hex=rgb_to_ffmpeg_hex(accent), data=data,
+            profile="news", synth_wav_fn=_video_synth_wav, archive_queries=[place] if place else None)
+        if res:
+            made += 1
+            data.setdefault("video_clips_used", []).extend(video_reels._clip_key(r) for r in res["records"] if r.get("download_url"))
+            clips = ", ".join(r.get("page_url", "") for r in res["records"] if r.get("download_url"))
+            report.append(f"VİDEO {made}: {article['title']} | {queries} {place} | {clips}")
+        else:
+            report.append(f"uygun klip bulunamadı: {article['title']} | {queries} {place}")
+    (out / "video_rapor.txt").write_text("\n".join(report), encoding="utf-8")
+    print("\n".join(report))
+
+
 def main():
     if not IG_USER_ID or not IG_ACCESS_TOKEN:
         print("IG_USER_ID veya IG_ACCESS_TOKEN eksik.")
@@ -4742,6 +4785,12 @@ def main():
             print("::error::seri modu yalnız deneme modunda (dry_run) çalışır; canlıda seri akşam Reels turunda kendiliğinden çıkar.")
         elif not try_daily_series_reel(now_tr, data, demo=True):
             print("::warning::Deneme: seri bölümü üretilemedi.")
+        return
+    if FORCE_MODE == "video_deneme":  # yalnız deneme modu
+        if DRY_RUN:
+            run_video_trial(data, date_str)
+        else:
+            print("::error::video_deneme modu yalnız deneme modunda (dry_run) çalışır.")
         return
     if FORCE_MODE in ("yilbasi", "yarin"):  # yalnız deneme modu
         if not DRY_RUN:
