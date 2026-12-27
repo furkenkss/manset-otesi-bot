@@ -338,16 +338,10 @@
     "https://www.cnnturk.com/ekonomi/bakan-kurum-detaylari-acikladi-yarisi-bizden-kampanyasi-izmirde-3514167",
     "https://www.aa.com.tr/tr/ekonomi/kalkinma-yolu-projesi-ile-turkiye-ve-korfez-ulkeleri-arasinda-ortak-yatirimlar-bekleniyor/4172265",
     "https://www.cumhuriyet.com.tr/dunya/guney-kibris-ta-korkutan-grip-ve-covid-19-yogunlugu-hastaneler-alarma-gecti-2568440",
-    "https://www.sozcu.com.tr/mustehcenlikten-gozaltina-alinan-fenomen-zelal-in-ifadesi-ortaya-cikti-p394096"
+    "https://www.sozcu.com.tr/mustehcenlikten-gozaltina-alinan-fenomen-zelal-in-ifadesi-ortaya-cikti-p394096",
+    "https://www.sabah.com.tr/dunya/fransiz-rapci-tiakolanin-konseri-faciaya-donustu-en-az-10-kisi-hayatini-kaybetti-cok-sayida-yarali-var-7730540"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Euronews Türkçe",
-      "title": "Torino'daki Molinette hastanesi: 18 yaşındaki gence kişiye özel titanyum çene takıldı",
-      "sum": "Torino'daki Molinette Hastanesi'nde, nadir bir çene malformasyonu bulunan 18 yaşındaki bir hastaya kişiye özel üretilen titanyum çene protezi başarıyla takıldı. Operasyon sayesinde hasta yeniden ağzını açabilme yetisini kazandı.",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "NTV",
@@ -487,6 +481,14 @@
       "title_orig": "Müstehcenlikten gözaltına alınan fenomen Zelal'in ifadesi ortaya çıktı",
       "sum": "İstanbul Pendik'te yaşayan ve sosyal medyada \"Zelal\" adıyla tanınan 21 yaşındaki Z.A., müstehcen içerikli fotoğraf ve video paylaşımları gerekçesiyle gözaltına alındı. Emniyetteki işlemlerinin ardından adliyeye sevk edilen Z.A., çıkarıldığı",
       "d": "2026-12-27"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Sabah",
+      "title": "Fransız rapçi Tiakola’nın konseri faciaya dönüştü. En az 10 kişi hayatını kaybetti. Çok sayıda yaralı var",
+      "title_orig": "Fransız rapçi Tiakola’nın konseri faciaya dönüştü! En az 10 kişi hayatını kaybetti! Çok sayıda yaralı var",
+      "sum": "Kamerun'un başkenti Yaounde'de Fransız rap sanatçısı Tiakola'nın konserinde çıkan izdihamda en az 10 kişi hayatını kaybetti, çok sayıda kişi yaralandı. Ngoa Ekele Askeri Stadı'ndaki konser için girişinde toplanan binlerce kişinin kalabalık ",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -550,25 +552,25 @@
     },
     "2026-12-27": {
       "reels": 6,
-      "posts": 5,
+      "posts": 6,
       "stories": 7,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-27T15:31:28.474314+03:00",
+  "last_post_iso": "2026-12-27T16:31:38.396934+03:00",
   "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
-  "last_source": "Sözcü",
-  "last_category": "GÜNDEM",
+  "last_source": "Sabah",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
-  "last_music_style": "morning_bright",
-  "last_motion_style": "pan_left",
+  "last_music_style": "world_ambient",
+  "last_motion_style": "zoom_out",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -624,7 +626,7 @@
     "0437": 1798346294.9570024,
     "1300": 1798376517.755455,
     "0530": 1798349467.2319846,
-    "1330": 1798291900.7845755,
+    "1330": 1798378298.8089967,
     "1345": 1798292752.4612918,
     "1415": 1798294579.3222106,
     "1500": 1798297274.1246738,
@@ -659,10 +661,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798205887.5,
-        "feed"
-      ],
       [
         1798206760.2,
         "feed"
@@ -934,6 +932,10 @@
       [
         1798376889.5,
         "story"
+      ],
+      [
+        1798378834.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -944,7 +946,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798374688.5,
+      "ts": 1798378298.4,
       "usage": 34,
       "total": 100
     },
@@ -966,14 +968,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798288904.3,
-        "bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı"
-      ],
-      [
-        1798292252.6,
-        "ticaret bakanı bolat: halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı"
-      ],
       [
         1798293199.3,
         "kemal kılıçdaroğlu’ndan özgür özel’e arınma mesajı: i̇radeyi satın alanlar partiden tasfiye edilecek"
@@ -1045,6 +1039,10 @@
       [
         1798375172.0,
         "kalkınma yolu projesi ile gıda işleme, ambalaj ve soğuk zincir alanlarında ortak yatırımlar bekleniyor"
+      ],
+      [
+        1798378834.8,
+        "fransız rapçi tiakola’nın konseri faciaya dönüştü. en az 10 kişi hayatını kaybetti. çok sayıda yaralı var"
       ]
     ],
     "recent_variants": {
@@ -1074,12 +1072,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı",
-      "s": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla yayımlanan Resmi Gazete kararıyla Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-26",
       "t": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
@@ -1382,6 +1374,13 @@
       "s": "İstanbul Pendik'te yaşayan ve sosyal medyada \"Zelal\" adıyla tanınan 21 yaşındaki Z.A., müstehcen içerikli fotoğraf ve video paylaşımları gerekçesiyle gözaltına alındı. Emniyetteki işlemlerinin ardından adliyeye sevk edilen Z.A., çıkarıldığı",
       "c": "GÜNDEM",
       "src": "Sözcü"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Fransız rapçi Tiakola’nın konseri faciaya dönüştü. En az 10 kişi hayatını kaybetti. Çok sayıda yaralı var",
+      "s": "Kamerun'un başkenti Yaounde'de Fransız rap sanatçısı Tiakola'nın konserinde çıkan izdihamda en az 10 kişi hayatını kaybetti, çok sayıda kişi yaralandı. Ngoa Ekele Askeri Stadı'ndaki konser için girişinde toplanan binlerce kişinin kalabalık",
+      "c": "DÜNYA",
+      "src": "Sabah"
     }
   ],
   "meta_api_calls": {
@@ -1417,8 +1416,8 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 95,
-      "other": 13
+      "publish": 102,
+      "other": 14
     }
   },
   "original_content": {
@@ -1532,13 +1531,14 @@
       "s:Hürriyet": 1,
       "s:CNN Türk": 3,
       "s:Yeni Şafak": 2,
-      "g:hükümete yakın": 2,
+      "g:hükümete yakın": 3,
       "s:Anadolu Ajansı": 2,
       "g:kamu": 2,
       "s:DW Türkçe": 1,
       "s:Diken": 1,
       "g:muhalif": 3,
-      "s:Sözcü": 2
+      "s:Sözcü": 2,
+      "s:Sabah": 1
     }
   },
   "video_specials": {
@@ -2137,8 +2137,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 21,
-        "ikinci": 12,
+        "onay": 22,
+        "ikinci": 13,
         "engel": 1
       }
     },
@@ -2247,6 +2247,11 @@
         "gun": "2026-12-27",
         "grup": "story",
         "baslik": "Sosyal medya fenomeni Z.A. müstehcen paylaşımları nedeniyle adli kontrol şartıyla serbest bırakıldı"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "Fransız rapçi Tiakola’nın konseri faciaya dönüştü. En az 10 kişi hayatını kaybetti. Çok sayıda yaralı var"
       }
     ],
     "listeler": [],
@@ -2280,14 +2285,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798288923.3,
-        "1750954023054538"
-      ],
-      [
-        1798292287.0,
-        "1331112982534009"
-      ],
       [
         1798293232.6,
         "1190502893945858"
@@ -2489,6 +2486,10 @@
       ],
       [
         1798375244.2,
+        "ok"
+      ],
+      [
+        1798378846.7,
         "ok"
       ]
     ],
