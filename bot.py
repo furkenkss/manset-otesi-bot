@@ -799,7 +799,7 @@ def rgb_to_ffmpeg_hex(rgb: tuple) -> str:
     return f"0x{rgb[0]:02X}{rgb[1]:02X}{rgb[2]:02X}"
 
 
-SHOW_SOURCE_CREDIT = os.environ.get("SHOW_SOURCE_CREDIT", "0").strip() == "1"
+SHOW_SOURCE_CREDIT = os.environ.get("SHOW_SOURCE_CREDIT", "1").strip() == "1"  # furkan 27.12.2026: "kaynağı aç ama küçük olsun"
 
 
 def should_show_source(content_kind: str = "news", article: dict | None = None) -> bool:
@@ -2642,11 +2642,11 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
         for line in textwrap.wrap(clean_sum, width=42):
             draw.text((70, y_cursor), line, font=font_sum, fill=(*TEXT_MUTED, 255))
             y_cursor += 44
+    if show_src and source:
+        draw.text((70, y_cursor + 10), f"Kaynak: {source}", font=load_font(24, bold=False), fill=(180, 194, 214, 255))
 
     serbest_foto.stamp(draw, W - 70, 1676, load_font(20))
     # Sayfa adı yazılmaz: Reels'te Instagram kendi menüsünü ve profil adını bunun üstüne bindiriyor (27.12.2026)
-    if show_src and source:
-        draw.text((W - 70, 1737), f"Kaynak: {source}", font=load_font(24, bold=False), fill=(180, 194, 214, 255), anchor="rm")
     img.save(out_png, format="PNG")
 
 
@@ -2928,9 +2928,10 @@ def build_feed_post_image(category: str, title: str, summary: str, source: str, 
 
     serbest_foto.stamp(draw, W - 80, 1198, load_font(18))
     draw.line([(80, 1210), (W - 80, 1210)], fill=(51, 65, 85), width=2)
-    _ft = f"Kaynak: {source}  •  @manset.otesi" if should_show_source("news", {"source": source}) else "@manset.otesi"
-    draw.text((80, 1245), _ft, font=font_credit, fill=TEXT_WHITE)
-    draw_follow_pill(draw, W - 80, 1262, 80 + int(draw.textlength(_ft, font=font_credit)))
+    draw.text((80, 1245), "@manset.otesi", font=font_credit, fill=TEXT_WHITE)
+    if should_show_source("news", {"source": source}):
+        draw.text((80, 1292), f"Kaynak: {source}", font=load_font(22, bold=False), fill=TEXT_MUTED)
+    draw_follow_pill(draw, W - 80, 1262, 80 + int(draw.textlength("@manset.otesi", font=font_credit)))
     img.save(POST_IMAGE, format="JPEG", **kalite.JPEG)
     # Kart Reels'e çevrilirse küçülüp okunmuyordu: aynı haberin tam ekran dikey eşi (post_reels.py kullanır)
     dikey = _build_dikey_haber({**(article or {}), "category": category, "title": title, "summary": summary, "source": source},

@@ -317,17 +317,11 @@
     "https://www.cnnturk.com/turkiye/bakan-kurum-duyurdu-vanda-hasar-tespit-calismalari-tamamlandi-3514076",
     "https://www.ekonomim.com/foto-galeri/ekonomi/300-bin-tl-ihtiyac-kredisinin-geri-odemesi-ne-kadar-oldu-iste-banka-banka-guncel-oranlar-galeri-940059",
     "https://www.ekonomim.com/ekonomi/yilbasina-gunler-kala-kokina-fiyatlari-artti-demeti-cep-yakiyor-haberi-940063",
-    "https://www.cnnturk.com/video/turkiye/okul-saldirilarina-karsi-yeni-plan-ogrencilere-3-asamali-takip-sistemi-geliyor-3514094"
+    "https://www.cnnturk.com/video/turkiye/okul-saldirilarina-karsi-yeni-plan-ogrencilere-3-asamali-takip-sistemi-geliyor-3514094",
+    "https://www.yenisafak.com/gundem/ak-parti-izmir-buyuksehir-belediye-baskani-cemil-tugaydan-secim-iddialarina-sert-tepki-alnini-karislarim-4886393",
+    "https://www.dunya.com/gundem/z-kusagi-ofise-gitmek-istemiyor-mu-iste-sirketlerin-yaptigi-5-buyuk-hata-haberi-852328"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "ShiftDelete",
-      "title": "HASAT 2026 etkinliğinde Türkiye'nin teknoloji girişimlerine 141,5 milyon TL destek sağlandı",
-      "title_orig": "141,5 Milyon TL'lik Destek! Türkiye'nin Teknoloji Girişimleri HASAT 2026'da Buluştu!",
-      "sum": "Türkiye'nin teknoloji girişimleri HASAT 2026'da buluştu ve 141,5 milyon TL'lik destek açıklandı. Paketin 75,5 milyon TL'si yedi girişime yatırım olarak ayrıldı.",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "TRT Haber",
@@ -468,6 +462,14 @@
       "title": "Okul saldırılarına karşı yeni plan: Öğrencilere 3 aşamalı takip sistemi geliyor",
       "sum": "Meclis Araştırma Komisyonu'nun hazırladığı okul saldırılarını önlemeye yönelik taslak raporda sona gelindi. Raporda öğrenciler için öğretmen, psikolojik danışman ve çocuk psikiyatristinden oluşan üç aşamalı takip sistemi kurulması planlanıy",
       "d": "2026-12-27"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Z kuşağı haftada dört veya beş gün ofise giderken şirketler beklentileri karşılamıyor",
+      "title_orig": "Z kuşağı ofise gitmek istemiyor mu? İşte şirketlerin yaptığı 5 büyük hata",
+      "sum": "Z kuşağı çalışanların yarısından fazlası haftada dört veya beş gün ofiste zaman geçiriyor. Şirketlerin oyun odaları ve spor salonları gibi sunduğu imkanlar gençlerin asıl beklentilerini karşılamakta yetersiz kalıyor. İşverenler genç çalışan",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -531,25 +533,25 @@
     },
     "2026-12-27": {
       "reels": 3,
-      "posts": 3,
+      "posts": 4,
       "stories": 3,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-27T11:31:04.132023+03:00",
+  "last_post_iso": "2026-12-27T12:02:05.384497+03:00",
   "last_breaking_iso": "2026-12-27T10:57:57.261548+03:00",
-  "last_source": "CNN Türk",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "pan_left",
+  "last_music_style": "tech_synth",
+  "last_motion_style": "zoom_in",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -632,7 +634,7 @@
     "breaking-14": 1798293720.9948385,
     "1715": 1798305382.9576955,
     "0730": 1798356730.0971665,
-    "0900": 1798275715.9013846,
+    "0900": 1798362125.7856143,
     "1840": 1798310502.2807565,
     "breaking-11": 1798197307.5290298,
     "breaking-17": 1798304885.6863167,
@@ -641,10 +643,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798189652.5,
-        "feed"
-      ],
       [
         1798191669.7,
         "story"
@@ -912,6 +910,10 @@
       [
         1798360726.8,
         "feed"
+      ],
+      [
+        1798362847.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -922,7 +924,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798358514.4,
+      "ts": 1798362125.4,
       "usage": 33,
       "total": 100
     },
@@ -944,14 +946,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798274396.8,
-        "dünyada sadece antalya'da yetişiyorlar 4 bitki için zamanla yarış başladı"
-      ],
-      [
-        1798276306.7,
-        "apple, ios 27.3.1 ve ipados 27.3.1 güncellemeleriyle kritik bir sıfır gün açığını kapattı"
-      ],
       [
         1798278733.6,
         "rekabet kurumu'ndan burger king, domino's ve starbucks'ın da aralarında olduğu 27 şirkete soruşturma"
@@ -1023,16 +1017,20 @@
       [
         1798360726.8,
         "okul saldırılarına karşı yeni plan: öğrencilere 3 aşamalı takip sistemi geliyor"
+      ],
+      [
+        1798362847.4,
+        "z kuşağı haftada dört veya beş gün ofise giderken şirketler beklentileri karşılamıyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1052,12 +1050,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "TUSAŞ KAAN-1'in tarihi uçuşunun perde arkasını paylaştı: ‘Şimdi onlar düşünsün’",
-      "s": "Türk Havacılık ve Uzay Sanayii (TUSAŞ), milli muharip uçak KAAN-1'in seri üretime esas teşkil edecek ilk prototipinin başarılı test uçuşuna ilişkin yeni görüntüler paylaştı. Hazırlık aşamasından kalkışa kadar geçen süreci kapsayan videoda,",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-25",
       "t": "Beykoz Belediyesi davası: Alaattin Köseler ve 3 kişinin tutukluluğunun devamına karar verildi",
@@ -1351,6 +1343,12 @@
       "t": "Okul saldırılarına karşı yeni plan: Öğrencilere 3 aşamalı takip sistemi geliyor",
       "s": "Meclis Araştırma Komisyonu'nun hazırladığı okul saldırılarını önlemeye yönelik taslak raporda sona gelindi. Raporda öğrenciler için öğretmen, psikolojik danışman ve çocuk psikiyatristinden oluşan üç aşamalı takip sistemi kurulması planlanıy",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Z kuşağı haftada dört veya beş gün ofise giderken şirketler beklentileri karşılamıyor",
+      "s": "Z kuşağı çalışanların yarısından fazlası haftada dört veya beş gün ofiste zaman geçiriyor. Şirketlerin oyun odaları ve spor salonları gibi sunduğu imkanlar gençlerin asıl beklentilerini karşılamakta yetersiz kalıyor. İşverenler genç çalışan",
+      "c": "EKONOMİ"
     }
   ],
   "meta_api_calls": {
@@ -1386,8 +1384,8 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 49,
-      "other": 9
+      "publish": 56,
+      "other": 10
     }
   },
   "original_content": {
@@ -1496,8 +1494,8 @@
       "g:ana akım": 5,
       "s:Milliyet": 1,
       "s:Ekonomim": 3,
-      "g:ekonomi": 4,
-      "s:Dünya": 1,
+      "g:ekonomi": 5,
+      "s:Dünya": 2,
       "s:Hürriyet": 1,
       "s:CNN Türk": 2
     }
@@ -2065,8 +2063,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 11,
-        "ikinci": 2
+        "onay": 12,
+        "ikinci": 3
       }
     },
     "yayinlar": [
@@ -2124,6 +2122,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "Okul saldırılarına karşı yeni plan: Öğrencilere 3 aşamalı takip sistemi geliyor"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "Z kuşağı haftada dört veya beş gün ofise giderken şirketler beklentileri karşılamıyor"
       }
     ],
     "listeler": [],
@@ -2157,14 +2160,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798274418.2,
-        "29859183483712701"
-      ],
-      [
-        1798276341.1,
-        "1855974349044123"
-      ],
       [
         1798278751.7,
         "2225111131752211"
@@ -2232,6 +2227,10 @@
       [
         1798360764.3,
         "2016474696424308"
+      ],
+      [
+        1798362890.3,
+        "1022637540459208"
       ]
     ]
   },
@@ -2346,6 +2345,10 @@
       ],
       [
         1798360770.7,
+        "ok"
+      ],
+      [
+        1798362896.3,
         "ok"
       ]
     ],

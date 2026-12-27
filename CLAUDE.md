@@ -117,12 +117,12 @@ Reels, Story, Shorts, TikTok ve Facebook'ta uygulama kendi menüsünü ve profil
 
 ## Secret'lar ve değişkenler
 Secret: `IG_USER_ID`, `IG_ACCESS_TOKEN`, `GEMINI_API_KEY`, `IMGBB_API_KEY`, `PIXABAY_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `DISCORD_WEBHOOK_URL`, opsiyonel `PEXELS_API_KEY`, `FREESOUND_API_KEY`, `COVERR_API_KEY` (Demo: saatte 50 istek, açıklamada "Videos by Coverr") ve `UNSPLASH_ACCESS_KEY` (makale fotoğrafı yoksa/bozuksa yedek foto; fotoğrafçı atfı + download_location ping) (ücretsiz), `GH_SYNC_PAT`.
-Opsiyonel secret `FB_PAGE_TOKEN` (Facebook sayfa token'ı; `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`; Meta uygulaması Live modda olmalı, yoksa gönderiyi yalnız uygulama rolü olanlar görür). Kontrol: `facebook_kontrol.yml` (elle, yalnız okur).
+Opsiyonel secret `FB_PAGE_TOKEN` (Facebook sayfa token'ı; `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`; Meta uygulaması Live modda olmalı, yoksa gönderiyi yalnız uygulama rolü olanlar görür). Kontrol: `facebook_kontrol.yml` (elle, yalnız okur). `mode=izlenme` (`araclar/facebook_izlenme.py`) sayfadaki videoların izlenmesini kayda yazar (yalnız okur, hep başarılı biter). 27.12.2026 ölçümü: 11:00 TSİ'den sonraki ilk 5-6 video ~200+ izlenme alıyor, sonrakiler 0-10 (neden Meta'da belgelenmiş değil).
 Opsiyonel repo değişkenleri (Settings > Secrets and variables > Actions > Variables; boşsa kod varsayılanı):
 - `GEMINI_MODEL`: virgüllü model listesi, başa eklenir (varsayılan zincir `gemini-3.5-flash-lite` → `gemini-3.1-flash-lite` → `gemini-3.8-flash`; `gemini-2.5-flash` Aralık 2026 itibarıyla 404 veriyor)
 - `GRAPH_API_VERSION`: varsayılan `v25.0` (v21.0 21 Ocak 2027'de kapanıyor)
 - `MEDIA_BLOCKLIST_SOURCES`: virgüllü kaynak adları; bu yayıncıların fotoğraf/videosu kullanılmaz (itiraz gelirse)
-- `SHOW_SOURCE_CREDIT`: `1` ise kart/açıklamalarda `Kaynak:` satırı geri gelir (varsayılan kapalı, kullanıcı isteği)
+- `SHOW_SOURCE_CREDIT`: kart/açıklamalarda küçük `Kaynak:` satırı (varsayılan AÇIK, furkan 27.12.2026); `0` kapatır
 - `ALLOW_PUBLISHER_VIDEO`: `1` ise haber sayfasındaki yayıncı .mp4'ü Reels'te kullanılır (varsayılan kapalı: TRT vb. videolar telifli)
 Secret değerlerini sohbete/loga yazma.
 
@@ -144,5 +144,5 @@ Secret değerlerini sohbete/loga yazma.
 - `normalize_tr_sports_name`, `sort_and_validate_schedule_rows` bu botta tanımlı değil; `globals()` koruması arkasında ölü kod (spor botunda tanımlı).
 - `editorial_team.py` / `media_hd.py` içinde bot.py'de yeniden tanımlandığı için kullanılmayan kopyalar var (`strip_ui_junk` vb.). Çalışan sürüm `bot.py`'dekidir.
 - Instagram token'ı elle yenileniyor (otomatik yenileme yok); `main()` günde bir kez kalan süreyi kontrol edip ≤7 günde bildirim gönderir.
-- Haber fotoğrafları yayıncı sitelerinden çekilir; lisans yok ve `Kaynak:` satırı artık varsayılan kapalı. Risk için `MEDIA_BLOCKLIST_SOURCES`.
+- Haber fotoğrafları yayıncı sitelerinden çekilir; lisans yok (`Kaynak:` satırı izin yerine geçmez). Risk için `MEDIA_BLOCKLIST_SOURCES`.
 - Repo public olmak zorunda: Instagram, `raw.githubusercontent.com` URL'lerinden medya indirir.
