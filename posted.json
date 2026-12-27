@@ -522,8 +522,8 @@
     },
     "2026-12-27": {
       "reels": 0,
-      "posts": 0,
-      "stories": 1,
+      "posts": 1,
+      "stories": 2,
       "breaking": 1
     }
   },
@@ -572,7 +572,9 @@
     "2026-12-26": [
       "top5_morning"
     ],
-    "2026-12-27": []
+    "2026-12-27": [
+      "top5_morning"
+    ]
   },
   "token_check_date": "2026-12-27",
   "daily_summary_posted_dates": [
@@ -591,7 +593,7 @@
     "1100": 1798282933.9258103,
     "1115": 1798283782.1706111,
     "1145": 1798285588.1214163,
-    "0437": 1798259866.1882832,
+    "0437": 1798346294.9570024,
     "1300": 1798290154.9364636,
     "0530": 1798263160.9935539,
     "1330": 1798291900.7845755,
@@ -629,10 +631,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798174119.0,
-        "feed"
-      ],
       [
         1798174201.4,
         "story"
@@ -884,6 +882,14 @@
       [
         1798320213.8,
         "story"
+      ],
+      [
+        1798346810.2,
+        "feed"
+      ],
+      [
+        1798346956.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -916,18 +922,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798232170.4,
-        "teknolojiye ilgi duyan çocuklar için deneyap kış okulu başvuruları başladı"
-      ],
-      [
-        1798236392.4,
-        "rusya ile ukrayna arasındaki geçici ateşkes sona erdi"
-      ],
-      [
-        1798260277.6,
-        "26.12.2026"
-      ],
       [
         1798265158.9,
         "endonezya'da 5,5 büyüklüğünde deprem"
@@ -999,6 +993,10 @@
       [
         1798318353.2,
         "torino'daki molinette hastanesi: 18 yaşındaki gence kişiye özel titanyum çene takıldı"
+      ],
+      [
+        1798346810.2,
+        "27.12.2026"
       ]
     ],
     "recent_variants": {
@@ -1362,7 +1360,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 6,
+      "publish": 18,
       "other": 6
     }
   },
@@ -2002,7 +2000,7 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 2
+        "onay": 4
       }
     },
     "yayinlar": [
@@ -2015,6 +2013,16 @@
         "gun": "2026-12-27",
         "grup": "story",
         "baslik": "Ömer Çelik Çad'daki Boko Haram saldırısını kınadı"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "27.12.2026"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "story",
+        "baslik": ""
       }
     ],
     "listeler": [],
@@ -2161,6 +2169,11 @@
       "18035860847688264",
       "18073237412787549",
       1798265066.0
+    ],
+    [
+      "17920850769593093",
+      "18426513220081385",
+      1798346956.1
     ]
   ],
   "piyasa_deneme": [
@@ -2223,25 +2236,29 @@
       [
         1798318377.8,
         "ok"
+      ],
+      [
+        1798346963.1,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
     "channel": "6b2f8ef301be4a856c055062",
     "handle": "mansetotesitr",
     "analiz": {
-      "date": "2026-12-26",
-      "notes": "1. İlk cümle, haberin öznesini ve okurun doğrudan cebini veya günlük yaşamını etkileyen en somut bilgiyi içermeli; dolaylı girişlerden kaçınılmalı.\n\n2. Metinler, okurun hızlıca tarayabileceği şekilde en fazla iki kısa paragraf veya üç maddelik bir yapıdan oluşmalı; detaylar \"neden\" ve \"nasıl\" sorularını yanıtlayacak şekilde veriden süzülmeli.\n\n3. Okurun bugün en çok aradığı konu başlıklarıyla (ekonomi, sağlık, güncel yaşam) bağlantılı veriler, haberin merkezine yerleştirilmeli; spekülasyona yer vermeden sadece mevcut durumun fotoğrafı çekilmeli.\n\n4. Dil, tarafsız ve soğukkanlı bir tonla kurulmalı; okurun ilgisini çekmek için sıfatlara veya duygusal ifadelere değil, haberin yarattığı somut et",
+      "date": "2026-12-27",
+      "notes": "1. İlk cümle, haberin öznesini ve gerçekleşen olayı doğrudan veren, yorumsuz bir yargı cümlesiyle başlamalıdır.\n2. Metinler, okurun hızlıca tarayabileceği şekilde en fazla iki kısa paragraftan oluşmalı ve toplamda 280 karakter sınırını aşmamalıdır.\n3. Haberin içeriğinde; okurun günlük yaşamını doğrudan etkileyen (fiyat, güvenlik, ulaşım, hava durumu gibi) somut veriler ve sonuçlar önceliklendirilmelidir.\n4. Bilgi aktarımı, yalnızca doğrulanmış veriye dayanmalı; tahmin, kişisel yorum veya metinde yer almayan bir çıkarım asla eklenmemelidir.",
       "trends": [
-        "is bankası emekli promosyonu (200+)",
-        "banka (500+)",
-        "atlético madrid (1000+)",
-        "telesiyej (2000+)",
-        "covid salgını (2000+)",
-        "milot rashica (1000+)",
-        "bakan (200+)",
-        "sebze (1000+)",
-        "fuat tosyalı (200+)",
-        "bir başkadır (200+)"
+        "meteoroloji (500+)",
+        "wetter (100+)",
+        "akaryakıt (2000+)",
+        "malatya namaz vakitleri (200+)",
+        "deprem (2000+)",
+        "elektrik tüketimi (100+)",
+        "mavericks - suns (100+)",
+        "sara (200+)",
+        "jazz - pacers (100+)",
+        "bulgaristan covid salgını (200+)"
       ],
       "measured": 0
     }
