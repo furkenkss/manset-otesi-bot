@@ -343,17 +343,10 @@
     "https://www.yenisafak.com/gundem/ak-partide-yilin-son-myksi-emekli-maasi-s-400-ve-made-in-eu-masada-4886446",
     "https://www.trthaber.com/haber/kultur-sanat/bir-dava-adami-mehmet-akif-ersoy-968017.html",
     "https://www.aa.com.tr/tr/spor/turkiye-sampiyonu-kadin-guresciler-belli-oldu/4172561",
-    "https://www.trthaber.com/haber/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-968039.html"
+    "https://www.trthaber.com/haber/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-968039.html",
+    "https://www.sabah.com.tr/dunya/kuba-lideri-diaz-canelden-abdnin-olasi-mudahalesine-iliskin-aciklama-tehditlerin-farkindayiz-7730658"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/TL beklentileri açıklandı",
-      "title_orig": "2027 sonunda enflasyon ve dolar/TL ne olacak? Ekonomistlerin beklentileri belli oldu",
-      "sum": "Ekonomistlerin 2026 yıl sonu enflasyon beklentisi yüzde 29,84'e gerilerken, 2027 sonu tahmini yüzde 24,50'ye yükseldi. Dolar/TL beklentisi ise 2027 sonu için 62,50'ye, 2028 sonu için 73,00'e geriledi.",
-      "d": "2026-12-27"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -492,6 +485,13 @@
       "title": "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi",
       "sum": "İran Atom Enerjisi Kurumu Başkanı Muhammed İslami, nükleer faaliyetlerin hızında veya ölçeğinde bir azalma olmadığını belirtti. İslami, tesislerin güvenliği ve saldırılara karşı protokoller belirlenene kadar Uluslararası Atom Enerjisi Ajans",
       "d": "2026-12-27"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Sabah",
+      "title": "Küba lideri Diaz-Canel'den ABD'nin olası müdahalesine ilişkin açıklama: Tehditlerin farkındayız",
+      "sum": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin ada yakınlarında konuşlanması ve olası askeri müdahale tehditlerinin farkında olduklarını belirterek buna karşı hazırlık yaptıklarını söyledi. Gıda ve ilaç kıtlığı yaşayan ülkede ekonomiyi güçl",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -556,20 +556,20 @@
     "2026-12-27": {
       "reels": 8,
       "posts": 7,
-      "stories": 8,
+      "stories": 9,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-27T18:31:42.350722+03:00",
   "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
-  "last_source": "TRT Haber",
+  "last_source": "Sabah",
   "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM",
+    "DÜNYA",
     "DÜNYA"
   ],
   "last_music_style": "tech_synth",
@@ -633,7 +633,7 @@
     "1345": 1798379180.048519,
     "1415": 1798380978.477326,
     "1500": 1798383671.8050303,
-    "1545": 1798300008.6482959,
+    "1545": 1798386478.6386938,
     "breaking-16": 1798300922.0569723,
     "1630": 1798302663.5704992,
     "0700": 1798354876.424457,
@@ -665,10 +665,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798213867.3,
-        "story"
-      ],
       [
         1798216882.8,
         "feed"
@@ -940,6 +936,10 @@
       [
         1798386004.0,
         "feed"
+      ],
+      [
+        1798386919.5,
+        "story"
       ]
     ],
     "blocks": [],
@@ -950,7 +950,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798382631.8,
+      "ts": 1798386477.7,
       "usage": 34,
       "total": 100
     },
@@ -1080,12 +1080,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı değişebilir",
-      "s": "Ocak ayı maaş artışları öncesinde emeklilere yönelik ek iyileştirme düzenlemesini de kapsadığı belirtilen 10 maddelik torba kanun teklifinin Meclis gündemine taşınması bekleniyor. Kulislerde, 800 milyar liralık kaynak üzerinden yüzde 60, 30",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-26",
       "t": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok",
@@ -1393,6 +1387,13 @@
       "s": "İran Atom Enerjisi Kurumu Başkanı Muhammed İslami, nükleer faaliyetlerin hızında veya ölçeğinde bir azalma olmadığını belirtti. İslami, tesislerin güvenliği ve saldırılara karşı protokoller belirlenene kadar Uluslararası Atom Enerjisi Ajans",
       "c": "DÜNYA",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Küba lideri Diaz-Canel'den ABD'nin olası müdahalesine ilişkin açıklama: Tehditlerin farkındayız",
+      "s": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin ada yakınlarında konuşlanması ve olası askeri müdahale tehditlerinin farkında olduklarını belirterek buna karşı hazırlık yaptıklarını söyledi. Gıda ve ilaç kıtlığı yaşayan ülkede ekonomiyi güçl",
+      "c": "DÜNYA",
+      "src": "Sabah"
     }
   ],
   "meta_api_calls": {
@@ -1428,8 +1429,8 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 124,
-      "other": 15
+      "publish": 127,
+      "other": 16
     }
   },
   "original_content": {
@@ -1543,14 +1544,14 @@
       "s:Hürriyet": 1,
       "s:CNN Türk": 3,
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 4,
+      "g:hükümete yakın": 5,
       "s:Anadolu Ajansı": 3,
       "g:kamu": 5,
       "s:DW Türkçe": 1,
       "s:Diken": 1,
       "g:muhalif": 3,
       "s:Sözcü": 2,
-      "s:Sabah": 1,
+      "s:Sabah": 2,
       "s:TRT Haber": 2
     }
   },
@@ -2150,8 +2151,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 26,
-        "ikinci": 17,
+        "onay": 27,
+        "ikinci": 18,
         "engel": 1
       }
     },
@@ -2285,6 +2286,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "story",
+        "baslik": "Küba lideri Diaz-Canel'den ABD'nin olası müdahalesine ilişkin açıklama: Tehditlerin farkındayız"
       }
     ],
     "listeler": [],
