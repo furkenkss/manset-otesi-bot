@@ -323,7 +323,13 @@
     "https://www.yenisafak.com/video/gundem/cemil-tugay-ozgur-ozele-ates-puskurdu-terbiyesizligin-de-bir-siniri-vardir-4886402",
     "https://www.yenisafak.com/galeri/gundem/eksi-20-derecede-buzu-kirip-hasat-ediyorlar-o-ilden-dunyaya-ihrac-ediliyor-4886389",
     "https://www.sozcu.com.tr/kiyiya-vuran-balinanin-bagirsagindan-9-5-kilogram-yuzen-altin-cikti-servet-degerinde-p394059",
-    "https://www.aa.com.tr/tr/dunya/kibrista-rum-katliamlarinda-40-yakinini-yitiren-hasan-ergec-52-yil-onceki-zulmu-anlatti/4172240"
+    "https://www.aa.com.tr/tr/dunya/kibrista-rum-katliamlarinda-40-yakinini-yitiren-hasan-ergec-52-yil-onceki-zulmu-anlatti/4172240",
+    "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremin-vurdugu-muradiye-icin-yeni-karar-afet-bolgesi-ilan-edildi-2568420",
+    "https://www.dunya.com/gundem/vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-haberi-852331",
+    "https://www.cnnturk.com/turkiye/son-dakika-vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-3514130",
+    "https://www.sabah.com.tr/gundem/2026/12/27/muradiye-afet-bolgesi-ilan-edildi",
+    "https://www.ekonomim.com/gundem/vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-haberi-940070",
+    "https://www.yenisafak.com/gundem/son-dakika-gelismesi-vanin-muradiye-ilcesi-genel-hayata-etkili-afet-bolgesi-ilan-edildi-4886387"
   ],
   "today_items": [
     {
@@ -632,7 +638,7 @@
     "1530": 1798299229.921978,
     "breaking-06": 1798351344.7655866,
     "breaking-08": 1798358514.7279663,
-    "breaking-10": 1798279315.3432045,
+    "breaking-10": 1798365738.8296607,
     "breaking-12": 1798286527.0302446,
     "breaking-14": 1798293720.9948385,
     "1715": 1798305382.9576955,
@@ -927,7 +933,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798362125.4,
+      "ts": 1798365738.1,
       "usage": 33,
       "total": 100
     },
@@ -1390,7 +1396,7 @@
     },
     "2026-12-27": {
       "publish": 66,
-      "other": 10
+      "other": 11
     }
   },
   "original_content": {
