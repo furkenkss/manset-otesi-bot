@@ -83,6 +83,7 @@ import original_content
 import facebook_reels
 import x_paylasim
 import silinen_esitle
+import hf_kart
 import post_reels
 import tema
 import dikey_kart
@@ -3662,6 +3663,23 @@ def publish_carousel_post(image_urls: list[str], caption: str, review_image: Pat
     return pub_id
 
 
+STORY_VIDEO = Path("story_video.mp4")
+
+
+def _story_video() -> str:
+    """Haber kartı Story'sinin hareketli videosu (hf_kart.py); "" = sabit görselle devam."""
+    if not GITHUB_REPOSITORY or not hf_kart.scene(STORY_IMAGE):
+        return ""
+    try:
+        post_reels.render([STORY_IMAGE], STORY_VIDEO, synth_wav_fn=_video_synth_wav, own_music=True)
+        url = publish_media(STORY_VIDEO, GITHUB_REPOSITORY)
+        time.sleep(15)
+        return url
+    except Exception as exc:
+        print(f"::warning::Story videosu üretilemedi, sabit görselle devam: {str(exc)[:200]}")
+        return ""
+
+
 def publish_story(image_url: str):
     if _publish_halted():
         print("Bu turda doğrulanmış yayın + soğuma var; yeni Story başlatılmıyor.")
@@ -3683,8 +3701,22 @@ def publish_story(image_url: str):
     except Exception as _sbe:
         print(f"Yönetim Kurulu (Story) yedek geçiş: {_sbe}")
     image_url = _tema_url(image_url, "", STORY_IMAGE)
+    video_url = _story_video()
     if _final_gate("story", "", [image_url], STORY_IMAGE) is None:
         return False
+    if video_url:
+        c_resp = requests.post(
+            f"{GRAPH_BASE}/{IG_USER_ID}/media",
+            data={"video_url": video_url, "media_type": "STORIES", "access_token": IG_ACCESS_TOKEN},
+            timeout=30,
+        )
+        creation_id = ig_check_response(c_resp, "story_create")["id"]
+        wait_for_container(creation_id)
+        _set_publish_ctx("story")
+        p_resp = _post_media_publish(creation_id, kind="story")
+        ig_check_response(p_resp, "story_publish")
+        print("Story (video) başarıyla yayınlandı.")
+        return "video"
     target_url = image_url
     if not _ensure_public_image_ok(target_url, wait_sec=3) and STORY_IMAGE.exists() and GITHUB_REPOSITORY:
         print("ImgBB URL dogrulamasi basarisiz, GitHub Raw URL deneniyor...")
