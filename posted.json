@@ -342,16 +342,10 @@
     "https://www.sabah.com.tr/dunya/fransiz-rapci-tiakolanin-konseri-faciaya-donustu-en-az-10-kisi-hayatini-kaybetti-cok-sayida-yarali-var-7730540",
     "https://www.yenisafak.com/gundem/ak-partide-yilin-son-myksi-emekli-maasi-s-400-ve-made-in-eu-masada-4886446",
     "https://www.trthaber.com/haber/kultur-sanat/bir-dava-adami-mehmet-akif-ersoy-968017.html",
-    "https://www.aa.com.tr/tr/spor/turkiye-sampiyonu-kadin-guresciler-belli-oldu/4172561"
+    "https://www.aa.com.tr/tr/spor/turkiye-sampiyonu-kadin-guresciler-belli-oldu/4172561",
+    "https://www.trthaber.com/haber/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-968039.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Dünya",
-      "title": "Elektrik faturalarında yeni dönem 1 Ocak’ta başlıyor: 820 TL sınırı uygulanacak",
-      "sum": "Elektrik faturalarında devlet desteğine ilişkin yeni düzenleme 1 Ocak 2027 tarihinde yürürlüğe girecek. Yıllık elektrik tüketimi 3 bin kilovatsaati aşan ve aylık ortalama 820 TL ile üzerinde fatura ödeyen aboneler elektrik desteğinden yarar",
-      "d": "2026-12-27"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -491,6 +485,13 @@
       "title_orig": "Türkiye şampiyonu kadın güreşçiler belli oldu",
       "sum": "Ankara'daki Sinan Şamil Sam Spor Salonu'nda düzenlenen Türkiye Güreş Şampiyonası'nın kadınlar kategorisi müsabakaları tamamlandı. İstanbul Büyükşehir Belediyespor kadınlar takım sıralamasında zirvede yer alırken, ASKİ Spor Kulübü grekoromen",
       "d": "2026-12-27"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "TRT Haber",
+      "title": "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi",
+      "sum": "İran Atom Enerjisi Kurumu Başkanı Muhammed İslami, nükleer faaliyetlerin hızında veya ölçeğinde bir azalma olmadığını belirtti. İslami, tesislerin güvenliği ve saldırılara karşı protokoller belirlenene kadar Uluslararası Atom Enerjisi Ajans",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -554,25 +555,25 @@
     },
     "2026-12-27": {
       "reels": 8,
-      "posts": 6,
+      "posts": 7,
       "stories": 8,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-27T18:01:11.803088+03:00",
+  "last_post_iso": "2026-12-27T18:31:42.350722+03:00",
   "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "GÜNDEM",
+  "last_source": "TRT Haber",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
-  "last_music_style": "world_ambient",
-  "last_motion_style": "zoom_out",
+  "last_music_style": "tech_synth",
+  "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
@@ -647,7 +648,7 @@
     "breaking-20": 1798315313.74668,
     "1230": 1798374689.226675,
     "breaking-22": 1798322512.42398,
-    "1530": 1798299229.921978,
+    "1530": 1798385502.3522954,
     "breaking-06": 1798351344.7655866,
     "breaking-08": 1798358514.7279663,
     "breaking-10": 1798365738.8296607,
@@ -664,10 +665,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798213162.1,
-        "feed"
-      ],
       [
         1798213867.3,
         "story"
@@ -939,6 +936,10 @@
       [
         1798384135.4,
         "feed"
+      ],
+      [
+        1798386004.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -971,10 +972,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798297777.0,
-        "hasat 2026 etkinliğinde türkiye'nin teknoloji girişimlerine 141,5 milyon tl destek sağlandı"
-      ],
       [
         1798299813.9,
         "zehir ticaretinde 'hava yolu' denemesi polise takıldı"
@@ -1050,16 +1047,20 @@
       [
         1798384135.4,
         "türkiye güreş şampiyonası'nda kadınlar kategorisinde şampiyonlar belli oldu"
+      ],
+      [
+        1798386004.0,
+        "i̇ran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1079,12 +1080,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Uzayda tarihi keşif: Bir ötegezegenden ilk kez doğrudan radyo sinyali alındı",
-      "s": "Gökbilimciler, Güneş Sistemi dışındaki bir gezegenden kaynaklanan radyo sinyalini ilk kez doğrudan tespit etti. Harvard & Smithsonian Astrofizik Merkezi ile Oregon Üniversitesi'nden araştırmacılar, yaklaşık 64 ışık yılı uzaklıktaki Beta Pic",
-      "c": "İLGİNÇ"
-    },
     {
       "d": "2026-12-26",
       "t": "Ankara kulislerinde üç kademeli emekli zammı iddiası: 60-30-10 formülüyle maaş hesabı değişebilir",
@@ -1391,6 +1386,13 @@
       "s": "Ankara'daki Sinan Şamil Sam Spor Salonu'nda düzenlenen Türkiye Güreş Şampiyonası'nın kadınlar kategorisi müsabakaları tamamlandı. İstanbul Büyükşehir Belediyespor kadınlar takım sıralamasında zirvede yer alırken, ASKİ Spor Kulübü grekoromen",
       "c": "GÜNDEM",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi",
+      "s": "İran Atom Enerjisi Kurumu Başkanı Muhammed İslami, nükleer faaliyetlerin hızında veya ölçeğinde bir azalma olmadığını belirtti. İslami, tesislerin güvenliği ve saldırılara karşı protokoller belirlenene kadar Uluslararası Atom Enerjisi Ajans",
+      "c": "DÜNYA",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1426,7 +1428,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 117,
+      "publish": 124,
       "other": 15
     }
   },
@@ -1543,13 +1545,13 @@
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 4,
       "s:Anadolu Ajansı": 3,
-      "g:kamu": 4,
+      "g:kamu": 5,
       "s:DW Türkçe": 1,
       "s:Diken": 1,
       "g:muhalif": 3,
       "s:Sözcü": 2,
       "s:Sabah": 1,
-      "s:TRT Haber": 1
+      "s:TRT Haber": 2
     }
   },
   "video_specials": {
@@ -2148,8 +2150,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 25,
-        "ikinci": 16,
+        "onay": 26,
+        "ikinci": 17,
         "engel": 1
       }
     },
@@ -2278,6 +2280,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "Türkiye Güreş Şampiyonası'nda kadınlar kategorisinde şampiyonlar belli oldu"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi"
       }
     ],
     "listeler": [],
@@ -2311,10 +2318,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798297809.6,
-        "1873170233929464"
-      ],
       [
         1798299832.2,
         "30477610678510985"
