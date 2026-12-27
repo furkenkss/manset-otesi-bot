@@ -116,7 +116,7 @@ Reels, Story, Shorts, TikTok ve Facebook'ta uygulama kendi menüsünü ve profil
 
 ## Secret'lar ve değişkenler
 Secret: `IG_USER_ID`, `IG_ACCESS_TOKEN`, `GEMINI_API_KEY`, `IMGBB_API_KEY`, `PIXABAY_API_KEY`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `DISCORD_WEBHOOK_URL`, opsiyonel `PEXELS_API_KEY`, `FREESOUND_API_KEY`, `COVERR_API_KEY` (Demo: saatte 50 istek, açıklamada "Videos by Coverr") ve `UNSPLASH_ACCESS_KEY` (makale fotoğrafı yoksa/bozuksa yedek foto; fotoğrafçı atfı + download_location ping) (ücretsiz), `GH_SYNC_PAT`.
-Opsiyonel secret `FB_PAGE_TOKEN` (Facebook sayfa token'ı; `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`; Meta uygulaması Live modda olmalı, yoksa gönderiyi yalnız uygulama rolü olanlar görür). Kontrol: `facebook_kontrol.yml` (elle, yalnız okur).
+Opsiyonel secret `FB_PAGE_TOKEN` (Facebook sayfa token'ı; `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`; Meta uygulaması Live modda olmalı, yoksa gönderiyi yalnız uygulama rolü olanlar görür). Kontrol: `facebook_kontrol.yml` (elle, yalnız okur). `mode=izlenme` (`araclar/facebook_izlenme.py`) sayfadaki videoların izlenmesini kayda yazar (yalnız okur, hep başarılı biter). 27.12.2026 ölçümü: 11:00 TSİ'den sonraki ilk 5-6 video ~200+ izlenme alıyor, sonrakiler 0-10 (neden Meta'da belgelenmiş değil).
 Opsiyonel repo değişkenleri (Settings > Secrets and variables > Actions > Variables; boşsa kod varsayılanı):
 - `GEMINI_MODEL`: virgüllü model listesi, başa eklenir (varsayılan zincir `gemini-3.5-flash-lite` → `gemini-3.1-flash-lite` → `gemini-3.8-flash`; `gemini-2.5-flash` Aralık 2026 itibarıyla 404 veriyor)
 - `GRAPH_API_VERSION`: varsayılan `v25.0` (v21.0 21 Ocak 2027'de kapanıyor)
