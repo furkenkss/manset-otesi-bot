@@ -345,16 +345,10 @@
     "https://www.aa.com.tr/tr/spor/turkiye-sampiyonu-kadin-guresciler-belli-oldu/4172561",
     "https://www.trthaber.com/haber/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-968039.html",
     "https://www.sabah.com.tr/dunya/kuba-lideri-diaz-canelden-abdnin-olasi-mudahalesine-iliskin-aciklama-tehditlerin-farkindayiz-7730658",
-    "https://www.aa.com.tr/tr/ekonomi/turkiye-seker-fabrikalari-as-259-surekli-isci-alacak/4172584"
+    "https://www.aa.com.tr/tr/ekonomi/turkiye-seker-fabrikalari-as-259-surekli-isci-alacak/4172584",
+    "https://www.hurriyet.com.tr/gundem/ankarada-uyusturucu-operasyonlarinda-31-supheli-tutuklandi-43428966"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "CNN Türk",
-      "title": "Bakan Kurum duyurdu: Van'da hasar tespit çalışmaları tamamlandı",
-      "sum": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından hasar tespit çalışmalarının bittiğini duyurdu. Kurum, 19 bin 403 bağımsız bölümün incelendiğini ve ağırlıklı olarak kırs",
-      "d": "2026-12-27"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -494,6 +488,13 @@
       "sum": "Tarım ve Orman Bakanı İbrahim Yumaklı, sosyal medya hesabından yaptığı paylaşımda, \"Türkşeker ailemizi büyütüyor, üretim gücümüze güç katıyoruz. 14 ilde bulunan 14 şeker ve 2 makine fabrikamızda görev alacak 259 sürekli işçiyi Türkşeker ail",
       "d": "2026-12-27",
       "seri": true
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "Ankara'da uyuşturucu operasyonlarında 31 şüpheli tutuklandı",
+      "sum": "Ankara Emniyet Müdürlüğü Narkotik Suçlarla Mücadele Şube Müdürlüğü ekiplerince 20-26 Aralık tarihlerinde uyuşturucu operasyonları düzenlendi. Çalışmalar kapsamında gözaltına alınan 77 şüpheliden 31'i çıkarıldıkları mahkemece tutuklandı. Ope",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -558,21 +559,21 @@
     "2026-12-27": {
       "reels": 9,
       "posts": 7,
-      "stories": 9,
+      "stories": 10,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-27T19:31:08.653888+03:00",
   "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
-  "last_source": "Sabah",
-  "last_category": "DÜNYA",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM",
     "DÜNYA",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -639,7 +640,7 @@
     "breaking-16": 1798387313.0326161,
     "1630": 1798389068.6553116,
     "0700": 1798354876.424457,
-    "1700": 1798304516.8146315,
+    "1700": 1798390914.1346014,
     "1745": 1798307151.4350796,
     "0815": 1798359381.2831736,
     "breaking-18": 1798308120.1741378,
@@ -667,10 +668,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798216882.8,
-        "feed"
-      ],
       [
         1798218687.6,
         "story"
@@ -946,6 +943,10 @@
       [
         1798389612.2,
         "feed"
+      ],
+      [
+        1798391476.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -956,7 +957,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798386477.7,
+      "ts": 1798390913.7,
       "usage": 34,
       "total": 100
     },
@@ -1082,12 +1083,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Dünyada sadece Antalya'da yetişiyorlar 4 bitki için zamanla yarış başladı",
-      "s": "Yalnızca Beydağları Sahil Milli Parkı ve yakın çevresinde yetişen bu bitkilerin yayılış alanları GPS ile belirlenip haritalandırılıyor. Proje sorumlusu Pınar Kınıklı, iklim değişikliğinin etkilerinin de araştırıldığı çalışmanın Şubat 2027'd",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-26",
       "t": "Apple, iOS 27.3.1 ve iPadOS 27.3.1 güncellemeleriyle kritik bir sıfır gün açığını kapattı",
@@ -1397,6 +1392,13 @@
       "s": "Tarım ve Orman Bakanı İbrahim Yumaklı, sosyal medya hesabından yaptığı paylaşımda, \"Türkşeker ailemizi büyütüyor, üretim gücümüze güç katıyoruz. 14 ilde bulunan 14 şeker ve 2 makine fabrikamızda görev alacak 259 sürekli işçiyi Türkşeker ail",
       "c": "GÜNDEM",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Ankara'da uyuşturucu operasyonlarında 31 şüpheli tutuklandı",
+      "s": "Ankara Emniyet Müdürlüğü Narkotik Suçlarla Mücadele Şube Müdürlüğü ekiplerince 20-26 Aralık tarihlerinde uyuşturucu operasyonları düzenlendi. Çalışmalar kapsamında gözaltına alınan 77 şüpheliden 31'i çıkarıldıkları mahkemece tutuklandı. Ope",
+      "c": "GÜNDEM",
+      "src": "Hürriyet"
     }
   ],
   "meta_api_calls": {
@@ -1432,8 +1434,8 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 134,
-      "other": 16
+      "publish": 137,
+      "other": 17
     }
   },
   "original_content": {
@@ -1539,12 +1541,12 @@
     },
     "2026-12-27": {
       "s:NTV": 1,
-      "g:ana akım": 7,
+      "g:ana akım": 8,
       "s:Milliyet": 1,
       "s:Ekonomim": 3,
       "g:ekonomi": 5,
       "s:Dünya": 2,
-      "s:Hürriyet": 1,
+      "s:Hürriyet": 2,
       "s:CNN Türk": 3,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 5,
@@ -2154,8 +2156,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 28,
-        "ikinci": 19,
+        "onay": 29,
+        "ikinci": 20,
         "engel": 1
       }
     },
@@ -2299,6 +2301,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "1. Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak. En fazla kadro 26 kişiyle Ereğli Şeker Fabrikasına ayrıldı."
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "story",
+        "baslik": "Ankara'da uyuşturucu operasyonlarında 31 şüpheli tutuklandı"
       }
     ],
     "listeler": [],
