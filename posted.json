@@ -347,16 +347,10 @@
     "https://www.sabah.com.tr/dunya/kuba-lideri-diaz-canelden-abdnin-olasi-mudahalesine-iliskin-aciklama-tehditlerin-farkindayiz-7730658",
     "https://www.aa.com.tr/tr/ekonomi/turkiye-seker-fabrikalari-as-259-surekli-isci-alacak/4172584",
     "https://www.hurriyet.com.tr/gundem/ankarada-uyusturucu-operasyonlarinda-31-supheli-tutuklandi-43428966",
-    "https://www.diken.com.tr/antalyayi-saganak-vurdu-mahsur-kalan-22-kisi-kurtarildi/?utm_source=rss&utm_medium=rss&utm_campaign=antalyayi-saganak-vurdu-mahsur-kalan-22-kisi-kurtarildi"
+    "https://www.diken.com.tr/antalyayi-saganak-vurdu-mahsur-kalan-22-kisi-kurtarildi/?utm_source=rss&utm_medium=rss&utm_campaign=antalyayi-saganak-vurdu-mahsur-kalan-22-kisi-kurtarildi",
+    "https://www.ntv.com.tr/teknoloji/yapay-zekanin-babasindan-korkutan-senaryo-insanligin-kontrolunu-ele-gecirebilir-1757528"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "CNN Türk",
-      "title": "Okul saldırılarına karşı yeni plan: Öğrencilere 3 aşamalı takip sistemi geliyor",
-      "sum": "Meclis Araştırma Komisyonu'nun hazırladığı okul saldırılarını önlemeye yönelik taslak raporda sona gelindi. Raporda öğrenciler için öğretmen, psikolojik danışman ve çocuk psikiyatristinden oluşan üç aşamalı takip sistemi kurulması planlanıy",
-      "d": "2026-12-27"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -496,6 +490,13 @@
       "title": "Antalya'yı sağanak vurdu: Mahsur kalan 22 kişi kurtarıldı",
       "sum": "Antalya'da etkili olan kuvvetli sağanak yağmur ve fırtına nedeniyle yollarda su birikintileri oluştu, araçlar mahsur kaldı, seralar ve tarım arazileri zarar gördü. Muratpaşa ilçesinde toprak kayması sonucu iki bina tahliye edilirken, Serik ",
       "d": "2026-12-27"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "NTV",
+      "title": "Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''",
+      "sum": "Nobel ödüllü bilgisayar bilimci Geoffrey Hinton, yapay zekanın insan zekasını aşması durumunda kontrolü tamamen ele geçirebileceği uyarısında bulundu. Amerikan ABC News kanalına konuk olan Hinton, yapay zekanın siber saldırılar, biyolojik t",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -558,26 +559,26 @@
       "breaking": 4
     },
     "2026-12-27": {
-      "reels": 10,
+      "reels": 11,
       "posts": 8,
       "stories": 12,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-27T20:45:50.332530+03:00",
+  "last_post_iso": "2026-12-27T22:02:08.374932+03:00",
   "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
-  "last_source": "Diken",
-  "last_category": "GÜNDEM",
+  "last_source": "NTV",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
     "GÜNDEM",
-    "GÜNDEM",
     "DÜNYA",
     "DÜNYA",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "TEKNOLOJİ"
   ],
-  "last_music_style": "tech_synth",
+  "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -621,7 +622,7 @@
   ],
   "daily_report_sent": "2026-12-26",
   "run_slots": {
-    "1900": 1798311733.78568,
+    "1900": 1798398128.3765686,
     "1930": 1798313519.34058,
     "2010": 1798315881.5417433,
     "2045": 1798317977.1929564,
@@ -950,6 +951,10 @@
       [
         1798397301.3,
         "story"
+      ],
+      [
+        1798398664.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -982,10 +987,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798312186.8,
-        "i̇ddia: abd’den küba’ya askeri harekat hazırlığı mı? florida’da dikkat çeken hareketlilik"
-      ],
       [
         1798318353.2,
         "torino'daki molinette hastanesi: 18 yaşındaki gence kişiye özel titanyum çene takıldı"
@@ -1061,6 +1062,10 @@
       [
         1798397201.3,
         "haftanin 5 haberi̇: kendi̇ni̇ test et"
+      ],
+      [
+        1798398664.8,
+        "yapay zekanın babasından korkutan senaryo: ''kontrolü tamamen ele geçirebilir''"
       ]
     ],
     "recent_variants": {
@@ -1090,12 +1095,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda 2 Filistinli hayatını kaybetti",
-      "s": "İsrail ordusunun Gazze Şeridi'nin kuzeyindeki Beyt Lahiya beldesine düzenlediği topçu saldırısında 2 Filistinli yaşamını yitirdi, aynı bölgede bir çocuk yaralandı. Deyr el-Belah kentinin doğusunda açılan ateş sonucu ise bir kadın yaralandı.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-26",
       "t": "Rekabet Kurumu'ndan Burger King, Domino's ve Starbucks'ın da aralarında olduğu 27 şirkete soruşturma",
@@ -1407,6 +1406,13 @@
       "s": "Antalya'da etkili olan kuvvetli sağanak yağmur ve fırtına nedeniyle yollarda su birikintileri oluştu, araçlar mahsur kaldı, seralar ve tarım arazileri zarar gördü. Muratpaşa ilçesinde toprak kayması sonucu iki bina tahliye edilirken, Serik",
       "c": "GÜNDEM",
       "src": "Diken"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''",
+      "s": "Nobel ödüllü bilgisayar bilimci Geoffrey Hinton, yapay zekanın insan zekasını aşması durumunda kontrolü tamamen ele geçirebileceği uyarısında bulundu. Amerikan ABC News kanalına konuk olan Hinton, yapay zekanın siber saldırılar, biyolojik t",
+      "c": "TEKNOLOJİ",
+      "src": "NTV"
     }
   ],
   "meta_api_calls": {
@@ -1442,7 +1448,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 159,
+      "publish": 164,
       "other": 19
     }
   },
@@ -1552,8 +1558,8 @@
       "s:Euronews Türkçe": 1
     },
     "2026-12-27": {
-      "s:NTV": 1,
-      "g:ana akım": 8,
+      "s:NTV": 2,
+      "g:ana akım": 9,
       "s:Milliyet": 1,
       "s:Ekonomim": 3,
       "g:ekonomi": 5,
@@ -1596,7 +1602,8 @@
       "day_list"
     ],
     "2026-12-27": [
-      "quake_daily"
+      "quake_daily",
+      "day_list"
     ]
   },
   "video_quakes_done": [
@@ -2170,8 +2177,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 33,
-        "ikinci": 24,
+        "onay": 34,
+        "ikinci": 25,
         "engel": 1
       }
     },
@@ -2340,6 +2347,11 @@
         "gun": "2026-12-27",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''"
       }
     ],
     "listeler": [],
@@ -2373,22 +2385,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798299832.2,
-        "30477610678510985"
-      ],
-      [
-        1798303223.5,
-        "1178937138181919"
-      ],
-      [
-        1798307643.1,
-        "1762127742097010"
-      ],
-      [
-        1798312207.2,
-        "2283490992572743"
-      ],
       [
         1798318373.0,
         "2250185005931633"
