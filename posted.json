@@ -349,16 +349,11 @@
     "https://www.hurriyet.com.tr/gundem/ankarada-uyusturucu-operasyonlarinda-31-supheli-tutuklandi-43428966",
     "https://www.diken.com.tr/antalyayi-saganak-vurdu-mahsur-kalan-22-kisi-kurtarildi/?utm_source=rss&utm_medium=rss&utm_campaign=antalyayi-saganak-vurdu-mahsur-kalan-22-kisi-kurtarildi",
     "https://www.ntv.com.tr/teknoloji/yapay-zekanin-babasindan-korkutan-senaryo-insanligin-kontrolunu-ele-gecirebilir-1757528",
-    "https://www.ntv.com.tr/teknoloji/hackerlar-hacklendi-binlerce-kisiye-sahte-e-posta-gonderildi-1757533"
+    "https://www.ntv.com.tr/teknoloji/hackerlar-hacklendi-binlerce-kisiye-sahte-e-posta-gonderildi-1757533",
+    "https://www.cumhuriyet.com.tr/turkiye/aslan-park-ta-mevzuata-aykiriliklar-tespit-edildi-hayvanlar-baska-tesislere-nakledilecek-2568541",
+    "https://www.dunya.com/ekonomi/bitcoinde-kritik-esik-asildi-yeniden-50-bin-dolarin-uzerine-cikti-haberi-852376"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Eksi 20 derecede buzu kırıp hasat ediyorlar: O ilden dünyaya ihraç ediliyor",
-      "sum": "Erzincan’daki Tercan Baraj Gölü’nde hava sıcaklığı sıfırın altında 20 dereceye kadar düştü. Dondurucu soğuğa rağmen yüzeydeki kalın buz tabakasını teknelerle kıran üreticiler, dünya pazarlarına ihraç edilen Türk somonunun yolculuğunu işte b",
-      "d": "2026-12-27"
-    },
     {
       "category": "DÜNYA",
       "source": "Anadolu Ajansı",
@@ -497,6 +492,13 @@
       "title": "Hackerlar hacklendi: Binlerce kişiye sahte e-posta gönderildi",
       "sum": "Avrupa'nın en büyük hacker derneği olan Chaos Computer Club'ın etkinlik iletişim sistemi siber saldırıya uğradı. Yaklaşık 18 dakika süren saldırıda 5 bin 144 kişiye, konferans için geldikleri Hamburg'u terk etmelerini isteyen asılsız e-post",
       "d": "2026-12-27"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Bitcoin'de kritik eşik aşıldı: Yeniden 50 bin doların üzerine çıktı",
+      "sum": "Petrol fiyatlarının düşmesi, teknoloji hisselerinin toparlanması ve kuantum bilgisayarlara dair endişelerin hafiflemesi Bitcoin'e alım getirdi. İki buçuk hafta sonra tekrar 50 bin doların üzerine çıkan Bitcoin, yıl başındaki seviyesinin yüz",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -559,24 +561,24 @@
       "breaking": 4
     },
     "2026-12-27": {
-      "reels": 11,
+      "reels": 12,
       "posts": 8,
       "stories": 13,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-27T22:02:08.374932+03:00",
+  "last_post_iso": "2026-12-27T23:46:36.558780+03:00",
   "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
-  "last_source": "NTV",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "DÜNYA",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
     "TEKNOLOJİ",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "EKONOMİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
@@ -625,7 +627,7 @@
     "1900": 1798398128.3765686,
     "1930": 1798399939.1906059,
     "2010": 1798402282.755769,
-    "2045": 1798317977.1929564,
+    "2045": 1798404397.039785,
     "2105": 1798319161.4369445,
     "breaking-04": 1798344119.065081,
     "0620": 1798352497.6591613,
@@ -672,10 +674,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798232170.4,
-        "feed"
-      ],
       [
         1798233164.2,
         "story"
@@ -951,6 +949,10 @@
       [
         1798400432.3,
         "story"
+      ],
+      [
+        1798405033.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -961,7 +963,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798399048.8,
+      "ts": 1798404396.6,
       "usage": 36,
       "total": 100
     },
@@ -983,10 +985,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798318353.2,
-        "torino'daki molinette hastanesi: 18 yaşındaki gence kişiye özel titanyum çene takıldı"
-      ],
       [
         1798346810.2,
         "27.12.2026"
@@ -1062,16 +1060,20 @@
       [
         1798398664.8,
         "yapay zekanın babasından korkutan senaryo: ''kontrolü tamamen ele geçirebilir''"
+      ],
+      [
+        1798405033.1,
+        "bitcoin'de kritik eşik aşıldı: yeniden 50 bin doların üzerine çıktı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1091,12 +1093,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Cumhurbaşkanı Erdoğan'dan İzmir'de önemli açıklamalar",
-      "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Eğitim Yatırımları Toplu Açılış Töreni'nde konuştu. İzmir'e oy oranı üzerinden bakmadıklarını belirten Erdoğan, şehre son 24 yılda güncel rakamlarla 1 trilyon 985 milyar liralık kamu yatırımı yaptık",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-26",
       "t": "İstanbul, Ankara ve İzmir'de 26 Aralık 2026 güncel akaryakıt fiyatları belli oldu",
@@ -1410,6 +1406,13 @@
       "s": "Avrupa'nın en büyük hacker derneği olan Chaos Computer Club'ın etkinlik iletişim sistemi siber saldırıya uğradı. Yaklaşık 18 dakika süren saldırıda 5 bin 144 kişiye, konferans için geldikleri Hamburg'u terk etmelerini isteyen asılsız e-post",
       "c": "TEKNOLOJİ",
       "src": "NTV"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Bitcoin'de kritik eşik aşıldı: Yeniden 50 bin doların üzerine çıktı",
+      "s": "Petrol fiyatlarının düşmesi, teknoloji hisselerinin toparlanması ve kuantum bilgisayarlara dair endişelerin hafiflemesi Bitcoin'e alım getirdi. İki buçuk hafta sonra tekrar 50 bin doların üzerine çıkan Bitcoin, yıl başındaki seviyesinin yüz",
+      "c": "EKONOMİ",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1445,8 +1448,8 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 169,
-      "other": 20
+      "publish": 174,
+      "other": 21
     }
   },
   "original_content": {
@@ -1559,8 +1562,8 @@
       "g:ana akım": 10,
       "s:Milliyet": 1,
       "s:Ekonomim": 3,
-      "g:ekonomi": 5,
-      "s:Dünya": 2,
+      "g:ekonomi": 6,
+      "s:Dünya": 3,
       "s:Hürriyet": 2,
       "s:CNN Türk": 3,
       "s:Yeni Şafak": 3,
@@ -2077,6 +2080,16 @@
       "author": "adamixx",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-27T20:57:22Z",
+      "context": "Bitcoin'de kritik eşik aşıldı: Yeniden 50 bin doların üzerine çıktı",
+      "provider": "pixabay",
+      "id": "50628",
+      "page_url": "https://pixabay.com/videos/id-50628/",
+      "author": "Hassas_Arts",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2126,7 +2139,8 @@
     "unsplash:llEjCH71E9o",
     "pixabay:198888",
     "pixabay:209086",
-    "pixabay:121981"
+    "pixabay:121981",
+    "pixabay:50628"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2174,8 +2188,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 35,
-        "ikinci": 26,
+        "onay": 36,
+        "ikinci": 27,
         "engel": 1
       }
     },
@@ -2354,6 +2368,11 @@
         "gun": "2026-12-27",
         "grup": "story",
         "baslik": "Hackerlar hacklendi: Binlerce kişiye sahte e-posta gönderildi"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "Bitcoin'de kritik eşik aşıldı: Yeniden 50 bin doların üzerine çıktı"
       }
     ],
     "listeler": [],
@@ -2387,10 +2406,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798318373.0,
-        "2250185005931633"
-      ],
       [
         1798350157.0,
         "1511372540876487"
