@@ -344,16 +344,10 @@
     "https://www.trthaber.com/haber/kultur-sanat/bir-dava-adami-mehmet-akif-ersoy-968017.html",
     "https://www.aa.com.tr/tr/spor/turkiye-sampiyonu-kadin-guresciler-belli-oldu/4172561",
     "https://www.trthaber.com/haber/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-968039.html",
-    "https://www.sabah.com.tr/dunya/kuba-lideri-diaz-canelden-abdnin-olasi-mudahalesine-iliskin-aciklama-tehditlerin-farkindayiz-7730658"
+    "https://www.sabah.com.tr/dunya/kuba-lideri-diaz-canelden-abdnin-olasi-mudahalesine-iliskin-aciklama-tehditlerin-farkindayiz-7730658",
+    "https://www.aa.com.tr/tr/ekonomi/turkiye-seker-fabrikalari-as-259-surekli-isci-alacak/4172584"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Hürriyet",
-      "title": "Sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı",
-      "sum": "Meteoroloji Genel Müdürlüğü, Antalya, Burdur, Isparta, Mersin ve Muğla illeri için sarı kodlu uyarı yayınladı. Muğla ve Antalya çevrelerinde yerel kuvvetli yağış, Marmara'nın batısı ile Doğu Karadeniz'in iç kesimlerinde ise 40-60 km/saat hı",
-      "d": "2026-12-27"
-    },
     {
       "category": "GÜNDEM",
       "source": "CNN Türk",
@@ -492,6 +486,14 @@
       "title": "Küba lideri Diaz-Canel'den ABD'nin olası müdahalesine ilişkin açıklama: Tehditlerin farkındayız",
       "sum": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin ada yakınlarında konuşlanması ve olası askeri müdahale tehditlerinin farkında olduklarını belirterek buna karşı hazırlık yaptıklarını söyledi. Gıda ve ilaç kıtlığı yaşayan ülkede ekonomiyi güçl",
       "d": "2026-12-27"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak",
+      "sum": "Tarım ve Orman Bakanı İbrahim Yumaklı, sosyal medya hesabından yaptığı paylaşımda, \"Türkşeker ailemizi büyütüyor, üretim gücümüze güç katıyoruz. 14 ilde bulunan 14 şeker ve 2 makine fabrikamızda görev alacak 259 sürekli işçiyi Türkşeker ail",
+      "d": "2026-12-27",
+      "seri": true
     }
   ],
   "daily_counts": {
@@ -554,13 +556,13 @@
       "breaking": 4
     },
     "2026-12-27": {
-      "reels": 8,
+      "reels": 9,
       "posts": 7,
       "stories": 9,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-27T18:31:42.350722+03:00",
+  "last_post_iso": "2026-12-27T19:31:08.653888+03:00",
   "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
   "last_source": "Sabah",
   "last_category": "DÜNYA",
@@ -635,7 +637,7 @@
     "1500": 1798383671.8050303,
     "1545": 1798386478.6386938,
     "breaking-16": 1798387313.0326161,
-    "1630": 1798302663.5704992,
+    "1630": 1798389068.6553116,
     "0700": 1798354876.424457,
     "1700": 1798304516.8146315,
     "1745": 1798307151.4350796,
@@ -940,6 +942,10 @@
       [
         1798386919.5,
         "story"
+      ],
+      [
+        1798389612.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -972,14 +978,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798299813.9,
-        "zehir ticaretinde 'hava yolu' denemesi polise takıldı"
-      ],
-      [
-        1798303191.1,
-        "1. halkbank esnafa 11 ayda 211 bin kredi kullandırdı. çalışmalar 2,3 milyon esnafı temsil eden yapı içinde yürütülüyor."
-      ],
       [
         1798307623.7,
         "van muradiye’de okullara deprem tatili: eğitime 4 gün ara verildi"
@@ -1051,6 +1049,10 @@
       [
         1798386004.0,
         "i̇ran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi"
+      ],
+      [
+        1798389612.2,
+        "1. türkiye şeker fabrikaları aş 259 sürekli işçi alacak. en fazla kadro 26 kişiyle ereğli şeker fabrikasına ayrıldı."
       ]
     ],
     "recent_variants": {
@@ -1080,12 +1082,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "İran: Ateşkes konusunda ABD'den ciddi bir girişim yok",
-      "s": "İran Dışişleri Bakanı Abbas Erakçi, Rus haber ajansı TASS'a yaptığı açıklamada ABD'nin askeri eylemlerinden sonuç alamayınca yaptırımlara ve ekonomik baskıya yöneldiğini belirtti. Erakçi, mevcut durumda ABD ile müzakerelerin söz konusu olma",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-26",
       "t": "Dünyada sadece Antalya'da yetişiyorlar 4 bitki için zamanla yarış başladı",
@@ -1394,6 +1390,13 @@
       "s": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin ada yakınlarında konuşlanması ve olası askeri müdahale tehditlerinin farkında olduklarını belirterek buna karşı hazırlık yaptıklarını söyledi. Gıda ve ilaç kıtlığı yaşayan ülkede ekonomiyi güçl",
       "c": "DÜNYA",
       "src": "Sabah"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak",
+      "s": "Tarım ve Orman Bakanı İbrahim Yumaklı, sosyal medya hesabından yaptığı paylaşımda, \"Türkşeker ailemizi büyütüyor, üretim gücümüze güç katıyoruz. 14 ilde bulunan 14 şeker ve 2 makine fabrikamızda görev alacak 259 sürekli işçiyi Türkşeker ail",
+      "c": "GÜNDEM",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1429,7 +1432,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 127,
+      "publish": 134,
       "other": 16
     }
   },
@@ -2151,8 +2154,8 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 27,
-        "ikinci": 18,
+        "onay": 28,
+        "ikinci": 19,
         "engel": 1
       }
     },
@@ -2291,6 +2294,11 @@
         "gun": "2026-12-27",
         "grup": "story",
         "baslik": "Küba lideri Diaz-Canel'den ABD'nin olası müdahalesine ilişkin açıklama: Tehditlerin farkındayız"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "akis",
+        "baslik": "1. Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak. En fazla kadro 26 kişiyle Ereğli Şeker Fabrikasına ayrıldı."
       }
     ],
     "listeler": [],
@@ -2298,14 +2306,11 @@
   },
   "gunluk_seri": {
     "tries": {
-      "2026-12-26": 1
+      "2026-12-27": 1
     },
-    "no": 5,
-    "last": "2026-12-26",
+    "no": 6,
+    "last": "2026-12-27",
     "recent": [
-      "2027 asgari ücrette 3. toplantı başladı: Milyonlarca çalışanın gözü çıkacak rakamda",
-      "Sağlık Bakanlığı 8 bin 939 işçi alacak",
-      "Dolar 51,46 TL, son bir haftada yüzde 0,41 arttı",
       "2026'da çevre ve şehircilik yatırımları 2,3 trilyon lirayı aştı",
       "Kırsal kalkınma alanında 157 projeye 2 milyar lira hibe",
       "İkisi de altına bağlı ama sonuç farklı: 500 bin TL'de ayda 51 bin liralık fark oluştu",
@@ -2317,7 +2322,10 @@
       "Süt sektörü yeni yılda toparlanma bekliyor",
       "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı",
       "İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek",
-      "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun"
+      "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
+      "Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak",
+      "TOKİ Kahramanmaraş kura sonuçları isim listesi 2026: Dulkadiroğlu, Onikişubat, Elbistan, Pazarcık, Nurhak, Göksun, Afşin konut belirleme kur",
+      "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor"
     ]
   },
   "facebook_reels": {
@@ -2529,6 +2537,10 @@
       ],
       [
         1798384149.1,
+        "ok"
+      ],
+      [
+        1798389618.8,
         "ok"
       ]
     ],
