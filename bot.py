@@ -2719,7 +2719,7 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
         subprocess.run([
             "ffmpeg", "-y",
             "-i", str(ROUTE_MP4),
-            "-i", str(OVERLAY_PNG),
+            "-i", str(hf_kart.moving(OVERLAY_PNG, REEL_DURATION_SEC)),
             "-i", str(MUSIC_M4A),
             "-f", "lavfi", "-i", f"color=c={accent_hex}:s=1080x10:d={REEL_DURATION_SEC:.2f}",
             "-t", f"{REEL_DURATION_SEC:.2f}",
@@ -2737,7 +2737,7 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
         subprocess.run([
             "ffmpeg", "-y",
             "-stream_loop", "-1", "-i", str(ARTICLE_VIDEO_MP4),
-            "-i", str(OVERLAY_PNG),
+            "-i", str(hf_kart.moving(OVERLAY_PNG, REEL_DURATION_SEC)),
             "-i", str(MUSIC_M4A),
             "-f", "lavfi", "-i", f"color=c={accent_hex}:s=1080x10:d={REEL_DURATION_SEC:.2f}",
             "-t", f"{REEL_DURATION_SEC:.2f}",
