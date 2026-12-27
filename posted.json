@@ -351,16 +351,10 @@
     "https://www.ntv.com.tr/teknoloji/yapay-zekanin-babasindan-korkutan-senaryo-insanligin-kontrolunu-ele-gecirebilir-1757528",
     "https://www.ntv.com.tr/teknoloji/hackerlar-hacklendi-binlerce-kisiye-sahte-e-posta-gonderildi-1757533",
     "https://www.cumhuriyet.com.tr/turkiye/aslan-park-ta-mevzuata-aykiriliklar-tespit-edildi-hayvanlar-baska-tesislere-nakledilecek-2568541",
-    "https://www.dunya.com/ekonomi/bitcoinde-kritik-esik-asildi-yeniden-50-bin-dolarin-uzerine-cikti-haberi-852376"
+    "https://www.dunya.com/ekonomi/bitcoinde-kritik-esik-asildi-yeniden-50-bin-dolarin-uzerine-cikti-haberi-852376",
+    "https://www.ntv.com.tr/turkiye/yariyil-tatili-ertelenecek-mi-milli-egitim-bakani-tekin-gundemimizde-yok-1757538"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Anadolu Ajansı",
-      "title": "Kıbrıs'ta Rum katliamlarında 40 yakınını yitiren Hasan Ergeç, 52 yıl önceki zulmü anlattı",
-      "sum": "Kıbrıs'ta 52 yıl önce Rumlar tarafından gerçekleştirilen Muratağa, Sandallar ve Atlılar Katliamı'nda anne babası ve kardeşlerinin de aralarında bulunduğu 40 akrabasını kaybeden 71 yaşındaki Hasan Ergeç, o dönem yaşadıklarını anlattı. Olay t",
-      "d": "2026-12-27"
-    },
     {
       "category": "DÜNYA",
       "source": "DW Türkçe",
@@ -499,6 +493,13 @@
       "title": "Bitcoin'de kritik eşik aşıldı: Yeniden 50 bin doların üzerine çıktı",
       "sum": "Petrol fiyatlarının düşmesi, teknoloji hisselerinin toparlanması ve kuantum bilgisayarlara dair endişelerin hafiflemesi Bitcoin'e alım getirdi. İki buçuk hafta sonra tekrar 50 bin doların üzerine çıkan Bitcoin, yıl başındaki seviyesinin yüz",
       "d": "2026-12-27"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "NTV",
+      "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
+      "sum": "Milli Eğitim Bakanı Yusuf Tekin, yarıyıl tatilinin ramazan dolayısıyla erteleneceği iddialarına ilişkin \"Bizim şu anda ara tatilin erkene alınması ya da değiştirilmesi gibi bir gündemimiz yok\" dedi. Bakan Tekin, LGS ve YKS sınav sisteminde ",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -566,19 +567,25 @@
       "stories": 13,
       "breaking": 4,
       "originals": 1
+    },
+    "2026-12-28": {
+      "reels": 0,
+      "posts": 0,
+      "stories": 1,
+      "breaking": 0
     }
   },
   "last_post_iso": "2026-12-27T23:46:36.558780+03:00",
   "last_breaking_iso": "2026-12-27T15:01:57.946374+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "NTV",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
     "TEKNOLOJİ",
     "TEKNOLOJİ",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
@@ -616,9 +623,10 @@
     "2026-12-27": [
       "top5_morning",
       "original_pm"
-    ]
+    ],
+    "2026-12-28": []
   },
-  "token_check_date": "2026-12-27",
+  "token_check_date": "2026-12-28",
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
@@ -628,7 +636,7 @@
     "1930": 1798399939.1906059,
     "2010": 1798402282.755769,
     "2045": 1798404397.039785,
-    "2105": 1798319161.4369445,
+    "2105": 1798405569.9230034,
     "breaking-04": 1798344119.065081,
     "0620": 1798352497.6591613,
     "1045": 1798368378.1019123,
@@ -674,10 +682,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798233164.2,
-        "story"
-      ],
       [
         1798236256.5,
         "story"
@@ -953,6 +957,10 @@
       [
         1798405033.1,
         "feed"
+      ],
+      [
+        1798406110.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1093,12 +1101,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "İstanbul, Ankara ve İzmir'de 26 Aralık 2026 güncel akaryakıt fiyatları belli oldu",
-      "s": "26 Aralık 2026 tarihinde İstanbul, Ankara ve İzmir'de güncel akaryakıt litre fiyatları açıklandı. İstanbul Avrupa Yakası'nda benzin 77,40 TL, motorin 89,20 TL, LPG 46,50 TL oldu. İstanbul Anadolu Yakası'nda benzin 77,20 TL, motorin 89,10 TL",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-26",
       "t": "Gök Vatan’da milli gurur: Gökyüzünü süsleyen KAAN'ın yeni görüntüleri paylaşıldı",
@@ -1413,6 +1415,13 @@
       "s": "Petrol fiyatlarının düşmesi, teknoloji hisselerinin toparlanması ve kuantum bilgisayarlara dair endişelerin hafiflemesi Bitcoin'e alım getirdi. İki buçuk hafta sonra tekrar 50 bin doların üzerine çıkan Bitcoin, yıl başındaki seviyesinin yüz",
       "c": "EKONOMİ",
       "src": "Dünya"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
+      "s": "Milli Eğitim Bakanı Yusuf Tekin, yarıyıl tatilinin ramazan dolayısıyla erteleneceği iddialarına ilişkin \"Bizim şu anda ara tatilin erkene alınması ya da değiştirilmesi gibi bir gündemimiz yok\" dedi. Bakan Tekin, LGS ve YKS sınav sisteminde",
+      "c": "GÜNDEM",
+      "src": "NTV"
     }
   ],
   "meta_api_calls": {
@@ -1450,6 +1459,10 @@
     "2026-12-27": {
       "publish": 174,
       "other": 21
+    },
+    "2026-12-28": {
+      "publish": 5,
+      "other": 3
     }
   },
   "original_content": {
@@ -1512,28 +1525,132 @@
       "followers": 6,
       "media_count": 54,
       "note": "Not: erişim/kayıt verisi alınamadı (insights desteklenmedi ya da gecikmeli); yalnız beğeni/yorum var."
+    },
+    "2026-W53": {
+      "media_count_7d": 50,
+      "by_type": {
+        "REELS": {
+          "count": 47,
+          "reach": 298.1,
+          "saved": 0.1,
+          "shares": 0.1,
+          "likes": 0.6,
+          "comments": 0.0,
+          "views": 343.5,
+          "avg_watch_sec": 3.4,
+          "skip_rate": 62.1
+        },
+        "CAROUSEL_ALBUM": {
+          "count": 3,
+          "reach": 1.7,
+          "saved": 0.0,
+          "shares": 0.0,
+          "likes": 0.0,
+          "comments": 0.0,
+          "views": 4.0
+        }
+      },
+      "by_slot": {
+        "00-03": {
+          "count": 1,
+          "reach": 113.0
+        },
+        "06-09": {
+          "count": 3,
+          "reach": 37.3
+        },
+        "09-12": {
+          "count": 8,
+          "reach": 291.1
+        },
+        "12-15": {
+          "count": 9,
+          "reach": 203.1
+        },
+        "15-18": {
+          "count": 9,
+          "reach": 316.6
+        },
+        "18-21": {
+          "count": 13,
+          "reach": 410.8
+        },
+        "21-24": {
+          "count": 7,
+          "reach": 206.4
+        }
+      },
+      "top_saved": [
+        {
+          "line": "Son 24 saatte 5 deprem",
+          "category": "#depremharitası",
+          "kind": "REELS",
+          "saved": 2,
+          "reach": 1098
+        },
+        {
+          "line": "İddia: ABD’den Küba’ya askeri harekat hazırlığı mı? Florida’da dikkat çeken hare",
+          "category": "#dünya",
+          "kind": "REELS",
+          "saved": 1,
+          "reach": 1063
+        },
+        {
+          "line": "Türkiye, Selçuklu ve İlhanlı dönemlerine ait 18 eseri İran’a iade ediyor",
+          "category": "#dünya",
+          "kind": "REELS",
+          "saved": 1,
+          "reach": 100
+        },
+        {
+          "line": "Van Muradiye’de okullara deprem tatili: Eğitime 4 gün ara verildi",
+          "category": "#gündem",
+          "kind": "REELS",
+          "saved": 0,
+          "reach": 2041
+        },
+        {
+          "line": "Bakan Kurum’dan deprem bölgesi paylaşımı. Hak sahibi Gültürk: Geldik, kocaman bi",
+          "category": "#gündem",
+          "kind": "REELS",
+          "saved": 0,
+          "reach": 1193
+        }
+      ],
+      "top_categories": [
+        {
+          "category": "#depremharitası",
+          "count": 1,
+          "reach": 1098.0
+        },
+        {
+          "category": "#gündem",
+          "count": 15,
+          "reach": 589.6
+        },
+        {
+          "category": "#dünya",
+          "count": 6,
+          "reach": 267.5
+        },
+        {
+          "category": "#sondakika",
+          "count": 2,
+          "reach": 110.5
+        },
+        {
+          "category": "#ilginç",
+          "count": 1,
+          "reach": 109.0
+        }
+      ],
+      "followers": 82,
+      "media_count": 153,
+      "followers_delta": 76
     }
   },
-  "channel_summary_sent": "2026-12-26",
+  "channel_summary_sent": "2026-12-27",
   "source_mix": {
-    "2026-12-25": {
-      "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 5,
-      "s:Cumhuriyet": 2,
-      "g:muhalif": 4,
-      "s:ShiftDelete": 1,
-      "s:Medyascope": 2,
-      "s:TRT Haber": 2,
-      "g:kamu": 4,
-      "s:Dünya": 3,
-      "g:ekonomi": 5,
-      "s:Anadolu Ajansı": 2,
-      "s:Milliyet": 1,
-      "g:ana akım": 3,
-      "s:Euronews Türkçe": 2,
-      "s:Sabah": 2,
-      "s:Ekonomim": 2
-    },
     "2026-12-26": {
       "s:Ekonomim": 3,
       "g:ekonomi": 5,
@@ -1576,6 +1693,10 @@
       "s:Sözcü": 2,
       "s:Sabah": 2,
       "s:TRT Haber": 2
+    },
+    "2026-12-28": {
+      "s:NTV": 1,
+      "g:ana akım": 1
     }
   },
   "video_specials": {
@@ -2191,188 +2312,16 @@
         "onay": 36,
         "ikinci": 27,
         "engel": 1
+      },
+      "2026-12-28": {
+        "onay": 1
       }
     },
     "yayinlar": [
       {
-        "gun": "2026-12-27",
+        "gun": "2026-12-28",
         "grup": "story",
-        "baslik": "Fatih'te bebek arabasıyla denize düşen 1 yaşındaki Erdem Uzda'yı Kadir Özkaya kurtardı"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": "Ömer Çelik Çad'daki Boko Haram saldırısını kınadı"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "27.12.2026"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "27 Aralık güncel kur: Dolar 51,62 TL, euro 55,30 TL"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "Elektrik faturalarında yeni dönem 1 Ocak’ta başlıyor: 820 TL sınırı uygulanacak"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "Ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/TL beklentileri açıklandı"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "Sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": "Bakan Kurum duyurdu: Van'da hasar tespit çalışmaları tamamlandı"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "Okul saldırılarına karşı yeni plan: Öğrencilere 3 aşamalı takip sistemi geliyor"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "Z kuşağı haftada dört veya beş gün ofise giderken şirketler beklentileri karşılamıyor"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": "Eksi 20 derecede buzu kırıp hasat ediyorlar: O ilden dünyaya ihraç ediliyor"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "Kıbrıs'ta Rum katliamlarında 40 yakınını yitiren Hasan Ergeç, 52 yıl önceki zulmü anlattı"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": "İsrail'de protestolarda şiddet: İç savaş uyarısı"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "TOKİ Kahramanmaraş kura sonuçları isim listesi 2026: Dulkadiroğlu, Onikişubat, Elbistan, Pazarcık, Nurhak, Göksun, Afşin konut belirleme kur"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "Eskipazar Belediye Başkanı Serkan Civa: Bu da geçer yahu"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": "Deliklikaya Mahallesi'ndeki derede oluşan yoğun köpük çocuk parkına ulaştı"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": "Bakan Kurum detayları açıkladı: \"Yarısı Bizden\" kampanyası İzmir'de"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "Kalkınma Yolu Projesi ile gıda işleme, ambalaj ve soğuk zincir alanlarında ortak yatırımlar bekleniyor"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": "Sosyal medya fenomeni Z.A. müstehcen paylaşımları nedeniyle adli kontrol şartıyla serbest bırakıldı"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "Fransız rapçi Tiakola’nın konseri faciaya dönüştü. En az 10 kişi hayatını kaybetti. Çok sayıda yaralı var"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "AK Parti’de yılın son MYK’sı: Emekli maaşı S-400 ve Made in Eu masada"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": "Bir dava adamı: Mehmet Akif Ersoy"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "Türkiye Güreş Şampiyonası'nda kadınlar kategorisinde şampiyonlar belli oldu"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": "Küba lideri Diaz-Canel'den ABD'nin olası müdahalesine ilişkin açıklama: Tehditlerin farkındayız"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "1. Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak. En fazla kadro 26 kişiyle Ereğli Şeker Fabrikasına ayrıldı."
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": "Ankara'da uyuşturucu operasyonlarında 31 şüpheli tutuklandı"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "Son 24 saatte 5 deprem"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": "Antalya'yı sağanak vurdu: Mahsur kalan 22 kişi kurtarıldı"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "HAFTANIN 5 HABERİ: KENDİNİ TEST ET"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "story",
-        "baslik": "Hackerlar hacklendi: Binlerce kişiye sahte e-posta gönderildi"
-      },
-      {
-        "gun": "2026-12-27",
-        "grup": "akis",
-        "baslik": "Bitcoin'de kritik eşik aşıldı: Yeniden 50 bin doların üzerine çıktı"
+        "baslik": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok"
       }
     ],
     "listeler": [],
