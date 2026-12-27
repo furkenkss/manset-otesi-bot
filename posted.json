@@ -313,16 +313,10 @@
     "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-27-aralik-2026-dolar-euro-fiyatlari-haberi-940038",
     "https://www.dunya.com/ekonomi/elektrik-faturalarinda-yeni-donem-1-ocakta-basliyor-820-tl-siniri-uygulanacak-haberi-852316",
     "https://www.ekonomim.com/foto-galeri/ekonomi/2027-sonunda-enflasyon-ve-dolartl-ne-olacak-ekonomistlerin-beklentileri-belli-oldu-galeri-940051",
-    "https://www.hurriyet.com.tr/gundem/saganak-kuvvetli-ruzgar-ve-kar-geliyor-5-ile-sari-kodlu-uyari-43428371"
+    "https://www.hurriyet.com.tr/gundem/saganak-kuvvetli-ruzgar-ve-kar-geliyor-5-ile-sari-kodlu-uyari-43428371",
+    "https://www.cnnturk.com/turkiye/bakan-kurum-duyurdu-vanda-hasar-tespit-calismalari-tamamlandi-3514076"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Anadolu Ajansı",
-      "title": "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı",
-      "sum": "Ticaret Bakanı Ömer Bolat, İstanbul'da düzenlenen 3. Türkiye Ahilik Buluşması-Ahi Esnaf Beratı Takdim Töreni'nde konuştu. Bakan Bolat, yılın 11 ayında Halkbank aracılığıyla esnafa 211 bin kredi kullandırıldığını ve kredi tutarının 194 milya",
-      "d": "2026-12-26"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sabah",
@@ -465,6 +459,13 @@
       "title": "Sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı",
       "sum": "Meteoroloji Genel Müdürlüğü, Antalya, Burdur, Isparta, Mersin ve Muğla illeri için sarı kodlu uyarı yayınladı. Muğla ve Antalya çevrelerinde yerel kuvvetli yağış, Marmara'nın batısı ile Doğu Karadeniz'in iç kesimlerinde ise 40-60 km/saat hı",
       "d": "2026-12-27"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "CNN Türk",
+      "title": "Bakan Kurum duyurdu: Van'da hasar tespit çalışmaları tamamlandı",
+      "sum": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından hasar tespit çalışmalarının bittiğini duyurdu. Kurum, 19 bin 403 bağımsız bölümün incelendiğini ve ağırlıklı olarak kırs",
+      "d": "2026-12-27"
     }
   ],
   "daily_counts": {
@@ -530,19 +531,19 @@
       "reels": 2,
       "posts": 3,
       "stories": 2,
-      "breaking": 1
+      "breaking": 2
     }
   },
   "last_post_iso": "2026-12-27T10:32:10.095494+03:00",
-  "last_breaking_iso": "2026-12-27T00:13:53.424838+03:00",
-  "last_source": "Hürriyet",
+  "last_breaking_iso": "2026-12-27T10:57:57.261548+03:00",
+  "last_source": "CNN Türk",
   "last_category": "GÜNDEM",
   "recent_categories": [
     "GÜNDEM",
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
@@ -633,14 +634,11 @@
     "1840": 1798310502.2807565,
     "breaking-11": 1798197307.5290298,
     "breaking-17": 1798304885.6863167,
-    "breaking-21": 1798319633.4262912
+    "breaking-21": 1798319633.4262912,
+    "breaking-07": 1798358277.2632616
   },
   "account_guard": {
     "log": [
-      [
-        1798184497.0,
-        "story"
-      ],
       [
         1798186814.7,
         "story"
@@ -904,6 +902,10 @@
       [
         1798357230.6,
         "feed"
+      ],
+      [
+        1798358409.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1040,12 +1042,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-25",
-      "t": "YÖK Başkanı Özvar, Burdur'da Mehmet Akif Ersoy'u andı",
-      "s": "Mehmet Akif Ersoy Üniversitesi Uluslararası Mehmet Akif Ersoy Bilim ve Sanat Ödül Töreni'nin 7'ncisi MAKÜ Yerleşkesi'ndeki otelde gerçekleştirildi. Törene katılan Yükseköğretim Kurulu Başkanı Erol Özvar, Mehmet Akif Ersoy'un tarihin armağan",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-25",
       "t": "Dışişleri Bakanlığından Şam’daki bombalı saldırıya kınama",
@@ -1339,6 +1335,12 @@
       "t": "Sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı",
       "s": "Meteoroloji Genel Müdürlüğü, Antalya, Burdur, Isparta, Mersin ve Muğla illeri için sarı kodlu uyarı yayınladı. Muğla ve Antalya çevrelerinde yerel kuvvetli yağış, Marmara'nın batısı ile Doğu Karadeniz'in iç kesimlerinde ise 40-60 km/saat hı",
       "c": "GÜNDEM"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Bakan Kurum duyurdu: Van'da hasar tespit çalışmaları tamamlandı",
+      "s": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından hasar tespit çalışmalarının bittiğini duyurdu. Kurum, 19 bin 403 bağımsız bölümün incelendiğini ve ağırlıklı olarak kırs",
+      "c": "GÜNDEM"
     }
   ],
   "meta_api_calls": {
@@ -1374,7 +1376,7 @@
       "other": 19
     },
     "2026-12-27": {
-      "publish": 38,
+      "publish": 41,
       "other": 8
     }
   },
@@ -1481,12 +1483,13 @@
     },
     "2026-12-27": {
       "s:NTV": 1,
-      "g:ana akım": 3,
+      "g:ana akım": 4,
       "s:Milliyet": 1,
       "s:Ekonomim": 2,
       "g:ekonomi": 3,
       "s:Dünya": 1,
-      "s:Hürriyet": 1
+      "s:Hürriyet": 1,
+      "s:CNN Türk": 1
     }
   },
   "video_specials": {
@@ -2052,7 +2055,7 @@
         "engel": 3
       },
       "2026-12-27": {
-        "onay": 8
+        "onay": 9
       }
     },
     "yayinlar": [
@@ -2095,6 +2098,11 @@
         "gun": "2026-12-27",
         "grup": "akis",
         "baslik": "Sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı"
+      },
+      {
+        "gun": "2026-12-27",
+        "grup": "story",
+        "baslik": "Bakan Kurum duyurdu: Van'da hasar tespit çalışmaları tamamlandı"
       }
     ],
     "listeler": [],
@@ -2209,11 +2217,6 @@
     "last": "2026-12-24"
   },
   "hikaye_ayna": [
-    [
-      "17939709468144672",
-      "18152403982721358",
-      1798184497.0
-    ],
     [
       "18116277017262408",
       "18118018877525194",
