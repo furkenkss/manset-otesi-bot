@@ -381,16 +381,10 @@
     "https://www.cumhuriyet.com.tr/ekonomi/2027-emekli-zammi-ne-kadar-olacak-prof-dr-aziz-celik-tahminlerini-acikladi-2568645",
     "https://www.hurriyet.com.tr/gundem/oyuncaktaki-ses-kayit-cihazi-kresteki-eziyeti-ortaya-cikardi-5-saniga-hapis-43429712",
     "https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/4172914",
-    "https://www.diken.com.tr/kontrolden-cikan-kentsel-donusum-bina-e-5e-coktu/?utm_source=rss&utm_medium=rss&utm_campaign=kontrolden-cikan-kentsel-donusum-bina-e-5e-coktu"
+    "https://www.diken.com.tr/kontrolden-cikan-kentsel-donusum-bina-e-5e-coktu/?utm_source=rss&utm_medium=rss&utm_campaign=kontrolden-cikan-kentsel-donusum-bina-e-5e-coktu",
+    "https://tr.euronews.com/2026/12/28/cumhurbaskani-adayi-lisnarddan-fransadaki-mhp-baglantili-ulkucu-etkinlige-tepki"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Bitcoin'de kritik eşik aşıldı: Yeniden 50 bin doların üzerine çıktı",
-      "sum": "Petrol fiyatlarının düşmesi, teknoloji hisselerinin toparlanması ve kuantum bilgisayarlara dair endişelerin hafiflemesi Bitcoin'e alım getirdi. İki buçuk hafta sonra tekrar 50 bin doların üzerine çıkan Bitcoin, yıl başındaki seviyesinin yüz",
-      "d": "2026-12-27"
-    },
     {
       "category": "GÜNDEM",
       "source": "NTV",
@@ -527,6 +521,13 @@
       "title": "Kontrolden çıkan kentsel dönüşüm: Bina E-5'e çöktü",
       "sum": "İstanbul'un Esenyurt ilçesinde kentsel dönüşüm amacıyla yıkılan bir bina, E-5 karayolu tarafına doğru çöktü. Olay sırasında yoldan geçen iki araç, bir motosiklet ile kaldırımdaki iki yaya şans eseri kurtuldu. Çökme nedeniyle çevreyi yoğun b",
       "d": "2026-12-28"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Euronews Türkçe",
+      "title": "Cumhurbaşkanı adayı Lisnard'dan Fransa'daki MHP bağlantılı ülkücü etkinliğe tepki",
+      "sum": "Fransa'da 2027 cumhurbaşkanlığı seçimlerinde aday olan Cannes Belediye Başkanı David Lisnard, Gagny kentinde düzenlenen \"Kültür ve Ülkü Şöleni\" adlı etkinliğe tepki gösterdi. Lisnard, 27 Aralık'ta yaptığı paylaşımda, MHP ile bağlantılı oldu",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -597,22 +598,22 @@
     },
     "2026-12-28": {
       "reels": 6,
-      "posts": 5,
+      "posts": 6,
       "stories": 8,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-28T15:31:04.315885+03:00",
+  "last_post_iso": "2026-12-28T16:32:33.999391+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Diken",
-  "last_category": "GÜNDEM",
+  "last_source": "Euronews Türkçe",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -676,7 +677,7 @@
     "0437": 1798432687.547684,
     "1300": 1798462918.403243,
     "0530": 1798435865.474425,
-    "1330": 1798378298.8089967,
+    "1330": 1798464754.0012226,
     "1345": 1798379180.048519,
     "1415": 1798380978.477326,
     "1500": 1798383671.8050303,
@@ -713,10 +714,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798292252.6,
-        "feed"
-      ],
       [
         1798293199.3,
         "feed"
@@ -1016,6 +1013,10 @@
       [
         1798463528.9,
         "story"
+      ],
+      [
+        1798465212.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1143,16 +1144,20 @@
       [
         1798461837.8,
         "ekonomi koordinasyon kurulu, cumhurbaşkanı yardımcısı yılmaz başkanlığında toplandı"
+      ],
+      [
+        1798465212.8,
+        "cumhurbaşkanı adayı lisnard'dan fransa'daki mhp bağlantılı ülkücü etkinliğe tepki"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1172,12 +1177,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Fatih'te bebek arabasıyla denize düşen 1 yaşındaki Erdem Uzda'yı Kadir Özkaya kurtardı",
-      "s": "Fatih Cibali Mahallesi'ndeki Şair Nedim Parkı'nda Dilan M.'nin bir yaşındaki bebeği Erdem Uzda bebek arabasıyla denize düştü. Çevrede bulunan Kadir Özkaya suya atlayarak bebeği çıkardı. Sağlık ekiplerince hastaneye kaldırılan bebeğin hayati",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-27",
       "t": "Ömer Çelik Çad'daki Boko Haram saldırısını kınadı",
@@ -1511,6 +1510,13 @@
       "s": "İstanbul'un Esenyurt ilçesinde kentsel dönüşüm amacıyla yıkılan bir bina, E-5 karayolu tarafına doğru çöktü. Olay sırasında yoldan geçen iki araç, bir motosiklet ile kaldırımdaki iki yaya şans eseri kurtuldu. Çökme nedeniyle çevreyi yoğun b",
       "c": "GÜNDEM",
       "src": "Diken"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Cumhurbaşkanı adayı Lisnard'dan Fransa'daki MHP bağlantılı ülkücü etkinliğe tepki",
+      "s": "Fransa'da 2027 cumhurbaşkanlığı seçimlerinde aday olan Cannes Belediye Başkanı David Lisnard, Gagny kentinde düzenlenen \"Kültür ve Ülkü Şöleni\" adlı etkinliğe tepki gösterdi. Lisnard, 27 Aralık'ta yaptığı paylaşımda, MHP ile bağlantılı oldu",
+      "c": "DÜNYA",
+      "src": "Euronews Türkçe"
     }
   ],
   "meta_api_calls": {
@@ -1550,7 +1556,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 143,
+      "publish": 148,
       "other": 24
     }
   },
@@ -1785,7 +1791,7 @@
     },
     "2026-12-28": {
       "s:NTV": 3,
-      "g:ana akım": 4,
+      "g:ana akım": 5,
       "s:Sözcü": 1,
       "g:muhalif": 3,
       "s:Dünya": 3,
@@ -1799,7 +1805,8 @@
       "s:TRT Haber": 1,
       "s:Cumhuriyet": 1,
       "s:Hürriyet": 1,
-      "s:Diken": 1
+      "s:Diken": 1,
+      "s:Euronews Türkçe": 1
     }
   },
   "video_specials": {
@@ -2413,6 +2420,16 @@
       "author": "",
       "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-28T13:40:26Z",
+      "context": "Cumhurbaşkanı adayı Lisnard'dan Fransa'daki MHP bağlantılı ülkücü etkinliğe tepki",
+      "provider": "pixabay",
+      "id": "78440",
+      "page_url": "https://pixabay.com/videos/id-78440/",
+      "author": "16977974",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2472,7 +2489,8 @@
     "pixabay:110879",
     "coverr:nojvsP2t9b",
     "pixabay:80314",
-    "coverr:DO8qJFv1YM"
+    "coverr:DO8qJFv1YM",
+    "pixabay:78440"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2525,14 +2543,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 27,
+        "onay": 28,
         "engel": 7,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 16
+        "ikinci": 17
       }
     },
     "yayinlar": [
@@ -2670,6 +2688,11 @@
         "gun": "2026-12-28",
         "grup": "story",
         "baslik": "Kontrolden çıkan kentsel dönüşüm: Bina E-5'e çöktü"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Cumhurbaşkanı adayı Lisnard'dan Fransa'daki MHP bağlantılı ülkücü etkinliğe tepki"
       }
     ],
     "listeler": [],
@@ -2800,10 +2823,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798292297.3,
-        "ok"
-      ],
-      [
         1798293239.4,
         "ok"
       ],
@@ -2933,6 +2952,10 @@
       ],
       [
         1798457072.6,
+        "ok"
+      ],
+      [
+        1798465235.2,
         "ok"
       ]
     ],
