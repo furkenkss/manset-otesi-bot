@@ -395,16 +395,10 @@
     "https://www.sozcu.com.tr/yeni-nesil-benzin-satisa-cikti-araclarda-alti-ay-boyunca-denenecek-p394439",
     "https://www.yenisafak.com/gundem/sakarya-sahilinde-iha-bulundu-sirri-ankarada-cozulecek-4886747",
     "https://www.aa.com.tr/tr/ekonomi/thyden-kktc-seferlerinde-avantajli-bilet-kampanyasi/4173548",
-    "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-968158.html"
+    "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-968158.html",
+    "https://www.donanimhaber.com/nvidia-oncu-yapay-zeka-modellerinde-de-liderlik-hedefliyor--214769"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "TAYFUN füze ailesinin Blok-2 versiyonuyla çoklu vuruş gücü test edildi",
-      "sum": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, TAYFUN füze ailesinin Blok-2 versiyonuyla salvo atışlı kafile kabul testi yapıldığını ve çoklu vuruş kabiliyetinin sahada ispatlandığını açıkladı. Görgün, Blok-3'ün kafile kabul testini",
-      "d": "2026-12-28"
-    },
     {
       "category": "EKONOMİ",
       "source": "TRT Haber",
@@ -542,6 +536,13 @@
       "title_orig": "Altın fiyatlarında son durum",
       "sum": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda standart altının kilogram fiyatı, önceki kapanışa göre yüzde 0,5 azalarak 6 milyon 20 bin lira oldu. Gün içinde en düşük 6 milyon lira, en yüksek 6 milyon 35 bin lira görüldü.",
       "d": "2026-12-28"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "DonanımHaber",
+      "title": "Nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor",
+      "sum": "Nvidia CEO'su Jensen Huang, şirketin yalnızca yapay zeka donanımları üreten bir firma olmaktan çıkıp öncü modeller geliştiren bir yapıya dönüşeceğini açıkladı. Huang, \"Nvidia, öncü yapay zeka modelleri geliştiren bir şirket olacak; yalnızca",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -611,23 +612,23 @@
       "originals": 1
     },
     "2026-12-28": {
-      "reels": 11,
+      "reels": 12,
       "posts": 7,
       "stories": 13,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-28T22:01:58.706300+03:00",
+  "last_post_iso": "2026-12-28T23:46:21.475006+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "EKONOMİ",
+  "last_source": "DonanımHaber",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -680,7 +681,7 @@
     "1900": 1798484518.7086456,
     "1930": 1798486308.5513453,
     "2010": 1798488699.3866713,
-    "2045": 1798404397.039785,
+    "2045": 1798490781.4767258,
     "2105": 1798405569.9230034,
     "breaking-04": 1798430543.2987368,
     "0620": 1798438899.2037227,
@@ -727,10 +728,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798318353.2,
-        "feed"
-      ],
       [
         1798319596.1,
         "story"
@@ -1030,6 +1027,10 @@
       [
         1798486717.6,
         "story"
+      ],
+      [
+        1798491194.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1062,10 +1063,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798398664.8,
-        "yapay zekanın babasından korkutan senaryo: ''kontrolü tamamen ele geçirebilir''"
-      ],
       [
         1798405033.1,
         "bitcoin'de kritik eşik aşıldı: yeniden 50 bin doların üzerine çıktı"
@@ -1157,16 +1154,20 @@
       [
         1798484933.2,
         "1. yeni nesil benzin e10 altı ay boyunca araçlarda denenecek. yakıtın etiket fiyatı veya maliyetine ilişkin herhangi bir bilgi metinde yer almıyor."
+      ],
+      [
+        1798491194.5,
+        "nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1186,13 +1187,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "İsrail'de protestolarda şiddet: İç savaş uyarısı",
-      "s": "İsrail'de eski Başbakan Benyamin Netanyahu'nun destekçilerinin yeni hükümete karşı düzenlediği protestolar üçüncü haftasında da şiddet olaylarına sahne oldu. Tel Aviv'deki gösterilerde göstericiler polisle çatıştı, yolları kapattı ve bir po",
-      "c": "DÜNYA",
-      "src": "DW Türkçe"
-    },
     {
       "d": "2026-12-27",
       "t": "TOKİ Kahramanmaraş kura sonuçları isim listesi 2026: Dulkadiroğlu, Onikişubat, Elbistan, Pazarcık, Nurhak, Göksun, Afşin konut belirleme kurası isim sorgulama ekranı",
@@ -1535,6 +1529,13 @@
       "s": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda standart altının kilogram fiyatı, önceki kapanışa göre yüzde 0,5 azalarak 6 milyon 20 bin lira oldu. Gün içinde en düşük 6 milyon lira, en yüksek 6 milyon 35 bin lira görüldü.",
       "c": "EKONOMİ",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor",
+      "s": "Nvidia CEO'su Jensen Huang, şirketin yalnızca yapay zeka donanımları üreten bir firma olmaktan çıkıp öncü modeller geliştiren bir yapıya dönüşeceğini açıkladı. Huang, \"Nvidia, öncü yapay zeka modelleri geliştiren bir şirket olacak; yalnızca",
+      "c": "TEKNOLOJİ",
+      "src": "DonanımHaber"
     }
   ],
   "meta_api_calls": {
@@ -1574,7 +1575,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 209,
+      "publish": 216,
       "other": 30
     }
   },
@@ -1825,7 +1826,8 @@
       "s:Hürriyet": 1,
       "s:Diken": 1,
       "s:Euronews Türkçe": 1,
-      "s:Ekonomim": 1
+      "s:Ekonomim": 1,
+      "s:DonanımHaber": 1
     }
   },
   "video_specials": {
@@ -2499,6 +2501,26 @@
       "author": "wowfactorfilms",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-28T20:53:22Z",
+      "context": "Nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor",
+      "provider": "pixabay",
+      "id": "88223",
+      "page_url": "https://pixabay.com/videos/id-88223/",
+      "author": "Digital_Expert",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-28T20:53:22Z",
+      "context": "Nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor",
+      "provider": "pixabay",
+      "id": "3372",
+      "page_url": "https://pixabay.com/videos/id-3372/",
+      "author": "lino123abc",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2564,7 +2586,9 @@
     "pixabay:20763",
     "pixabay:3576",
     "pixabay:177404",
-    "pixabay:28544"
+    "pixabay:28544",
+    "pixabay:88223",
+    "pixabay:3372"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2617,15 +2641,16 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 39,
-        "engel": 8,
+        "onay": 40,
+        "engel": 9,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1,
-          "try_video_special_reel|1. THY, KKTC uçuşlarında 1199 liradan başlayan bilet kamp": 1
+          "try_video_special_reel|1. THY, KKTC uçuşlarında 1199 liradan başlayan bilet kamp": 1,
+          "try_video_special_reel|Son 24 saatte 7 deprem": 1
         },
-        "ikinci": 29
+        "ikinci": 30
       }
     },
     "yayinlar": [
@@ -2823,6 +2848,11 @@
         "gun": "2026-12-28",
         "grup": "story",
         "baslik": "Borsa İstanbul'da standart altının kilogram fiyatı 6 milyon 20 bin liraya geriledi"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor"
       }
     ],
     "listeler": [],
@@ -2952,14 +2982,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798312214.2,
-        "ok"
-      ],
-      [
-        1798318377.8,
-        "ok"
-      ],
       [
         1798346963.1,
         "ok"
