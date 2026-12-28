@@ -374,16 +374,10 @@
     "https://www.bloomberght.com/axios-trump-cip-yasasinin-3-dunya-savasi-ni-tetikleyebileceginden-endiseli-3799038",
     "https://www.dunya.com/ekonomi/rekabet-kurumu-yapay-zeka-devlerini-radarina-aldi-googlea-6-sorusturma-haberi-852414",
     "https://www.trthaber.com/haber/ekonomi/yeni-yilda-bircok-duzenleme-devreye-girecek-968115.html",
-    "https://www.aa.com.tr/tr/bilim-teknoloji/tayfun-fuze-ailesinin-blok-2-versiyonuyla-coklu-vurus-gucu-test-edildi/4173165"
+    "https://www.aa.com.tr/tr/bilim-teknoloji/tayfun-fuze-ailesinin-blok-2-versiyonuyla-coklu-vurus-gucu-test-edildi/4173165",
+    "https://www.trthaber.com/haber/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor-968123.html"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "TRT Haber",
-      "title": "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi",
-      "sum": "İran Atom Enerjisi Kurumu Başkanı Muhammed İslami, nükleer faaliyetlerin hızında veya ölçeğinde bir azalma olmadığını belirtti. İslami, tesislerin güvenliği ve saldırılara karşı protokoller belirlenene kadar Uluslararası Atom Enerjisi Ajans",
-      "d": "2026-12-27"
-    },
     {
       "category": "DÜNYA",
       "source": "Sabah",
@@ -520,6 +514,13 @@
       "title": "TAYFUN füze ailesinin Blok-2 versiyonuyla çoklu vuruş gücü test edildi",
       "sum": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, TAYFUN füze ailesinin Blok-2 versiyonuyla salvo atışlı kafile kabul testi yapıldığını ve çoklu vuruş kabiliyetinin sahada ispatlandığını açıkladı. Görgün, Blok-3'ün kafile kabul testini",
       "d": "2026-12-28"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "TRT Haber",
+      "title": "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor",
+      "sum": "Türkiye'nin su ürünleri üretimindeki büyüme, balık yemi üretim kapasitelerini artırarak sektörü ihracatçı konuma getirdi. Ege İhracatçı Birlikleri Koordinatör Başkanı Muhammet Öztürk, balık yemi ihracatının geçen yılın ocak-kasım döneminde ",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -589,23 +590,23 @@
       "originals": 1
     },
     "2026-12-28": {
-      "reels": 3,
+      "reels": 4,
       "posts": 4,
       "stories": 5,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-28T12:09:06.863061+03:00",
+  "last_post_iso": "2026-12-28T12:47:32.890201+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "GÜNDEM",
+  "last_source": "TRT Haber",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -684,7 +685,7 @@
     "0830": 1798446686.4458797,
     "1815": 1798395377.769407,
     "0930": 1798450324.9979622,
-    "0945": 1798364754.8076851,
+    "0945": 1798451252.892306,
     "breaking-20": 1798401718.4137697,
     "1230": 1798374689.226675,
     "breaking-22": 1798408910.0948586,
@@ -706,10 +707,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798278733.6,
-        "feed"
-      ],
       [
         1798282417.9,
         "story"
@@ -1009,6 +1006,10 @@
       [
         1798450998.3,
         "story"
+      ],
+      [
+        1798451912.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1041,10 +1042,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798365193.6,
-        "kıbrıs'ta rum katliamlarında 40 yakınını yitiren hasan ergeç, 52 yıl önceki zulmü anlattı"
-      ],
       [
         1798369703.3,
         "toki̇ kahramanmaraş kura sonuçları isim listesi 2026: dulkadiroğlu, onikişubat, elbistan, pazarcık, nurhak, göksun, afşin konut belirleme kurası isim sorgulama "
@@ -1136,16 +1133,20 @@
       [
         1798449770.7,
         "rekabet kurumu yapay zeka devlerini radarına aldı: google'a 6 soruşturma"
+      ],
+      [
+        1798451912.8,
+        "su ürünlerinde rekor kıran türkiye balık yemi ihracatında da güçleniyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1165,12 +1166,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
-      "s": "Tarım ve Orman Bakanlığı Hayvancılık Genel Müdürlüğü, çiğ süt alım satımında kullanılan iki tip sözleşmeyi güncelledi. 20 Aralık'tan itibaren geçerli olan yeni sözleşmelerde üreticinin eline geçecek net fiyat açıkça yazılacak ve sözleşmeler",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-26",
       "t": "İddia: YENİ Parti kurmayları bazı bağımsız belediye başkanlarının partilerine katılacağını belirtti",
@@ -1497,6 +1492,13 @@
       "s": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, TAYFUN füze ailesinin Blok-2 versiyonuyla salvo atışlı kafile kabul testi yapıldığını ve çoklu vuruş kabiliyetinin sahada ispatlandığını açıkladı. Görgün, Blok-3'ün kafile kabul testini",
       "c": "GÜNDEM",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor",
+      "s": "Türkiye'nin su ürünleri üretimindeki büyüme, balık yemi üretim kapasitelerini artırarak sektörü ihracatçı konuma getirdi. Ege İhracatçı Birlikleri Koordinatör Başkanı Muhammet Öztürk, balık yemi ihracatının geçen yılın ocak-kasım döneminde",
+      "c": "EKONOMİ",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1536,7 +1538,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 107,
+      "publish": 112,
       "other": 21
     }
   },
@@ -1781,7 +1783,8 @@
       "s:Yeni Şafak": 1,
       "s:Bloomberg HT": 1,
       "s:Anadolu Ajansı": 1,
-      "g:kamu": 1
+      "g:kamu": 2,
+      "s:TRT Haber": 1
     }
   },
   "video_specials": {
@@ -2338,6 +2341,26 @@
       "author": "luc_toutsimplement",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-28T09:58:49Z",
+      "context": "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor",
+      "provider": "pixabay",
+      "id": "44529",
+      "page_url": "https://pixabay.com/videos/id-44529/",
+      "author": "Josh_Malic",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-28T09:58:49Z",
+      "context": "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor",
+      "provider": "pixabay",
+      "id": "110879",
+      "page_url": "https://pixabay.com/videos/id-110879/",
+      "author": "ChristianBodhi",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2392,7 +2415,9 @@
     "unsplash:3r8rcSy0Ffg",
     "pixabay:153461",
     "pixabay:51721",
-    "pixabay:25477"
+    "pixabay:25477",
+    "pixabay:44529",
+    "pixabay:110879"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2445,14 +2470,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 20,
+        "onay": 21,
         "engel": 6,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 8
+        "ikinci": 9
       }
     },
     "yayinlar": [
@@ -2555,6 +2580,11 @@
         "gun": "2026-12-28",
         "grup": "story",
         "baslik": "TAYFUN füze ailesinin Blok-2 versiyonuyla çoklu vuruş gücü test edildi"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor"
       }
     ],
     "listeler": [],
@@ -2589,10 +2619,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798365236.8,
-        "1817938909317513"
-      ],
-      [
         1798369745.2,
         "1824133165341909"
       ],
@@ -2615,6 +2641,10 @@
       [
         1798449796.6,
         "2133903703965137"
+      ],
+      [
+        1798451948.2,
+        "1201493805761210"
       ]
     ]
   },
