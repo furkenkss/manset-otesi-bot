@@ -387,16 +387,11 @@
     "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661",
     "https://www.yenisafak.com/video/teknoloji/turkiyenin-uzaydaki-gururu-turksat-6a-iki-yilda-dunyanin-cevresinde-732-tur-atti-55-milyar-nufusa-ulasiyor-4886658",
     "https://www.sabah.com.tr/gundem/2026/12/28/16-ilde-siber-suclarla-mucadele-operasyonu-114-supheli-yakalandi",
-    "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-dususle-basladi-haberi-940177"
+    "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-dususle-basladi-haberi-940177",
+    "https://www.trthaber.com/haber/ekonomi/thyden-avantajli-bilet-kampanyasi-968148.html",
+    "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "NTV",
-      "title": "Van'da 4,4 büyüklüğünde deprem",
-      "sum": "Van'ın Muradiye ilçesinde saat 08.54'te 4,4 büyüklüğünde bir deprem kaydedildi. 13,43 kilometre derinlikte gerçekleşen sarsıntıda ilk belirlemelere göre herhangi bir olumsuzluk yaşanmadı. Bölgede 20 ve 21 Aralık tarihlerinde meydana gelen 5",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sabah",
@@ -534,6 +529,13 @@
       "title": "Borsa günü düşüşle kapattı",
       "sum": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,27 değer kaybederek 11.043,34 puandan tamamladı.",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "TRT Haber",
+      "title": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
+      "sum": "Ticaret Bakanlığı, AVM yönetimlerinin cuma namazı vaktinde iş yerlerini kısa süreli kapatmak isteyen esnafa engel olmasını yasaklayan bir genelge yayımladı. Bazı AVM'lerin kira sözleşmelerini gerekçe göstererek çalışanların ibadet etmesini ",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -603,25 +605,25 @@
       "originals": 1
     },
     "2026-12-28": {
-      "reels": 8,
+      "reels": 9,
       "posts": 7,
       "stories": 10,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-28T18:32:01.765764+03:00",
+  "last_post_iso": "2026-12-28T19:31:13.981666+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "TRT Haber",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "breaking_pulse",
+  "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -689,7 +691,7 @@
     "1500": 1798470078.7089431,
     "1545": 1798472794.0707417,
     "breaking-16": 1798473731.475229,
-    "1630": 1798389068.6553116,
+    "1630": 1798475473.9829526,
     "0700": 1798441276.5533514,
     "1700": 1798390914.1346014,
     "1745": 1798393550.3344085,
@@ -720,10 +722,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798303191.1,
-        "feed"
-      ],
       [
         1798304840.4,
         "story"
@@ -1023,6 +1021,10 @@
       [
         1798473481.4,
         "story"
+      ],
+      [
+        1798476091.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1055,10 +1057,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798389612.2,
-        "1. türkiye şeker fabrikaları aş 259 sürekli işçi alacak. en fazla kadro 26 kişiyle ereğli şeker fabrikasına ayrıldı."
-      ],
       [
         1798394158.3,
         "son 24 saatte 5 deprem"
@@ -1150,16 +1148,20 @@
       [
         1798472659.2,
         "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı"
+      ],
+      [
+        1798476091.9,
+        "ticaret bakanlığından avmlere ibadet genelgesi"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1179,12 +1181,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Bakan Kurum duyurdu: Van'da hasar tespit çalışmaları tamamlandı",
-      "s": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından hasar tespit çalışmalarının bittiğini duyurdu. Kurum, 19 bin 403 bağımsız bölümün incelendiğini ve ağırlıklı olarak kırs",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-27",
       "t": "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor",
@@ -1524,6 +1520,13 @@
       "s": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,27 değer kaybederek 11.043,34 puandan tamamladı.",
       "c": "EKONOMİ",
       "src": "Ekonomim"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
+      "s": "Ticaret Bakanlığı, AVM yönetimlerinin cuma namazı vaktinde iş yerlerini kısa süreli kapatmak isteyen esnafa engel olmasını yasaklayan bir genelge yayımladı. Bazı AVM'lerin kira sözleşmelerini gerekçe göstererek çalışanların ibadet etmesini",
+      "c": "GÜNDEM",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1563,7 +1566,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 179,
+      "publish": 184,
       "other": 26
     }
   },
@@ -1808,8 +1811,8 @@
       "s:Yeni Şafak": 3,
       "s:Bloomberg HT": 1,
       "s:Anadolu Ajansı": 3,
-      "g:kamu": 4,
-      "s:TRT Haber": 1,
+      "g:kamu": 5,
+      "s:TRT Haber": 2,
       "s:Cumhuriyet": 2,
       "s:Hürriyet": 1,
       "s:Diken": 1,
@@ -2584,14 +2587,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 33,
+        "onay": 34,
         "engel": 7,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 22
+        "ikinci": 23
       }
     },
     "yayinlar": [
@@ -2759,6 +2762,11 @@
         "gun": "2026-12-28",
         "grup": "story",
         "baslik": "Borsa günü düşüşle kapattı"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Ticaret Bakanlığından AVMlere ibadet genelgesi"
       }
     ],
     "listeler": [],
@@ -2766,7 +2774,7 @@
   },
   "gunluk_seri": {
     "tries": {
-      "2026-12-27": 1
+      "2026-12-28": 1
     },
     "no": 6,
     "last": "2026-12-27",
@@ -2888,10 +2896,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798303236.2,
-        "ok"
-      ],
       [
         1798307648.8,
         "ok"
@@ -3022,6 +3026,10 @@
       ],
       [
         1798472677.0,
+        "ok"
+      ],
+      [
+        1798476105.9,
         "ok"
       ]
     ],
