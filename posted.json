@@ -354,16 +354,12 @@
     "https://www.dunya.com/ekonomi/bitcoinde-kritik-esik-asildi-yeniden-50-bin-dolarin-uzerine-cikti-haberi-852376",
     "https://www.ntv.com.tr/turkiye/yariyil-tatili-ertelenecek-mi-milli-egitim-bakani-tekin-gundemimizde-yok-1757538",
     "https://www.milliyet.com.tr/gundem/afad-sicak-gelismeyi-duyurdu-mugla-aciklarinda-deprem-7828067",
-    "https://www.sozcu.com.tr/egitime-kar-engeli-5-ilcede-okullar-tatil-p394179"
+    "https://www.sozcu.com.tr/egitime-kar-engeli-5-ilcede-okullar-tatil-p394179",
+    "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-28-aralik-2026-haberi-852384",
+    "https://www.cnnturk.com/ekonomi/yapi-kredi-emekli-promosyonu-aralik-2026-yapi-kredi-emekli-promosyonu-ne-kadar-iste-2026-aralik-emekli-maaslarina-gore-yapi-kredi-3514342",
+    "https://www.dunya.com/finans/dolar/dolar-kac-tl-oldu-euro-ne-kadar-28-aralik-pazartesi-doviz-kurlari-haberi-852382"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "TOKİ Kahramanmaraş kura sonuçları isim listesi 2026: Dulkadiroğlu, Onikişubat, Elbistan, Pazarcık, Nurhak, Göksun, Afşin konut belirleme kurası isim sorgulama ekranı",
-      "sum": "Toplam 7 bin 664 hak sahibinin daire yerlerinin belirleneceği kura çekilişi 28 Aralık 2026 Pazartesi günü saat 13.30'da gerçekleştiriliyor ve TOKİ'nin YouTube hesabından canlı yayınlanıyor. Hak sahipleri gayrimenkul satış sözleşmelerini ilç",
-      "d": "2026-12-27"
-    },
     {
       "category": "GÜNDEM",
       "source": "Diken",
@@ -502,6 +498,14 @@
       "title": "Eğitime kar engeli: 5 ilçede okullar tatil",
       "sum": "Konya ve Isparta'da etkili olan kar yağışı ve buzlanma nedeniyle 28 Aralık Pazartesi günü bazı yerlerde okullar tatil edildi. Konya'nın Taşkent ve Derebucak ilçelerinde tüm okullar, Hüyük ilçesinde ise sadece ilk ve ortaokullar bir gün süre",
       "d": "2026-12-27"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "28 Aralık güncel kur: Dolar 51,66 TL, euro 55,25 TL",
+      "title_orig": "Dolar kaç TL oldu, Euro ne kadar? (28 Aralık Pazartesi Döviz Kurları)",
+      "sum": "28 Aralık güncel döviz kuruna göre 1 dolar 51,66 TL, 1 euro 55,25 TL. Banka ve döviz bürosu fiyatları küçük farklar gösterebilir.",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -572,24 +576,24 @@
     },
     "2026-12-28": {
       "reels": 0,
-      "posts": 0,
+      "posts": 1,
       "stories": 1,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-27T23:46:36.558780+03:00",
+  "last_post_iso": "2026-12-28T07:38:07.545927+03:00",
   "last_breaking_iso": "2026-12-28T01:01:49.761396+03:00",
-  "last_source": "Sözcü",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "TEKNOLOJİ",
     "TEKNOLOJİ",
     "EKONOMİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "world_ambient",
+  "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -645,7 +649,7 @@
     "1100": 1798369319.2179022,
     "1115": 1798370158.5410926,
     "1145": 1798371975.7309036,
-    "0437": 1798346294.9570024,
+    "0437": 1798432687.547684,
     "1300": 1798376517.755455,
     "0530": 1798349467.2319846,
     "1330": 1798378298.8089967,
@@ -684,14 +688,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798260277.6,
-        "feed"
-      ],
-      [
-        1798260373.0,
-        "story"
-      ],
       [
         1798265066.0,
         "story"
@@ -963,6 +959,10 @@
       [
         1798409340.6,
         "feed"
+      ],
+      [
+        1798433406.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -995,10 +995,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798346810.2,
-        "27.12.2026"
-      ],
       [
         1798350122.9,
         "27 aralık güncel kur: dolar 51,62 tl, euro 55,30 tl"
@@ -1078,16 +1074,20 @@
       [
         1798409340.6,
         "eğitime kar engeli: 5 ilçede okullar tatil"
+      ],
+      [
+        1798433406.7,
+        "28 aralık güncel kur: dolar 51,66 tl, euro 55,25 tl"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1107,12 +1107,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Uludağ’da telesiyej arızası: Bakan Çiftçi: 64 kişiden 48'i kurtarıldı",
-      "s": "Uludağ'daki Birinci Oteller Bölgesi'nde bulunan Fahri Otel telesiyejinde teknik arıza meydana geldi ve 64 tatilci mahsur kaldı. İçişleri Bakanı Mustafa Çiftçi, mahsur kalan 64 kişiden 48'inin kurtarıldığını açıkladı. Kalan vatandaşların kur",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-26",
       "t": "Bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı",
@@ -1429,6 +1423,13 @@
       "s": "Konya ve Isparta'da etkili olan kar yağışı ve buzlanma nedeniyle 28 Aralık Pazartesi günü bazı yerlerde okullar tatil edildi. Konya'nın Taşkent ve Derebucak ilçelerinde tüm okullar, Hüyük ilçesinde ise sadece ilk ve ortaokullar bir gün süre",
       "c": "GÜNDEM",
       "src": "Sözcü"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "28 Aralık güncel kur: Dolar 51,66 TL, euro 55,25 TL",
+      "s": "28 Aralık güncel döviz kuruna göre 1 dolar 51,66 TL, 1 euro 55,25 TL. Banka ve döviz bürosu fiyatları küçük farklar gösterebilir.",
+      "c": "EKONOMİ",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1468,7 +1469,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 15,
+      "publish": 20,
       "other": 8
     }
   },
@@ -1705,7 +1706,9 @@
       "s:NTV": 1,
       "g:ana akım": 1,
       "s:Sözcü": 1,
-      "g:muhalif": 1
+      "g:muhalif": 1,
+      "s:Dünya": 1,
+      "g:ekonomi": 1
     }
   },
   "video_specials": {
@@ -2220,6 +2223,36 @@
       "author": "Hassas_Arts",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-28T04:47:58Z",
+      "context": "foto yedek",
+      "provider": "unsplash",
+      "id": "3r8rcSy0Ffg",
+      "page_url": "https://unsplash.com/photos/financial-candlestick-chart-market-trends-3r8rcSy0Ffg?utm_source=manset_otesi&utm_medium=referral",
+      "author": "Tötös Ádám",
+      "license": "Unsplash Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://unsplash.com/license"
+    },
+    {
+      "at": "2026-12-28T04:50:17Z",
+      "context": "28 Aralık güncel kur: Dolar 51,66 TL, euro 55,25 TL",
+      "provider": "pixabay",
+      "id": "153461",
+      "page_url": "https://pixabay.com/videos/id-153461/",
+      "author": "34168960",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-28T04:50:17Z",
+      "context": "28 Aralık güncel kur: Dolar 51,66 TL, euro 55,25 TL",
+      "provider": "pixabay",
+      "id": "51721",
+      "page_url": "https://pixabay.com/videos/id-51721/",
+      "author": "AHAHase",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2270,7 +2303,10 @@
     "pixabay:198888",
     "pixabay:209086",
     "pixabay:121981",
-    "pixabay:50628"
+    "pixabay:50628",
+    "unsplash:3r8rcSy0Ffg",
+    "pixabay:153461",
+    "pixabay:51721"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2323,7 +2359,11 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 3
+        "onay": 4,
+        "engel": 2,
+        "yeniden": {
+          "try_house_special_card|28.12.2026": 1
+        }
       }
     },
     "yayinlar": [
@@ -2341,6 +2381,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "Eğitime kar engeli: 5 ilçede okullar tatil"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "28 Aralık güncel kur: Dolar 51,66 TL, euro 55,25 TL"
       }
     ],
     "listeler": [],
@@ -2423,11 +2468,6 @@
     "last": "2026-12-24"
   },
   "hikaye_ayna": [
-    [
-      "18128254009820607",
-      "17908710852608300",
-      1798260373.0
-    ],
     [
       "18035860847688264",
       "18073237412787549",
@@ -2576,6 +2616,10 @@
       ],
       [
         1798409356.0,
+        "ok"
+      ],
+      [
+        1798433424.4,
         "ok"
       ]
     ],
