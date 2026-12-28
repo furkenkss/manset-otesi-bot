@@ -368,17 +368,11 @@
     "https://www.ekonomim.com/dunya/abd-ordusuna-uyari-cinle-olasi-savasa-yetecek-muhimmat-stoklarini-yenilemek-10-yil-surebilir-haberi-940171",
     "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568",
     "https://www.sabah.com.tr/ekonomi/kpssden-70-almak-yetiyor-cumhurbaskanligi-38-personel-alacak-7731171",
-    "https://www.yenisafak.com/ekonomi/spkdan-4-fon-icin-yeni-karar-31-aralika-kadar-odeme-yapilacak-4886613"
+    "https://www.yenisafak.com/ekonomi/spkdan-4-fon-icin-yeni-karar-31-aralika-kadar-odeme-yapilacak-4886613",
+    "https://www.dunya.com/ekonomi/1-ocaktan-itibaren-her-sey-degisiyor-arac-kiralama-trafik-sigortasi-alisveris-haberi-852412",
+    "https://www.ntv.com.tr/turkiye/galeri-sinirin-sifir-noktasinda-20-derecede-vatan-nobeti-hudut-kartallari-gecit-vermiyor-1757584"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Sabah",
-      "title": "Fransız rapçi Tiakola’nın konseri faciaya dönüştü. En az 10 kişi hayatını kaybetti. Çok sayıda yaralı var",
-      "title_orig": "Fransız rapçi Tiakola’nın konseri faciaya dönüştü! En az 10 kişi hayatını kaybetti! Çok sayıda yaralı var",
-      "sum": "Kamerun'un başkenti Yaounde'de Fransız rap sanatçısı Tiakola'nın konserinde çıkan izdihamda en az 10 kişi hayatını kaybetti, çok sayıda kişi yaralandı. Ngoa Ekele Askeri Stadı'ndaki konser için girişinde toplanan binlerce kişinin kalabalık ",
-      "d": "2026-12-27"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -515,6 +509,13 @@
       "title": "SPK'dan 4 fon için yeni karar: 31 Aralık'a kadar ödeme yapılacak",
       "sum": "Sermaye Piyasası Kurulu (SPK), tasfiye sürecinde bulunan bazı yatırım fonları için yeni kararlar açıkladı. Tasfiye kapsamındaki 123 fonda bugüne kadar yüz binlerce yatırımcıya toplam 199,5 milyar lira ödeme yapıldı.",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "NTV",
+      "title": "Sınırın sıfır noktasında -20 derecede vatan nöbeti. Hudut kartalları geçit vermiyor",
+      "sum": "Van'ın Özalp ilçesindeki Kurudere Hudut Karakolu'nda görev yapan askerler, hava sıcaklığının sıfırın altında 20 dereceye düştüğü Türkiye-İran sınırında vatan nöbetini sürdürüyor. Karakol komutanı, sınır hattının 25 katmanlı bir güvenlik sis",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -584,23 +585,23 @@
       "originals": 1
     },
     "2026-12-28": {
-      "reels": 2,
+      "reels": 3,
       "posts": 3,
       "stories": 4,
       "breaking": 3
     }
   },
-  "last_post_iso": "2026-12-28T10:01:16.316720+03:00",
+  "last_post_iso": "2026-12-28T11:31:26.444449+03:00",
   "last_breaking_iso": "2026-12-28T10:03:08.131356+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "NTV",
+  "last_category": "GÜNDEM",
   "recent_categories": [
     "GÜNDEM",
-    "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
@@ -676,7 +677,7 @@
     "1745": 1798393550.3344085,
     "0815": 1798445810.9473898,
     "breaking-18": 1798394530.7303894,
-    "0830": 1798360264.1331024,
+    "0830": 1798446686.4458797,
     "1815": 1798395377.769407,
     "0930": 1798363902.155207,
     "0945": 1798364754.8076851,
@@ -995,6 +996,10 @@
       [
         1798446099.1,
         "story"
+      ],
+      [
+        1798447185.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1027,10 +1032,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798360726.8,
-        "okul saldırılarına karşı yeni plan: öğrencilere 3 aşamalı takip sistemi geliyor"
-      ],
       [
         1798362847.4,
         "z kuşağı haftada dört veya beş gün ofise giderken şirketler beklentileri karşılamıyor"
@@ -1118,16 +1119,20 @@
       [
         1798443886.7,
         "28.12.2026"
+      ],
+      [
+        1798447185.2,
+        "sınırın sıfır noktasında -20 derecede vatan nöbeti. hudut kartalları geçit vermiyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1147,12 +1152,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "HASAT 2026 etkinliğinde Türkiye'nin teknoloji girişimlerine 141,5 milyon TL destek sağlandı",
-      "s": "Türkiye'nin teknoloji girişimleri HASAT 2026'da buluştu ve 141,5 milyon TL'lik destek açıklandı. Paketin 75,5 milyon TL'si yedi girişime yatırım olarak ayrıldı.",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-26",
       "t": "Zehir ticaretinde 'hava yolu' denemesi polise takıldı",
@@ -1475,6 +1474,13 @@
       "s": "Sermaye Piyasası Kurulu (SPK), tasfiye sürecinde bulunan bazı yatırım fonları için yeni kararlar açıkladı. Tasfiye kapsamındaki 123 fonda bugüne kadar yüz binlerce yatırımcıya toplam 199,5 milyar lira ödeme yapıldı.",
       "c": "EKONOMİ",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Sınırın sıfır noktasında -20 derecede vatan nöbeti. Hudut kartalları geçit vermiyor",
+      "s": "Van'ın Özalp ilçesindeki Kurudere Hudut Karakolu'nda görev yapan askerler, hava sıcaklığının sıfırın altında 20 dereceye düştüğü Türkiye-İran sınırında vatan nöbetini sürdürüyor. Karakol komutanı, sınır hattının 25 katmanlı bir güvenlik sis",
+      "c": "GÜNDEM",
+      "src": "NTV"
     }
   ],
   "meta_api_calls": {
@@ -1514,7 +1520,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 77,
+      "publish": 84,
       "other": 20
     }
   },
@@ -1748,8 +1754,8 @@
       "s:TRT Haber": 2
     },
     "2026-12-28": {
-      "s:NTV": 2,
-      "g:ana akım": 2,
+      "s:NTV": 3,
+      "g:ana akım": 3,
       "s:Sözcü": 1,
       "g:muhalif": 1,
       "s:Dünya": 2,
@@ -2303,6 +2309,16 @@
       "author": "AHAHase",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-28T08:39:53Z",
+      "context": "Sınırın sıfır noktasında -20 derecede vatan nöbeti. Hudut kartalları geçit vermiyor",
+      "provider": "pixabay",
+      "id": "25477",
+      "page_url": "https://pixabay.com/videos/id-25477/",
+      "author": "luc_toutsimplement",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2356,7 +2372,8 @@
     "pixabay:50628",
     "unsplash:3r8rcSy0Ffg",
     "pixabay:153461",
-    "pixabay:51721"
+    "pixabay:51721",
+    "pixabay:25477"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2409,13 +2426,13 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 15,
+        "onay": 16,
         "engel": 4,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1
         },
-        "ikinci": 1
+        "ikinci": 2
       }
     },
     "yayinlar": [
@@ -2493,6 +2510,11 @@
         "gun": "2026-12-28",
         "grup": "story",
         "baslik": "SPK'dan 4 fon için yeni karar: 31 Aralık'a kadar ödeme yapılacak"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Sınırın sıfır noktasında -20 derecede vatan nöbeti. Hudut kartalları geçit vermiyor"
       }
     ],
     "listeler": [],
@@ -2527,18 +2549,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798355369.0,
-        "1541045647898080"
-      ],
-      [
-        1798357269.1,
-        "1500614125470022"
-      ],
-      [
-        1798360764.3,
-        "2016474696424308"
-      ],
-      [
         1798362890.3,
         "1022637540459208"
       ],
@@ -2557,6 +2567,10 @@
       [
         1798375216.5,
         "30950872764512762"
+      ],
+      [
+        1798447212.8,
+        "2393968024787622"
       ]
     ]
   },
@@ -2759,6 +2773,10 @@
       ],
       [
         1798442264.2,
+        "ok"
+      ],
+      [
+        1798447222.6,
         "ok"
       ]
     ],
