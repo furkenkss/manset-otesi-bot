@@ -393,17 +393,10 @@
     "https://www.cumhuriyet.com.tr/turkiye/disisleri-bakanligi-ndan-abd-nin-kuba-ya-saldirisina-iliskin-aciklama-2568764",
     "https://www.ekonomim.com/ekonomi/alaattin-aktastan-2027-dolar-tahmini-merkez-bankasi-buna-izin-vermeyecektir-haberi-940307",
     "https://www.sozcu.com.tr/yeni-nesil-benzin-satisa-cikti-araclarda-alti-ay-boyunca-denenecek-p394439",
-    "https://www.yenisafak.com/gundem/sakarya-sahilinde-iha-bulundu-sirri-ankarada-cozulecek-4886747"
+    "https://www.yenisafak.com/gundem/sakarya-sahilinde-iha-bulundu-sirri-ankarada-cozulecek-4886747",
+    "https://www.aa.com.tr/tr/ekonomi/thyden-kktc-seferlerinde-avantajli-bilet-kampanyasi/4173548"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Bloomberg HT",
-      "title": "İddia: Axios: Trump çip yasasının 3. Dünya Savaşı'nı tetikleyebileceğinden endişeli",
-      "title_orig": "Axios: Trump çip yasasının 3. Dünya Savaşı'nı tetikleyebileceğinden endişeli",
-      "sum": "ABD Başkanı Donald Trump, gelişmiş çiplerin ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısının Çin'i Tayvan'a saldırmaya teşvik edebileceğini ve Üçüncü Dünya Savaşı'nı tetikleyebileceğini belirtti. Axios'un haberine göre Beyaz S",
-      "d": "2026-12-28"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "Dünya",
@@ -539,6 +532,14 @@
       "title": "Sakarya sahilinde İHA bulundu: Sırrı Ankara’da çözülecek",
       "sum": "Sakarya'nın Kocaali ilçesinde kıyıya vuran insansız hava aracı (İHA), vatandaşların ihbarı üzerine Sahil Güvenlik ekiplerince incelemeye alındı. Büyük ölçüde yapısal bütünlüğünü koruduğu ve kanat açıklığının yaklaşık 4 metre olduğu belirlen",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "THY'den KKTC seferlerinde avantajlı bilet kampanyası",
+      "sum": "Kampanyadan yararlanmak isteyen yolcuların biletlerini yarın saat 23.59'a kadar THY'nin internet sitesi veya mobil uygulaması üzerinden satın almaları gerekiyor. İndirimli biletler 8 Şubat ile 30 Nisan 2027 tarihleri arasındaki uçuşlarda ge",
+      "d": "2026-12-28",
+      "seri": true
     }
   ],
   "daily_counts": {
@@ -608,13 +609,13 @@
       "originals": 1
     },
     "2026-12-28": {
-      "reels": 10,
+      "reels": 11,
       "posts": 7,
       "stories": 12,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-28T20:46:36.745574+03:00",
+  "last_post_iso": "2026-12-28T22:01:58.706300+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
   "last_source": "Yeni Şafak",
   "last_category": "GÜNDEM",
@@ -674,7 +675,7 @@
   ],
   "daily_report_sent": "2026-12-27",
   "run_slots": {
-    "1900": 1798398128.3765686,
+    "1900": 1798484518.7086456,
     "1930": 1798399939.1906059,
     "2010": 1798402282.755769,
     "2045": 1798404397.039785,
@@ -1027,6 +1028,10 @@
       [
         1798482210.8,
         "story"
+      ],
+      [
+        1798484933.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1059,14 +1064,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798394158.3,
-        "son 24 saatte 5 deprem"
-      ],
-      [
-        1798397201.3,
-        "haftanin 5 haberi̇: kendi̇ni̇ test et"
-      ],
       [
         1798398664.8,
         "yapay zekanın babasından korkutan senaryo: ''kontrolü tamamen ele geçirebilir''"
@@ -1158,6 +1155,10 @@
       [
         1798480535.0,
         "yeni nesil benzin satışa çıktı: araçlarda altı ay boyunca denenecek"
+      ],
+      [
+        1798484933.2,
+        "1. yeni nesil benzin e10 altı ay boyunca araçlarda denenecek. yakıtın etiket fiyatı veya maliyetine ilişkin herhangi bir bilgi metinde yer almıyor."
       ]
     ],
     "recent_variants": {
@@ -1187,13 +1188,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Eksi 20 derecede buzu kırıp hasat ediyorlar: O ilden dünyaya ihraç ediliyor",
-      "s": "Erzincan’daki Tercan Baraj Gölü’nde hava sıcaklığı sıfırın altında 20 dereceye kadar düştü. Dondurucu soğuğa rağmen yüzeydeki kalın buz tabakasını teknelerle kıran üreticiler, dünya pazarlarına ihraç edilen Türk somonunun yolculuğunu işte b",
-      "c": "GÜNDEM",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-27",
       "t": "Kıbrıs'ta Rum katliamlarında 40 yakınını yitiren Hasan Ergeç, 52 yıl önceki zulmü anlattı",
@@ -1536,6 +1530,13 @@
       "s": "Sakarya'nın Kocaali ilçesinde kıyıya vuran insansız hava aracı (İHA), vatandaşların ihbarı üzerine Sahil Güvenlik ekiplerince incelemeye alındı. Büyük ölçüde yapısal bütünlüğünü koruduğu ve kanat açıklığının yaklaşık 4 metre olduğu belirlen",
       "c": "GÜNDEM",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "THY'den KKTC seferlerinde avantajlı bilet kampanyası",
+      "s": "Kampanyadan yararlanmak isteyen yolcuların biletlerini yarın saat 23.59'a kadar THY'nin internet sitesi veya mobil uygulaması üzerinden satın almaları gerekiyor. İndirimli biletler 8 Şubat ile 30 Nisan 2027 tarihleri arasındaki uçuşlarda ge",
+      "c": "GÜNDEM",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1575,7 +1576,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 199,
+      "publish": 204,
       "other": 29
     }
   },
@@ -2618,7 +2619,7 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 37,
+        "onay": 38,
         "engel": 8,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
@@ -2626,7 +2627,7 @@
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1,
           "try_video_special_reel|1. THY, KKTC uçuşlarında 1199 liradan başlayan bilet kamp": 1
         },
-        "ikinci": 27
+        "ikinci": 28
       }
     },
     "yayinlar": [
@@ -2814,6 +2815,11 @@
         "gun": "2026-12-28",
         "grup": "story",
         "baslik": "Sakarya sahilinde İHA bulundu: Sırrı Ankara’da çözülecek"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "1. Yeni nesil benzin E10 altı ay boyunca araçlarda denenecek. Yakıtın etiket fiyatı veya maliyetine ilişkin herhangi bir bilgi metinde yer a"
       }
     ],
     "listeler": [],
@@ -2821,14 +2827,11 @@
   },
   "gunluk_seri": {
     "tries": {
-      "2026-12-28": 1
+      "2026-12-28": 2
     },
-    "no": 6,
-    "last": "2026-12-27",
+    "no": 7,
+    "last": "2026-12-28",
     "recent": [
-      "2026'da çevre ve şehircilik yatırımları 2,3 trilyon lirayı aştı",
-      "Kırsal kalkınma alanında 157 projeye 2 milyar lira hibe",
-      "İkisi de altına bağlı ama sonuç farklı: 500 bin TL'de ayda 51 bin liralık fark oluştu",
       "Bakan Şimşek'ten emekliye zam mesajı: Enflasyonun epey üzerinde tutacağız",
       "2027 yılı asgari ücreti yüzde 30,08 artışla net 36 bin 521 lira olarak belirlendi",
       "Bakan Işıkhan açıkladı: 5 puanlık prim indiriminin süresi uzatıldı",
@@ -2840,7 +2843,10 @@
       "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
       "Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak",
       "TOKİ Kahramanmaraş kura sonuçları isim listesi 2026: Dulkadiroğlu, Onikişubat, Elbistan, Pazarcık, Nurhak, Göksun, Afşin konut belirleme kur",
-      "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor"
+      "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor",
+      "Yeni nesil benzin satışa çıktı: Araçlarda altı ay boyunca denenecek",
+      "THY'den KKTC seferlerinde avantajlı bilet kampanyası",
+      "Dolar 51,65 TL, son bir haftada yüzde 0,45 arttı"
     ]
   },
   "facebook_reels": {
