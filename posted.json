@@ -376,17 +376,11 @@
     "https://www.trthaber.com/haber/ekonomi/yeni-yilda-bircok-duzenleme-devreye-girecek-968115.html",
     "https://www.aa.com.tr/tr/bilim-teknoloji/tayfun-fuze-ailesinin-blok-2-versiyonuyla-coklu-vurus-gucu-test-edildi/4173165",
     "https://www.trthaber.com/haber/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor-968123.html",
-    "https://www.yenisafak.com/gundem/cumhurbaskani-erdogan-saglikta-dunyanin-bircok-gelismis-ulkesinden-fersah-fersah-ilerideyiz-4886651"
+    "https://www.yenisafak.com/gundem/cumhurbaskani-erdogan-saglikta-dunyanin-bircok-gelismis-ulkesinden-fersah-fersah-ilerideyiz-4886651",
+    "https://www.yenisafak.com/gundem/sapanca-golunde-3-yil-sonra-bir-ilk-20-santim-kaldi-4886666",
+    "https://www.cumhuriyet.com.tr/ekonomi/2027-emekli-zammi-ne-kadar-olacak-prof-dr-aziz-celik-tahminlerini-acikladi-2568645"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak",
-      "sum": "Tarım ve Orman Bakanı İbrahim Yumaklı, sosyal medya hesabından yaptığı paylaşımda, \"Türkşeker ailemizi büyütüyor, üretim gücümüze güç katıyoruz. 14 ilde bulunan 14 şeker ve 2 makine fabrikamızda görev alacak 259 sürekli işçiyi Türkşeker ail",
-      "d": "2026-12-27",
-      "seri": true
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -522,6 +516,14 @@
       "title": "Cumhurbaşkanı Erdoğan: Sağlıkta dünyanın birçok gelişmiş ülkesinden fersah fersah ilerideyiz",
       "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, Ankara Havalimanı'ndaki 600 Ambulans ve UMKE Araçlarının Sağlık Hizmetine Alım Töreni'nde konuştu. Sağlık hizmetlerinin vatandaşlara tamamen ücretsiz sunulduğunu vurgulayan Erdoğan, 2027 yılında yerli hel",
       "d": "2026-12-28"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Cumhuriyet",
+      "title": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, 2027 yılı emekli zammı tahminlerini açıkladı",
+      "title_orig": "2027 emekli zammı ne kadar olacak? Prof. Dr. Aziz Çelik tahminlerini açıkladı",
+      "sum": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, ocak ayında yapılacak 2027 emekli zammına ilişkin tahminlerini paylaştı. Çelik, SSK ve Bağ-Kur emeklileri için zam oranının yüzde 10,5, memur emeklileri için ise yüzde 8,5 ile 9 arasında olacağ",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -592,22 +594,22 @@
     },
     "2026-12-28": {
       "reels": 4,
-      "posts": 4,
+      "posts": 5,
       "stories": 6,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-28T12:47:32.890201+03:00",
+  "last_post_iso": "2026-12-28T14:02:50.864111+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Cumhuriyet",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -665,7 +667,7 @@
     "breaking-04": 1798430543.2987368,
     "0620": 1798438899.2037227,
     "1045": 1798454782.0206149,
-    "1100": 1798369319.2179022,
+    "1100": 1798455770.866281,
     "1115": 1798370158.5410926,
     "1145": 1798371975.7309036,
     "0437": 1798432687.547684,
@@ -708,10 +710,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798283378.2,
-        "feed"
-      ],
       [
         1798284158.5,
         "feed"
@@ -1011,6 +1009,10 @@
       [
         1798455358.8,
         "story"
+      ],
+      [
+        1798456327.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1043,10 +1045,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798369703.3,
-        "toki̇ kahramanmaraş kura sonuçları isim listesi 2026: dulkadiroğlu, onikişubat, elbistan, pazarcık, nurhak, göksun, afşin konut belirleme kurası isim sorgulama "
-      ],
       [
         1798370818.9,
         "eskipazar belediye başkanı serkan civa: bu da geçer yahu"
@@ -1138,16 +1136,20 @@
       [
         1798451912.8,
         "su ürünlerinde rekor kıran türkiye balık yemi ihracatında da güçleniyor"
+      ],
+      [
+        1798456327.9,
+        "çalışma ekonomisi uzmanı prof. dr. aziz çelik, 2027 yılı emekli zammı tahminlerini açıkladı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1167,12 +1169,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Van Muradiye’de okullara deprem tatili: Eğitime 4 gün ara verildi",
-      "s": "Van'ın Muradiye ilçesinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle okullarda eğitime 4 gün ara verildi. Muradiye Kaymakamlığından yapılan duyuruya göre, ilçedeki okullar 28, 29, 30 ve 31 Aralık tarihlerinde tatil edildi.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-26",
       "t": "Elazığ'da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı",
@@ -1501,6 +1497,13 @@
       "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, Ankara Havalimanı'ndaki 600 Ambulans ve UMKE Araçlarının Sağlık Hizmetine Alım Töreni'nde konuştu. Sağlık hizmetlerinin vatandaşlara tamamen ücretsiz sunulduğunu vurgulayan Erdoğan, 2027 yılında yerli hel",
       "c": "GÜNDEM",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, 2027 yılı emekli zammı tahminlerini açıkladı",
+      "s": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, ocak ayında yapılacak 2027 emekli zammına ilişkin tahminlerini paylaştı. Çelik, SSK ve Bağ-Kur emeklileri için zam oranının yüzde 10,5, memur emeklileri için ise yüzde 8,5 ile 9 arasında olacağ",
+      "c": "EKONOMİ",
+      "src": "Cumhuriyet"
     }
   ],
   "meta_api_calls": {
@@ -1540,7 +1543,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 117,
+      "publish": 122,
       "other": 22
     }
   },
@@ -1777,7 +1780,7 @@
       "s:NTV": 3,
       "g:ana akım": 3,
       "s:Sözcü": 1,
-      "g:muhalif": 1,
+      "g:muhalif": 2,
       "s:Dünya": 3,
       "g:ekonomi": 4,
       "s:Sabah": 1,
@@ -1786,7 +1789,8 @@
       "s:Bloomberg HT": 1,
       "s:Anadolu Ajansı": 1,
       "g:kamu": 2,
-      "s:TRT Haber": 1
+      "s:TRT Haber": 1,
+      "s:Cumhuriyet": 1
     }
   },
   "video_specials": {
@@ -2363,6 +2367,26 @@
       "author": "ChristianBodhi",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-28T11:12:19Z",
+      "context": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, 2027 yılı emekli zammı tahminlerini açıklad",
+      "provider": "coverr",
+      "id": "nojvsP2t9b",
+      "page_url": "https://coverr.co/videos/a-girl-using-a-calculator-while-sitting-at-her-desk-nojvsp2t9b",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-28T11:12:19Z",
+      "context": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, 2027 yılı emekli zammı tahminlerini açıklad",
+      "provider": "pixabay",
+      "id": "80314",
+      "page_url": "https://pixabay.com/videos/id-80314/",
+      "author": "Kathanhero",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2419,7 +2443,9 @@
     "pixabay:51721",
     "pixabay:25477",
     "pixabay:44529",
-    "pixabay:110879"
+    "pixabay:110879",
+    "coverr:nojvsP2t9b",
+    "pixabay:80314"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2472,14 +2498,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 22,
-        "engel": 6,
+        "onay": 23,
+        "engel": 7,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 10
+        "ikinci": 12
       }
     },
     "yayinlar": [
@@ -2592,6 +2618,11 @@
         "gun": "2026-12-28",
         "grup": "story",
         "baslik": "Cumhurbaşkanı Erdoğan: Sağlıkta dünyanın birçok gelişmiş ülkesinden fersah fersah ilerideyiz"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, 2027 yılı emekli zammı tahminlerini açıkladı"
       }
     ],
     "listeler": [],
@@ -2626,10 +2657,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798369745.2,
-        "1824133165341909"
-      ],
-      [
         1798370858.5,
         "2251488705711897"
       ],
@@ -2652,6 +2679,10 @@
       [
         1798451948.2,
         "1201493805761210"
+      ],
+      [
+        1798456375.1,
+        "1777002510598228"
       ]
     ]
   },
@@ -2723,12 +2754,8 @@
   "x_paylasim": {
     "token_fp": "d2945c53fe6a",
     "pause_until": 0,
-    "notified_at": 0,
+    "notified_at": 1798456375.1,
     "log": [
-      [
-        1798283429.2,
-        "ok"
-      ],
       [
         1798284196.2,
         "ok"
