@@ -362,16 +362,13 @@
     "https://www.cnnturk.com/turkiye/son-dakika-haberi-ege-denizinde-1-5-saatte-uc-deprem-3514437",
     "https://www.dunya.com/ekonomi/petrol-fiyatlarinda-savas-ve-arz-fazlasi-ikilemi-haberi-852387",
     "https://www.milliyet.com.tr/gundem/son-dakika-vanda-4-4-buyuklugunde-deprem-7828190",
-    "https://www.yenisafak.com/gundem/vanda-44-buyuklugunde-deprem-4886560"
+    "https://www.yenisafak.com/gundem/vanda-44-buyuklugunde-deprem-4886560",
+    "https://www.cnnturk.com/ekonomi/aselsan-ve-tusas-arasinda-549-milyon-dolarlik-anlasma-3514547",
+    "https://www.trthaber.com/haber/dunya/rapor-abdnin-silah-stoklarini-cinle-olasi-savasa-yetecek-seviyeye-cikarmasi-5-10-yili-bulabilir-968089.html",
+    "https://www.ekonomim.com/dunya/abd-ordusuna-uyari-cinle-olasi-savasa-yetecek-muhimmat-stoklarini-yenilemek-10-yil-surebilir-haberi-940171",
+    "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "CNN Türk",
-      "title": "Bakan Kurum detayları açıkladı: \"Yarısı Bizden\" kampanyası İzmir'de",
-      "sum": "Kentsel dönüşümü hızlandırmak amacıyla hazırlanan \"Yarısı Bizden\" kampanyası İzmir'de de başlatıldı ve karar Resmi Gazete'de yayımlandı. İzmir'de bir konut için hibe, kredi ve taşınma yardımını içeren toplam 1 milyon 875 bin TL, bir iş yeri",
-      "d": "2026-12-27"
-    },
     {
       "category": "EKONOMİ",
       "source": "Anadolu Ajansı",
@@ -510,6 +507,13 @@
       "title": "Petrol fiyatlarında savaş ve arz fazlası ikilemi",
       "sum": "Brent petrolün varil fiyatı, küresel arz fazlası beklentileri nedeniyle 90 doların altına düştü. ABD-İran arasındaki gerilim ve Hürmüz Boğazı'ndaki ticari gemilere yönelik saldırılar arz endişelerini artırsa da, piyasadaki arz fazlası fiyat",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "NTV",
+      "title": "Van'da 4,4 büyüklüğünde deprem",
+      "sum": "Van'ın Muradiye ilçesinde saat 08.54'te 4,4 büyüklüğünde bir deprem kaydedildi. 13,43 kilometre derinlikte gerçekleşen sarsıntıda ilk belirlemelere göre herhangi bir olumsuzluk yaşanmadı. Bölgede 20 ve 21 Aralık tarihlerinde meydana gelen 5",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -582,20 +586,20 @@
       "reels": 1,
       "posts": 2,
       "stories": 2,
-      "breaking": 2
+      "breaking": 3
     }
   },
   "last_post_iso": "2026-12-28T08:31:04.798645+03:00",
-  "last_breaking_iso": "2026-12-28T09:01:56.546375+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_breaking_iso": "2026-12-28T10:03:08.131356+03:00",
+  "last_source": "NTV",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
@@ -694,14 +698,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798266593.3,
-        "feed"
-      ],
-      [
-        1798268807.5,
-        "feed"
-      ],
       [
         1798270629.2,
         "feed"
@@ -981,6 +977,14 @@
       [
         1798439361.9,
         "story"
+      ],
+      [
+        1798441625.5,
+        "story"
+      ],
+      [
+        1798441736.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1013,10 +1017,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798353079.3,
-        "elektrik faturalarında yeni dönem 1 ocak’ta başlıyor: 820 tl sınırı uygulanacak"
-      ],
       [
         1798355350.7,
         "ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/tl beklentileri açıklandı"
@@ -1104,6 +1104,10 @@
       [
         1798439253.5,
         "pi̇yasalar açiliş özeti̇"
+      ],
+      [
+        1798441736.4,
+        "van'da 4,4 büyüklüğünde deprem"
       ]
     ],
     "recent_variants": {
@@ -1133,12 +1137,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı",
-      "s": "Ticaret Bakanı Ömer Bolat, İstanbul'da düzenlenen 3. Türkiye Ahilik Buluşması-Ahi Esnaf Beratı Takdim Töreni'nde konuştu. Bakan Bolat, yılın 11 ayında Halkbank aracılığıyla esnafa 211 bin kredi kullandırıldığını ve kredi tutarının 194 milya",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-26",
       "t": "Kemal Kılıçdaroğlu’ndan Özgür Özel’e arınma mesajı: İradeyi satın alanlar partiden tasfiye edilecek",
@@ -1458,6 +1456,13 @@
       "s": "Brent petrolün varil fiyatı, küresel arz fazlası beklentileri nedeniyle 90 doların altına düştü. ABD-İran arasındaki gerilim ve Hürmüz Boğazı'ndaki ticari gemilere yönelik saldırılar arz endişelerini artırsa da, piyasadaki arz fazlası fiyat",
       "c": "EKONOMİ",
       "src": "Dünya"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Van'da 4,4 büyüklüğünde deprem",
+      "s": "Van'ın Muradiye ilçesinde saat 08.54'te 4,4 büyüklüğünde bir deprem kaydedildi. 13,43 kilometre derinlikte gerçekleşen sarsıntıda ilk belirlemelere göre herhangi bir olumsuzluk yaşanmadı. Bölgede 20 ve 21 Aralık tarihlerinde meydana gelen 5",
+      "c": "GÜNDEM",
+      "src": "NTV"
     }
   ],
   "meta_api_calls": {
@@ -1497,8 +1502,8 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 46,
-      "other": 15
+      "publish": 56,
+      "other": 17
     }
   },
   "original_content": {
@@ -1731,8 +1736,8 @@
       "s:TRT Haber": 2
     },
     "2026-12-28": {
-      "s:NTV": 1,
-      "g:ana akım": 1,
+      "s:NTV": 2,
+      "g:ana akım": 2,
       "s:Sözcü": 1,
       "g:muhalif": 1,
       "s:Dünya": 2,
@@ -2389,7 +2394,7 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 9,
+        "onay": 11,
         "engel": 4,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
@@ -2442,6 +2447,16 @@
         "gun": "2026-12-28",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": "Van'da 4,4 büyüklüğünde deprem"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Van'da 4,4 büyüklüğünde deprem"
       }
     ],
     "listeler": [],
@@ -2475,10 +2490,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798353096.7,
-        "1217350044092384"
-      ],
       [
         1798355369.0,
         "1541045647898080"
@@ -2544,6 +2555,11 @@
       "18031902542867578",
       "17908413693674752",
       1798439361.9
+    ],
+    [
+      "17940670260413930",
+      "18002468496057342",
+      1798441625.5
     ]
   ],
   "piyasa_deneme": [
@@ -2694,6 +2710,10 @@
       ],
       [
         1798439364.6,
+        "ok"
+      ],
+      [
+        1798441739.2,
         "ok"
       ]
     ],
