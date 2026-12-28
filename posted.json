@@ -370,16 +370,10 @@
     "https://www.sabah.com.tr/ekonomi/kpssden-70-almak-yetiyor-cumhurbaskanligi-38-personel-alacak-7731171",
     "https://www.yenisafak.com/ekonomi/spkdan-4-fon-icin-yeni-karar-31-aralika-kadar-odeme-yapilacak-4886613",
     "https://www.dunya.com/ekonomi/1-ocaktan-itibaren-her-sey-degisiyor-arac-kiralama-trafik-sigortasi-alisveris-haberi-852412",
-    "https://www.ntv.com.tr/turkiye/galeri-sinirin-sifir-noktasinda-20-derecede-vatan-nobeti-hudut-kartallari-gecit-vermiyor-1757584"
+    "https://www.ntv.com.tr/turkiye/galeri-sinirin-sifir-noktasinda-20-derecede-vatan-nobeti-hudut-kartallari-gecit-vermiyor-1757584",
+    "https://www.bloomberght.com/axios-trump-cip-yasasinin-3-dunya-savasi-ni-tetikleyebileceginden-endiseli-3799038"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "AK Parti’de yılın son MYK’sı: Emekli maaşı S-400 ve Made in Eu masada",
-      "sum": "AK Parti'nin 2026 yılındaki son Merkez Yürütme Kurulu toplantısı Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığında gerçekleştirilecek. Toplantıda yeni yılda hayata geçirilmesi beklenen emekli maaşı düzenlemesi, Terörsüz Türkiye süreci ve Avr",
-      "d": "2026-12-27"
-    },
     {
       "category": "GÜNDEM",
       "source": "TRT Haber",
@@ -516,6 +510,14 @@
       "title": "Sınırın sıfır noktasında -20 derecede vatan nöbeti. Hudut kartalları geçit vermiyor",
       "sum": "Van'ın Özalp ilçesindeki Kurudere Hudut Karakolu'nda görev yapan askerler, hava sıcaklığının sıfırın altında 20 dereceye düştüğü Türkiye-İran sınırında vatan nöbetini sürdürüyor. Karakol komutanı, sınır hattının 25 katmanlı bir güvenlik sis",
       "d": "2026-12-28"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Bloomberg HT",
+      "title": "İddia: Axios: Trump çip yasasının 3. Dünya Savaşı'nı tetikleyebileceğinden endişeli",
+      "title_orig": "Axios: Trump çip yasasının 3. Dünya Savaşı'nı tetikleyebileceğinden endişeli",
+      "sum": "ABD Başkanı Donald Trump, gelişmiş çiplerin ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısının Çin'i Tayvan'a saldırmaya teşvik edebileceğini ve Üçüncü Dünya Savaşı'nı tetikleyebileceğini belirtti. Axios'un haberine göre Beyaz S",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -588,20 +590,20 @@
       "reels": 3,
       "posts": 3,
       "stories": 4,
-      "breaking": 3
+      "breaking": 4
     }
   },
   "last_post_iso": "2026-12-28T11:31:26.444449+03:00",
-  "last_breaking_iso": "2026-12-28T10:03:08.131356+03:00",
-  "last_source": "NTV",
-  "last_category": "GÜNDEM",
+  "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
+  "last_source": "Bloomberg HT",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
@@ -697,14 +699,11 @@
     "breaking-17": 1798304885.6863167,
     "breaking-21": 1798319633.4262912,
     "breaking-07": 1798358277.2632616,
-    "breaking-15": 1798384181.4182174
+    "breaking-15": 1798384181.4182174,
+    "breaking-09": 1798448445.9803185
   },
   "account_guard": {
     "log": [
-      [
-        1798274396.8,
-        "feed"
-      ],
       [
         1798276306.7,
         "feed"
@@ -1000,6 +999,14 @@
       [
         1798447185.2,
         "feed"
+      ],
+      [
+        1798448733.0,
+        "story"
+      ],
+      [
+        1798448863.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1123,6 +1130,10 @@
       [
         1798447185.2,
         "sınırın sıfır noktasında -20 derecede vatan nöbeti. hudut kartalları geçit vermiyor"
+      ],
+      [
+        1798448863.4,
+        "i̇ddia: axios: trump çip yasasının 3. dünya savaşı'nı tetikleyebileceğinden endişeli"
       ]
     ],
     "recent_variants": {
@@ -1135,12 +1146,12 @@
         "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
-        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
-        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et."
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
+        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1152,12 +1163,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Zehir ticaretinde 'hava yolu' denemesi polise takıldı",
-      "s": "Yapılan aramalarda 536 gram sentetik uyuşturucu, 1 hassas terazi, kurusıkı tabanca, mühimmat ve bir güvercinin sırtında 9 gram sentetik uyuşturucu ele geçirildi. Gözaltına alınan şüphelinin emniyetteki işlemleri sürüyor.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-26",
       "t": "İddia: Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
@@ -1481,6 +1486,13 @@
       "s": "Van'ın Özalp ilçesindeki Kurudere Hudut Karakolu'nda görev yapan askerler, hava sıcaklığının sıfırın altında 20 dereceye düştüğü Türkiye-İran sınırında vatan nöbetini sürdürüyor. Karakol komutanı, sınır hattının 25 katmanlı bir güvenlik sis",
       "c": "GÜNDEM",
       "src": "NTV"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "İddia: Axios: Trump çip yasasının 3. Dünya Savaşı'nı tetikleyebileceğinden endişeli",
+      "s": "ABD Başkanı Donald Trump, gelişmiş çiplerin ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısının Çin'i Tayvan'a saldırmaya teşvik edebileceğini ve Üçüncü Dünya Savaşı'nı tetikleyebileceğini belirtti. Axios'un haberine göre Beyaz S",
+      "c": "DÜNYA",
+      "src": "Bloomberg HT"
     }
   ],
   "meta_api_calls": {
@@ -1520,7 +1532,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 84,
+      "publish": 94,
       "other": 20
     }
   },
@@ -1759,10 +1771,11 @@
       "s:Sözcü": 1,
       "g:muhalif": 1,
       "s:Dünya": 2,
-      "g:ekonomi": 2,
+      "g:ekonomi": 3,
       "s:Sabah": 1,
       "g:hükümete yakın": 2,
-      "s:Yeni Şafak": 1
+      "s:Yeni Şafak": 1,
+      "s:Bloomberg HT": 1
     }
   },
   "video_specials": {
@@ -2426,13 +2439,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 16,
-        "engel": 4,
+        "onay": 18,
+        "engel": 5,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
-          "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1
+          "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
+          "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 2
+        "ikinci": 5
       }
     },
     "yayinlar": [
@@ -2515,6 +2529,16 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "Sınırın sıfır noktasında -20 derecede vatan nöbeti. Hudut kartalları geçit vermiyor"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": "İddia: Axios: Trump çip yasasının 3. Dünya Savaşı'nı tetikleyebileceğinden endişeli"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "İddia: Axios: Trump çip yasasının 3. Dünya Savaşı'nı tetikleyebileceğinden endişeli"
       }
     ],
     "listeler": [],
@@ -2571,6 +2595,10 @@
       [
         1798447212.8,
         "2393968024787622"
+      ],
+      [
+        1798448895.3,
+        "3318202825047593"
       ]
     ]
   },
@@ -2615,6 +2643,11 @@
       "18085179665401761",
       "17954163987360105",
       1798444020.4
+    ],
+    [
+      "17947318089406469",
+      "18199900414397659",
+      1798448733.0
     ]
   ],
   "piyasa_deneme": [
