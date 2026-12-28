@@ -3838,8 +3838,7 @@ def publish_reel(video_url: str, caption: str, kart: tuple | None = None, cover:
         if cover_file and not (ALLOW_PUBLISHER_VIDEO and ARTICLE_VIDEO_MP4.exists()):
             kapak.stamp(OUTPUT_REEL, cover_file)  # X kendi kopyasını yukarıda aldı (kullanıcı isteği: X'e kapak yok)
         facebook_reels.queue_reel(OUTPUT_REEL, caption,
-                                  publisher_video=ALLOW_PUBLISHER_VIDEO and ARTICLE_VIDEO_MP4.exists(),
-                                  news=bool((son_denetim.current_article or {}).get("link")))
+                                  publisher_video=ALLOW_PUBLISHER_VIDEO and ARTICLE_VIDEO_MP4.exists())
     return True
 
 
