@@ -382,16 +382,10 @@
     "https://www.hurriyet.com.tr/gundem/oyuncaktaki-ses-kayit-cihazi-kresteki-eziyeti-ortaya-cikardi-5-saniga-hapis-43429712",
     "https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/4172914",
     "https://www.diken.com.tr/kontrolden-cikan-kentsel-donusum-bina-e-5e-coktu/?utm_source=rss&utm_medium=rss&utm_campaign=kontrolden-cikan-kentsel-donusum-bina-e-5e-coktu",
-    "https://tr.euronews.com/2026/12/28/cumhurbaskani-adayi-lisnarddan-fransadaki-mhp-baglantili-ulkucu-etkinlige-tepki"
+    "https://tr.euronews.com/2026/12/28/cumhurbaskani-adayi-lisnarddan-fransadaki-mhp-baglantili-ulkucu-etkinlige-tepki",
+    "https://www.cumhuriyet.com.tr/turkiye/otel-saunasinda-korkutan-yangin-1-kisi-yaralandi-2568728"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "NTV",
-      "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
-      "sum": "Milli Eğitim Bakanı Yusuf Tekin, yarıyıl tatilinin ramazan dolayısıyla erteleneceği iddialarına ilişkin \"Bizim şu anda ara tatilin erkene alınması ya da değiştirilmesi gibi bir gündemimiz yok\" dedi. Bakan Tekin, LGS ve YKS sınav sisteminde ",
-      "d": "2026-12-27"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sözcü",
@@ -528,6 +522,13 @@
       "title": "Cumhurbaşkanı adayı Lisnard'dan Fransa'daki MHP bağlantılı ülkücü etkinliğe tepki",
       "sum": "Fransa'da 2027 cumhurbaşkanlığı seçimlerinde aday olan Cannes Belediye Başkanı David Lisnard, Gagny kentinde düzenlenen \"Kültür ve Ülkü Şöleni\" adlı etkinliğe tepki gösterdi. Lisnard, 27 Aralık'ta yaptığı paylaşımda, MHP ile bağlantılı oldu",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "Otel saunasında korkutan yangın: 1 kişi yaralandı",
+      "sum": "Edirne merkezindeki bir otelin saunasında saat 15.30 sıralarında yangın çıktı. Alevlerin büyümesi sonucu bir personel hafif yaralandı ve Trakya Üniversitesi Tıp Fakültesi Hastanesi'ne kaldırıldı. İtfaiye ekipleri yangını kontrol altına alır",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -597,25 +598,25 @@
       "originals": 1
     },
     "2026-12-28": {
-      "reels": 6,
+      "reels": 7,
       "posts": 6,
       "stories": 8,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-28T16:32:33.999391+03:00",
+  "last_post_iso": "2026-12-28T16:45:50.183899+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Euronews Türkçe",
-  "last_category": "DÜNYA",
+  "last_source": "Cumhuriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
-  "last_music_style": "morning_bright",
+  "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -678,7 +679,7 @@
     "1300": 1798462918.403243,
     "0530": 1798435865.474425,
     "1330": 1798464754.0012226,
-    "1345": 1798379180.048519,
+    "1345": 1798465550.1859848,
     "1415": 1798380978.477326,
     "1500": 1798383671.8050303,
     "1545": 1798386478.6386938,
@@ -714,10 +715,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798293199.3,
-        "feed"
-      ],
       [
         1798294994.8,
         "story"
@@ -1017,6 +1014,10 @@
       [
         1798465212.8,
         "feed"
+      ],
+      [
+        1798466257.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1049,10 +1050,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798378834.8,
-        "fransız rapçi tiakola’nın konseri faciaya dönüştü. en az 10 kişi hayatını kaybetti. çok sayıda yaralı var"
-      ],
       [
         1798379884.9,
         "ak parti’de yılın son myk’sı: emekli maaşı s-400 ve made in eu masada"
@@ -1148,6 +1145,10 @@
       [
         1798465212.8,
         "cumhurbaşkanı adayı lisnard'dan fransa'daki mhp bağlantılı ülkücü etkinliğe tepki"
+      ],
+      [
+        1798466257.3,
+        "otel saunasında korkutan yangın: 1 kişi yaralandı"
       ]
     ],
     "recent_variants": {
@@ -1177,12 +1178,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Ömer Çelik Çad'daki Boko Haram saldırısını kınadı",
-      "s": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Çad'da terör örgütü Boko Haram'ın düzenlediği saldırıyı kınadı. Çelik sosyal medya hesabından yaptığı açıklamada \"Çad Gölü bölgesinde Boko Haram terör örgütünün gerçekleştirdiği",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-27",
       "t": "27 Aralık güncel kur: Dolar 51,62 TL, euro 55,30 TL",
@@ -1517,6 +1512,13 @@
       "s": "Fransa'da 2027 cumhurbaşkanlığı seçimlerinde aday olan Cannes Belediye Başkanı David Lisnard, Gagny kentinde düzenlenen \"Kültür ve Ülkü Şöleni\" adlı etkinliğe tepki gösterdi. Lisnard, 27 Aralık'ta yaptığı paylaşımda, MHP ile bağlantılı oldu",
       "c": "DÜNYA",
       "src": "Euronews Türkçe"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Otel saunasında korkutan yangın: 1 kişi yaralandı",
+      "s": "Edirne merkezindeki bir otelin saunasında saat 15.30 sıralarında yangın çıktı. Alevlerin büyümesi sonucu bir personel hafif yaralandı ve Trakya Üniversitesi Tıp Fakültesi Hastanesi'ne kaldırıldı. İtfaiye ekipleri yangını kontrol altına alır",
+      "c": "GÜNDEM",
+      "src": "Cumhuriyet"
     }
   ],
   "meta_api_calls": {
@@ -1556,7 +1558,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 148,
+      "publish": 154,
       "other": 24
     }
   },
@@ -1793,7 +1795,7 @@
       "s:NTV": 3,
       "g:ana akım": 5,
       "s:Sözcü": 1,
-      "g:muhalif": 3,
+      "g:muhalif": 4,
       "s:Dünya": 3,
       "g:ekonomi": 4,
       "s:Sabah": 1,
@@ -1803,7 +1805,7 @@
       "s:Anadolu Ajansı": 2,
       "g:kamu": 3,
       "s:TRT Haber": 1,
-      "s:Cumhuriyet": 1,
+      "s:Cumhuriyet": 2,
       "s:Hürriyet": 1,
       "s:Diken": 1,
       "s:Euronews Türkçe": 1
@@ -2543,14 +2545,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 28,
+        "onay": 29,
         "engel": 7,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 17
+        "ikinci": 18
       }
     },
     "yayinlar": [
@@ -2693,6 +2695,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "Cumhurbaşkanı adayı Lisnard'dan Fransa'daki MHP bağlantılı ülkücü etkinliğe tepki"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Otel saunasında korkutan yangın: 1 kişi yaralandı"
       }
     ],
     "listeler": [],
@@ -2823,10 +2830,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798293239.4,
-        "ok"
-      ],
-      [
         1798297817.1,
         "ok"
       ],
@@ -2956,6 +2959,10 @@
       ],
       [
         1798465235.2,
+        "ok"
+      ],
+      [
+        1798466279.8,
         "ok"
       ]
     ],
