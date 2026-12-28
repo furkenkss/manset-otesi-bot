@@ -383,13 +383,6 @@
   "today_items": [
     {
       "category": "GÜNDEM",
-      "source": "Hürriyet",
-      "title": "Ankara'da uyuşturucu operasyonlarında 31 şüpheli tutuklandı",
-      "sum": "Ankara Emniyet Müdürlüğü Narkotik Suçlarla Mücadele Şube Müdürlüğü ekiplerince 20-26 Aralık tarihlerinde uyuşturucu operasyonları düzenlendi. Çalışmalar kapsamında gözaltına alınan 77 şüpheliden 31'i çıkarıldıkları mahkemece tutuklandı. Ope",
-      "d": "2026-12-27"
-    },
-    {
-      "category": "GÜNDEM",
       "source": "Diken",
       "title": "Antalya'yı sağanak vurdu: Mahsur kalan 22 kişi kurtarıldı",
       "sum": "Antalya'da etkili olan kuvvetli sağanak yağmur ve fırtına nedeniyle yollarda su birikintileri oluştu, araçlar mahsur kaldı, seralar ve tarım arazileri zarar gördü. Muratpaşa ilçesinde toprak kayması sonucu iki bina tahliye edilirken, Serik ",
@@ -524,6 +517,13 @@
       "title_orig": "2027 emekli zammı ne kadar olacak? Prof. Dr. Aziz Çelik tahminlerini açıkladı",
       "sum": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, ocak ayında yapılacak 2027 emekli zammına ilişkin tahminlerini paylaştı. Çelik, SSK ve Bağ-Kur emeklileri için zam oranının yüzde 10,5, memur emeklileri için ise yüzde 8,5 ile 9 arasında olacağ",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "AFAD",
+      "title": "Ege Denizi - [173.73 km] Datça (Muğla): 4,6 büyüklüğünde deprem",
+      "summary": "Ege Denizi - [173.73 km] Datça (Muğla) deprem büyüklük 4,6 AFAD",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -593,13 +593,13 @@
       "originals": 1
     },
     "2026-12-28": {
-      "reels": 4,
+      "reels": 5,
       "posts": 5,
       "stories": 6,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-28T14:02:50.864111+03:00",
+  "last_post_iso": "2026-12-28T14:15:50.398083+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
   "last_source": "Cumhuriyet",
   "last_category": "EKONOMİ",
@@ -668,7 +668,7 @@
     "0620": 1798438899.2037227,
     "1045": 1798454782.0206149,
     "1100": 1798455770.866281,
-    "1115": 1798370158.5410926,
+    "1115": 1798456550.4001932,
     "1145": 1798371975.7309036,
     "0437": 1798432687.547684,
     "1300": 1798376517.755455,
@@ -710,10 +710,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798284158.5,
-        "feed"
-      ],
       [
         1798285951.5,
         "story"
@@ -1013,6 +1009,10 @@
       [
         1798456327.9,
         "feed"
+      ],
+      [
+        1798457067.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1140,16 +1140,20 @@
       [
         1798456327.9,
         "çalışma ekonomisi uzmanı prof. dr. aziz çelik, 2027 yılı emekli zammı tahminlerini açıkladı"
+      ],
+      [
+        1798457067.6,
+        "ege denizi - [173.73 km] datça (muğla): 4,6 büyüklüğünde deprem"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1169,12 +1173,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Elazığ'da sınıfa silah getirdiği iddia edilen öğretmen açığa alındı",
-      "s": "Elazığ'daki bir ortaokulda görevli öğretmen, sınıfa silah getirip öğrencileri tehdit ettiği iddiaları üzerine İl Milli Eğitim Müdürlüğü tarafından açığa alındı. Öğretmen hakkında adli ve idari soruşturma başlatılırken, jandarma ekipleri evi",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-26",
       "t": "İddia: ABD’den Küba’ya askeri harekat hazırlığı mı? Florida’da dikkat çeken hareketlilik",
@@ -1504,6 +1502,13 @@
       "s": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, ocak ayında yapılacak 2027 emekli zammına ilişkin tahminlerini paylaştı. Çelik, SSK ve Bağ-Kur emeklileri için zam oranının yüzde 10,5, memur emeklileri için ise yüzde 8,5 ile 9 arasında olacağ",
       "c": "EKONOMİ",
       "src": "Cumhuriyet"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Ege Denizi - [173.73 km] Datça (Muğla): 4,6 büyüklüğünde deprem",
+      "s": "Ege Denizi - [173.73 km] Datça (Muğla) deprem büyüklük 4,6 AFAD",
+      "c": "GÜNDEM",
+      "src": "AFAD"
     }
   ],
   "meta_api_calls": {
@@ -1543,7 +1548,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 122,
+      "publish": 127,
       "other": 22
     }
   },
@@ -1816,6 +1821,7 @@
       "day_list"
     ],
     "2026-12-28": [
+      "quake_alert",
       "quake_alert"
     ]
   },
@@ -1825,7 +1831,12 @@
     "afad:739271",
     "afad:739275",
     "afad:739280",
-    "afad:739290"
+    "afad:739290",
+    "afad:739271",
+    "afad:739275",
+    "afad:739280",
+    "afad:739290",
+    "afad:739337"
   ],
   "media_licenses": [
     {
@@ -2498,14 +2509,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 23,
+        "onay": 24,
         "engel": 7,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 12
+        "ikinci": 13
       }
     },
     "yayinlar": [
@@ -2623,6 +2634,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, 2027 yılı emekli zammı tahminlerini açıkladı"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Ege Denizi - [173.73 km] Datça (Muğla): 4,6 büyüklüğünde deprem"
       }
     ],
     "listeler": [],
@@ -2757,10 +2773,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798284196.2,
-        "ok"
-      ],
-      [
         1798288930.8,
         "ok"
       ],
@@ -2894,6 +2906,10 @@
       ],
       [
         1798449802.8,
+        "ok"
+      ],
+      [
+        1798457072.6,
         "ok"
       ]
     ],
