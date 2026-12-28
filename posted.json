@@ -389,17 +389,10 @@
     "https://www.sabah.com.tr/gundem/2026/12/28/16-ilde-siber-suclarla-mucadele-operasyonu-114-supheli-yakalandi",
     "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-dususle-basladi-haberi-940177",
     "https://www.trthaber.com/haber/ekonomi/thyden-avantajli-bilet-kampanyasi-968148.html",
-    "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html"
+    "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html",
+    "https://www.cumhuriyet.com.tr/turkiye/disisleri-bakanligi-ndan-abd-nin-kuba-ya-saldirisina-iliskin-aciklama-2568764"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sabah",
-      "title": "KPSS'den 70 almak yetiyor. Cumhurbaşkanlığı 38 personel alacak",
-      "title_orig": "KPSS'den 70 almak yetiyor! Cumhurbaşkanlığı 38 personel alacak",
-      "sum": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı, 38 uzman yardımcısı alımı için ilana çıktı. İktisat, mühendislik ve hukuk gibi çeşitli bölümlerden mezun olan adayların 2025 veya 2026 KPSS'den en az 70 puan almış olması gerekiyor. Başvurular ",
-      "d": "2026-12-28"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -536,6 +529,13 @@
       "title": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
       "sum": "Ticaret Bakanlığı, AVM yönetimlerinin cuma namazı vaktinde iş yerlerini kısa süreli kapatmak isteyen esnafa engel olmasını yasaklayan bir genelge yayımladı. Bazı AVM'lerin kira sözleşmelerini gerekçe göstererek çalışanların ibadet etmesini ",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "Dışişleri Bakanlığı'ndan ABD'nin Küba'ya saldırısına ilişkin açıklama",
+      "sum": "Dışişleri Bakanlığı, ABD'nin Küba'ya saldırısının ardından yazılı bir açıklama yaparak gelişmeleri yakından takip ettiklerini duyurdu. Açıklamada \"Türkiye, bölgesel istikrarın korunmasına ve Küba halkının huzur ve esenliğine önem atfetmekte",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -607,20 +607,20 @@
     "2026-12-28": {
       "reels": 9,
       "posts": 7,
-      "stories": 10,
+      "stories": 11,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-28T19:31:13.981666+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "TRT Haber",
+  "last_source": "Cumhuriyet",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
@@ -693,7 +693,7 @@
     "breaking-16": 1798473731.475229,
     "1630": 1798475473.9829526,
     "0700": 1798441276.5533514,
-    "1700": 1798390914.1346014,
+    "1700": 1798477358.8620586,
     "1745": 1798393550.3344085,
     "0815": 1798445810.9473898,
     "breaking-18": 1798394530.7303894,
@@ -722,10 +722,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798304840.4,
-        "story"
-      ],
       [
         1798307623.7,
         "feed"
@@ -1025,6 +1021,10 @@
       [
         1798476091.9,
         "feed"
+      ],
+      [
+        1798477823.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1181,12 +1181,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor",
-      "s": "Yılbaşına sayılı günler kala kokinaya olan talep artarken, demet fiyatları da yükselişe geçti. Geçen yıl 200 ila 400 lira arasında satılan kokinanın fiyatı bu yıl 300 ila 500 lira aralığında değişiyor. Çiçekçi Ender Selvi, piyasada kokina m",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-27",
       "t": "Okul saldırılarına karşı yeni plan: Öğrencilere 3 aşamalı takip sistemi geliyor",
@@ -1527,6 +1521,13 @@
       "s": "Ticaret Bakanlığı, AVM yönetimlerinin cuma namazı vaktinde iş yerlerini kısa süreli kapatmak isteyen esnafa engel olmasını yasaklayan bir genelge yayımladı. Bazı AVM'lerin kira sözleşmelerini gerekçe göstererek çalışanların ibadet etmesini",
       "c": "GÜNDEM",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Dışişleri Bakanlığı'ndan ABD'nin Küba'ya saldırısına ilişkin açıklama",
+      "s": "Dışişleri Bakanlığı, ABD'nin Küba'ya saldırısının ardından yazılı bir açıklama yaparak gelişmeleri yakından takip ettiklerini duyurdu. Açıklamada \"Türkiye, bölgesel istikrarın korunmasına ve Küba halkının huzur ve esenliğine önem atfetmekte",
+      "c": "GÜNDEM",
+      "src": "Cumhuriyet"
     }
   ],
   "meta_api_calls": {
@@ -1566,7 +1567,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 184,
+      "publish": 189,
       "other": 27
     }
   },
@@ -1803,7 +1804,7 @@
       "s:NTV": 3,
       "g:ana akım": 5,
       "s:Sözcü": 1,
-      "g:muhalif": 4,
+      "g:muhalif": 5,
       "s:Dünya": 3,
       "g:ekonomi": 5,
       "s:Sabah": 2,
@@ -1813,7 +1814,7 @@
       "s:Anadolu Ajansı": 3,
       "g:kamu": 5,
       "s:TRT Haber": 2,
-      "s:Cumhuriyet": 2,
+      "s:Cumhuriyet": 3,
       "s:Hürriyet": 1,
       "s:Diken": 1,
       "s:Euronews Türkçe": 1,
@@ -2587,14 +2588,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 34,
+        "onay": 35,
         "engel": 7,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 23
+        "ikinci": 24
       }
     },
     "yayinlar": [
@@ -2767,6 +2768,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "Ticaret Bakanlığından AVMlere ibadet genelgesi"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": "Dışişleri Bakanlığı'ndan ABD'nin Küba'ya saldırısına ilişkin açıklama"
       }
     ],
     "listeler": [],
