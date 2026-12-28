@@ -384,17 +384,10 @@
     "https://www.diken.com.tr/kontrolden-cikan-kentsel-donusum-bina-e-5e-coktu/?utm_source=rss&utm_medium=rss&utm_campaign=kontrolden-cikan-kentsel-donusum-bina-e-5e-coktu",
     "https://tr.euronews.com/2026/12/28/cumhurbaskani-adayi-lisnarddan-fransadaki-mhp-baglantili-ulkucu-etkinlige-tepki",
     "https://www.cumhuriyet.com.tr/turkiye/otel-saunasinda-korkutan-yangin-1-kisi-yaralandi-2568728",
-    "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661"
+    "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661",
+    "https://www.yenisafak.com/video/teknoloji/turkiyenin-uzaydaki-gururu-turksat-6a-iki-yilda-dunyanin-cevresinde-732-tur-atti-55-milyar-nufusa-ulasiyor-4886658"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "28 Aralık güncel kur: Dolar 51,66 TL, euro 55,25 TL",
-      "title_orig": "Dolar kaç TL oldu, Euro ne kadar? (28 Aralık Pazartesi Döviz Kurları)",
-      "sum": "28 Aralık güncel döviz kuruna göre 1 dolar 51,66 TL, 1 euro 55,25 TL. Banka ve döviz bürosu fiyatları küçük farklar gösterebilir.",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "AFAD",
@@ -530,6 +523,14 @@
       "title": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk",
       "sum": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"KOSGEB'in girişimcilik destekleri kapsamında AK Parti iktidarları döneminde 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk.\" dedi.",
       "d": "2026-12-28"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "Yeni Şafak",
+      "title": "Türkiye'nin yerli haberleşme uydusu Türksat 6A görevinde iki yılı geride bıraktı",
+      "title_orig": "Türkiye’nin uzaydaki gururu Türksat 6A iki yılda Dünya’nın çevresinde 732 tur attı: 5,5 milyar nüfusa ulaşıyor",
+      "sum": "Türkiye'nin ilk yerli ve millî haberleşme uydusu Türksat 6A, görev yörüngesindeki ikinci yılını tamamladı. Yüzde 80'in üzerinde yerlilik oranıyla üretilen uydu, bu sürede Dünya çevresinde 732 tur attı. Ulaştırma ve Altyapı Bakanı Abdulkadir",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -599,23 +600,23 @@
       "originals": 1
     },
     "2026-12-28": {
-      "reels": 7,
+      "reels": 8,
       "posts": 6,
       "stories": 9,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-28T16:45:50.183899+03:00",
+  "last_post_iso": "2026-12-28T18:01:18.706947+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "EKONOMİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
@@ -682,7 +683,7 @@
     "1330": 1798464754.0012226,
     "1345": 1798465550.1859848,
     "1415": 1798467411.0041497,
-    "1500": 1798383671.8050303,
+    "1500": 1798470078.7089431,
     "1545": 1798386478.6386938,
     "breaking-16": 1798387313.0326161,
     "1630": 1798389068.6553116,
@@ -1019,6 +1020,10 @@
       [
         1798467950.8,
         "story"
+      ],
+      [
+        1798470517.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1051,10 +1056,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798379884.9,
-        "ak parti’de yılın son myk’sı: emekli maaşı s-400 ve made in eu masada"
-      ],
       [
         1798384135.4,
         "türkiye güreş şampiyonası'nda kadınlar kategorisinde şampiyonlar belli oldu"
@@ -1150,16 +1151,20 @@
       [
         1798466257.3,
         "otel saunasında korkutan yangın: 1 kişi yaralandı"
+      ],
+      [
+        1798470517.2,
+        "türkiye'nin yerli haberleşme uydusu türksat 6a görevinde iki yılı geride bıraktı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1179,12 +1184,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Elektrik faturalarında yeni dönem 1 Ocak’ta başlıyor: 820 TL sınırı uygulanacak",
-      "s": "Elektrik faturalarında devlet desteğine ilişkin yeni düzenleme 1 Ocak 2027 tarihinde yürürlüğe girecek. Yıllık elektrik tüketimi 3 bin kilovatsaati aşan ve aylık ortalama 820 TL ile üzerinde fatura ödeyen aboneler elektrik desteğinden yarar",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-27",
       "t": "Ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/TL beklentileri açıklandı",
@@ -1521,6 +1520,13 @@
       "s": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"KOSGEB'in girişimcilik destekleri kapsamında AK Parti iktidarları döneminde 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk.\" dedi.",
       "c": "EKONOMİ",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Türkiye'nin yerli haberleşme uydusu Türksat 6A görevinde iki yılı geride bıraktı",
+      "s": "Türkiye'nin ilk yerli ve millî haberleşme uydusu Türksat 6A, görev yörüngesindeki ikinci yılını tamamladı. Yüzde 80'in üzerinde yerlilik oranıyla üretilen uydu, bu sürede Dünya çevresinde 732 tur attı. Ulaştırma ve Altyapı Bakanı Abdulkadir",
+      "c": "TEKNOLOJİ",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1560,7 +1566,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 162,
+      "publish": 168,
       "other": 25
     }
   },
@@ -1801,8 +1807,8 @@
       "s:Dünya": 3,
       "g:ekonomi": 4,
       "s:Sabah": 1,
-      "g:hükümete yakın": 3,
-      "s:Yeni Şafak": 2,
+      "g:hükümete yakın": 4,
+      "s:Yeni Şafak": 3,
       "s:Bloomberg HT": 1,
       "s:Anadolu Ajansı": 3,
       "g:kamu": 4,
@@ -2434,6 +2440,26 @@
       "author": "16977974",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-28T15:08:48Z",
+      "context": "Türkiye'nin yerli haberleşme uydusu Türksat 6A görevinde iki yılı geride bıraktı",
+      "provider": "pixabay",
+      "id": "201404",
+      "page_url": "https://pixabay.com/videos/id-201404/",
+      "author": "Nerd_Nonsense",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-28T15:08:48Z",
+      "context": "Türkiye'nin yerli haberleşme uydusu Türksat 6A görevinde iki yılı geride bıraktı",
+      "provider": "pixabay",
+      "id": "20763",
+      "page_url": "https://pixabay.com/videos/id-20763/",
+      "author": "Spaceandbeyond",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2494,7 +2520,9 @@
     "coverr:nojvsP2t9b",
     "pixabay:80314",
     "coverr:DO8qJFv1YM",
-    "pixabay:78440"
+    "pixabay:78440",
+    "pixabay:201404",
+    "pixabay:20763"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2547,14 +2575,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 30,
+        "onay": 31,
         "engel": 7,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 19
+        "ikinci": 20
       }
     },
     "yayinlar": [
@@ -2707,6 +2735,11 @@
         "gun": "2026-12-28",
         "grup": "story",
         "baslik": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Türkiye'nin yerli haberleşme uydusu Türksat 6A görevinde iki yılı geride bıraktı"
       }
     ],
     "listeler": [],
@@ -2970,6 +3003,10 @@
       ],
       [
         1798466279.8,
+        "ok"
+      ],
+      [
+        1798470556.1,
         "ok"
       ]
     ],
