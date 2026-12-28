@@ -394,16 +394,10 @@
     "https://www.ekonomim.com/ekonomi/alaattin-aktastan-2027-dolar-tahmini-merkez-bankasi-buna-izin-vermeyecektir-haberi-940307",
     "https://www.sozcu.com.tr/yeni-nesil-benzin-satisa-cikti-araclarda-alti-ay-boyunca-denenecek-p394439",
     "https://www.yenisafak.com/gundem/sakarya-sahilinde-iha-bulundu-sirri-ankarada-cozulecek-4886747",
-    "https://www.aa.com.tr/tr/ekonomi/thyden-kktc-seferlerinde-avantajli-bilet-kampanyasi/4173548"
+    "https://www.aa.com.tr/tr/ekonomi/thyden-kktc-seferlerinde-avantajli-bilet-kampanyasi/4173548",
+    "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-968158.html"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "Dünya",
-      "title": "Rekabet Kurumu yapay zeka devlerini radarına aldı: Google'a 6 soruşturma",
-      "sum": "Rekabet Kurumu Başkanı Birol Küle, yapay zeka pazarlarında rekabeti korumak için sektörün gelişmesini beklemeden harekete geçeceklerini belirtti. Küle, Google hakkında halihazırda 6 farklı soruşturmanın devam ettiğini duyurdu. Kurum, fiyat ",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -540,6 +534,14 @@
       "sum": "Kampanyadan yararlanmak isteyen yolcuların biletlerini yarın saat 23.59'a kadar THY'nin internet sitesi veya mobil uygulaması üzerinden satın almaları gerekiyor. İndirimli biletler 8 Şubat ile 30 Nisan 2027 tarihleri arasındaki uçuşlarda ge",
       "d": "2026-12-28",
       "seri": true
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "TRT Haber",
+      "title": "Borsa İstanbul'da standart altının kilogram fiyatı 6 milyon 20 bin liraya geriledi",
+      "title_orig": "Altın fiyatlarında son durum",
+      "sum": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda standart altının kilogram fiyatı, önceki kapanışa göre yüzde 0,5 azalarak 6 milyon 20 bin lira oldu. Gün içinde en düşük 6 milyon lira, en yüksek 6 milyon 35 bin lira görüldü.",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -611,21 +613,21 @@
     "2026-12-28": {
       "reels": 11,
       "posts": 7,
-      "stories": 12,
+      "stories": 13,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-28T22:01:58.706300+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "TRT Haber",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -676,7 +678,7 @@
   "daily_report_sent": "2026-12-27",
   "run_slots": {
     "1900": 1798484518.7086456,
-    "1930": 1798399939.1906059,
+    "1930": 1798486308.5513453,
     "2010": 1798402282.755769,
     "2045": 1798404397.039785,
     "2105": 1798405569.9230034,
@@ -725,10 +727,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798312186.8,
-        "feed"
-      ],
       [
         1798314120.6,
         "story"
@@ -1032,6 +1030,10 @@
       [
         1798484933.2,
         "feed"
+      ],
+      [
+        1798486717.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1188,13 +1190,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Kıbrıs'ta Rum katliamlarında 40 yakınını yitiren Hasan Ergeç, 52 yıl önceki zulmü anlattı",
-      "s": "Kıbrıs'ta 52 yıl önce Rumlar tarafından gerçekleştirilen Muratağa, Sandallar ve Atlılar Katliamı'nda anne babası ve kardeşlerinin de aralarında bulunduğu 40 akrabasını kaybeden 71 yaşındaki Hasan Ergeç, o dönem yaşadıklarını anlattı. Olay t",
-      "c": "DÜNYA",
-      "src": "Anadolu Ajansı"
-    },
     {
       "d": "2026-12-27",
       "t": "İsrail'de protestolarda şiddet: İç savaş uyarısı",
@@ -1537,6 +1532,13 @@
       "s": "Kampanyadan yararlanmak isteyen yolcuların biletlerini yarın saat 23.59'a kadar THY'nin internet sitesi veya mobil uygulaması üzerinden satın almaları gerekiyor. İndirimli biletler 8 Şubat ile 30 Nisan 2027 tarihleri arasındaki uçuşlarda ge",
       "c": "GÜNDEM",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Borsa İstanbul'da standart altının kilogram fiyatı 6 milyon 20 bin liraya geriledi",
+      "s": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda standart altının kilogram fiyatı, önceki kapanışa göre yüzde 0,5 azalarak 6 milyon 20 bin lira oldu. Gün içinde en düşük 6 milyon lira, en yüksek 6 milyon 35 bin lira görüldü.",
+      "c": "EKONOMİ",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1576,7 +1578,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 204,
+      "publish": 209,
       "other": 29
     }
   },
@@ -1821,8 +1823,8 @@
       "s:Yeni Şafak": 4,
       "s:Bloomberg HT": 1,
       "s:Anadolu Ajansı": 3,
-      "g:kamu": 5,
-      "s:TRT Haber": 2,
+      "g:kamu": 6,
+      "s:TRT Haber": 3,
       "s:Cumhuriyet": 3,
       "s:Hürriyet": 1,
       "s:Diken": 1,
@@ -2619,7 +2621,7 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 38,
+        "onay": 39,
         "engel": 8,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
@@ -2627,7 +2629,7 @@
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1,
           "try_video_special_reel|1. THY, KKTC uçuşlarında 1199 liradan başlayan bilet kamp": 1
         },
-        "ikinci": 28
+        "ikinci": 29
       }
     },
     "yayinlar": [
@@ -2820,6 +2822,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "1. Yeni nesil benzin E10 altı ay boyunca araçlarda denenecek. Yakıtın etiket fiyatı veya maliyetine ilişkin herhangi bir bilgi metinde yer a"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": "Borsa İstanbul'da standart altının kilogram fiyatı 6 milyon 20 bin liraya geriledi"
       }
     ],
     "listeler": [],
