@@ -371,16 +371,10 @@
     "https://www.yenisafak.com/ekonomi/spkdan-4-fon-icin-yeni-karar-31-aralika-kadar-odeme-yapilacak-4886613",
     "https://www.dunya.com/ekonomi/1-ocaktan-itibaren-her-sey-degisiyor-arac-kiralama-trafik-sigortasi-alisveris-haberi-852412",
     "https://www.ntv.com.tr/turkiye/galeri-sinirin-sifir-noktasinda-20-derecede-vatan-nobeti-hudut-kartallari-gecit-vermiyor-1757584",
-    "https://www.bloomberght.com/axios-trump-cip-yasasinin-3-dunya-savasi-ni-tetikleyebileceginden-endiseli-3799038"
+    "https://www.bloomberght.com/axios-trump-cip-yasasinin-3-dunya-savasi-ni-tetikleyebileceginden-endiseli-3799038",
+    "https://www.dunya.com/ekonomi/rekabet-kurumu-yapay-zeka-devlerini-radarina-aldi-googlea-6-sorusturma-haberi-852414"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "TRT Haber",
-      "title": "Bir dava adamı: Mehmet Akif Ersoy",
-      "sum": "İstiklal Marşı'nın yazarı Mehmet Akif Ersoy, vefatının 90. yılında çeşitli etkinliklerle anılıyor. 20 Aralık 1873'te İstanbul'un Fatih ilçesinde doğan Ersoy; veteriner hekimlik, öğretmenlik, gazetecilik ve milletvekilliği yaptı. Toplumun so",
-      "d": "2026-12-27"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -518,6 +512,13 @@
       "title_orig": "Axios: Trump çip yasasının 3. Dünya Savaşı'nı tetikleyebileceğinden endişeli",
       "sum": "ABD Başkanı Donald Trump, gelişmiş çiplerin ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısının Çin'i Tayvan'a saldırmaya teşvik edebileceğini ve Üçüncü Dünya Savaşı'nı tetikleyebileceğini belirtti. Axios'un haberine göre Beyaz S",
       "d": "2026-12-28"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "Dünya",
+      "title": "Rekabet Kurumu yapay zeka devlerini radarına aldı: Google'a 6 soruşturma",
+      "sum": "Rekabet Kurumu Başkanı Birol Küle, yapay zeka pazarlarında rekabeti korumak için sektörün gelişmesini beklemeden harekete geçeceklerini belirtti. Küle, Google hakkında halihazırda 6 farklı soruşturmanın devam ettiğini duyurdu. Kurum, fiyat ",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -588,24 +589,24 @@
     },
     "2026-12-28": {
       "reels": 3,
-      "posts": 3,
+      "posts": 4,
       "stories": 4,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-28T11:31:26.444449+03:00",
+  "last_post_iso": "2026-12-28T12:09:06.863061+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Bloomberg HT",
-  "last_category": "DÜNYA",
+  "last_source": "Dünya",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
     "EKONOMİ",
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "TEKNOLOJİ"
   ],
-  "last_music_style": "world_ambient",
+  "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -694,7 +695,7 @@
     "breaking-14": 1798380133.4330394,
     "1715": 1798391788.6021738,
     "0730": 1798443133.8439727,
-    "0900": 1798362125.7856143,
+    "0900": 1798448947.275409,
     "1840": 1798396889.9710886,
     "breaking-17": 1798304885.6863167,
     "breaking-21": 1798319633.4262912,
@@ -704,10 +705,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798276306.7,
-        "feed"
-      ],
       [
         1798277959.8,
         "story"
@@ -1007,6 +1004,10 @@
       [
         1798448863.4,
         "feed"
+      ],
+      [
+        1798449770.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1017,8 +1018,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798444950.5,
-      "usage": 41,
+      "ts": 1798448946.9,
+      "usage": 43,
       "total": 100
     },
     "feed_pauses": [
@@ -1039,10 +1040,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798362847.4,
-        "z kuşağı haftada dört veya beş gün ofise giderken şirketler beklentileri karşılamıyor"
-      ],
       [
         1798365193.6,
         "kıbrıs'ta rum katliamlarında 40 yakınını yitiren hasan ergeç, 52 yıl önceki zulmü anlattı"
@@ -1134,16 +1131,20 @@
       [
         1798448863.4,
         "i̇ddia: axios: trump çip yasasının 3. dünya savaşı'nı tetikleyebileceğinden endişeli"
+      ],
+      [
+        1798449770.7,
+        "rekabet kurumu yapay zeka devlerini radarına aldı: google'a 6 soruşturma"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1163,12 +1164,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "İddia: Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
-      "s": "Samsung, Galaxy Store üzerindeki uygulamaların daha kolay anlaşılması için yapay zeka destekli yeni bir özellik geliştiriyor. One UI 9.5 beta sürümünde tespit edilen ve Uygulama Özeti olarak adlandırılması beklenen özellik, uzun uygulama aç",
-      "c": "TEKNOLOJİ"
-    },
     {
       "d": "2026-12-26",
       "t": "İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek",
@@ -1493,6 +1488,13 @@
       "s": "ABD Başkanı Donald Trump, gelişmiş çiplerin ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısının Çin'i Tayvan'a saldırmaya teşvik edebileceğini ve Üçüncü Dünya Savaşı'nı tetikleyebileceğini belirtti. Axios'un haberine göre Beyaz S",
       "c": "DÜNYA",
       "src": "Bloomberg HT"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Rekabet Kurumu yapay zeka devlerini radarına aldı: Google'a 6 soruşturma",
+      "s": "Rekabet Kurumu Başkanı Birol Küle, yapay zeka pazarlarında rekabeti korumak için sektörün gelişmesini beklemeden harekete geçeceklerini belirtti. Küle, Google hakkında halihazırda 6 farklı soruşturmanın devam ettiğini duyurdu. Kurum, fiyat",
+      "c": "TEKNOLOJİ",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1532,8 +1534,8 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 94,
-      "other": 20
+      "publish": 102,
+      "other": 21
     }
   },
   "original_content": {
@@ -1770,8 +1772,8 @@
       "g:ana akım": 3,
       "s:Sözcü": 1,
       "g:muhalif": 1,
-      "s:Dünya": 2,
-      "g:ekonomi": 3,
+      "s:Dünya": 3,
+      "g:ekonomi": 4,
       "s:Sabah": 1,
       "g:hükümete yakın": 2,
       "s:Yeni Şafak": 1,
@@ -2439,14 +2441,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 18,
+        "onay": 19,
         "engel": 5,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 5
+        "ikinci": 6
       }
     },
     "yayinlar": [
@@ -2539,6 +2541,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "İddia: Axios: Trump çip yasasının 3. Dünya Savaşı'nı tetikleyebileceğinden endişeli"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Rekabet Kurumu yapay zeka devlerini radarına aldı: Google'a 6 soruşturma"
       }
     ],
     "listeler": [],
@@ -2573,10 +2580,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798362890.3,
-        "1022637540459208"
-      ],
-      [
         1798365236.8,
         "1817938909317513"
       ],
@@ -2599,6 +2602,10 @@
       [
         1798448895.3,
         "3318202825047593"
+      ],
+      [
+        1798449796.6,
+        "2133903703965137"
       ]
     ]
   },
@@ -2810,6 +2817,10 @@
       ],
       [
         1798447222.6,
+        "ok"
+      ],
+      [
+        1798449802.8,
         "ok"
       ]
     ],
