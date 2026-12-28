@@ -366,7 +366,8 @@
     "https://www.cnnturk.com/ekonomi/aselsan-ve-tusas-arasinda-549-milyon-dolarlik-anlasma-3514547",
     "https://www.trthaber.com/haber/dunya/rapor-abdnin-silah-stoklarini-cinle-olasi-savasa-yetecek-seviyeye-cikarmasi-5-10-yili-bulabilir-968089.html",
     "https://www.ekonomim.com/dunya/abd-ordusuna-uyari-cinle-olasi-savasa-yetecek-muhimmat-stoklarini-yenilemek-10-yil-surebilir-haberi-940171",
-    "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568"
+    "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568",
+    "https://www.sabah.com.tr/ekonomi/kpssden-70-almak-yetiyor-cumhurbaskanligi-38-personel-alacak-7731171"
   ],
   "today_items": [
     {
@@ -514,6 +515,14 @@
       "title": "Van'da 4,4 büyüklüğünde deprem",
       "sum": "Van'ın Muradiye ilçesinde saat 08.54'te 4,4 büyüklüğünde bir deprem kaydedildi. 13,43 kilometre derinlikte gerçekleşen sarsıntıda ilk belirlemelere göre herhangi bir olumsuzluk yaşanmadı. Bölgede 20 ve 21 Aralık tarihlerinde meydana gelen 5",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sabah",
+      "title": "KPSS'den 70 almak yetiyor. Cumhurbaşkanlığı 38 personel alacak",
+      "title_orig": "KPSS'den 70 almak yetiyor! Cumhurbaşkanlığı 38 personel alacak",
+      "sum": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı, 38 uzman yardımcısı alımı için ilana çıktı. İktisat, mühendislik ve hukuk gibi çeşitli bölümlerden mezun olan adayların 2025 veya 2026 KPSS'den en az 70 puan almış olması gerekiyor. Başvurular ",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -583,15 +592,15 @@
       "originals": 1
     },
     "2026-12-28": {
-      "reels": 1,
+      "reels": 2,
       "posts": 2,
       "stories": 2,
       "breaking": 3
     }
   },
-  "last_post_iso": "2026-12-28T08:31:04.798645+03:00",
+  "last_post_iso": "2026-12-28T10:01:16.316720+03:00",
   "last_breaking_iso": "2026-12-28T10:03:08.131356+03:00",
-  "last_source": "NTV",
+  "last_source": "Sabah",
   "last_category": "GÜNDEM",
   "recent_categories": [
     "EKONOMİ",
@@ -601,7 +610,7 @@
     "EKONOMİ",
     "GÜNDEM"
   ],
-  "last_music_style": "breaking_pulse",
+  "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -669,7 +678,7 @@
     "1545": 1798386478.6386938,
     "breaking-16": 1798387313.0326161,
     "1630": 1798389068.6553116,
-    "0700": 1798354876.424457,
+    "0700": 1798441276.5533514,
     "1700": 1798390914.1346014,
     "1745": 1798393550.3344085,
     "0815": 1798359381.2831736,
@@ -985,6 +994,10 @@
       [
         1798441736.4,
         "feed"
+      ],
+      [
+        1798442249.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -995,8 +1008,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798435864.8,
-      "usage": 36,
+      "ts": 1798441276.3,
+      "usage": 39,
       "total": 100
     },
     "feed_pauses": [
@@ -1108,6 +1121,10 @@
       [
         1798441736.4,
         "van'da 4,4 büyüklüğünde deprem"
+      ],
+      [
+        1798442249.0,
+        "kpss'den 70 almak yetiyor. cumhurbaşkanlığı 38 personel alacak"
       ]
     ],
     "recent_variants": {
@@ -1463,6 +1480,13 @@
       "s": "Van'ın Muradiye ilçesinde saat 08.54'te 4,4 büyüklüğünde bir deprem kaydedildi. 13,43 kilometre derinlikte gerçekleşen sarsıntıda ilk belirlemelere göre herhangi bir olumsuzluk yaşanmadı. Bölgede 20 ve 21 Aralık tarihlerinde meydana gelen 5",
       "c": "GÜNDEM",
       "src": "NTV"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "KPSS'den 70 almak yetiyor. Cumhurbaşkanlığı 38 personel alacak",
+      "s": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı, 38 uzman yardımcısı alımı için ilana çıktı. İktisat, mühendislik ve hukuk gibi çeşitli bölümlerden mezun olan adayların 2025 veya 2026 KPSS'den en az 70 puan almış olması gerekiyor. Başvurular",
+      "c": "GÜNDEM",
+      "src": "Sabah"
     }
   ],
   "meta_api_calls": {
@@ -1502,8 +1526,8 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 56,
-      "other": 17
+      "publish": 60,
+      "other": 19
     }
   },
   "original_content": {
@@ -1741,7 +1765,9 @@
       "s:Sözcü": 1,
       "g:muhalif": 1,
       "s:Dünya": 2,
-      "g:ekonomi": 2
+      "g:ekonomi": 2,
+      "s:Sabah": 1,
+      "g:hükümete yakın": 1
     }
   },
   "video_specials": {
@@ -2394,7 +2420,7 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 11,
+        "onay": 12,
         "engel": 4,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
@@ -2457,6 +2483,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "Van'da 4,4 büyüklüğünde deprem"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "KPSS'den 70 almak yetiyor. Cumhurbaşkanlığı 38 personel alacak"
       }
     ],
     "listeler": [],
@@ -2714,6 +2745,10 @@
       ],
       [
         1798441739.2,
+        "ok"
+      ],
+      [
+        1798442264.2,
         "ok"
       ]
     ],
