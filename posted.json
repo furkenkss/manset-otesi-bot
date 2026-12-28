@@ -367,17 +367,10 @@
     "https://www.trthaber.com/haber/dunya/rapor-abdnin-silah-stoklarini-cinle-olasi-savasa-yetecek-seviyeye-cikarmasi-5-10-yili-bulabilir-968089.html",
     "https://www.ekonomim.com/dunya/abd-ordusuna-uyari-cinle-olasi-savasa-yetecek-muhimmat-stoklarini-yenilemek-10-yil-surebilir-haberi-940171",
     "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568",
-    "https://www.sabah.com.tr/ekonomi/kpssden-70-almak-yetiyor-cumhurbaskanligi-38-personel-alacak-7731171"
+    "https://www.sabah.com.tr/ekonomi/kpssden-70-almak-yetiyor-cumhurbaskanligi-38-personel-alacak-7731171",
+    "https://www.yenisafak.com/ekonomi/spkdan-4-fon-icin-yeni-karar-31-aralika-kadar-odeme-yapilacak-4886613"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sözcü",
-      "title": "Sosyal medya fenomeni Z.A. müstehcen paylaşımları nedeniyle adli kontrol şartıyla serbest bırakıldı",
-      "title_orig": "Müstehcenlikten gözaltına alınan fenomen Zelal'in ifadesi ortaya çıktı",
-      "sum": "İstanbul Pendik'te yaşayan ve sosyal medyada \"Zelal\" adıyla tanınan 21 yaşındaki Z.A., müstehcen içerikli fotoğraf ve video paylaşımları gerekçesiyle gözaltına alındı. Emniyetteki işlemlerinin ardından adliyeye sevk edilen Z.A., çıkarıldığı",
-      "d": "2026-12-27"
-    },
     {
       "category": "DÜNYA",
       "source": "Sabah",
@@ -515,6 +508,13 @@
       "title_orig": "KPSS'den 70 almak yetiyor! Cumhurbaşkanlığı 38 personel alacak",
       "sum": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı, 38 uzman yardımcısı alımı için ilana çıktı. İktisat, mühendislik ve hukuk gibi çeşitli bölümlerden mezun olan adayların 2025 veya 2026 KPSS'den en az 70 puan almış olması gerekiyor. Başvurular ",
       "d": "2026-12-28"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "SPK'dan 4 fon için yeni karar: 31 Aralık'a kadar ödeme yapılacak",
+      "sum": "Sermaye Piyasası Kurulu (SPK), tasfiye sürecinde bulunan bazı yatırım fonları için yeni kararlar açıkladı. Tasfiye kapsamındaki 123 fonda bugüne kadar yüz binlerce yatırımcıya toplam 199,5 milyar lira ödeme yapıldı.",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -586,21 +586,21 @@
     "2026-12-28": {
       "reels": 2,
       "posts": 3,
-      "stories": 3,
+      "stories": 4,
       "breaking": 3
     }
   },
   "last_post_iso": "2026-12-28T10:01:16.316720+03:00",
   "last_breaking_iso": "2026-12-28T10:03:08.131356+03:00",
-  "last_source": "Sabah",
-  "last_category": "GÜNDEM",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
@@ -674,7 +674,7 @@
     "0700": 1798441276.5533514,
     "1700": 1798390914.1346014,
     "1745": 1798393550.3344085,
-    "0815": 1798359381.2831736,
+    "0815": 1798445810.9473898,
     "breaking-18": 1798394530.7303894,
     "0830": 1798360264.1331024,
     "1815": 1798395377.769407,
@@ -700,10 +700,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798273265.4,
-        "story"
-      ],
       [
         1798274396.8,
         "feed"
@@ -995,6 +991,10 @@
       [
         1798444020.4,
         "story"
+      ],
+      [
+        1798446099.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1147,12 +1147,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "GKRY'deki Ağrotur Hava Üssü'nde bulunan Türk vakıf arazileri belirlendi",
-      "s": "Kıbrıs Vakıflar İdaresi tarafından Güney Kıbrıs Rum Yönetimi'ndeki İngiltere'ye bağlı Ağrotur Hava Üssü'nde Türk vakıflarına ait 3 bin 300 dönümden fazla tapulu arazi belirlendi ve haritaları çıkarıldı. EVKAF Genel Müdürü Mustafa Tümer, üss",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-26",
       "t": "HASAT 2026 etkinliğinde Türkiye'nin teknoloji girişimlerine 141,5 milyon TL destek sağlandı",
@@ -1474,6 +1468,13 @@
       "s": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı, 38 uzman yardımcısı alımı için ilana çıktı. İktisat, mühendislik ve hukuk gibi çeşitli bölümlerden mezun olan adayların 2025 veya 2026 KPSS'den en az 70 puan almış olması gerekiyor. Başvurular",
       "c": "GÜNDEM",
       "src": "Sabah"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "SPK'dan 4 fon için yeni karar: 31 Aralık'a kadar ödeme yapılacak",
+      "s": "Sermaye Piyasası Kurulu (SPK), tasfiye sürecinde bulunan bazı yatırım fonları için yeni kararlar açıkladı. Tasfiye kapsamındaki 123 fonda bugüne kadar yüz binlerce yatırımcıya toplam 199,5 milyar lira ödeme yapıldı.",
+      "c": "EKONOMİ",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1513,7 +1514,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 72,
+      "publish": 77,
       "other": 20
     }
   },
@@ -1754,7 +1755,8 @@
       "s:Dünya": 2,
       "g:ekonomi": 2,
       "s:Sabah": 1,
-      "g:hükümete yakın": 1
+      "g:hükümete yakın": 2,
+      "s:Yeni Şafak": 1
     }
   },
   "video_specials": {
@@ -2407,12 +2409,13 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 14,
+        "onay": 15,
         "engel": 4,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1
-        }
+        },
+        "ikinci": 1
       }
     },
     "yayinlar": [
@@ -2485,6 +2488,11 @@
         "gun": "2026-12-28",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": "SPK'dan 4 fon için yeni karar: 31 Aralık'a kadar ödeme yapılacak"
       }
     ],
     "listeler": [],
