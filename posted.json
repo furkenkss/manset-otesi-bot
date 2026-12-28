@@ -380,16 +380,10 @@
     "https://www.yenisafak.com/gundem/sapanca-golunde-3-yil-sonra-bir-ilk-20-santim-kaldi-4886666",
     "https://www.cumhuriyet.com.tr/ekonomi/2027-emekli-zammi-ne-kadar-olacak-prof-dr-aziz-celik-tahminlerini-acikladi-2568645",
     "https://www.hurriyet.com.tr/gundem/oyuncaktaki-ses-kayit-cihazi-kresteki-eziyeti-ortaya-cikardi-5-saniga-hapis-43429712",
-    "https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/4172914"
+    "https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/4172914",
+    "https://www.diken.com.tr/kontrolden-cikan-kentsel-donusum-bina-e-5e-coktu/?utm_source=rss&utm_medium=rss&utm_campaign=kontrolden-cikan-kentsel-donusum-bina-e-5e-coktu"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "NTV",
-      "title": "Hackerlar hacklendi: Binlerce kişiye sahte e-posta gönderildi",
-      "sum": "Avrupa'nın en büyük hacker derneği olan Chaos Computer Club'ın etkinlik iletişim sistemi siber saldırıya uğradı. Yaklaşık 18 dakika süren saldırıda 5 bin 144 kişiye, konferans için geldikleri Hamburg'u terk etmelerini isteyen asılsız e-post",
-      "d": "2026-12-27"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -526,6 +520,13 @@
       "title": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Yılmaz başkanlığında toplandı",
       "sum": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında Cumhurbaşkanlığı Külliyesi'nde yılın son toplantısını gerçekleştirdi. Toplantının ardından yapılan açıklamada, küresel ekonomideki zorluklara ve jeopolitik ge",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Diken",
+      "title": "Kontrolden çıkan kentsel dönüşüm: Bina E-5'e çöktü",
+      "sum": "İstanbul'un Esenyurt ilçesinde kentsel dönüşüm amacıyla yıkılan bir bina, E-5 karayolu tarafına doğru çöktü. Olay sırasında yoldan geçen iki araç, bir motosiklet ile kaldırımdaki iki yaya şans eseri kurtuldu. Çökme nedeniyle çevreyi yoğun b",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -597,21 +598,21 @@
     "2026-12-28": {
       "reels": 6,
       "posts": 5,
-      "stories": 7,
+      "stories": 8,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-28T15:31:04.315885+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "EKONOMİ",
+  "last_source": "Diken",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -673,7 +674,7 @@
     "1115": 1798456550.4001932,
     "1145": 1798458385.0992448,
     "0437": 1798432687.547684,
-    "1300": 1798376517.755455,
+    "1300": 1798462918.403243,
     "0530": 1798435865.474425,
     "1330": 1798378298.8089967,
     "1345": 1798379180.048519,
@@ -712,10 +713,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798290515.6,
-        "story"
-      ],
       [
         1798292252.6,
         "feed"
@@ -1015,6 +1012,10 @@
       [
         1798461837.8,
         "feed"
+      ],
+      [
+        1798463528.9,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1025,8 +1026,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798458384.9,
-      "usage": 43,
+      "ts": 1798462918.2,
+      "usage": 42,
       "total": 100
     },
     "feed_pauses": [
@@ -1171,12 +1172,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Torino'daki Molinette hastanesi: 18 yaşındaki gence kişiye özel titanyum çene takıldı",
-      "s": "Torino'daki Molinette Hastanesi'nde, nadir bir çene malformasyonu bulunan 18 yaşındaki bir hastaya kişiye özel üretilen titanyum çene protezi başarıyla takıldı. Operasyon sayesinde hasta yeniden ağzını açabilme yetisini kazandı.",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-27",
       "t": "Fatih'te bebek arabasıyla denize düşen 1 yaşındaki Erdem Uzda'yı Kadir Özkaya kurtardı",
@@ -1509,6 +1504,13 @@
       "s": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında Cumhurbaşkanlığı Külliyesi'nde yılın son toplantısını gerçekleştirdi. Toplantının ardından yapılan açıklamada, küresel ekonomideki zorluklara ve jeopolitik ge",
       "c": "EKONOMİ",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Kontrolden çıkan kentsel dönüşüm: Bina E-5'e çöktü",
+      "s": "İstanbul'un Esenyurt ilçesinde kentsel dönüşüm amacıyla yıkılan bir bina, E-5 karayolu tarafına doğru çöktü. Olay sırasında yoldan geçen iki araç, bir motosiklet ile kaldırımdaki iki yaya şans eseri kurtuldu. Çökme nedeniyle çevreyi yoğun b",
+      "c": "GÜNDEM",
+      "src": "Diken"
     }
   ],
   "meta_api_calls": {
@@ -1548,8 +1550,8 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 138,
-      "other": 23
+      "publish": 143,
+      "other": 24
     }
   },
   "original_content": {
@@ -1785,7 +1787,7 @@
       "s:NTV": 3,
       "g:ana akım": 4,
       "s:Sözcü": 1,
-      "g:muhalif": 2,
+      "g:muhalif": 3,
       "s:Dünya": 3,
       "g:ekonomi": 4,
       "s:Sabah": 1,
@@ -1796,7 +1798,8 @@
       "g:kamu": 3,
       "s:TRT Haber": 1,
       "s:Cumhuriyet": 1,
-      "s:Hürriyet": 1
+      "s:Hürriyet": 1,
+      "s:Diken": 1
     }
   },
   "video_specials": {
@@ -2522,14 +2525,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 26,
+        "onay": 27,
         "engel": 7,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 15
+        "ikinci": 16
       }
     },
     "yayinlar": [
@@ -2662,6 +2665,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Yılmaz başkanlığında toplandı"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": "Kontrolden çıkan kentsel dönüşüm: Bina E-5'e çöktü"
       }
     ],
     "listeler": [],
