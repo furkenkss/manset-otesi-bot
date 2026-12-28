@@ -378,16 +378,10 @@
     "https://www.trthaber.com/haber/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor-968123.html",
     "https://www.yenisafak.com/gundem/cumhurbaskani-erdogan-saglikta-dunyanin-bircok-gelismis-ulkesinden-fersah-fersah-ilerideyiz-4886651",
     "https://www.yenisafak.com/gundem/sapanca-golunde-3-yil-sonra-bir-ilk-20-santim-kaldi-4886666",
-    "https://www.cumhuriyet.com.tr/ekonomi/2027-emekli-zammi-ne-kadar-olacak-prof-dr-aziz-celik-tahminlerini-acikladi-2568645"
+    "https://www.cumhuriyet.com.tr/ekonomi/2027-emekli-zammi-ne-kadar-olacak-prof-dr-aziz-celik-tahminlerini-acikladi-2568645",
+    "https://www.hurriyet.com.tr/gundem/oyuncaktaki-ses-kayit-cihazi-kresteki-eziyeti-ortaya-cikardi-5-saniga-hapis-43429712"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Diken",
-      "title": "Antalya'yı sağanak vurdu: Mahsur kalan 22 kişi kurtarıldı",
-      "sum": "Antalya'da etkili olan kuvvetli sağanak yağmur ve fırtına nedeniyle yollarda su birikintileri oluştu, araçlar mahsur kaldı, seralar ve tarım arazileri zarar gördü. Muratpaşa ilçesinde toprak kayması sonucu iki bina tahliye edilirken, Serik ",
-      "d": "2026-12-27"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "NTV",
@@ -524,6 +518,13 @@
       "title": "Ege Denizi - [173.73 km] Datça (Muğla): 4,6 büyüklüğünde deprem",
       "summary": "Ege Denizi - [173.73 km] Datça (Muğla) deprem büyüklük 4,6 AFAD",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "Oyuncaktaki ses kayıt cihazı kreşteki eziyeti ortaya çıkardı: 5 sanığa hapis",
+      "sum": "Mersin'de bir annenin kızının oyuncağına yerleştirdiği ses kayıt cihazıyla ortaya çıkan kreşteki şiddet ve kötü muamele olayına ilişkin dava sonuçlandı. Mersin 6'ncı Asliye Ceza Mahkemesi, kreş sahibi R.H.K.'yi 15 çocuğa yönelik eylemleri n",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -595,21 +596,21 @@
     "2026-12-28": {
       "reels": 5,
       "posts": 5,
-      "stories": 6,
+      "stories": 7,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-28T14:15:50.398083+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "EKONOMİ",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -669,7 +670,7 @@
     "1045": 1798454782.0206149,
     "1100": 1798455770.866281,
     "1115": 1798456550.4001932,
-    "1145": 1798371975.7309036,
+    "1145": 1798458385.0992448,
     "0437": 1798432687.547684,
     "1300": 1798376517.755455,
     "0530": 1798435865.474425,
@@ -710,10 +711,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798285951.5,
-        "story"
-      ],
       [
         1798288904.3,
         "feed"
@@ -1013,6 +1010,10 @@
       [
         1798457067.6,
         "feed"
+      ],
+      [
+        1798458834.9,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1023,7 +1024,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798454781.3,
+      "ts": 1798458384.9,
       "usage": 43,
       "total": 100
     },
@@ -1173,12 +1174,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "İddia: ABD’den Küba’ya askeri harekat hazırlığı mı? Florida’da dikkat çeken hareketlilik",
-      "s": "ABD Hava Kuvvetleri 25-26 Aralık tarihlerinde Florida'ya 16 ila 20 yakıt ikmal uçağı gönderdi ve bölgede E-3 AWACS radar uçağı görüntülendi. Federal Havacılık İdaresi Florida'nın güneyine giden bazı uçuşların rotasını değiştirdi. Uluslarara",
-      "c": "DÜNYA"
-    },
     {
       "d": "2026-12-26",
       "t": "Ankara Emniyet Müdürü Yüksek, yılbaşı öncesi güvenlik uygulamalarını denetledi",
@@ -1509,6 +1504,13 @@
       "s": "Ege Denizi - [173.73 km] Datça (Muğla) deprem büyüklük 4,6 AFAD",
       "c": "GÜNDEM",
       "src": "AFAD"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Oyuncaktaki ses kayıt cihazı kreşteki eziyeti ortaya çıkardı: 5 sanığa hapis",
+      "s": "Mersin'de bir annenin kızının oyuncağına yerleştirdiği ses kayıt cihazıyla ortaya çıkan kreşteki şiddet ve kötü muamele olayına ilişkin dava sonuçlandı. Mersin 6'ncı Asliye Ceza Mahkemesi, kreş sahibi R.H.K.'yi 15 çocuğa yönelik eylemleri n",
+      "c": "GÜNDEM",
+      "src": "Hürriyet"
     }
   ],
   "meta_api_calls": {
@@ -1548,8 +1550,8 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 127,
-      "other": 22
+      "publish": 132,
+      "other": 23
     }
   },
   "original_content": {
@@ -1783,7 +1785,7 @@
     },
     "2026-12-28": {
       "s:NTV": 3,
-      "g:ana akım": 3,
+      "g:ana akım": 4,
       "s:Sözcü": 1,
       "g:muhalif": 2,
       "s:Dünya": 3,
@@ -1795,7 +1797,8 @@
       "s:Anadolu Ajansı": 1,
       "g:kamu": 2,
       "s:TRT Haber": 1,
-      "s:Cumhuriyet": 1
+      "s:Cumhuriyet": 1,
+      "s:Hürriyet": 1
     }
   },
   "video_specials": {
@@ -2509,14 +2512,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 24,
+        "onay": 25,
         "engel": 7,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 13
+        "ikinci": 14
       }
     },
     "yayinlar": [
@@ -2639,6 +2642,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "Ege Denizi - [173.73 km] Datça (Muğla): 4,6 büyüklüğünde deprem"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": "Oyuncaktaki ses kayıt cihazı kreşteki eziyeti ortaya çıkardı: 5 sanığa hapis"
       }
     ],
     "listeler": [],
