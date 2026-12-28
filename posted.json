@@ -360,7 +360,9 @@
     "https://www.dunya.com/finans/dolar/dolar-kac-tl-oldu-euro-ne-kadar-28-aralik-pazartesi-doviz-kurlari-haberi-852382",
     "https://www.cumhuriyet.com.tr/turkiye/ege-denizi-nde-gece-saatlerinde-deprem-hareketliligi-pes-pese-3-sarsinti-2568558",
     "https://www.cnnturk.com/turkiye/son-dakika-haberi-ege-denizinde-1-5-saatte-uc-deprem-3514437",
-    "https://www.dunya.com/ekonomi/petrol-fiyatlarinda-savas-ve-arz-fazlasi-ikilemi-haberi-852387"
+    "https://www.dunya.com/ekonomi/petrol-fiyatlarinda-savas-ve-arz-fazlasi-ikilemi-haberi-852387",
+    "https://www.milliyet.com.tr/gundem/son-dakika-vanda-4-4-buyuklugunde-deprem-7828190",
+    "https://www.yenisafak.com/gundem/vanda-44-buyuklugunde-deprem-4886560"
   ],
   "today_items": [
     {
@@ -1482,7 +1484,7 @@
     },
     "2026-12-28": {
       "publish": 38,
-      "other": 9
+      "other": 13
     }
   },
   "original_content": {
@@ -2374,9 +2376,10 @@
       },
       "2026-12-28": {
         "onay": 7,
-        "engel": 2,
+        "engel": 4,
         "yeniden": {
-          "try_house_special_card|28.12.2026": 1
+          "try_house_special_card|28.12.2026": 1,
+          "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1
         }
       }
     },
