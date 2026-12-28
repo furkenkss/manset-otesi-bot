@@ -385,16 +385,10 @@
     "https://tr.euronews.com/2026/12/28/cumhurbaskani-adayi-lisnarddan-fransadaki-mhp-baglantili-ulkucu-etkinlige-tepki",
     "https://www.cumhuriyet.com.tr/turkiye/otel-saunasinda-korkutan-yangin-1-kisi-yaralandi-2568728",
     "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661",
-    "https://www.yenisafak.com/video/teknoloji/turkiyenin-uzaydaki-gururu-turksat-6a-iki-yilda-dunyanin-cevresinde-732-tur-atti-55-milyar-nufusa-ulasiyor-4886658"
+    "https://www.yenisafak.com/video/teknoloji/turkiyenin-uzaydaki-gururu-turksat-6a-iki-yilda-dunyanin-cevresinde-732-tur-atti-55-milyar-nufusa-ulasiyor-4886658",
+    "https://www.sabah.com.tr/gundem/2026/12/28/16-ilde-siber-suclarla-mucadele-operasyonu-114-supheli-yakalandi"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "AFAD",
-      "title": "Ege Denizi - [159.00 km] Datça (Muğla): 4,5 büyüklüğünde deprem",
-      "summary": "Ege Denizi - [159.00 km] Datça (Muğla) deprem büyüklük 4,5 AFAD",
-      "d": "2026-12-28"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -531,6 +525,14 @@
       "title_orig": "Türkiye’nin uzaydaki gururu Türksat 6A iki yılda Dünya’nın çevresinde 732 tur attı: 5,5 milyar nüfusa ulaşıyor",
       "sum": "Türkiye'nin ilk yerli ve millî haberleşme uydusu Türksat 6A, görev yörüngesindeki ikinci yılını tamamladı. Yüzde 80'in üzerinde yerlilik oranıyla üretilen uydu, bu sürede Dünya çevresinde 732 tur attı. Ulaştırma ve Altyapı Bakanı Abdulkadir",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sabah",
+      "title": "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı",
+      "title_orig": "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı!",
+      "sum": "İçişleri Bakanlığı tarafından son 5 günde 16 il merkezli siber suç operasyonları düzenlendi. Yasa dışı bahis, nitelikli dolandırıcılık ve çocuk müstehcenliği gibi suçlara yönelik bu operasyonlarda 114 şüpheli yakalandı. Gözaltına alınan şüp",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -601,22 +603,22 @@
     },
     "2026-12-28": {
       "reels": 8,
-      "posts": 6,
+      "posts": 7,
       "stories": 9,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-28T18:01:18.706947+03:00",
+  "last_post_iso": "2026-12-28T18:32:01.765764+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Sabah",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
@@ -699,7 +701,7 @@
     "breaking-20": 1798401718.4137697,
     "1230": 1798461064.3172483,
     "breaking-22": 1798408910.0948586,
-    "1530": 1798385502.3522954,
+    "1530": 1798471922.197145,
     "breaking-06": 1798437716.547856,
     "breaking-08": 1798444950.830566,
     "breaking-10": 1798452121.3712394,
@@ -717,14 +719,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798297777.0,
-        "feed"
-      ],
-      [
-        1798299813.9,
-        "feed"
-      ],
       [
         1798300397.7,
         "story"
@@ -1024,6 +1018,10 @@
       [
         1798470517.2,
         "feed"
+      ],
+      [
+        1798472659.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1034,7 +1032,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798466532.8,
+      "ts": 1798471921.8,
       "usage": 42,
       "total": 100
     },
@@ -1056,14 +1054,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798384135.4,
-        "türkiye güreş şampiyonası'nda kadınlar kategorisinde şampiyonlar belli oldu"
-      ],
-      [
-        1798386004.0,
-        "i̇ran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi"
-      ],
       [
         1798389612.2,
         "1. türkiye şeker fabrikaları aş 259 sürekli işçi alacak. en fazla kadro 26 kişiyle ereğli şeker fabrikasına ayrıldı."
@@ -1155,16 +1145,20 @@
       [
         1798470517.2,
         "türkiye'nin yerli haberleşme uydusu türksat 6a görevinde iki yılı geride bıraktı"
+      ],
+      [
+        1798472659.2,
+        "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1184,12 +1178,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/TL beklentileri açıklandı",
-      "s": "Ekonomistlerin 2026 yıl sonu enflasyon beklentisi yüzde 29,84'e gerilerken, 2027 sonu tahmini yüzde 24,50'ye yükseldi. Dolar/TL beklentisi ise 2027 sonu için 62,50'ye, 2028 sonu için 73,00'e geriledi.",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-27",
       "t": "Sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı",
@@ -1527,6 +1515,13 @@
       "s": "Türkiye'nin ilk yerli ve millî haberleşme uydusu Türksat 6A, görev yörüngesindeki ikinci yılını tamamladı. Yüzde 80'in üzerinde yerlilik oranıyla üretilen uydu, bu sürede Dünya çevresinde 732 tur attı. Ulaştırma ve Altyapı Bakanı Abdulkadir",
       "c": "TEKNOLOJİ",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı",
+      "s": "İçişleri Bakanlığı tarafından son 5 günde 16 il merkezli siber suç operasyonları düzenlendi. Yasa dışı bahis, nitelikli dolandırıcılık ve çocuk müstehcenliği gibi suçlara yönelik bu operasyonlarda 114 şüpheli yakalandı. Gözaltına alınan şüp",
+      "c": "GÜNDEM",
+      "src": "Sabah"
     }
   ],
   "meta_api_calls": {
@@ -1566,8 +1561,8 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 168,
-      "other": 25
+      "publish": 173,
+      "other": 26
     }
   },
   "original_content": {
@@ -1806,8 +1801,8 @@
       "g:muhalif": 4,
       "s:Dünya": 3,
       "g:ekonomi": 4,
-      "s:Sabah": 1,
-      "g:hükümete yakın": 4,
+      "s:Sabah": 2,
+      "g:hükümete yakın": 5,
       "s:Yeni Şafak": 3,
       "s:Bloomberg HT": 1,
       "s:Anadolu Ajansı": 3,
@@ -2460,6 +2455,16 @@
       "author": "Spaceandbeyond",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-28T15:44:29Z",
+      "context": "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı",
+      "provider": "pixabay",
+      "id": "3576",
+      "page_url": "https://pixabay.com/videos/id-3576/",
+      "author": "Pexels",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2522,7 +2527,8 @@
     "coverr:DO8qJFv1YM",
     "pixabay:78440",
     "pixabay:201404",
-    "pixabay:20763"
+    "pixabay:20763",
+    "pixabay:3576"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2575,14 +2581,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 31,
+        "onay": 32,
         "engel": 7,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 20
+        "ikinci": 21
       }
     },
     "yayinlar": [
@@ -2740,6 +2746,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "Türkiye'nin yerli haberleşme uydusu Türksat 6A görevinde iki yılı geride bıraktı"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı"
       }
     ],
     "listeler": [],
@@ -2870,14 +2881,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798297817.1,
-        "ok"
-      ],
-      [
-        1798299838.3,
-        "ok"
-      ],
-      [
         1798303236.2,
         "ok"
       ],
@@ -3007,6 +3010,10 @@
       ],
       [
         1798470556.1,
+        "ok"
+      ],
+      [
+        1798472677.0,
         "ok"
       ]
     ],
