@@ -392,16 +392,10 @@
     "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html",
     "https://www.cumhuriyet.com.tr/turkiye/disisleri-bakanligi-ndan-abd-nin-kuba-ya-saldirisina-iliskin-aciklama-2568764",
     "https://www.ekonomim.com/ekonomi/alaattin-aktastan-2027-dolar-tahmini-merkez-bankasi-buna-izin-vermeyecektir-haberi-940307",
-    "https://www.sozcu.com.tr/yeni-nesil-benzin-satisa-cikti-araclarda-alti-ay-boyunca-denenecek-p394439"
+    "https://www.sozcu.com.tr/yeni-nesil-benzin-satisa-cikti-araclarda-alti-ay-boyunca-denenecek-p394439",
+    "https://www.yenisafak.com/gundem/sakarya-sahilinde-iha-bulundu-sirri-ankarada-cozulecek-4886747"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "NTV",
-      "title": "Sınırın sıfır noktasında -20 derecede vatan nöbeti. Hudut kartalları geçit vermiyor",
-      "sum": "Van'ın Özalp ilçesindeki Kurudere Hudut Karakolu'nda görev yapan askerler, hava sıcaklığının sıfırın altında 20 dereceye düştüğü Türkiye-İran sınırında vatan nöbetini sürdürüyor. Karakol komutanı, sınır hattının 25 katmanlı bir güvenlik sis",
-      "d": "2026-12-28"
-    },
     {
       "category": "DÜNYA",
       "source": "Bloomberg HT",
@@ -538,6 +532,13 @@
       "title": "Yeni nesil benzin satışa çıktı: Araçlarda altı ay boyunca denenecek",
       "sum": "Nijerya hükümeti, akaryakıt tüketimini çeşitlendirmek ve petrol bağımlılığını azaltmak amacıyla başkent Abuja ile Lagos'ta belirlenen dört istasyonda E10 adı verilen yeni benzini satışa sundu. Yüzde 90 benzin ve yüzde 10 etanolden oluşan bu",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Sakarya sahilinde İHA bulundu: Sırrı Ankara’da çözülecek",
+      "sum": "Sakarya'nın Kocaali ilçesinde kıyıya vuran insansız hava aracı (İHA), vatandaşların ihbarı üzerine Sahil Güvenlik ekiplerince incelemeye alındı. Büyük ölçüde yapısal bütünlüğünü koruduğu ve kanat açıklığının yaklaşık 4 metre olduğu belirlen",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -609,21 +610,21 @@
     "2026-12-28": {
       "reels": 10,
       "posts": 7,
-      "stories": 11,
+      "stories": 12,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-28T20:46:36.745574+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Sözcü",
-  "last_category": "EKONOMİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -700,7 +701,7 @@
     "0815": 1798445810.9473898,
     "breaking-18": 1798480916.6239247,
     "0830": 1798446686.4458797,
-    "1815": 1798395377.769407,
+    "1815": 1798481787.4539518,
     "0930": 1798450324.9979622,
     "0945": 1798451252.892306,
     "breaking-20": 1798401718.4137697,
@@ -1026,6 +1027,10 @@
       [
         1798480535.0,
         "feed"
+      ],
+      [
+        1798482210.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1186,12 +1191,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Z kuşağı haftada dört veya beş gün ofise giderken şirketler beklentileri karşılamıyor",
-      "s": "Z kuşağı çalışanların yarısından fazlası haftada dört veya beş gün ofiste zaman geçiriyor. Şirketlerin oyun odaları ve spor salonları gibi sunduğu imkanlar gençlerin asıl beklentilerini karşılamakta yetersiz kalıyor. İşverenler genç çalışan",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-27",
       "t": "Eksi 20 derecede buzu kırıp hasat ediyorlar: O ilden dünyaya ihraç ediliyor",
@@ -1534,6 +1533,13 @@
       "s": "Nijerya hükümeti, akaryakıt tüketimini çeşitlendirmek ve petrol bağımlılığını azaltmak amacıyla başkent Abuja ile Lagos'ta belirlenen dört istasyonda E10 adı verilen yeni benzini satışa sundu. Yüzde 90 benzin ve yüzde 10 etanolden oluşan bu",
       "c": "EKONOMİ",
       "src": "Sözcü"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Sakarya sahilinde İHA bulundu: Sırrı Ankara’da çözülecek",
+      "s": "Sakarya'nın Kocaali ilçesinde kıyıya vuran insansız hava aracı (İHA), vatandaşların ihbarı üzerine Sahil Güvenlik ekiplerince incelemeye alındı. Büyük ölçüde yapısal bütünlüğünü koruduğu ve kanat açıklığının yaklaşık 4 metre olduğu belirlen",
+      "c": "GÜNDEM",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1573,7 +1579,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 194,
+      "publish": 199,
       "other": 28
     }
   },
@@ -1814,8 +1820,8 @@
       "s:Dünya": 3,
       "g:ekonomi": 5,
       "s:Sabah": 2,
-      "g:hükümete yakın": 5,
-      "s:Yeni Şafak": 3,
+      "g:hükümete yakın": 6,
+      "s:Yeni Şafak": 4,
       "s:Bloomberg HT": 1,
       "s:Anadolu Ajansı": 3,
       "g:kamu": 5,
@@ -2616,7 +2622,7 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 36,
+        "onay": 37,
         "engel": 8,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
@@ -2624,7 +2630,7 @@
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1,
           "try_video_special_reel|1. THY, KKTC uçuşlarında 1199 liradan başlayan bilet kamp": 1
         },
-        "ikinci": 26
+        "ikinci": 27
       }
     },
     "yayinlar": [
@@ -2807,6 +2813,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "Yeni nesil benzin satışa çıktı: Araçlarda altı ay boyunca denenecek"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": "Sakarya sahilinde İHA bulundu: Sırrı Ankara’da çözülecek"
       }
     ],
     "listeler": [],
