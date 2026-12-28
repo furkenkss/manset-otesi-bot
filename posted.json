@@ -375,16 +375,10 @@
     "https://www.dunya.com/ekonomi/rekabet-kurumu-yapay-zeka-devlerini-radarina-aldi-googlea-6-sorusturma-haberi-852414",
     "https://www.trthaber.com/haber/ekonomi/yeni-yilda-bircok-duzenleme-devreye-girecek-968115.html",
     "https://www.aa.com.tr/tr/bilim-teknoloji/tayfun-fuze-ailesinin-blok-2-versiyonuyla-coklu-vurus-gucu-test-edildi/4173165",
-    "https://www.trthaber.com/haber/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor-968123.html"
+    "https://www.trthaber.com/haber/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor-968123.html",
+    "https://www.yenisafak.com/gundem/cumhurbaskani-erdogan-saglikta-dunyanin-bircok-gelismis-ulkesinden-fersah-fersah-ilerideyiz-4886651"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Sabah",
-      "title": "Küba lideri Diaz-Canel'den ABD'nin olası müdahalesine ilişkin açıklama: Tehditlerin farkındayız",
-      "sum": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin ada yakınlarında konuşlanması ve olası askeri müdahale tehditlerinin farkında olduklarını belirterek buna karşı hazırlık yaptıklarını söyledi. Gıda ve ilaç kıtlığı yaşayan ülkede ekonomiyi güçl",
-      "d": "2026-12-27"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -521,6 +515,13 @@
       "title": "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor",
       "sum": "Türkiye'nin su ürünleri üretimindeki büyüme, balık yemi üretim kapasitelerini artırarak sektörü ihracatçı konuma getirdi. Ege İhracatçı Birlikleri Koordinatör Başkanı Muhammet Öztürk, balık yemi ihracatının geçen yılın ocak-kasım döneminde ",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Cumhurbaşkanı Erdoğan: Sağlıkta dünyanın birçok gelişmiş ülkesinden fersah fersah ilerideyiz",
+      "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, Ankara Havalimanı'ndaki 600 Ambulans ve UMKE Araçlarının Sağlık Hizmetine Alım Töreni'nde konuştu. Sağlık hizmetlerinin vatandaşlara tamamen ücretsiz sunulduğunu vurgulayan Erdoğan, 2027 yılında yerli hel",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -592,21 +593,21 @@
     "2026-12-28": {
       "reels": 4,
       "posts": 4,
-      "stories": 5,
+      "stories": 6,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-28T12:47:32.890201+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "EKONOMİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -663,7 +664,7 @@
     "2105": 1798405569.9230034,
     "breaking-04": 1798430543.2987368,
     "0620": 1798438899.2037227,
-    "1045": 1798368378.1019123,
+    "1045": 1798454782.0206149,
     "1100": 1798369319.2179022,
     "1115": 1798370158.5410926,
     "1145": 1798371975.7309036,
@@ -707,10 +708,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798282417.9,
-        "story"
-      ],
       [
         1798283378.2,
         "feed"
@@ -1010,6 +1007,10 @@
       [
         1798451912.8,
         "feed"
+      ],
+      [
+        1798455358.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1020,7 +1021,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798448946.9,
+      "ts": 1798454781.3,
       "usage": 43,
       "total": 100
     },
@@ -1166,12 +1167,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "İddia: YENİ Parti kurmayları bazı bağımsız belediye başkanlarının partilerine katılacağını belirtti",
-      "s": "YENİ Parti kurmayları, bağımsız olan belediye başkanlarının bir kısmının YENİ Parti ile yola devam edeceğini belirtti. Gözler \"Bağımsız devam edeceğiz\" diyen Mansur Yavaş'ta çevrildi.",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-26",
       "t": "Van Muradiye’de okullara deprem tatili: Eğitime 4 gün ara verildi",
@@ -1499,6 +1494,13 @@
       "s": "Türkiye'nin su ürünleri üretimindeki büyüme, balık yemi üretim kapasitelerini artırarak sektörü ihracatçı konuma getirdi. Ege İhracatçı Birlikleri Koordinatör Başkanı Muhammet Öztürk, balık yemi ihracatının geçen yılın ocak-kasım döneminde",
       "c": "EKONOMİ",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Cumhurbaşkanı Erdoğan: Sağlıkta dünyanın birçok gelişmiş ülkesinden fersah fersah ilerideyiz",
+      "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, Ankara Havalimanı'ndaki 600 Ambulans ve UMKE Araçlarının Sağlık Hizmetine Alım Töreni'nde konuştu. Sağlık hizmetlerinin vatandaşlara tamamen ücretsiz sunulduğunu vurgulayan Erdoğan, 2027 yılında yerli hel",
+      "c": "GÜNDEM",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1538,8 +1540,8 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 112,
-      "other": 21
+      "publish": 117,
+      "other": 22
     }
   },
   "original_content": {
@@ -1779,8 +1781,8 @@
       "s:Dünya": 3,
       "g:ekonomi": 4,
       "s:Sabah": 1,
-      "g:hükümete yakın": 2,
-      "s:Yeni Şafak": 1,
+      "g:hükümete yakın": 3,
+      "s:Yeni Şafak": 2,
       "s:Bloomberg HT": 1,
       "s:Anadolu Ajansı": 1,
       "g:kamu": 2,
@@ -2470,14 +2472,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 21,
+        "onay": 22,
         "engel": 6,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 9
+        "ikinci": 10
       }
     },
     "yayinlar": [
@@ -2585,6 +2587,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": "Cumhurbaşkanı Erdoğan: Sağlıkta dünyanın birçok gelişmiş ülkesinden fersah fersah ilerideyiz"
       }
     ],
     "listeler": [],
