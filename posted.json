@@ -390,16 +390,11 @@
     "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-dususle-basladi-haberi-940177",
     "https://www.trthaber.com/haber/ekonomi/thyden-avantajli-bilet-kampanyasi-968148.html",
     "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html",
-    "https://www.cumhuriyet.com.tr/turkiye/disisleri-bakanligi-ndan-abd-nin-kuba-ya-saldirisina-iliskin-aciklama-2568764"
+    "https://www.cumhuriyet.com.tr/turkiye/disisleri-bakanligi-ndan-abd-nin-kuba-ya-saldirisina-iliskin-aciklama-2568764",
+    "https://www.ekonomim.com/ekonomi/alaattin-aktastan-2027-dolar-tahmini-merkez-bankasi-buna-izin-vermeyecektir-haberi-940307",
+    "https://www.sozcu.com.tr/yeni-nesil-benzin-satisa-cikti-araclarda-alti-ay-boyunca-denenecek-p394439"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "SPK'dan 4 fon için yeni karar: 31 Aralık'a kadar ödeme yapılacak",
-      "sum": "Sermaye Piyasası Kurulu (SPK), tasfiye sürecinde bulunan bazı yatırım fonları için yeni kararlar açıkladı. Tasfiye kapsamındaki 123 fonda bugüne kadar yüz binlerce yatırımcıya toplam 199,5 milyar lira ödeme yapıldı.",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "NTV",
@@ -536,6 +531,13 @@
       "title": "Dışişleri Bakanlığı'ndan ABD'nin Küba'ya saldırısına ilişkin açıklama",
       "sum": "Dışişleri Bakanlığı, ABD'nin Küba'ya saldırısının ardından yazılı bir açıklama yaparak gelişmeleri yakından takip ettiklerini duyurdu. Açıklamada \"Türkiye, bölgesel istikrarın korunmasına ve Küba halkının huzur ve esenliğine önem atfetmekte",
       "d": "2026-12-28"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Sözcü",
+      "title": "Yeni nesil benzin satışa çıktı: Araçlarda altı ay boyunca denenecek",
+      "sum": "Nijerya hükümeti, akaryakıt tüketimini çeşitlendirmek ve petrol bağımlılığını azaltmak amacıyla başkent Abuja ile Lagos'ta belirlenen dört istasyonda E10 adı verilen yeni benzini satışa sundu. Yüzde 90 benzin ve yüzde 10 etanolden oluşan bu",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -605,23 +607,23 @@
       "originals": 1
     },
     "2026-12-28": {
-      "reels": 9,
+      "reels": 10,
       "posts": 7,
       "stories": 11,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-28T19:31:13.981666+03:00",
+  "last_post_iso": "2026-12-28T20:46:36.745574+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Sözcü",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -694,7 +696,7 @@
     "1630": 1798475473.9829526,
     "0700": 1798441276.5533514,
     "1700": 1798477358.8620586,
-    "1745": 1798393550.3344085,
+    "1745": 1798479997.234006,
     "0815": 1798445810.9473898,
     "breaking-18": 1798394530.7303894,
     "0830": 1798446686.4458797,
@@ -721,10 +723,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798307623.7,
-        "feed"
-      ],
       [
         1798309514.1,
         "story"
@@ -1024,6 +1022,10 @@
       [
         1798477823.1,
         "story"
+      ],
+      [
+        1798480535.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1034,7 +1036,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798476324.0,
+      "ts": 1798479996.7,
       "usage": 42,
       "total": 100
     },
@@ -1151,16 +1153,20 @@
       [
         1798476091.9,
         "ticaret bakanlığından avmlere ibadet genelgesi"
+      ],
+      [
+        1798480535.0,
+        "yeni nesil benzin satışa çıktı: araçlarda altı ay boyunca denenecek"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1180,12 +1186,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Okul saldırılarına karşı yeni plan: Öğrencilere 3 aşamalı takip sistemi geliyor",
-      "s": "Meclis Araştırma Komisyonu'nun hazırladığı okul saldırılarını önlemeye yönelik taslak raporda sona gelindi. Raporda öğrenciler için öğretmen, psikolojik danışman ve çocuk psikiyatristinden oluşan üç aşamalı takip sistemi kurulması planlanıy",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-27",
       "t": "Z kuşağı haftada dört veya beş gün ofise giderken şirketler beklentileri karşılamıyor",
@@ -1527,6 +1527,13 @@
       "s": "Dışişleri Bakanlığı, ABD'nin Küba'ya saldırısının ardından yazılı bir açıklama yaparak gelişmeleri yakından takip ettiklerini duyurdu. Açıklamada \"Türkiye, bölgesel istikrarın korunmasına ve Küba halkının huzur ve esenliğine önem atfetmekte",
       "c": "GÜNDEM",
       "src": "Cumhuriyet"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Yeni nesil benzin satışa çıktı: Araçlarda altı ay boyunca denenecek",
+      "s": "Nijerya hükümeti, akaryakıt tüketimini çeşitlendirmek ve petrol bağımlılığını azaltmak amacıyla başkent Abuja ile Lagos'ta belirlenen dört istasyonda E10 adı verilen yeni benzini satışa sundu. Yüzde 90 benzin ve yüzde 10 etanolden oluşan bu",
+      "c": "EKONOMİ",
+      "src": "Sözcü"
     }
   ],
   "meta_api_calls": {
@@ -1566,8 +1573,8 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 189,
-      "other": 27
+      "publish": 194,
+      "other": 28
     }
   },
   "original_content": {
@@ -1802,8 +1809,8 @@
     "2026-12-28": {
       "s:NTV": 3,
       "g:ana akım": 5,
-      "s:Sözcü": 1,
-      "g:muhalif": 5,
+      "s:Sözcü": 2,
+      "g:muhalif": 6,
       "s:Dünya": 3,
       "g:ekonomi": 5,
       "s:Sabah": 2,
@@ -2471,6 +2478,26 @@
       "author": "Pexels",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-28T17:55:45Z",
+      "context": "Yeni nesil benzin satışa çıktı: Araçlarda altı ay boyunca denenecek",
+      "provider": "pixabay",
+      "id": "177404",
+      "page_url": "https://pixabay.com/videos/id-177404/",
+      "author": "blackmarketmusic",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-28T17:55:45Z",
+      "context": "Yeni nesil benzin satışa çıktı: Araçlarda altı ay boyunca denenecek",
+      "provider": "pixabay",
+      "id": "28544",
+      "page_url": "https://pixabay.com/videos/id-28544/",
+      "author": "wowfactorfilms",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2534,7 +2561,9 @@
     "pixabay:78440",
     "pixabay:201404",
     "pixabay:20763",
-    "pixabay:3576"
+    "pixabay:3576",
+    "pixabay:177404",
+    "pixabay:28544"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2587,14 +2616,15 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 35,
-        "engel": 7,
+        "onay": 36,
+        "engel": 8,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
-          "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
+          "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1,
+          "try_video_special_reel|1. THY, KKTC uçuşlarında 1199 liradan başlayan bilet kamp": 1
         },
-        "ikinci": 24
+        "ikinci": 26
       }
     },
     "yayinlar": [
@@ -2772,6 +2802,11 @@
         "gun": "2026-12-28",
         "grup": "story",
         "baslik": "Dışişleri Bakanlığı'ndan ABD'nin Küba'ya saldırısına ilişkin açıklama"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Yeni nesil benzin satışa çıktı: Araçlarda altı ay boyunca denenecek"
       }
     ],
     "listeler": [],
@@ -2902,10 +2937,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798307648.8,
-        "ok"
-      ],
-      [
         1798312214.2,
         "ok"
       ],
@@ -3035,6 +3066,10 @@
       ],
       [
         1798476105.9,
+        "ok"
+      ],
+      [
+        1798480554.7,
         "ok"
       ]
     ],
