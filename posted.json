@@ -396,16 +396,10 @@
     "https://www.yenisafak.com/gundem/sakarya-sahilinde-iha-bulundu-sirri-ankarada-cozulecek-4886747",
     "https://www.aa.com.tr/tr/ekonomi/thyden-kktc-seferlerinde-avantajli-bilet-kampanyasi/4173548",
     "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-968158.html",
-    "https://www.donanimhaber.com/nvidia-oncu-yapay-zeka-modellerinde-de-liderlik-hedefliyor--214769"
+    "https://www.donanimhaber.com/nvidia-oncu-yapay-zeka-modellerinde-de-liderlik-hedefliyor--214769",
+    "https://www.hurriyet.com.tr/gundem/hakkari-ve-yuksekovada-egitime-kar-engeli-okullar-tatil-edildi-43430061"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "TRT Haber",
-      "title": "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor",
-      "sum": "Türkiye'nin su ürünleri üretimindeki büyüme, balık yemi üretim kapasitelerini artırarak sektörü ihracatçı konuma getirdi. Ege İhracatçı Birlikleri Koordinatör Başkanı Muhammet Öztürk, balık yemi ihracatının geçen yılın ocak-kasım döneminde ",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -543,6 +537,13 @@
       "title": "Nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor",
       "sum": "Nvidia CEO'su Jensen Huang, şirketin yalnızca yapay zeka donanımları üreten bir firma olmaktan çıkıp öncü modeller geliştiren bir yapıya dönüşeceğini açıkladı. Huang, \"Nvidia, öncü yapay zeka modelleri geliştiren bir şirket olacak; yalnızca",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "Hakkari ve Van'da eğitime kar engeli…. Bazı okullar tatil edildi",
+      "sum": "Hakkari merkez ile Yüksekova ve Van'ın Başkale ilçelerinde etkili olan yoğun kar yağışı, buzlanma ve don riski nedeniyle 29 Aralık 2026 Salı günü eğitime 1 gün süreyle ara verildi. Hakkari merkez ve Yüksekova'da tüm resmi ve özel okullar il",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -616,19 +617,25 @@
       "posts": 7,
       "stories": 13,
       "breaking": 4
+    },
+    "2026-12-29": {
+      "reels": 0,
+      "posts": 0,
+      "stories": 1,
+      "breaking": 1
     }
   },
   "last_post_iso": "2026-12-28T23:46:21.475006+03:00",
-  "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "DonanımHaber",
-  "last_category": "TEKNOLOJİ",
+  "last_breaking_iso": "2026-12-29T00:06:42.503846+03:00",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
     "GÜNDEM",
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -670,9 +677,10 @@
     "2026-12-28": [
       "markets_open",
       "top5_morning"
-    ]
+    ],
+    "2026-12-29": []
   },
-  "token_check_date": "2026-12-28",
+  "token_check_date": "2026-12-29",
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
@@ -682,7 +690,7 @@
     "1930": 1798486308.5513453,
     "2010": 1798488699.3866713,
     "2045": 1798490781.4767258,
-    "2105": 1798405569.9230034,
+    "2105": 1798492003.2737896,
     "breaking-04": 1798430543.2987368,
     "0620": 1798438899.2037227,
     "1045": 1798454782.0206149,
@@ -728,10 +736,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798319596.1,
-        "story"
-      ],
       [
         1798320213.8,
         "story"
@@ -1031,6 +1035,10 @@
       [
         1798491194.5,
         "feed"
+      ],
+      [
+        1798492582.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1041,7 +1049,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798488147.5,
+      "ts": 1798492002.8,
       "usage": 40,
       "total": 100
     },
@@ -1187,13 +1195,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "TOKİ Kahramanmaraş kura sonuçları isim listesi 2026: Dulkadiroğlu, Onikişubat, Elbistan, Pazarcık, Nurhak, Göksun, Afşin konut belirleme kurası isim sorgulama ekranı",
-      "s": "Toplam 7 bin 664 hak sahibinin daire yerlerinin belirleneceği kura çekilişi 28 Aralık 2026 Pazartesi günü saat 13.30'da gerçekleştiriliyor ve TOKİ'nin YouTube hesabından canlı yayınlanıyor. Hak sahipleri gayrimenkul satış sözleşmelerini ilç",
-      "c": "EKONOMİ",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-27",
       "t": "Eskipazar Belediye Başkanı Serkan Civa: Bu da geçer yahu",
@@ -1536,6 +1537,13 @@
       "s": "Nvidia CEO'su Jensen Huang, şirketin yalnızca yapay zeka donanımları üreten bir firma olmaktan çıkıp öncü modeller geliştiren bir yapıya dönüşeceğini açıkladı. Huang, \"Nvidia, öncü yapay zeka modelleri geliştiren bir şirket olacak; yalnızca",
       "c": "TEKNOLOJİ",
       "src": "DonanımHaber"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Hakkari ve Van'da eğitime kar engeli…. Bazı okullar tatil edildi",
+      "s": "Hakkari merkez ile Yüksekova ve Van'ın Başkale ilçelerinde etkili olan yoğun kar yağışı, buzlanma ve don riski nedeniyle 29 Aralık 2026 Salı günü eğitime 1 gün süreyle ara verildi. Hakkari merkez ve Yüksekova'da tüm resmi ve özel okullar il",
+      "c": "GÜNDEM",
+      "src": "Hürriyet"
     }
   ],
   "meta_api_calls": {
@@ -1577,6 +1585,10 @@
     "2026-12-28": {
       "publish": 216,
       "other": 30
+    },
+    "2026-12-29": {
+      "publish": 5,
+      "other": 2
     }
   },
   "original_content": {
@@ -1763,31 +1775,8 @@
       "followers_delta": 76
     }
   },
-  "channel_summary_sent": "2026-12-27",
+  "channel_summary_sent": "2026-12-28",
   "source_mix": {
-    "2026-12-26": {
-      "s:Ekonomim": 3,
-      "g:ekonomi": 5,
-      "s:TRT Haber": 2,
-      "g:kamu": 6,
-      "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 5,
-      "s:Dünya": 1,
-      "s:Bloomberg HT": 1,
-      "s:CNN Türk": 2,
-      "g:ana akım": 6,
-      "s:Anadolu Ajansı": 4,
-      "s:Milliyet": 1,
-      "s:Cumhuriyet": 3,
-      "g:muhalif": 5,
-      "s:Sabah": 2,
-      "s:Hürriyet": 2,
-      "s:ShiftDelete": 1,
-      "s:DonanımHaber": 1,
-      "s:Medyascope": 1,
-      "s:Diken": 1,
-      "s:Euronews Türkçe": 1
-    },
     "2026-12-27": {
       "s:NTV": 3,
       "g:ana akım": 10,
@@ -1828,6 +1817,10 @@
       "s:Euronews Türkçe": 1,
       "s:Ekonomim": 1,
       "s:DonanımHaber": 1
+    },
+    "2026-12-29": {
+      "s:Hürriyet": 1,
+      "g:ana akım": 1
     }
   },
   "video_specials": {
@@ -2651,208 +2644,16 @@
           "try_video_special_reel|Son 24 saatte 7 deprem": 1
         },
         "ikinci": 30
+      },
+      "2026-12-29": {
+        "onay": 1
       }
     },
     "yayinlar": [
       {
-        "gun": "2026-12-28",
+        "gun": "2026-12-29",
         "grup": "story",
-        "baslik": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": "Eğitime kar engeli: 5 ilçede okullar tatil"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Eğitime kar engeli: 5 ilçede okullar tatil"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "28 Aralık güncel kur: Dolar 51,66 TL, euro 55,25 TL"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Ege Denizi - [159.00 km] Datça (Muğla): 4,5 büyüklüğünde deprem"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": "Petrol fiyatlarında savaş ve arz fazlası ikilemi"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Petrol fiyatlarında savaş ve arz fazlası ikilemi"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "PİYASALAR AÇILIŞ ÖZETİ"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": "Van'da 4,4 büyüklüğünde deprem"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Van'da 4,4 büyüklüğünde deprem"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "KPSS'den 70 almak yetiyor. Cumhurbaşkanlığı 38 personel alacak"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "28.12.2026"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": "SPK'dan 4 fon için yeni karar: 31 Aralık'a kadar ödeme yapılacak"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Sınırın sıfır noktasında -20 derecede vatan nöbeti. Hudut kartalları geçit vermiyor"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": "İddia: Axios: Trump çip yasasının 3. Dünya Savaşı'nı tetikleyebileceğinden endişeli"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "İddia: Axios: Trump çip yasasının 3. Dünya Savaşı'nı tetikleyebileceğinden endişeli"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Rekabet Kurumu yapay zeka devlerini radarına aldı: Google'a 6 soruşturma"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": "TAYFUN füze ailesinin Blok-2 versiyonuyla çoklu vuruş gücü test edildi"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": "Cumhurbaşkanı Erdoğan: Sağlıkta dünyanın birçok gelişmiş ülkesinden fersah fersah ilerideyiz"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, 2027 yılı emekli zammı tahminlerini açıkladı"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Ege Denizi - [173.73 km] Datça (Muğla): 4,6 büyüklüğünde deprem"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": "Oyuncaktaki ses kayıt cihazı kreşteki eziyeti ortaya çıkardı: 5 sanığa hapis"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Yılmaz başkanlığında toplandı"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": "Kontrolden çıkan kentsel dönüşüm: Bina E-5'e çöktü"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Cumhurbaşkanı adayı Lisnard'dan Fransa'daki MHP bağlantılı ülkücü etkinliğe tepki"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Otel saunasında korkutan yangın: 1 kişi yaralandı"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Türkiye'nin yerli haberleşme uydusu Türksat 6A görevinde iki yılı geride bıraktı"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": "Borsa günü düşüşle kapattı"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Ticaret Bakanlığından AVMlere ibadet genelgesi"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": "Dışişleri Bakanlığı'ndan ABD'nin Küba'ya saldırısına ilişkin açıklama"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Yeni nesil benzin satışa çıktı: Araçlarda altı ay boyunca denenecek"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": "Sakarya sahilinde İHA bulundu: Sırrı Ankara’da çözülecek"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "1. Yeni nesil benzin E10 altı ay boyunca araçlarda denenecek. Yakıtın etiket fiyatı veya maliyetine ilişkin herhangi bir bilgi metinde yer a"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "story",
-        "baslik": "Borsa İstanbul'da standart altının kilogram fiyatı 6 milyon 20 bin liraya geriledi"
-      },
-      {
-        "gun": "2026-12-28",
-        "grup": "akis",
-        "baslik": "Nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor"
+        "baslik": "Hakkari ve Van'da eğitime kar engeli…. Bazı okullar tatil edildi"
       }
     ],
     "listeler": [],
