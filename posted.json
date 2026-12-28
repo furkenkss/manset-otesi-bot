@@ -371,14 +371,6 @@
   ],
   "today_items": [
     {
-      "category": "EKONOMİ",
-      "source": "Anadolu Ajansı",
-      "title": "Kalkınma Yolu Projesi ile gıda işleme, ambalaj ve soğuk zincir alanlarında ortak yatırımlar bekleniyor",
-      "title_orig": "Kalkınma Yolu Projesi ile Türkiye ve Körfez ülkeleri arasında ortak yatırımlar bekleniyor",
-      "sum": "Prof. Dr. Arzu Al, Kalkınma Yolu Projesi sayesinde gıda işleme, ambalaj ve soğuk zincir alanlarında ortak yatırımlar beklendiğini söyledi. Türkiye üzerinden yapılacak ticaretin Türkiye'ye, Körfez'e ve Avrupa'ya yüksek fayda sağlayacağı beli",
-      "d": "2026-12-27"
-    },
-    {
       "category": "GÜNDEM",
       "source": "Sözcü",
       "title": "Sosyal medya fenomeni Z.A. müstehcen paylaşımları nedeniyle adli kontrol şartıyla serbest bırakıldı",
@@ -593,8 +585,8 @@
     },
     "2026-12-28": {
       "reels": 2,
-      "posts": 2,
-      "stories": 2,
+      "posts": 3,
+      "stories": 3,
       "breaking": 3
     }
   },
@@ -648,7 +640,8 @@
       "original_pm"
     ],
     "2026-12-28": [
-      "markets_open"
+      "markets_open",
+      "top5_morning"
     ]
   },
   "token_check_date": "2026-12-28",
@@ -697,7 +690,7 @@
     "breaking-12": 1798372917.9482763,
     "breaking-14": 1798380133.4330394,
     "1715": 1798391788.6021738,
-    "0730": 1798356730.0971665,
+    "0730": 1798443133.8439727,
     "0900": 1798362125.7856143,
     "1840": 1798396889.9710886,
     "breaking-17": 1798304885.6863167,
@@ -707,10 +700,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798270629.2,
-        "feed"
-      ],
       [
         1798273265.4,
         "story"
@@ -998,6 +987,14 @@
       [
         1798442249.0,
         "feed"
+      ],
+      [
+        1798443886.7,
+        "feed"
+      ],
+      [
+        1798444020.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1030,14 +1027,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798355350.7,
-        "ekonomistlerin 2026 ve 2027 yıl sonu enflasyon ile dolar/tl beklentileri açıklandı"
-      ],
-      [
-        1798357230.6,
-        "sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı"
-      ],
       [
         1798360726.8,
         "okul saldırılarına karşı yeni plan: öğrencilere 3 aşamalı takip sistemi geliyor"
@@ -1125,6 +1114,10 @@
       [
         1798442249.0,
         "kpss'den 70 almak yetiyor. cumhurbaşkanlığı 38 personel alacak"
+      ],
+      [
+        1798443886.7,
+        "28.12.2026"
       ]
     ],
     "recent_variants": {
@@ -1154,12 +1147,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Kemal Kılıçdaroğlu’ndan Özgür Özel’e arınma mesajı: İradeyi satın alanlar partiden tasfiye edilecek",
-      "s": "Mutlak butlan davası sonrası görevine iade edilen CHP Genel Başkanı Kemal Kılıçdaroğlu, Adana İl Başkanlığı'ndaki toplantıda açıklamalarda bulundu. Kılıçdaroğlu, partinin kirliliklerden arınması gerektiğini belirterek iradeyi satın alan güç",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-26",
       "t": "GKRY'deki Ağrotur Hava Üssü'nde bulunan Türk vakıf arazileri belirlendi",
@@ -1526,7 +1513,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 60,
+      "publish": 72,
       "other": 19
     }
   },
@@ -2420,7 +2407,7 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 12,
+        "onay": 14,
         "engel": 4,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
@@ -2488,6 +2475,16 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "KPSS'den 70 almak yetiyor. Cumhurbaşkanlığı 38 personel alacak"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "28.12.2026"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": ""
       }
     ],
     "listeler": [],
@@ -2591,6 +2588,11 @@
       "17940670260413930",
       "18002468496057342",
       1798441625.5
+    ],
+    [
+      "18085179665401761",
+      "17954163987360105",
+      1798444020.4
     ]
   ],
   "piyasa_deneme": [
