@@ -386,16 +386,10 @@
     "https://www.cumhuriyet.com.tr/turkiye/otel-saunasinda-korkutan-yangin-1-kisi-yaralandi-2568728",
     "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661",
     "https://www.yenisafak.com/video/teknoloji/turkiyenin-uzaydaki-gururu-turksat-6a-iki-yilda-dunyanin-cevresinde-732-tur-atti-55-milyar-nufusa-ulasiyor-4886658",
-    "https://www.sabah.com.tr/gundem/2026/12/28/16-ilde-siber-suclarla-mucadele-operasyonu-114-supheli-yakalandi"
+    "https://www.sabah.com.tr/gundem/2026/12/28/16-ilde-siber-suclarla-mucadele-operasyonu-114-supheli-yakalandi",
+    "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-dususle-basladi-haberi-940177"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Petrol fiyatlarında savaş ve arz fazlası ikilemi",
-      "sum": "Brent petrolün varil fiyatı, küresel arz fazlası beklentileri nedeniyle 90 doların altına düştü. ABD-İran arasındaki gerilim ve Hürmüz Boğazı'ndaki ticari gemilere yönelik saldırılar arz endişelerini artırsa da, piyasadaki arz fazlası fiyat",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "NTV",
@@ -533,6 +527,13 @@
       "title_orig": "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı!",
       "sum": "İçişleri Bakanlığı tarafından son 5 günde 16 il merkezli siber suç operasyonları düzenlendi. Yasa dışı bahis, nitelikli dolandırıcılık ve çocuk müstehcenliği gibi suçlara yönelik bu operasyonlarda 114 şüpheli yakalandı. Gözaltına alınan şüp",
       "d": "2026-12-28"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Borsa günü düşüşle kapattı",
+      "sum": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,27 değer kaybederek 11.043,34 puandan tamamladı.",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -604,21 +605,21 @@
     "2026-12-28": {
       "reels": 8,
       "posts": 7,
-      "stories": 9,
+      "stories": 10,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-28T18:32:01.765764+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Sabah",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
@@ -686,7 +687,7 @@
     "1345": 1798465550.1859848,
     "1415": 1798467411.0041497,
     "1500": 1798470078.7089431,
-    "1545": 1798386478.6386938,
+    "1545": 1798472794.0707417,
     "breaking-16": 1798387313.0326161,
     "1630": 1798389068.6553116,
     "0700": 1798441276.5533514,
@@ -719,10 +720,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798300397.7,
-        "story"
-      ],
       [
         1798303191.1,
         "feed"
@@ -1022,6 +1019,10 @@
       [
         1798472659.2,
         "feed"
+      ],
+      [
+        1798473481.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1178,12 +1179,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Sağanak, kuvvetli rüzgar ve kar geliyor: 5 ile sarı kodlu uyarı",
-      "s": "Meteoroloji Genel Müdürlüğü, Antalya, Burdur, Isparta, Mersin ve Muğla illeri için sarı kodlu uyarı yayınladı. Muğla ve Antalya çevrelerinde yerel kuvvetli yağış, Marmara'nın batısı ile Doğu Karadeniz'in iç kesimlerinde ise 40-60 km/saat hı",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-27",
       "t": "Bakan Kurum duyurdu: Van'da hasar tespit çalışmaları tamamlandı",
@@ -1522,6 +1517,13 @@
       "s": "İçişleri Bakanlığı tarafından son 5 günde 16 il merkezli siber suç operasyonları düzenlendi. Yasa dışı bahis, nitelikli dolandırıcılık ve çocuk müstehcenliği gibi suçlara yönelik bu operasyonlarda 114 şüpheli yakalandı. Gözaltına alınan şüp",
       "c": "GÜNDEM",
       "src": "Sabah"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Borsa günü düşüşle kapattı",
+      "s": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,27 değer kaybederek 11.043,34 puandan tamamladı.",
+      "c": "EKONOMİ",
+      "src": "Ekonomim"
     }
   ],
   "meta_api_calls": {
@@ -1561,7 +1563,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 173,
+      "publish": 179,
       "other": 26
     }
   },
@@ -1800,7 +1802,7 @@
       "s:Sözcü": 1,
       "g:muhalif": 4,
       "s:Dünya": 3,
-      "g:ekonomi": 4,
+      "g:ekonomi": 5,
       "s:Sabah": 2,
       "g:hükümete yakın": 5,
       "s:Yeni Şafak": 3,
@@ -1811,7 +1813,8 @@
       "s:Cumhuriyet": 2,
       "s:Hürriyet": 1,
       "s:Diken": 1,
-      "s:Euronews Türkçe": 1
+      "s:Euronews Türkçe": 1,
+      "s:Ekonomim": 1
     }
   },
   "video_specials": {
@@ -2581,14 +2584,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 32,
+        "onay": 33,
         "engel": 7,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 21
+        "ikinci": 22
       }
     },
     "yayinlar": [
@@ -2751,6 +2754,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": "Borsa günü düşüşle kapattı"
       }
     ],
     "listeler": [],
