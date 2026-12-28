@@ -379,16 +379,10 @@
     "https://www.yenisafak.com/gundem/cumhurbaskani-erdogan-saglikta-dunyanin-bircok-gelismis-ulkesinden-fersah-fersah-ilerideyiz-4886651",
     "https://www.yenisafak.com/gundem/sapanca-golunde-3-yil-sonra-bir-ilk-20-santim-kaldi-4886666",
     "https://www.cumhuriyet.com.tr/ekonomi/2027-emekli-zammi-ne-kadar-olacak-prof-dr-aziz-celik-tahminlerini-acikladi-2568645",
-    "https://www.hurriyet.com.tr/gundem/oyuncaktaki-ses-kayit-cihazi-kresteki-eziyeti-ortaya-cikardi-5-saniga-hapis-43429712"
+    "https://www.hurriyet.com.tr/gundem/oyuncaktaki-ses-kayit-cihazi-kresteki-eziyeti-ortaya-cikardi-5-saniga-hapis-43429712",
+    "https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/4172914"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "NTV",
-      "title": "Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''",
-      "sum": "Nobel ödüllü bilgisayar bilimci Geoffrey Hinton, yapay zekanın insan zekasını aşması durumunda kontrolü tamamen ele geçirebileceği uyarısında bulundu. Amerikan ABC News kanalına konuk olan Hinton, yapay zekanın siber saldırılar, biyolojik t",
-      "d": "2026-12-27"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "NTV",
@@ -525,6 +519,13 @@
       "title": "Oyuncaktaki ses kayıt cihazı kreşteki eziyeti ortaya çıkardı: 5 sanığa hapis",
       "sum": "Mersin'de bir annenin kızının oyuncağına yerleştirdiği ses kayıt cihazıyla ortaya çıkan kreşteki şiddet ve kötü muamele olayına ilişkin dava sonuçlandı. Mersin 6'ncı Asliye Ceza Mahkemesi, kreş sahibi R.H.K.'yi 15 çocuğa yönelik eylemleri n",
       "d": "2026-12-28"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Yılmaz başkanlığında toplandı",
+      "sum": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında Cumhurbaşkanlığı Külliyesi'nde yılın son toplantısını gerçekleştirdi. Toplantının ardından yapılan açıklamada, küresel ekonomideki zorluklara ve jeopolitik ge",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -594,23 +595,23 @@
       "originals": 1
     },
     "2026-12-28": {
-      "reels": 5,
+      "reels": 6,
       "posts": 5,
       "stories": 7,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-28T14:15:50.398083+03:00",
+  "last_post_iso": "2026-12-28T15:31:04.315885+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -691,7 +692,7 @@
     "0930": 1798450324.9979622,
     "0945": 1798451252.892306,
     "breaking-20": 1798401718.4137697,
-    "1230": 1798374689.226675,
+    "1230": 1798461064.3172483,
     "breaking-22": 1798408910.0948586,
     "1530": 1798385502.3522954,
     "breaking-06": 1798437716.547856,
@@ -711,10 +712,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798288904.3,
-        "feed"
-      ],
       [
         1798290515.6,
         "story"
@@ -1014,6 +1011,10 @@
       [
         1798458834.9,
         "story"
+      ],
+      [
+        1798461837.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1046,14 +1047,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798370818.9,
-        "eskipazar belediye başkanı serkan civa: bu da geçer yahu"
-      ],
-      [
-        1798375172.0,
-        "kalkınma yolu projesi ile gıda işleme, ambalaj ve soğuk zincir alanlarında ortak yatırımlar bekleniyor"
-      ],
       [
         1798378834.8,
         "fransız rapçi tiakola’nın konseri faciaya dönüştü. en az 10 kişi hayatını kaybetti. çok sayıda yaralı var"
@@ -1145,16 +1138,20 @@
       [
         1798457067.6,
         "ege denizi - [173.73 km] datça (muğla): 4,6 büyüklüğünde deprem"
+      ],
+      [
+        1798461837.8,
+        "ekonomi koordinasyon kurulu, cumhurbaşkanı yardımcısı yılmaz başkanlığında toplandı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1174,12 +1171,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Ankara Emniyet Müdürü Yüksek, yılbaşı öncesi güvenlik uygulamalarını denetledi",
-      "s": "Ankara Emniyet Müdürü Maksut Yüksek, yılbaşı öncesi Çankaya ilçesinde gerçekleştirilen asayiş ve huzur uygulamalarını denetledi. Sahadaki incelemelerinin ardından Yüksek, 15 Temmuz Kızılay Milli İrade Meydanı başta olmak üzere kutlama yapıl",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-26",
       "t": "Torino'daki Molinette hastanesi: 18 yaşındaki gence kişiye özel titanyum çene takıldı",
@@ -1511,6 +1502,13 @@
       "s": "Mersin'de bir annenin kızının oyuncağına yerleştirdiği ses kayıt cihazıyla ortaya çıkan kreşteki şiddet ve kötü muamele olayına ilişkin dava sonuçlandı. Mersin 6'ncı Asliye Ceza Mahkemesi, kreş sahibi R.H.K.'yi 15 çocuğa yönelik eylemleri n",
       "c": "GÜNDEM",
       "src": "Hürriyet"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Yılmaz başkanlığında toplandı",
+      "s": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında Cumhurbaşkanlığı Külliyesi'nde yılın son toplantısını gerçekleştirdi. Toplantının ardından yapılan açıklamada, küresel ekonomideki zorluklara ve jeopolitik ge",
+      "c": "EKONOMİ",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1550,7 +1548,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 132,
+      "publish": 138,
       "other": 23
     }
   },
@@ -1794,8 +1792,8 @@
       "g:hükümete yakın": 3,
       "s:Yeni Şafak": 2,
       "s:Bloomberg HT": 1,
-      "s:Anadolu Ajansı": 1,
-      "g:kamu": 2,
+      "s:Anadolu Ajansı": 2,
+      "g:kamu": 3,
       "s:TRT Haber": 1,
       "s:Cumhuriyet": 1,
       "s:Hürriyet": 1
@@ -1839,7 +1837,8 @@
     "afad:739275",
     "afad:739280",
     "afad:739290",
-    "afad:739337"
+    "afad:739337",
+    "afad:739341"
   ],
   "media_licenses": [
     {
@@ -2401,6 +2400,16 @@
       "author": "Kathanhero",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-28T12:44:03Z",
+      "context": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Yılmaz başkanlığında toplandı",
+      "provider": "coverr",
+      "id": "DO8qJFv1YM",
+      "page_url": "https://coverr.co/videos/a-trader-making-a-call-with-his-smartphone-do8qjfv1ym",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
     }
   ],
   "video_clips_used": [
@@ -2459,7 +2468,8 @@
     "pixabay:44529",
     "pixabay:110879",
     "coverr:nojvsP2t9b",
-    "pixabay:80314"
+    "pixabay:80314",
+    "coverr:DO8qJFv1YM"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2512,14 +2522,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 25,
+        "onay": 26,
         "engel": 7,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 14
+        "ikinci": 15
       }
     },
     "yayinlar": [
@@ -2647,6 +2657,11 @@
         "gun": "2026-12-28",
         "grup": "story",
         "baslik": "Oyuncaktaki ses kayıt cihazı kreşteki eziyeti ortaya çıkardı: 5 sanığa hapis"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Yılmaz başkanlığında toplandı"
       }
     ],
     "listeler": [],
@@ -2681,14 +2696,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798370858.5,
-        "2251488705711897"
-      ],
-      [
-        1798375216.5,
-        "30950872764512762"
-      ],
-      [
         1798447212.8,
         "2393968024787622"
       ],
@@ -2707,6 +2714,10 @@
       [
         1798456375.1,
         "1777002510598228"
+      ],
+      [
+        1798461879.1,
+        "2459000724838689"
       ]
     ]
   },
@@ -2780,10 +2791,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798288930.8,
-        "ok"
-      ],
       [
         1798292297.3,
         "ok"
