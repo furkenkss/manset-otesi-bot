@@ -372,17 +372,11 @@
     "https://www.dunya.com/ekonomi/1-ocaktan-itibaren-her-sey-degisiyor-arac-kiralama-trafik-sigortasi-alisveris-haberi-852412",
     "https://www.ntv.com.tr/turkiye/galeri-sinirin-sifir-noktasinda-20-derecede-vatan-nobeti-hudut-kartallari-gecit-vermiyor-1757584",
     "https://www.bloomberght.com/axios-trump-cip-yasasinin-3-dunya-savasi-ni-tetikleyebileceginden-endiseli-3799038",
-    "https://www.dunya.com/ekonomi/rekabet-kurumu-yapay-zeka-devlerini-radarina-aldi-googlea-6-sorusturma-haberi-852414"
+    "https://www.dunya.com/ekonomi/rekabet-kurumu-yapay-zeka-devlerini-radarina-aldi-googlea-6-sorusturma-haberi-852414",
+    "https://www.trthaber.com/haber/ekonomi/yeni-yilda-bircok-duzenleme-devreye-girecek-968115.html",
+    "https://www.aa.com.tr/tr/bilim-teknoloji/tayfun-fuze-ailesinin-blok-2-versiyonuyla-coklu-vurus-gucu-test-edildi/4173165"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Türkiye Güreş Şampiyonası'nda kadınlar kategorisinde şampiyonlar belli oldu",
-      "title_orig": "Türkiye şampiyonu kadın güreşçiler belli oldu",
-      "sum": "Ankara'daki Sinan Şamil Sam Spor Salonu'nda düzenlenen Türkiye Güreş Şampiyonası'nın kadınlar kategorisi müsabakaları tamamlandı. İstanbul Büyükşehir Belediyespor kadınlar takım sıralamasında zirvede yer alırken, ASKİ Spor Kulübü grekoromen",
-      "d": "2026-12-27"
-    },
     {
       "category": "DÜNYA",
       "source": "TRT Haber",
@@ -519,6 +513,13 @@
       "title": "Rekabet Kurumu yapay zeka devlerini radarına aldı: Google'a 6 soruşturma",
       "sum": "Rekabet Kurumu Başkanı Birol Küle, yapay zeka pazarlarında rekabeti korumak için sektörün gelişmesini beklemeden harekete geçeceklerini belirtti. Küle, Google hakkında halihazırda 6 farklı soruşturmanın devam ettiğini duyurdu. Kurum, fiyat ",
       "d": "2026-12-28"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "TAYFUN füze ailesinin Blok-2 versiyonuyla çoklu vuruş gücü test edildi",
+      "sum": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, TAYFUN füze ailesinin Blok-2 versiyonuyla salvo atışlı kafile kabul testi yapıldığını ve çoklu vuruş kabiliyetinin sahada ispatlandığını açıkladı. Görgün, Blok-3'ün kafile kabul testini",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -590,21 +591,21 @@
     "2026-12-28": {
       "reels": 3,
       "posts": 4,
-      "stories": 4,
+      "stories": 5,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-28T12:09:06.863061+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Dünya",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -682,7 +683,7 @@
     "breaking-18": 1798394530.7303894,
     "0830": 1798446686.4458797,
     "1815": 1798395377.769407,
-    "0930": 1798363902.155207,
+    "0930": 1798450324.9979622,
     "0945": 1798364754.8076851,
     "breaking-20": 1798401718.4137697,
     "1230": 1798374689.226675,
@@ -705,10 +706,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798277959.8,
-        "story"
-      ],
       [
         1798278733.6,
         "feed"
@@ -1008,6 +1005,10 @@
       [
         1798449770.7,
         "feed"
+      ],
+      [
+        1798450998.3,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1164,12 +1165,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek",
-      "s": "Resmi Gazete'de yayımlanan kararla İzmir'deki kentsel dönüşüm projelerinde hak sahiplerine konut için 875 bin liraya kadar hibe ve 875 bin liraya kadar kredi desteği sağlanacak. İş yerleri için ise 437 bin 500'er lira hibe ve kredi imkanı s",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-26",
       "t": "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
@@ -1495,6 +1490,13 @@
       "s": "Rekabet Kurumu Başkanı Birol Küle, yapay zeka pazarlarında rekabeti korumak için sektörün gelişmesini beklemeden harekete geçeceklerini belirtti. Küle, Google hakkında halihazırda 6 farklı soruşturmanın devam ettiğini duyurdu. Kurum, fiyat",
       "c": "TEKNOLOJİ",
       "src": "Dünya"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "TAYFUN füze ailesinin Blok-2 versiyonuyla çoklu vuruş gücü test edildi",
+      "s": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, TAYFUN füze ailesinin Blok-2 versiyonuyla salvo atışlı kafile kabul testi yapıldığını ve çoklu vuruş kabiliyetinin sahada ispatlandığını açıkladı. Görgün, Blok-3'ün kafile kabul testini",
+      "c": "GÜNDEM",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1534,7 +1536,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 102,
+      "publish": 107,
       "other": 21
     }
   },
@@ -1777,7 +1779,9 @@
       "s:Sabah": 1,
       "g:hükümete yakın": 2,
       "s:Yeni Şafak": 1,
-      "s:Bloomberg HT": 1
+      "s:Bloomberg HT": 1,
+      "s:Anadolu Ajansı": 1,
+      "g:kamu": 1
     }
   },
   "video_specials": {
@@ -2441,14 +2445,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 19,
-        "engel": 5,
+        "onay": 20,
+        "engel": 6,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 6
+        "ikinci": 8
       }
     },
     "yayinlar": [
@@ -2546,6 +2550,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "Rekabet Kurumu yapay zeka devlerini radarına aldı: Google'a 6 soruşturma"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": "TAYFUN füze ailesinin Blok-2 versiyonuyla çoklu vuruş gücü test edildi"
       }
     ],
     "listeler": [],
