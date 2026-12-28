@@ -357,17 +357,12 @@
     "https://www.sozcu.com.tr/egitime-kar-engeli-5-ilcede-okullar-tatil-p394179",
     "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-28-aralik-2026-haberi-852384",
     "https://www.cnnturk.com/ekonomi/yapi-kredi-emekli-promosyonu-aralik-2026-yapi-kredi-emekli-promosyonu-ne-kadar-iste-2026-aralik-emekli-maaslarina-gore-yapi-kredi-3514342",
-    "https://www.dunya.com/finans/dolar/dolar-kac-tl-oldu-euro-ne-kadar-28-aralik-pazartesi-doviz-kurlari-haberi-852382"
+    "https://www.dunya.com/finans/dolar/dolar-kac-tl-oldu-euro-ne-kadar-28-aralik-pazartesi-doviz-kurlari-haberi-852382",
+    "https://www.cumhuriyet.com.tr/turkiye/ege-denizi-nde-gece-saatlerinde-deprem-hareketliligi-pes-pese-3-sarsinti-2568558",
+    "https://www.cnnturk.com/turkiye/son-dakika-haberi-ege-denizinde-1-5-saatte-uc-deprem-3514437",
+    "https://www.dunya.com/ekonomi/petrol-fiyatlarinda-savas-ve-arz-fazlasi-ikilemi-haberi-852387"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sözcü",
-      "title": "Deliklikaya Mahallesi'ndeki derede oluşan yoğun köpük çocuk parkına ulaştı",
-      "title_orig": "İstanbul'da korkutan görüntü! Deredeki köpükler çocuk parkına kadar ulaştı",
-      "sum": "İstanbul'da fabrikaların bulunduğu bölgeden gelen atık suyun karıştığı derede yoğun köpük oluştu. Rüzgarın etkisiyle yayılan köpükler yürüyüş yollarına ve çocuk parkına kadar ulaştı. Mahalle sakinleri, atık su bırakan fabrikalar hakkında ar",
-      "d": "2026-12-27"
-    },
     {
       "category": "GÜNDEM",
       "source": "CNN Türk",
@@ -506,6 +501,13 @@
       "title": "Ege Denizi - [159.00 km] Datça (Muğla): 4,5 büyüklüğünde deprem",
       "summary": "Ege Denizi - [159.00 km] Datça (Muğla) deprem büyüklük 4,5 AFAD",
       "d": "2026-12-28"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Petrol fiyatlarında savaş ve arz fazlası ikilemi",
+      "sum": "Brent petrolün varil fiyatı, küresel arz fazlası beklentileri nedeniyle 90 doların altına düştü. ABD-İran arasındaki gerilim ve Hürmüz Boğazı'ndaki ticari gemilere yönelik saldırılar arz endişelerini artırsa da, piyasadaki arz fazlası fiyat",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -578,19 +580,19 @@
       "reels": 1,
       "posts": 1,
       "stories": 1,
-      "breaking": 1
+      "breaking": 2
     }
   },
   "last_post_iso": "2026-12-28T08:31:04.798645+03:00",
-  "last_breaking_iso": "2026-12-28T01:01:49.761396+03:00",
+  "last_breaking_iso": "2026-12-28T09:01:56.546375+03:00",
   "last_source": "Dünya",
   "last_category": "EKONOMİ",
   "recent_categories": [
     "TEKNOLOJİ",
-    "TEKNOLOJİ",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
+    "EKONOMİ",
     "EKONOMİ"
   ],
   "last_music_style": "breaking_pulse",
@@ -672,7 +674,7 @@
     "1230": 1798374689.226675,
     "breaking-22": 1798408910.0948586,
     "1530": 1798385502.3522954,
-    "breaking-06": 1798351344.7655866,
+    "breaking-06": 1798437716.547856,
     "breaking-08": 1798358514.7279663,
     "breaking-10": 1798365738.8296607,
     "breaking-12": 1798372917.9482763,
@@ -688,14 +690,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798265066.0,
-        "story"
-      ],
-      [
-        1798265158.9,
-        "feed"
-      ],
       [
         1798266593.3,
         "feed"
@@ -967,6 +961,14 @@
       [
         1798436436.6,
         "feed"
+      ],
+      [
+        1798437903.6,
+        "story"
+      ],
+      [
+        1798438050.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -999,10 +1001,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798350122.9,
-        "27 aralık güncel kur: dolar 51,62 tl, euro 55,30 tl"
-      ],
       [
         1798353079.3,
         "elektrik faturalarında yeni dönem 1 ocak’ta başlıyor: 820 tl sınırı uygulanacak"
@@ -1086,6 +1084,10 @@
       [
         1798436436.6,
         "ege denizi - [159.00 km] datça (muğla): 4,5 büyüklüğünde deprem"
+      ],
+      [
+        1798438050.7,
+        "petrol fiyatlarında savaş ve arz fazlası ikilemi"
       ]
     ],
     "recent_variants": {
@@ -1098,12 +1100,12 @@
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
-        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
-        "Günün özeti için @manset.otesi'yi takip et."
+        "Günün özeti için @manset.otesi'yi takip et.",
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1115,12 +1117,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-26",
-      "t": "Sahte ve kaçak alkol operasyonu: 122 şüpheli hakkında işlem yapıldı",
-      "s": "Ülke genelinde kaçak ve sahte alkollü içki ile etil alkol ticaretine yönelik operasyonlar düzenlendi. Düzenlenen operasyonlarda 35 bin 920 litre etil alkol, 32 bin 890 litre kaçak ve sahte alkollü içki ile 24 bin 423 adet bandrol ele geçiri",
-      "c": "GÜNDEM"
-    },
     {
       "d": "2026-12-26",
       "t": "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı",
@@ -1439,6 +1435,13 @@
       "s": "Ege Denizi - [159.00 km] Datça (Muğla) deprem büyüklük 4,5 AFAD",
       "c": "GÜNDEM",
       "src": "AFAD"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Petrol fiyatlarında savaş ve arz fazlası ikilemi",
+      "s": "Brent petrolün varil fiyatı, küresel arz fazlası beklentileri nedeniyle 90 doların altına düştü. ABD-İran arasındaki gerilim ve Hürmüz Boğazı'ndaki ticari gemilere yönelik saldırılar arz endişelerini artırsa da, piyasadaki arz fazlası fiyat",
+      "c": "EKONOMİ",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1478,7 +1481,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 25,
+      "publish": 38,
       "other": 9
     }
   },
@@ -1716,8 +1719,8 @@
       "g:ana akım": 1,
       "s:Sözcü": 1,
       "g:muhalif": 1,
-      "s:Dünya": 1,
-      "g:ekonomi": 1
+      "s:Dünya": 2,
+      "g:ekonomi": 2
     }
   },
   "video_specials": {
@@ -2370,7 +2373,7 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 5,
+        "onay": 7,
         "engel": 2,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1
@@ -2402,6 +2405,16 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "Ege Denizi - [159.00 km] Datça (Muğla): 4,5 büyüklüğünde deprem"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": "Petrol fiyatlarında savaş ve arz fazlası ikilemi"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "akis",
+        "baslik": "Petrol fiyatlarında savaş ve arz fazlası ikilemi"
       }
     ],
     "listeler": [],
@@ -2435,10 +2448,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798350157.0,
-        "1511372540876487"
-      ],
       [
         1798353096.7,
         "1217350044092384"
@@ -2485,11 +2494,6 @@
   },
   "hikaye_ayna": [
     [
-      "18035860847688264",
-      "18073237412787549",
-      1798265066.0
-    ],
-    [
       "17920850769593093",
       "18426513220081385",
       1798346956.1
@@ -2503,6 +2507,11 @@
       "18124790987104587",
       "18162668995516643",
       1798409173.5
+    ],
+    [
+      "18458547715120858",
+      "18113816879260325",
+      1798437903.6
     ]
   ],
   "piyasa_deneme": [
@@ -2640,6 +2649,10 @@
       ],
       [
         1798436442.9,
+        "ok"
+      ],
+      [
+        1798438054.9,
         "ok"
       ]
     ],
