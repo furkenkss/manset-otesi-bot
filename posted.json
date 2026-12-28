@@ -383,16 +383,10 @@
     "https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/4172914",
     "https://www.diken.com.tr/kontrolden-cikan-kentsel-donusum-bina-e-5e-coktu/?utm_source=rss&utm_medium=rss&utm_campaign=kontrolden-cikan-kentsel-donusum-bina-e-5e-coktu",
     "https://tr.euronews.com/2026/12/28/cumhurbaskani-adayi-lisnarddan-fransadaki-mhp-baglantili-ulkucu-etkinlige-tepki",
-    "https://www.cumhuriyet.com.tr/turkiye/otel-saunasinda-korkutan-yangin-1-kisi-yaralandi-2568728"
+    "https://www.cumhuriyet.com.tr/turkiye/otel-saunasinda-korkutan-yangin-1-kisi-yaralandi-2568728",
+    "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sözcü",
-      "title": "Eğitime kar engeli: 5 ilçede okullar tatil",
-      "sum": "Konya ve Isparta'da etkili olan kar yağışı ve buzlanma nedeniyle 28 Aralık Pazartesi günü bazı yerlerde okullar tatil edildi. Konya'nın Taşkent ve Derebucak ilçelerinde tüm okullar, Hüyük ilçesinde ise sadece ilk ve ortaokullar bir gün süre",
-      "d": "2026-12-27"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -529,6 +523,13 @@
       "title": "Otel saunasında korkutan yangın: 1 kişi yaralandı",
       "sum": "Edirne merkezindeki bir otelin saunasında saat 15.30 sıralarında yangın çıktı. Alevlerin büyümesi sonucu bir personel hafif yaralandı ve Trakya Üniversitesi Tıp Fakültesi Hastanesi'ne kaldırıldı. İtfaiye ekipleri yangını kontrol altına alır",
       "d": "2026-12-28"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk",
+      "sum": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"KOSGEB'in girişimcilik destekleri kapsamında AK Parti iktidarları döneminde 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk.\" dedi.",
+      "d": "2026-12-28"
     }
   ],
   "daily_counts": {
@@ -600,21 +601,21 @@
     "2026-12-28": {
       "reels": 7,
       "posts": 6,
-      "stories": 8,
+      "stories": 9,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-28T16:45:50.183899+03:00",
   "last_breaking_iso": "2026-12-28T12:00:45.978843+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
@@ -680,7 +681,7 @@
     "0530": 1798435865.474425,
     "1330": 1798464754.0012226,
     "1345": 1798465550.1859848,
-    "1415": 1798380978.477326,
+    "1415": 1798467411.0041497,
     "1500": 1798383671.8050303,
     "1545": 1798386478.6386938,
     "breaking-16": 1798387313.0326161,
@@ -715,10 +716,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798294994.8,
-        "story"
-      ],
       [
         1798297777.0,
         "feed"
@@ -1018,6 +1015,10 @@
       [
         1798466257.3,
         "feed"
+      ],
+      [
+        1798467950.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1178,12 +1179,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "27 Aralık güncel kur: Dolar 51,62 TL, euro 55,30 TL",
-      "s": "27 Aralık güncel döviz kuruna göre 1 dolar 51,62 TL, 1 euro 55,30 TL. Banka ve döviz bürosu fiyatları küçük farklar gösterebilir.",
-      "c": "EKONOMİ"
-    },
     {
       "d": "2026-12-27",
       "t": "Elektrik faturalarında yeni dönem 1 Ocak’ta başlıyor: 820 TL sınırı uygulanacak",
@@ -1519,6 +1514,13 @@
       "s": "Edirne merkezindeki bir otelin saunasında saat 15.30 sıralarında yangın çıktı. Alevlerin büyümesi sonucu bir personel hafif yaralandı ve Trakya Üniversitesi Tıp Fakültesi Hastanesi'ne kaldırıldı. İtfaiye ekipleri yangını kontrol altına alır",
       "c": "GÜNDEM",
       "src": "Cumhuriyet"
+    },
+    {
+      "d": "2026-12-28",
+      "t": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk",
+      "s": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"KOSGEB'in girişimcilik destekleri kapsamında AK Parti iktidarları döneminde 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk.\" dedi.",
+      "c": "EKONOMİ",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1558,7 +1560,7 @@
       "other": 21
     },
     "2026-12-28": {
-      "publish": 154,
+      "publish": 162,
       "other": 25
     }
   },
@@ -1802,8 +1804,8 @@
       "g:hükümete yakın": 3,
       "s:Yeni Şafak": 2,
       "s:Bloomberg HT": 1,
-      "s:Anadolu Ajansı": 2,
-      "g:kamu": 3,
+      "s:Anadolu Ajansı": 3,
+      "g:kamu": 4,
       "s:TRT Haber": 1,
       "s:Cumhuriyet": 2,
       "s:Hürriyet": 1,
@@ -2545,14 +2547,14 @@
         "engel": 1
       },
       "2026-12-28": {
-        "onay": 29,
+        "onay": 30,
         "engel": 7,
         "yeniden": {
           "try_house_special_card|28.12.2026": 1,
           "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568": 1,
           "https://www.cnnturk.com/turkiye/28-aralik-2026-pazartesi-gununun-son-dakika-onem": 1
         },
-        "ikinci": 18
+        "ikinci": 19
       }
     },
     "yayinlar": [
@@ -2700,6 +2702,11 @@
         "gun": "2026-12-28",
         "grup": "akis",
         "baslik": "Otel saunasında korkutan yangın: 1 kişi yaralandı"
+      },
+      {
+        "gun": "2026-12-28",
+        "grup": "story",
+        "baslik": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk"
       }
     ],
     "listeler": [],
