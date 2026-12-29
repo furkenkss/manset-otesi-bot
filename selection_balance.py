@@ -43,10 +43,25 @@ _TECH_AD_RE = re.compile(
     r"en iyi \d+|hangisi alınır|tanıttı\b.*\bfiyat|\bfiyat\b.*\btanıttı",
     re.IGNORECASE,
 )
-_SPORT_RE = re.compile(
-    r"süper lig|galatasaray|fenerbahçe|beşiktaş|trabzonspor|şampiyonlar ligi|avrupa ligi|nba\b|teknik direktör|"
-    r"derbi|futbolcu|basketbol|voleybol|formula 1|tff\b|transfer|premier lig|la liga|maç\b|\bfifa\b|e-spor|espor",
+# Haber hesabı spor paylaşmaz (furkan 30.12.2026: "Türk Telekom, London Lions'ı mağlup etti" GÜNDEM diye çıktı).
+# Kaynağın spor bölümü (adres) ya da tek başına yeterli sözcük; maç dili (_SPORT_WEAK_RE) ise en az iki farklı sözcük ister.
+_SPORT_URL_RE = re.compile(
+    r"//(?:www\.)?(?:spor|sporarena|skorer|ntvspor|aspor|ajansspor|fotomac|fotospor)\b|"
+    r"/(?:spor|sporlar|sporskor|sporarena|skorer|sport|sports|futbol|basketbol|voleybol)(?:/|-haber)",
     re.IGNORECASE,
+)
+_SPORT_RE = re.compile(
+    r"süper lig|galatasaray|fenerbahçe|beşiktaş|trabzonspor|\b[a-zçğıöşü]{3,}spor\b|şampiyonlar ligi|avrupa ligi|"
+    r"konferans ligi|euroleague|eurocup|\bnba\b|teknik direktör|\bderbi|maç sonucu|puan durumu|futbol|basketbol|voleybol|"
+    r"hentbol|su ?topu|formula ?1|motogp|milli takım|milli (?:futbolcu|güreşçi|boksör|tenisçi|atlet|yüzücü|halterci)|"
+    r"\bsporcu|güreşçi|boksör|tenisçi|halterci|atletizm|\btff\b|pfdk|\bfifa\b|\buefa\b|\bfiba\b|bonservis|"
+    r"(?<!para )(?<!veri )(?<!döviz )(?<!kan )(?<!nakit )(?<!teknoloji )\btransfer(?!i? (?:ücretsiz|limit))|"
+    r"premier lig|la liga|serie a\b|bundesliga|sportif direktör|\bufc\b|manchester united|real madrid"
+)
+_SPORT_WEAK_RE = re.compile(
+    r"\b(galibiyet|mağlup|yenil?(?:di|erek)|deplasman|rövanş|maç(?=\b|ı|ta|a\b|lar)|kupa(?=\b|sı|da)|şampiyona|turnuva|"
+    r"(?:çeyrek |yarı )final|final four|antrenör|hakem|tribün|taraftar|olimpiyat|gol(?=\b|ü|ler)|lig(?=\b|i|de)|"
+    r"\d{2,3}-\d{2,3}\b)"
 )
 
 
@@ -60,7 +75,12 @@ def is_tech_ad(article: dict) -> bool:
 
 
 def is_sports(article: dict) -> bool:
-    return bool(_SPORT_RE.search(_tr_lower(f"{article.get('title', '')} {article.get('summary', '')}")))
+    if _SPORT_URL_RE.search(str(article.get("link") or "")):
+        return True
+    text = _tr_lower(f"{article.get('title') or ''} {article.get('summary') or article.get('sum') or ''}")
+    if _SPORT_RE.search(text):
+        return True
+    return len({m[:4] for m in _SPORT_WEAK_RE.findall(text)}) >= 2
 
 
 # ---------------------------------------------------------------------------
