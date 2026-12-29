@@ -115,7 +115,7 @@ def content(items: list) -> dict | None:
         d = date.fromisoformat(p["d"])
         label = f"{d.day} {yarin.MONTHS[d.month - 1]}"
         scenes.append({"kicker": "SON BAŞVURU", "big": label.replace("i", "İ").upper(), "head": p["t"],
-                       "rows": [("Gün", yarin.DAYS[d.weekday()]), ("Kaynak", p["src"])]})
+                       "rows": [("Gün", yarin.DAYS[d.weekday()])], "source": f"Kaynak: {p['src']}"})
         lines.append(f"• {label} {yarin.DAYS[d.weekday()]}: {p['t']} ({p['src']})")
     caption = ("Bu haftanın son başvuru tarihleri\n\n" + "\n".join(lines) +
                "\n\nBaşvurmadan önce kurumun resmî duyurusuna bak.\n\nKaydet, lazım olana gönder.\n\n"
