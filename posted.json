@@ -427,17 +427,11 @@
     "https://www.cumhuriyet.com.tr/dunya/eisenkot-a-ev-yok-netanyahu-gecici-konuta-tadilat-bahanesiyle-el-koydu-2569060",
     "https://www.aa.com.tr/tr/ekonomi/bangladesin-amiral-gemisi-aselsanin-savas-sistemleriyle-modernize-edilecek/4174968",
     "https://www.sabah.com.tr/dunya/irandan-carpici-abd-degerlendirmesi-kubaya-iran-savasinin-cikmazindan-kurtulmak-icin-saldirdi-7732206",
-    "https://webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi/"
+    "https://webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi/",
+    "https://www.ekonomim.com/gundem/hayatini-kaybeden-okul-mudurunun-esi-ilk-kez-konustu-bunun-altinda-baska-bir-sey-var-haberi-940554",
+    "https://www.yenisafak.com/ekonomi/zamli-rakamlar-ortaya-cikti-en-dusuk-emekli-memur-emeklisi-ve-memur-maasinda-kim-ne-kadar-zam-alacak-4886867"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Hürriyet",
-      "title": "İBB Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılması davasında ikinci duruşma görüldü",
-      "title_orig": "Erhan Karaal’ın kaçırılmasına ilişkin davada 2'nci duruşma! Yaşadığı dehşeti anlattı: Kafama silah dayadılar, işkence yaptılar",
-      "sum": "İstanbul Büyükşehir Belediyesi Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılmasıyla ilgili 24 sanığın yargılandığı davanın ikinci duruşması Anadolu 14’üncü Ağır Ceza Mahkemesi’nde başladı. Duruşmada söz alan Erhan Karaal, kaçır",
-      "d": "2026-12-29"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -576,6 +570,13 @@
       "title": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı",
       "sum": "Anthropic, yapay zeka asistanı Claude'un masaüstü uygulamasına önceden haber vermeden eklediği ve kullanıcı cihazlarını tarayan Umber Finch adlı gizli modülü, geliştiricilerin tepkileri üzerine kaldırdı. Bağımsız araştırmacılar uygulamanın ",
       "d": "2026-12-29"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "Emeklinin ocak zammı için formül netleşti: Maaşlara kuruşu kuruşuna zam hesabı yapıldı",
+      "sum": "Memur, memur emeklisi, SSK ve Bağ-Kur emeklilerinin ocak ayında alacağı maaş zammı, 4 Ocak'ta açıklanacak aralık ayı enflasyon verisiyle kesinleşecek. Yapılan hesaplamalara göre SSK ve Bağ-Kur emeklileri için yüzde 10,36 ile yüzde 11,12, me",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -651,25 +652,25 @@
       "breaking": 4
     },
     "2026-12-29": {
-      "reels": 10,
+      "reels": 11,
       "posts": 7,
       "stories": 12,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-29T20:46:02.020319+03:00",
+  "last_post_iso": "2026-12-29T22:01:52.451803+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "Webrazzi",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
     "DÜNYA",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "EKONOMİ"
   ],
-  "last_music_style": "economy_clean",
+  "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -722,7 +723,7 @@
   ],
   "daily_report_sent": "2026-12-28",
   "run_slots": {
-    "1900": 1798484518.7086456,
+    "1900": 1798570912.4534326,
     "1930": 1798486308.5513453,
     "2010": 1798488699.3866713,
     "2045": 1798490781.4767258,
@@ -769,18 +770,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798397201.3,
-        "feed"
-      ],
-      [
-        1798397301.3,
-        "story"
-      ],
-      [
-        1798398664.8,
-        "feed"
-      ],
       [
         1798400432.3,
         "story"
@@ -1080,6 +1069,10 @@
       [
         1798568808.8,
         "story"
+      ],
+      [
+        1798571656.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1112,14 +1105,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798480535.0,
-        "yeni nesil benzin satışa çıktı: araçlarda altı ay boyunca denenecek"
-      ],
-      [
-        1798484933.2,
-        "1. yeni nesil benzin e10 altı ay boyunca araçlarda denenecek. yakıtın etiket fiyatı veya maliyetine ilişkin herhangi bir bilgi metinde yer almıyor."
-      ],
       [
         1798491194.5,
         "nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor"
@@ -1195,16 +1180,20 @@
       [
         1798566835.9,
         "i̇ran’dan çarpıcı abd değerlendirmesi. “küba'ya i̇ran savaşının çıkmazından kurtulmak için saldırdı”"
+      ],
+      [
+        1798571656.5,
+        "emeklinin ocak zammı için formül netleşti: maaşlara kuruşu kuruşuna zam hesabı yapıldı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1224,13 +1213,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Sınırın sıfır noktasında -20 derecede vatan nöbeti. Hudut kartalları geçit vermiyor",
-      "s": "Van'ın Özalp ilçesindeki Kurudere Hudut Karakolu'nda görev yapan askerler, hava sıcaklığının sıfırın altında 20 dereceye düştüğü Türkiye-İran sınırında vatan nöbetini sürdürüyor. Karakol komutanı, sınır hattının 25 katmanlı bir güvenlik sis",
-      "c": "GÜNDEM",
-      "src": "NTV"
-    },
     {
       "d": "2026-12-28",
       "t": "İddia: Axios: Trump çip yasasının 3. Dünya Savaşı'nı tetikleyebileceğinden endişeli",
@@ -1573,6 +1555,13 @@
       "s": "Anthropic, yapay zeka asistanı Claude'un masaüstü uygulamasına önceden haber vermeden eklediği ve kullanıcı cihazlarını tarayan Umber Finch adlı gizli modülü, geliştiricilerin tepkileri üzerine kaldırdı. Bağımsız araştırmacılar uygulamanın",
       "c": "TEKNOLOJİ",
       "src": "Webrazzi"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Emeklinin ocak zammı için formül netleşti: Maaşlara kuruşu kuruşuna zam hesabı yapıldı",
+      "s": "Memur, memur emeklisi, SSK ve Bağ-Kur emeklilerinin ocak ayında alacağı maaş zammı, 4 Ocak'ta açıklanacak aralık ayı enflasyon verisiyle kesinleşecek. Yapılan hesaplamalara göre SSK ve Bağ-Kur emeklileri için yüzde 10,36 ile yüzde 11,12, me",
+      "c": "EKONOMİ",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1616,7 +1605,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 177,
+      "publish": 182,
       "other": 19
     }
   },
@@ -1856,8 +1845,8 @@
       "g:muhalif": 5,
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
-      "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 5,
+      "s:Yeni Şafak": 4,
+      "g:hükümete yakın": 6,
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 2,
       "s:Diken": 1,
@@ -1892,7 +1881,9 @@
       "quake_alert",
       "quake_alert"
     ],
-    "2026-12-29": []
+    "2026-12-29": [
+      "day_list"
+    ]
   },
   "video_quakes_done": [
     "afad:738308",
@@ -2822,9 +2813,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 33,
+        "onay": 34,
         "engel": 3,
-        "ikinci": 25
+        "ikinci": 26
       }
     },
     "yayinlar": [
@@ -2992,6 +2983,11 @@
         "gun": "2026-12-29",
         "grup": "story",
         "baslik": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "Emeklinin ocak zammı için formül netleşti: Maaşlara kuruşu kuruşuna zam hesabı yapıldı"
       }
     ],
     "listeler": [],
@@ -3058,11 +3054,6 @@
     "last": "2026-12-24"
   },
   "hikaye_ayna": [
-    [
-      "18116152667569473",
-      "18304501348288006",
-      1798397301.3
-    ],
     [
       "18124790987104587",
       "18162668995516643",
@@ -3141,10 +3132,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798394183.5,
-        "ok"
-      ],
       [
         1798409356.0,
         "ok"
