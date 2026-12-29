@@ -413,16 +413,10 @@
     "https://www.diken.com.tr/turkiyenin-en-yasli-zeytin-agaci-1665-yasinda/?utm_source=rss&utm_medium=rss&utm_campaign=turkiyenin-en-yasli-zeytin-agaci-1665-yasinda",
     "https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html",
     "https://shiftdelete.net/elektrikli-arac-ve-sarj-noktasi-sayisi-kasim-2026",
-    "https://shiftdelete.net/ps-plus-ocak-2027-kaldirilacak-oyunlar"
+    "https://shiftdelete.net/ps-plus-ocak-2027-kaldirilacak-oyunlar",
+    "https://www.yenisafak.com/teknoloji/bakanlik-cocuklari-hedef-alan-472-icerigin-kaldirilmasini-istedi-4886901"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "Dışişleri Bakanlığı'ndan ABD'nin Küba'ya saldırısına ilişkin açıklama",
-      "sum": "Dışişleri Bakanlığı, ABD'nin Küba'ya saldırısının ardından yazılı bir açıklama yaparak gelişmeleri yakından takip ettiklerini duyurdu. Açıklamada \"Türkiye, bölgesel istikrarın korunmasına ve Küba halkının huzur ve esenliğine önem atfetmekte",
-      "d": "2026-12-28"
-    },
     {
       "category": "EKONOMİ",
       "source": "Sözcü",
@@ -563,6 +557,13 @@
       "title": "PS Plus'tan Ocak 2027'de 6 oyun kaldırılıyor",
       "sum": "Resident Evil Village ve Like a Dragon: Infinite Wealth oyunları PS Plus Oyun Kataloğu'ndan ayrılıyor. Ekstra ve Premium abonelerin bu oyunları oynamak için yaklaşık üç haftası bulunuyor.",
       "d": "2026-12-29"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Bakanlık çocukları hedef alan 472 içeriğin kaldırılmasını istedi",
+      "sum": "Aile ve Sosyal Hizmetler Bakanlığı, çocukların gelişimini olumsuz etkileyen içeriklerle mücadele kapsamında 2026 yılında 472 zararlı içeriğin engellenmesi veya kaldırılması için işlem başlattı. Ayrıca risk altındaki çocuklara psikososyal de",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -640,21 +641,21 @@
     "2026-12-29": {
       "reels": 5,
       "posts": 5,
-      "stories": 6,
+      "stories": 7,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-29T14:16:03.752907+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "ShiftDelete",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "GÜNDEM",
     "İLGİNÇ",
     "GÜNDEM",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -718,7 +719,7 @@
     "1045": 1798541196.1425004,
     "1100": 1798542111.9375975,
     "1115": 1798542964.0246308,
-    "1145": 1798458385.0992448,
+    "1145": 1798544802.7760413,
     "0437": 1798519071.8084867,
     "1300": 1798462918.403243,
     "0530": 1798522260.8158803,
@@ -756,10 +757,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798372491.0,
-        "story"
-      ],
       [
         1798373144.9,
         "story"
@@ -1071,6 +1068,10 @@
       [
         1798543669.7,
         "feed"
+      ],
+      [
+        1798545353.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1211,13 +1212,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Antalya'yı sağanak vurdu: Mahsur kalan 22 kişi kurtarıldı",
-      "s": "Antalya'da etkili olan kuvvetli sağanak yağmur ve fırtına nedeniyle yollarda su birikintileri oluştu, araçlar mahsur kaldı, seralar ve tarım arazileri zarar gördü. Muratpaşa ilçesinde toprak kayması sonucu iki bina tahliye edilirken, Serik",
-      "c": "GÜNDEM",
-      "src": "Diken"
-    },
     {
       "d": "2026-12-27",
       "t": "Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''",
@@ -1560,6 +1554,13 @@
       "s": "Resident Evil Village ve Like a Dragon: Infinite Wealth oyunları PS Plus Oyun Kataloğu'ndan ayrılıyor. Ekstra ve Premium abonelerin bu oyunları oynamak için yaklaşık üç haftası bulunuyor.",
       "c": "TEKNOLOJİ",
       "src": "ShiftDelete"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Bakanlık çocukları hedef alan 472 içeriğin kaldırılmasını istedi",
+      "s": "Aile ve Sosyal Hizmetler Bakanlığı, çocukların gelişimini olumsuz etkileyen içeriklerle mücadele kapsamında 2026 yılında 472 zararlı içeriğin engellenmesi veya kaldırılması için işlem başlattı. Ayrıca risk altındaki çocuklara psikososyal de",
+      "c": "GÜNDEM",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1603,7 +1604,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 110,
+      "publish": 115,
       "other": 13
     }
   },
@@ -1843,8 +1844,8 @@
       "g:muhalif": 3,
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
-      "s:Yeni Şafak": 2,
-      "g:hükümete yakın": 2,
+      "s:Yeni Şafak": 3,
+      "g:hükümete yakın": 3,
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 1,
       "s:Diken": 1,
@@ -2760,9 +2761,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 20,
+        "onay": 21,
         "engel": 2,
-        "ikinci": 11
+        "ikinci": 12
       }
     },
     "yayinlar": [
@@ -2865,6 +2866,11 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "PS Plus'tan Ocak 2027'de 6 oyun kaldırılıyor"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "story",
+        "baslik": "Bakanlık çocukları hedef alan 472 içeriğin kaldırılmasını istedi"
       }
     ],
     "listeler": [],
