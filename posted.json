@@ -418,16 +418,11 @@
     "https://www.sabah.com.tr/ekonomi/bddk-acikladi-bankacilik-sektorunun-kari-963-milyar-tl-oldu-7732081",
     "https://www.ekonomim.com/gundem/tir-dorsesinin-altinda-yakalanmisti-youtuber-arif-kocabiyik-tahliye-edildi-haberi-940518",
     "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeye-cok-nitelikli-cok-sahsiyetli-ufuk-ve-vizyon-sahibi-guclu-bir-nesil-kazandirdik-968282.html",
-    "https://medyascope.tv/2026/12/29/danistaydan-sahap-kavcioglu-ve-dort-bddk-yoneticisi-hakkinda-sorusturma-iznine-onay/"
+    "https://medyascope.tv/2026/12/29/danistaydan-sahap-kavcioglu-ve-dort-bddk-yoneticisi-hakkinda-sorusturma-iznine-onay/",
+    "https://www.yenisafak.com/video/gundem/cumhurbaskani-erdogan-kaanla-bu-vatanin-evlatlarini-hor-gorenlere-cevap-verdik-4887006",
+    "https://www.ekonomim.com/ekonomi/bakan-bolattan-made-in-eu-hamlesi-sektor-temsilcileriyle-kritik-toplanti-haberi-940528"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "DonanımHaber",
-      "title": "Nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor",
-      "sum": "Nvidia CEO'su Jensen Huang, şirketin yalnızca yapay zeka donanımları üreten bir firma olmaktan çıkıp öncü modeller geliştiren bir yapıya dönüşeceğini açıkladı. Huang, \"Nvidia, öncü yapay zeka modelleri geliştiren bir şirket olacak; yalnızca",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -566,6 +561,14 @@
       "title": "Danıştay’dan Şahap Kavcıoğlu ve dört BDDK yöneticisi hakkında soruşturma iznine onay",
       "sum": "Bu kararla birlikte söz konusu isimler hakkındaki soruşturma izni onaylanmış oldu.",
       "d": "2026-12-29"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Ticaret Bakanı Ömer Bolat, AB'nin Made in EU politikası için sektör temsilcileriyle görüştü",
+      "title_orig": "Bakan Bolat'tan Made in EU hamlesi: Sektör temsilcileriyle kritik toplantı",
+      "sum": "Görüşmede Türkiye'nin haklarının korunması için atılacak adımlar değerlendirildi.",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -643,21 +646,21 @@
     "2026-12-29": {
       "reels": 7,
       "posts": 6,
-      "stories": 8,
+      "stories": 9,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-29T16:45:55.972709+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "Medyascope",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -727,7 +730,7 @@
     "0530": 1798522260.8158803,
     "1330": 1798551138.627789,
     "1345": 1798551955.9751172,
-    "1415": 1798467411.0041497,
+    "1415": 1798553782.7316287,
     "1500": 1798470078.7089431,
     "1545": 1798472794.0707417,
     "breaking-16": 1798473731.475229,
@@ -1070,6 +1073,10 @@
       [
         1798552619.6,
         "feed"
+      ],
+      [
+        1798554115.5,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1214,13 +1221,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Eğitime kar engeli: 5 ilçede okullar tatil",
-      "s": "Konya ve Isparta'da etkili olan kar yağışı ve buzlanma nedeniyle 28 Aralık Pazartesi günü bazı yerlerde okullar tatil edildi. Konya'nın Taşkent ve Derebucak ilçelerinde tüm okullar, Hüyük ilçesinde ise sadece ilk ve ortaokullar bir gün süre",
-      "c": "GÜNDEM",
-      "src": "Sözcü"
-    },
     {
       "d": "2026-12-28",
       "t": "28 Aralık güncel kur: Dolar 51,66 TL, euro 55,25 TL",
@@ -1563,6 +1563,13 @@
       "s": "Bu kararla birlikte söz konusu isimler hakkındaki soruşturma izni onaylanmış oldu.",
       "c": "GÜNDEM",
       "src": "Medyascope"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Ticaret Bakanı Ömer Bolat, AB'nin Made in EU politikası için sektör temsilcileriyle görüştü",
+      "s": "Görüşmede Türkiye'nin haklarının korunması için atılacak adımlar değerlendirildi.",
+      "c": "EKONOMİ",
+      "src": "Ekonomim"
     }
   ],
   "meta_api_calls": {
@@ -1606,7 +1613,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 136,
+      "publish": 141,
       "other": 15
     }
   },
@@ -1841,7 +1848,7 @@
       "s:Hürriyet": 2,
       "g:ana akım": 5,
       "s:Dünya": 3,
-      "g:ekonomi": 4,
+      "g:ekonomi": 5,
       "s:Sözcü": 1,
       "g:muhalif": 4,
       "s:Euronews Türkçe": 1,
@@ -1855,7 +1862,7 @@
       "g:kamu": 2,
       "s:ShiftDelete": 1,
       "s:Sabah": 1,
-      "s:Ekonomim": 1,
+      "s:Ekonomim": 2,
       "s:Medyascope": 1
     }
   },
@@ -2810,9 +2817,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 25,
+        "onay": 26,
         "engel": 2,
-        "ikinci": 16
+        "ikinci": 17
       }
     },
     "yayinlar": [
@@ -2940,6 +2947,11 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "Danıştay’dan Şahap Kavcıoğlu ve dört BDDK yöneticisi hakkında soruşturma iznine onay"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "story",
+        "baslik": "Ticaret Bakanı Ömer Bolat, AB'nin Made in EU politikası için sektör temsilcileriyle görüştü"
       }
     ],
     "listeler": [],
