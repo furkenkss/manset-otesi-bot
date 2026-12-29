@@ -417,17 +417,10 @@
     "https://www.yenisafak.com/teknoloji/bakanlik-cocuklari-hedef-alan-472-icerigin-kaldirilmasini-istedi-4886901",
     "https://www.sabah.com.tr/ekonomi/bddk-acikladi-bankacilik-sektorunun-kari-963-milyar-tl-oldu-7732081",
     "https://www.ekonomim.com/gundem/tir-dorsesinin-altinda-yakalanmisti-youtuber-arif-kocabiyik-tahliye-edildi-haberi-940518",
-    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeye-cok-nitelikli-cok-sahsiyetli-ufuk-ve-vizyon-sahibi-guclu-bir-nesil-kazandirdik-968282.html"
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeye-cok-nitelikli-cok-sahsiyetli-ufuk-ve-vizyon-sahibi-guclu-bir-nesil-kazandirdik-968282.html",
+    "https://medyascope.tv/2026/12/29/danistaydan-sahap-kavcioglu-ve-dort-bddk-yoneticisi-hakkinda-sorusturma-iznine-onay/"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "TRT Haber",
-      "title": "Borsa İstanbul'da standart altının kilogram fiyatı 6 milyon 20 bin liraya geriledi",
-      "title_orig": "Altın fiyatlarında son durum",
-      "sum": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda standart altının kilogram fiyatı, önceki kapanışa göre yüzde 0,5 azalarak 6 milyon 20 bin lira oldu. Gün içinde en düşük 6 milyon lira, en yüksek 6 milyon 35 bin lira görüldü.",
-      "d": "2026-12-28"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "DonanımHaber",
@@ -566,6 +559,13 @@
       "title": "Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık",
       "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde düzenlenen 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde konuştu. Türkiye'ye nitelikli ve vizyon sahibi bir nesil kazandırdıklarını belirten Erdoğan, savunmada",
       "d": "2026-12-29"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Medyascope",
+      "title": "Danıştay’dan Şahap Kavcıoğlu ve dört BDDK yöneticisi hakkında soruşturma iznine onay",
+      "sum": "Bu kararla birlikte söz konusu isimler hakkındaki soruşturma izni onaylanmış oldu.",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -641,21 +641,21 @@
       "breaking": 4
     },
     "2026-12-29": {
-      "reels": 6,
+      "reels": 7,
       "posts": 6,
       "stories": 8,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-29T16:32:18.078428+03:00",
+  "last_post_iso": "2026-12-29T16:45:55.972709+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "TRT Haber",
+  "last_source": "Medyascope",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM"
   ],
@@ -726,7 +726,7 @@
     "1300": 1798549327.1551032,
     "0530": 1798522260.8158803,
     "1330": 1798551138.627789,
-    "1345": 1798465550.1859848,
+    "1345": 1798551955.9751172,
     "1415": 1798467411.0041497,
     "1500": 1798470078.7089431,
     "1545": 1798472794.0707417,
@@ -759,10 +759,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798378834.8,
-        "feed"
-      ],
       [
         1798379884.9,
         "feed"
@@ -1074,6 +1070,10 @@
       [
         1798551550.0,
         "feed"
+      ],
+      [
+        1798552619.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1106,10 +1106,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798465212.8,
-        "cumhurbaşkanı adayı lisnard'dan fransa'daki mhp bağlantılı ülkücü etkinliğe tepki"
-      ],
       [
         1798466257.3,
         "otel saunasında korkutan yangın: 1 kişi yaralandı"
@@ -1189,16 +1185,20 @@
       [
         1798551550.0,
         "cumhurbaşkanı erdoğan: türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık"
+      ],
+      [
+        1798552619.6,
+        "danıştay’dan şahap kavcıoğlu ve dört bddk yöneticisi hakkında soruşturma iznine onay"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1218,13 +1218,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
-      "s": "Milli Eğitim Bakanı Yusuf Tekin, yarıyıl tatilinin ramazan dolayısıyla erteleneceği iddialarına ilişkin \"Bizim şu anda ara tatilin erkene alınması ya da değiştirilmesi gibi bir gündemimiz yok\" dedi. Bakan Tekin, LGS ve YKS sınav sisteminde",
-      "c": "GÜNDEM",
-      "src": "NTV"
-    },
     {
       "d": "2026-12-28",
       "t": "Eğitime kar engeli: 5 ilçede okullar tatil",
@@ -1567,6 +1560,13 @@
       "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde düzenlenen 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde konuştu. Türkiye'ye nitelikli ve vizyon sahibi bir nesil kazandırdıklarını belirten Erdoğan, savunmada",
       "c": "GÜNDEM",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Danıştay’dan Şahap Kavcıoğlu ve dört BDDK yöneticisi hakkında soruşturma iznine onay",
+      "s": "Bu kararla birlikte söz konusu isimler hakkındaki soruşturma izni onaylanmış oldu.",
+      "c": "GÜNDEM",
+      "src": "Medyascope"
     }
   ],
   "meta_api_calls": {
@@ -1610,7 +1610,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 130,
+      "publish": 136,
       "other": 15
     }
   },
@@ -1847,7 +1847,7 @@
       "s:Dünya": 3,
       "g:ekonomi": 4,
       "s:Sözcü": 1,
-      "g:muhalif": 3,
+      "g:muhalif": 4,
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
       "s:Yeni Şafak": 3,
@@ -1859,7 +1859,8 @@
       "g:kamu": 2,
       "s:ShiftDelete": 1,
       "s:Sabah": 1,
-      "s:Ekonomim": 1
+      "s:Ekonomim": 1,
+      "s:Medyascope": 1
     }
   },
   "video_specials": {
@@ -2649,6 +2650,26 @@
       "author": "NickyPe",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-29T13:57:10Z",
+      "context": "Danıştay’dan Şahap Kavcıoğlu ve dört BDDK yöneticisi hakkında soruşturma iznine onay",
+      "provider": "pixabay",
+      "id": "198886",
+      "page_url": "https://pixabay.com/videos/id-198886/",
+      "author": "Roque_dg",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-29T13:57:10Z",
+      "context": "Danıştay’dan Şahap Kavcıoğlu ve dört BDDK yöneticisi hakkında soruşturma iznine onay",
+      "provider": "pixabay",
+      "id": "198893",
+      "page_url": "https://pixabay.com/videos/id-198893/",
+      "author": "Roque_dg",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2726,7 +2747,9 @@
     "pixabay:159708",
     "coverr:d5Q07MU3ME",
     "coverr:NTdgOAeY2J",
-    "pixabay:93550"
+    "pixabay:93550",
+    "pixabay:198886",
+    "pixabay:198893"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2791,9 +2814,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 24,
+        "onay": 25,
         "engel": 2,
-        "ikinci": 15
+        "ikinci": 16
       }
     },
     "yayinlar": [
@@ -2916,6 +2939,11 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "Danıştay’dan Şahap Kavcıoğlu ve dört BDDK yöneticisi hakkında soruşturma iznine onay"
       }
     ],
     "listeler": [],
@@ -3061,10 +3089,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798378846.7,
-        "ok"
-      ],
-      [
         1798379915.2,
         "ok"
       ],
@@ -3190,6 +3214,10 @@
       ],
       [
         1798551564.9,
+        "ok"
+      ],
+      [
+        1798552639.1,
         "ok"
       ]
     ],
