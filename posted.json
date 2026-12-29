@@ -406,16 +406,10 @@
     "https://www.milliyet.com.tr/gundem/son-dakika-kayseride-3-5-buyuklugunde-deprem-7833054",
     "https://www.yenisafak.com/galeri/ekonomi/elektrikli-araclara-10-yillik-yasak-masaya-geldi-duzenleme-kabul-edildigi-anda-yasaklanacak-4886844",
     "https://www.hurriyet.com.tr/gundem/erhan-karaalin-kacirilmasina-iliskin-davada-2nci-durusma-yasadigi-dehseti-anlatti-kafama-silah-dayadilar-iskence-yaptilar-43430426",
-    "https://www.dunya.com/ekonomi/aso-baskani-ardic-2027-sanayicilerimiz-icin-cok-kritik-bir-yil-olacak-haberi-852521"
+    "https://www.dunya.com/ekonomi/aso-baskani-ardic-2027-sanayicilerimiz-icin-cok-kritik-bir-yil-olacak-haberi-852521",
+    "https://www.cnnturk.com/teknoloji/iphone-20-pronun-kavisli-on-cam-paneline-yeni-bakis-3516009"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Anadolu Ajansı",
-      "title": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk",
-      "sum": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"KOSGEB'in girişimcilik destekleri kapsamında AK Parti iktidarları döneminde 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk.\" dedi.",
-      "d": "2026-12-28"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "Yeni Şafak",
@@ -556,6 +550,14 @@
       "title_orig": "ASO Başkanı Ardıç: 2027 sanayicilerimiz için çok kritik bir yıl olacak",
       "sum": "Ankara Sanayi Odası Başkanı Seyit Ardıç, sanayicilerin yüksek finansman maliyetleri, daralan talep ve artan üretim giderleri nedeniyle zorlandığını belirtti. Ardıç, üretim kapasitesi, istihdam ve ihracat pazarlarındaki kayıpların önlenmesi ",
       "d": "2026-12-29"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "CNN Türk",
+      "title": "İddia: iPhone 20 Pro’nun kavisli ön cam paneline yeni bakış",
+      "title_orig": "iPhone 20 Pro’nun kavisli ön cam paneline yeni bakış",
+      "sum": "Sızıntılarıyla tanınan Ice Universe, sosyal medya platformu X üzerinden iPhone 20 Pro serisinin kavisli ön cam panellerine ait yeni fotoğraflar paylaştı. Foxconn üretim hattından sızdırıldığı belirtilen kapaklar dört kenardan kavisli bir ya",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -633,21 +635,21 @@
     "2026-12-29": {
       "reels": 3,
       "posts": 4,
-      "stories": 4,
+      "stories": 5,
       "breaking": 3
     }
   },
   "last_post_iso": "2026-12-29T12:01:53.817371+03:00",
   "last_breaking_iso": "2026-12-29T11:02:05.894322+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "CNN Türk",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -729,7 +731,7 @@
     "breaking-18": 1798480916.6239247,
     "0830": 1798533079.6765406,
     "1815": 1798481787.4539518,
-    "0930": 1798450324.9979622,
+    "0930": 1798536702.7064176,
     "0945": 1798451252.892306,
     "breaking-20": 1798488148.111354,
     "1230": 1798461064.3172483,
@@ -749,10 +751,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798362847.4,
-        "feed"
-      ],
       [
         1798364314.1,
         "story"
@@ -1064,6 +1062,10 @@
       [
         1798535413.3,
         "feed"
+      ],
+      [
+        1798537100.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1208,13 +1210,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Türkiye Güreş Şampiyonası'nda kadınlar kategorisinde şampiyonlar belli oldu",
-      "s": "Ankara'daki Sinan Şamil Sam Spor Salonu'nda düzenlenen Türkiye Güreş Şampiyonası'nın kadınlar kategorisi müsabakaları tamamlandı. İstanbul Büyükşehir Belediyespor kadınlar takım sıralamasında zirvede yer alırken, ASKİ Spor Kulübü grekoromen",
-      "c": "GÜNDEM",
-      "src": "Anadolu Ajansı"
-    },
     {
       "d": "2026-12-27",
       "t": "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi",
@@ -1557,6 +1552,13 @@
       "s": "Ankara Sanayi Odası Başkanı Seyit Ardıç, sanayicilerin yüksek finansman maliyetleri, daralan talep ve artan üretim giderleri nedeniyle zorlandığını belirtti. Ardıç, üretim kapasitesi, istihdam ve ihracat pazarlarındaki kayıpların önlenmesi",
       "c": "EKONOMİ",
       "src": "Dünya"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "İddia: iPhone 20 Pro’nun kavisli ön cam paneline yeni bakış",
+      "s": "Sızıntılarıyla tanınan Ice Universe, sosyal medya platformu X üzerinden iPhone 20 Pro serisinin kavisli ön cam panellerine ait yeni fotoğraflar paylaştı. Foxconn üretim hattından sızdırıldığı belirtilen kapaklar dört kenardan kavisli bir ya",
+      "c": "TEKNOLOJİ",
+      "src": "CNN Türk"
     }
   ],
   "meta_api_calls": {
@@ -1600,7 +1602,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 76,
+      "publish": 81,
       "other": 11
     }
   },
@@ -1833,7 +1835,7 @@
     },
     "2026-12-29": {
       "s:Hürriyet": 2,
-      "g:ana akım": 4,
+      "g:ana akım": 5,
       "s:Dünya": 3,
       "g:ekonomi": 3,
       "s:Sözcü": 1,
@@ -1841,7 +1843,8 @@
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
       "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1
+      "g:hükümete yakın": 1,
+      "s:CNN Türk": 1
     }
   },
   "video_specials": {
@@ -2729,9 +2732,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 14,
+        "onay": 15,
         "engel": 2,
-        "ikinci": 5
+        "ikinci": 6
       }
     },
     "yayinlar": [
@@ -2804,6 +2807,11 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "ASO Başkanı Seyit Ardıç sanayicilerin finansman ve üretim maliyeti sorunlarına karşı acil önlem çağrısı yaptı"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "story",
+        "baslik": "İddia: iPhone 20 Pro’nun kavisli ön cam paneline yeni bakış"
       }
     ],
     "listeler": [],
