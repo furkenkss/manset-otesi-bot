@@ -420,16 +420,10 @@
     "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeye-cok-nitelikli-cok-sahsiyetli-ufuk-ve-vizyon-sahibi-guclu-bir-nesil-kazandirdik-968282.html",
     "https://medyascope.tv/2026/12/29/danistaydan-sahap-kavcioglu-ve-dort-bddk-yoneticisi-hakkinda-sorusturma-iznine-onay/",
     "https://www.yenisafak.com/video/gundem/cumhurbaskani-erdogan-kaanla-bu-vatanin-evlatlarini-hor-gorenlere-cevap-verdik-4887006",
-    "https://www.ekonomim.com/ekonomi/bakan-bolattan-made-in-eu-hamlesi-sektor-temsilcileriyle-kritik-toplanti-haberi-940528"
+    "https://www.ekonomim.com/ekonomi/bakan-bolattan-made-in-eu-hamlesi-sektor-temsilcileriyle-kritik-toplanti-haberi-940528",
+    "https://www.aa.com.tr/tr/gundem/konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi/4174847"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Hürriyet",
-      "title": "Hakkari ve Van'da eğitime kar engeli…. Bazı okullar tatil edildi",
-      "sum": "Hakkari merkez ile Yüksekova ve Van'ın Başkale ilçelerinde etkili olan yoğun kar yağışı, buzlanma ve don riski nedeniyle 29 Aralık 2026 Salı günü eğitime 1 gün süreyle ara verildi. Hakkari merkez ve Yüksekova'da tüm resmi ve özel okullar il",
-      "d": "2026-12-28"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -569,6 +563,13 @@
       "title_orig": "Bakan Bolat'tan Made in EU hamlesi: Sektör temsilcileriyle kritik toplantı",
       "sum": "Görüşmede Türkiye'nin haklarının korunması için atılacak adımlar değerlendirildi.",
       "d": "2026-12-29"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Konya'da 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı",
+      "sum": "Konya'da 21 Aralık'ta 6 katlı Talha Apartmanı'nın kısmen çökmesi sonucu 3 kişi yaşamını yitirmiş, 10 kişi yaralanmıştı. Olayla ilgili yürütülen soruşturma kapsamında şantiye şefi Ramazan Ç. ve fenni mesul Mevlüt P'nin de aralarında bulunduğ",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -644,25 +645,25 @@
       "breaking": 4
     },
     "2026-12-29": {
-      "reels": 7,
+      "reels": 8,
       "posts": 6,
       "stories": 9,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-29T16:45:55.972709+03:00",
+  "last_post_iso": "2026-12-29T18:01:12.880680+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "night_news",
+  "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -731,7 +732,7 @@
     "1330": 1798551138.627789,
     "1345": 1798551955.9751172,
     "1415": 1798553782.7316287,
-    "1500": 1798470078.7089431,
+    "1500": 1798556473.23921,
     "1545": 1798472794.0707417,
     "breaking-16": 1798473731.475229,
     "1630": 1798475473.9829526,
@@ -762,14 +763,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798381470.4,
-        "story"
-      ],
-      [
-        1798384135.4,
-        "feed"
-      ],
       [
         1798386004.0,
         "feed"
@@ -1077,6 +1070,10 @@
       [
         1798554115.5,
         "story"
+      ],
+      [
+        1798557150.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1087,7 +1084,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798551138.1,
+      "ts": 1798556472.9,
       "usage": 36,
       "total": 100
     },
@@ -1109,14 +1106,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798466257.3,
-        "otel saunasında korkutan yangın: 1 kişi yaralandı"
-      ],
-      [
-        1798470517.2,
-        "türkiye'nin yerli haberleşme uydusu türksat 6a görevinde iki yılı geride bıraktı"
-      ],
       [
         1798472659.2,
         "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı"
@@ -1192,16 +1181,20 @@
       [
         1798552619.6,
         "danıştay’dan şahap kavcıoğlu ve dört bddk yöneticisi hakkında soruşturma iznine onay"
+      ],
+      [
+        1798557150.4,
+        "konya'da 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1221,13 +1214,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "28 Aralık güncel kur: Dolar 51,66 TL, euro 55,25 TL",
-      "s": "28 Aralık güncel döviz kuruna göre 1 dolar 51,66 TL, 1 euro 55,25 TL. Banka ve döviz bürosu fiyatları küçük farklar gösterebilir.",
-      "c": "EKONOMİ",
-      "src": "Dünya"
-    },
     {
       "d": "2026-12-28",
       "t": "Ege Denizi - [159.00 km] Datça (Muğla): 4,5 büyüklüğünde deprem",
@@ -1570,6 +1556,13 @@
       "s": "Görüşmede Türkiye'nin haklarının korunması için atılacak adımlar değerlendirildi.",
       "c": "EKONOMİ",
       "src": "Ekonomim"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Konya'da 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı",
+      "s": "Konya'da 21 Aralık'ta 6 katlı Talha Apartmanı'nın kısmen çökmesi sonucu 3 kişi yaşamını yitirmiş, 10 kişi yaralanmıştı. Olayla ilgili yürütülen soruşturma kapsamında şantiye şefi Ramazan Ç. ve fenni mesul Mevlüt P'nin de aralarında bulunduğ",
+      "c": "GÜNDEM",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1613,8 +1606,8 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 141,
-      "other": 15
+      "publish": 146,
+      "other": 16
     }
   },
   "original_content": {
@@ -1859,11 +1852,12 @@
       "s:Cumhuriyet": 1,
       "s:Diken": 1,
       "s:TRT Haber": 2,
-      "g:kamu": 2,
+      "g:kamu": 3,
       "s:ShiftDelete": 1,
       "s:Sabah": 1,
       "s:Ekonomim": 2,
-      "s:Medyascope": 1
+      "s:Medyascope": 1,
+      "s:Anadolu Ajansı": 1
     }
   },
   "video_specials": {
@@ -2817,9 +2811,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 26,
+        "onay": 27,
         "engel": 2,
-        "ikinci": 17
+        "ikinci": 18
       }
     },
     "yayinlar": [
@@ -2952,6 +2946,11 @@
         "gun": "2026-12-29",
         "grup": "story",
         "baslik": "Ticaret Bakanı Ömer Bolat, AB'nin Made in EU politikası için sektör temsilcileriyle görüştü"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "Konya'da 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı"
       }
     ],
     "listeler": [],
@@ -3097,14 +3096,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798379915.2,
-        "ok"
-      ],
-      [
-        1798384149.1,
-        "ok"
-      ],
-      [
         1798389618.8,
         "ok"
       ],
@@ -3226,6 +3217,10 @@
       ],
       [
         1798552639.1,
+        "ok"
+      ],
+      [
+        1798557184.6,
         "ok"
       ]
     ],
