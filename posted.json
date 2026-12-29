@@ -426,17 +426,10 @@
     "https://www.aa.com.tr/tr/ekonomi/besilik-hayvan-ureticileri-esknin-fiyat-politikasindan-memnun/4174922",
     "https://www.cumhuriyet.com.tr/dunya/eisenkot-a-ev-yok-netanyahu-gecici-konuta-tadilat-bahanesiyle-el-koydu-2569060",
     "https://www.aa.com.tr/tr/ekonomi/bangladesin-amiral-gemisi-aselsanin-savas-sistemleriyle-modernize-edilecek/4174968",
-    "https://www.sabah.com.tr/dunya/irandan-carpici-abd-degerlendirmesi-kubaya-iran-savasinin-cikmazindan-kurtulmak-icin-saldirdi-7732206"
+    "https://www.sabah.com.tr/dunya/irandan-carpici-abd-degerlendirmesi-kubaya-iran-savasinin-cikmazindan-kurtulmak-icin-saldirdi-7732206",
+    "https://webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi/"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "İddia: Arjantin'de Çin'de üretilen elektrikli araçların ithalatını 10 yıl yasaklayacak yasa tasarısı sunuldu",
-      "title_orig": "Elektrikli araçlara 10 yıllık yasak masaya geldi: Düzenleme kabul edildiği anda yasaklanacak",
-      "sum": "Arjantin Temsilciler Meclisi'ne sunulan yeni yasa tasarısı, Çin'de üretilen tüm elektrikli, hibrit ve şarj edilebilir hibrit araçların ithalatına 10 yıl süreyle yasak getirmeyi öngörüyor. Düzenleme kabul edilirse, yayımından 30 gün sonra yü",
-      "d": "2026-12-29"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -576,6 +569,13 @@
       "title_orig": "İran’dan çarpıcı ABD değerlendirmesi! “Küba'ya İran savaşının çıkmazından kurtulmak için saldırdı”",
       "sum": "İran Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Muhsin Rızai, \"ABD, kaybettiği itibarını yeniden tesis etmek amacıyla Küba'ya saldırdı ancak bu girişim, ülkenin uluslararası alandaki itibarını daha da zedelemekten başka bir sonuç doğurm",
       "d": "2026-12-29"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "Webrazzi",
+      "title": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı",
+      "sum": "Anthropic, yapay zeka asistanı Claude'un masaüstü uygulamasına önceden haber vermeden eklediği ve kullanıcı cihazlarını tarayan Umber Finch adlı gizli modülü, geliştiricilerin tepkileri üzerine kaldırdı. Bağımsız araştırmacılar uygulamanın ",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -653,21 +653,21 @@
     "2026-12-29": {
       "reels": 10,
       "posts": 7,
-      "stories": 11,
+      "stories": 12,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-29T20:46:02.020319+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "Sabah",
-  "last_category": "DÜNYA",
+  "last_source": "Webrazzi",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
-    "DÜNYA"
+    "DÜNYA",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -749,7 +749,7 @@
     "0815": 1798532186.6150603,
     "breaking-18": 1798567314.680806,
     "0830": 1798533079.6765406,
-    "1815": 1798481787.4539518,
+    "1815": 1798568229.0660992,
     "0930": 1798536702.7064176,
     "0945": 1798537551.991075,
     "breaking-20": 1798488148.111354,
@@ -769,10 +769,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798395861.9,
-        "story"
-      ],
       [
         1798397201.3,
         "feed"
@@ -1080,6 +1076,10 @@
       [
         1798566835.9,
         "feed"
+      ],
+      [
+        1798568808.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1090,7 +1090,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798563723.6,
+      "ts": 1798568228.6,
       "usage": 36,
       "total": 100
     },
@@ -1224,13 +1224,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "SPK'dan 4 fon için yeni karar: 31 Aralık'a kadar ödeme yapılacak",
-      "s": "Sermaye Piyasası Kurulu (SPK), tasfiye sürecinde bulunan bazı yatırım fonları için yeni kararlar açıkladı. Tasfiye kapsamındaki 123 fonda bugüne kadar yüz binlerce yatırımcıya toplam 199,5 milyar lira ödeme yapıldı.",
-      "c": "EKONOMİ",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-28",
       "t": "Sınırın sıfır noktasında -20 derecede vatan nöbeti. Hudut kartalları geçit vermiyor",
@@ -1573,6 +1566,13 @@
       "s": "İran Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Muhsin Rızai, \"ABD, kaybettiği itibarını yeniden tesis etmek amacıyla Küba'ya saldırdı ancak bu girişim, ülkenin uluslararası alandaki itibarını daha da zedelemekten başka bir sonuç doğurm",
       "c": "DÜNYA",
       "src": "Sabah"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı",
+      "s": "Anthropic, yapay zeka asistanı Claude'un masaüstü uygulamasına önceden haber vermeden eklediği ve kullanıcı cihazlarını tarayan Umber Finch adlı gizli modülü, geliştiricilerin tepkileri üzerine kaldırdı. Bağımsız araştırmacılar uygulamanın",
+      "c": "TEKNOLOJİ",
+      "src": "Webrazzi"
     }
   ],
   "meta_api_calls": {
@@ -1616,8 +1616,8 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 172,
-      "other": 18
+      "publish": 177,
+      "other": 19
     }
   },
   "original_content": {
@@ -1867,7 +1867,8 @@
       "s:Sabah": 2,
       "s:Ekonomim": 2,
       "s:Medyascope": 1,
-      "s:Anadolu Ajansı": 1
+      "s:Anadolu Ajansı": 1,
+      "s:Webrazzi": 1
     }
   },
   "video_specials": {
@@ -2821,9 +2822,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 32,
+        "onay": 33,
         "engel": 3,
-        "ikinci": 24
+        "ikinci": 25
       }
     },
     "yayinlar": [
@@ -2986,6 +2987,11 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "İran’dan çarpıcı ABD değerlendirmesi. “Küba'ya İran savaşının çıkmazından kurtulmak için saldırdı”"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "story",
+        "baslik": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı"
       }
     ],
     "listeler": [],
