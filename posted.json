@@ -421,16 +421,10 @@
     "https://medyascope.tv/2026/12/29/danistaydan-sahap-kavcioglu-ve-dort-bddk-yoneticisi-hakkinda-sorusturma-iznine-onay/",
     "https://www.yenisafak.com/video/gundem/cumhurbaskani-erdogan-kaanla-bu-vatanin-evlatlarini-hor-gorenlere-cevap-verdik-4887006",
     "https://www.ekonomim.com/ekonomi/bakan-bolattan-made-in-eu-hamlesi-sektor-temsilcileriyle-kritik-toplanti-haberi-940528",
-    "https://www.aa.com.tr/tr/gundem/konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi/4174847"
+    "https://www.aa.com.tr/tr/gundem/konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi/4174847",
+    "https://www.trthaber.com/haber/ekonomi/kuresel-ticaret-ve-yatirimlarda-yapay-zeka-ve-jeopolitik-riskler-one-cikti-968260.html"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Kamu konutlarında 2027 yılı kira bedelleri belli oldu",
-      "sum": "Kamu konutlarında 2027 yılında uygulanacak yeni kira tarifesi Resmi Gazete'de yayımlandı. Buna göre konutların özelliklerine bağlı olarak metrekare başına aylık kira tutarı 13,08 lira ile 26,81 lira arasında olacak. Ayrıca elektrik, su, yak",
-      "d": "2026-12-29"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sözcü",
@@ -570,6 +564,13 @@
       "title": "Konya'da 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı",
       "sum": "Konya'da 21 Aralık'ta 6 katlı Talha Apartmanı'nın kısmen çökmesi sonucu 3 kişi yaşamını yitirmiş, 10 kişi yaralanmıştı. Olayla ilgili yürütülen soruşturma kapsamında şantiye şefi Ramazan Ç. ve fenni mesul Mevlüt P'nin de aralarında bulunduğ",
       "d": "2026-12-29"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "TRT Haber",
+      "title": "Küresel ticaret ve yatırımlarda yapay zeka ve jeopolitik riskler öne çıktı",
+      "sum": "Birleşmiş Milletler Ticaret ve Kalkınma Örgütü (UNCTAD), 2026 yılına dair değerlendirmesinde küresel ekonomideki kırılganlıkların arttığını belirtti. Yapay zeka talebi, yarı iletken yatırımları ve kritik minerallere erişim rekabeti ticaret ",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -647,21 +648,21 @@
     "2026-12-29": {
       "reels": 8,
       "posts": 7,
-      "stories": 9,
+      "stories": 10,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-29T18:01:12.880680+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "GÜNDEM",
+  "last_source": "TRT Haber",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
@@ -734,7 +735,7 @@
     "1345": 1798551955.9751172,
     "1415": 1798553782.7316287,
     "1500": 1798556473.23921,
-    "1545": 1798472794.0707417,
+    "1545": 1798559192.1287043,
     "breaking-16": 1798473731.475229,
     "1630": 1798475473.9829526,
     "0700": 1798527703.4741604,
@@ -763,14 +764,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798386004.0,
-        "feed"
-      ],
-      [
-        1798386919.5,
-        "story"
-      ],
       [
         1798389612.2,
         "feed"
@@ -1078,6 +1071,10 @@
       [
         1798558580.3,
         "feed"
+      ],
+      [
+        1798559739.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1222,13 +1219,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Ege Denizi - [159.00 km] Datça (Muğla): 4,5 büyüklüğünde deprem",
-      "s": "Ege Denizi - [159.00 km] Datça (Muğla) deprem büyüklük 4,5 AFAD",
-      "c": "GÜNDEM",
-      "src": "AFAD"
-    },
     {
       "d": "2026-12-28",
       "t": "Petrol fiyatlarında savaş ve arz fazlası ikilemi",
@@ -1571,6 +1561,13 @@
       "s": "Konya'da 21 Aralık'ta 6 katlı Talha Apartmanı'nın kısmen çökmesi sonucu 3 kişi yaşamını yitirmiş, 10 kişi yaralanmıştı. Olayla ilgili yürütülen soruşturma kapsamında şantiye şefi Ramazan Ç. ve fenni mesul Mevlüt P'nin de aralarında bulunduğ",
       "c": "GÜNDEM",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Küresel ticaret ve yatırımlarda yapay zeka ve jeopolitik riskler öne çıktı",
+      "s": "Birleşmiş Milletler Ticaret ve Kalkınma Örgütü (UNCTAD), 2026 yılına dair değerlendirmesinde küresel ekonomideki kırılganlıkların arttığını belirtti. Yapay zeka talebi, yarı iletken yatırımları ve kritik minerallere erişim rekabeti ticaret",
+      "c": "EKONOMİ",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1614,7 +1611,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 151,
+      "publish": 156,
       "other": 16
     }
   },
@@ -1859,8 +1856,8 @@
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 1,
       "s:Diken": 1,
-      "s:TRT Haber": 2,
-      "g:kamu": 3,
+      "s:TRT Haber": 3,
+      "g:kamu": 4,
       "s:ShiftDelete": 1,
       "s:Sabah": 1,
       "s:Ekonomim": 2,
@@ -2819,9 +2816,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 28,
+        "onay": 29,
         "engel": 2,
-        "ikinci": 19
+        "ikinci": 20
       }
     },
     "yayinlar": [
@@ -2964,6 +2961,11 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "PİYASALAR KAPANIŞ ÖZETİ"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "story",
+        "baslik": "Küresel ticaret ve yatırımlarda yapay zeka ve jeopolitik riskler öne çıktı"
       }
     ],
     "listeler": [],
