@@ -422,17 +422,10 @@
     "https://www.yenisafak.com/video/gundem/cumhurbaskani-erdogan-kaanla-bu-vatanin-evlatlarini-hor-gorenlere-cevap-verdik-4887006",
     "https://www.ekonomim.com/ekonomi/bakan-bolattan-made-in-eu-hamlesi-sektor-temsilcileriyle-kritik-toplanti-haberi-940528",
     "https://www.aa.com.tr/tr/gundem/konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi/4174847",
-    "https://www.trthaber.com/haber/ekonomi/kuresel-ticaret-ve-yatirimlarda-yapay-zeka-ve-jeopolitik-riskler-one-cikti-968260.html"
+    "https://www.trthaber.com/haber/ekonomi/kuresel-ticaret-ve-yatirimlarda-yapay-zeka-ve-jeopolitik-riskler-one-cikti-968260.html",
+    "https://www.aa.com.tr/tr/ekonomi/besilik-hayvan-ureticileri-esknin-fiyat-politikasindan-memnun/4174922"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sözcü",
-      "title": "ABD, Küba'daki askeri üssü F-35 uçaklarıyla vurdu ve Küba yönetimi diplomatik ilişkileri kesti",
-      "title_orig": "Küba Başkanı saldırıdan sonra uniformaları çekti, sokağa çıktı: Silahlar çekildi, savaş daha yeni başlıyor",
-      "sum": "ABD, pazartesi günü dört F-35 savaş uçağıyla Küba'daki bir tersane ve askeri üssü hedef aldı. Saldırı sonrası Küba Devlet Başkanı Miguel Diaz-Canel, \"Kimse burada teslim olmuyor!\" diyerek ABD ile diplomatik ilişkilerin kesildiğini duyurdu. ",
-      "d": "2026-12-29"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -571,6 +564,14 @@
       "title": "Küresel ticaret ve yatırımlarda yapay zeka ve jeopolitik riskler öne çıktı",
       "sum": "Birleşmiş Milletler Ticaret ve Kalkınma Örgütü (UNCTAD), 2026 yılına dair değerlendirmesinde küresel ekonomideki kırılganlıkların arttığını belirtti. Yapay zeka talebi, yarı iletken yatırımları ve kritik minerallere erişim rekabeti ticaret ",
       "d": "2026-12-29"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Tunç, kırmızı et sektöründe fiyatların kontrolsüz şekilde artmasının piyasa dengesini bozabileceğini belirtti",
+      "sum": "Kırmızı et sektöründe üretim döngüsünün uzun ve girdi maliyetlerinin yüksek olduğunu belirten Tunç, fiyatlarla ilgili açıklamaların üretim kararlarını doğrudan etkilediğini söyledi. Üreticinin emeğinin karşılığını almasının önemli olduğunu ",
+      "d": "2026-12-29",
+      "seri": true
     }
   ],
   "daily_counts": {
@@ -646,13 +647,13 @@
       "breaking": 4
     },
     "2026-12-29": {
-      "reels": 8,
+      "reels": 9,
       "posts": 7,
       "stories": 10,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-29T18:01:12.880680+03:00",
+  "last_post_iso": "2026-12-29T19:31:03.743747+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
   "last_source": "TRT Haber",
   "last_category": "EKONOMİ",
@@ -737,7 +738,7 @@
     "1500": 1798556473.23921,
     "1545": 1798559192.1287043,
     "breaking-16": 1798560114.3169575,
-    "1630": 1798475473.9829526,
+    "1630": 1798561863.7461262,
     "0700": 1798527703.4741604,
     "1700": 1798477358.8620586,
     "1745": 1798479997.234006,
@@ -1075,6 +1076,10 @@
       [
         1798559739.7,
         "story"
+      ],
+      [
+        1798562292.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1107,10 +1112,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798472659.2,
-        "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı"
-      ],
       [
         1798476091.9,
         "ticaret bakanlığından avmlere ibadet genelgesi"
@@ -1190,6 +1191,10 @@
       [
         1798558580.3,
         "pi̇yasalar kapaniş özeti̇"
+      ],
+      [
+        1798562292.3,
+        "1. ticaret bakanlığı 2027 asgari ücret sonrası 81 ilde denetim başlattı. bakanlık, asgari ücret artışını fırsata çevirerek haksız fiyat artışı yapan işletmeleri"
       ]
     ],
     "recent_variants": {
@@ -1219,13 +1224,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Petrol fiyatlarında savaş ve arz fazlası ikilemi",
-      "s": "Brent petrolün varil fiyatı, küresel arz fazlası beklentileri nedeniyle 90 doların altına düştü. ABD-İran arasındaki gerilim ve Hürmüz Boğazı'ndaki ticari gemilere yönelik saldırılar arz endişelerini artırsa da, piyasadaki arz fazlası fiyat",
-      "c": "EKONOMİ",
-      "src": "Dünya"
-    },
     {
       "d": "2026-12-28",
       "t": "Van'da 4,4 büyüklüğünde deprem",
@@ -1568,6 +1566,13 @@
       "s": "Birleşmiş Milletler Ticaret ve Kalkınma Örgütü (UNCTAD), 2026 yılına dair değerlendirmesinde küresel ekonomideki kırılganlıkların arttığını belirtti. Yapay zeka talebi, yarı iletken yatırımları ve kritik minerallere erişim rekabeti ticaret",
       "c": "EKONOMİ",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Tunç, kırmızı et sektöründe fiyatların kontrolsüz şekilde artmasının piyasa dengesini bozabileceğini belirtti",
+      "s": "Kırmızı et sektöründe üretim döngüsünün uzun ve girdi maliyetlerinin yüksek olduğunu belirten Tunç, fiyatlarla ilgili açıklamaların üretim kararlarını doğrudan etkilediğini söyledi. Üreticinin emeğinin karşılığını almasının önemli olduğunu",
+      "c": "GÜNDEM",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1611,7 +1616,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 156,
+      "publish": 161,
       "other": 17
     }
   },
@@ -2816,9 +2821,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 29,
+        "onay": 30,
         "engel": 2,
-        "ikinci": 20
+        "ikinci": 21
       }
     },
     "yayinlar": [
@@ -2966,6 +2971,11 @@
         "gun": "2026-12-29",
         "grup": "story",
         "baslik": "Küresel ticaret ve yatırımlarda yapay zeka ve jeopolitik riskler öne çıktı"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "1. Ticaret Bakanlığı 2027 asgari ücret sonrası 81 ilde denetim başlattı. Bakanlık, asgari ücret artışını fırsata çevirerek haksız fiyat artı"
       }
     ],
     "listeler": [],
@@ -2973,14 +2983,11 @@
   },
   "gunluk_seri": {
     "tries": {
-      "2026-12-28": 2
+      "2026-12-29": 1
     },
-    "no": 7,
-    "last": "2026-12-28",
+    "no": 8,
+    "last": "2026-12-29",
     "recent": [
-      "Bakan Şimşek'ten emekliye zam mesajı: Enflasyonun epey üzerinde tutacağız",
-      "2027 yılı asgari ücreti yüzde 30,08 artışla net 36 bin 521 lira olarak belirlendi",
-      "Bakan Işıkhan açıkladı: 5 puanlık prim indiriminin süresi uzatıldı",
       "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
       "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
       "Süt sektörü yeni yılda toparlanma bekliyor",
@@ -2992,7 +2999,10 @@
       "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor",
       "Yeni nesil benzin satışa çıktı: Araçlarda altı ay boyunca denenecek",
       "THY'den KKTC seferlerinde avantajlı bilet kampanyası",
-      "Dolar 51,65 TL, son bir haftada yüzde 0,45 arttı"
+      "Dolar 51,65 TL, son bir haftada yüzde 0,45 arttı",
+      "Asgari ücret zammı sonrası 81 ilde denetim: 2 milyondan fazla ürün incelendi",
+      "Akaryakıtta ÖTV artışı uygulanmayacak",
+      "Tunç, kırmızı et sektöründe fiyatların kontrolsüz şekilde artmasının piyasa dengesini bozabileceğini belirtti"
     ]
   },
   "facebook_reels": {
@@ -3241,6 +3251,10 @@
       ],
       [
         1798557184.6,
+        "ok"
+      ],
+      [
+        1798562299.7,
         "ok"
       ]
     ],
