@@ -1632,6 +1632,7 @@ def save_posted(data: dict):
     except Exception as _le:
         print(f"Lisans kaydı atlandı: {_le}")
     insights_weekly.stamp_items(data, datetime.now(TR_TZ))  # today_items gün damgası (yayın kanalı özeti için)
+    son_basvuru.harvest(data, datetime.now(TR_TZ))
     data["urls"] = data["urls"][-500:]
     data["today_items"] = data["today_items"][-20:]
     try:
@@ -1853,6 +1854,8 @@ def fetch_candidate_news(posted_urls: set):
                 link = (entry.get("link") or "").strip()
                 title = clean_title(clean_html(entry.get("title", "")))
                 summary = clean_html(entry.get("summary") or entry.get("description") or "")
+                if title:
+                    son_basvuru.see(title, summary, src["source"], src.get("tier", 2))
                 if not link or not title or link in posted_urls:
                     continue
                 lower_title = title.lower()
@@ -4285,6 +4288,8 @@ import gunluk_seri
 import sahne_reels
 import yarin
 import yeni_yil
+import zam_hesabi
+import son_basvuru
 
 NEWS_VIDEO_BRAND = {"label": "MANŞET ÖTESİ", "handle": "@manset.otesi"}
 _SPACE_RE = re.compile(r"\b(?:uzay|nasa|astronot|roket|uydu|mars|ay'a|ay yüzeyi|güneş tutulması|ay tutulması|gezegen|galaksi|teleskop|meteor|kuyruklu yıldız)")
@@ -4633,6 +4638,63 @@ def try_tomorrow_reel(now_tr: datetime, data: dict, demo: bool = False) -> bool:
     return True
 
 
+def _raise_articles(candidates: list) -> list:
+    """Zam haberlerinin tam metinleri: (kaynak, başlık + metin)."""
+    out = []
+    for c in candidates:
+        if len(out) >= 8:
+            break
+        if zam_hesabi.related(c["title"], c.get("summary", "")):
+            body = enrich_summary_from_url(c["link"], c.get("summary", ""), min_target=4000, title=c["title"])
+            out.append((c["source"], f"{c['title']}. {body}"))
+    return out
+
+
+def try_raise_reel(now_tr: datetime, data: dict, demo: bool = False) -> bool:
+    """"Sana ne kadar?" (zam_hesabi.py): oran açıklanınca bir Reels turunun yerine, dönem başına bir kez."""
+    if not demo and not zam_hesabi.due(data, now_tr):
+        return False
+    if demo:  # deneme: oran örnektir, yalnız görünüm için
+        rates, when = {"emekli": 12.0, "memur": 10.0}, now_tr.replace(year=2027, month=1, day=5)
+    else:
+        since = (now_tr - zam_hesabi.release_time(now_tr)).total_seconds() / 60
+        cands = [c for c in fetch_candidate_news(set()) if c.get("age_minutes", 9999) <= since]  # açıklama öncesi sayılmaz
+        rates, when = zam_hesabi.agreed(_raise_articles(cands)), now_tr
+    content = zam_hesabi.content(rates, when)
+    if not content:
+        print("[ZAM] Oran en az 2 kaynakta aynı görünmüyor; video yapılmıyor.")
+        return False
+    zam_hesabi.note_try(data, now_tr)
+    if not _publish_scene_reel(content, now_tr, data, CATEGORY_ACCENT_COLORS["EKONOMİ"], "zam hesabı"):
+        save_posted(data)
+        return False
+    zam_hesabi.mark_done(data, now_tr)
+    save_posted(data)
+    write_step_summary("REEL - SANA NE KADAR", f"Oranlar: {rates}", "zam_hesabi")
+    return True
+
+
+def try_deadline_reel(now_tr: datetime, data: dict, demo: bool = False) -> bool:
+    """"Son başvuru tarihleri" (son_basvuru.py): pazartesi bir Reels turunun yerine, haftada bir."""
+    if not demo and not son_basvuru.due(data, now_tr):
+        return False
+    if demo:
+        fetch_candidate_news(set())
+        son_basvuru.harvest(data, now_tr)
+    content = son_basvuru.content(son_basvuru.pick(data, now_tr))
+    if not content:
+        print("[SON BAŞVURU] Tarihi kesin 3 madde yok; video yapılmıyor.")
+        return False
+    son_basvuru.note_try(data, now_tr)
+    if not _publish_scene_reel(content, now_tr, data, CATEGORY_ACCENT_COLORS["GÜNDEM"], "son başvuru"):
+        save_posted(data)
+        return False
+    son_basvuru.mark_done(data, now_tr)
+    save_posted(data)
+    write_step_summary("REEL - SON BAŞVURU TARİHLERİ", f"{len(content['scenes']) - 1} madde", "son_basvuru")
+    return True
+
+
 def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
     """Reels turunda sırayla: taze büyük deprem haritası > günlük deprem özeti (19-23) > dolar/euro grafiği
     (hafta içi 11-16, 30 günde bir) > günün manşetleri geri sayımı (21-02). Diğerleri günde bir kez; toplam günde en çok 3."""
@@ -4643,7 +4705,7 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
         vs.pop(k, None)
     done = vs.setdefault(day, [])
     series_due = gunluk_seri.due(data, now_tr, "news")
-    if try_new_year_reel(now_tr, data):
+    if try_new_year_reel(now_tr, data) or try_raise_reel(now_tr, data) or try_deadline_reel(now_tr, data):
         return True
     if len(done) >= MAX_DAILY_VIDEO_SPECIALS:
         # seri ve "yarın ne var" günlük özel video sınırına takılmaz
@@ -4861,10 +4923,12 @@ def main():
         else:
             print("::error::video_deneme modu yalnız deneme modunda (dry_run) çalışır.")
         return
-    if FORCE_MODE in ("yilbasi", "yarin"):  # yalnız deneme modu
+    demos = {"yilbasi": try_new_year_reel, "yarin": try_tomorrow_reel, "zam_hesabi": try_raise_reel,
+             "son_basvuru": try_deadline_reel}
+    if FORCE_MODE in demos:  # yalnız deneme modu
         if not DRY_RUN:
             print(f"::error::{FORCE_MODE} modu yalnız deneme modunda (dry_run) çalışır.")
-        elif not (try_new_year_reel if FORCE_MODE == "yilbasi" else try_tomorrow_reel)(now_tr, data, demo=True):
+        elif not demos[FORCE_MODE](now_tr, data, demo=True):
             print(f"::warning::Deneme: {FORCE_MODE} videosu üretilemedi.")
         return
     try:
