@@ -403,16 +403,10 @@
     "https://www.dunya.com/ekonomi/asgari-ucret-zammi-sonrasi-81-ilde-denetim-2-milyondan-fazla-urun-incelendi-haberi-852502",
     "https://tr.euronews.com/2026/12/29/istanbulda-yilbasi-tedbirleri-aciklandi-8-ilceye-agir-tonajli-arac-yasagi",
     "https://tr.euronews.com/2026/12/29/istanbulda-yilbasi-tedbirleri-aciklandi-8-ilceye-agir-tonajli-arac-yasagi",
-    "https://www.milliyet.com.tr/gundem/son-dakika-kayseride-3-5-buyuklugunde-deprem-7833054"
+    "https://www.milliyet.com.tr/gundem/son-dakika-kayseride-3-5-buyuklugunde-deprem-7833054",
+    "https://www.yenisafak.com/galeri/ekonomi/elektrikli-araclara-10-yillik-yasak-masaya-geldi-duzenleme-kabul-edildigi-anda-yasaklanacak-4886844"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Diken",
-      "title": "Kontrolden çıkan kentsel dönüşüm: Bina E-5'e çöktü",
-      "sum": "İstanbul'un Esenyurt ilçesinde kentsel dönüşüm amacıyla yıkılan bir bina, E-5 karayolu tarafına doğru çöktü. Olay sırasında yoldan geçen iki araç, bir motosiklet ile kaldırımdaki iki yaya şans eseri kurtuldu. Çökme nedeniyle çevreyi yoğun b",
-      "d": "2026-12-28"
-    },
     {
       "category": "DÜNYA",
       "source": "Euronews Türkçe",
@@ -550,6 +544,14 @@
       "title": "Kayseri'de 3.5 büyüklüğünde deprem",
       "sum": "Kayseri'nin Pınarbaşı ilçesinde saat 10.38'de 3.5 büyüklüğünde deprem oldu. Afet ve Acil Durum Yönetimi Başkanlığının verilerine göre sarsıntı 8.22 kilometre derinlikte gerçekleşti.",
       "d": "2026-12-29"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "İddia: Arjantin'de Çin'de üretilen elektrikli araçların ithalatını 10 yıl yasaklayacak yasa tasarısı sunuldu",
+      "title_orig": "Elektrikli araçlara 10 yıllık yasak masaya geldi: Düzenleme kabul edildiği anda yasaklanacak",
+      "sum": "Arjantin Temsilciler Meclisi'ne sunulan yeni yasa tasarısı, Çin'de üretilen tüm elektrikli, hibrit ve şarj edilebilir hibrit araçların ithalatına 10 yıl süreyle yasak getirmeyi öngörüyor. Düzenleme kabul edilirse, yayımından 30 gün sonra yü",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -627,21 +629,21 @@
     "2026-12-29": {
       "reels": 2,
       "posts": 3,
-      "stories": 3,
+      "stories": 4,
       "breaking": 3
     }
   },
   "last_post_iso": "2026-12-29T10:32:12.187230+03:00",
   "last_breaking_iso": "2026-12-29T11:02:05.894322+03:00",
-  "last_source": "Milliyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
@@ -719,7 +721,7 @@
     "0700": 1798527703.4741604,
     "1700": 1798477358.8620586,
     "1745": 1798479997.234006,
-    "0815": 1798445810.9473898,
+    "0815": 1798532186.6150603,
     "breaking-18": 1798480916.6239247,
     "0830": 1798446686.4458797,
     "1815": 1798481787.4539518,
@@ -743,10 +745,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798359667.3,
-        "story"
-      ],
       [
         1798360726.8,
         "feed"
@@ -1054,6 +1052,10 @@
       [
         1798531704.4,
         "feed"
+      ],
+      [
+        1798532674.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1198,13 +1200,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Fransız rapçi Tiakola’nın konseri faciaya dönüştü. En az 10 kişi hayatını kaybetti. Çok sayıda yaralı var",
-      "s": "Kamerun'un başkenti Yaounde'de Fransız rap sanatçısı Tiakola'nın konserinde çıkan izdihamda en az 10 kişi hayatını kaybetti, çok sayıda kişi yaralandı. Ngoa Ekele Askeri Stadı'ndaki konser için girişinde toplanan binlerce kişinin kalabalık",
-      "c": "DÜNYA",
-      "src": "Sabah"
-    },
     {
       "d": "2026-12-27",
       "t": "AK Parti’de yılın son MYK’sı: Emekli maaşı S-400 ve Made in Eu masada",
@@ -1547,6 +1542,13 @@
       "s": "Kayseri'nin Pınarbaşı ilçesinde saat 10.38'de 3.5 büyüklüğünde deprem oldu. Afet ve Acil Durum Yönetimi Başkanlığının verilerine göre sarsıntı 8.22 kilometre derinlikte gerçekleşti.",
       "c": "GÜNDEM",
       "src": "Milliyet"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "İddia: Arjantin'de Çin'de üretilen elektrikli araçların ithalatını 10 yıl yasaklayacak yasa tasarısı sunuldu",
+      "s": "Arjantin Temsilciler Meclisi'ne sunulan yeni yasa tasarısı, Çin'de üretilen tüm elektrikli, hibrit ve şarj edilebilir hibrit araçların ithalatına 10 yıl süreyle yasak getirmeyi öngörüyor. Düzenleme kabul edilirse, yayımından 30 gün sonra yü",
+      "c": "EKONOMİ",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1590,7 +1592,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 59,
+      "publish": 65,
       "other": 10
     }
   },
@@ -1829,7 +1831,9 @@
       "s:Sözcü": 1,
       "g:muhalif": 1,
       "s:Euronews Türkçe": 1,
-      "s:Milliyet": 1
+      "s:Milliyet": 1,
+      "s:Yeni Şafak": 1,
+      "g:hükümete yakın": 1
     }
   },
   "video_specials": {
@@ -2695,9 +2699,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 11,
+        "onay": 12,
         "engel": 2,
-        "ikinci": 2
+        "ikinci": 3
       }
     },
     "yayinlar": [
@@ -2755,6 +2759,11 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "Kayseri'de 3.5 büyüklüğünde deprem"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "story",
+        "baslik": "İddia: Arjantin'de Çin'de üretilen elektrikli araçların ithalatını 10 yıl yasaklayacak yasa tasarısı sunuldu"
       }
     ],
     "listeler": [],
