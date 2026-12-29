@@ -423,16 +423,10 @@
     "https://www.ekonomim.com/ekonomi/bakan-bolattan-made-in-eu-hamlesi-sektor-temsilcileriyle-kritik-toplanti-haberi-940528",
     "https://www.aa.com.tr/tr/gundem/konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi/4174847",
     "https://www.trthaber.com/haber/ekonomi/kuresel-ticaret-ve-yatirimlarda-yapay-zeka-ve-jeopolitik-riskler-one-cikti-968260.html",
-    "https://www.aa.com.tr/tr/ekonomi/besilik-hayvan-ureticileri-esknin-fiyat-politikasindan-memnun/4174922"
+    "https://www.aa.com.tr/tr/ekonomi/besilik-hayvan-ureticileri-esknin-fiyat-politikasindan-memnun/4174922",
+    "https://www.cumhuriyet.com.tr/dunya/eisenkot-a-ev-yok-netanyahu-gecici-konuta-tadilat-bahanesiyle-el-koydu-2569060"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Asgari ücret zammı sonrası 81 ilde denetim: 2 milyondan fazla ürün incelendi",
-      "sum": "Ticaret Bakanlığı, 2027 yılı asgari ücret artışını fırsata çevirmek isteyenlere karşı denetimlerini sıkılaştırdı. Yılbaşı ve yaklaşan Ramazan ayı öncesinde 81 ilde bir haftada 11 bin 289 işletme denetlenirken, 2 milyondan fazla ürün incelen",
-      "d": "2026-12-29"
-    },
     {
       "category": "GÜNDEM",
       "source": "Euronews Türkçe",
@@ -572,6 +566,13 @@
       "sum": "Kırmızı et sektöründe üretim döngüsünün uzun ve girdi maliyetlerinin yüksek olduğunu belirten Tunç, fiyatlarla ilgili açıklamaların üretim kararlarını doğrudan etkilediğini söyledi. Üreticinin emeğinin karşılığını almasının önemli olduğunu ",
       "d": "2026-12-29",
       "seri": true
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Cumhuriyet",
+      "title": "Eisenkot'a ev yok: Netanyahu geçici konuta tadilat bahanesiyle 'el koydu'",
+      "sum": "Eski İsrail Başbakanı Binyamin Netanyahu, başbakanlık koltuğunu kaybetmesine rağmen özel konutundaki tadilatın bitmediği gerekçesiyle halefi Gadi Eisenkot için ayrılan geçici devlet konutundan ayrılmayı reddetti. Haaretz gazetesine konuşan ",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -649,21 +650,21 @@
     "2026-12-29": {
       "reels": 9,
       "posts": 7,
-      "stories": 10,
+      "stories": 11,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-29T19:31:03.743747+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "EKONOMİ",
+  "last_source": "Cumhuriyet",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "DÜNYA"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
@@ -740,7 +741,7 @@
     "breaking-16": 1798560114.3169575,
     "1630": 1798561863.7461262,
     "0700": 1798527703.4741604,
-    "1700": 1798477358.8620586,
+    "1700": 1798563723.9522777,
     "1745": 1798479997.234006,
     "0815": 1798532186.6150603,
     "breaking-18": 1798480916.6239247,
@@ -765,14 +766,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798389612.2,
-        "feed"
-      ],
-      [
-        1798391476.8,
-        "story"
-      ],
       [
         1798394158.3,
         "feed"
@@ -1080,6 +1073,10 @@
       [
         1798562292.3,
         "feed"
+      ],
+      [
+        1798564373.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1090,7 +1087,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798560113.8,
+      "ts": 1798563723.6,
       "usage": 36,
       "total": 100
     },
@@ -1224,13 +1221,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Van'da 4,4 büyüklüğünde deprem",
-      "s": "Van'ın Muradiye ilçesinde saat 08.54'te 4,4 büyüklüğünde bir deprem kaydedildi. 13,43 kilometre derinlikte gerçekleşen sarsıntıda ilk belirlemelere göre herhangi bir olumsuzluk yaşanmadı. Bölgede 20 ve 21 Aralık tarihlerinde meydana gelen 5",
-      "c": "GÜNDEM",
-      "src": "NTV"
-    },
     {
       "d": "2026-12-28",
       "t": "KPSS'den 70 almak yetiyor. Cumhurbaşkanlığı 38 personel alacak",
@@ -1573,6 +1563,13 @@
       "s": "Kırmızı et sektöründe üretim döngüsünün uzun ve girdi maliyetlerinin yüksek olduğunu belirten Tunç, fiyatlarla ilgili açıklamaların üretim kararlarını doğrudan etkilediğini söyledi. Üreticinin emeğinin karşılığını almasının önemli olduğunu",
       "c": "GÜNDEM",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Eisenkot'a ev yok: Netanyahu geçici konuta tadilat bahanesiyle 'el koydu'",
+      "s": "Eski İsrail Başbakanı Binyamin Netanyahu, başbakanlık koltuğunu kaybetmesine rağmen özel konutundaki tadilatın bitmediği gerekçesiyle halefi Gadi Eisenkot için ayrılan geçici devlet konutundan ayrılmayı reddetti. Haaretz gazetesine konuşan",
+      "c": "DÜNYA",
+      "src": "Cumhuriyet"
     }
   ],
   "meta_api_calls": {
@@ -1616,8 +1613,8 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 161,
-      "other": 17
+      "publish": 166,
+      "other": 18
     }
   },
   "original_content": {
@@ -1853,13 +1850,13 @@
       "s:Dünya": 3,
       "g:ekonomi": 5,
       "s:Sözcü": 1,
-      "g:muhalif": 4,
+      "g:muhalif": 5,
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 4,
       "s:CNN Türk": 1,
-      "s:Cumhuriyet": 1,
+      "s:Cumhuriyet": 2,
       "s:Diken": 1,
       "s:TRT Haber": 3,
       "g:kamu": 4,
@@ -2821,9 +2818,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 30,
+        "onay": 31,
         "engel": 2,
-        "ikinci": 21
+        "ikinci": 22
       }
     },
     "yayinlar": [
@@ -2976,6 +2973,11 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "1. Ticaret Bakanlığı 2027 asgari ücret sonrası 81 ilde denetim başlattı. Bakanlık, asgari ücret artışını fırsata çevirerek haksız fiyat artı"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "story",
+        "baslik": "Eisenkot'a ev yok: Netanyahu geçici konuta tadilat bahanesiyle 'el koydu'"
       }
     ],
     "listeler": [],
