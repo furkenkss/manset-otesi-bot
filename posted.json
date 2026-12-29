@@ -398,17 +398,10 @@
     "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-968158.html",
     "https://www.donanimhaber.com/nvidia-oncu-yapay-zeka-modellerinde-de-liderlik-hedefliyor--214769",
     "https://www.hurriyet.com.tr/gundem/hakkari-ve-yuksekovada-egitime-kar-engeli-okullar-tatil-edildi-43430061",
-    "https://www.dunya.com/ekonomi/kamu-konutlarinda-2027-yili-kira-bedelleri-belli-oldu-haberi-852494"
+    "https://www.dunya.com/ekonomi/kamu-konutlarinda-2027-yili-kira-bedelleri-belli-oldu-haberi-852494",
+    "https://www.sozcu.com.tr/kuba-baskani-saldiridan-sonra-uniformalari-cekti-sokaga-cikti-silahlar-cekildi-savas-daha-yeni-p394503"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Cumhuriyet",
-      "title": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, 2027 yılı emekli zammı tahminlerini açıkladı",
-      "title_orig": "2027 emekli zammı ne kadar olacak? Prof. Dr. Aziz Çelik tahminlerini açıkladı",
-      "sum": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, ocak ayında yapılacak 2027 emekli zammına ilişkin tahminlerini paylaştı. Çelik, SSK ve Bağ-Kur emeklileri için zam oranının yüzde 10,5, memur emeklileri için ise yüzde 8,5 ile 9 arasında olacağ",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "AFAD",
@@ -545,6 +538,14 @@
       "title": "Kamu konutlarında 2027 yılı kira bedelleri belli oldu",
       "sum": "Kamu konutlarında 2027 yılında uygulanacak yeni kira tarifesi Resmi Gazete'de yayımlandı. Buna göre konutların özelliklerine bağlı olarak metrekare başına aylık kira tutarı 13,08 lira ile 26,81 lira arasında olacak. Ayrıca elektrik, su, yak",
       "d": "2026-12-29"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sözcü",
+      "title": "ABD, Küba'daki askeri üssü F-35 uçaklarıyla vurdu ve Küba yönetimi diplomatik ilişkileri kesti",
+      "title_orig": "Küba Başkanı saldırıdan sonra uniformaları çekti, sokağa çıktı: Silahlar çekildi, savaş daha yeni başlıyor",
+      "sum": "ABD, pazartesi günü dört F-35 savaş uçağıyla Küba'daki bir tersane ve askeri üssü hedef aldı. Saldırı sonrası Küba Devlet Başkanı Miguel Diaz-Canel, \"Kimse burada teslim olmuyor!\" diyerek ABD ile diplomatik ilişkilerin kesildiğini duyurdu. ",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -623,20 +624,20 @@
       "reels": 1,
       "posts": 1,
       "stories": 2,
-      "breaking": 1
+      "breaking": 2
     }
   },
   "last_post_iso": "2026-12-29T08:31:00.813848+03:00",
-  "last_breaking_iso": "2026-12-29T00:06:42.503846+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_breaking_iso": "2026-12-29T09:02:04.912071+03:00",
+  "last_source": "Sözcü",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -723,7 +724,7 @@
     "1230": 1798461064.3172483,
     "breaking-22": 1798495423.173602,
     "1530": 1798471922.197145,
-    "breaking-06": 1798437716.547856,
+    "breaking-06": 1798524125.2654533,
     "breaking-08": 1798444950.830566,
     "breaking-10": 1798452121.3712394,
     "breaking-12": 1798459317.6694794,
@@ -1037,6 +1038,10 @@
       [
         1798522999.9,
         "feed"
+      ],
+      [
+        1798524339.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1047,8 +1052,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798519070.9,
-      "usage": 38,
+      "ts": 1798524124.9,
+      "usage": 39,
       "total": 100
     },
     "feed_pauses": [
@@ -1168,12 +1173,12 @@
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
-        "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
-        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet."
+        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
+        "Günün özeti için @manset.otesi'yi takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1185,13 +1190,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Deliklikaya Mahallesi'ndeki derede oluşan yoğun köpük çocuk parkına ulaştı",
-      "s": "İstanbul'da fabrikaların bulunduğu bölgeden gelen atık suyun karıştığı derede yoğun köpük oluştu. Rüzgarın etkisiyle yayılan köpükler yürüyüş yollarına ve çocuk parkına kadar ulaştı. Mahalle sakinleri, atık su bırakan fabrikalar hakkında ar",
-      "c": "GÜNDEM",
-      "src": "Sözcü"
-    },
     {
       "d": "2026-12-27",
       "t": "Bakan Kurum detayları açıkladı: \"Yarısı Bizden\" kampanyası İzmir'de",
@@ -1534,6 +1532,13 @@
       "s": "Kamu konutlarında 2027 yılında uygulanacak yeni kira tarifesi Resmi Gazete'de yayımlandı. Buna göre konutların özelliklerine bağlı olarak metrekare başına aylık kira tutarı 13,08 lira ile 26,81 lira arasında olacak. Ayrıca elektrik, su, yak",
       "c": "EKONOMİ",
       "src": "Dünya"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "ABD, Küba'daki askeri üssü F-35 uçaklarıyla vurdu ve Küba yönetimi diplomatik ilişkileri kesti",
+      "s": "ABD, pazartesi günü dört F-35 savaş uçağıyla Küba'daki bir tersane ve askeri üssü hedef aldı. Saldırı sonrası Küba Devlet Başkanı Miguel Diaz-Canel, \"Kimse burada teslim olmuyor!\" diyerek ABD ile diplomatik ilişkilerin kesildiğini duyurdu.",
+      "c": "GÜNDEM",
+      "src": "Sözcü"
     }
   ],
   "meta_api_calls": {
@@ -1577,8 +1582,8 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 23,
-      "other": 8
+      "publish": 28,
+      "other": 9
     }
   },
   "original_content": {
@@ -1812,7 +1817,9 @@
       "s:Hürriyet": 1,
       "g:ana akım": 1,
       "s:Dünya": 1,
-      "g:ekonomi": 1
+      "g:ekonomi": 1,
+      "s:Sözcü": 1,
+      "g:muhalif": 1
     }
   },
   "video_specials": {
@@ -2656,7 +2663,8 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 4
+        "onay": 5,
+        "engel": 1
       }
     },
     "yayinlar": [
@@ -2679,6 +2687,11 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "Kamu konutlarında 2027 yılı kira bedelleri belli oldu"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "story",
+        "baslik": "ABD, Küba'daki askeri üssü F-35 uçaklarıyla vurdu ve Küba yönetimi diplomatik ilişkileri kesti"
       }
     ],
     "listeler": [],
