@@ -411,16 +411,11 @@
     "https://www.yenisafak.com/gundem/bosanma-surecinde-ortaya-cikan-saglik-belgesi-aymye-tasindi-hak-ihlali-karari-geldi-4886920",
     "https://www.cumhuriyet.com.tr/turkiye/son-dakika-kadikoy-de-santiyede-hareketli-dakikalar-agac-konteynerlerin-uzerine-dustu-1-isci-yaralandi-2568939",
     "https://www.diken.com.tr/turkiyenin-en-yasli-zeytin-agaci-1665-yasinda/?utm_source=rss&utm_medium=rss&utm_campaign=turkiyenin-en-yasli-zeytin-agaci-1665-yasinda",
-    "https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html"
+    "https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html",
+    "https://shiftdelete.net/elektrikli-arac-ve-sarj-noktasi-sayisi-kasim-2026",
+    "https://shiftdelete.net/ps-plus-ocak-2027-kaldirilacak-oyunlar"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "TRT Haber",
-      "title": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
-      "sum": "Ticaret Bakanlığı, AVM yönetimlerinin cuma namazı vaktinde iş yerlerini kısa süreli kapatmak isteyen esnafa engel olmasını yasaklayan bir genelge yayımladı. Bazı AVM'lerin kira sözleşmelerini gerekçe göstererek çalışanların ibadet etmesini ",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -561,6 +556,13 @@
       "title": "Akaryakıtta ÖTV artışı uygulanmayacak",
       "sum": "Hazine ve Maliye Bakanlığı, ocak ayı başında otomatik olarak güncellenmesi gereken akaryakıt ÖTV artışını uygulamayacak. Bu adımla enflasyonla mücadele sürecine destek olunması amaçlanıyor. Benzin, motorin ve LPG'den alınan maktu ÖTV tutarl",
       "d": "2026-12-29"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "ShiftDelete",
+      "title": "PS Plus'tan Ocak 2027'de 6 oyun kaldırılıyor",
+      "sum": "Resident Evil Village ve Like a Dragon: Infinite Wealth oyunları PS Plus Oyun Kataloğu'ndan ayrılıyor. Ekstra ve Premium abonelerin bu oyunları oynamak için yaklaşık üç haftası bulunuyor.",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -636,23 +638,23 @@
       "breaking": 4
     },
     "2026-12-29": {
-      "reels": 4,
+      "reels": 5,
       "posts": 5,
       "stories": 6,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-29T14:01:51.935981+03:00",
+  "last_post_iso": "2026-12-29T14:16:03.752907+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "GÜNDEM",
+  "last_source": "ShiftDelete",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "GÜNDEM",
     "İLGİNÇ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -715,7 +717,7 @@
     "0620": 1798525289.8563566,
     "1045": 1798541196.1425004,
     "1100": 1798542111.9375975,
-    "1115": 1798456550.4001932,
+    "1115": 1798542964.0246308,
     "1145": 1798458385.0992448,
     "0437": 1798519071.8084867,
     "1300": 1798462918.403243,
@@ -754,10 +756,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798370818.9,
-        "feed"
-      ],
       [
         1798372491.0,
         "story"
@@ -1069,6 +1067,10 @@
       [
         1798542575.4,
         "feed"
+      ],
+      [
+        1798543669.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1079,8 +1081,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798538527.2,
-      "usage": 35,
+      "ts": 1798542963.8,
+      "usage": 36,
       "total": 100
     },
     "feed_pauses": [
@@ -1101,14 +1103,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798456327.9,
-        "çalışma ekonomisi uzmanı prof. dr. aziz çelik, 2027 yılı emekli zammı tahminlerini açıkladı"
-      ],
-      [
-        1798457067.6,
-        "ege denizi - [173.73 km] datça (muğla): 4,6 büyüklüğünde deprem"
-      ],
       [
         1798461837.8,
         "ekonomi koordinasyon kurulu, cumhurbaşkanı yardımcısı yılmaz başkanlığında toplandı"
@@ -1184,16 +1178,20 @@
       [
         1798542575.4,
         "akaryakıtta ötv artışı uygulanmayacak"
+      ],
+      [
+        1798543669.7,
+        "ps plus'tan ocak 2027'de 6 oyun kaldırılıyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1213,13 +1211,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Ankara'da uyuşturucu operasyonlarında 31 şüpheli tutuklandı",
-      "s": "Ankara Emniyet Müdürlüğü Narkotik Suçlarla Mücadele Şube Müdürlüğü ekiplerince 20-26 Aralık tarihlerinde uyuşturucu operasyonları düzenlendi. Çalışmalar kapsamında gözaltına alınan 77 şüpheliden 31'i çıkarıldıkları mahkemece tutuklandı. Ope",
-      "c": "GÜNDEM",
-      "src": "Hürriyet"
-    },
     {
       "d": "2026-12-27",
       "t": "Antalya'yı sağanak vurdu: Mahsur kalan 22 kişi kurtarıldı",
@@ -1562,6 +1553,13 @@
       "s": "Hazine ve Maliye Bakanlığı, ocak ayı başında otomatik olarak güncellenmesi gereken akaryakıt ÖTV artışını uygulamayacak. Bu adımla enflasyonla mücadele sürecine destek olunması amaçlanıyor. Benzin, motorin ve LPG'den alınan maktu ÖTV tutarl",
       "c": "GÜNDEM",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "PS Plus'tan Ocak 2027'de 6 oyun kaldırılıyor",
+      "s": "Resident Evil Village ve Like a Dragon: Infinite Wealth oyunları PS Plus Oyun Kataloğu'ndan ayrılıyor. Ekstra ve Premium abonelerin bu oyunları oynamak için yaklaşık üç haftası bulunuyor.",
+      "c": "TEKNOLOJİ",
+      "src": "ShiftDelete"
     }
   ],
   "meta_api_calls": {
@@ -1605,8 +1603,8 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 105,
-      "other": 12
+      "publish": 110,
+      "other": 13
     }
   },
   "original_content": {
@@ -1851,7 +1849,8 @@
       "s:Cumhuriyet": 1,
       "s:Diken": 1,
       "s:TRT Haber": 1,
-      "g:kamu": 1
+      "g:kamu": 1,
+      "s:ShiftDelete": 1
     }
   },
   "video_specials": {
@@ -2611,6 +2610,16 @@
       "author": "harshpunnoose123",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-29T11:28:01Z",
+      "context": "PS Plus'tan Ocak 2027'de 6 oyun kaldırılıyor",
+      "provider": "coverr",
+      "id": "d5Q07MU3ME",
+      "page_url": "https://coverr.co/videos/holding-a-video-game-controller-d5q07mu3me",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
     }
   ],
   "video_clips_used": [
@@ -2685,7 +2694,8 @@
     "pixabay:10877",
     "pixabay:262484",
     "pixabay:137902",
-    "pixabay:159708"
+    "pixabay:159708",
+    "coverr:d5Q07MU3ME"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2750,9 +2760,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 19,
+        "onay": 20,
         "engel": 2,
-        "ikinci": 10
+        "ikinci": 11
       }
     },
     "yayinlar": [
@@ -2850,6 +2860,11 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "Akaryakıtta ÖTV artışı uygulanmayacak"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "PS Plus'tan Ocak 2027'de 6 oyun kaldırılıyor"
       }
     ],
     "listeler": [],
@@ -2884,10 +2899,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798456375.1,
-        "1777002510598228"
-      ],
-      [
         1798461879.1,
         "2459000724838689"
       ],
@@ -2910,6 +2921,10 @@
       [
         1798542618.0,
         "1208725738509183"
+      ],
+      [
+        1798543717.2,
+        "2600138127120605"
       ]
     ]
   },
@@ -2998,10 +3013,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798370864.1,
-        "ok"
-      ],
       [
         1798375244.2,
         "ok"
@@ -3124,6 +3135,10 @@
       ],
       [
         1798542628.0,
+        "ok"
+      ],
+      [
+        1798543724.0,
         "ok"
       ]
     ],
