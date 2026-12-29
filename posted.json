@@ -399,16 +399,10 @@
     "https://www.donanimhaber.com/nvidia-oncu-yapay-zeka-modellerinde-de-liderlik-hedefliyor--214769",
     "https://www.hurriyet.com.tr/gundem/hakkari-ve-yuksekovada-egitime-kar-engeli-okullar-tatil-edildi-43430061",
     "https://www.dunya.com/ekonomi/kamu-konutlarinda-2027-yili-kira-bedelleri-belli-oldu-haberi-852494",
-    "https://www.sozcu.com.tr/kuba-baskani-saldiridan-sonra-uniformalari-cekti-sokaga-cikti-silahlar-cekildi-savas-daha-yeni-p394503"
+    "https://www.sozcu.com.tr/kuba-baskani-saldiridan-sonra-uniformalari-cekti-sokaga-cikti-silahlar-cekildi-savas-daha-yeni-p394503",
+    "https://www.dunya.com/ekonomi/asgari-ucret-zammi-sonrasi-81-ilde-denetim-2-milyondan-fazla-urun-incelendi-haberi-852502"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "AFAD",
-      "title": "Ege Denizi - [173.73 km] Datça (Muğla): 4,6 büyüklüğünde deprem",
-      "summary": "Ege Denizi - [173.73 km] Datça (Muğla) deprem büyüklük 4,6 AFAD",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -546,6 +540,13 @@
       "title_orig": "Küba Başkanı saldırıdan sonra uniformaları çekti, sokağa çıktı: Silahlar çekildi, savaş daha yeni başlıyor",
       "sum": "ABD, pazartesi günü dört F-35 savaş uçağıyla Küba'daki bir tersane ve askeri üssü hedef aldı. Saldırı sonrası Küba Devlet Başkanı Miguel Diaz-Canel, \"Kimse burada teslim olmuyor!\" diyerek ABD ile diplomatik ilişkilerin kesildiğini duyurdu. ",
       "d": "2026-12-29"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Asgari ücret zammı sonrası 81 ilde denetim: 2 milyondan fazla ürün incelendi",
+      "sum": "Ticaret Bakanlığı, 2027 yılı asgari ücret artışını fırsata çevirmek isteyenlere karşı denetimlerini sıkılaştırdı. Yılbaşı ve yaklaşan Ramazan ayı öncesinde 81 ilde bir haftada 11 bin 289 işletme denetlenirken, 2 milyondan fazla ürün incelen",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -621,25 +622,25 @@
       "breaking": 4
     },
     "2026-12-29": {
-      "reels": 1,
+      "reels": 2,
       "posts": 2,
       "stories": 3,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-29T08:31:00.813848+03:00",
+  "last_post_iso": "2026-12-29T10:01:43.472669+03:00",
   "last_breaking_iso": "2026-12-29T09:02:04.912071+03:00",
-  "last_source": "Sözcü",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "economy_clean",
+  "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -712,7 +713,7 @@
     "1545": 1798472794.0707417,
     "breaking-16": 1798473731.475229,
     "1630": 1798475473.9829526,
-    "0700": 1798441276.5533514,
+    "0700": 1798527703.4741604,
     "1700": 1798477358.8620586,
     "1745": 1798479997.234006,
     "0815": 1798445810.9473898,
@@ -1047,6 +1048,10 @@
       [
         1798526027.5,
         "story"
+      ],
+      [
+        1798528070.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1162,16 +1167,20 @@
       [
         1798525927.1,
         "pi̇yasalar açiliş özeti̇"
+      ],
+      [
+        1798528070.5,
+        "asgari ücret zammı sonrası 81 ilde denetim: 2 milyondan fazla ürün incelendi"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1191,13 +1200,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Bakan Kurum detayları açıkladı: \"Yarısı Bizden\" kampanyası İzmir'de",
-      "s": "Kentsel dönüşümü hızlandırmak amacıyla hazırlanan \"Yarısı Bizden\" kampanyası İzmir'de de başlatıldı ve karar Resmi Gazete'de yayımlandı. İzmir'de bir konut için hibe, kredi ve taşınma yardımını içeren toplam 1 milyon 875 bin TL, bir iş yeri",
-      "c": "GÜNDEM",
-      "src": "CNN Türk"
-    },
     {
       "d": "2026-12-27",
       "t": "Kalkınma Yolu Projesi ile gıda işleme, ambalaj ve soğuk zincir alanlarında ortak yatırımlar bekleniyor",
@@ -1540,6 +1542,13 @@
       "s": "ABD, pazartesi günü dört F-35 savaş uçağıyla Küba'daki bir tersane ve askeri üssü hedef aldı. Saldırı sonrası Küba Devlet Başkanı Miguel Diaz-Canel, \"Kimse burada teslim olmuyor!\" diyerek ABD ile diplomatik ilişkilerin kesildiğini duyurdu.",
       "c": "GÜNDEM",
       "src": "Sözcü"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Asgari ücret zammı sonrası 81 ilde denetim: 2 milyondan fazla ürün incelendi",
+      "s": "Ticaret Bakanlığı, 2027 yılı asgari ücret artışını fırsata çevirmek isteyenlere karşı denetimlerini sıkılaştırdı. Yılbaşı ve yaklaşan Ramazan ayı öncesinde 81 ilde bir haftada 11 bin 289 işletme denetlenirken, 2 milyondan fazla ürün incelen",
+      "c": "EKONOMİ",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1583,7 +1592,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 36,
+      "publish": 41,
       "other": 9
     }
   },
@@ -1817,8 +1826,8 @@
     "2026-12-29": {
       "s:Hürriyet": 1,
       "g:ana akım": 1,
-      "s:Dünya": 1,
-      "g:ekonomi": 1,
+      "s:Dünya": 2,
+      "g:ekonomi": 2,
       "s:Sözcü": 1,
       "g:muhalif": 1
     }
@@ -2664,7 +2673,7 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 7,
+        "onay": 8,
         "engel": 1
       }
     },
@@ -2703,6 +2712,11 @@
         "gun": "2026-12-29",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "Asgari ücret zammı sonrası 81 ilde denetim: 2 milyondan fazla ürün incelendi"
       }
     ],
     "listeler": [],
@@ -2964,6 +2978,10 @@
       ],
       [
         1798526030.7,
+        "ok"
+      ],
+      [
+        1798528103.0,
         "ok"
       ]
     ],
