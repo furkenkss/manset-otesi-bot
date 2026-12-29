@@ -414,16 +414,10 @@
     "https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html",
     "https://shiftdelete.net/elektrikli-arac-ve-sarj-noktasi-sayisi-kasim-2026",
     "https://shiftdelete.net/ps-plus-ocak-2027-kaldirilacak-oyunlar",
-    "https://www.yenisafak.com/teknoloji/bakanlik-cocuklari-hedef-alan-472-icerigin-kaldirilmasini-istedi-4886901"
+    "https://www.yenisafak.com/teknoloji/bakanlik-cocuklari-hedef-alan-472-icerigin-kaldirilmasini-istedi-4886901",
+    "https://www.sabah.com.tr/ekonomi/bddk-acikladi-bankacilik-sektorunun-kari-963-milyar-tl-oldu-7732081"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Sözcü",
-      "title": "Yeni nesil benzin satışa çıktı: Araçlarda altı ay boyunca denenecek",
-      "sum": "Nijerya hükümeti, akaryakıt tüketimini çeşitlendirmek ve petrol bağımlılığını azaltmak amacıyla başkent Abuja ile Lagos'ta belirlenen dört istasyonda E10 adı verilen yeni benzini satışa sundu. Yüzde 90 benzin ve yüzde 10 etanolden oluşan bu",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -564,6 +558,13 @@
       "title": "Bakanlık çocukları hedef alan 472 içeriğin kaldırılmasını istedi",
       "sum": "Aile ve Sosyal Hizmetler Bakanlığı, çocukların gelişimini olumsuz etkileyen içeriklerle mücadele kapsamında 2026 yılında 472 zararlı içeriğin engellenmesi veya kaldırılması için işlem başlattı. Ayrıca risk altındaki çocuklara psikososyal de",
       "d": "2026-12-29"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Sabah",
+      "title": "BDDK açıkladı: Bankacılık sektörünün kârı 963 milyar TL oldu",
+      "sum": "Bankacılık Düzenleme ve Denetleme Kurumu verilerine göre, Türkiye'deki bankacılık sektörünün toplam net kârı ocak-kasım döneminde geçen yılın aynı dönemine göre yüzde 14,3 artarak 963 milyar TL'ye yükseldi. Sektörün toplam kredi hacmi 29,7 ",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -639,23 +640,23 @@
       "breaking": 4
     },
     "2026-12-29": {
-      "reels": 5,
+      "reels": 6,
       "posts": 5,
       "stories": 7,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-29T14:16:03.752907+03:00",
+  "last_post_iso": "2026-12-29T15:31:01.220229+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Sabah",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "İLGİNÇ",
     "GÜNDEM",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -740,7 +741,7 @@
     "0930": 1798536702.7064176,
     "0945": 1798537551.991075,
     "breaking-20": 1798488148.111354,
-    "1230": 1798461064.3172483,
+    "1230": 1798547462.0839136,
     "breaking-22": 1798495423.173602,
     "1530": 1798471922.197145,
     "breaking-06": 1798524125.2654533,
@@ -757,10 +758,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798373144.9,
-        "story"
-      ],
       [
         1798375172.0,
         "feed"
@@ -1072,6 +1069,10 @@
       [
         1798545353.7,
         "story"
+      ],
+      [
+        1798547889.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1082,7 +1083,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798542963.8,
+      "ts": 1798547461.2,
       "usage": 36,
       "total": 100
     },
@@ -1183,16 +1184,20 @@
       [
         1798543669.7,
         "ps plus'tan ocak 2027'de 6 oyun kaldırılıyor"
+      ],
+      [
+        1798547889.8,
+        "bddk açıkladı: bankacılık sektörünün kârı 963 milyar tl oldu"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1212,13 +1217,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''",
-      "s": "Nobel ödüllü bilgisayar bilimci Geoffrey Hinton, yapay zekanın insan zekasını aşması durumunda kontrolü tamamen ele geçirebileceği uyarısında bulundu. Amerikan ABC News kanalına konuk olan Hinton, yapay zekanın siber saldırılar, biyolojik t",
-      "c": "TEKNOLOJİ",
-      "src": "NTV"
-    },
     {
       "d": "2026-12-27",
       "t": "Hackerlar hacklendi: Binlerce kişiye sahte e-posta gönderildi",
@@ -1561,6 +1559,13 @@
       "s": "Aile ve Sosyal Hizmetler Bakanlığı, çocukların gelişimini olumsuz etkileyen içeriklerle mücadele kapsamında 2026 yılında 472 zararlı içeriğin engellenmesi veya kaldırılması için işlem başlattı. Ayrıca risk altındaki çocuklara psikososyal de",
       "c": "GÜNDEM",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "BDDK açıkladı: Bankacılık sektörünün kârı 963 milyar TL oldu",
+      "s": "Bankacılık Düzenleme ve Denetleme Kurumu verilerine göre, Türkiye'deki bankacılık sektörünün toplam net kârı ocak-kasım döneminde geçen yılın aynı dönemine göre yüzde 14,3 artarak 963 milyar TL'ye yükseldi. Sektörün toplam kredi hacmi 29,7",
+      "c": "EKONOMİ",
+      "src": "Sabah"
     }
   ],
   "meta_api_calls": {
@@ -1604,8 +1609,8 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 115,
-      "other": 13
+      "publish": 120,
+      "other": 14
     }
   },
   "original_content": {
@@ -1845,13 +1850,14 @@
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 3,
+      "g:hükümete yakın": 4,
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 1,
       "s:Diken": 1,
       "s:TRT Haber": 1,
       "g:kamu": 1,
-      "s:ShiftDelete": 1
+      "s:ShiftDelete": 1,
+      "s:Sabah": 1
     }
   },
   "video_specials": {
@@ -2621,6 +2627,26 @@
       "author": "",
       "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-29T12:38:14Z",
+      "context": "BDDK açıkladı: Bankacılık sektörünün kârı 963 milyar TL oldu",
+      "provider": "coverr",
+      "id": "NTdgOAeY2J",
+      "page_url": "https://coverr.co/videos/a-trader-is-working-on-a-stock-market-trading-chart-ntdgoaey2j",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-29T12:38:14Z",
+      "context": "BDDK açıkladı: Bankacılık sektörünün kârı 963 milyar TL oldu",
+      "provider": "pixabay",
+      "id": "93550",
+      "page_url": "https://pixabay.com/videos/id-93550/",
+      "author": "NickyPe",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2696,7 +2722,9 @@
     "pixabay:262484",
     "pixabay:137902",
     "pixabay:159708",
-    "coverr:d5Q07MU3ME"
+    "coverr:d5Q07MU3ME",
+    "coverr:NTdgOAeY2J",
+    "pixabay:93550"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2761,9 +2789,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 21,
+        "onay": 22,
         "engel": 2,
-        "ikinci": 12
+        "ikinci": 13
       }
     },
     "yayinlar": [
@@ -2871,6 +2899,11 @@
         "gun": "2026-12-29",
         "grup": "story",
         "baslik": "Bakanlık çocukları hedef alan 472 içeriğin kaldırılmasını istedi"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "BDDK açıkladı: Bankacılık sektörünün kârı 963 milyar TL oldu"
       }
     ],
     "listeler": [],
@@ -3145,6 +3178,10 @@
       ],
       [
         1798543724.0,
+        "ok"
+      ],
+      [
+        1798547911.5,
         "ok"
       ]
     ],
