@@ -432,7 +432,8 @@
     "https://www.yenisafak.com/ekonomi/zamli-rakamlar-ortaya-cikti-en-dusuk-emekli-memur-emeklisi-ve-memur-maasinda-kim-ne-kadar-zam-alacak-4886867",
     "https://www.cnnturk.com/turkiye/duali-ve-dini-yeni-yil-mesajlari-2027-manevi-ve-huzur-dolu-yeni-yil-dilekleri-duali-ayetli-ve-hadisli-hayirli-seneler-mesajlari-3514982",
     "https://www.aa.com.tr/tr/spor/turk-telekom-london-lionsi-farkli-maglup-etti/4175043",
-    "https://www.ekonomim.com/ekonomi/2027de-tahvil-alimlari-daha-aktif-kullanilacak-haberi-940562"
+    "https://www.ekonomim.com/ekonomi/2027de-tahvil-alimlari-daha-aktif-kullanilacak-haberi-940562",
+    "https://www.cumhuriyet.com.tr/turkiye/abd-de-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-2569169"
   ],
   "today_items": [
     {
@@ -566,18 +567,17 @@
       "d": "2026-12-29"
     },
     {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Türk Telekom, London Lions'ı deplasmanda mağlup etti",
-      "title_orig": "Türk Telekom, London Lions'ı farklı mağlup etti",
-      "sum": "Türk Telekom, London Lions'ı yenerek organizasyondaki B Grubu'ndaki 4. galibiyetini aldı. Başkent ekibi, daha önce deplasmanda 79-61 kaybettiği rakibinden rövanşı almış oldu.",
-      "d": "2026-12-29"
-    },
-    {
       "category": "EKONOMİ",
       "source": "Ekonomim",
       "title": "2027'de tahvil alımları daha aktif kullanılacak",
       "sum": "Merkez Bankası, hazırladığı 2027 para politikası metniyle finansal risklere daha hızlı tepki verebileceği bir çerçeveye yöneliyor. Bu yıl 594,6 milyar liraya ulaşan tahvil alımları, yeni yılda para politikası aracı olarak daha aktif bir şek",
+      "d": "2026-12-29"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Cumhuriyet",
+      "title": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı",
+      "sum": "ABD'nin Arizona eyaletindeki üssün pistinde iki F-16 savaş uçağı çarpıştı. Maddi hasarın meydana geldiği kazada her iki pilot uçaklardan başarıyla çıktı ve sağlık kontrolünden geçirildi. Kazanın nedenine ilişkin henüz bir açıklama yapılmadı",
       "d": "2026-12-29"
     }
   ],
@@ -663,20 +663,20 @@
       "reels": 0,
       "posts": 0,
       "stories": 1,
-      "breaking": 0
+      "breaking": 1
     }
   },
   "last_post_iso": "2026-12-29T23:46:18.936109+03:00",
-  "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_breaking_iso": "2026-12-30T00:58:17.138262+03:00",
+  "last_source": "Cumhuriyet",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "DÜNYA",
     "TEKNOLOJİ",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "DÜNYA"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
@@ -775,14 +775,11 @@
     "0730": 1798529532.3993034,
     "0900": 1798534914.0705225,
     "1840": 1798569685.1792846,
-    "breaking-09": 1798448445.9803185
+    "breaking-09": 1798448445.9803185,
+    "breaking-21": 1798581497.1460752
   },
   "account_guard": {
     "log": [
-      [
-        1798406110.2,
-        "story"
-      ],
       [
         1798409173.5,
         "story"
@@ -1086,6 +1083,14 @@
       [
         1798578830.1,
         "story"
+      ],
+      [
+        1798581636.4,
+        "story"
+      ],
+      [
+        1798581780.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1197,6 +1202,10 @@
       [
         1798577848.7,
         "türk telekom, london lions'ı deplasmanda mağlup etti"
+      ],
+      [
+        1798581780.6,
+        "abd'de hava üssündeki pistte 2 adet f-16 savaş uçağı çarpıştı"
       ]
     ],
     "recent_variants": {
@@ -1209,12 +1218,12 @@
         "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
-        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
-        "Günün özeti için @manset.otesi'yi takip et."
+        "Günün özeti için @manset.otesi'yi takip et.",
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1563,18 +1572,18 @@
       "src": "CNN Türk"
     },
     {
-      "d": "2026-12-29",
-      "t": "Türk Telekom, London Lions'ı deplasmanda mağlup etti",
-      "s": "Türk Telekom, London Lions'ı yenerek organizasyondaki B Grubu'ndaki 4. galibiyetini aldı. Başkent ekibi, daha önce deplasmanda 79-61 kaybettiği rakibinden rövanşı almış oldu.",
-      "c": "GÜNDEM",
-      "src": "Anadolu Ajansı"
-    },
-    {
       "d": "2026-12-30",
       "t": "2027'de tahvil alımları daha aktif kullanılacak",
       "s": "Merkez Bankası, hazırladığı 2027 para politikası metniyle finansal risklere daha hızlı tepki verebileceği bir çerçeveye yöneliyor. Bu yıl 594,6 milyar liraya ulaşan tahvil alımları, yeni yılda para politikası aracı olarak daha aktif bir şek",
       "c": "EKONOMİ",
       "src": "Ekonomim"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı",
+      "s": "ABD'nin Arizona eyaletindeki üssün pistinde iki F-16 savaş uçağı çarpıştı. Maddi hasarın meydana geldiği kazada her iki pilot uçaklardan başarıyla çıktı ve sağlık kontrolünden geçirildi. Kazanın nedenine ilişkin henüz bir açıklama yapılmadı",
+      "c": "DÜNYA",
+      "src": "Cumhuriyet"
     }
   ],
   "meta_api_calls": {
@@ -1622,7 +1631,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 5,
+      "publish": 18,
       "other": 2
     }
   },
@@ -1858,7 +1867,9 @@
     },
     "2026-12-30": {
       "s:Ekonomim": 1,
-      "g:ekonomi": 1
+      "g:ekonomi": 1,
+      "s:Cumhuriyet": 1,
+      "g:muhalif": 1
     }
   },
   "video_specials": {
@@ -2819,7 +2830,7 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 1
+        "onay": 3
       }
     },
     "yayinlar": [
@@ -2827,6 +2838,16 @@
         "gun": "2026-12-30",
         "grup": "story",
         "baslik": "2027'de tahvil alımları daha aktif kullanılacak"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "story",
+        "baslik": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı"
       }
     ],
     "listeler": [],
@@ -2937,6 +2958,11 @@
       "17909361540606958",
       "18123167035790769",
       1798531567.1
+    ],
+    [
+      "18131681614918201",
+      "18094720196271680",
+      1798581636.4
     ]
   ],
   "piyasa_deneme": [
@@ -3098,14 +3124,31 @@
       [
         1798566850.4,
         "ok"
+      ],
+      [
+        1798581786.7,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
     "channel": "6b2f8ef301be4a856c055062",
     "handle": "mansetotesitr",
     "analiz": {
-      "date": "2026-12-29",
-      "notes": ""
+      "date": "2026-12-30",
+      "notes": "1. İlk cümle, okurun günlük hayatını doğrudan etkileyen \"ne, nerede, ne zaman\" bilgisini içeren net bir haber özetiyle başlamalıdır.\n2. Metinler, okurun hızlıca tarayabileceği şekilde en fazla iki kısa paragraf veya üç maddelik liste formunda tutulmalıdır.\n3. Soyut veriler veya genel piyasa rakamları yerine; istihdam, sınav, hava durumu ve güvenlik gibi somut, fayda odaklı ayrıntılar ön plana çıkarılmalıdır.\n4. Okurun bugün en çok aradığı konu başlıkları (kamu alımları, hava durumu, güncel yaşam) ile haberin içeriği arasında doğrudan bir bağ kurulmalı, gereksiz detaylardan kaçınılmalıdır.",
+      "trends": [
+        "anne yarısı 14. bölüm (200+)",
+        "west ham (100+)",
+        "swansea city (100+)",
+        "ticaret bakanlığı (200+)",
+        "tv 8 canlı izle (200+)",
+        "championship (100+)",
+        "beynelmilel oyuncuları (200+)",
+        "benfica (2000+)",
+        "pl (200+)",
+        "altay sk (200+)"
+      ],
+      "measured": 22
     }
   }
 }
