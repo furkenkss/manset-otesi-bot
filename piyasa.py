@@ -10,14 +10,16 @@ ITEMS = (("USD", "Dolar", 2, "TL"), ("EUR", "Euro", 2, "TL"), ("GRA", "Gram alt�
 
 
 def fetch(requests_mod=None) -> dict:
-    try:
-        if requests_mod is None:
-            import requests as requests_mod  # noqa: PLC0415
-        r = requests_mod.get(URL, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
-        return r.json() if r.status_code == 200 else {}
-    except Exception as exc:
-        print(f"Piyasa verisi alınamadı: {str(exc)[:80]}")
-        return {}
+    for _ in range(3):  # 28.12.2026: yanıt yarım geldi, kapanış kartı kaçtı
+        try:
+            if requests_mod is None:
+                import requests as requests_mod  # noqa: PLC0415
+            r = requests_mod.get(URL, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
+            if r.status_code == 200:
+                return r.json()
+        except Exception as exc:
+            print(f"Piyasa verisi alınamadı: {str(exc)[:80]}")
+    return {}
 
 
 def _tr(value: float, digits: int) -> str:
@@ -39,8 +41,8 @@ def rows(data: dict, now_tr: datetime) -> list[str]:
             continue
         if value <= 0:
             continue
-        if key == "XU100" and now_tr.hour < 10:  # borsa henüz açılmadı: değişim dünün
-            label = "BIST 100 (dün)"
+        if key == "XU100" and now_tr.hour < 10:  # borsa henüz açılmadı: pazartesi "dün" pazar olurdu
+            label = "BIST 100 (son kapanış)"
         arrow = "▲" if change > 0 else ("▼" if change < 0 else "•")
         out.append(f"{arrow} {label}: {_tr(value, digits)} {unit} (%{_tr(abs(change), 2)})")
     return out if len(out) >= 3 else []
