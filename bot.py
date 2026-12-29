@@ -199,15 +199,6 @@ RSS_SOURCES = [
     {"source": "Milliyet", "category": "İLGİNÇ", "url": "https://www.milliyet.com.tr/rss/rssnew/yasamrss.xml", "tier": 2, "odd_only": True},
 ]
 
-# Ana haber sayfasinda spor haberleri engellenir (spor icerikleri @mansetotesispor sayfasindan repost edilir)
-SPORTS_EXCLUDE_KEYWORDS = (
-    "süper lig", "galatasaray", "fenerbahçe", "beşiktaş", "trabzonspor",
-    "şampiyonlar ligi", "avrupa ligi", "konferans ligi", "euroleague",
-    "nba", "teknik direktör", "derbi", "maç sonucu", "puan durumu",
-    "futbolcu", "basketbolcu", "voleybol", "formula 1", "tff", "pfdk",
-    "transfer", "bonservis", "premier lig", "la liga", "serie a", "bundesliga",
-)
-
 # Tıklama tuzağı, magazin, köşe yazısı ve tarafgir ifadeleri ele
 SKIP_KEYWORDS = [
     "sen seç", "oy ver", "anket", "çekiliş", "canlı izle",
@@ -825,8 +816,7 @@ def research_assistant_verify_and_enrich(article: dict, all_candidates: list) ->
     """Araştırma Asistanı: anonim/2. kademe ve teknoloji blogu haberlerini 1. kademe kaynaklarla çapraz doğrular,
     yapay zeka ve spor dışı kurallarını kontrol eder."""
     title = article.get("title", "")
-    full_l = f"{title} {article.get('summary', '')}".lower()
-    if any(k in full_l for k in SPORTS_EXCLUDE_KEYWORDS):
+    if selection_balance.is_sports(article):
         return False, "Spor haberi (@mansetotesispor alanına ait)"
     if article.get("source") in HIGH_BAR_TECH_SOURCES and article.get("trusted_corroborations", 0) < 1:
         return False, "Teknoloji blogu 1. kademe kaynakla doğrulanmadı"
@@ -914,7 +904,7 @@ def editorial_review_before_publish(article: dict, caption: str, is_breaking: bo
     bad_art = next((a for a in FORBIDDEN_CARD_ARTIFACTS if a in full_l or a in cap_l), None)
     if bad_art:
         return False, caption, f"Artık UI/ajans/HTML kalıntısı engellendi: {bad_art}"
-    if any(k in full_l for k in SPORTS_EXCLUDE_KEYWORDS):
+    if selection_balance.is_sports(article):
         return False, caption, "Spor haberi engellendi"
     if is_breaking and not article.get("desk_major_event") and (article.get("corroborations", 1) < 2 or article.get("trusted_corroborations", 0) < 1):
         return False, caption, "Son dakika yetersiz teyit"
@@ -977,7 +967,7 @@ def qa_auditor_assistant(
         write_step_summary("QA ASİSTANI - RED", context_label, "HTML entity kalıntısı")
         return False, {}, "QA RED: HTML entity kalıntısı"
 
-    if not is_house_card and any(k in f"{t} {s}".lower() for k in SPORTS_EXCLUDE_KEYWORDS):
+    if not is_house_card and selection_balance.is_sports({"title": t, "summary": s}):
         write_step_summary("QA ASİSTANI - RED", context_label, "Spor haberi sızıntısı engellendi")
         return False, {}, "QA RED: spor sızıntısı"
 
@@ -1609,7 +1599,8 @@ def load_posted() -> dict:
             data.setdefault("recent_categories", [])
             for key, field in (("today_items", "title"), ("weekly_pool", "t")):  # özetlere de girmesin
                 if key in data:
-                    data[key] = [x for x in data[key] if not is_small_quake(str(x.get(field, "")))]
+                    data[key] = [x for x in data[key] if not is_small_quake(str(x.get(field, "")))
+                                 and not selection_balance.is_sports({"title": x.get(field), "summary": x.get("sum") or x.get("s")})]
             return data
         except Exception:
             pass
@@ -1878,8 +1869,10 @@ def fetch_candidate_news(posted_urls: set):
                 category = odd_news.refine_category(refine_news_category(src["category"], title, summary), title, summary)
                 if src.get("odd_only") and (category != odd_news.CATEGORY or not odd_news.is_odd(title, summary)):
                     continue  # yaşam/bilim akışında ilginç olmayan haber (sağlık önerisi, hava durumu...) alınmaz
-                if src["category"] == "TEKNOLOJİ" and (selection_balance.is_tech_ad({"title": title, "summary": summary}) or selection_balance.is_sports({"title": title, "summary": summary})):
-                    continue  # ürün tanıtımı/reklam/inceleme ve spor teknoloji akışına girmez
+                if src["category"] == "TEKNOLOJİ" and selection_balance.is_tech_ad({"title": title, "summary": summary}):
+                    continue  # ürün tanıtımı/reklam/inceleme teknoloji akışına girmez
+                if selection_balance.is_sports({"title": title, "summary": summary, "link": link}):
+                    continue  # haber hesabı spor paylaşmaz
                 if not verify_market_claim(title, market):
                     continue
 
@@ -1923,7 +1916,7 @@ def fetch_candidate_news(posted_urls: set):
 def verify_news_relevance(article: dict) -> bool:
     """Paylaşımdan hemen önce haberin tam metniyle ana haber sayfasına uygunluğunu doğrular."""
     full_l = f"{article['title']} {article.get('summary', '')}".lower()
-    if any(kw in full_l for kw in SPORTS_EXCLUDE_KEYWORDS):
+    if selection_balance.is_sports(article):
         print(f"Doğrulama reddi [Spor - @mansetotesispor]: {article['title']}")
         return False
     # İlginç haber doğası gereği tek kaynaktan gelir: 2. kademe tek kaynak kuralından muaf (eleme listesi odd_news'te katı)
@@ -5402,10 +5395,8 @@ def assistant_1_research(article: dict, is_breaking: bool, is_sports_bot: bool) 
     notes = []
     title = str(article.get("title", "")).strip()
     summary = str(article.get("summary", "")).strip()
-    full_l = f"{title} {summary}".lower()
-    if not is_sports_bot and "SPORTS_EXCLUDE_KEYWORDS" in globals():
-        if any(k in full_l for k in SPORTS_EXCLUDE_KEYWORDS):
-            return False, notes, "Araştırma RED: Spor haberi @manset.otesi sayfasında yasak"
+    if not is_sports_bot and selection_balance.is_sports(article):
+        return False, notes, "Araştırma RED: Spor haberi @manset.otesi sayfasında yasak"
     if is_breaking and article.get("desk_major_event"):
         notes.append(f"Son dakika Afet Masası onayı: {article['desk_major_event']}")
     elif is_breaking:
@@ -5522,7 +5513,7 @@ def publishing_specialist_gate(
 ) -> tuple[bool, dict, str]:
     """PAYLAŞIM UZMANI (Son Onay & Yeniden Düzenleme Kapısı):
     5 asistanı sırayla çalıştırır; hata/eksik bulursa 2 tura kadar otomatik yeniden düzenler, kritik hatayı reddeder."""
-    is_sports_bot = ("SPORTS_EXCLUDE_KEYWORDS" not in globals())
+    is_sports_bot = False  # bu repo haber hesabı
     handle = "@mansetotesispor" if is_sports_bot else "@manset.otesi"
     all_notes = []
     cur_cap = caption or ""
