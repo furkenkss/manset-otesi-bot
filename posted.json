@@ -416,17 +416,10 @@
     "https://shiftdelete.net/ps-plus-ocak-2027-kaldirilacak-oyunlar",
     "https://www.yenisafak.com/teknoloji/bakanlik-cocuklari-hedef-alan-472-icerigin-kaldirilmasini-istedi-4886901",
     "https://www.sabah.com.tr/ekonomi/bddk-acikladi-bankacilik-sektorunun-kari-963-milyar-tl-oldu-7732081",
-    "https://www.ekonomim.com/gundem/tir-dorsesinin-altinda-yakalanmisti-youtuber-arif-kocabiyik-tahliye-edildi-haberi-940518"
+    "https://www.ekonomim.com/gundem/tir-dorsesinin-altinda-yakalanmisti-youtuber-arif-kocabiyik-tahliye-edildi-haberi-940518",
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeye-cok-nitelikli-cok-sahsiyetli-ufuk-ve-vizyon-sahibi-guclu-bir-nesil-kazandirdik-968282.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "THY'den KKTC seferlerinde avantajlı bilet kampanyası",
-      "sum": "Kampanyadan yararlanmak isteyen yolcuların biletlerini yarın saat 23.59'a kadar THY'nin internet sitesi veya mobil uygulaması üzerinden satın almaları gerekiyor. İndirimli biletler 8 Şubat ile 30 Nisan 2027 tarihleri arasındaki uçuşlarda ge",
-      "d": "2026-12-28",
-      "seri": true
-    },
     {
       "category": "EKONOMİ",
       "source": "TRT Haber",
@@ -566,6 +559,13 @@
       "title": "TIR dorsesinin altında yakalanmıştı: YouTuber Arif Kocabıyık tahliye edildi",
       "sum": "TIR dorsesinin altında gizlenerek yurt dışına çıkış yasağına rağmen Bulgaristan'a geçmek isterken yakalanıp tutuklanan sosyal medya ünlüsü Arif Kocabıyık hakkında tahliye kararı verildi. Karar, Antalya'da görülen davada açıklandı.",
       "d": "2026-12-29"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "TRT Haber",
+      "title": "Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık",
+      "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde düzenlenen 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde konuştu. Türkiye'ye nitelikli ve vizyon sahibi bir nesil kazandırdıklarını belirten Erdoğan, savunmada",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -642,24 +642,24 @@
     },
     "2026-12-29": {
       "reels": 6,
-      "posts": 5,
+      "posts": 6,
       "stories": 8,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-29T15:31:01.220229+03:00",
+  "last_post_iso": "2026-12-29T16:32:18.078428+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "Ekonomim",
+  "last_source": "TRT Haber",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "İLGİNÇ",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
-  "last_music_style": "morning_bright",
+  "last_music_style": "night_news",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -725,7 +725,7 @@
     "0437": 1798519071.8084867,
     "1300": 1798549327.1551032,
     "0530": 1798522260.8158803,
-    "1330": 1798464754.0012226,
+    "1330": 1798551138.627789,
     "1345": 1798465550.1859848,
     "1415": 1798467411.0041497,
     "1500": 1798470078.7089431,
@@ -1070,6 +1070,10 @@
       [
         1798549710.1,
         "story"
+      ],
+      [
+        1798551550.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1080,7 +1084,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798547461.2,
+      "ts": 1798551138.1,
       "usage": 36,
       "total": 100
     },
@@ -1102,10 +1106,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798461837.8,
-        "ekonomi koordinasyon kurulu, cumhurbaşkanı yardımcısı yılmaz başkanlığında toplandı"
-      ],
       [
         1798465212.8,
         "cumhurbaşkanı adayı lisnard'dan fransa'daki mhp bağlantılı ülkücü etkinliğe tepki"
@@ -1185,16 +1185,20 @@
       [
         1798547889.8,
         "bddk açıkladı: bankacılık sektörünün kârı 963 milyar tl oldu"
+      ],
+      [
+        1798551550.0,
+        "cumhurbaşkanı erdoğan: türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1214,13 +1218,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Bitcoin'de kritik eşik aşıldı: Yeniden 50 bin doların üzerine çıktı",
-      "s": "Petrol fiyatlarının düşmesi, teknoloji hisselerinin toparlanması ve kuantum bilgisayarlara dair endişelerin hafiflemesi Bitcoin'e alım getirdi. İki buçuk hafta sonra tekrar 50 bin doların üzerine çıkan Bitcoin, yıl başındaki seviyesinin yüz",
-      "c": "EKONOMİ",
-      "src": "Dünya"
-    },
     {
       "d": "2026-12-28",
       "t": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
@@ -1563,6 +1560,13 @@
       "s": "TIR dorsesinin altında gizlenerek yurt dışına çıkış yasağına rağmen Bulgaristan'a geçmek isterken yakalanıp tutuklanan sosyal medya ünlüsü Arif Kocabıyık hakkında tahliye kararı verildi. Karar, Antalya'da görülen davada açıklandı.",
       "c": "GÜNDEM",
       "src": "Ekonomim"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık",
+      "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde düzenlenen 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde konuştu. Türkiye'ye nitelikli ve vizyon sahibi bir nesil kazandırdıklarını belirten Erdoğan, savunmada",
+      "c": "GÜNDEM",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1606,8 +1610,8 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 125,
-      "other": 14
+      "publish": 130,
+      "other": 15
     }
   },
   "original_content": {
@@ -1851,8 +1855,8 @@
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 1,
       "s:Diken": 1,
-      "s:TRT Haber": 1,
-      "g:kamu": 1,
+      "s:TRT Haber": 2,
+      "g:kamu": 2,
       "s:ShiftDelete": 1,
       "s:Sabah": 1,
       "s:Ekonomim": 1
@@ -2787,9 +2791,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 23,
+        "onay": 24,
         "engel": 2,
-        "ikinci": 14
+        "ikinci": 15
       }
     },
     "yayinlar": [
@@ -2907,6 +2911,11 @@
         "gun": "2026-12-29",
         "grup": "story",
         "baslik": "TIR dorsesinin altında yakalanmıştı: YouTuber Arif Kocabıyık tahliye edildi"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık"
       }
     ],
     "listeler": [],
@@ -2940,10 +2949,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798461879.1,
-        "2459000724838689"
-      ],
       [
         1798531723.4,
         "1741084504354141"
@@ -3055,10 +3060,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798375244.2,
-        "ok"
-      ],
       [
         1798378846.7,
         "ok"
@@ -3185,6 +3186,10 @@
       ],
       [
         1798547911.5,
+        "ok"
+      ],
+      [
+        1798551564.9,
         "ok"
       ]
     ],
