@@ -646,7 +646,7 @@
     },
     "2026-12-29": {
       "reels": 8,
-      "posts": 6,
+      "posts": 7,
       "stories": 9,
       "breaking": 4
     }
@@ -706,7 +706,8 @@
     ],
     "2026-12-29": [
       "top5_morning",
-      "markets_open"
+      "markets_open",
+      "markets_close"
     ]
   },
   "token_check_date": "2026-12-29",
@@ -748,7 +749,7 @@
     "breaking-20": 1798488148.111354,
     "1230": 1798547462.0839136,
     "breaking-22": 1798495423.173602,
-    "1530": 1798471922.197145,
+    "1530": 1798558307.4494102,
     "breaking-06": 1798524125.2654533,
     "breaking-08": 1798531325.8964255,
     "breaking-10": 1798538527.5341249,
@@ -758,7 +759,6 @@
     "0730": 1798529532.3993034,
     "0900": 1798534914.0705225,
     "1840": 1798483282.7217672,
-    "breaking-15": 1798384181.4182174,
     "breaking-09": 1798448445.9803185
   },
   "account_guard": {
@@ -1074,6 +1074,10 @@
       [
         1798557150.4,
         "feed"
+      ],
+      [
+        1798558580.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1185,6 +1189,10 @@
       [
         1798557150.4,
         "konya'da 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı"
+      ],
+      [
+        1798558580.3,
+        "pi̇yasalar kapaniş özeti̇"
       ]
     ],
     "recent_variants": {
@@ -1606,7 +1614,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 146,
+      "publish": 151,
       "other": 16
     }
   },
@@ -2811,9 +2819,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 27,
+        "onay": 28,
         "engel": 2,
-        "ikinci": 18
+        "ikinci": 19
       }
     },
     "yayinlar": [
@@ -2951,6 +2959,11 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "Konya'da 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "PİYASALAR KAPANIŞ ÖZETİ"
       }
     ],
     "listeler": [],
@@ -3087,6 +3100,11 @@
     {
       "d": "2026-12-29",
       "slot": "markets_open",
+      "id": "True"
+    },
+    {
+      "d": "2026-12-29",
+      "slot": "markets_close",
       "id": "True"
     }
   ],
