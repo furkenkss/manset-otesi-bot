@@ -71,7 +71,7 @@ from contrast import readable_on_dark, text_on
 import insights_weekly
 from gemini_client import generate_content
 from media_host import publish_media
-from category_desks import desk_review
+from category_desks import desk_review, is_small_quake
 from neutral_headline import apply_neutral_title
 import isimsiz
 import ozet_satiri
@@ -1607,6 +1607,9 @@ def load_posted() -> dict:
             data.setdefault("last_source", "")
             data.setdefault("last_category", "")
             data.setdefault("recent_categories", [])
+            for key, field in (("today_items", "title"), ("weekly_pool", "t")):  # özetlere de girmesin
+                if key in data:
+                    data[key] = [x for x in data[key] if not is_small_quake(str(x.get(field, "")))]
             return data
         except Exception:
             pass
@@ -1853,7 +1856,7 @@ def fetch_candidate_news(posted_urls: set):
                 if not link or not title or link in posted_urls:
                     continue
                 lower_title = title.lower()
-                if has_keyword(lower_title, SKIP_KEYWORDS) or QUESTION_CLICKBAIT_RE.search(title):
+                if has_keyword(lower_title, SKIP_KEYWORDS) or QUESTION_CLICKBAIT_RE.search(title) or is_small_quake(title, summary):
                     continue
                 if len(title) < 20:
                     continue
@@ -2074,7 +2077,7 @@ LOW_IMPACT_BREAKING_BLOCKLIST = (
 def pick_breaking_article(candidates: list, max_age_minutes: int | None = None, major_only: bool = False) -> tuple[dict | None, bool]:
     """Son dakikalarda çıkan GERÇEKTEN kritik ulusal/küresel haberleri tarar.
     Bireysel asayiş/dolandırıcılık haberleri asla SON DAKİKA etiketi alamaz.
-    Afet Masası (category_desks): Türkiye'de >=5.0 / dünyada >=6.5 taze deprem tek kaynakla bile ÇOK BÜYÜK sayılır."""
+    Afet Masası (category_desks): Türkiye'de >=4.0 (1. kademe) / dünyada >=6.5 taze deprem tek kaynakla bile ÇOK BÜYÜK sayılır."""
     limit = BREAKING_MAX_AGE_MINUTES if max_age_minutes is None else max_age_minutes
     fresh = [c for c in candidates if c.get("age_minutes", 999) <= limit]
     fresh.sort(key=lambda c: c.get("age_minutes", 999))
@@ -2084,8 +2087,9 @@ def pick_breaking_article(candidates: list, max_age_minutes: int | None = None, 
     for c in fresh:
         if QUESTION_CLICKBAIT_RE.search(c["title"]):
             continue
-        from category_desks import major_earthquake_reason
-        quake = major_earthquake_reason(f"{c['title']} {c['summary']}", title=c['title'])
+        from category_desks import alert_quake_reason, major_earthquake_reason
+        quake = major_earthquake_reason(f"{c['title']} {c['summary']}", title=c['title']) \
+            or (c.get("tier") == 1 and alert_quake_reason(c["title"], c["summary"]))
         if quake:
             c["desk_major_event"] = quake
             print(f"ÇOK BÜYÜK SON DAKİKA [Afet Masası: {quake}]: {c['title']}")
