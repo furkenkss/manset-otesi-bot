@@ -408,17 +408,10 @@
     "https://www.hurriyet.com.tr/gundem/erhan-karaalin-kacirilmasina-iliskin-davada-2nci-durusma-yasadigi-dehseti-anlatti-kafama-silah-dayadilar-iskence-yaptilar-43430426",
     "https://www.dunya.com/ekonomi/aso-baskani-ardic-2027-sanayicilerimiz-icin-cok-kritik-bir-yil-olacak-haberi-852521",
     "https://www.cnnturk.com/teknoloji/iphone-20-pronun-kavisli-on-cam-paneline-yeni-bakis-3516009",
-    "https://www.yenisafak.com/gundem/bosanma-surecinde-ortaya-cikan-saglik-belgesi-aymye-tasindi-hak-ihlali-karari-geldi-4886920"
+    "https://www.yenisafak.com/gundem/bosanma-surecinde-ortaya-cikan-saglik-belgesi-aymye-tasindi-hak-ihlali-karari-geldi-4886920",
+    "https://www.cumhuriyet.com.tr/turkiye/son-dakika-kadikoy-de-santiyede-hareketli-dakikalar-agac-konteynerlerin-uzerine-dustu-1-isci-yaralandi-2568939"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "Yeni Şafak",
-      "title": "Türkiye'nin yerli haberleşme uydusu Türksat 6A görevinde iki yılı geride bıraktı",
-      "title_orig": "Türkiye’nin uzaydaki gururu Türksat 6A iki yılda Dünya’nın çevresinde 732 tur attı: 5,5 milyar nüfusa ulaşıyor",
-      "sum": "Türkiye'nin ilk yerli ve millî haberleşme uydusu Türksat 6A, görev yörüngesindeki ikinci yılını tamamladı. Yüzde 80'in üzerinde yerlilik oranıyla üretilen uydu, bu sürede Dünya çevresinde 732 tur attı. Ulaştırma ve Altyapı Bakanı Abdulkadir",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sabah",
@@ -559,6 +552,14 @@
       "title": "Boşanma sürecinde ortaya çıkan sağlık belgesi AYM'ye taşındı: Hak ihlali kararı geldi",
       "sum": "Anayasa Mahkemesi, B.K. adlı vatandaşın sağlık bilgilerinin bilgisi ve rızası dışında boşanma aşamasındaki eşine verilmesi nedeniyle yaptığı başvuruda hak ihlali kararı verdi. Yüksek Mahkeme, yetişkin bir hastaya ait hassas sağlık verilerin",
       "d": "2026-12-29"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "Kadıköy'de şantiyede hareketli dakikalar: Ağaç konteynerlerin üzerine düştü, 1 işçi yaralandı",
+      "title_orig": "Kadıköy'de şantiyede hareketli dakikalar: Ağaç konteynerlerin üzerine düştü, 1 işçi yaralandı!",
+      "sum": "İstanbul Kadıköy'deki bir şantiyede henüz belirlenemeyen bir nedenle devrilen ağaç, işçilerin kaldığı konteynerlerin üzerine düştü. Olayda yaralanan bir işçi, sağlık ekiplerinin ilk müdahalesinin ardından hastaneye kaldırıldı. İhbar üzerine",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -637,19 +638,19 @@
       "reels": 4,
       "posts": 4,
       "stories": 5,
-      "breaking": 3
+      "breaking": 4
     }
   },
   "last_post_iso": "2026-12-29T12:45:51.988810+03:00",
-  "last_breaking_iso": "2026-12-29T11:02:05.894322+03:00",
-  "last_source": "Yeni Şafak",
+  "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
+  "last_source": "Cumhuriyet",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
@@ -740,7 +741,7 @@
     "1530": 1798471922.197145,
     "breaking-06": 1798524125.2654533,
     "breaking-08": 1798531325.8964255,
-    "breaking-10": 1798452121.3712394,
+    "breaking-10": 1798538527.5341249,
     "breaking-12": 1798459317.6694794,
     "breaking-14": 1798466533.2081625,
     "1715": 1798478184.8211353,
@@ -1063,6 +1064,10 @@
       [
         1798538109.5,
         "feed"
+      ],
+      [
+        1798538900.0,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1073,8 +1078,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798534913.8,
-      "usage": 37,
+      "ts": 1798538527.2,
+      "usage": 35,
       "total": 100
     },
     "feed_pauses": [
@@ -1207,13 +1212,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi",
-      "s": "İran Atom Enerjisi Kurumu Başkanı Muhammed İslami, nükleer faaliyetlerin hızında veya ölçeğinde bir azalma olmadığını belirtti. İslami, tesislerin güvenliği ve saldırılara karşı protokoller belirlenene kadar Uluslararası Atom Enerjisi Ajans",
-      "c": "DÜNYA",
-      "src": "TRT Haber"
-    },
     {
       "d": "2026-12-27",
       "t": "Küba lideri Diaz-Canel'den ABD'nin olası müdahalesine ilişkin açıklama: Tehditlerin farkındayız",
@@ -1556,6 +1554,13 @@
       "s": "Anayasa Mahkemesi, B.K. adlı vatandaşın sağlık bilgilerinin bilgisi ve rızası dışında boşanma aşamasındaki eşine verilmesi nedeniyle yaptığı başvuruda hak ihlali kararı verdi. Yüksek Mahkeme, yetişkin bir hastaya ait hassas sağlık verilerin",
       "c": "GÜNDEM",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Kadıköy'de şantiyede hareketli dakikalar: Ağaç konteynerlerin üzerine düştü, 1 işçi yaralandı",
+      "s": "İstanbul Kadıköy'deki bir şantiyede henüz belirlenemeyen bir nedenle devrilen ağaç, işçilerin kaldığı konteynerlerin üzerine düştü. Olayda yaralanan bir işçi, sağlık ekiplerinin ilk müdahalesinin ardından hastaneye kaldırıldı. İhbar üzerine",
+      "c": "GÜNDEM",
+      "src": "Cumhuriyet"
     }
   ],
   "meta_api_calls": {
@@ -1599,8 +1604,8 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 88,
-      "other": 11
+      "publish": 93,
+      "other": 12
     }
   },
   "original_content": {
@@ -1836,12 +1841,13 @@
       "s:Dünya": 3,
       "g:ekonomi": 3,
       "s:Sözcü": 1,
-      "g:muhalif": 1,
+      "g:muhalif": 2,
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
-      "s:CNN Türk": 1
+      "s:CNN Türk": 1,
+      "s:Cumhuriyet": 1
     }
   },
   "video_specials": {
@@ -2729,9 +2735,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 16,
+        "onay": 17,
         "engel": 2,
-        "ikinci": 7
+        "ikinci": 8
       }
     },
     "yayinlar": [
@@ -2814,6 +2820,11 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "Boşanma sürecinde ortaya çıkan sağlık belgesi AYM'ye taşındı: Hak ihlali kararı geldi"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "story",
+        "baslik": "Kadıköy'de şantiyede hareketli dakikalar: Ağaç konteynerlerin üzerine düştü, 1 işçi yaralandı"
       }
     ],
     "listeler": [],
