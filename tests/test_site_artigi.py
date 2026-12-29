@@ -86,3 +86,6 @@ print("TÜM TESTLER GEÇTİ")
 import site_artigi as _sa  # noqa: E402
 _t = "Göktürk istifa ettiğini açıkladı. Bu bir sıcak gelişme haberidir. 'de @anadoluajansi ve X’te @AACanli hesaplarını takip edebilirsiniz."
 assert _sa.strip_site_header(_t).strip() == "Göktürk istifa ettiğini açıkladı.", repr(_sa.strip_site_header(_t))
+
+# 29.12.2026: AFAD başlığındaki uzaklık kartta kalmıştı
+assert _sa.clean_title("Ege Denizi - [173.73 km] Datça (Muğla): 4,6 büyüklüğünde deprem") == "Ege Denizi - Datça (Muğla): 4,6 büyüklüğünde deprem"
