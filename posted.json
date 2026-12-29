@@ -402,16 +402,10 @@
     "https://www.sozcu.com.tr/kuba-baskani-saldiridan-sonra-uniformalari-cekti-sokaga-cikti-silahlar-cekildi-savas-daha-yeni-p394503",
     "https://www.dunya.com/ekonomi/asgari-ucret-zammi-sonrasi-81-ilde-denetim-2-milyondan-fazla-urun-incelendi-haberi-852502",
     "https://tr.euronews.com/2026/12/29/istanbulda-yilbasi-tedbirleri-aciklandi-8-ilceye-agir-tonajli-arac-yasagi",
-    "https://tr.euronews.com/2026/12/29/istanbulda-yilbasi-tedbirleri-aciklandi-8-ilceye-agir-tonajli-arac-yasagi"
+    "https://tr.euronews.com/2026/12/29/istanbulda-yilbasi-tedbirleri-aciklandi-8-ilceye-agir-tonajli-arac-yasagi",
+    "https://www.milliyet.com.tr/gundem/son-dakika-kayseride-3-5-buyuklugunde-deprem-7833054"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Anadolu Ajansı",
-      "title": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Yılmaz başkanlığında toplandı",
-      "sum": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında Cumhurbaşkanlığı Külliyesi'nde yılın son toplantısını gerçekleştirdi. Toplantının ardından yapılan açıklamada, küresel ekonomideki zorluklara ve jeopolitik ge",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "Diken",
@@ -549,6 +543,13 @@
       "title": "İstanbul'da yılbaşı tedbirleri açıklandı: 8 ilçeye ağır tonajlı araç yasağı",
       "sum": "İstanbul Valiliği yılbaşı tedbirleri çerçevesinde sekiz ilçeye ağır tonajlı araçların ve iş makinelerinin girişini 28 saatliğine yasakladı. Kent genelinde toplam 52 bin 239 güvenlik personeli görev yapacak. Ayrıca eğlence mekanları, oteller",
       "d": "2026-12-29"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Milliyet",
+      "title": "Kayseri'de 3.5 büyüklüğünde deprem",
+      "sum": "Kayseri'nin Pınarbaşı ilçesinde saat 10.38'de 3.5 büyüklüğünde deprem oldu. Afet ve Acil Durum Yönetimi Başkanlığının verilerine göre sarsıntı 8.22 kilometre derinlikte gerçekleşti.",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -627,19 +628,19 @@
       "reels": 2,
       "posts": 3,
       "stories": 3,
-      "breaking": 2
+      "breaking": 3
     }
   },
   "last_post_iso": "2026-12-29T10:32:12.187230+03:00",
-  "last_breaking_iso": "2026-12-29T09:02:04.912071+03:00",
-  "last_source": "Euronews Türkçe",
+  "last_breaking_iso": "2026-12-29T11:02:05.894322+03:00",
+  "last_source": "Milliyet",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "world_ambient",
@@ -729,7 +730,7 @@
     "breaking-22": 1798495423.173602,
     "1530": 1798471922.197145,
     "breaking-06": 1798524125.2654533,
-    "breaking-08": 1798444950.830566,
+    "breaking-08": 1798531325.8964255,
     "breaking-10": 1798452121.3712394,
     "breaking-12": 1798459317.6694794,
     "breaking-14": 1798466533.2081625,
@@ -737,16 +738,11 @@
     "0730": 1798529532.3993034,
     "0900": 1798448947.275409,
     "1840": 1798483282.7217672,
-    "breaking-07": 1798358277.2632616,
     "breaking-15": 1798384181.4182174,
     "breaking-09": 1798448445.9803185
   },
   "account_guard": {
     "log": [
-      [
-        1798358409.7,
-        "story"
-      ],
       [
         1798359667.3,
         "story"
@@ -1050,6 +1046,14 @@
       [
         1798530349.4,
         "feed"
+      ],
+      [
+        1798531567.1,
+        "story"
+      ],
+      [
+        1798531704.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1161,6 +1165,10 @@
       [
         1798530349.4,
         "i̇stanbul'da yılbaşı tedbirleri açıklandı: 8 ilçeye ağır tonajlı araç yasağı"
+      ],
+      [
+        1798531704.4,
+        "kayseri'de 3.5 büyüklüğünde deprem"
       ]
     ],
     "recent_variants": {
@@ -1190,13 +1198,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Sosyal medya fenomeni Z.A. müstehcen paylaşımları nedeniyle adli kontrol şartıyla serbest bırakıldı",
-      "s": "İstanbul Pendik'te yaşayan ve sosyal medyada \"Zelal\" adıyla tanınan 21 yaşındaki Z.A., müstehcen içerikli fotoğraf ve video paylaşımları gerekçesiyle gözaltına alındı. Emniyetteki işlemlerinin ardından adliyeye sevk edilen Z.A., çıkarıldığı",
-      "c": "GÜNDEM",
-      "src": "Sözcü"
-    },
     {
       "d": "2026-12-27",
       "t": "Fransız rapçi Tiakola’nın konseri faciaya dönüştü. En az 10 kişi hayatını kaybetti. Çok sayıda yaralı var",
@@ -1539,6 +1540,13 @@
       "s": "İstanbul Valiliği yılbaşı tedbirleri çerçevesinde sekiz ilçeye ağır tonajlı araçların ve iş makinelerinin girişini 28 saatliğine yasakladı. Kent genelinde toplam 52 bin 239 güvenlik personeli görev yapacak. Ayrıca eğlence mekanları, oteller",
       "c": "GÜNDEM",
       "src": "Euronews Türkçe"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Kayseri'de 3.5 büyüklüğünde deprem",
+      "s": "Kayseri'nin Pınarbaşı ilçesinde saat 10.38'de 3.5 büyüklüğünde deprem oldu. Afet ve Acil Durum Yönetimi Başkanlığının verilerine göre sarsıntı 8.22 kilometre derinlikte gerçekleşti.",
+      "c": "GÜNDEM",
+      "src": "Milliyet"
     }
   ],
   "meta_api_calls": {
@@ -1582,7 +1590,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 46,
+      "publish": 59,
       "other": 10
     }
   },
@@ -1815,12 +1823,13 @@
     },
     "2026-12-29": {
       "s:Hürriyet": 1,
-      "g:ana akım": 2,
+      "g:ana akım": 3,
       "s:Dünya": 2,
       "g:ekonomi": 2,
       "s:Sözcü": 1,
       "g:muhalif": 1,
-      "s:Euronews Türkçe": 1
+      "s:Euronews Türkçe": 1,
+      "s:Milliyet": 1
     }
   },
   "video_specials": {
@@ -2686,8 +2695,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 9,
-        "engel": 2
+        "onay": 11,
+        "engel": 2,
+        "ikinci": 2
       }
     },
     "yayinlar": [
@@ -2735,6 +2745,16 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "İstanbul'da yılbaşı tedbirleri açıklandı: 8 ilçeye ağır tonajlı araç yasağı"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "story",
+        "baslik": "Kayseri'de 3.5 büyüklüğünde deprem"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "Kayseri'de 3.5 büyüklüğünde deprem"
       }
     ],
     "listeler": [],
@@ -2791,6 +2811,10 @@
       [
         1798461879.1,
         "2459000724838689"
+      ],
+      [
+        1798531723.4,
+        "1741084504354141"
       ]
     ]
   },
@@ -2845,6 +2869,11 @@
       "18141589987635124",
       "18589833376075072",
       1798526027.5
+    ],
+    [
+      "17909361540606958",
+      "18123167035790769",
+      1798531567.1
     ]
   ],
   "piyasa_deneme": [
@@ -2996,6 +3025,10 @@
       ],
       [
         1798530375.2,
+        "ok"
+      ],
+      [
+        1798531729.4,
         "ok"
       ]
     ],
