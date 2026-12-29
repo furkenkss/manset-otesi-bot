@@ -397,16 +397,10 @@
     "https://www.aa.com.tr/tr/ekonomi/thyden-kktc-seferlerinde-avantajli-bilet-kampanyasi/4173548",
     "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-968158.html",
     "https://www.donanimhaber.com/nvidia-oncu-yapay-zeka-modellerinde-de-liderlik-hedefliyor--214769",
-    "https://www.hurriyet.com.tr/gundem/hakkari-ve-yuksekovada-egitime-kar-engeli-okullar-tatil-edildi-43430061"
+    "https://www.hurriyet.com.tr/gundem/hakkari-ve-yuksekovada-egitime-kar-engeli-okullar-tatil-edildi-43430061",
+    "https://www.dunya.com/ekonomi/kamu-konutlarinda-2027-yili-kira-bedelleri-belli-oldu-haberi-852494"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Cumhurbaşkanı Erdoğan: Sağlıkta dünyanın birçok gelişmiş ülkesinden fersah fersah ilerideyiz",
-      "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, Ankara Havalimanı'ndaki 600 Ambulans ve UMKE Araçlarının Sağlık Hizmetine Alım Töreni'nde konuştu. Sağlık hizmetlerinin vatandaşlara tamamen ücretsiz sunulduğunu vurgulayan Erdoğan, 2027 yılında yerli hel",
-      "d": "2026-12-28"
-    },
     {
       "category": "EKONOMİ",
       "source": "Cumhuriyet",
@@ -544,6 +538,13 @@
       "title": "Hakkari ve Van'da eğitime kar engeli…. Bazı okullar tatil edildi",
       "sum": "Hakkari merkez ile Yüksekova ve Van'ın Başkale ilçelerinde etkili olan yoğun kar yağışı, buzlanma ve don riski nedeniyle 29 Aralık 2026 Salı günü eğitime 1 gün süreyle ara verildi. Hakkari merkez ve Yüksekova'da tüm resmi ve özel okullar il",
       "d": "2026-12-28"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Kamu konutlarında 2027 yılı kira bedelleri belli oldu",
+      "sum": "Kamu konutlarında 2027 yılında uygulanacak yeni kira tarifesi Resmi Gazete'de yayımlandı. Buna göre konutların özelliklerine bağlı olarak metrekare başına aylık kira tutarı 13,08 lira ile 26,81 lira arasında olacak. Ayrıca elektrik, su, yak",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -619,23 +620,23 @@
       "breaking": 4
     },
     "2026-12-29": {
-      "reels": 0,
+      "reels": 1,
       "posts": 1,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-28T23:46:21.475006+03:00",
+  "last_post_iso": "2026-12-29T08:31:00.813848+03:00",
   "last_breaking_iso": "2026-12-29T00:06:42.503846+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -701,7 +702,7 @@
     "1145": 1798458385.0992448,
     "0437": 1798519071.8084867,
     "1300": 1798462918.403243,
-    "0530": 1798435865.474425,
+    "0530": 1798522260.8158803,
     "1330": 1798464754.0012226,
     "1345": 1798465550.1859848,
     "1415": 1798467411.0041497,
@@ -737,10 +738,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798350122.9,
-        "feed"
-      ],
       [
         1798353079.3,
         "feed"
@@ -1036,6 +1033,10 @@
       [
         1798519835.6,
         "story"
+      ],
+      [
+        1798522999.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1068,14 +1069,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798433406.7,
-        "28 aralık güncel kur: dolar 51,66 tl, euro 55,25 tl"
-      ],
-      [
-        1798436436.6,
-        "ege denizi - [159.00 km] datça (muğla): 4,5 büyüklüğünde deprem"
-      ],
       [
         1798438050.7,
         "petrol fiyatlarında savaş ve arz fazlası ikilemi"
@@ -1159,16 +1152,20 @@
       [
         1798519750.9,
         "29.12.2026"
+      ],
+      [
+        1798522999.9,
+        "kamu konutlarında 2027 yılı kira bedelleri belli oldu"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1188,13 +1185,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Eskipazar Belediye Başkanı Serkan Civa: Bu da geçer yahu",
-      "s": "Karabük'te yoksul bir ailenin evini ziyaret edip yardım götüren AKP'li Eskipazar Belediye Başkanı Serkan Civa, paylaşılan görüntülerdeki ifadeleri nedeniyle özür diledi. Civa X hesabından, \"Paylaşımlarımızı da yalnızca hayrı yaymak, iyilikl",
-      "c": "GÜNDEM",
-      "src": "Diken"
-    },
     {
       "d": "2026-12-27",
       "t": "Deliklikaya Mahallesi'ndeki derede oluşan yoğun köpük çocuk parkına ulaştı",
@@ -1537,6 +1527,13 @@
       "s": "Hakkari merkez ile Yüksekova ve Van'ın Başkale ilçelerinde etkili olan yoğun kar yağışı, buzlanma ve don riski nedeniyle 29 Aralık 2026 Salı günü eğitime 1 gün süreyle ara verildi. Hakkari merkez ve Yüksekova'da tüm resmi ve özel okullar il",
       "c": "GÜNDEM",
       "src": "Hürriyet"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Kamu konutlarında 2027 yılı kira bedelleri belli oldu",
+      "s": "Kamu konutlarında 2027 yılında uygulanacak yeni kira tarifesi Resmi Gazete'de yayımlandı. Buna göre konutların özelliklerine bağlı olarak metrekare başına aylık kira tutarı 13,08 lira ile 26,81 lira arasında olacak. Ayrıca elektrik, su, yak",
+      "c": "EKONOMİ",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1580,7 +1577,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 17,
+      "publish": 23,
       "other": 8
     }
   },
@@ -1813,15 +1810,12 @@
     },
     "2026-12-29": {
       "s:Hürriyet": 1,
-      "g:ana akım": 1
+      "g:ana akım": 1,
+      "s:Dünya": 1,
+      "g:ekonomi": 1
     }
   },
   "video_specials": {
-    "2026-12-22": [
-      "day_list",
-      "fx_chart",
-      "quake_daily"
-    ],
     "2026-12-23": [
       "day_list"
     ],
@@ -1841,7 +1835,8 @@
     "2026-12-28": [
       "quake_alert",
       "quake_alert"
-    ]
+    ],
+    "2026-12-29": []
   },
   "video_quakes_done": [
     "afad:738308",
@@ -2507,6 +2502,26 @@
       "author": "lino123abc",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-29T05:43:33Z",
+      "context": "Kamu konutlarında 2027 yılı kira bedelleri belli oldu",
+      "provider": "pixabay",
+      "id": "203412",
+      "page_url": "https://pixabay.com/videos/id-203412/",
+      "author": "TungArt7",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-29T05:43:33Z",
+      "context": "Kamu konutlarında 2027 yılı kira bedelleri belli oldu",
+      "provider": "coverr",
+      "id": "pGotfUEiC9",
+      "page_url": "https://coverr.co/videos/neighborhood-in-milan-pgotfueic9",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
     }
   ],
   "video_clips_used": [
@@ -2574,7 +2589,9 @@
     "pixabay:177404",
     "pixabay:28544",
     "pixabay:88223",
-    "pixabay:3372"
+    "pixabay:3372",
+    "pixabay:203412",
+    "coverr:pGotfUEiC9"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2639,7 +2656,7 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 3
+        "onay": 4
       }
     },
     "yayinlar": [
@@ -2657,6 +2674,11 @@
         "gun": "2026-12-29",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "Kamu konutlarında 2027 yılı kira bedelleri belli oldu"
       }
     ],
     "listeler": [],
@@ -2787,10 +2809,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798350164.1,
-        "ok"
-      ],
-      [
         1798353102.9,
         "ok"
       ],
@@ -2919,21 +2937,8 @@
     "channel": "6b2f8ef301be4a856c055062",
     "handle": "mansetotesitr",
     "analiz": {
-      "date": "2026-12-28",
-      "notes": "1. Metne doğrudan haberin öznesi veya gerçekleşen ana olayla başlayın; giriş cümlesini bağlaçlarla veya dolaylı ifadelerle başlatmaktan kaçının.\n\n2. Cümleleri 280 karakter sınırını zorlamayacak şekilde kısa tutun; tek bir tweet içinde en fazla iki net bilgiye yer verin.\n\n3. Okurun günlük yaşamına doğrudan dokunan (ekonomi, hava durumu, resmi düzenlemeler) veya somut sonuç doğuran gelişmeleri, soyut açıklamaların önüne alın.\n\n4. Haberi aktarırken sadece doğrulanmış veriye sadık kalın; yorum, tahmin veya metinle ilgisi olmayan kişisel çıkarımlara yer vermeyin.",
-      "trends": [
-        "alperen şengün (200+)",
-        "merkezi atama sonuçları (200+)",
-        "oryantiring (200+)",
-        "masterchef kim kazandı (1000+)",
-        "adana hava durumu (2000+)",
-        "aday mara (200+)",
-        "estevao (100+)",
-        "resmi gazete (2000+)",
-        "ömür usta fragman (5000+)",
-        "van dijk (200+)"
-      ],
-      "measured": 12
+      "date": "2026-12-29",
+      "notes": ""
     }
   }
 }
