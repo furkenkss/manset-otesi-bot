@@ -429,17 +429,10 @@
     "https://www.sabah.com.tr/dunya/irandan-carpici-abd-degerlendirmesi-kubaya-iran-savasinin-cikmazindan-kurtulmak-icin-saldirdi-7732206",
     "https://webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi/",
     "https://www.ekonomim.com/gundem/hayatini-kaybeden-okul-mudurunun-esi-ilk-kez-konustu-bunun-altinda-baska-bir-sey-var-haberi-940554",
-    "https://www.yenisafak.com/ekonomi/zamli-rakamlar-ortaya-cikti-en-dusuk-emekli-memur-emeklisi-ve-memur-maasinda-kim-ne-kadar-zam-alacak-4886867"
+    "https://www.yenisafak.com/ekonomi/zamli-rakamlar-ortaya-cikti-en-dusuk-emekli-memur-emeklisi-ve-memur-maasinda-kim-ne-kadar-zam-alacak-4886867",
+    "https://www.cnnturk.com/turkiye/duali-ve-dini-yeni-yil-mesajlari-2027-manevi-ve-huzur-dolu-yeni-yil-dilekleri-duali-ayetli-ve-hadisli-hayirli-seneler-mesajlari-3514982"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "ASO Başkanı Seyit Ardıç sanayicilerin finansman ve üretim maliyeti sorunlarına karşı acil önlem çağrısı yaptı",
-      "title_orig": "ASO Başkanı Ardıç: 2027 sanayicilerimiz için çok kritik bir yıl olacak",
-      "sum": "Ankara Sanayi Odası Başkanı Seyit Ardıç, sanayicilerin yüksek finansman maliyetleri, daralan talep ve artan üretim giderleri nedeniyle zorlandığını belirtti. Ardıç, üretim kapasitesi, istihdam ve ihracat pazarlarındaki kayıpların önlenmesi ",
-      "d": "2026-12-29"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "CNN Türk",
@@ -577,6 +570,13 @@
       "title": "Emeklinin ocak zammı için formül netleşti: Maaşlara kuruşu kuruşuna zam hesabı yapıldı",
       "sum": "Memur, memur emeklisi, SSK ve Bağ-Kur emeklilerinin ocak ayında alacağı maaş zammı, 4 Ocak'ta açıklanacak aralık ayı enflasyon verisiyle kesinleşecek. Yapılan hesaplamalara göre SSK ve Bağ-Kur emeklileri için yüzde 10,36 ile yüzde 11,12, me",
       "d": "2026-12-29"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "CNN Türk",
+      "title": "Dualı ve dini yeni yıl mesajları 2027: Manevi ve huzur dolu yeni yıl dilekleri - Dualı, ayetli ve hadisli hayırlı seneler mesajları",
+      "sum": "Vatandaşlar 2027 yılına girerken sevdikleriyle paylaşabilecekleri dualı, ayetli ve dini yeni yıl mesajlarını araştırıyor. Haber içerisinde sosyal medyada gönderilebilecek manevi dileklerin yanı sıra, yeni yıla girerken okunabilecek ayet ve ",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -654,21 +654,21 @@
     "2026-12-29": {
       "reels": 11,
       "posts": 7,
-      "stories": 12,
+      "stories": 13,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-29T22:01:52.451803+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "CNN Türk",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
     "DÜNYA",
     "TEKNOLOJİ",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -724,7 +724,7 @@
   "daily_report_sent": "2026-12-28",
   "run_slots": {
     "1900": 1798570912.4534326,
-    "1930": 1798486308.5513453,
+    "1930": 1798572710.957435,
     "2010": 1798488699.3866713,
     "2045": 1798490781.4767258,
     "2105": 1798492003.2737896,
@@ -1073,6 +1073,10 @@
       [
         1798571656.5,
         "feed"
+      ],
+      [
+        1798573049.5,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1083,7 +1087,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798568228.6,
+      "ts": 1798572710.4,
       "usage": 36,
       "total": 100
     },
@@ -1213,13 +1217,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "İddia: Axios: Trump çip yasasının 3. Dünya Savaşı'nı tetikleyebileceğinden endişeli",
-      "s": "ABD Başkanı Donald Trump, gelişmiş çiplerin ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısının Çin'i Tayvan'a saldırmaya teşvik edebileceğini ve Üçüncü Dünya Savaşı'nı tetikleyebileceğini belirtti. Axios'un haberine göre Beyaz S",
-      "c": "DÜNYA",
-      "src": "Bloomberg HT"
-    },
     {
       "d": "2026-12-28",
       "t": "Rekabet Kurumu yapay zeka devlerini radarına aldı: Google'a 6 soruşturma",
@@ -1562,6 +1559,13 @@
       "s": "Memur, memur emeklisi, SSK ve Bağ-Kur emeklilerinin ocak ayında alacağı maaş zammı, 4 Ocak'ta açıklanacak aralık ayı enflasyon verisiyle kesinleşecek. Yapılan hesaplamalara göre SSK ve Bağ-Kur emeklileri için yüzde 10,36 ile yüzde 11,12, me",
       "c": "EKONOMİ",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Dualı ve dini yeni yıl mesajları 2027: Manevi ve huzur dolu yeni yıl dilekleri - Dualı, ayetli ve hadisli hayırlı seneler mesajları",
+      "s": "Vatandaşlar 2027 yılına girerken sevdikleriyle paylaşabilecekleri dualı, ayetli ve dini yeni yıl mesajlarını araştırıyor. Haber içerisinde sosyal medyada gönderilebilecek manevi dileklerin yanı sıra, yeni yıla girerken okunabilecek ayet ve",
+      "c": "GÜNDEM",
+      "src": "CNN Türk"
     }
   ],
   "meta_api_calls": {
@@ -1605,8 +1609,8 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 182,
-      "other": 19
+      "publish": 187,
+      "other": 20
     }
   },
   "original_content": {
@@ -1838,7 +1842,7 @@
     },
     "2026-12-29": {
       "s:Hürriyet": 2,
-      "g:ana akım": 5,
+      "g:ana akım": 6,
       "s:Dünya": 3,
       "g:ekonomi": 5,
       "s:Sözcü": 1,
@@ -1847,7 +1851,7 @@
       "s:Milliyet": 1,
       "s:Yeni Şafak": 4,
       "g:hükümete yakın": 6,
-      "s:CNN Türk": 1,
+      "s:CNN Türk": 2,
       "s:Cumhuriyet": 2,
       "s:Diken": 1,
       "s:TRT Haber": 3,
@@ -2813,9 +2817,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 34,
+        "onay": 35,
         "engel": 3,
-        "ikinci": 26
+        "ikinci": 27
       }
     },
     "yayinlar": [
@@ -2988,6 +2992,11 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "Emeklinin ocak zammı için formül netleşti: Maaşlara kuruşu kuruşuna zam hesabı yapıldı"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "story",
+        "baslik": "Dualı ve dini yeni yıl mesajları 2027: Manevi ve huzur dolu yeni yıl dilekleri - Dualı, ayetli ve hadisli hayırlı seneler mesajları"
       }
     ],
     "listeler": [],
