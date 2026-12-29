@@ -424,16 +424,11 @@
     "https://www.aa.com.tr/tr/gundem/konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi/4174847",
     "https://www.trthaber.com/haber/ekonomi/kuresel-ticaret-ve-yatirimlarda-yapay-zeka-ve-jeopolitik-riskler-one-cikti-968260.html",
     "https://www.aa.com.tr/tr/ekonomi/besilik-hayvan-ureticileri-esknin-fiyat-politikasindan-memnun/4174922",
-    "https://www.cumhuriyet.com.tr/dunya/eisenkot-a-ev-yok-netanyahu-gecici-konuta-tadilat-bahanesiyle-el-koydu-2569060"
+    "https://www.cumhuriyet.com.tr/dunya/eisenkot-a-ev-yok-netanyahu-gecici-konuta-tadilat-bahanesiyle-el-koydu-2569060",
+    "https://www.aa.com.tr/tr/ekonomi/bangladesin-amiral-gemisi-aselsanin-savas-sistemleriyle-modernize-edilecek/4174968",
+    "https://www.sabah.com.tr/dunya/irandan-carpici-abd-degerlendirmesi-kubaya-iran-savasinin-cikmazindan-kurtulmak-icin-saldirdi-7732206"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Euronews Türkçe",
-      "title": "İstanbul'da yılbaşı tedbirleri açıklandı: 8 ilçeye ağır tonajlı araç yasağı",
-      "sum": "İstanbul Valiliği yılbaşı tedbirleri çerçevesinde sekiz ilçeye ağır tonajlı araçların ve iş makinelerinin girişini 28 saatliğine yasakladı. Kent genelinde toplam 52 bin 239 güvenlik personeli görev yapacak. Ayrıca eğlence mekanları, oteller",
-      "d": "2026-12-29"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -573,6 +568,14 @@
       "title": "Eisenkot'a ev yok: Netanyahu geçici konuta tadilat bahanesiyle 'el koydu'",
       "sum": "Eski İsrail Başbakanı Binyamin Netanyahu, başbakanlık koltuğunu kaybetmesine rağmen özel konutundaki tadilatın bitmediği gerekçesiyle halefi Gadi Eisenkot için ayrılan geçici devlet konutundan ayrılmayı reddetti. Haaretz gazetesine konuşan ",
       "d": "2026-12-29"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Sabah",
+      "title": "İran’dan çarpıcı ABD değerlendirmesi. “Küba'ya İran savaşının çıkmazından kurtulmak için saldırdı”",
+      "title_orig": "İran’dan çarpıcı ABD değerlendirmesi! “Küba'ya İran savaşının çıkmazından kurtulmak için saldırdı”",
+      "sum": "İran Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Muhsin Rızai, \"ABD, kaybettiği itibarını yeniden tesis etmek amacıyla Küba'ya saldırdı ancak bu girişim, ülkenin uluslararası alandaki itibarını daha da zedelemekten başka bir sonuç doğurm",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -648,25 +651,25 @@
       "breaking": 4
     },
     "2026-12-29": {
-      "reels": 9,
+      "reels": 10,
       "posts": 7,
       "stories": 11,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-29T19:31:03.743747+03:00",
+  "last_post_iso": "2026-12-29T20:46:02.020319+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "Cumhuriyet",
+  "last_source": "Sabah",
   "last_category": "DÜNYA",
   "recent_categories": [
     "GÜNDEM",
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
+    "DÜNYA",
     "DÜNYA"
   ],
-  "last_music_style": "breaking_pulse",
+  "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -742,7 +745,7 @@
     "1630": 1798561863.7461262,
     "0700": 1798527703.4741604,
     "1700": 1798563723.9522777,
-    "1745": 1798479997.234006,
+    "1745": 1798566362.022778,
     "0815": 1798532186.6150603,
     "breaking-18": 1798480916.6239247,
     "0830": 1798533079.6765406,
@@ -1077,6 +1080,10 @@
       [
         1798564373.8,
         "story"
+      ],
+      [
+        1798566835.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1109,10 +1116,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798476091.9,
-        "ticaret bakanlığından avmlere ibadet genelgesi"
-      ],
       [
         1798480535.0,
         "yeni nesil benzin satışa çıktı: araçlarda altı ay boyunca denenecek"
@@ -1192,16 +1195,20 @@
       [
         1798562292.3,
         "1. ticaret bakanlığı 2027 asgari ücret sonrası 81 ilde denetim başlattı. bakanlık, asgari ücret artışını fırsata çevirerek haksız fiyat artışı yapan işletmeleri"
+      ],
+      [
+        1798566835.9,
+        "i̇ran’dan çarpıcı abd değerlendirmesi. “küba'ya i̇ran savaşının çıkmazından kurtulmak için saldırdı”"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1221,13 +1228,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "KPSS'den 70 almak yetiyor. Cumhurbaşkanlığı 38 personel alacak",
-      "s": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı, 38 uzman yardımcısı alımı için ilana çıktı. İktisat, mühendislik ve hukuk gibi çeşitli bölümlerden mezun olan adayların 2025 veya 2026 KPSS'den en az 70 puan almış olması gerekiyor. Başvurular",
-      "c": "GÜNDEM",
-      "src": "Sabah"
-    },
     {
       "d": "2026-12-28",
       "t": "SPK'dan 4 fon için yeni karar: 31 Aralık'a kadar ödeme yapılacak",
@@ -1570,6 +1570,13 @@
       "s": "Eski İsrail Başbakanı Binyamin Netanyahu, başbakanlık koltuğunu kaybetmesine rağmen özel konutundaki tadilatın bitmediği gerekçesiyle halefi Gadi Eisenkot için ayrılan geçici devlet konutundan ayrılmayı reddetti. Haaretz gazetesine konuşan",
       "c": "DÜNYA",
       "src": "Cumhuriyet"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "İran’dan çarpıcı ABD değerlendirmesi. “Küba'ya İran savaşının çıkmazından kurtulmak için saldırdı”",
+      "s": "İran Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Muhsin Rızai, \"ABD, kaybettiği itibarını yeniden tesis etmek amacıyla Küba'ya saldırdı ancak bu girişim, ülkenin uluslararası alandaki itibarını daha da zedelemekten başka bir sonuç doğurm",
+      "c": "DÜNYA",
+      "src": "Sabah"
     }
   ],
   "meta_api_calls": {
@@ -1613,7 +1620,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 166,
+      "publish": 172,
       "other": 18
     }
   },
@@ -1854,14 +1861,14 @@
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 4,
+      "g:hükümete yakın": 5,
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 2,
       "s:Diken": 1,
       "s:TRT Haber": 3,
       "g:kamu": 4,
       "s:ShiftDelete": 1,
-      "s:Sabah": 1,
+      "s:Sabah": 2,
       "s:Ekonomim": 2,
       "s:Medyascope": 1,
       "s:Anadolu Ajansı": 1
@@ -2818,9 +2825,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 31,
-        "engel": 2,
-        "ikinci": 22
+        "onay": 32,
+        "engel": 3,
+        "ikinci": 24
       }
     },
     "yayinlar": [
@@ -2978,6 +2985,11 @@
         "gun": "2026-12-29",
         "grup": "story",
         "baslik": "Eisenkot'a ev yok: Netanyahu geçici konuta tadilat bahanesiyle 'el koydu'"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "İran’dan çarpıcı ABD değerlendirmesi. “Küba'ya İran savaşının çıkmazından kurtulmak için saldırdı”"
       }
     ],
     "listeler": [],
@@ -3128,10 +3140,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798389618.8,
-        "ok"
-      ],
-      [
         1798394183.5,
         "ok"
       ],
@@ -3257,6 +3265,10 @@
       ],
       [
         1798562299.7,
+        "ok"
+      ],
+      [
+        1798566850.4,
         "ok"
       ]
     ],
