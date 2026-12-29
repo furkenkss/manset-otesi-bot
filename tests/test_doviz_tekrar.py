@@ -19,6 +19,7 @@ def fake_publish(data, now_tr, cap, res, context):
 
 
 bot.video_reels.fetch_recent_quakes = lambda **k: ([], "")
+bot.fetch_candidate_news = lambda *a, **k: []  # ocak/temmuzda zam videosu haber arar
 bot.video_reels.fetch_fx_history = lambda *a, **k: PTS
 bot.video_reels.render_data_reel = lambda *a, **k: {"credit": "", "records": []}
 bot._publish_video_special = fake_publish

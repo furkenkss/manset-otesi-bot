@@ -64,6 +64,8 @@ on:
           - yilbasi  # yalnız dry_run ile: "1 Ocak'ta neler değişiyor?" Reels denemesi
           - video_deneme  # yalnız dry_run ile: gerçek videolu haber Reels örnekleri
           - yarin  # yalnız dry_run ile: "Yarın ne var?" Reels denemesi
+          - zam_hesabi  # yalnız dry_run ile: "Sana ne kadar?" zam hesabı Reels denemesi (oranlar örnek)
+          - son_basvuru  # yalnız dry_run ile: "Son başvuru tarihleri" Reels denemesi
           - asgari_ucret  # asgari_net boşsa toplantı, doluysa sonuç Reels'i
           - econ_flash  # ekonomi son dakika tarayıcısı tetikler (econ_flash_scan.yml); flash_topic ister
       asgari_net:
