@@ -430,17 +430,10 @@
     "https://webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi/",
     "https://www.ekonomim.com/gundem/hayatini-kaybeden-okul-mudurunun-esi-ilk-kez-konustu-bunun-altinda-baska-bir-sey-var-haberi-940554",
     "https://www.yenisafak.com/ekonomi/zamli-rakamlar-ortaya-cikti-en-dusuk-emekli-memur-emeklisi-ve-memur-maasinda-kim-ne-kadar-zam-alacak-4886867",
-    "https://www.cnnturk.com/turkiye/duali-ve-dini-yeni-yil-mesajlari-2027-manevi-ve-huzur-dolu-yeni-yil-dilekleri-duali-ayetli-ve-hadisli-hayirli-seneler-mesajlari-3514982"
+    "https://www.cnnturk.com/turkiye/duali-ve-dini-yeni-yil-mesajlari-2027-manevi-ve-huzur-dolu-yeni-yil-dilekleri-duali-ayetli-ve-hadisli-hayirli-seneler-mesajlari-3514982",
+    "https://www.aa.com.tr/tr/spor/turk-telekom-london-lionsi-farkli-maglup-etti/4175043"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "CNN Türk",
-      "title": "İddia: iPhone 20 Pro’nun kavisli ön cam paneline yeni bakış",
-      "title_orig": "iPhone 20 Pro’nun kavisli ön cam paneline yeni bakış",
-      "sum": "Sızıntılarıyla tanınan Ice Universe, sosyal medya platformu X üzerinden iPhone 20 Pro serisinin kavisli ön cam panellerine ait yeni fotoğraflar paylaştı. Foxconn üretim hattından sızdırıldığı belirtilen kapaklar dört kenardan kavisli bir ya",
-      "d": "2026-12-29"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -577,6 +570,14 @@
       "title": "Dualı ve dini yeni yıl mesajları 2027: Manevi ve huzur dolu yeni yıl dilekleri - Dualı, ayetli ve hadisli hayırlı seneler mesajları",
       "sum": "Vatandaşlar 2027 yılına girerken sevdikleriyle paylaşabilecekleri dualı, ayetli ve dini yeni yıl mesajlarını araştırıyor. Haber içerisinde sosyal medyada gönderilebilecek manevi dileklerin yanı sıra, yeni yıla girerken okunabilecek ayet ve ",
       "d": "2026-12-29"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Türk Telekom, London Lions'ı deplasmanda mağlup etti",
+      "title_orig": "Türk Telekom, London Lions'ı farklı mağlup etti",
+      "sum": "Türk Telekom, London Lions'ı yenerek organizasyondaki B Grubu'ndaki 4. galibiyetini aldı. Başkent ekibi, daha önce deplasmanda 79-61 kaybettiği rakibinden rövanşı almış oldu.",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -652,25 +653,25 @@
       "breaking": 4
     },
     "2026-12-29": {
-      "reels": 11,
+      "reels": 12,
       "posts": 7,
       "stories": 13,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-29T22:01:52.451803+03:00",
+  "last_post_iso": "2026-12-29T23:46:18.936109+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "CNN Türk",
+  "last_source": "Anadolu Ajansı",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "DÜNYA",
     "DÜNYA",
     "TEKNOLOJİ",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
-  "last_music_style": "morning_bright",
+  "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -726,7 +727,7 @@
     "1900": 1798570912.4534326,
     "1930": 1798572710.957435,
     "2010": 1798575087.462282,
-    "2045": 1798490781.4767258,
+    "2045": 1798577178.938188,
     "2105": 1798492003.2737896,
     "breaking-04": 1798516921.2176745,
     "0620": 1798525289.8563566,
@@ -770,10 +771,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798405033.1,
-        "feed"
-      ],
       [
         1798406110.2,
         "story"
@@ -1073,6 +1070,10 @@
       [
         1798573049.5,
         "story"
+      ],
+      [
+        1798577848.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1105,10 +1106,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798491194.5,
-        "nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor"
-      ],
       [
         1798519750.9,
         "29.12.2026"
@@ -1184,16 +1181,20 @@
       [
         1798571656.5,
         "emeklinin ocak zammı için formül netleşti: maaşlara kuruşu kuruşuna zam hesabı yapıldı"
+      ],
+      [
+        1798577848.7,
+        "türk telekom, london lions'ı deplasmanda mağlup etti"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1213,13 +1214,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Rekabet Kurumu yapay zeka devlerini radarına aldı: Google'a 6 soruşturma",
-      "s": "Rekabet Kurumu Başkanı Birol Küle, yapay zeka pazarlarında rekabeti korumak için sektörün gelişmesini beklemeden harekete geçeceklerini belirtti. Küle, Google hakkında halihazırda 6 farklı soruşturmanın devam ettiğini duyurdu. Kurum, fiyat",
-      "c": "TEKNOLOJİ",
-      "src": "Dünya"
-    },
     {
       "d": "2026-12-28",
       "t": "TAYFUN füze ailesinin Blok-2 versiyonuyla çoklu vuruş gücü test edildi",
@@ -1562,6 +1556,13 @@
       "s": "Vatandaşlar 2027 yılına girerken sevdikleriyle paylaşabilecekleri dualı, ayetli ve dini yeni yıl mesajlarını araştırıyor. Haber içerisinde sosyal medyada gönderilebilecek manevi dileklerin yanı sıra, yeni yıla girerken okunabilecek ayet ve",
       "c": "GÜNDEM",
       "src": "CNN Türk"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Türk Telekom, London Lions'ı deplasmanda mağlup etti",
+      "s": "Türk Telekom, London Lions'ı yenerek organizasyondaki B Grubu'ndaki 4. galibiyetini aldı. Başkent ekibi, daha önce deplasmanda 79-61 kaybettiği rakibinden rövanşı almış oldu.",
+      "c": "GÜNDEM",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1605,7 +1606,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 187,
+      "publish": 192,
       "other": 21
     }
   },
@@ -1851,12 +1852,12 @@
       "s:Cumhuriyet": 2,
       "s:Diken": 1,
       "s:TRT Haber": 3,
-      "g:kamu": 4,
+      "g:kamu": 5,
       "s:ShiftDelete": 1,
       "s:Sabah": 2,
       "s:Ekonomim": 2,
       "s:Medyascope": 1,
-      "s:Anadolu Ajansı": 1,
+      "s:Anadolu Ajansı": 2,
       "s:Webrazzi": 1
     }
   },
@@ -2813,9 +2814,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 35,
+        "onay": 36,
         "engel": 3,
-        "ikinci": 27
+        "ikinci": 28
       }
     },
     "yayinlar": [
@@ -2993,6 +2994,11 @@
         "gun": "2026-12-29",
         "grup": "story",
         "baslik": "Dualı ve dini yeni yıl mesajları 2027: Manevi ve huzur dolu yeni yıl dilekleri - Dualı, ayetli ve hadisli hayırlı seneler mesajları"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "Türk Telekom, London Lions'ı deplasmanda mağlup etti"
       }
     ],
     "listeler": [],
