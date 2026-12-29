@@ -187,10 +187,10 @@ def _province_fallback(text: str, mag: float | None) -> dict | None:
             "ts": None, "src": "il merkezi", "approx": True}
 
 
-def find_quake_event(text: str, requests_mod, now_utc: datetime | None = None) -> dict | None:
+def find_quake_event(text: str, requests_mod, now_utc: datetime | None = None, mag: float | None = None) -> dict | None:
     """Haber metnindeki depremi resmi kataloglarda bulur. Bulamazsa il merkezine düşer."""
     now_utc = now_utc or datetime.now(timezone.utc)
-    mag = earthquake_magnitude(text)
+    mag = mag or earthquake_magnitude(text)
     for name, fn in (("AFAD", lambda: fetch_afad(requests_mod, now_utc)),
                      ("Kandilli", lambda: fetch_kandilli(requests_mod)),
                      ("USGS", lambda: fetch_usgs(requests_mod))):
@@ -336,7 +336,8 @@ def quake_map_for_article(article: dict, out_img: Path, requests_mod=None) -> bo
     titles = [t for t in (article.get("title_orig"), article.get("title")) if t]
     if not is_real_earthquake_event(text) or not titles or not all(map(reports_quake_itself, titles)):
         return False
-    mag = earthquake_magnitude(text)
+    # Başlıktaki büyüklük esas: özette başka deprem de anılabiliyor (28.12.2026: başlık 4,4, haritada 5,4)
+    mag = earthquake_magnitude(str(article.get("title", ""))) or earthquake_magnitude(text)
     if mag is None or mag < MIN_MAP_MAGNITUDE:
         return False
     cached = article.get("_quake_map")
@@ -347,14 +348,13 @@ def quake_map_for_article(article: dict, out_img: Path, requests_mod=None) -> bo
             return True
         if requests_mod is None:
             import requests as requests_mod  # noqa: PLC0415
-        ev = find_quake_event(text, requests_mod)
+        ev = find_quake_event(text, requests_mod, mag=mag)
         if not ev:
             return False
         if not (18.0 <= float(ev["lon"]) <= 54.0 and 28.0 <= float(ev["lat"]) <= 48.0):
             print("Deprem haritası: olay harita bölgesi dışında (Türkiye ve çevresi), normal fotoğraf akışı.")
             return False
-        if ev.get("mag") is None:
-            ev["mag"] = mag
+        ev["mag"] = mag  # kartta haberin yazdığı büyüklük (katalog revizyonu 4,8/4,5 farkı son denetime takılıyordu)
         render_quake_map(ev, MAP_CACHE)
         render_quake_map(ev, MAP_CACHE_REEL, size=(1080, 980), marker_y=0.52)
         article["_quake_map"] = str(MAP_CACHE)

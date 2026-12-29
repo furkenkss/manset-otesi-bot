@@ -12,7 +12,7 @@ data = {"Update_Date": "2026-12-25 09:44:55", "USD": {"Selling": 51.6222, "Chang
         "XU100": {"Selling": 11094.44, "Change": 1.32}}
 rows = piyasa.rows(data, datetime(2026, 12, 25, 9, 45))
 assert rows == ["▼ Dolar: 51,62 TL (%0,06)", "• Euro: 55,30 TL (%0,00)", "▼ Gram altın: 6.032 TL (%0,05)",
-                "▲ BIST 100 (dün): 11.094 puan (%1,32)"], rows
+                "▲ BIST 100 (son kapanış): 11.094 puan (%1,32)"], rows
 assert "BIST 100:" in piyasa.rows(data, datetime(2026, 12, 25, 18, 0))[-1]
 assert piyasa.rows(data, datetime(2026, 12, 26, 10, 0)) == []  # cumartesi
 assert piyasa.rows(data, datetime(2026, 12, 28, 10, 0)) == []  # bayat veri

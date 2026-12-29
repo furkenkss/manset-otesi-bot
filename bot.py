@@ -1502,7 +1502,9 @@ def build_direct_card_summary(
                         _why_ok = validate_why_line(_why_raw, title, cleaned)
                         if _why_ok:
                             _WHY_CACHE[_why_key(title, cleaned)] = _why_ok
-                    if 18 <= len(ai_txt) <= max_chars + 45:
+                    # 28.12.2026: kartta uydurma "107-126" skoru çıktı (gerçek 102-119); kaynakta olmayan sayı reddedilir
+                    invented = isimsiz._nh._numbers(ai_txt) - isimsiz._nh._numbers(f"{title} {cleaned}")
+                    if 18 <= len(ai_txt) <= max_chars + 45 and not invented:
                         fitted = fit_clean_summary(ai_txt, max_chars=max_chars + 35, wrap_width=wrap_width, max_lines=max_lines)
                         if fitted:
                             _DIRECT_CARD_CACHE[cache_key] = fitted
@@ -3981,6 +3983,9 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
                 continue
             if line not in c.get("summary", ""):
                 c["summary"] = line
+            # Aynı olay iki başlıkla listeye girmesin (28.12.2026: Van sınır nöbeti 1. ve 5. maddeydi)
+            if any(gunluk_seri._same_event(f"{c['title']} {line}", f"{p['title']} {p['ozet_satiri']}") for p in picked):
+                continue
             c["ozet_satiri"] = line
             picked.append(c)
             if len(picked) == 5:
