@@ -404,16 +404,10 @@
     "https://tr.euronews.com/2026/12/29/istanbulda-yilbasi-tedbirleri-aciklandi-8-ilceye-agir-tonajli-arac-yasagi",
     "https://tr.euronews.com/2026/12/29/istanbulda-yilbasi-tedbirleri-aciklandi-8-ilceye-agir-tonajli-arac-yasagi",
     "https://www.milliyet.com.tr/gundem/son-dakika-kayseride-3-5-buyuklugunde-deprem-7833054",
-    "https://www.yenisafak.com/galeri/ekonomi/elektrikli-araclara-10-yillik-yasak-masaya-geldi-duzenleme-kabul-edildigi-anda-yasaklanacak-4886844"
+    "https://www.yenisafak.com/galeri/ekonomi/elektrikli-araclara-10-yillik-yasak-masaya-geldi-duzenleme-kabul-edildigi-anda-yasaklanacak-4886844",
+    "https://www.hurriyet.com.tr/gundem/erhan-karaalin-kacirilmasina-iliskin-davada-2nci-durusma-yasadigi-dehseti-anlatti-kafama-silah-dayadilar-iskence-yaptilar-43430426"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Euronews Türkçe",
-      "title": "Cumhurbaşkanı adayı Lisnard'dan Fransa'daki MHP bağlantılı ülkücü etkinliğe tepki",
-      "sum": "Fransa'da 2027 cumhurbaşkanlığı seçimlerinde aday olan Cannes Belediye Başkanı David Lisnard, Gagny kentinde düzenlenen \"Kültür ve Ülkü Şöleni\" adlı etkinliğe tepki gösterdi. Lisnard, 27 Aralık'ta yaptığı paylaşımda, MHP ile bağlantılı oldu",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -552,6 +546,14 @@
       "title_orig": "Elektrikli araçlara 10 yıllık yasak masaya geldi: Düzenleme kabul edildiği anda yasaklanacak",
       "sum": "Arjantin Temsilciler Meclisi'ne sunulan yeni yasa tasarısı, Çin'de üretilen tüm elektrikli, hibrit ve şarj edilebilir hibrit araçların ithalatına 10 yıl süreyle yasak getirmeyi öngörüyor. Düzenleme kabul edilirse, yayımından 30 gün sonra yü",
       "d": "2026-12-29"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "İBB Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılması davasında ikinci duruşma görüldü",
+      "title_orig": "Erhan Karaal’ın kaçırılmasına ilişkin davada 2'nci duruşma! Yaşadığı dehşeti anlattı: Kafama silah dayadılar, işkence yaptılar",
+      "sum": "İstanbul Büyükşehir Belediyesi Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılmasıyla ilgili 24 sanığın yargılandığı davanın ikinci duruşması Anadolu 14’üncü Ağır Ceza Mahkemesi’nde başladı. Duruşmada söz alan Erhan Karaal, kaçır",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -627,25 +629,25 @@
       "breaking": 4
     },
     "2026-12-29": {
-      "reels": 2,
+      "reels": 3,
       "posts": 3,
       "stories": 4,
       "breaking": 3
     }
   },
-  "last_post_iso": "2026-12-29T10:32:12.187230+03:00",
+  "last_post_iso": "2026-12-29T11:31:19.674845+03:00",
   "last_breaking_iso": "2026-12-29T11:02:05.894322+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "world_ambient",
+  "last_music_style": "night_news",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -723,7 +725,7 @@
     "1745": 1798479997.234006,
     "0815": 1798532186.6150603,
     "breaking-18": 1798480916.6239247,
-    "0830": 1798446686.4458797,
+    "0830": 1798533079.6765406,
     "1815": 1798481787.4539518,
     "0930": 1798450324.9979622,
     "0945": 1798451252.892306,
@@ -745,10 +747,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798360726.8,
-        "feed"
-      ],
       [
         1798362847.4,
         "feed"
@@ -1056,6 +1054,10 @@
       [
         1798532674.8,
         "story"
+      ],
+      [
+        1798533741.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1088,10 +1090,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798447185.2,
-        "sınırın sıfır noktasında -20 derecede vatan nöbeti. hudut kartalları geçit vermiyor"
-      ],
       [
         1798448863.4,
         "i̇ddia: axios: trump çip yasasının 3. dünya savaşı'nı tetikleyebileceğinden endişeli"
@@ -1171,16 +1169,20 @@
       [
         1798531704.4,
         "kayseri'de 3.5 büyüklüğünde deprem"
+      ],
+      [
+        1798533741.2,
+        "i̇bb kültür a.ş. genel müdür yardımcısı erhan karaal'ın kaçırılması davasında ikinci duruşma görüldü"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1200,13 +1202,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "AK Parti’de yılın son MYK’sı: Emekli maaşı S-400 ve Made in Eu masada",
-      "s": "AK Parti'nin 2026 yılındaki son Merkez Yürütme Kurulu toplantısı Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığında gerçekleştirilecek. Toplantıda yeni yılda hayata geçirilmesi beklenen emekli maaşı düzenlemesi, Terörsüz Türkiye süreci ve Avr",
-      "c": "GÜNDEM",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-27",
       "t": "Bir dava adamı: Mehmet Akif Ersoy",
@@ -1549,6 +1544,13 @@
       "s": "Arjantin Temsilciler Meclisi'ne sunulan yeni yasa tasarısı, Çin'de üretilen tüm elektrikli, hibrit ve şarj edilebilir hibrit araçların ithalatına 10 yıl süreyle yasak getirmeyi öngörüyor. Düzenleme kabul edilirse, yayımından 30 gün sonra yü",
       "c": "EKONOMİ",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "İBB Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılması davasında ikinci duruşma görüldü",
+      "s": "İstanbul Büyükşehir Belediyesi Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılmasıyla ilgili 24 sanığın yargılandığı davanın ikinci duruşması Anadolu 14’üncü Ağır Ceza Mahkemesi’nde başladı. Duruşmada söz alan Erhan Karaal, kaçır",
+      "c": "GÜNDEM",
+      "src": "Hürriyet"
     }
   ],
   "meta_api_calls": {
@@ -1592,7 +1594,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 65,
+      "publish": 71,
       "other": 10
     }
   },
@@ -1824,8 +1826,8 @@
       "s:DonanımHaber": 1
     },
     "2026-12-29": {
-      "s:Hürriyet": 1,
-      "g:ana akım": 3,
+      "s:Hürriyet": 2,
+      "g:ana akım": 4,
       "s:Dünya": 2,
       "g:ekonomi": 2,
       "s:Sözcü": 1,
@@ -2699,9 +2701,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 12,
+        "onay": 13,
         "engel": 2,
-        "ikinci": 3
+        "ikinci": 4
       }
     },
     "yayinlar": [
@@ -2764,6 +2766,11 @@
         "gun": "2026-12-29",
         "grup": "story",
         "baslik": "İddia: Arjantin'de Çin'de üretilen elektrikli araçların ithalatını 10 yıl yasaklayacak yasa tasarısı sunuldu"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "İBB Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılması davasında ikinci duruşma görüldü"
       }
     ],
     "listeler": [],
@@ -2798,10 +2805,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798447212.8,
-        "2393968024787622"
-      ],
-      [
         1798448895.3,
         "3318202825047593"
       ],
@@ -2824,6 +2827,10 @@
       [
         1798531723.4,
         "1741084504354141"
+      ],
+      [
+        1798533777.4,
+        "2173030179985500"
       ]
     ]
   },
@@ -2912,10 +2919,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798360770.7,
-        "ok"
-      ],
       [
         1798362896.3,
         "ok"
@@ -3038,6 +3041,10 @@
       ],
       [
         1798531729.4,
+        "ok"
+      ],
+      [
+        1798533801.7,
         "ok"
       ]
     ],
