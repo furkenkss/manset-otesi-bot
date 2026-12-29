@@ -410,16 +410,10 @@
     "https://www.cnnturk.com/teknoloji/iphone-20-pronun-kavisli-on-cam-paneline-yeni-bakis-3516009",
     "https://www.yenisafak.com/gundem/bosanma-surecinde-ortaya-cikan-saglik-belgesi-aymye-tasindi-hak-ihlali-karari-geldi-4886920",
     "https://www.cumhuriyet.com.tr/turkiye/son-dakika-kadikoy-de-santiyede-hareketli-dakikalar-agac-konteynerlerin-uzerine-dustu-1-isci-yaralandi-2568939",
-    "https://www.diken.com.tr/turkiyenin-en-yasli-zeytin-agaci-1665-yasinda/?utm_source=rss&utm_medium=rss&utm_campaign=turkiyenin-en-yasli-zeytin-agaci-1665-yasinda"
+    "https://www.diken.com.tr/turkiyenin-en-yasli-zeytin-agaci-1665-yasinda/?utm_source=rss&utm_medium=rss&utm_campaign=turkiyenin-en-yasli-zeytin-agaci-1665-yasinda",
+    "https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Borsa günü düşüşle kapattı",
-      "sum": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,27 değer kaybederek 11.043,34 puandan tamamladı.",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "TRT Haber",
@@ -560,6 +554,13 @@
       "title": "Türkiye'nin en yaşlı zeytin ağacı 1665 yaşında",
       "sum": "Manisa'nın Kırkağaç ilçesinde bulunan ve 1665 yaşında olduğu belirtilen anıt zeytin ağacı, bu yıl 50 kilo artışla 200 kilo zeytin verdi. Mehmet Adıgüzel'e ait arazide yer alan ağaç, gövdesindeki aşılamalar sayesinde Edremit, Gemlik, Uslu ve",
       "d": "2026-12-29"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "TRT Haber",
+      "title": "Akaryakıtta ÖTV artışı uygulanmayacak",
+      "sum": "Hazine ve Maliye Bakanlığı, ocak ayı başında otomatik olarak güncellenmesi gereken akaryakıt ÖTV artışını uygulamayacak. Bu adımla enflasyonla mücadele sürecine destek olunması amaçlanıyor. Benzin, motorin ve LPG'den alınan maktu ÖTV tutarl",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -636,22 +637,22 @@
     },
     "2026-12-29": {
       "reels": 4,
-      "posts": 4,
+      "posts": 5,
       "stories": 6,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-29T12:45:51.988810+03:00",
+  "last_post_iso": "2026-12-29T14:01:51.935981+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "Diken",
-  "last_category": "İLGİNÇ",
+  "last_source": "TRT Haber",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "GÜNDEM",
-    "İLGİNÇ"
+    "İLGİNÇ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -713,7 +714,7 @@
     "breaking-04": 1798516921.2176745,
     "0620": 1798525289.8563566,
     "1045": 1798541196.1425004,
-    "1100": 1798455770.866281,
+    "1100": 1798542111.9375975,
     "1115": 1798456550.4001932,
     "1145": 1798458385.0992448,
     "0437": 1798519071.8084867,
@@ -753,10 +754,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798369703.3,
-        "feed"
-      ],
       [
         1798370818.9,
         "feed"
@@ -1068,6 +1065,10 @@
       [
         1798541881.4,
         "story"
+      ],
+      [
+        1798542575.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1100,10 +1101,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798451912.8,
-        "su ürünlerinde rekor kıran türkiye balık yemi ihracatında da güçleniyor"
-      ],
       [
         1798456327.9,
         "çalışma ekonomisi uzmanı prof. dr. aziz çelik, 2027 yılı emekli zammı tahminlerini açıkladı"
@@ -1183,16 +1180,20 @@
       [
         1798538109.5,
         "boşanma sürecinde ortaya çıkan sağlık belgesi aym'ye taşındı: hak ihlali kararı geldi"
+      ],
+      [
+        1798542575.4,
+        "akaryakıtta ötv artışı uygulanmayacak"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1212,13 +1213,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak",
-      "s": "Tarım ve Orman Bakanı İbrahim Yumaklı, sosyal medya hesabından yaptığı paylaşımda, \"Türkşeker ailemizi büyütüyor, üretim gücümüze güç katıyoruz. 14 ilde bulunan 14 şeker ve 2 makine fabrikamızda görev alacak 259 sürekli işçiyi Türkşeker ail",
-      "c": "GÜNDEM",
-      "src": "Anadolu Ajansı"
-    },
     {
       "d": "2026-12-27",
       "t": "Ankara'da uyuşturucu operasyonlarında 31 şüpheli tutuklandı",
@@ -1561,6 +1555,13 @@
       "s": "Manisa'nın Kırkağaç ilçesinde bulunan ve 1665 yaşında olduğu belirtilen anıt zeytin ağacı, bu yıl 50 kilo artışla 200 kilo zeytin verdi. Mehmet Adıgüzel'e ait arazide yer alan ağaç, gövdesindeki aşılamalar sayesinde Edremit, Gemlik, Uslu ve",
       "c": "İLGİNÇ",
       "src": "Diken"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "Akaryakıtta ÖTV artışı uygulanmayacak",
+      "s": "Hazine ve Maliye Bakanlığı, ocak ayı başında otomatik olarak güncellenmesi gereken akaryakıt ÖTV artışını uygulamayacak. Bu adımla enflasyonla mücadele sürecine destek olunması amaçlanıyor. Benzin, motorin ve LPG'den alınan maktu ÖTV tutarl",
+      "c": "GÜNDEM",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1604,7 +1605,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 100,
+      "publish": 105,
       "other": 12
     }
   },
@@ -1848,7 +1849,9 @@
       "g:hükümete yakın": 2,
       "s:CNN Türk": 1,
       "s:Cumhuriyet": 1,
-      "s:Diken": 1
+      "s:Diken": 1,
+      "s:TRT Haber": 1,
+      "g:kamu": 1
     }
   },
   "video_specials": {
@@ -2598,6 +2601,16 @@
       "author": "mohitgargas353",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-29T11:09:43Z",
+      "context": "Akaryakıtta ÖTV artışı uygulanmayacak",
+      "provider": "pixabay",
+      "id": "159708",
+      "page_url": "https://pixabay.com/videos/id-159708/",
+      "author": "harshpunnoose123",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2671,7 +2684,8 @@
     "pixabay:213447",
     "pixabay:10877",
     "pixabay:262484",
-    "pixabay:137902"
+    "pixabay:137902",
+    "pixabay:159708"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2736,9 +2750,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 18,
+        "onay": 19,
         "engel": 2,
-        "ikinci": 9
+        "ikinci": 10
       }
     },
     "yayinlar": [
@@ -2831,6 +2845,11 @@
         "gun": "2026-12-29",
         "grup": "story",
         "baslik": "Türkiye'nin en yaşlı zeytin ağacı 1665 yaşında"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "Akaryakıtta ÖTV artışı uygulanmayacak"
       }
     ],
     "listeler": [],
@@ -2865,10 +2884,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798451948.2,
-        "1201493805761210"
-      ],
-      [
         1798456375.1,
         "1777002510598228"
       ],
@@ -2891,6 +2906,10 @@
       [
         1798538149.1,
         "1221815153617216"
+      ],
+      [
+        1798542618.0,
+        "1208725738509183"
       ]
     ]
   },
@@ -2979,10 +2998,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798369755.4,
-        "ok"
-      ],
       [
         1798370864.1,
         "ok"
@@ -3105,6 +3120,10 @@
       ],
       [
         1798538163.1,
+        "ok"
+      ],
+      [
+        1798542628.0,
         "ok"
       ]
     ],
