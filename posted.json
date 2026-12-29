@@ -622,8 +622,8 @@
     },
     "2026-12-29": {
       "reels": 1,
-      "posts": 1,
-      "stories": 2,
+      "posts": 2,
+      "stories": 3,
       "breaking": 2
     }
   },
@@ -681,7 +681,8 @@
       "top5_morning"
     ],
     "2026-12-29": [
-      "top5_morning"
+      "top5_morning",
+      "markets_open"
     ]
   },
   "token_check_date": "2026-12-29",
@@ -696,7 +697,7 @@
     "2045": 1798490781.4767258,
     "2105": 1798492003.2737896,
     "breaking-04": 1798516921.2176745,
-    "0620": 1798438899.2037227,
+    "0620": 1798525289.8563566,
     "1045": 1798454782.0206149,
     "1100": 1798455770.866281,
     "1115": 1798456550.4001932,
@@ -739,10 +740,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798353079.3,
-        "feed"
-      ],
       [
         1798355350.7,
         "feed"
@@ -1042,6 +1039,14 @@
       [
         1798524339.6,
         "story"
+      ],
+      [
+        1798525927.1,
+        "feed"
+      ],
+      [
+        1798526027.5,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1074,14 +1079,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798438050.7,
-        "petrol fiyatlarında savaş ve arz fazlası ikilemi"
-      ],
-      [
-        1798439253.5,
-        "pi̇yasalar açiliş özeti̇"
-      ],
       [
         1798441736.4,
         "van'da 4,4 büyüklüğünde deprem"
@@ -1161,6 +1158,10 @@
       [
         1798522999.9,
         "kamu konutlarında 2027 yılı kira bedelleri belli oldu"
+      ],
+      [
+        1798525927.1,
+        "pi̇yasalar açiliş özeti̇"
       ]
     ],
     "recent_variants": {
@@ -1582,7 +1583,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 28,
+      "publish": 36,
       "other": 9
     }
   },
@@ -2663,7 +2664,7 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 5,
+        "onay": 7,
         "engel": 1
       }
     },
@@ -2692,6 +2693,16 @@
         "gun": "2026-12-29",
         "grup": "story",
         "baslik": "ABD, Küba'daki askeri üssü F-35 uçaklarıyla vurdu ve Küba yönetimi diplomatik ilişkileri kesti"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "akis",
+        "baslik": "PİYASALAR AÇILIŞ ÖZETİ"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "story",
+        "baslik": ""
       }
     ],
     "listeler": [],
@@ -2797,6 +2808,11 @@
       "18505370434106389",
       "18064781510560739",
       1798519835.6
+    ],
+    [
+      "18141589987635124",
+      "18589833376075072",
+      1798526027.5
     ]
   ],
   "piyasa_deneme": [
@@ -2814,6 +2830,11 @@
       "d": "2026-12-28",
       "slot": "markets_open",
       "id": "True"
+    },
+    {
+      "d": "2026-12-29",
+      "slot": "markets_open",
+      "id": "True"
     }
   ],
   "x_paylasim": {
@@ -2821,10 +2842,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798353102.9,
-        "ok"
-      ],
       [
         1798355376.3,
         "ok"
@@ -2943,6 +2960,10 @@
       ],
       [
         1798519840.4,
+        "ok"
+      ],
+      [
+        1798526030.7,
         "ok"
       ]
     ],
