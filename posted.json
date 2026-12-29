@@ -415,16 +415,10 @@
     "https://shiftdelete.net/elektrikli-arac-ve-sarj-noktasi-sayisi-kasim-2026",
     "https://shiftdelete.net/ps-plus-ocak-2027-kaldirilacak-oyunlar",
     "https://www.yenisafak.com/teknoloji/bakanlik-cocuklari-hedef-alan-472-icerigin-kaldirilmasini-istedi-4886901",
-    "https://www.sabah.com.tr/ekonomi/bddk-acikladi-bankacilik-sektorunun-kari-963-milyar-tl-oldu-7732081"
+    "https://www.sabah.com.tr/ekonomi/bddk-acikladi-bankacilik-sektorunun-kari-963-milyar-tl-oldu-7732081",
+    "https://www.ekonomim.com/gundem/tir-dorsesinin-altinda-yakalanmisti-youtuber-arif-kocabiyik-tahliye-edildi-haberi-940518"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Sakarya sahilinde İHA bulundu: Sırrı Ankara’da çözülecek",
-      "sum": "Sakarya'nın Kocaali ilçesinde kıyıya vuran insansız hava aracı (İHA), vatandaşların ihbarı üzerine Sahil Güvenlik ekiplerince incelemeye alındı. Büyük ölçüde yapısal bütünlüğünü koruduğu ve kanat açıklığının yaklaşık 4 metre olduğu belirlen",
-      "d": "2026-12-28"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -565,6 +559,13 @@
       "title": "BDDK açıkladı: Bankacılık sektörünün kârı 963 milyar TL oldu",
       "sum": "Bankacılık Düzenleme ve Denetleme Kurumu verilerine göre, Türkiye'deki bankacılık sektörünün toplam net kârı ocak-kasım döneminde geçen yılın aynı dönemine göre yüzde 14,3 artarak 963 milyar TL'ye yükseldi. Sektörün toplam kredi hacmi 29,7 ",
       "d": "2026-12-29"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Ekonomim",
+      "title": "TIR dorsesinin altında yakalanmıştı: YouTuber Arif Kocabıyık tahliye edildi",
+      "sum": "TIR dorsesinin altında gizlenerek yurt dışına çıkış yasağına rağmen Bulgaristan'a geçmek isterken yakalanıp tutuklanan sosyal medya ünlüsü Arif Kocabıyık hakkında tahliye kararı verildi. Karar, Antalya'da görülen davada açıklandı.",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -642,21 +643,21 @@
     "2026-12-29": {
       "reels": 6,
       "posts": 5,
-      "stories": 7,
+      "stories": 8,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-29T15:31:01.220229+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "Sabah",
-  "last_category": "EKONOMİ",
+  "last_source": "Ekonomim",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "İLGİNÇ",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -722,7 +723,7 @@
     "1115": 1798542964.0246308,
     "1145": 1798544802.7760413,
     "0437": 1798519071.8084867,
-    "1300": 1798462918.403243,
+    "1300": 1798549327.1551032,
     "0530": 1798522260.8158803,
     "1330": 1798464754.0012226,
     "1345": 1798465550.1859848,
@@ -758,14 +759,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798375172.0,
-        "feed"
-      ],
-      [
-        1798376889.5,
-        "story"
-      ],
       [
         1798378834.8,
         "feed"
@@ -1073,6 +1066,10 @@
       [
         1798547889.8,
         "feed"
+      ],
+      [
+        1798549710.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1217,13 +1214,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-27",
-      "t": "Hackerlar hacklendi: Binlerce kişiye sahte e-posta gönderildi",
-      "s": "Avrupa'nın en büyük hacker derneği olan Chaos Computer Club'ın etkinlik iletişim sistemi siber saldırıya uğradı. Yaklaşık 18 dakika süren saldırıda 5 bin 144 kişiye, konferans için geldikleri Hamburg'u terk etmelerini isteyen asılsız e-post",
-      "c": "TEKNOLOJİ",
-      "src": "NTV"
-    },
     {
       "d": "2026-12-27",
       "t": "Bitcoin'de kritik eşik aşıldı: Yeniden 50 bin doların üzerine çıktı",
@@ -1566,6 +1556,13 @@
       "s": "Bankacılık Düzenleme ve Denetleme Kurumu verilerine göre, Türkiye'deki bankacılık sektörünün toplam net kârı ocak-kasım döneminde geçen yılın aynı dönemine göre yüzde 14,3 artarak 963 milyar TL'ye yükseldi. Sektörün toplam kredi hacmi 29,7",
       "c": "EKONOMİ",
       "src": "Sabah"
+    },
+    {
+      "d": "2026-12-29",
+      "t": "TIR dorsesinin altında yakalanmıştı: YouTuber Arif Kocabıyık tahliye edildi",
+      "s": "TIR dorsesinin altında gizlenerek yurt dışına çıkış yasağına rağmen Bulgaristan'a geçmek isterken yakalanıp tutuklanan sosyal medya ünlüsü Arif Kocabıyık hakkında tahliye kararı verildi. Karar, Antalya'da görülen davada açıklandı.",
+      "c": "GÜNDEM",
+      "src": "Ekonomim"
     }
   ],
   "meta_api_calls": {
@@ -1609,7 +1606,7 @@
       "other": 30
     },
     "2026-12-29": {
-      "publish": 120,
+      "publish": 125,
       "other": 14
     }
   },
@@ -1844,7 +1841,7 @@
       "s:Hürriyet": 2,
       "g:ana akım": 5,
       "s:Dünya": 3,
-      "g:ekonomi": 3,
+      "g:ekonomi": 4,
       "s:Sözcü": 1,
       "g:muhalif": 3,
       "s:Euronews Türkçe": 1,
@@ -1857,7 +1854,8 @@
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:ShiftDelete": 1,
-      "s:Sabah": 1
+      "s:Sabah": 1,
+      "s:Ekonomim": 1
     }
   },
   "video_specials": {
@@ -2789,9 +2787,9 @@
         "ikinci": 30
       },
       "2026-12-29": {
-        "onay": 22,
+        "onay": 23,
         "engel": 2,
-        "ikinci": 13
+        "ikinci": 14
       }
     },
     "yayinlar": [
@@ -2904,6 +2902,11 @@
         "gun": "2026-12-29",
         "grup": "akis",
         "baslik": "BDDK açıkladı: Bankacılık sektörünün kârı 963 milyar TL oldu"
+      },
+      {
+        "gun": "2026-12-29",
+        "grup": "story",
+        "baslik": "TIR dorsesinin altında yakalanmıştı: YouTuber Arif Kocabıyık tahliye edildi"
       }
     ],
     "listeler": [],
