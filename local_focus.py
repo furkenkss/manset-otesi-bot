@@ -104,6 +104,16 @@ def classify(article: dict) -> str:
     return "world" if article.get("category") == "DÜNYA" else "neutral"
 
 
+_PROVINCE_RE = re.compile(_B + "(?:" + "|".join([re.escape(i) for i in _ILLER]
+                                                  + [re.escape(i) + r"(?:['’]|l[ıiuü])" for i in _ILLER_BELIRSIZ]) + ")")
+
+
+def is_domestic(title: str, summary: str = "") -> bool:
+    """Başlıkta il adı var, başlık ve özette dış işaret yok."""
+    t = _tr_lower(title)
+    return bool(_PROVINCE_RE.search(t)) and not _foreign_hits(f"{t} {_tr_lower(summary)[:300]}")
+
+
 def is_world(article: dict) -> bool:
     return classify(article) == "world"
 
