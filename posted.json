@@ -431,16 +431,10 @@
     "https://www.ekonomim.com/gundem/hayatini-kaybeden-okul-mudurunun-esi-ilk-kez-konustu-bunun-altinda-baska-bir-sey-var-haberi-940554",
     "https://www.yenisafak.com/ekonomi/zamli-rakamlar-ortaya-cikti-en-dusuk-emekli-memur-emeklisi-ve-memur-maasinda-kim-ne-kadar-zam-alacak-4886867",
     "https://www.cnnturk.com/turkiye/duali-ve-dini-yeni-yil-mesajlari-2027-manevi-ve-huzur-dolu-yeni-yil-dilekleri-duali-ayetli-ve-hadisli-hayirli-seneler-mesajlari-3514982",
-    "https://www.aa.com.tr/tr/spor/turk-telekom-london-lionsi-farkli-maglup-etti/4175043"
+    "https://www.aa.com.tr/tr/spor/turk-telekom-london-lionsi-farkli-maglup-etti/4175043",
+    "https://www.ekonomim.com/ekonomi/2027de-tahvil-alimlari-daha-aktif-kullanilacak-haberi-940562"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Boşanma sürecinde ortaya çıkan sağlık belgesi AYM'ye taşındı: Hak ihlali kararı geldi",
-      "sum": "Anayasa Mahkemesi, B.K. adlı vatandaşın sağlık bilgilerinin bilgisi ve rızası dışında boşanma aşamasındaki eşine verilmesi nedeniyle yaptığı başvuruda hak ihlali kararı verdi. Yüksek Mahkeme, yetişkin bir hastaya ait hassas sağlık verilerin",
-      "d": "2026-12-29"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -578,6 +572,13 @@
       "title_orig": "Türk Telekom, London Lions'ı farklı mağlup etti",
       "sum": "Türk Telekom, London Lions'ı yenerek organizasyondaki B Grubu'ndaki 4. galibiyetini aldı. Başkent ekibi, daha önce deplasmanda 79-61 kaybettiği rakibinden rövanşı almış oldu.",
       "d": "2026-12-29"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "2027'de tahvil alımları daha aktif kullanılacak",
+      "sum": "Merkez Bankası, hazırladığı 2027 para politikası metniyle finansal risklere daha hızlı tepki verebileceği bir çerçeveye yöneliyor. Bu yıl 594,6 milyar liraya ulaşan tahvil alımları, yeni yılda para politikası aracı olarak daha aktif bir şek",
+      "d": "2026-12-29"
     }
   ],
   "daily_counts": {
@@ -657,19 +658,25 @@
       "posts": 7,
       "stories": 13,
       "breaking": 4
+    },
+    "2026-12-30": {
+      "reels": 0,
+      "posts": 0,
+      "stories": 1,
+      "breaking": 0
     }
   },
   "last_post_iso": "2026-12-29T23:46:18.936109+03:00",
   "last_breaking_iso": "2026-12-29T13:02:07.162370+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "DÜNYA",
     "DÜNYA",
     "TEKNOLOJİ",
     "EKONOMİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
@@ -716,9 +723,10 @@
       "top5_morning",
       "markets_open",
       "markets_close"
-    ]
+    ],
+    "2026-12-30": []
   },
-  "token_check_date": "2026-12-29",
+  "token_check_date": "2026-12-30",
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
@@ -728,7 +736,7 @@
     "1930": 1798572710.957435,
     "2010": 1798575087.462282,
     "2045": 1798577178.938188,
-    "2105": 1798492003.2737896,
+    "2105": 1798578373.9483511,
     "breaking-04": 1798516921.2176745,
     "0620": 1798525289.8563566,
     "1045": 1798541196.1425004,
@@ -1074,6 +1082,10 @@
       [
         1798577848.7,
         "feed"
+      ],
+      [
+        1798578830.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1214,13 +1226,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "TAYFUN füze ailesinin Blok-2 versiyonuyla çoklu vuruş gücü test edildi",
-      "s": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, TAYFUN füze ailesinin Blok-2 versiyonuyla salvo atışlı kafile kabul testi yapıldığını ve çoklu vuruş kabiliyetinin sahada ispatlandığını açıkladı. Görgün, Blok-3'ün kafile kabul testini",
-      "c": "GÜNDEM",
-      "src": "Anadolu Ajansı"
-    },
     {
       "d": "2026-12-28",
       "t": "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor",
@@ -1563,6 +1568,13 @@
       "s": "Türk Telekom, London Lions'ı yenerek organizasyondaki B Grubu'ndaki 4. galibiyetini aldı. Başkent ekibi, daha önce deplasmanda 79-61 kaybettiği rakibinden rövanşı almış oldu.",
       "c": "GÜNDEM",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "2027'de tahvil alımları daha aktif kullanılacak",
+      "s": "Merkez Bankası, hazırladığı 2027 para politikası metniyle finansal risklere daha hızlı tepki verebileceği bir çerçeveye yöneliyor. Bu yıl 594,6 milyar liraya ulaşan tahvil alımları, yeni yılda para politikası aracı olarak daha aktif bir şek",
+      "c": "EKONOMİ",
+      "src": "Ekonomim"
     }
   ],
   "meta_api_calls": {
@@ -1608,6 +1620,10 @@
     "2026-12-29": {
       "publish": 192,
       "other": 21
+    },
+    "2026-12-30": {
+      "publish": 5,
+      "other": 1
     }
   },
   "original_content": {
@@ -1794,28 +1810,8 @@
       "followers_delta": 76
     }
   },
-  "channel_summary_sent": "2026-12-28",
+  "channel_summary_sent": "2026-12-29",
   "source_mix": {
-    "2026-12-27": {
-      "s:NTV": 3,
-      "g:ana akım": 10,
-      "s:Milliyet": 1,
-      "s:Ekonomim": 3,
-      "g:ekonomi": 6,
-      "s:Dünya": 3,
-      "s:Hürriyet": 2,
-      "s:CNN Türk": 3,
-      "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 5,
-      "s:Anadolu Ajansı": 3,
-      "g:kamu": 5,
-      "s:DW Türkçe": 1,
-      "s:Diken": 2,
-      "g:muhalif": 4,
-      "s:Sözcü": 2,
-      "s:Sabah": 2,
-      "s:TRT Haber": 2
-    },
     "2026-12-28": {
       "s:NTV": 3,
       "g:ana akım": 5,
@@ -1859,6 +1855,10 @@
       "s:Medyascope": 1,
       "s:Anadolu Ajansı": 2,
       "s:Webrazzi": 1
+    },
+    "2026-12-30": {
+      "s:Ekonomim": 1,
+      "g:ekonomi": 1
     }
   },
   "video_specials": {
@@ -2817,188 +2817,16 @@
         "onay": 36,
         "engel": 3,
         "ikinci": 28
+      },
+      "2026-12-30": {
+        "onay": 1
       }
     },
     "yayinlar": [
       {
-        "gun": "2026-12-29",
+        "gun": "2026-12-30",
         "grup": "story",
-        "baslik": "Hakkari ve Van'da eğitime kar engeli…. Bazı okullar tatil edildi"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "29.12.2026"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "Kamu konutlarında 2027 yılı kira bedelleri belli oldu"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": "ABD, Küba'daki askeri üssü F-35 uçaklarıyla vurdu ve Küba yönetimi diplomatik ilişkileri kesti"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "PİYASALAR AÇILIŞ ÖZETİ"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "Asgari ücret zammı sonrası 81 ilde denetim: 2 milyondan fazla ürün incelendi"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "İstanbul'da yılbaşı tedbirleri açıklandı: 8 ilçeye ağır tonajlı araç yasağı"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": "Kayseri'de 3.5 büyüklüğünde deprem"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "Kayseri'de 3.5 büyüklüğünde deprem"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": "İddia: Arjantin'de Çin'de üretilen elektrikli araçların ithalatını 10 yıl yasaklayacak yasa tasarısı sunuldu"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "İBB Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılması davasında ikinci duruşma görüldü"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "ASO Başkanı Seyit Ardıç sanayicilerin finansman ve üretim maliyeti sorunlarına karşı acil önlem çağrısı yaptı"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": "İddia: iPhone 20 Pro’nun kavisli ön cam paneline yeni bakış"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "Boşanma sürecinde ortaya çıkan sağlık belgesi AYM'ye taşındı: Hak ihlali kararı geldi"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": "Kadıköy'de şantiyede hareketli dakikalar: Ağaç konteynerlerin üzerine düştü, 1 işçi yaralandı"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": "Türkiye'nin en yaşlı zeytin ağacı 1665 yaşında"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "Akaryakıtta ÖTV artışı uygulanmayacak"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "PS Plus'tan Ocak 2027'de 6 oyun kaldırılıyor"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": "Bakanlık çocukları hedef alan 472 içeriğin kaldırılmasını istedi"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "BDDK açıkladı: Bankacılık sektörünün kârı 963 milyar TL oldu"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": "TIR dorsesinin altında yakalanmıştı: YouTuber Arif Kocabıyık tahliye edildi"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "Danıştay’dan Şahap Kavcıoğlu ve dört BDDK yöneticisi hakkında soruşturma iznine onay"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": "Ticaret Bakanı Ömer Bolat, AB'nin Made in EU politikası için sektör temsilcileriyle görüştü"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "Konya'da 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "PİYASALAR KAPANIŞ ÖZETİ"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": "Küresel ticaret ve yatırımlarda yapay zeka ve jeopolitik riskler öne çıktı"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "1. Ticaret Bakanlığı 2027 asgari ücret sonrası 81 ilde denetim başlattı. Bakanlık, asgari ücret artışını fırsata çevirerek haksız fiyat artı"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": "Eisenkot'a ev yok: Netanyahu geçici konuta tadilat bahanesiyle 'el koydu'"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "İran’dan çarpıcı ABD değerlendirmesi. “Küba'ya İran savaşının çıkmazından kurtulmak için saldırdı”"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "Emeklinin ocak zammı için formül netleşti: Maaşlara kuruşu kuruşuna zam hesabı yapıldı"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "story",
-        "baslik": "Dualı ve dini yeni yıl mesajları 2027: Manevi ve huzur dolu yeni yıl dilekleri - Dualı, ayetli ve hadisli hayırlı seneler mesajları"
-      },
-      {
-        "gun": "2026-12-29",
-        "grup": "akis",
-        "baslik": "Türk Telekom, London Lions'ı deplasmanda mağlup etti"
+        "baslik": "2027'de tahvil alımları daha aktif kullanılacak"
       }
     ],
     "listeler": [],
