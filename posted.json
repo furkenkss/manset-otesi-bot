@@ -459,16 +459,10 @@
     "https://www.sozcu.com.tr/chp-ile-yeni-parti-arasindaki-bozuk-tohum-polemigi-buyuyor-p394950",
     "https://www.sozcu.com.tr/chp-ile-yeni-parti-arasindaki-bozuk-tohum-polemigi-buyuyor-p394950",
     "https://www.yenisafak.com/gundem/20-yillik-sir-jasatin-calismasiyla-cozuldu-12-yasindaki-gultenin-babasi-tutuklandi-4887269",
-    "https://www.sabah.com.tr/ekonomi/bakan-bayraktar-duyurdu-turkiye-ile-banglades-arasinda-enerji-is-birligi-hidrokarbon-sahalari-masada-7732838"
+    "https://www.sabah.com.tr/ekonomi/bakan-bayraktar-duyurdu-turkiye-ile-banglades-arasinda-enerji-is-birligi-hidrokarbon-sahalari-masada-7732838",
+    "https://www.diken.com.tr/duzcede-gustav-klimt-imzali-tablo-bulundu-iddiasi-iki-gozalti/?utm_source=rss&utm_medium=rss&utm_campaign=duzcede-gustav-klimt-imzali-tablo-bulundu-iddiasi-iki-gozalti"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "Emeklinin ocak zammı için formül netleşti: Maaşlara kuruşu kuruşuna zam hesabı yapıldı",
-      "sum": "Memur, memur emeklisi, SSK ve Bağ-Kur emeklilerinin ocak ayında alacağı maaş zammı, 4 Ocak'ta açıklanacak aralık ayı enflasyon verisiyle kesinleşecek. Yapılan hesaplamalara göre SSK ve Bağ-Kur emeklileri için yüzde 10,36 ile yüzde 11,12, me",
-      "d": "2026-12-29"
-    },
     {
       "category": "GÜNDEM",
       "source": "CNN Türk",
@@ -604,6 +598,13 @@
       "title": "Türkiye ile Bangladeş arasında enerji iş birliği: Hidrokarbon sahaları masada",
       "sum": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, \"Bangladeş Elektrik, Enerji ve Mineral Kaynaklar Bakanı Sayın Iqbal Hassan Mahmood ile video konferans yöntemiyle bir görüşme gerçekleştirdik. Görüşmemizde ülkelerimiz arasında enerji se",
       "d": "2026-12-30"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Diken",
+      "title": "Düzce'de Gustav Klimt imzalı tablo bulundu iddiası: İki gözaltı",
+      "sum": "Düzce'de düzenlenen tarihi eser kaçakçılığı operasyonunda, ressam Gustav Klimt imzalı olduğu düşünülen ve \"Meryem Ana\" tasviri bulunan bir tablo ele geçirildi. Tablonun değerinin 60 milyon avro (yaklaşık 3,3 milyar lira) olduğu öne sürüldü.",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -686,24 +687,24 @@
     },
     "2026-12-30": {
       "reels": 6,
-      "posts": 5,
+      "posts": 6,
       "stories": 8,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-30T15:31:06.941282+03:00",
+  "last_post_iso": "2026-12-30T16:31:44.396127+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Sabah",
-  "last_category": "EKONOMİ",
+  "last_source": "Diken",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "tech_synth",
+  "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -774,7 +775,7 @@
     "0437": 1798605471.19318,
     "1300": 1798635748.6695564,
     "0530": 1798608664.0941584,
-    "1330": 1798551138.627789,
+    "1330": 1798637504.4056747,
     "1345": 1798551955.9751172,
     "1415": 1798553782.7316287,
     "1500": 1798556473.23921,
@@ -808,14 +809,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798463528.9,
-        "story"
-      ],
-      [
-        1798465212.8,
-        "feed"
-      ],
       [
         1798466257.3,
         "feed"
@@ -1099,6 +1092,10 @@
       [
         1798636131.7,
         "story"
+      ],
+      [
+        1798638027.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1131,10 +1128,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798551550.0,
-        "cumhurbaşkanı erdoğan: türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık"
-      ],
       [
         1798552619.6,
         "danıştay’dan şahap kavcıoğlu ve dört bddk yöneticisi hakkında soruşturma iznine onay"
@@ -1210,16 +1203,20 @@
       [
         1798634464.1,
         "20 yıllık sır jasat'ın çalışmasıyla çözüldü: 12 yaşındaki gülten'in babası tutuklandı"
+      ],
+      [
+        1798638027.3,
+        "düzce'de gustav klimt imzalı tablo bulundu iddiası: i̇ki gözaltı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1239,13 +1236,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Sakarya sahilinde İHA bulundu: Sırrı Ankara’da çözülecek",
-      "s": "Sakarya'nın Kocaali ilçesinde kıyıya vuran insansız hava aracı (İHA), vatandaşların ihbarı üzerine Sahil Güvenlik ekiplerince incelemeye alındı. Büyük ölçüde yapısal bütünlüğünü koruduğu ve kanat açıklığının yaklaşık 4 metre olduğu belirlen",
-      "c": "GÜNDEM",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-28",
       "t": "THY'den KKTC seferlerinde avantajlı bilet kampanyası",
@@ -1588,6 +1578,13 @@
       "s": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, \"Bangladeş Elektrik, Enerji ve Mineral Kaynaklar Bakanı Sayın Iqbal Hassan Mahmood ile video konferans yöntemiyle bir görüşme gerçekleştirdik. Görüşmemizde ülkelerimiz arasında enerji se",
       "c": "EKONOMİ",
       "src": "Sabah"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Düzce'de Gustav Klimt imzalı tablo bulundu iddiası: İki gözaltı",
+      "s": "Düzce'de düzenlenen tarihi eser kaçakçılığı operasyonunda, ressam Gustav Klimt imzalı olduğu düşünülen ve \"Meryem Ana\" tasviri bulunan bir tablo ele geçirildi. Tablonun değerinin 60 milyon avro (yaklaşık 3,3 milyar lira) olduğu öne sürüldü.",
+      "c": "GÜNDEM",
+      "src": "Diken"
     }
   ],
   "meta_api_calls": {
@@ -1635,7 +1632,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 123,
+      "publish": 128,
       "other": 14
     }
   },
@@ -1873,13 +1870,13 @@
       "s:Ekonomim": 2,
       "g:ekonomi": 5,
       "s:Cumhuriyet": 3,
-      "g:muhalif": 4,
+      "g:muhalif": 5,
       "s:Dünya": 3,
       "s:Hürriyet": 2,
       "g:ana akım": 5,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 4,
-      "s:Diken": 1,
+      "s:Diken": 2,
       "s:NTV": 1,
       "s:CNN Türk": 1,
       "s:Euronews Türkçe": 1,
@@ -2875,8 +2872,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 23,
-        "ikinci": 14,
+        "onay": 24,
+        "ikinci": 15,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -2998,6 +2995,11 @@
         "gun": "2026-12-30",
         "grup": "story",
         "baslik": "Türkiye ile Bangladeş arasında enerji iş birliği: Hidrokarbon sahaları masada"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "Düzce'de Gustav Klimt imzalı tablo bulundu iddiası: İki gözaltı"
       }
     ],
     "listeler": [],
@@ -3133,10 +3135,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798465235.2,
-        "ok"
-      ],
-      [
         1798466279.8,
         "ok"
       ],
@@ -3262,6 +3260,10 @@
       ],
       [
         1798634513.6,
+        "ok"
+      ],
+      [
+        1798638044.6,
         "ok"
       ]
     ],
