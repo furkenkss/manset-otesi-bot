@@ -469,16 +469,12 @@
     "https://www.aa.com.tr/tr/gundem/havalimaninda-yolcularin-ucaklara-guvenli-gecisini-binis-koprusu-operatorleri-sagliyor/4175433",
     "https://www.trthaber.com/haber/dunya/fransa-hukumeti-ulke-esi-benzeri-gorulmemis-boyuttaki-siber-saldiri-dalgasiyla-karsi-karsiya-968496.html",
     "https://www.cnnturk.com/ekonomi/memur-emeklilerine-seyyanen-zam-geliyor-mu-refah-payi-teklifi-mecliste-2027-memur-ve-emekli-zammi-refah-payi-tufe-ve-aylik-artis-3515891",
-    "https://www.trthaber.com/haber/ekonomi/gelir-ve-kurum-gecici-vergisinde-e-beyan-donemi-basliyor-968469.html"
+    "https://www.trthaber.com/haber/ekonomi/gelir-ve-kurum-gecici-vergisinde-e-beyan-donemi-basliyor-968469.html",
+    "https://www.yenisafak.com/video/gundem/eskipazar-belediye-baskani-serkan-civadan-sosyal-medya-tepkilerine-yanit-yanlis-yaptigim-bir-sey-yok-4887327",
+    "https://www.cumhuriyet.com.tr/turkiye/bahceli-den-ahmet-turk-e-taziye-mesaji-2569416",
+    "https://www.yenisafak.com/video/gundem/cumhurbaskani-erdoganin-yeni-siyaset-merkezi-plani-kabinede-degisim-kapida-4887330"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Borsa İstanbul’da yılbaşı nedeniyle takas tarihleri değişti",
-      "sum": "Borsa İstanbul'da yılbaşı tatili dolayısıyla 1 Ocak'ta işlem yapılmayacak. Pay piyasalarında bugün gerçekleştirilen işlemlerin takası 4 Ocak Pazartesi, yarınki işlemlerin takası ise 5 Ocak Salı günü gerçekleştirilecek.",
-      "d": "2026-12-30"
-    },
     {
       "category": "DÜNYA",
       "source": "NTV",
@@ -614,6 +610,14 @@
       "sum": "Gelir İdaresi Başkanlığı, gelir ve kurum geçici vergi beyannamelerinin Ekim-Aralık 2026 vergilendirme döneminden başlamak üzere 1 Ocak'tan itibaren Türkiye genelinde e-Beyan uygulaması üzerinden alınacağını açıkladı. Mükellefler bu dönem ve",
       "d": "2026-12-30",
       "seri": true
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "İddia: Aydın Ünal, AK Parti'nin 2027 ve sonrasında yeniden siyasetin merkezinde olacağını ve kabine değişikliğinin sürpriz olmayacağını söyledi",
+      "title_orig": "Cumhurbaşkanı Erdoğan'ın yeni 'siyaset merkezi' planı: Kabinede değişim kapıda",
+      "sum": "Yeni Şafak yazarı Aydın Ünal, AK Parti'nin 2027 ve sonrasında yeniden siyasetin merkezinde yer alacağını ve olası bir kabine değişikliğinin sürpriz olmayacağını belirtti. Cumhurbaşkanı Erdoğan'ın MYK toplantısında partinin Külliye ve hüküme",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -697,21 +701,21 @@
     "2026-12-30": {
       "reels": 10,
       "posts": 7,
-      "stories": 11,
+      "stories": 12,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-30T20:45:54.331981+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "DÜNYA",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -797,7 +801,7 @@
     "0815": 1798618579.6556888,
     "breaking-18": 1798653720.419706,
     "0830": 1798619465.3026414,
-    "1815": 1798568229.0660992,
+    "1815": 1798654583.650839,
     "0930": 1798623103.9060411,
     "0945": 1798623947.926965,
     "breaking-20": 1798574520.1353955,
@@ -818,10 +822,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798482210.8,
-        "story"
-      ],
       [
         1798484933.2,
         "feed"
@@ -1109,6 +1109,10 @@
       [
         1798654502.2,
         "feed"
+      ],
+      [
+        1798655240.2,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1253,13 +1257,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "İBB Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılması davasında ikinci duruşma görüldü",
-      "s": "İstanbul Büyükşehir Belediyesi Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılmasıyla ilgili 24 sanığın yargılandığı davanın ikinci duruşması Anadolu 14’üncü Ağır Ceza Mahkemesi’nde başladı. Duruşmada söz alan Erhan Karaal, kaçır",
-      "c": "GÜNDEM",
-      "src": "Hürriyet"
-    },
     {
       "d": "2026-12-29",
       "t": "ASO Başkanı Seyit Ardıç sanayicilerin finansman ve üretim maliyeti sorunlarına karşı acil önlem çağrısı yaptı",
@@ -1602,6 +1599,13 @@
       "s": "Gelir İdaresi Başkanlığı, gelir ve kurum geçici vergi beyannamelerinin Ekim-Aralık 2026 vergilendirme döneminden başlamak üzere 1 Ocak'tan itibaren Türkiye genelinde e-Beyan uygulaması üzerinden alınacağını açıkladı. Mükellefler bu dönem ve",
       "c": "EKONOMİ",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "İddia: Aydın Ünal, AK Parti'nin 2027 ve sonrasında yeniden siyasetin merkezinde olacağını ve kabine değişikliğinin sürpriz olmayacağını söyledi",
+      "s": "Yeni Şafak yazarı Aydın Ünal, AK Parti'nin 2027 ve sonrasında yeniden siyasetin merkezinde yer alacağını ve olası bir kabine değişikliğinin sürpriz olmayacağını belirtti. Cumhurbaşkanı Erdoğan'ın MYK toplantısında partinin Külliye ve hüküme",
+      "c": "GÜNDEM",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1649,8 +1653,8 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 176,
-      "other": 19
+      "publish": 181,
+      "other": 22
     }
   },
   "original_content": {
@@ -1891,8 +1895,8 @@
       "s:Dünya": 3,
       "s:Hürriyet": 2,
       "g:ana akım": 5,
-      "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 5,
+      "s:Yeni Şafak": 4,
+      "g:hükümete yakın": 6,
       "s:Diken": 2,
       "s:NTV": 1,
       "s:CNN Türk": 1,
@@ -2992,9 +2996,9 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 33,
-        "ikinci": 24,
-        "engel": 3,
+        "onay": 34,
+        "ikinci": 26,
+        "engel": 4,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
         }
@@ -3165,6 +3169,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "Kar tatili, 31 Aralık Perşembe: Kars"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "story",
+        "baslik": "İddia: Aydın Ünal, AK Parti'nin 2027 ve sonrasında yeniden siyasetin merkezinde olacağını ve kabine değişikliğinin sürpriz olmayacağını söyl"
       }
     ],
     "listeler": [],
