@@ -433,7 +433,9 @@
     "https://www.cnnturk.com/turkiye/duali-ve-dini-yeni-yil-mesajlari-2027-manevi-ve-huzur-dolu-yeni-yil-dilekleri-duali-ayetli-ve-hadisli-hayirli-seneler-mesajlari-3514982",
     "https://www.aa.com.tr/tr/spor/turk-telekom-london-lionsi-farkli-maglup-etti/4175043",
     "https://www.ekonomim.com/ekonomi/2027de-tahvil-alimlari-daha-aktif-kullanilacak-haberi-940562",
-    "https://www.cumhuriyet.com.tr/turkiye/abd-de-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-2569169"
+    "https://www.cumhuriyet.com.tr/turkiye/abd-de-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-2569169",
+    "https://www.milliyet.com.tr/gundem/kilicdaroglundan-ozele-yanit-bizim-tohumumuz-cumhuriyettir-7833745",
+    "https://www.milliyet.com.tr/gundem/kilicdaroglundan-ozele-yanit-bizim-tohumumuz-cumhuriyettir-7833745"
   ],
   "today_items": [
     {
@@ -661,8 +663,8 @@
     },
     "2026-12-30": {
       "reels": 0,
-      "posts": 0,
-      "stories": 1,
+      "posts": 1,
+      "stories": 2,
       "breaking": 1
     }
   },
@@ -724,7 +726,9 @@
       "markets_open",
       "markets_close"
     ],
-    "2026-12-30": []
+    "2026-12-30": [
+      "top5_morning"
+    ]
   },
   "token_check_date": "2026-12-30",
   "daily_summary_posted_dates": [
@@ -743,7 +747,7 @@
     "1100": 1798542111.9375975,
     "1115": 1798542964.0246308,
     "1145": 1798544802.7760413,
-    "0437": 1798519071.8084867,
+    "0437": 1798605471.19318,
     "1300": 1798549327.1551032,
     "0530": 1798522260.8158803,
     "1330": 1798551138.627789,
@@ -1083,6 +1087,14 @@
       [
         1798581780.6,
         "feed"
+      ],
+      [
+        1798605757.1,
+        "feed"
+      ],
+      [
+        1798605902.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1198,6 +1210,10 @@
       [
         1798581780.6,
         "abd'de hava üssündeki pistte 2 adet f-16 savaş uçağı çarpıştı"
+      ],
+      [
+        1798605757.1,
+        "30.12.2026"
       ]
     ],
     "recent_variants": {
@@ -1623,7 +1639,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 18,
+      "publish": 30,
       "other": 7
     }
   },
@@ -2822,7 +2838,7 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 3
+        "onay": 5
       }
     },
     "yayinlar": [
@@ -2840,6 +2856,16 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "30.12.2026"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "story",
+        "baslik": ""
       }
     ],
     "listeler": [],
@@ -2950,6 +2976,11 @@
       "18131681614918201",
       "18094720196271680",
       1798581636.4
+    ],
+    [
+      "18122032132837809",
+      "17917028943668353",
+      1798605902.7
     ]
   ],
   "piyasa_deneme": [
@@ -2984,10 +3015,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798409356.0,
-        "ok"
-      ],
       [
         1798433424.4,
         "ok"
@@ -3115,6 +3142,10 @@
       [
         1798581786.7,
         "ok"
+      ],
+      [
+        1798605908.2,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
@@ -3137,5 +3168,8 @@
       ],
       "measured": 22
     }
+  },
+  "son_basvuru": {
+    "havuz": []
   }
 }
