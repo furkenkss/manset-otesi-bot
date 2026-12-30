@@ -463,16 +463,10 @@
     "https://www.diken.com.tr/duzcede-gustav-klimt-imzali-tablo-bulundu-iddiasi-iki-gozalti/?utm_source=rss&utm_medium=rss&utm_campaign=duzcede-gustav-klimt-imzali-tablo-bulundu-iddiasi-iki-gozalti",
     "https://www.trthaber.com/haber/ekonomi/atik-yaglari-bos-araziye-doken-isletmeye-104-milyon-lira-ceza-968455.html",
     "https://www.sabah.com.tr/dunya/almanyadaki-bina-faciasinda-bilanco-agirlasiyor-olu-sayisi-8e-yukseldi-7732886",
-    "https://www.aa.com.tr/tr/ekonomi/musiaddan-abye-made-with-europe-cagrisi/4175745"
+    "https://www.aa.com.tr/tr/ekonomi/musiaddan-abye-made-with-europe-cagrisi/4175745",
+    "https://shiftdelete.net/huawei-yapay-zeka-cipi-ascend-2027-islem-gucu-plani"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Dünya",
-      "title": "Hasta Hakları Yönetmeliği değişti: Hastanelerde yeni dönem başlıyor",
-      "sum": "Hasta Hakları Yönetmeliği'ndeki değişiklik Resmi Gazete'de yayımlanarak yürürlüğe girdi. Buna göre tüm kamu, özel ve üniversite hastanelerinde Hasta ve Çalışan Hakları İletişim Birimleri oluşturulacak. Hastalar ve sağlık çalışanları şikayet",
-      "d": "2026-12-30"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -608,6 +602,13 @@
       "title": "MÜSİAD'dan AB'ye \"Made with Europe\" çağrısı",
       "sum": "MÜSİAD, Avrupa Birliği'nin üretim zincirinde Türkiye'nin dışarıda bırakılmaması gerektiğini belirterek \"Made with Europe\" çağrısı yaptı. AB'nin imalat sanayisinin payını 2035'e kadar en az yüzde 20'ye çıkarma hedefini desteklediklerini akta",
       "d": "2026-12-30"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "ShiftDelete",
+      "title": "Huawei yapay zeka çiplerine 2027'de yükleniyor",
+      "sum": "Ascend 950 tabanlı Atlas 950 sistemleri internet şirketlerine geniş ölçekte hizmet vermeye başladı. DeepSeek ve Moonshot AI da yapay zeka modellerini Huawei çiplerine taşıyor.",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -690,22 +691,22 @@
     },
     "2026-12-30": {
       "reels": 8,
-      "posts": 6,
+      "posts": 7,
       "stories": 9,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-30T18:01:38.033125+03:00",
+  "last_post_iso": "2026-12-30T18:31:40.211517+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "EKONOMİ",
+  "last_source": "ShiftDelete",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "DÜNYA",
-    "EKONOMİ"
+    "EKONOMİ",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -797,7 +798,7 @@
     "breaking-20": 1798574520.1353955,
     "1230": 1798633866.9501634,
     "breaking-22": 1798495423.173602,
-    "1530": 1798558307.4494102,
+    "1530": 1798644700.2177749,
     "breaking-06": 1798610534.5677874,
     "breaking-08": 1798617712.38743,
     "breaking-10": 1798624918.489627,
@@ -1099,6 +1100,10 @@
       [
         1798643556.0,
         "feed"
+      ],
+      [
+        1798645295.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1131,10 +1136,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798558580.3,
-        "pi̇yasalar kapaniş özeti̇"
-      ],
       [
         1798562292.3,
         "1. ticaret bakanlığı 2027 asgari ücret sonrası 81 ilde denetim başlattı. bakanlık, asgari ücret artışını fırsata çevirerek haksız fiyat artışı yapan işletmeleri"
@@ -1210,16 +1211,20 @@
       [
         1798643556.0,
         "müsi̇ad'dan ab'ye \"made with europe\" çağrısı"
+      ],
+      [
+        1798645295.4,
+        "huawei yapay zeka çiplerine 2027'de yükleniyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1239,13 +1244,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Hakkari ve Van'da eğitime kar engeli…. Bazı okullar tatil edildi",
-      "s": "Hakkari merkez ile Yüksekova ve Van'ın Başkale ilçelerinde etkili olan yoğun kar yağışı, buzlanma ve don riski nedeniyle 29 Aralık 2026 Salı günü eğitime 1 gün süreyle ara verildi. Hakkari merkez ve Yüksekova'da tüm resmi ve özel okullar il",
-      "c": "GÜNDEM",
-      "src": "Hürriyet"
-    },
     {
       "d": "2026-12-29",
       "t": "Kamu konutlarında 2027 yılı kira bedelleri belli oldu",
@@ -1588,6 +1586,13 @@
       "s": "MÜSİAD, Avrupa Birliği'nin üretim zincirinde Türkiye'nin dışarıda bırakılmaması gerektiğini belirterek \"Made with Europe\" çağrısı yaptı. AB'nin imalat sanayisinin payını 2035'e kadar en az yüzde 20'ye çıkarma hedefini desteklediklerini akta",
       "c": "EKONOMİ",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Huawei yapay zeka çiplerine 2027'de yükleniyor",
+      "s": "Ascend 950 tabanlı Atlas 950 sistemleri internet şirketlerine geniş ölçekte hizmet vermeye başladı. DeepSeek ve Moonshot AI da yapay zeka modellerini Huawei çiplerine taşıyor.",
+      "c": "TEKNOLOJİ",
+      "src": "ShiftDelete"
     }
   ],
   "meta_api_calls": {
@@ -1635,7 +1640,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 143,
+      "publish": 148,
       "other": 16
     }
   },
@@ -1886,7 +1891,8 @@
       "s:Sabah": 2,
       "s:TRT Haber": 1,
       "g:kamu": 2,
-      "s:Anadolu Ajansı": 1
+      "s:Anadolu Ajansı": 1,
+      "s:ShiftDelete": 1
     }
   },
   "video_specials": {
@@ -2766,6 +2772,36 @@
       "author": "mariancroitoru",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-30T15:41:45Z",
+      "context": "Huawei yapay zeka çiplerine 2027'de yükleniyor",
+      "provider": "pixabay",
+      "id": "47220",
+      "page_url": "https://pixabay.com/videos/id-47220/",
+      "author": "nanoslavic",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-30T15:41:45Z",
+      "context": "Huawei yapay zeka çiplerine 2027'de yükleniyor",
+      "provider": "pixabay",
+      "id": "47221",
+      "page_url": "https://pixabay.com/videos/id-47221/",
+      "author": "nanoslavic",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-30T15:41:45Z",
+      "context": "Huawei yapay zeka çiplerine 2027'de yükleniyor",
+      "provider": "pixabay",
+      "id": "197208",
+      "page_url": "https://pixabay.com/videos/id-197208/",
+      "author": "ListosParaRodar",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2852,7 +2888,10 @@
     "pixabay:177403",
     "pixabay:177415",
     "pixabay:23215",
-    "pixabay:59267"
+    "pixabay:59267",
+    "pixabay:47220",
+    "pixabay:47221",
+    "pixabay:197208"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2922,8 +2961,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 27,
-        "ikinci": 18,
+        "onay": 28,
+        "ikinci": 19,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -3065,6 +3104,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "MÜSİAD'dan AB'ye \"Made with Europe\" çağrısı"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "Huawei yapay zeka çiplerine 2027'de yükleniyor"
       }
     ],
     "listeler": [],
