@@ -464,17 +464,10 @@
     "https://www.trthaber.com/haber/ekonomi/atik-yaglari-bos-araziye-doken-isletmeye-104-milyon-lira-ceza-968455.html",
     "https://www.sabah.com.tr/dunya/almanyadaki-bina-faciasinda-bilanco-agirlasiyor-olu-sayisi-8e-yukseldi-7732886",
     "https://www.aa.com.tr/tr/ekonomi/musiaddan-abye-made-with-europe-cagrisi/4175745",
-    "https://shiftdelete.net/huawei-yapay-zeka-cipi-ascend-2027-islem-gucu-plani"
+    "https://shiftdelete.net/huawei-yapay-zeka-cipi-ascend-2027-islem-gucu-plani",
+    "https://www.trthaber.com/haber/bilim-teknoloji/tubitaktan-gorunmezlik-pelerini-icin-cagri-golge-projesi-basliyor-968425.html"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "Yurt dışından telefon ve bilgisayar getirecekler dikkat 2027 bandrol ücretleri belli oldu",
-      "title_orig": "Yurt dışından telefon ve bilgisayar getirecekler dikkat! 2027 bandrol ücretleri belli oldu",
-      "sum": "Yurt dışından ticari amaç dışında getirilecek televizyon, radyo ve video gibi görsel veya işitsel yayın alabilen cihazlar için 2027 yılında alınacak maktu ücretler belli oldu. Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı'na göre, mevcut ",
-      "d": "2026-12-30"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -609,6 +602,13 @@
       "title": "Huawei yapay zeka çiplerine 2027'de yükleniyor",
       "sum": "Ascend 950 tabanlı Atlas 950 sistemleri internet şirketlerine geniş ölçekte hizmet vermeye başladı. DeepSeek ve Moonshot AI da yapay zeka modellerini Huawei çiplerine taşıyor.",
       "d": "2026-12-30"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "TRT Haber",
+      "title": "TÜBİTAKtan Görünmezlik Pelerini için çağrı: GÖLGE Projesi başlıyor",
+      "sum": "TÜBİTAK Savunma ve Güvenlik Teknolojileri Araştırma Destek Grubu (SAVTAG), askerlerin termal kameralarla görüntülenmesini engellemek veya görüntüleme sistemini yanıltmak amacıyla Görünmezlik Yeteneği (GÖLGE) Projesi için çağrı açtı. Pelerin",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -692,21 +692,21 @@
     "2026-12-30": {
       "reels": 8,
       "posts": 7,
-      "stories": 9,
+      "stories": 10,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-30T18:31:40.211517+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "ShiftDelete",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "TRT Haber",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "DÜNYA",
     "EKONOMİ",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -783,7 +783,7 @@
     "1345": 1798638363.9931128,
     "1415": 1798640184.9544916,
     "1500": 1798642898.039763,
-    "1545": 1798559192.1287043,
+    "1545": 1798645594.2606893,
     "breaking-16": 1798560114.3169575,
     "1630": 1798561863.7461262,
     "0700": 1798614113.554361,
@@ -813,10 +813,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798472659.2,
-        "feed"
-      ],
       [
         1798473481.4,
         "story"
@@ -1104,6 +1100,10 @@
       [
         1798645295.4,
         "feed"
+      ],
+      [
+        1798646211.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1244,13 +1244,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Kamu konutlarında 2027 yılı kira bedelleri belli oldu",
-      "s": "Kamu konutlarında 2027 yılında uygulanacak yeni kira tarifesi Resmi Gazete'de yayımlandı. Buna göre konutların özelliklerine bağlı olarak metrekare başına aylık kira tutarı 13,08 lira ile 26,81 lira arasında olacak. Ayrıca elektrik, su, yak",
-      "c": "EKONOMİ",
-      "src": "Dünya"
-    },
     {
       "d": "2026-12-29",
       "t": "ABD, Küba'daki askeri üssü F-35 uçaklarıyla vurdu ve Küba yönetimi diplomatik ilişkileri kesti",
@@ -1593,6 +1586,13 @@
       "s": "Ascend 950 tabanlı Atlas 950 sistemleri internet şirketlerine geniş ölçekte hizmet vermeye başladı. DeepSeek ve Moonshot AI da yapay zeka modellerini Huawei çiplerine taşıyor.",
       "c": "TEKNOLOJİ",
       "src": "ShiftDelete"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "TÜBİTAKtan Görünmezlik Pelerini için çağrı: GÖLGE Projesi başlıyor",
+      "s": "TÜBİTAK Savunma ve Güvenlik Teknolojileri Araştırma Destek Grubu (SAVTAG), askerlerin termal kameralarla görüntülenmesini engellemek veya görüntüleme sistemini yanıltmak amacıyla Görünmezlik Yeteneği (GÖLGE) Projesi için çağrı açtı. Pelerin",
+      "c": "GÜNDEM",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1640,7 +1640,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 148,
+      "publish": 156,
       "other": 16
     }
   },
@@ -1889,8 +1889,8 @@
       "s:CNN Türk": 1,
       "s:Euronews Türkçe": 1,
       "s:Sabah": 2,
-      "s:TRT Haber": 1,
-      "g:kamu": 2,
+      "s:TRT Haber": 2,
+      "g:kamu": 3,
       "s:Anadolu Ajansı": 1,
       "s:ShiftDelete": 1
     }
@@ -2961,8 +2961,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 28,
-        "ikinci": 19,
+        "onay": 29,
+        "ikinci": 20,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -3109,6 +3109,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "Huawei yapay zeka çiplerine 2027'de yükleniyor"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "story",
+        "baslik": "TÜBİTAKtan Görünmezlik Pelerini için çağrı: GÖLGE Projesi başlıyor"
       }
     ],
     "listeler": [],
