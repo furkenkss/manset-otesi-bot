@@ -449,16 +449,11 @@
     "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-boyunca-ateskes-onerdi-1757937",
     "https://www.cnnturk.com/teknoloji/iphone-air-2nin-satis-beklentisi-dusuk-3517229",
     "https://www.yenisafak.com/galeri/gundem/16-yasindaki-erzurumlu-lise-ogrencisi-ayda-10-bin-dolar-kazaniyor-175-ulkeye-satti-4887223",
-    "https://tr.euronews.com/2026/12/30/tdk-acikladi-2026-yilinin-kelimesi-gerceklik-secildi"
+    "https://tr.euronews.com/2026/12/30/tdk-acikladi-2026-yilinin-kelimesi-gerceklik-secildi",
+    "https://www.yenisafak.com/gundem/kayikta-olu-bulunmustu-6-kisi-gozaltina-alindi-4887236",
+    "https://www.cumhuriyet.com.tr/turkiye/ibb-yoneticisi-erhan-karaal-in-kacirilmasi-davasinda-9-sanik-tahliye-edildi-2569254"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "TRT Haber",
-      "title": "Küresel ticaret ve yatırımlarda yapay zeka ve jeopolitik riskler öne çıktı",
-      "sum": "Birleşmiş Milletler Ticaret ve Kalkınma Örgütü (UNCTAD), 2026 yılına dair değerlendirmesinde küresel ekonomideki kırılganlıkların arttığını belirtti. Yapay zeka talebi, yarı iletken yatırımları ve kritik minerallere erişim rekabeti ticaret ",
-      "d": "2026-12-29"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -596,6 +591,13 @@
       "title": "TDK açıkladı: 2026 yılının kelimesi 'gerçeklik' seçildi",
       "sum": "TDK ve Ankara Üniversitesi iş birliğiyle düzenlenen halk oylamasında “erdem”, “güven”, “merhamet” ve “umut” kelimelerini geride bırakan “gerçeklik”, 2026 yılının kelimesi seçildi.",
       "d": "2026-12-30"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "İBB yöneticisi Erhan Karaal’ın kaçırılması davasında 9 sanık tahliye edildi",
+      "sum": "İstanbul Büyükşehir Belediyesi Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılmasına ilişkin davada ara karar açıklandı. Anadolu 14’üncü Ağır Ceza Mahkemesi'nde görülen üçüncü duruşmada, tutuklu 9 sanığın tahliyesine karar verili",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -678,24 +680,24 @@
     },
     "2026-12-30": {
       "reels": 4,
-      "posts": 4,
+      "posts": 5,
       "stories": 6,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-30T12:45:47.922044+03:00",
+  "last_post_iso": "2026-12-30T14:02:03.880408+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Euronews Türkçe",
-  "last_category": "DÜNYA",
+  "last_source": "Cumhuriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
+  "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -760,7 +762,7 @@
     "breaking-04": 1798603315.6931903,
     "0620": 1798611684.0557694,
     "1045": 1798627581.638505,
-    "1100": 1798542111.9375975,
+    "1100": 1798628523.8896341,
     "1115": 1798542964.0246308,
     "1145": 1798544802.7760413,
     "0437": 1798605471.19318,
@@ -1086,6 +1088,10 @@
       [
         1798628224.9,
         "story"
+      ],
+      [
+        1798629070.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1118,14 +1124,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798538109.5,
-        "boşanma sürecinde ortaya çıkan sağlık belgesi aym'ye taşındı: hak ihlali kararı geldi"
-      ],
-      [
-        1798542575.4,
-        "akaryakıtta ötv artışı uygulanmayacak"
-      ],
       [
         1798543669.7,
         "ps plus'tan ocak 2027'de 6 oyun kaldırılıyor"
@@ -1201,16 +1199,20 @@
       [
         1798624503.8,
         "16 yaşındaki erzurumlu lise öğrencisi ayda 10 bin dolar kazanıyor: 175 ülkeye sattı"
+      ],
+      [
+        1798629070.5,
+        "i̇bb yöneticisi erhan karaal’ın kaçırılması davasında 9 sanık tahliye edildi"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1230,13 +1232,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı",
-      "s": "İçişleri Bakanlığı tarafından son 5 günde 16 il merkezli siber suç operasyonları düzenlendi. Yasa dışı bahis, nitelikli dolandırıcılık ve çocuk müstehcenliği gibi suçlara yönelik bu operasyonlarda 114 şüpheli yakalandı. Gözaltına alınan şüp",
-      "c": "GÜNDEM",
-      "src": "Sabah"
-    },
     {
       "d": "2026-12-28",
       "t": "Borsa günü düşüşle kapattı",
@@ -1579,6 +1574,13 @@
       "s": "TDK ve Ankara Üniversitesi iş birliğiyle düzenlenen halk oylamasında “erdem”, “güven”, “merhamet” ve “umut” kelimelerini geride bırakan “gerçeklik”, 2026 yılının kelimesi seçildi.",
       "c": "DÜNYA",
       "src": "Euronews Türkçe"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "İBB yöneticisi Erhan Karaal’ın kaçırılması davasında 9 sanık tahliye edildi",
+      "s": "İstanbul Büyükşehir Belediyesi Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılmasına ilişkin davada ara karar açıklandı. Anadolu 14’üncü Ağır Ceza Mahkemesi'nde görülen üçüncü duruşmada, tutuklu 9 sanığın tahliyesine karar verili",
+      "c": "GÜNDEM",
+      "src": "Cumhuriyet"
     }
   ],
   "meta_api_calls": {
@@ -1626,7 +1628,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 94,
+      "publish": 99,
       "other": 12
     }
   },
@@ -1863,8 +1865,8 @@
     "2026-12-30": {
       "s:Ekonomim": 2,
       "g:ekonomi": 5,
-      "s:Cumhuriyet": 1,
-      "g:muhalif": 2,
+      "s:Cumhuriyet": 2,
+      "g:muhalif": 3,
       "s:Dünya": 3,
       "s:Hürriyet": 1,
       "g:ana akım": 4,
@@ -2865,8 +2867,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 18,
-        "ikinci": 9,
+        "onay": 19,
+        "ikinci": 10,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -2963,6 +2965,11 @@
         "gun": "2026-12-30",
         "grup": "story",
         "baslik": "TDK açıkladı: 2026 yılının kelimesi 'gerçeklik' seçildi"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "İBB yöneticisi Erhan Karaal’ın kaçırılması davasında 9 sanık tahliye edildi"
       }
     ],
     "listeler": [],
@@ -2997,14 +3004,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798538149.1,
-        "1221815153617216"
-      ],
-      [
-        1798542618.0,
-        "1208725738509183"
-      ],
-      [
         1798543717.2,
         "2600138127120605"
       ],
@@ -3019,6 +3018,10 @@
       [
         1798624539.2,
         "2787657445013043"
+      ],
+      [
+        1798629111.3,
+        "1697635655488196"
       ]
     ]
   },
@@ -3223,6 +3226,10 @@
       ],
       [
         1798624546.5,
+        "ok"
+      ],
+      [
+        1798629118.0,
         "ok"
       ]
     ],
