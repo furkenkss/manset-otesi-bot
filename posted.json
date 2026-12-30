@@ -477,16 +477,10 @@
     "https://www.hurriyet.com.tr/gundem/istanbul-icin-ulasimda-yilbasi-karari-metro-kesintisiz-toplu-ulasim-ucretsiz-43432462",
     "https://tr.euronews.com/2026/12/30/abd-turkiyenin-s-400-kararini-memnuniyetle-karsiliyoruz",
     "https://tr.euronews.com/2026/12/30/rio-de-janeiroda-yilbasi-oncesi-asiri-sicaklar-elektrik-kesintilerine-yol-acti",
-    "https://www.bloomberght.com/thy-den-airbus-siparislerinde-degisiklik-3799285"
+    "https://www.bloomberght.com/thy-den-airbus-siparislerinde-degisiklik-3799285",
+    "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "İBB yöneticisi Erhan Karaal’ın kaçırılması davasında 9 sanık tahliye edildi",
-      "sum": "İstanbul Büyükşehir Belediyesi Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılmasına ilişkin davada ara karar açıklandı. Anadolu 14’üncü Ağır Ceza Mahkemesi'nde görülen üçüncü duruşmada, tutuklu 9 sanığın tahliyesine karar verili",
-      "d": "2026-12-30"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -622,6 +616,13 @@
       "title": "THY'den Airbus siparişlerinde değişiklik",
       "sum": "Türk Hava Yolları, Airbus'a verdiği 25 adet A350-900 tipi uçak siparişini A350-1000 modeline dönüştürme ve 10 adet A350F tipi uçak için kesin sipariş verme kararı aldı. Şirket ayrıca beş adet A350F tipi uçağın satın alma hakkını kesin sipar",
       "d": "2026-12-30"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı",
+      "sum": "ABD'nin arabuluculuğuyla varılan mutabakat kapsamında yılbaşı dolayısıyla ilan edilen geçici ateşkes, Moskova saatiyle 00.01'de başladı ve 2 Ocak 2027 saat 00.01'e kadar sürecek. Ateşkes süresince cephe hattındaki çatışmalar ile ülkenin içl",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -712,19 +713,19 @@
       "reels": 0,
       "posts": 0,
       "stories": 1,
-      "breaking": 0
+      "breaking": 1
     }
   },
   "last_post_iso": "2026-12-30T23:46:25.321725+03:00",
-  "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Bloomberg HT",
+  "last_breaking_iso": "2026-12-31T01:01:53.484857+03:00",
+  "last_source": "Anadolu Ajansı",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
@@ -817,7 +818,7 @@
     "0945": 1798623947.926965,
     "breaking-20": 1798660924.2801034,
     "1230": 1798633866.9501634,
-    "breaking-22": 1798495423.173602,
+    "breaking-22": 1798668113.4929106,
     "1530": 1798644700.2177749,
     "breaking-06": 1798610534.5677874,
     "breaking-08": 1798617712.38743,
@@ -833,10 +834,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798492582.7,
-        "story"
-      ],
       [
         1798519750.9,
         "feed"
@@ -1128,6 +1125,14 @@
       [
         1798665038.6,
         "story"
+      ],
+      [
+        1798668306.6,
+        "story"
+      ],
+      [
+        1798668434.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1160,10 +1165,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798581780.6,
-        "abd'de hava üssündeki pistte 2 adet f-16 savaş uçağı çarpıştı"
-      ],
       [
         1798605757.1,
         "30.12.2026"
@@ -1243,6 +1244,10 @@
       [
         1798664300.9,
         "rio de janeiro'da yılbaşı öncesi aşırı sıcaklar elektrik kesintilerine yol açtı"
+      ],
+      [
+        1798668434.2,
+        "rusya ile ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı"
       ]
     ],
     "recent_variants": {
@@ -1255,12 +1260,12 @@
         "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
-        "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
-        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet."
+        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
+        "Günün özeti için @manset.otesi'yi takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1272,13 +1277,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Türkiye'nin en yaşlı zeytin ağacı 1665 yaşında",
-      "s": "Manisa'nın Kırkağaç ilçesinde bulunan ve 1665 yaşında olduğu belirtilen anıt zeytin ağacı, bu yıl 50 kilo artışla 200 kilo zeytin verdi. Mehmet Adıgüzel'e ait arazide yer alan ağaç, gövdesindeki aşılamalar sayesinde Edremit, Gemlik, Uslu ve",
-      "c": "İLGİNÇ",
-      "src": "Diken"
-    },
     {
       "d": "2026-12-29",
       "t": "Akaryakıtta ÖTV artışı uygulanmayacak",
@@ -1621,6 +1619,13 @@
       "s": "Türk Hava Yolları, Airbus'a verdiği 25 adet A350-900 tipi uçak siparişini A350-1000 modeline dönüştürme ve 10 adet A350F tipi uçak için kesin sipariş verme kararı aldı. Şirket ayrıca beş adet A350F tipi uçağın satın alma hakkını kesin sipar",
       "c": "GÜNDEM",
       "src": "Bloomberg HT"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı",
+      "s": "ABD'nin arabuluculuğuyla varılan mutabakat kapsamında yılbaşı dolayısıyla ilan edilen geçici ateşkes, Moskova saatiyle 00.01'de başladı ve 2 Ocak 2027 saat 00.01'e kadar sürecek. Ateşkes süresince cephe hattındaki çatışmalar ile ülkenin içl",
+      "c": "GÜNDEM",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1672,7 +1677,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 3,
+      "publish": 15,
       "other": 2
     }
   },
@@ -1907,7 +1912,9 @@
     },
     "2026-12-31": {
       "s:Bloomberg HT": 1,
-      "g:ekonomi": 1
+      "g:ekonomi": 1,
+      "s:Anadolu Ajansı": 1,
+      "g:kamu": 1
     }
   },
   "video_specials": {
@@ -3019,7 +3026,7 @@
         }
       },
       "2026-12-31": {
-        "onay": 1
+        "onay": 3
       }
     },
     "yayinlar": [
@@ -3027,6 +3034,16 @@
         "gun": "2026-12-31",
         "grup": "story",
         "baslik": "THY'den Airbus siparişlerinde değişiklik"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "story",
+        "baslik": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı"
       }
     ],
     "listeler": [],
@@ -3122,6 +3139,11 @@
       "17878756677694481",
       "18142662964710792",
       1798612189.5
+    ],
+    [
+      "18127234867939752",
+      "18163370224478899",
+      1798668306.6
     ]
   ],
   "piyasa_deneme": [
@@ -3288,27 +3310,31 @@
       [
         1798653191.2,
         "ok"
+      ],
+      [
+        1798668438.7,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
     "channel": "6b2f8ef301be4a856c055062",
     "handle": "mansetotesitr",
     "analiz": {
-      "date": "2026-12-30",
-      "notes": "1. İlk cümle, okurun günlük hayatını doğrudan etkileyen \"ne, nerede, ne zaman\" bilgisini içeren net bir haber özetiyle başlamalıdır.\n2. Metinler, okurun hızlıca tarayabileceği şekilde en fazla iki kısa paragraf veya üç maddelik liste formunda tutulmalıdır.\n3. Soyut veriler veya genel piyasa rakamları yerine; istihdam, sınav, hava durumu ve güvenlik gibi somut, fayda odaklı ayrıntılar ön plana çıkarılmalıdır.\n4. Okurun bugün en çok aradığı konu başlıkları (kamu alımları, hava durumu, güncel yaşam) ile haberin içeriği arasında doğrudan bir bağ kurulmalı, gereksiz detaylardan kaçınılmalıdır.",
+      "date": "2026-12-31",
+      "notes": "1. Metne doğrudan haberin öznesi ve en kritik verisiyle başlayın; giriş cümlesi okurun arama niyetini (Resmi Gazete, güncel fiyat, resmi duyuru) ilk saniyede karşılamalıdır.\n\n2. Cümleleri kısa tutun; tek bir tweet içinde sadece tek bir ana gelişmeye odaklanın, yan bilgileri veya teknik detayları ikinci cümleye saklayın.\n\n3. Okurun günlük yaşamına doğrudan dokunan \"cebini, ulaşımını ve çalışma hayatını\" etkileyen somut verileri (fiyat, karar, uyarı) ön plana çıkarın; soyut analizlerden kaçının.\n\n4. Bilgiyi yalın bir dille aktarın; \"oldu, açıklandı, belirlendi\" gibi net fiiller kullanın, yorum veya süslü ifadelerden arındırılmış bir raporlama dili benimseyin.",
       "trends": [
-        "anne yarısı 14. bölüm (200+)",
-        "west ham (100+)",
-        "swansea city (100+)",
-        "ticaret bakanlığı (200+)",
-        "tv 8 canlı izle (200+)",
-        "championship (100+)",
-        "beynelmilel oyuncuları (200+)",
-        "benfica (2000+)",
-        "pl (200+)",
-        "altay sk (200+)"
+        "2027 altın tahminleri (200+)",
+        "resmi gazete bugün (500+)",
+        "talisca (200+)",
+        "tv8 (200+)",
+        "resmi gazete (2000+)",
+        "florian thauvin (200+)",
+        "euroleague puan durumu (2000+)",
+        "new year's eve (1000+)",
+        "premier lig (5000+)",
+        "إيبسويتش تاون ضد تشيلسي (100+)"
       ],
-      "measured": 22
+      "measured": 14
     }
   },
   "son_basvuru": {
