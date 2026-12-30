@@ -462,16 +462,10 @@
     "https://www.sabah.com.tr/ekonomi/bakan-bayraktar-duyurdu-turkiye-ile-banglades-arasinda-enerji-is-birligi-hidrokarbon-sahalari-masada-7732838",
     "https://www.diken.com.tr/duzcede-gustav-klimt-imzali-tablo-bulundu-iddiasi-iki-gozalti/?utm_source=rss&utm_medium=rss&utm_campaign=duzcede-gustav-klimt-imzali-tablo-bulundu-iddiasi-iki-gozalti",
     "https://www.trthaber.com/haber/ekonomi/atik-yaglari-bos-araziye-doken-isletmeye-104-milyon-lira-ceza-968455.html",
-    "https://www.sabah.com.tr/dunya/almanyadaki-bina-faciasinda-bilanco-agirlasiyor-olu-sayisi-8e-yukseldi-7732886"
+    "https://www.sabah.com.tr/dunya/almanyadaki-bina-faciasinda-bilanco-agirlasiyor-olu-sayisi-8e-yukseldi-7732886",
+    "https://www.aa.com.tr/tr/ekonomi/musiaddan-abye-made-with-europe-cagrisi/4175745"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Cumhuriyet",
-      "title": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı",
-      "sum": "ABD'nin Arizona eyaletindeki üssün pistinde iki F-16 savaş uçağı çarpıştı. Maddi hasarın meydana geldiği kazada her iki pilot uçaklardan başarıyla çıktı ve sağlık kontrolünden geçirildi. Kazanın nedenine ilişkin henüz bir açıklama yapılmadı",
-      "d": "2026-12-29"
-    },
     {
       "category": "GÜNDEM",
       "source": "Dünya",
@@ -607,6 +601,13 @@
       "title": "Almanya’daki bina faciasında bilanço ağırlaşıyor: Ölü sayısı 8’e yükseldi",
       "sum": "Almanya'nın Leverkusen kentinde 28 Aralık'ta çöken 4 katlı binanın enkazında yapılan arama çalışmalarında 4 ceset daha bulundu. İtfaiye ekibi şefi Thomas Kresse, yaklaşık 50 saat süren çalışmalar sonucunda toplam 8 kişinin hayatını kaybetti",
       "d": "2026-12-30"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "MÜSİAD'dan AB'ye \"Made with Europe\" çağrısı",
+      "sum": "MÜSİAD, Avrupa Birliği'nin üretim zincirinde Türkiye'nin dışarıda bırakılmaması gerektiğini belirterek \"Made with Europe\" çağrısı yaptı. AB'nin imalat sanayisinin payını 2035'e kadar en az yüzde 20'ye çıkarma hedefini desteklediklerini akta",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -688,23 +689,23 @@
       "breaking": 4
     },
     "2026-12-30": {
-      "reels": 7,
+      "reels": 8,
       "posts": 6,
       "stories": 9,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-30T16:46:03.984228+03:00",
+  "last_post_iso": "2026-12-30T18:01:38.033125+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Sabah",
-  "last_category": "DÜNYA",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -780,7 +781,7 @@
     "1330": 1798637504.4056747,
     "1345": 1798638363.9931128,
     "1415": 1798640184.9544916,
-    "1500": 1798556473.23921,
+    "1500": 1798642898.039763,
     "1545": 1798559192.1287043,
     "breaking-16": 1798560114.3169575,
     "1630": 1798561863.7461262,
@@ -811,10 +812,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798470517.2,
-        "feed"
-      ],
       [
         1798472659.2,
         "feed"
@@ -1098,6 +1095,10 @@
       [
         1798640837.1,
         "story"
+      ],
+      [
+        1798643556.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1130,14 +1131,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798552619.6,
-        "danıştay’dan şahap kavcıoğlu ve dört bddk yöneticisi hakkında soruşturma iznine onay"
-      ],
-      [
-        1798557150.4,
-        "konya'da 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı"
-      ],
       [
         1798558580.3,
         "pi̇yasalar kapaniş özeti̇"
@@ -1213,16 +1206,20 @@
       [
         1798638922.8,
         "atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza"
+      ],
+      [
+        1798643556.0,
+        "müsi̇ad'dan ab'ye \"made with europe\" çağrısı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1242,13 +1239,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor",
-      "s": "Nvidia CEO'su Jensen Huang, şirketin yalnızca yapay zeka donanımları üreten bir firma olmaktan çıkıp öncü modeller geliştiren bir yapıya dönüşeceğini açıkladı. Huang, \"Nvidia, öncü yapay zeka modelleri geliştiren bir şirket olacak; yalnızca",
-      "c": "TEKNOLOJİ",
-      "src": "DonanımHaber"
-    },
     {
       "d": "2026-12-29",
       "t": "Hakkari ve Van'da eğitime kar engeli…. Bazı okullar tatil edildi",
@@ -1591,6 +1581,13 @@
       "s": "Almanya'nın Leverkusen kentinde 28 Aralık'ta çöken 4 katlı binanın enkazında yapılan arama çalışmalarında 4 ceset daha bulundu. İtfaiye ekibi şefi Thomas Kresse, yaklaşık 50 saat süren çalışmalar sonucunda toplam 8 kişinin hayatını kaybetti",
       "c": "DÜNYA",
       "src": "Sabah"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "MÜSİAD'dan AB'ye \"Made with Europe\" çağrısı",
+      "s": "MÜSİAD, Avrupa Birliği'nin üretim zincirinde Türkiye'nin dışarıda bırakılmaması gerektiğini belirterek \"Made with Europe\" çağrısı yaptı. AB'nin imalat sanayisinin payını 2035'e kadar en az yüzde 20'ye çıkarma hedefini desteklediklerini akta",
+      "c": "EKONOMİ",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1638,7 +1635,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 138,
+      "publish": 143,
       "other": 15
     }
   },
@@ -1888,7 +1885,8 @@
       "s:Euronews Türkçe": 1,
       "s:Sabah": 2,
       "s:TRT Haber": 1,
-      "g:kamu": 1
+      "g:kamu": 2,
+      "s:Anadolu Ajansı": 1
     }
   },
   "video_specials": {
@@ -2748,6 +2746,26 @@
       "author": "blackmarketmusic",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-30T15:12:45Z",
+      "context": "MÜSİAD'dan AB'ye \"Made with Europe\" çağrısı",
+      "provider": "pixabay",
+      "id": "23215",
+      "page_url": "https://pixabay.com/videos/id-23215/",
+      "author": "bellergy",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-30T15:12:45Z",
+      "context": "MÜSİAD'dan AB'ye \"Made with Europe\" çağrısı",
+      "provider": "pixabay",
+      "id": "59267",
+      "page_url": "https://pixabay.com/videos/id-59267/",
+      "author": "mariancroitoru",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2832,7 +2850,9 @@
     "pixabay:174003",
     "pixabay:130213",
     "pixabay:177403",
-    "pixabay:177415"
+    "pixabay:177415",
+    "pixabay:23215",
+    "pixabay:59267"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2902,8 +2922,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 26,
-        "ikinci": 17,
+        "onay": 27,
+        "ikinci": 18,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -3040,6 +3060,11 @@
         "gun": "2026-12-30",
         "grup": "story",
         "baslik": "Almanya’daki bina faciasında bilanço ağırlaşıyor: Ölü sayısı 8’e yükseldi"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "MÜSİAD'dan AB'ye \"Made with Europe\" çağrısı"
       }
     ],
     "listeler": [],
@@ -3175,14 +3200,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798466279.8,
-        "ok"
-      ],
-      [
-        1798470556.1,
-        "ok"
-      ],
-      [
         1798472677.0,
         "ok"
       ],
@@ -3308,6 +3325,10 @@
       ],
       [
         1798638944.6,
+        "ok"
+      ],
+      [
+        1798643578.9,
         "ok"
       ]
     ],
