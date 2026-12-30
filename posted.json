@@ -435,17 +435,10 @@
     "https://www.ekonomim.com/ekonomi/2027de-tahvil-alimlari-daha-aktif-kullanilacak-haberi-940562",
     "https://www.cumhuriyet.com.tr/turkiye/abd-de-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-2569169",
     "https://www.milliyet.com.tr/gundem/kilicdaroglundan-ozele-yanit-bizim-tohumumuz-cumhuriyettir-7833745",
-    "https://www.milliyet.com.tr/gundem/kilicdaroglundan-ozele-yanit-bizim-tohumumuz-cumhuriyettir-7833745"
+    "https://www.milliyet.com.tr/gundem/kilicdaroglundan-ozele-yanit-bizim-tohumumuz-cumhuriyettir-7833745",
+    "https://www.dunya.com/saglik/hasta-haklari-yonetmeligi-degisti-hastanelerde-yeni-donem-basliyor-haberi-852611"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Cumhuriyet",
-      "title": "Kadıköy'de şantiyede hareketli dakikalar: Ağaç konteynerlerin üzerine düştü, 1 işçi yaralandı",
-      "title_orig": "Kadıköy'de şantiyede hareketli dakikalar: Ağaç konteynerlerin üzerine düştü, 1 işçi yaralandı!",
-      "sum": "İstanbul Kadıköy'deki bir şantiyede henüz belirlenemeyen bir nedenle devrilen ağaç, işçilerin kaldığı konteynerlerin üzerine düştü. Olayda yaralanan bir işçi, sağlık ekiplerinin ilk müdahalesinin ardından hastaneye kaldırıldı. İhbar üzerine",
-      "d": "2026-12-29"
-    },
     {
       "category": "İLGİNÇ",
       "source": "Diken",
@@ -581,6 +574,13 @@
       "title": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı",
       "sum": "ABD'nin Arizona eyaletindeki üssün pistinde iki F-16 savaş uçağı çarpıştı. Maddi hasarın meydana geldiği kazada her iki pilot uçaklardan başarıyla çıktı ve sağlık kontrolünden geçirildi. Kazanın nedenine ilişkin henüz bir açıklama yapılmadı",
       "d": "2026-12-29"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Dünya",
+      "title": "Hasta Hakları Yönetmeliği değişti: Hastanelerde yeni dönem başlıyor",
+      "sum": "Hasta Hakları Yönetmeliği'ndeki değişiklik Resmi Gazete'de yayımlanarak yürürlüğe girdi. Buna göre tüm kamu, özel ve üniversite hastanelerinde Hasta ve Çalışan Hakları İletişim Birimleri oluşturulacak. Hastalar ve sağlık çalışanları şikayet",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -662,23 +662,23 @@
       "breaking": 4
     },
     "2026-12-30": {
-      "reels": 0,
+      "reels": 1,
       "posts": 1,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-29T23:46:18.936109+03:00",
+  "last_post_iso": "2026-12-30T08:31:03.642812+03:00",
   "last_breaking_iso": "2026-12-30T00:58:17.138262+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "DÜNYA",
+  "last_source": "Dünya",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
@@ -749,7 +749,7 @@
     "1145": 1798544802.7760413,
     "0437": 1798605471.19318,
     "1300": 1798549327.1551032,
-    "0530": 1798522260.8158803,
+    "0530": 1798608664.0941584,
     "1330": 1798551138.627789,
     "1345": 1798551955.9751172,
     "1415": 1798553782.7316287,
@@ -784,10 +784,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798433406.7,
-        "feed"
-      ],
       [
         1798436436.6,
         "feed"
@@ -1095,6 +1091,10 @@
       [
         1798605902.7,
         "story"
+      ],
+      [
+        1798609173.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1105,7 +1105,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798603315.3,
+      "ts": 1798608663.7,
       "usage": 38,
       "total": 100
     },
@@ -1127,10 +1127,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798519750.9,
-        "29.12.2026"
-      ],
       [
         1798522999.9,
         "kamu konutlarında 2027 yılı kira bedelleri belli oldu"
@@ -1214,16 +1210,20 @@
       [
         1798605757.1,
         "30.12.2026"
+      ],
+      [
+        1798609173.6,
+        "hasta hakları yönetmeliği değişti: hastanelerde yeni dönem başlıyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1243,13 +1243,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor",
-      "s": "Türkiye'nin su ürünleri üretimindeki büyüme, balık yemi üretim kapasitelerini artırarak sektörü ihracatçı konuma getirdi. Ege İhracatçı Birlikleri Koordinatör Başkanı Muhammet Öztürk, balık yemi ihracatının geçen yılın ocak-kasım döneminde",
-      "c": "EKONOMİ",
-      "src": "TRT Haber"
-    },
     {
       "d": "2026-12-28",
       "t": "Cumhurbaşkanı Erdoğan: Sağlıkta dünyanın birçok gelişmiş ülkesinden fersah fersah ilerideyiz",
@@ -1592,6 +1585,13 @@
       "s": "ABD'nin Arizona eyaletindeki üssün pistinde iki F-16 savaş uçağı çarpıştı. Maddi hasarın meydana geldiği kazada her iki pilot uçaklardan başarıyla çıktı ve sağlık kontrolünden geçirildi. Kazanın nedenine ilişkin henüz bir açıklama yapılmadı",
       "c": "DÜNYA",
       "src": "Cumhuriyet"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Hasta Hakları Yönetmeliği değişti: Hastanelerde yeni dönem başlıyor",
+      "s": "Hasta Hakları Yönetmeliği'ndeki değişiklik Resmi Gazete'de yayımlanarak yürürlüğe girdi. Buna göre tüm kamu, özel ve üniversite hastanelerinde Hasta ve Çalışan Hakları İletişim Birimleri oluşturulacak. Hastalar ve sağlık çalışanları şikayet",
+      "c": "GÜNDEM",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1639,8 +1639,8 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 30,
-      "other": 7
+      "publish": 35,
+      "other": 8
     }
   },
   "original_content": {
@@ -1875,15 +1875,13 @@
     },
     "2026-12-30": {
       "s:Ekonomim": 1,
-      "g:ekonomi": 1,
+      "g:ekonomi": 2,
       "s:Cumhuriyet": 1,
-      "g:muhalif": 1
+      "g:muhalif": 1,
+      "s:Dünya": 1
     }
   },
   "video_specials": {
-    "2026-12-23": [
-      "day_list"
-    ],
     "2026-12-24": [
       "quake_daily"
     ],
@@ -1903,7 +1901,8 @@
     ],
     "2026-12-29": [
       "day_list"
-    ]
+    ],
+    "2026-12-30": []
   },
   "video_quakes_done": [
     "afad:738308",
@@ -2689,6 +2688,26 @@
       "author": "Roque_dg",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-30T05:39:43Z",
+      "context": "Hasta Hakları Yönetmeliği değişti: Hastanelerde yeni dönem başlıyor",
+      "provider": "pixabay",
+      "id": "142528",
+      "page_url": "https://pixabay.com/videos/id-142528/",
+      "author": "blackmarketmusic",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-30T05:39:43Z",
+      "context": "Hasta Hakları Yönetmeliği değişti: Hastanelerde yeni dönem başlıyor",
+      "provider": "pixabay",
+      "id": "174003",
+      "page_url": "https://pixabay.com/videos/id-174003/",
+      "author": "Amorn_mimi",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2768,7 +2787,9 @@
     "coverr:NTdgOAeY2J",
     "pixabay:93550",
     "pixabay:198886",
-    "pixabay:198893"
+    "pixabay:198893",
+    "pixabay:142528",
+    "pixabay:174003"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2838,7 +2859,7 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 5
+        "onay": 6
       }
     },
     "yayinlar": [
@@ -2866,6 +2887,11 @@
         "gun": "2026-12-30",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "Hasta Hakları Yönetmeliği değişti: Hastanelerde yeni dönem başlıyor"
       }
     ],
     "listeler": [],
@@ -3016,10 +3042,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798433424.4,
-        "ok"
-      ],
-      [
         1798436442.9,
         "ok"
       ],
@@ -3145,6 +3167,10 @@
       ],
       [
         1798605908.2,
+        "ok"
+      ],
+      [
+        1798609190.7,
         "ok"
       ]
     ],
