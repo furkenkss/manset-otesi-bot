@@ -436,16 +436,10 @@
     "https://www.cumhuriyet.com.tr/turkiye/abd-de-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-2569169",
     "https://www.milliyet.com.tr/gundem/kilicdaroglundan-ozele-yanit-bizim-tohumumuz-cumhuriyettir-7833745",
     "https://www.milliyet.com.tr/gundem/kilicdaroglundan-ozele-yanit-bizim-tohumumuz-cumhuriyettir-7833745",
-    "https://www.dunya.com/saglik/hasta-haklari-yonetmeligi-degisti-hastanelerde-yeni-donem-basliyor-haberi-852611"
+    "https://www.dunya.com/saglik/hasta-haklari-yonetmeligi-degisti-hastanelerde-yeni-donem-basliyor-haberi-852611",
+    "https://www.dunya.com/ekonomi/yurt-disindan-telefon-ve-bilgisayar-getirecekler-dikkat-2027-bandrol-ucretleri-belli-oldu-haberi-852616"
   ],
   "today_items": [
-    {
-      "category": "İLGİNÇ",
-      "source": "Diken",
-      "title": "Türkiye'nin en yaşlı zeytin ağacı 1665 yaşında",
-      "sum": "Manisa'nın Kırkağaç ilçesinde bulunan ve 1665 yaşında olduğu belirtilen anıt zeytin ağacı, bu yıl 50 kilo artışla 200 kilo zeytin verdi. Mehmet Adıgüzel'e ait arazide yer alan ağaç, gövdesindeki aşılamalar sayesinde Edremit, Gemlik, Uslu ve",
-      "d": "2026-12-29"
-    },
     {
       "category": "GÜNDEM",
       "source": "TRT Haber",
@@ -581,6 +575,14 @@
       "title": "Hasta Hakları Yönetmeliği değişti: Hastanelerde yeni dönem başlıyor",
       "sum": "Hasta Hakları Yönetmeliği'ndeki değişiklik Resmi Gazete'de yayımlanarak yürürlüğe girdi. Buna göre tüm kamu, özel ve üniversite hastanelerinde Hasta ve Çalışan Hakları İletişim Birimleri oluşturulacak. Hastalar ve sağlık çalışanları şikayet",
       "d": "2026-12-30"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Yurt dışından telefon ve bilgisayar getirecekler dikkat 2027 bandrol ücretleri belli oldu",
+      "title_orig": "Yurt dışından telefon ve bilgisayar getirecekler dikkat! 2027 bandrol ücretleri belli oldu",
+      "sum": "Yurt dışından ticari amaç dışında getirilecek televizyon, radyo ve video gibi görsel veya işitsel yayın alabilen cihazlar için 2027 yılında alınacak maktu ücretler belli oldu. Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı'na göre, mevcut ",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -665,20 +667,20 @@
       "reels": 1,
       "posts": 1,
       "stories": 2,
-      "breaking": 1
+      "breaking": 2
     }
   },
   "last_post_iso": "2026-12-30T08:31:03.642812+03:00",
-  "last_breaking_iso": "2026-12-30T00:58:17.138262+03:00",
+  "last_breaking_iso": "2026-12-30T09:02:14.558421+03:00",
   "last_source": "Dünya",
-  "last_category": "GÜNDEM",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
@@ -770,7 +772,7 @@
     "1230": 1798547462.0839136,
     "breaking-22": 1798495423.173602,
     "1530": 1798558307.4494102,
-    "breaking-06": 1798524125.2654533,
+    "breaking-06": 1798610534.5677874,
     "breaking-08": 1798531325.8964255,
     "breaking-10": 1798538527.5341249,
     "breaking-12": 1798545718.4851425,
@@ -784,14 +786,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798436436.6,
-        "feed"
-      ],
-      [
-        1798437903.6,
-        "story"
-      ],
       [
         1798438050.7,
         "feed"
@@ -1095,6 +1089,10 @@
       [
         1798609173.6,
         "feed"
+      ],
+      [
+        1798610722.9,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1243,13 +1241,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Cumhurbaşkanı Erdoğan: Sağlıkta dünyanın birçok gelişmiş ülkesinden fersah fersah ilerideyiz",
-      "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, Ankara Havalimanı'ndaki 600 Ambulans ve UMKE Araçlarının Sağlık Hizmetine Alım Töreni'nde konuştu. Sağlık hizmetlerinin vatandaşlara tamamen ücretsiz sunulduğunu vurgulayan Erdoğan, 2027 yılında yerli hel",
-      "c": "GÜNDEM",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-28",
       "t": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, 2027 yılı emekli zammı tahminlerini açıkladı",
@@ -1592,6 +1583,13 @@
       "s": "Hasta Hakları Yönetmeliği'ndeki değişiklik Resmi Gazete'de yayımlanarak yürürlüğe girdi. Buna göre tüm kamu, özel ve üniversite hastanelerinde Hasta ve Çalışan Hakları İletişim Birimleri oluşturulacak. Hastalar ve sağlık çalışanları şikayet",
       "c": "GÜNDEM",
       "src": "Dünya"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Yurt dışından telefon ve bilgisayar getirecekler dikkat 2027 bandrol ücretleri belli oldu",
+      "s": "Yurt dışından ticari amaç dışında getirilecek televizyon, radyo ve video gibi görsel veya işitsel yayın alabilen cihazlar için 2027 yılında alınacak maktu ücretler belli oldu. Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı'na göre, mevcut",
+      "c": "EKONOMİ",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1639,7 +1637,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 35,
+      "publish": 40,
       "other": 8
     }
   },
@@ -1875,10 +1873,10 @@
     },
     "2026-12-30": {
       "s:Ekonomim": 1,
-      "g:ekonomi": 2,
+      "g:ekonomi": 3,
       "s:Cumhuriyet": 1,
       "g:muhalif": 1,
-      "s:Dünya": 1
+      "s:Dünya": 2
     }
   },
   "video_specials": {
@@ -2859,7 +2857,7 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 6
+        "onay": 7
       }
     },
     "yayinlar": [
@@ -2892,6 +2890,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "Hasta Hakları Yönetmeliği değişti: Hastanelerde yeni dönem başlıyor"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "story",
+        "baslik": "Yurt dışından telefon ve bilgisayar getirecekler dikkat 2027 bandrol ücretleri belli oldu"
       }
     ],
     "listeler": [],
@@ -2958,11 +2961,6 @@
     "last": "2026-12-24"
   },
   "hikaye_ayna": [
-    [
-      "18458547715120858",
-      "18113816879260325",
-      1798437903.6
-    ],
     [
       "18031902542867578",
       "17908413693674752",
