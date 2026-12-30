@@ -445,16 +445,10 @@
     "https://www.yenisafak.com/video/ekonomi/savunma-sanayisinde-dev-anlasma-aselsan-274-milyon-dolarlik-imzayi-atti-4887182",
     "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-elektrikler-ne-zaman-gelecek-30-aralik-bedas-planli-kesinti-listesi-2569225",
     "https://www.diken.com.tr/motorine-indirim-bekleniyor-guncel-akaryakit-fiyatlari-7/?utm_source=rss&utm_medium=rss&utm_campaign=motorine-indirim-bekleniyor-guncel-akaryakit-fiyatlari-7",
-    "https://www.dunya.com/finans/borsa/borsa-istanbulda-yilbasi-nedeniyle-takas-tarihleri-degisti-haberi-852633"
+    "https://www.dunya.com/finans/borsa/borsa-istanbulda-yilbasi-nedeniyle-takas-tarihleri-degisti-haberi-852633",
+    "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-boyunca-ateskes-onerdi-1757937"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "TRT Haber",
-      "title": "Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık",
-      "sum": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde düzenlenen 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde konuştu. Türkiye'ye nitelikli ve vizyon sahibi bir nesil kazandırdıklarını belirten Erdoğan, savunmada",
-      "d": "2026-12-29"
-    },
     {
       "category": "GÜNDEM",
       "source": "Medyascope",
@@ -592,6 +586,13 @@
       "title": "Borsa İstanbul’da yılbaşı nedeniyle takas tarihleri değişti",
       "sum": "Borsa İstanbul'da yılbaşı tatili dolayısıyla 1 Ocak'ta işlem yapılmayacak. Pay piyasalarında bugün gerçekleştirilen işlemlerin takası 4 Ocak Pazartesi, yarınki işlemlerin takası ise 5 Ocak Salı günü gerçekleştirilecek.",
       "d": "2026-12-30"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "NTV",
+      "title": "Arap Birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi",
+      "sum": "Arap Birliği, bölgedeki kriz ve çatışmalar nedeniyle ramazan ayı boyunca Filistin, Sudan, Yemen, İran ve Körfez bölgesinin yanı sıra Suriye ve Lübnan'ı da kapsayacak bir ateşkes önerdi. Girişim kapsamında 8 Şubat 2027'den itibaren çatışmala",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -674,24 +675,24 @@
     },
     "2026-12-30": {
       "reels": 3,
-      "posts": 3,
+      "posts": 4,
       "stories": 4,
-      "breaking": 3
+      "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-30T11:31:05.294390+03:00",
-  "last_breaking_iso": "2026-12-30T11:01:52.382571+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_post_iso": "2026-12-30T12:02:01.755816+03:00",
+  "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
+  "last_source": "NTV",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "DÜNYA"
   ],
-  "last_music_style": "tech_synth",
+  "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -789,25 +790,12 @@
     "breaking-14": 1798552923.709067,
     "1715": 1798564587.0587313,
     "0730": 1798615899.7083452,
-    "0900": 1798534914.0705225,
+    "0900": 1798621321.765828,
     "1840": 1798569685.1792846,
-    "breaking-09": 1798448445.9803185,
     "breaking-21": 1798581497.1460752
   },
   "account_guard": {
     "log": [
-      [
-        1798447185.2,
-        "feed"
-      ],
-      [
-        1798448733.0,
-        "story"
-      ],
-      [
-        1798448863.4,
-        "feed"
-      ],
       [
         1798449770.7,
         "feed"
@@ -1095,6 +1083,10 @@
       [
         1798619891.8,
         "feed"
+      ],
+      [
+        1798621933.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1127,14 +1119,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798533741.2,
-        "i̇bb kültür a.ş. genel müdür yardımcısı erhan karaal'ın kaçırılması davasında ikinci duruşma görüldü"
-      ],
-      [
-        1798535413.3,
-        "aso başkanı seyit ardıç sanayicilerin finansman ve üretim maliyeti sorunlarına karşı acil önlem çağrısı yaptı"
-      ],
       [
         1798538109.5,
         "boşanma sürecinde ortaya çıkan sağlık belgesi aym'ye taşındı: hak ihlali kararı geldi"
@@ -1210,16 +1194,20 @@
       [
         1798619891.8,
         "borsa i̇stanbul’da yılbaşı nedeniyle takas tarihleri değişti"
+      ],
+      [
+        1798621933.5,
+        "arap birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1239,13 +1227,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Cumhurbaşkanı adayı Lisnard'dan Fransa'daki MHP bağlantılı ülkücü etkinliğe tepki",
-      "s": "Fransa'da 2027 cumhurbaşkanlığı seçimlerinde aday olan Cannes Belediye Başkanı David Lisnard, Gagny kentinde düzenlenen \"Kültür ve Ülkü Şöleni\" adlı etkinliğe tepki gösterdi. Lisnard, 27 Aralık'ta yaptığı paylaşımda, MHP ile bağlantılı oldu",
-      "c": "DÜNYA",
-      "src": "Euronews Türkçe"
-    },
     {
       "d": "2026-12-28",
       "t": "Otel saunasında korkutan yangın: 1 kişi yaralandı",
@@ -1588,6 +1569,13 @@
       "s": "Borsa İstanbul'da yılbaşı tatili dolayısıyla 1 Ocak'ta işlem yapılmayacak. Pay piyasalarında bugün gerçekleştirilen işlemlerin takası 4 Ocak Pazartesi, yarınki işlemlerin takası ise 5 Ocak Salı günü gerçekleştirilecek.",
       "c": "EKONOMİ",
       "src": "Dünya"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Arap Birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi",
+      "s": "Arap Birliği, bölgedeki kriz ve çatışmalar nedeniyle ramazan ayı boyunca Filistin, Sudan, Yemen, İran ve Körfez bölgesinin yanı sıra Suriye ve Lübnan'ı da kapsayacak bir ateşkes önerdi. Girişim kapsamında 8 Şubat 2027'den itibaren çatışmala",
+      "c": "DÜNYA",
+      "src": "NTV"
     }
   ],
   "meta_api_calls": {
@@ -1635,7 +1623,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 73,
+      "publish": 78,
       "other": 10
     }
   },
@@ -1876,10 +1864,11 @@
       "g:muhalif": 2,
       "s:Dünya": 3,
       "s:Hürriyet": 1,
-      "g:ana akım": 1,
+      "g:ana akım": 2,
       "s:Yeni Şafak": 1,
       "g:hükümete yakın": 1,
-      "s:Diken": 1
+      "s:Diken": 1,
+      "s:NTV": 1
     }
   },
   "video_specials": {
@@ -2871,8 +2860,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 14,
-        "ikinci": 5,
+        "onay": 15,
+        "ikinci": 6,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -2949,6 +2938,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "Borsa İstanbul’da yılbaşı nedeniyle takas tarihleri değişti"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "Arap Birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi"
       }
     ],
     "listeler": [],
@@ -2983,14 +2977,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798533777.4,
-        "2173030179985500"
-      ],
-      [
-        1798535451.8,
-        "1499379092382225"
-      ],
-      [
         1798538149.1,
         "1221815153617216"
       ],
@@ -3005,6 +2991,10 @@
       [
         1798619936.1,
         "3805767699580236"
+      ],
+      [
+        1798621972.7,
+        "4159213560875849"
       ]
     ]
   },
@@ -3015,11 +3005,6 @@
     "last": "2026-12-24"
   },
   "hikaye_ayna": [
-    [
-      "17947318089406469",
-      "18199900414397659",
-      1798448733.0
-    ],
     [
       "18505370434106389",
       "18064781510560739",
@@ -3088,10 +3073,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798447222.6,
-        "ok"
-      ],
       [
         1798449802.8,
         "ok"
@@ -3214,6 +3195,10 @@
       ],
       [
         1798619943.7,
+        "ok"
+      ],
+      [
+        1798621979.8,
         "ok"
       ]
     ],
