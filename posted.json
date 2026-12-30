@@ -438,16 +438,10 @@
     "https://www.milliyet.com.tr/gundem/kilicdaroglundan-ozele-yanit-bizim-tohumumuz-cumhuriyettir-7833745",
     "https://www.dunya.com/saglik/hasta-haklari-yonetmeligi-degisti-hastanelerde-yeni-donem-basliyor-haberi-852611",
     "https://www.dunya.com/ekonomi/yurt-disindan-telefon-ve-bilgisayar-getirecekler-dikkat-2027-bandrol-ucretleri-belli-oldu-haberi-852616",
-    "https://www.hurriyet.com.tr/gundem/hakkaride-yamactan-kopan-kaya-kamyonete-isabet-etti-5-kisi-yaralandi-43431387"
+    "https://www.hurriyet.com.tr/gundem/hakkaride-yamactan-kopan-kaya-kamyonete-isabet-etti-5-kisi-yaralandi-43431387",
+    "https://www.ekonomim.com/finans/kripto-para/bitcoinde-kritik-esik-glassnode-yukselis-icin-51-bin-dolari-isaret-etti-haberi-940656"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "ShiftDelete",
-      "title": "PS Plus'tan Ocak 2027'de 6 oyun kaldırılıyor",
-      "sum": "Resident Evil Village ve Like a Dragon: Infinite Wealth oyunları PS Plus Oyun Kataloğu'ndan ayrılıyor. Ekstra ve Premium abonelerin bu oyunları oynamak için yaklaşık üç haftası bulunuyor.",
-      "d": "2026-12-29"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -584,6 +578,13 @@
       "title": "Hakkari’de yamaçtan kopan kaya kamyonete isabet etti: 5 kişi yaralandı",
       "sum": "Hakkari-Yüksekova kara yolu Gündoğdu Mağarası yakınlarında yamaçtan kopan kaya parçasının seyir halindeki kamyonetin üzerine düşmesi sonucu 5 kişi yaralandı. Sürücü Ziya Kahraman ile araçta bulunan Arzu Kahraman, Rüveyda Kahraman, Ayten Atl",
       "d": "2026-12-30"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Bitcoin'de kritik eşik: Glassnode yükseliş için 51 bin doları işaret etti",
+      "sum": "Kripto para analiz şirketi Glassnode, Bitcoin'de yükselişin kalıcı olması için 51 bin doların üzerinde istikrarlı kapanışlar görülmesi ve piyasaya yeni sermaye girişlerinin hızlanması gerektiğine dikkat çekti. Bitcoin'in 48 bin doların üzer",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -666,22 +667,22 @@
     },
     "2026-12-30": {
       "reels": 2,
-      "posts": 2,
+      "posts": 3,
       "stories": 3,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-30T10:01:53.107621+03:00",
+  "last_post_iso": "2026-12-30T10:31:39.702764+03:00",
   "last_breaking_iso": "2026-12-30T09:02:14.558421+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -780,7 +781,7 @@
     "breaking-12": 1798545718.4851425,
     "breaking-14": 1798552923.709067,
     "1715": 1798564587.0587313,
-    "0730": 1798529532.3993034,
+    "0730": 1798615899.7083452,
     "0900": 1798534914.0705225,
     "1840": 1798569685.1792846,
     "breaking-09": 1798448445.9803185,
@@ -788,10 +789,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798442249.0,
-        "feed"
-      ],
       [
         1798443886.7,
         "feed"
@@ -1087,6 +1084,10 @@
       [
         1798614722.0,
         "feed"
+      ],
+      [
+        1798616406.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1202,16 +1203,20 @@
       [
         1798614722.0,
         "hakkari’de yamaçtan kopan kaya kamyonete isabet etti: 5 kişi yaralandı"
+      ],
+      [
+        1798616406.9,
+        "bitcoin'de kritik eşik: glassnode yükseliş için 51 bin doları işaret etti"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1231,13 +1236,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Ege Denizi - [173.73 km] Datça (Muğla): 4,6 büyüklüğünde deprem",
-      "s": "Ege Denizi - [173.73 km] Datça (Muğla) deprem büyüklük 4,6 AFAD",
-      "c": "GÜNDEM",
-      "src": "AFAD"
-    },
     {
       "d": "2026-12-28",
       "t": "Oyuncaktaki ses kayıt cihazı kreşteki eziyeti ortaya çıkardı: 5 sanığa hapis",
@@ -1580,6 +1578,13 @@
       "s": "Hakkari-Yüksekova kara yolu Gündoğdu Mağarası yakınlarında yamaçtan kopan kaya parçasının seyir halindeki kamyonetin üzerine düşmesi sonucu 5 kişi yaralandı. Sürücü Ziya Kahraman ile araçta bulunan Arzu Kahraman, Rüveyda Kahraman, Ayten Atl",
       "c": "GÜNDEM",
       "src": "Hürriyet"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Bitcoin'de kritik eşik: Glassnode yükseliş için 51 bin doları işaret etti",
+      "s": "Kripto para analiz şirketi Glassnode, Bitcoin'de yükselişin kalıcı olması için 51 bin doların üzerinde istikrarlı kapanışlar görülmesi ve piyasaya yeni sermaye girişlerinin hızlanması gerektiğine dikkat çekti. Bitcoin'in 48 bin doların üzer",
+      "c": "EKONOMİ",
+      "src": "Ekonomim"
     }
   ],
   "meta_api_calls": {
@@ -1627,7 +1632,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 53,
+      "publish": 58,
       "other": 9
     }
   },
@@ -1862,8 +1867,8 @@
       "s:Webrazzi": 1
     },
     "2026-12-30": {
-      "s:Ekonomim": 1,
-      "g:ekonomi": 3,
+      "s:Ekonomim": 2,
+      "g:ekonomi": 4,
       "s:Cumhuriyet": 1,
       "g:muhalif": 1,
       "s:Dünya": 2,
@@ -2698,6 +2703,16 @@
       "author": "Amorn_mimi",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-30T07:40:14Z",
+      "context": "Bitcoin'de kritik eşik: Glassnode yükseliş için 51 bin doları işaret etti",
+      "provider": "pixabay",
+      "id": "130213",
+      "page_url": "https://pixabay.com/videos/id-130213/",
+      "author": "Amorn_mimi",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2779,7 +2794,8 @@
     "pixabay:198886",
     "pixabay:198893",
     "pixabay:142528",
-    "pixabay:174003"
+    "pixabay:174003",
+    "pixabay:130213"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2849,7 +2865,7 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 10
+        "onay": 11
       }
     },
     "yayinlar": [
@@ -2902,6 +2918,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "Hakkari’de yamaçtan kopan kaya kamyonete isabet etti: 5 kişi yaralandı"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "Bitcoin'de kritik eşik: Glassnode yükseliş için 51 bin doları işaret etti"
       }
     ],
     "listeler": [],
@@ -3047,10 +3068,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798442264.2,
-        "ok"
-      ],
-      [
         1798447222.6,
         "ok"
       ],
@@ -3168,6 +3185,10 @@
       ],
       [
         1798614750.6,
+        "ok"
+      ],
+      [
+        1798616422.5,
         "ok"
       ]
     ],
