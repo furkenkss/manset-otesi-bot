@@ -451,17 +451,10 @@
     "https://www.yenisafak.com/galeri/gundem/16-yasindaki-erzurumlu-lise-ogrencisi-ayda-10-bin-dolar-kazaniyor-175-ulkeye-satti-4887223",
     "https://tr.euronews.com/2026/12/30/tdk-acikladi-2026-yilinin-kelimesi-gerceklik-secildi",
     "https://www.yenisafak.com/gundem/kayikta-olu-bulunmustu-6-kisi-gozaltina-alindi-4887236",
-    "https://www.cumhuriyet.com.tr/turkiye/ibb-yoneticisi-erhan-karaal-in-kacirilmasi-davasinda-9-sanik-tahliye-edildi-2569254"
+    "https://www.cumhuriyet.com.tr/turkiye/ibb-yoneticisi-erhan-karaal-in-kacirilmasi-davasinda-9-sanik-tahliye-edildi-2569254",
+    "https://www.hurriyet.com.tr/gundem/5-yasindaki-cocuk-influenza-enfeksiyonu-sonrasi-hayatini-kaybetti-43431930"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Tunç, kırmızı et sektöründe fiyatların kontrolsüz şekilde artmasının piyasa dengesini bozabileceğini belirtti",
-      "sum": "Kırmızı et sektöründe üretim döngüsünün uzun ve girdi maliyetlerinin yüksek olduğunu belirten Tunç, fiyatlarla ilgili açıklamaların üretim kararlarını doğrudan etkilediğini söyledi. Üreticinin emeğinin karşılığını almasının önemli olduğunu ",
-      "d": "2026-12-29",
-      "seri": true
-    },
     {
       "category": "DÜNYA",
       "source": "Cumhuriyet",
@@ -598,6 +591,13 @@
       "title": "İBB yöneticisi Erhan Karaal’ın kaçırılması davasında 9 sanık tahliye edildi",
       "sum": "İstanbul Büyükşehir Belediyesi Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılmasına ilişkin davada ara karar açıklandı. Anadolu 14’üncü Ağır Ceza Mahkemesi'nde görülen üçüncü duruşmada, tutuklu 9 sanığın tahliyesine karar verili",
       "d": "2026-12-30"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "5 yaşındaki çocuk influenza enfeksiyonu sonrası hayatını kaybetti",
+      "sum": "Afyon'un Bolvadin ilçesinde yaşayan 5 yaşındaki anaokulu öğrencisi Ecrin Nur Alaca, yüksek ateş ve boğaz ağrısı şikayetiyle hastaneye kaldırıldı. Durumu ağırlaşınca sevk edildiği Eskişehir Osmangazi Üniversitesi Tıp Fakültesi Hastanesi'nde ",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -679,25 +679,25 @@
       "breaking": 4
     },
     "2026-12-30": {
-      "reels": 4,
+      "reels": 5,
       "posts": 5,
       "stories": 6,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-30T14:02:03.880408+03:00",
+  "last_post_iso": "2026-12-30T14:15:51.857024+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Cumhuriyet",
+  "last_source": "Hürriyet",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "DÜNYA",
     "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
+    "GÜNDEM",
     "GÜNDEM"
   ],
-  "last_music_style": "world_ambient",
+  "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -763,7 +763,7 @@
     "0620": 1798611684.0557694,
     "1045": 1798627581.638505,
     "1100": 1798628523.8896341,
-    "1115": 1798542964.0246308,
+    "1115": 1798629351.8666353,
     "1145": 1798544802.7760413,
     "0437": 1798605471.19318,
     "1300": 1798549327.1551032,
@@ -801,14 +801,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798456327.9,
-        "feed"
-      ],
-      [
-        1798457067.6,
-        "feed"
-      ],
       [
         1798458834.9,
         "story"
@@ -1092,6 +1084,10 @@
       [
         1798629070.5,
         "feed"
+      ],
+      [
+        1798629875.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1203,6 +1199,10 @@
       [
         1798629070.5,
         "i̇bb yöneticisi erhan karaal’ın kaçırılması davasında 9 sanık tahliye edildi"
+      ],
+      [
+        1798629875.5,
+        "5 yaşındaki çocuk influenza enfeksiyonu sonrası hayatını kaybetti"
       ]
     ],
     "recent_variants": {
@@ -1232,13 +1232,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Borsa günü düşüşle kapattı",
-      "s": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,27 değer kaybederek 11.043,34 puandan tamamladı.",
-      "c": "EKONOMİ",
-      "src": "Ekonomim"
-    },
     {
       "d": "2026-12-28",
       "t": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
@@ -1581,6 +1574,13 @@
       "s": "İstanbul Büyükşehir Belediyesi Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılmasına ilişkin davada ara karar açıklandı. Anadolu 14’üncü Ağır Ceza Mahkemesi'nde görülen üçüncü duruşmada, tutuklu 9 sanığın tahliyesine karar verili",
       "c": "GÜNDEM",
       "src": "Cumhuriyet"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "5 yaşındaki çocuk influenza enfeksiyonu sonrası hayatını kaybetti",
+      "s": "Afyon'un Bolvadin ilçesinde yaşayan 5 yaşındaki anaokulu öğrencisi Ecrin Nur Alaca, yüksek ateş ve boğaz ağrısı şikayetiyle hastaneye kaldırıldı. Durumu ağırlaşınca sevk edildiği Eskişehir Osmangazi Üniversitesi Tıp Fakültesi Hastanesi'nde",
+      "c": "GÜNDEM",
+      "src": "Hürriyet"
     }
   ],
   "meta_api_calls": {
@@ -1628,7 +1628,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 99,
+      "publish": 104,
       "other": 12
     }
   },
@@ -1868,8 +1868,8 @@
       "s:Cumhuriyet": 2,
       "g:muhalif": 3,
       "s:Dünya": 3,
-      "s:Hürriyet": 1,
-      "g:ana akım": 4,
+      "s:Hürriyet": 2,
+      "g:ana akım": 5,
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
       "s:Diken": 1,
@@ -2867,8 +2867,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 19,
-        "ikinci": 10,
+        "onay": 20,
+        "ikinci": 11,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -2970,6 +2970,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "İBB yöneticisi Erhan Karaal’ın kaçırılması davasında 9 sanık tahliye edildi"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "5 yaşındaki çocuk influenza enfeksiyonu sonrası hayatını kaybetti"
       }
     ],
     "listeler": [],
@@ -3022,6 +3027,10 @@
       [
         1798629111.3,
         "1697635655488196"
+      ],
+      [
+        1798629911.3,
+        "1515609178307044"
       ]
     ]
   },
@@ -3100,10 +3109,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798457072.6,
-        "ok"
-      ],
       [
         1798465235.2,
         "ok"
