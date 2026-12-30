@@ -442,16 +442,11 @@
     "https://www.ekonomim.com/finans/kripto-para/bitcoinde-kritik-esik-glassnode-yukselis-icin-51-bin-dolari-isaret-etti-haberi-940656",
     "https://www.yenisafak.com/video/gundem/chpli-sevigenden-ozelin-bozuk-tohum-sozlerine-cok-sert-tepki-bu-millet-gordugu-zaman-yuzune-tukursun-4887183",
     "https://www.yenisafak.com/gundem/o-il-icin-deprem-olmaz-algisi-coktu-7-ve-uzeri-deprem-potansiyeli-var-4887184",
-    "https://www.yenisafak.com/video/ekonomi/savunma-sanayisinde-dev-anlasma-aselsan-274-milyon-dolarlik-imzayi-atti-4887182"
+    "https://www.yenisafak.com/video/ekonomi/savunma-sanayisinde-dev-anlasma-aselsan-274-milyon-dolarlik-imzayi-atti-4887182",
+    "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-elektrikler-ne-zaman-gelecek-30-aralik-bedas-planli-kesinti-listesi-2569225",
+    "https://www.diken.com.tr/motorine-indirim-bekleniyor-guncel-akaryakit-fiyatlari-7/?utm_source=rss&utm_medium=rss&utm_campaign=motorine-indirim-bekleniyor-guncel-akaryakit-fiyatlari-7"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Sabah",
-      "title": "BDDK açıkladı: Bankacılık sektörünün kârı 963 milyar TL oldu",
-      "sum": "Bankacılık Düzenleme ve Denetleme Kurumu verilerine göre, Türkiye'deki bankacılık sektörünün toplam net kârı ocak-kasım döneminde geçen yılın aynı dönemine göre yüzde 14,3 artarak 963 milyar TL'ye yükseldi. Sektörün toplam kredi hacmi 29,7 ",
-      "d": "2026-12-29"
-    },
     {
       "category": "GÜNDEM",
       "source": "Ekonomim",
@@ -588,6 +583,14 @@
       "title": "Savunma sanayisinde dev anlaşma: ASELSAN 274 milyon dolarlık imzayı attı",
       "sum": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274 milyon 390 bin dolar değerinde yeni bir sözleşme imzalandı. Anlaşma kapsamında farklı tiplerde güdümlü mühimmatların tedariki gerçekleştirilecek.",
       "d": "2026-12-30"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Diken",
+      "title": "İddia: Motorine indirim bekleniyor: Güncel akaryakıt fiyatları",
+      "title_orig": "Motorine indirim bekleniyor: Güncel akaryakıt fiyatları",
+      "sum": "Motorine bu gece yarısı 3 lira 26 kuruş indirim beklenmesi bekleniyor. Hazine ve Maliye Bakanlığı'nın yıl başında otomatik zamlanan akaryakıt özel tüketim vergisini artırmamayı planladığı bildirildi. Brent petrol fiyatı ise 88,22 dolar sevi",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -671,21 +674,21 @@
     "2026-12-30": {
       "reels": 2,
       "posts": 3,
-      "stories": 3,
+      "stories": 4,
       "breaking": 3
     }
   },
   "last_post_iso": "2026-12-30T10:31:39.702764+03:00",
   "last_breaking_iso": "2026-12-30T11:01:52.382571+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "Diken",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -768,7 +771,7 @@
     "0700": 1798614113.554361,
     "1700": 1798563723.9522777,
     "1745": 1798566362.022778,
-    "0815": 1798532186.6150603,
+    "0815": 1798618579.6556888,
     "breaking-18": 1798567314.680806,
     "0830": 1798533079.6765406,
     "1815": 1798568229.0660992,
@@ -792,10 +795,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798446099.1,
-        "story"
-      ],
       [
         1798447185.2,
         "feed"
@@ -1087,6 +1086,10 @@
       [
         1798618107.7,
         "story"
+      ],
+      [
+        1798619135.0,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1097,8 +1100,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798614113.1,
-      "usage": 38,
+      "ts": 1798618579.5,
+      "usage": 37,
       "total": 100
     },
     "feed_pauses": [
@@ -1235,13 +1238,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Yılmaz başkanlığında toplandı",
-      "s": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında Cumhurbaşkanlığı Külliyesi'nde yılın son toplantısını gerçekleştirdi. Toplantının ardından yapılan açıklamada, küresel ekonomideki zorluklara ve jeopolitik ge",
-      "c": "EKONOMİ",
-      "src": "Anadolu Ajansı"
-    },
     {
       "d": "2026-12-28",
       "t": "Kontrolden çıkan kentsel dönüşüm: Bina E-5'e çöktü",
@@ -1584,6 +1580,13 @@
       "s": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274 milyon 390 bin dolar değerinde yeni bir sözleşme imzalandı. Anlaşma kapsamında farklı tiplerde güdümlü mühimmatların tedariki gerçekleştirilecek.",
       "c": "EKONOMİ",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "İddia: Motorine indirim bekleniyor: Güncel akaryakıt fiyatları",
+      "s": "Motorine bu gece yarısı 3 lira 26 kuruş indirim beklenmesi bekleniyor. Hazine ve Maliye Bakanlığı'nın yıl başında otomatik zamlanan akaryakıt özel tüketim vergisini artırmamayı planladığı bildirildi. Brent petrol fiyatı ise 88,22 dolar sevi",
+      "c": "GÜNDEM",
+      "src": "Diken"
     }
   ],
   "meta_api_calls": {
@@ -1631,8 +1634,8 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 63,
-      "other": 9
+      "publish": 68,
+      "other": 10
     }
   },
   "original_content": {
@@ -1869,12 +1872,13 @@
       "s:Ekonomim": 2,
       "g:ekonomi": 4,
       "s:Cumhuriyet": 1,
-      "g:muhalif": 1,
+      "g:muhalif": 2,
       "s:Dünya": 2,
       "s:Hürriyet": 1,
       "g:ana akım": 1,
       "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1
+      "g:hükümete yakın": 1,
+      "s:Diken": 1
     }
   },
   "video_specials": {
@@ -2866,9 +2870,9 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 12,
-        "ikinci": 3,
-        "engel": 2,
+        "onay": 13,
+        "ikinci": 4,
+        "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
         }
@@ -2934,6 +2938,11 @@
         "gun": "2026-12-30",
         "grup": "story",
         "baslik": "Savunma sanayisinde dev anlaşma: ASELSAN 274 milyon dolarlık imzayı attı"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "story",
+        "baslik": "İddia: Motorine indirim bekleniyor: Güncel akaryakıt fiyatları"
       }
     ],
     "listeler": [],
