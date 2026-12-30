@@ -447,17 +447,10 @@
     "https://www.diken.com.tr/motorine-indirim-bekleniyor-guncel-akaryakit-fiyatlari-7/?utm_source=rss&utm_medium=rss&utm_campaign=motorine-indirim-bekleniyor-guncel-akaryakit-fiyatlari-7",
     "https://www.dunya.com/finans/borsa/borsa-istanbulda-yilbasi-nedeniyle-takas-tarihleri-degisti-haberi-852633",
     "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-boyunca-ateskes-onerdi-1757937",
-    "https://www.cnnturk.com/teknoloji/iphone-air-2nin-satis-beklentisi-dusuk-3517229"
+    "https://www.cnnturk.com/teknoloji/iphone-air-2nin-satis-beklentisi-dusuk-3517229",
+    "https://www.yenisafak.com/galeri/gundem/16-yasindaki-erzurumlu-lise-ogrencisi-ayda-10-bin-dolar-kazaniyor-175-ulkeye-satti-4887223"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Ticaret Bakanı Ömer Bolat, AB'nin Made in EU politikası için sektör temsilcileriyle görüştü",
-      "title_orig": "Bakan Bolat'tan Made in EU hamlesi: Sektör temsilcileriyle kritik toplantı",
-      "sum": "Görüşmede Türkiye'nin haklarının korunması için atılacak adımlar değerlendirildi.",
-      "d": "2026-12-29"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -595,6 +588,13 @@
       "title_orig": "iPhone Air 2’nin satış beklentisi düşük",
       "sum": "Apple'ın önündeki bahar aylarında standart iPhone 18 ile birlikte iPhone Air 2 modelini resmen tanıtması bekleniyor. Sızıntı kaynağı Fixed Focus Digital'ın aktardığına göre Apple'ın eylül 2027'ye kadar uzanan sevkiyat planında standart iPho",
       "d": "2026-12-30"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "16 yaşındaki Erzurumlu lise öğrencisi ayda 10 bin dolar kazanıyor: 175 ülkeye sattı",
+      "sum": "Erzurum'da yaşayan 16 yaşındaki lise öğrencisi İzzet Kadir Karataş, geliştirdiği oyun ve uygulamaları 6 kıtada 175'ten fazla ülkeye ulaştırarak aylık yaklaşık 10 bin dolar gelir elde ediyor. 10 yaşında çevrim içi yazılım kursu alarak bu ala",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -676,25 +676,25 @@
       "breaking": 4
     },
     "2026-12-30": {
-      "reels": 3,
+      "reels": 4,
       "posts": 4,
       "stories": 5,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-30T12:02:01.755816+03:00",
+  "last_post_iso": "2026-12-30T12:45:47.922044+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "CNN Türk",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "world_ambient",
+  "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -780,7 +780,7 @@
     "0830": 1798619465.3026414,
     "1815": 1798568229.0660992,
     "0930": 1798623103.9060411,
-    "0945": 1798537551.991075,
+    "0945": 1798623947.926965,
     "breaking-20": 1798574520.1353955,
     "1230": 1798547462.0839136,
     "breaking-22": 1798495423.173602,
@@ -798,10 +798,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798450998.3,
-        "story"
-      ],
       [
         1798451912.8,
         "feed"
@@ -1089,6 +1085,10 @@
       [
         1798623463.5,
         "story"
+      ],
+      [
+        1798624503.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1200,16 +1200,20 @@
       [
         1798621933.5,
         "arap birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi"
+      ],
+      [
+        1798624503.8,
+        "16 yaşındaki erzurumlu lise öğrencisi ayda 10 bin dolar kazanıyor: 175 ülkeye sattı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1229,13 +1233,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk",
-      "s": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"KOSGEB'in girişimcilik destekleri kapsamında AK Parti iktidarları döneminde 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk.\" dedi.",
-      "c": "EKONOMİ",
-      "src": "Anadolu Ajansı"
-    },
     {
       "d": "2026-12-28",
       "t": "Türkiye'nin yerli haberleşme uydusu Türksat 6A görevinde iki yılı geride bıraktı",
@@ -1578,6 +1575,13 @@
       "s": "Apple'ın önündeki bahar aylarında standart iPhone 18 ile birlikte iPhone Air 2 modelini resmen tanıtması bekleniyor. Sızıntı kaynağı Fixed Focus Digital'ın aktardığına göre Apple'ın eylül 2027'ye kadar uzanan sevkiyat planında standart iPho",
       "c": "TEKNOLOJİ",
       "src": "CNN Türk"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "16 yaşındaki Erzurumlu lise öğrencisi ayda 10 bin dolar kazanıyor: 175 ülkeye sattı",
+      "s": "Erzurum'da yaşayan 16 yaşındaki lise öğrencisi İzzet Kadir Karataş, geliştirdiği oyun ve uygulamaları 6 kıtada 175'ten fazla ülkeye ulaştırarak aylık yaklaşık 10 bin dolar gelir elde ediyor. 10 yaşında çevrim içi yazılım kursu alarak bu ala",
+      "c": "GÜNDEM",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1625,7 +1629,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 83,
+      "publish": 89,
       "other": 11
     }
   },
@@ -1867,8 +1871,8 @@
       "s:Dünya": 3,
       "s:Hürriyet": 1,
       "g:ana akım": 3,
-      "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1,
+      "s:Yeni Şafak": 2,
+      "g:hükümete yakın": 2,
       "s:Diken": 1,
       "s:NTV": 1,
       "s:CNN Türk": 1
@@ -2863,8 +2867,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 16,
-        "ikinci": 7,
+        "onay": 17,
+        "ikinci": 8,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -2951,6 +2955,11 @@
         "gun": "2026-12-30",
         "grup": "story",
         "baslik": "İddia: iPhone Air 2’nin satış beklentisi düşük"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "16 yaşındaki Erzurumlu lise öğrencisi ayda 10 bin dolar kazanıyor: 175 ülkeye sattı"
       }
     ],
     "listeler": [],
@@ -3003,6 +3012,10 @@
       [
         1798621972.7,
         "4159213560875849"
+      ],
+      [
+        1798624539.2,
+        "2787657445013043"
       ]
     ]
   },
@@ -3081,10 +3094,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798449802.8,
-        "ok"
-      ],
       [
         1798457072.6,
         "ok"
@@ -3207,6 +3216,10 @@
       ],
       [
         1798621979.8,
+        "ok"
+      ],
+      [
+        1798624546.5,
         "ok"
       ]
     ],
