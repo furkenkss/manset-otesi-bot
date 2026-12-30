@@ -1105,6 +1105,10 @@
       [
         1798653184.8,
         "feed"
+      ],
+      [
+        1798654502.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1137,10 +1141,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798566835.9,
-        "i̇ran’dan çarpıcı abd değerlendirmesi. “küba'ya i̇ran savaşının çıkmazından kurtulmak için saldırdı”"
-      ],
       [
         1798571656.5,
         "emeklinin ocak zammı için formül netleşti: maaşlara kuruşu kuruşuna zam hesabı yapıldı"
@@ -1220,6 +1220,10 @@
       [
         1798653184.8,
         "1. hizmet üretici fiyatları kasım 2026'da yıllık yüzde 35,11 arttı. ulaştırma ve depolama hizmetleri yüzde 43,95 ile yıllık fiyat artışının en yüksek olduğu sek"
+      ],
+      [
+        1798654502.2,
+        "kar tatili, 31 aralık perşembe: kars"
       ]
     ],
     "recent_variants": {
@@ -1645,8 +1649,8 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 171,
-      "other": 18
+      "publish": 176,
+      "other": 19
     }
   },
   "original_content": {
@@ -2988,8 +2992,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 32,
-        "ikinci": 23,
+        "onay": 33,
+        "ikinci": 24,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -3156,6 +3160,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "1. Hizmet üretici fiyatları Kasım 2026'da yıllık yüzde 35,11 arttı. Ulaştırma ve depolama hizmetleri yüzde 43,95 ile yıllık fiyat artışının "
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "Kar tatili, 31 Aralık Perşembe: Kars"
       }
     ],
     "listeler": [],
@@ -3290,10 +3299,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798480554.7,
-        "ok"
-      ],
       [
         1798519840.4,
         "ok"
@@ -3446,5 +3451,19 @@
   },
   "son_basvuru": {
     "havuz": []
+  },
+  "kar_tatili": {
+    "deneme": {
+      "12-31:Kars": 1
+    },
+    "ilan": {
+      "2026-12-31": {
+        "Kars": []
+      }
+    },
+    "video": {
+      "2026-12-30": 1
+    },
+    "son": 1798654402.310809
   }
 }
