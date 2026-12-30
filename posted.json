@@ -448,16 +448,10 @@
     "https://www.dunya.com/finans/borsa/borsa-istanbulda-yilbasi-nedeniyle-takas-tarihleri-degisti-haberi-852633",
     "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-boyunca-ateskes-onerdi-1757937",
     "https://www.cnnturk.com/teknoloji/iphone-air-2nin-satis-beklentisi-dusuk-3517229",
-    "https://www.yenisafak.com/galeri/gundem/16-yasindaki-erzurumlu-lise-ogrencisi-ayda-10-bin-dolar-kazaniyor-175-ulkeye-satti-4887223"
+    "https://www.yenisafak.com/galeri/gundem/16-yasindaki-erzurumlu-lise-ogrencisi-ayda-10-bin-dolar-kazaniyor-175-ulkeye-satti-4887223",
+    "https://tr.euronews.com/2026/12/30/tdk-acikladi-2026-yilinin-kelimesi-gerceklik-secildi"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Konya'da 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı",
-      "sum": "Konya'da 21 Aralık'ta 6 katlı Talha Apartmanı'nın kısmen çökmesi sonucu 3 kişi yaşamını yitirmiş, 10 kişi yaralanmıştı. Olayla ilgili yürütülen soruşturma kapsamında şantiye şefi Ramazan Ç. ve fenni mesul Mevlüt P'nin de aralarında bulunduğ",
-      "d": "2026-12-29"
-    },
     {
       "category": "EKONOMİ",
       "source": "TRT Haber",
@@ -595,6 +589,13 @@
       "title": "16 yaşındaki Erzurumlu lise öğrencisi ayda 10 bin dolar kazanıyor: 175 ülkeye sattı",
       "sum": "Erzurum'da yaşayan 16 yaşındaki lise öğrencisi İzzet Kadir Karataş, geliştirdiği oyun ve uygulamaları 6 kıtada 175'ten fazla ülkeye ulaştırarak aylık yaklaşık 10 bin dolar gelir elde ediyor. 10 yaşında çevrim içi yazılım kursu alarak bu ala",
       "d": "2026-12-30"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Euronews Türkçe",
+      "title": "TDK açıkladı: 2026 yılının kelimesi 'gerçeklik' seçildi",
+      "sum": "TDK ve Ankara Üniversitesi iş birliğiyle düzenlenen halk oylamasında “erdem”, “güven”, “merhamet” ve “umut” kelimelerini geride bırakan “gerçeklik”, 2026 yılının kelimesi seçildi.",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -678,21 +679,21 @@
     "2026-12-30": {
       "reels": 4,
       "posts": 4,
-      "stories": 5,
+      "stories": 6,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-30T12:45:47.922044+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Euronews Türkçe",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -758,7 +759,7 @@
     "2105": 1798578373.9483511,
     "breaking-04": 1798603315.6931903,
     "0620": 1798611684.0557694,
-    "1045": 1798541196.1425004,
+    "1045": 1798627581.638505,
     "1100": 1798542111.9375975,
     "1115": 1798542964.0246308,
     "1145": 1798544802.7760413,
@@ -798,10 +799,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798455358.8,
-        "story"
-      ],
       [
         1798456327.9,
         "feed"
@@ -1085,6 +1082,10 @@
       [
         1798624503.8,
         "feed"
+      ],
+      [
+        1798628224.9,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1095,8 +1096,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798623103.7,
-      "usage": 37,
+      "ts": 1798627581.3,
+      "usage": 36,
       "total": 100
     },
     "feed_pauses": [
@@ -1229,13 +1230,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Türkiye'nin yerli haberleşme uydusu Türksat 6A görevinde iki yılı geride bıraktı",
-      "s": "Türkiye'nin ilk yerli ve millî haberleşme uydusu Türksat 6A, görev yörüngesindeki ikinci yılını tamamladı. Yüzde 80'in üzerinde yerlilik oranıyla üretilen uydu, bu sürede Dünya çevresinde 732 tur attı. Ulaştırma ve Altyapı Bakanı Abdulkadir",
-      "c": "TEKNOLOJİ",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-28",
       "t": "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı",
@@ -1578,6 +1572,13 @@
       "s": "Erzurum'da yaşayan 16 yaşındaki lise öğrencisi İzzet Kadir Karataş, geliştirdiği oyun ve uygulamaları 6 kıtada 175'ten fazla ülkeye ulaştırarak aylık yaklaşık 10 bin dolar gelir elde ediyor. 10 yaşında çevrim içi yazılım kursu alarak bu ala",
       "c": "GÜNDEM",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "TDK açıkladı: 2026 yılının kelimesi 'gerçeklik' seçildi",
+      "s": "TDK ve Ankara Üniversitesi iş birliğiyle düzenlenen halk oylamasında “erdem”, “güven”, “merhamet” ve “umut” kelimelerini geride bırakan “gerçeklik”, 2026 yılının kelimesi seçildi.",
+      "c": "DÜNYA",
+      "src": "Euronews Türkçe"
     }
   ],
   "meta_api_calls": {
@@ -1625,8 +1626,8 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 89,
-      "other": 11
+      "publish": 94,
+      "other": 12
     }
   },
   "original_content": {
@@ -1866,12 +1867,13 @@
       "g:muhalif": 2,
       "s:Dünya": 3,
       "s:Hürriyet": 1,
-      "g:ana akım": 3,
+      "g:ana akım": 4,
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
       "s:Diken": 1,
       "s:NTV": 1,
-      "s:CNN Türk": 1
+      "s:CNN Türk": 1,
+      "s:Euronews Türkçe": 1
     }
   },
   "video_specials": {
@@ -2863,8 +2865,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 17,
-        "ikinci": 8,
+        "onay": 18,
+        "ikinci": 9,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -2956,6 +2958,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "16 yaşındaki Erzurumlu lise öğrencisi ayda 10 bin dolar kazanıyor: 175 ülkeye sattı"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "story",
+        "baslik": "TDK açıkladı: 2026 yılının kelimesi 'gerçeklik' seçildi"
       }
     ],
     "listeler": [],
