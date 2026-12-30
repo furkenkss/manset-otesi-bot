@@ -474,16 +474,11 @@
     "https://www.cumhuriyet.com.tr/turkiye/bahceli-den-ahmet-turk-e-taziye-mesaji-2569416",
     "https://www.yenisafak.com/video/gundem/cumhurbaskani-erdoganin-yeni-siyaset-merkezi-plani-kabinede-degisim-kapida-4887330",
     "https://www.aa.com.tr/tr/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti/4176191",
-    "https://www.hurriyet.com.tr/gundem/istanbul-icin-ulasimda-yilbasi-karari-metro-kesintisiz-toplu-ulasim-ucretsiz-43432462"
+    "https://www.hurriyet.com.tr/gundem/istanbul-icin-ulasimda-yilbasi-karari-metro-kesintisiz-toplu-ulasim-ucretsiz-43432462",
+    "https://tr.euronews.com/2026/12/30/abd-turkiyenin-s-400-kararini-memnuniyetle-karsiliyoruz",
+    "https://tr.euronews.com/2026/12/30/rio-de-janeiroda-yilbasi-oncesi-asiri-sicaklar-elektrik-kesintilerine-yol-acti"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "16 yaşındaki Erzurumlu lise öğrencisi ayda 10 bin dolar kazanıyor: 175 ülkeye sattı",
-      "sum": "Erzurum'da yaşayan 16 yaşındaki lise öğrencisi İzzet Kadir Karataş, geliştirdiği oyun ve uygulamaları 6 kıtada 175'ten fazla ülkeye ulaştırarak aylık yaklaşık 10 bin dolar gelir elde ediyor. 10 yaşında çevrim içi yazılım kursu alarak bu ala",
-      "d": "2026-12-30"
-    },
     {
       "category": "DÜNYA",
       "source": "Euronews Türkçe",
@@ -619,6 +614,13 @@
       "title": "İstanbul için ulaşımda yılbaşı kararı... Metro kesintisiz, toplu ulaşım ücretsiz",
       "sum": "İstanbul'da yılbaşı gecesi 9 metro hattında seferler sabaha kadar kesintisiz yapılacak. T1 ve T5 tramvay hatlarının bazı istasyonlarında saat 23.59'dan sonra sefer yapılamayacak, T3 hattında ise ulaşım elektrikli otobüslerle sağlanacak. Ayr",
       "d": "2026-12-30"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Euronews Türkçe",
+      "title": "Rio de Janeiro'da yılbaşı öncesi aşırı sıcaklar elektrik kesintilerine yol açtı",
+      "sum": "Brezilya'nın Rio de Janeiro kentinde, aşırı sıcaklar ve şebekedeki aşırı yüklenme nedeniyle Leme ve Copacabana dahil bazı mahallelerde saatler süren elektrik kesintileri yaşandı. Hava sıcaklığının 40 derece civarında seyrettiği kentte, yılb",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -700,25 +702,25 @@
       "breaking": 4
     },
     "2026-12-30": {
-      "reels": 11,
+      "reels": 12,
       "posts": 7,
       "stories": 13,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-30T22:02:27.899613+03:00",
+  "last_post_iso": "2026-12-30T23:46:25.321725+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Euronews Türkçe",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
-  "last_music_style": "economy_clean",
+  "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -778,7 +780,7 @@
     "1900": 1798657347.9063294,
     "1930": 1798659140.564572,
     "2010": 1798661517.0166104,
-    "2045": 1798577178.938188,
+    "2045": 1798663585.3298347,
     "2105": 1798578373.9483511,
     "breaking-04": 1798603315.6931903,
     "0620": 1798611684.0557694,
@@ -823,10 +825,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798491194.5,
-        "feed"
-      ],
       [
         1798492582.7,
         "story"
@@ -1114,6 +1112,10 @@
       [
         1798659464.3,
         "story"
+      ],
+      [
+        1798664300.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1146,10 +1148,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798577848.7,
-        "türk telekom, london lions'ı deplasmanda mağlup etti"
-      ],
       [
         1798581780.6,
         "abd'de hava üssündeki pistte 2 adet f-16 savaş uçağı çarpıştı"
@@ -1229,16 +1227,20 @@
       [
         1798658084.9,
         "bddk, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti"
+      ],
+      [
+        1798664300.9,
+        "rio de janeiro'da yılbaşı öncesi aşırı sıcaklar elektrik kesintilerine yol açtı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1258,13 +1260,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Boşanma sürecinde ortaya çıkan sağlık belgesi AYM'ye taşındı: Hak ihlali kararı geldi",
-      "s": "Anayasa Mahkemesi, B.K. adlı vatandaşın sağlık bilgilerinin bilgisi ve rızası dışında boşanma aşamasındaki eşine verilmesi nedeniyle yaptığı başvuruda hak ihlali kararı verdi. Yüksek Mahkeme, yetişkin bir hastaya ait hassas sağlık verilerin",
-      "c": "GÜNDEM",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-29",
       "t": "Kadıköy'de şantiyede hareketli dakikalar: Ağaç konteynerlerin üzerine düştü, 1 işçi yaralandı",
@@ -1607,6 +1602,13 @@
       "s": "İstanbul'da yılbaşı gecesi 9 metro hattında seferler sabaha kadar kesintisiz yapılacak. T1 ve T5 tramvay hatlarının bazı istasyonlarında saat 23.59'dan sonra sefer yapılamayacak, T3 hattında ise ulaşım elektrikli otobüslerle sağlanacak. Ayr",
       "c": "GÜNDEM",
       "src": "Hürriyet"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Rio de Janeiro'da yılbaşı öncesi aşırı sıcaklar elektrik kesintilerine yol açtı",
+      "s": "Brezilya'nın Rio de Janeiro kentinde, aşırı sıcaklar ve şebekedeki aşırı yüklenme nedeniyle Leme ve Copacabana dahil bazı mahallelerde saatler süren elektrik kesintileri yaşandı. Hava sıcaklığının 40 derece civarında seyrettiği kentte, yılb",
+      "c": "DÜNYA",
+      "src": "Euronews Türkçe"
     }
   ],
   "meta_api_calls": {
@@ -1654,7 +1656,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 191,
+      "publish": 196,
       "other": 24
     }
   },
@@ -1895,13 +1897,13 @@
       "g:muhalif": 5,
       "s:Dünya": 3,
       "s:Hürriyet": 3,
-      "g:ana akım": 6,
+      "g:ana akım": 7,
       "s:Yeni Şafak": 4,
       "g:hükümete yakın": 6,
       "s:Diken": 2,
       "s:NTV": 1,
       "s:CNN Türk": 1,
-      "s:Euronews Türkçe": 1,
+      "s:Euronews Türkçe": 2,
       "s:Sabah": 2,
       "s:TRT Haber": 3,
       "g:kamu": 6,
@@ -3010,8 +3012,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 36,
-        "ikinci": 28,
+        "onay": 37,
+        "ikinci": 29,
         "engel": 4,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -3198,6 +3200,11 @@
         "gun": "2026-12-30",
         "grup": "story",
         "baslik": "İstanbul için ulaşımda yılbaşı kararı... Metro kesintisiz, toplu ulaşım ücretsiz"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "Rio de Janeiro'da yılbaşı öncesi aşırı sıcaklar elektrik kesintilerine yol açtı"
       }
     ],
     "listeler": [],
