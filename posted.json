@@ -473,17 +473,10 @@
     "https://www.yenisafak.com/video/gundem/eskipazar-belediye-baskani-serkan-civadan-sosyal-medya-tepkilerine-yanit-yanlis-yaptigim-bir-sey-yok-4887327",
     "https://www.cumhuriyet.com.tr/turkiye/bahceli-den-ahmet-turk-e-taziye-mesaji-2569416",
     "https://www.yenisafak.com/video/gundem/cumhurbaskani-erdoganin-yeni-siyaset-merkezi-plani-kabinede-degisim-kapida-4887330",
-    "https://www.aa.com.tr/tr/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti/4176191"
+    "https://www.aa.com.tr/tr/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti/4176191",
+    "https://www.hurriyet.com.tr/gundem/istanbul-icin-ulasimda-yilbasi-karari-metro-kesintisiz-toplu-ulasim-ucretsiz-43432462"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "CNN Türk",
-      "title": "İddia: iPhone Air 2’nin satış beklentisi düşük",
-      "title_orig": "iPhone Air 2’nin satış beklentisi düşük",
-      "sum": "Apple'ın önündeki bahar aylarında standart iPhone 18 ile birlikte iPhone Air 2 modelini resmen tanıtması bekleniyor. Sızıntı kaynağı Fixed Focus Digital'ın aktardığına göre Apple'ın eylül 2027'ye kadar uzanan sevkiyat planında standart iPho",
-      "d": "2026-12-30"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -619,6 +612,13 @@
       "title": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti",
       "sum": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), gayrimenkul değerleme ve kredi işlemlerindeki parasal sınırları güncelledi. 1 Ocak 2027'den itibaren geçerli olacak düzenlemeyle, gayrimenkuller için iki değerleme raporu zorunluluğu 10 milyo",
       "d": "2026-12-30"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "İstanbul için ulaşımda yılbaşı kararı... Metro kesintisiz, toplu ulaşım ücretsiz",
+      "sum": "İstanbul'da yılbaşı gecesi 9 metro hattında seferler sabaha kadar kesintisiz yapılacak. T1 ve T5 tramvay hatlarının bazı istasyonlarında saat 23.59'dan sonra sefer yapılamayacak, T3 hattında ise ulaşım elektrikli otobüslerle sağlanacak. Ayr",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -702,21 +702,21 @@
     "2026-12-30": {
       "reels": 11,
       "posts": 7,
-      "stories": 12,
+      "stories": 13,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-30T22:02:27.899613+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "EKONOMİ",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -776,7 +776,7 @@
   "daily_report_sent": "2026-12-29",
   "run_slots": {
     "1900": 1798657347.9063294,
-    "1930": 1798572710.957435,
+    "1930": 1798659140.564572,
     "2010": 1798575087.462282,
     "2045": 1798577178.938188,
     "2105": 1798578373.9483511,
@@ -1114,6 +1114,10 @@
       [
         1798658084.9,
         "feed"
+      ],
+      [
+        1798659464.3,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1258,13 +1262,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "İddia: iPhone 20 Pro’nun kavisli ön cam paneline yeni bakış",
-      "s": "Sızıntılarıyla tanınan Ice Universe, sosyal medya platformu X üzerinden iPhone 20 Pro serisinin kavisli ön cam panellerine ait yeni fotoğraflar paylaştı. Foxconn üretim hattından sızdırıldığı belirtilen kapaklar dört kenardan kavisli bir ya",
-      "c": "TEKNOLOJİ",
-      "src": "CNN Türk"
-    },
     {
       "d": "2026-12-29",
       "t": "Boşanma sürecinde ortaya çıkan sağlık belgesi AYM'ye taşındı: Hak ihlali kararı geldi",
@@ -1607,6 +1604,13 @@
       "s": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), gayrimenkul değerleme ve kredi işlemlerindeki parasal sınırları güncelledi. 1 Ocak 2027'den itibaren geçerli olacak düzenlemeyle, gayrimenkuller için iki değerleme raporu zorunluluğu 10 milyo",
       "c": "EKONOMİ",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "İstanbul için ulaşımda yılbaşı kararı... Metro kesintisiz, toplu ulaşım ücretsiz",
+      "s": "İstanbul'da yılbaşı gecesi 9 metro hattında seferler sabaha kadar kesintisiz yapılacak. T1 ve T5 tramvay hatlarının bazı istasyonlarında saat 23.59'dan sonra sefer yapılamayacak, T3 hattında ise ulaşım elektrikli otobüslerle sağlanacak. Ayr",
+      "c": "GÜNDEM",
+      "src": "Hürriyet"
     }
   ],
   "meta_api_calls": {
@@ -1654,7 +1658,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 186,
+      "publish": 191,
       "other": 23
     }
   },
@@ -1894,8 +1898,8 @@
       "s:Cumhuriyet": 3,
       "g:muhalif": 5,
       "s:Dünya": 3,
-      "s:Hürriyet": 2,
-      "g:ana akım": 5,
+      "s:Hürriyet": 3,
+      "g:ana akım": 6,
       "s:Yeni Şafak": 4,
       "g:hükümete yakın": 6,
       "s:Diken": 2,
@@ -3010,8 +3014,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 35,
-        "ikinci": 27,
+        "onay": 36,
+        "ikinci": 28,
         "engel": 4,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -3193,6 +3197,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "story",
+        "baslik": "İstanbul için ulaşımda yılbaşı kararı... Metro kesintisiz, toplu ulaşım ücretsiz"
       }
     ],
     "listeler": [],
