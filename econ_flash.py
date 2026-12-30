@@ -309,7 +309,7 @@ def scan(dry: bool = False) -> int:
     except Exception as exc:  # noqa: BLE001
         print(f"::warning::Kar tatili taraması atlandı: {str(exc)[:200]}")
     # kar tatili açıklaması genel "son dakika" turunu ayrıca başlatmasın
-    other = [i for i in items if not kar_tatili.parse(i)]
+    other = [i for i in items if not kar_tatili.blocks_normal_flow(i["title"], i.get("summary", ""), i.get("pub_ts"), posted)]
     if dry:  # deneme: konuyla ilgili taze başlıklar ve nasıl sınıflandıkları (gözle kontrol)
         for i in items:
             tl = tr_lower(i["title"])
