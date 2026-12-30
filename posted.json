@@ -444,16 +444,10 @@
     "https://www.yenisafak.com/gundem/o-il-icin-deprem-olmaz-algisi-coktu-7-ve-uzeri-deprem-potansiyeli-var-4887184",
     "https://www.yenisafak.com/video/ekonomi/savunma-sanayisinde-dev-anlasma-aselsan-274-milyon-dolarlik-imzayi-atti-4887182",
     "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-elektrikler-ne-zaman-gelecek-30-aralik-bedas-planli-kesinti-listesi-2569225",
-    "https://www.diken.com.tr/motorine-indirim-bekleniyor-guncel-akaryakit-fiyatlari-7/?utm_source=rss&utm_medium=rss&utm_campaign=motorine-indirim-bekleniyor-guncel-akaryakit-fiyatlari-7"
+    "https://www.diken.com.tr/motorine-indirim-bekleniyor-guncel-akaryakit-fiyatlari-7/?utm_source=rss&utm_medium=rss&utm_campaign=motorine-indirim-bekleniyor-guncel-akaryakit-fiyatlari-7",
+    "https://www.dunya.com/finans/borsa/borsa-istanbulda-yilbasi-nedeniyle-takas-tarihleri-degisti-haberi-852633"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Ekonomim",
-      "title": "TIR dorsesinin altında yakalanmıştı: YouTuber Arif Kocabıyık tahliye edildi",
-      "sum": "TIR dorsesinin altında gizlenerek yurt dışına çıkış yasağına rağmen Bulgaristan'a geçmek isterken yakalanıp tutuklanan sosyal medya ünlüsü Arif Kocabıyık hakkında tahliye kararı verildi. Karar, Antalya'da görülen davada açıklandı.",
-      "d": "2026-12-29"
-    },
     {
       "category": "GÜNDEM",
       "source": "TRT Haber",
@@ -591,6 +585,13 @@
       "title_orig": "Motorine indirim bekleniyor: Güncel akaryakıt fiyatları",
       "sum": "Motorine bu gece yarısı 3 lira 26 kuruş indirim beklenmesi bekleniyor. Hazine ve Maliye Bakanlığı'nın yıl başında otomatik zamlanan akaryakıt özel tüketim vergisini artırmamayı planladığı bildirildi. Brent petrol fiyatı ise 88,22 dolar sevi",
       "d": "2026-12-30"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Borsa İstanbul’da yılbaşı nedeniyle takas tarihleri değişti",
+      "sum": "Borsa İstanbul'da yılbaşı tatili dolayısıyla 1 Ocak'ta işlem yapılmayacak. Pay piyasalarında bugün gerçekleştirilen işlemlerin takası 4 Ocak Pazartesi, yarınki işlemlerin takası ise 5 Ocak Salı günü gerçekleştirilecek.",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -672,25 +673,25 @@
       "breaking": 4
     },
     "2026-12-30": {
-      "reels": 2,
+      "reels": 3,
       "posts": 3,
       "stories": 4,
       "breaking": 3
     }
   },
-  "last_post_iso": "2026-12-30T10:31:39.702764+03:00",
+  "last_post_iso": "2026-12-30T11:31:05.294390+03:00",
   "last_breaking_iso": "2026-12-30T11:01:52.382571+03:00",
-  "last_source": "Diken",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "economy_clean",
+  "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -773,7 +774,7 @@
     "1745": 1798566362.022778,
     "0815": 1798618579.6556888,
     "breaking-18": 1798567314.680806,
-    "0830": 1798533079.6765406,
+    "0830": 1798619465.3026414,
     "1815": 1798568229.0660992,
     "0930": 1798536702.7064176,
     "0945": 1798537551.991075,
@@ -1090,6 +1091,10 @@
       [
         1798619135.0,
         "story"
+      ],
+      [
+        1798619891.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1122,14 +1127,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798530349.4,
-        "i̇stanbul'da yılbaşı tedbirleri açıklandı: 8 ilçeye ağır tonajlı araç yasağı"
-      ],
-      [
-        1798531704.4,
-        "kayseri'de 3.5 büyüklüğünde deprem"
-      ],
       [
         1798533741.2,
         "i̇bb kültür a.ş. genel müdür yardımcısı erhan karaal'ın kaçırılması davasında ikinci duruşma görüldü"
@@ -1209,16 +1206,20 @@
       [
         1798616406.9,
         "bitcoin'de kritik eşik: glassnode yükseliş için 51 bin doları işaret etti"
+      ],
+      [
+        1798619891.8,
+        "borsa i̇stanbul’da yılbaşı nedeniyle takas tarihleri değişti"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1238,13 +1239,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Kontrolden çıkan kentsel dönüşüm: Bina E-5'e çöktü",
-      "s": "İstanbul'un Esenyurt ilçesinde kentsel dönüşüm amacıyla yıkılan bir bina, E-5 karayolu tarafına doğru çöktü. Olay sırasında yoldan geçen iki araç, bir motosiklet ile kaldırımdaki iki yaya şans eseri kurtuldu. Çökme nedeniyle çevreyi yoğun b",
-      "c": "GÜNDEM",
-      "src": "Diken"
-    },
     {
       "d": "2026-12-28",
       "t": "Cumhurbaşkanı adayı Lisnard'dan Fransa'daki MHP bağlantılı ülkücü etkinliğe tepki",
@@ -1587,6 +1581,13 @@
       "s": "Motorine bu gece yarısı 3 lira 26 kuruş indirim beklenmesi bekleniyor. Hazine ve Maliye Bakanlığı'nın yıl başında otomatik zamlanan akaryakıt özel tüketim vergisini artırmamayı planladığı bildirildi. Brent petrol fiyatı ise 88,22 dolar sevi",
       "c": "GÜNDEM",
       "src": "Diken"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Borsa İstanbul’da yılbaşı nedeniyle takas tarihleri değişti",
+      "s": "Borsa İstanbul'da yılbaşı tatili dolayısıyla 1 Ocak'ta işlem yapılmayacak. Pay piyasalarında bugün gerçekleştirilen işlemlerin takası 4 Ocak Pazartesi, yarınki işlemlerin takası ise 5 Ocak Salı günü gerçekleştirilecek.",
+      "c": "EKONOMİ",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1634,7 +1635,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 68,
+      "publish": 73,
       "other": 10
     }
   },
@@ -1870,10 +1871,10 @@
     },
     "2026-12-30": {
       "s:Ekonomim": 2,
-      "g:ekonomi": 4,
+      "g:ekonomi": 5,
       "s:Cumhuriyet": 1,
       "g:muhalif": 2,
-      "s:Dünya": 2,
+      "s:Dünya": 3,
       "s:Hürriyet": 1,
       "g:ana akım": 1,
       "s:Yeni Şafak": 1,
@@ -2870,8 +2871,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 13,
-        "ikinci": 4,
+        "onay": 14,
+        "ikinci": 5,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -2943,6 +2944,11 @@
         "gun": "2026-12-30",
         "grup": "story",
         "baslik": "İddia: Motorine indirim bekleniyor: Güncel akaryakıt fiyatları"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "Borsa İstanbul’da yılbaşı nedeniyle takas tarihleri değişti"
       }
     ],
     "listeler": [],
@@ -2977,10 +2983,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798531723.4,
-        "1741084504354141"
-      ],
-      [
         1798533777.4,
         "2173030179985500"
       ],
@@ -2999,6 +3001,10 @@
       [
         1798543717.2,
         "2600138127120605"
+      ],
+      [
+        1798619936.1,
+        "3805767699580236"
       ]
     ]
   },
@@ -3204,6 +3210,10 @@
       ],
       [
         1798616422.5,
+        "ok"
+      ],
+      [
+        1798619943.7,
         "ok"
       ]
     ],
