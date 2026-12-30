@@ -439,16 +439,12 @@
     "https://www.dunya.com/saglik/hasta-haklari-yonetmeligi-degisti-hastanelerde-yeni-donem-basliyor-haberi-852611",
     "https://www.dunya.com/ekonomi/yurt-disindan-telefon-ve-bilgisayar-getirecekler-dikkat-2027-bandrol-ucretleri-belli-oldu-haberi-852616",
     "https://www.hurriyet.com.tr/gundem/hakkaride-yamactan-kopan-kaya-kamyonete-isabet-etti-5-kisi-yaralandi-43431387",
-    "https://www.ekonomim.com/finans/kripto-para/bitcoinde-kritik-esik-glassnode-yukselis-icin-51-bin-dolari-isaret-etti-haberi-940656"
+    "https://www.ekonomim.com/finans/kripto-para/bitcoinde-kritik-esik-glassnode-yukselis-icin-51-bin-dolari-isaret-etti-haberi-940656",
+    "https://www.yenisafak.com/video/gundem/chpli-sevigenden-ozelin-bozuk-tohum-sozlerine-cok-sert-tepki-bu-millet-gordugu-zaman-yuzune-tukursun-4887183",
+    "https://www.yenisafak.com/gundem/o-il-icin-deprem-olmaz-algisi-coktu-7-ve-uzeri-deprem-potansiyeli-var-4887184",
+    "https://www.yenisafak.com/video/ekonomi/savunma-sanayisinde-dev-anlasma-aselsan-274-milyon-dolarlik-imzayi-atti-4887182"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Bakanlık çocukları hedef alan 472 içeriğin kaldırılmasını istedi",
-      "sum": "Aile ve Sosyal Hizmetler Bakanlığı, çocukların gelişimini olumsuz etkileyen içeriklerle mücadele kapsamında 2026 yılında 472 zararlı içeriğin engellenmesi veya kaldırılması için işlem başlattı. Ayrıca risk altındaki çocuklara psikososyal de",
-      "d": "2026-12-29"
-    },
     {
       "category": "EKONOMİ",
       "source": "Sabah",
@@ -585,6 +581,13 @@
       "title": "Bitcoin'de kritik eşik: Glassnode yükseliş için 51 bin doları işaret etti",
       "sum": "Kripto para analiz şirketi Glassnode, Bitcoin'de yükselişin kalıcı olması için 51 bin doların üzerinde istikrarlı kapanışlar görülmesi ve piyasaya yeni sermaye girişlerinin hızlanması gerektiğine dikkat çekti. Bitcoin'in 48 bin doların üzer",
       "d": "2026-12-30"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "Savunma sanayisinde dev anlaşma: ASELSAN 274 milyon dolarlık imzayı attı",
+      "sum": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274 milyon 390 bin dolar değerinde yeni bir sözleşme imzalandı. Anlaşma kapsamında farklı tiplerde güdümlü mühimmatların tedariki gerçekleştirilecek.",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -669,19 +672,19 @@
       "reels": 2,
       "posts": 3,
       "stories": 3,
-      "breaking": 2
+      "breaking": 3
     }
   },
   "last_post_iso": "2026-12-30T10:31:39.702764+03:00",
-  "last_breaking_iso": "2026-12-30T09:02:14.558421+03:00",
-  "last_source": "Ekonomim",
+  "last_breaking_iso": "2026-12-30T11:01:52.382571+03:00",
+  "last_source": "Yeni Şafak",
   "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
+    "EKONOMİ",
     "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
@@ -776,7 +779,7 @@
     "breaking-22": 1798495423.173602,
     "1530": 1798558307.4494102,
     "breaking-06": 1798610534.5677874,
-    "breaking-08": 1798531325.8964255,
+    "breaking-08": 1798617712.38743,
     "breaking-10": 1798538527.5341249,
     "breaking-12": 1798545718.4851425,
     "breaking-14": 1798552923.709067,
@@ -789,14 +792,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798443886.7,
-        "feed"
-      ],
-      [
-        1798444020.4,
-        "story"
-      ],
       [
         1798446099.1,
         "story"
@@ -1088,6 +1083,10 @@
       [
         1798616406.9,
         "feed"
+      ],
+      [
+        1798618107.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1219,12 +1218,12 @@
         "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
-        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
-        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et."
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
+        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1236,13 +1235,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Oyuncaktaki ses kayıt cihazı kreşteki eziyeti ortaya çıkardı: 5 sanığa hapis",
-      "s": "Mersin'de bir annenin kızının oyuncağına yerleştirdiği ses kayıt cihazıyla ortaya çıkan kreşteki şiddet ve kötü muamele olayına ilişkin dava sonuçlandı. Mersin 6'ncı Asliye Ceza Mahkemesi, kreş sahibi R.H.K.'yi 15 çocuğa yönelik eylemleri n",
-      "c": "GÜNDEM",
-      "src": "Hürriyet"
-    },
     {
       "d": "2026-12-28",
       "t": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Yılmaz başkanlığında toplandı",
@@ -1585,6 +1577,13 @@
       "s": "Kripto para analiz şirketi Glassnode, Bitcoin'de yükselişin kalıcı olması için 51 bin doların üzerinde istikrarlı kapanışlar görülmesi ve piyasaya yeni sermaye girişlerinin hızlanması gerektiğine dikkat çekti. Bitcoin'in 48 bin doların üzer",
       "c": "EKONOMİ",
       "src": "Ekonomim"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Savunma sanayisinde dev anlaşma: ASELSAN 274 milyon dolarlık imzayı attı",
+      "s": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274 milyon 390 bin dolar değerinde yeni bir sözleşme imzalandı. Anlaşma kapsamında farklı tiplerde güdümlü mühimmatların tedariki gerçekleştirilecek.",
+      "c": "EKONOMİ",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1632,7 +1631,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 58,
+      "publish": 63,
       "other": 9
     }
   },
@@ -1873,7 +1872,9 @@
       "g:muhalif": 1,
       "s:Dünya": 2,
       "s:Hürriyet": 1,
-      "g:ana akım": 1
+      "g:ana akım": 1,
+      "s:Yeni Şafak": 1,
+      "g:hükümete yakın": 1
     }
   },
   "video_specials": {
@@ -2865,7 +2866,12 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 11
+        "onay": 12,
+        "ikinci": 3,
+        "engel": 2,
+        "yeniden": {
+          "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
+        }
       }
     },
     "yayinlar": [
@@ -2923,6 +2929,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "Bitcoin'de kritik eşik: Glassnode yükseliş için 51 bin doları işaret etti"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "story",
+        "baslik": "Savunma sanayisinde dev anlaşma: ASELSAN 274 milyon dolarlık imzayı attı"
       }
     ],
     "listeler": [],
@@ -2989,11 +3000,6 @@
     "last": "2026-12-24"
   },
   "hikaye_ayna": [
-    [
-      "18085179665401761",
-      "17954163987360105",
-      1798444020.4
-    ],
     [
       "17947318089406469",
       "18199900414397659",
