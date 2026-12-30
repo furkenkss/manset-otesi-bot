@@ -994,7 +994,7 @@ def build_caption(article: dict, is_breaking: bool = False, reel: bool = False) 
     hashtags = build_dynamic_hashtags(article["category"], article["title"], is_breaking=is_breaking, summary=article.get("summary", ""))
     tags_list = [t for t in hashtags.split() if t.startswith("#")][:account_guard.MAX_HASHTAGS]
     hashtags_clean = " ".join(tags_list)
-    body_summary = fit_clean_summary(article["summary"], max_chars=1100, wrap_width=120, max_lines=20, prefer_facts=True)
+    body_summary = fit_clean_summary(article["summary"], max_chars=1100, wrap_width=120, max_lines=20)
     parts = [f"[{prefix}] {article['title']}"]
     if reel and tone != "sensitive":
         # Reels: kanca (haberin kendisi) hemen ardından takip nedeni, "...devamı" kesiminden önce görünür
@@ -1376,61 +1376,12 @@ def news_why_line(article: dict) -> str:
     except Exception:
         return ""
 
-_TEASER_NO_FACT_RE = re.compile(
-    r"(?:kazanan taraf\s+(?:ev sahibi|konuk takım)|dikkat çeken(?:\s+açıklama|\s+karar)?|"
-    r"belli oldu|ortaya çıktı|sürpriz gelişme|kritik gelişme|merak konusu|"
-    r"işte\s+detaylar|detaylar\s+belli\s+oldu|gündem\s+oldu|damga\s+vurdu|"
-    r"açıklama\s+geldi|yanıt\s+geldi|karar\s+verildi|harekete\s+geçti|"
-    r"yıldız\s+futbolcusuna\s+ağır\s+eleştirilerde|sert\s+eleştirilerde\s+bulundu|"
-    r"daha\s+önce\s+böylesini\s+görmedim\s+diyerek)",
-    re.IGNORECASE,
-)
-
-_FACT_VERB_RE = re.compile(
-    r"(?:kaydetti|havalandırdı|fileleri|yükseltti|açıkladı|açıklandı|yendi|mağlup|"
-    r"berabere|yüzde|puan|milyar|milyon|TL|dolar|euro|fiyat|faiz|zam|indirim|"
-    r"dakika|gol(?:leri|ü|ünü)|atandı|onaylandı|kabul edildi|reddedildi|imza)",
-    re.IGNORECASE,
-)
-
-
-def _sentence_fact_score(sentence: str) -> int:
-    s = sentence.strip()
-    if not s:
-        return -10
-    score = 0
-    # Skor kalıbı (ör. 1-5, 2-1, 0:0)
-    if re.search(r"\b\d{1,2}\s*[-:]\s*\d{1,2}\b", s):
-        score += 8
-    digits = len(re.findall(r"\d+", s))
-    score += min(digits * 2, 10)
-    if re.search(r"(?:%|\bTL\b|dolar|euro|\bpuan\b|\bdakika|\d+')", s, re.IGNORECASE):
-        score += 4
-    if _FACT_VERB_RE.search(s):
-        score += 3
-    # Doğrudan alıntı / somut eleştiri cümlelerini öne çıkar
-    if re.search(r"[“\"']", s):
-        score += 4
-    if re.search(r":\s+[A-ZÇĞİÖŞÜ][a-zçğıöşü]{2,}", s):
-        score += 4
-    if _TEASER_NO_FACT_RE.search(s) and digits == 0:
-        score -= 7
-    if digits == 0 and len(s) < 70:
-        score -= 2
-    return score
-
-
-def _prioritize_fact_sentences(sentences: list[str]) -> list[str]:
-    if len(sentences) <= 1:
-        return sentences
-    scored = [(_sentence_fact_score(s), i, s) for i, s in enumerate(sentences)]
-    first_score = scored[0][0]
-    best_score = max(x[0] for x in scored)
-    if first_score <= 0 and best_score >= 3:
-        high = [x for x in scored if x[0] >= 3]
-        rest = [x for x in scored if x[0] < 3 and x[1] != 0]
-        return [x[2] for x in high + rest]
-    return sentences
+def _capitalize_sentence(s: str) -> str:
+    """Kaynakta küçük harfle başlayan cümle ("siyah-beyazlılar, ..."); "iPhone", "e-Devlet" gibi yazımlara dokunulmaz."""
+    first = s.split()[0] if s.split() else ""
+    if not first[:1].islower() or first != first.lower():
+        return s
+    return {"i": "İ", "ı": "I"}.get(s[0], s[0].upper()) + s[1:]
 
 
 def _strip_all_boilerplate(text: str) -> str:
@@ -1513,12 +1464,12 @@ def build_direct_card_summary(
         except Exception:
             pass
 
-    fallback = fit_clean_summary(cleaned, max_chars=max_chars, wrap_width=wrap_width, max_lines=max_lines, prefer_facts=True)
+    fallback = fit_clean_summary(cleaned, max_chars=max_chars, wrap_width=wrap_width, max_lines=max_lines)
     _DIRECT_CARD_CACHE[cache_key] = fallback
     return fallback
 
 
-def fit_clean_summary(text: str, max_chars: int = 240, wrap_width: int = 42, max_lines: int = 5, prefer_facts: bool = False) -> str:
+def fit_clean_summary(text: str, max_chars: int = 240, wrap_width: int = 42, max_lines: int = 5) -> str:
     """Özeti asla kelime/cümle ortasında '...' ile kesmez; her zaman tam cümle ile bitirir."""
     if not text:
         return ""
@@ -1535,8 +1486,9 @@ def fit_clean_summary(text: str, max_chars: int = 240, wrap_width: int = 42, max
         s for s in raw_sentences
         if len(s) >= 20 and s.rstrip('"”')[-1:] in (".", "!", "?") and not s.rstrip('"”').endswith(("...", "…"))
     ]
-    if prefer_facts and complete_sentences:
-        complete_sentences = _prioritize_fact_sentences(complete_sentences)
+    # Cümle sırası değişmez, ilk cümle atılmaz: sonrakiler ona dayanır (30.12.2026: "siyah-beyazlılar, bu bölgeye..."
+    # diye başlayan açıklama; "rakamlı cümle öne" kuralı haberin öznesini siliyordu)
+    complete_sentences = [_capitalize_sentence(s) for s in complete_sentences]
 
     selected = []
     for s in complete_sentences:
