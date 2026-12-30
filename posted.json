@@ -452,16 +452,10 @@
     "https://tr.euronews.com/2026/12/30/tdk-acikladi-2026-yilinin-kelimesi-gerceklik-secildi",
     "https://www.yenisafak.com/gundem/kayikta-olu-bulunmustu-6-kisi-gozaltina-alindi-4887236",
     "https://www.cumhuriyet.com.tr/turkiye/ibb-yoneticisi-erhan-karaal-in-kacirilmasi-davasinda-9-sanik-tahliye-edildi-2569254",
-    "https://www.hurriyet.com.tr/gundem/5-yasindaki-cocuk-influenza-enfeksiyonu-sonrasi-hayatini-kaybetti-43431930"
+    "https://www.hurriyet.com.tr/gundem/5-yasindaki-cocuk-influenza-enfeksiyonu-sonrasi-hayatini-kaybetti-43431930",
+    "https://www.cumhuriyet.com.tr/ekonomi/tuik-kasim-2026-h-ufe-yi-acikladi-hizmet-fiyatlari-yillik-yuzde-35-11-artti-2569204"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Cumhuriyet",
-      "title": "Eisenkot'a ev yok: Netanyahu geçici konuta tadilat bahanesiyle 'el koydu'",
-      "sum": "Eski İsrail Başbakanı Binyamin Netanyahu, başbakanlık koltuğunu kaybetmesine rağmen özel konutundaki tadilatın bitmediği gerekçesiyle halefi Gadi Eisenkot için ayrılan geçici devlet konutundan ayrılmayı reddetti. Haaretz gazetesine konuşan ",
-      "d": "2026-12-29"
-    },
     {
       "category": "DÜNYA",
       "source": "Sabah",
@@ -598,6 +592,13 @@
       "title": "5 yaşındaki çocuk influenza enfeksiyonu sonrası hayatını kaybetti",
       "sum": "Afyon'un Bolvadin ilçesinde yaşayan 5 yaşındaki anaokulu öğrencisi Ecrin Nur Alaca, yüksek ateş ve boğaz ağrısı şikayetiyle hastaneye kaldırıldı. Durumu ağırlaşınca sevk edildiği Eskişehir Osmangazi Üniversitesi Tıp Fakültesi Hastanesi'nde ",
       "d": "2026-12-30"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Cumhuriyet",
+      "title": "TÜİK Kasım 2026 H-ÜFE'yi açıkladı: Hizmet fiyatları yıllık yüzde 35,11 arttı",
+      "sum": "Türkiye İstatistik Kurumu, Kasım 2026 dönemine ilişkin Hizmet Üretici Fiyat Endeksi verilerini açıkladı. Buna göre hizmet üretici fiyatları kasımda bir önceki aya göre yüzde 0,18 azaldı, yıllık bazda ise yüzde 35,11 arttı. Hizmet sektörleri",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -681,21 +682,21 @@
     "2026-12-30": {
       "reels": 5,
       "posts": 5,
-      "stories": 6,
+      "stories": 7,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-30T14:15:51.857024+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Cumhuriyet",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "DÜNYA",
     "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -764,7 +765,7 @@
     "1045": 1798627581.638505,
     "1100": 1798628523.8896341,
     "1115": 1798629351.8666353,
-    "1145": 1798544802.7760413,
+    "1145": 1798631183.3988373,
     "0437": 1798605471.19318,
     "1300": 1798549327.1551032,
     "0530": 1798608664.0941584,
@@ -802,10 +803,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798458834.9,
-        "story"
-      ],
       [
         1798461837.8,
         "feed"
@@ -1089,6 +1086,10 @@
       [
         1798629875.5,
         "feed"
+      ],
+      [
+        1798631677.3,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1099,7 +1100,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798627581.3,
+      "ts": 1798631183.0,
       "usage": 36,
       "total": 100
     },
@@ -1233,13 +1234,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
-      "s": "Ticaret Bakanlığı, AVM yönetimlerinin cuma namazı vaktinde iş yerlerini kısa süreli kapatmak isteyen esnafa engel olmasını yasaklayan bir genelge yayımladı. Bazı AVM'lerin kira sözleşmelerini gerekçe göstererek çalışanların ibadet etmesini",
-      "c": "GÜNDEM",
-      "src": "TRT Haber"
-    },
     {
       "d": "2026-12-28",
       "t": "Dışişleri Bakanlığı'ndan ABD'nin Küba'ya saldırısına ilişkin açıklama",
@@ -1582,6 +1576,13 @@
       "s": "Afyon'un Bolvadin ilçesinde yaşayan 5 yaşındaki anaokulu öğrencisi Ecrin Nur Alaca, yüksek ateş ve boğaz ağrısı şikayetiyle hastaneye kaldırıldı. Durumu ağırlaşınca sevk edildiği Eskişehir Osmangazi Üniversitesi Tıp Fakültesi Hastanesi'nde",
       "c": "GÜNDEM",
       "src": "Hürriyet"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "TÜİK Kasım 2026 H-ÜFE'yi açıkladı: Hizmet fiyatları yıllık yüzde 35,11 arttı",
+      "s": "Türkiye İstatistik Kurumu, Kasım 2026 dönemine ilişkin Hizmet Üretici Fiyat Endeksi verilerini açıkladı. Buna göre hizmet üretici fiyatları kasımda bir önceki aya göre yüzde 0,18 azaldı, yıllık bazda ise yüzde 35,11 arttı. Hizmet sektörleri",
+      "c": "EKONOMİ",
+      "src": "Cumhuriyet"
     }
   ],
   "meta_api_calls": {
@@ -1629,8 +1630,8 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 104,
-      "other": 12
+      "publish": 111,
+      "other": 13
     }
   },
   "original_content": {
@@ -1866,8 +1867,8 @@
     "2026-12-30": {
       "s:Ekonomim": 2,
       "g:ekonomi": 5,
-      "s:Cumhuriyet": 2,
-      "g:muhalif": 3,
+      "s:Cumhuriyet": 3,
+      "g:muhalif": 4,
       "s:Dünya": 3,
       "s:Hürriyet": 2,
       "g:ana akım": 5,
@@ -2868,8 +2869,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 20,
-        "ikinci": 11,
+        "onay": 21,
+        "ikinci": 12,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -2976,6 +2977,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "5 yaşındaki çocuk influenza enfeksiyonu sonrası hayatını kaybetti"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "story",
+        "baslik": "TÜİK Kasım 2026 H-ÜFE'yi açıkladı: Hizmet fiyatları yıllık yüzde 35,11 arttı"
       }
     ],
     "listeler": [],
