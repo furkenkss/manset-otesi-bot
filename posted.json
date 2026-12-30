@@ -446,16 +446,10 @@
     "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-elektrikler-ne-zaman-gelecek-30-aralik-bedas-planli-kesinti-listesi-2569225",
     "https://www.diken.com.tr/motorine-indirim-bekleniyor-guncel-akaryakit-fiyatlari-7/?utm_source=rss&utm_medium=rss&utm_campaign=motorine-indirim-bekleniyor-guncel-akaryakit-fiyatlari-7",
     "https://www.dunya.com/finans/borsa/borsa-istanbulda-yilbasi-nedeniyle-takas-tarihleri-degisti-haberi-852633",
-    "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-boyunca-ateskes-onerdi-1757937"
+    "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-boyunca-ateskes-onerdi-1757937",
+    "https://www.cnnturk.com/teknoloji/iphone-air-2nin-satis-beklentisi-dusuk-3517229"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Medyascope",
-      "title": "Danıştay’dan Şahap Kavcıoğlu ve dört BDDK yöneticisi hakkında soruşturma iznine onay",
-      "sum": "Bu kararla birlikte söz konusu isimler hakkındaki soruşturma izni onaylanmış oldu.",
-      "d": "2026-12-29"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -593,6 +587,14 @@
       "title": "Arap Birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi",
       "sum": "Arap Birliği, bölgedeki kriz ve çatışmalar nedeniyle ramazan ayı boyunca Filistin, Sudan, Yemen, İran ve Körfez bölgesinin yanı sıra Suriye ve Lübnan'ı da kapsayacak bir ateşkes önerdi. Girişim kapsamında 8 Şubat 2027'den itibaren çatışmala",
       "d": "2026-12-30"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "CNN Türk",
+      "title": "İddia: iPhone Air 2’nin satış beklentisi düşük",
+      "title_orig": "iPhone Air 2’nin satış beklentisi düşük",
+      "sum": "Apple'ın önündeki bahar aylarında standart iPhone 18 ile birlikte iPhone Air 2 modelini resmen tanıtması bekleniyor. Sızıntı kaynağı Fixed Focus Digital'ın aktardığına göre Apple'ın eylül 2027'ye kadar uzanan sevkiyat planında standart iPho",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -676,21 +678,21 @@
     "2026-12-30": {
       "reels": 3,
       "posts": 4,
-      "stories": 4,
+      "stories": 5,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-30T12:02:01.755816+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "NTV",
-  "last_category": "DÜNYA",
+  "last_source": "CNN Türk",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "DÜNYA"
+    "DÜNYA",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
@@ -777,7 +779,7 @@
     "breaking-18": 1798567314.680806,
     "0830": 1798619465.3026414,
     "1815": 1798568229.0660992,
-    "0930": 1798536702.7064176,
+    "0930": 1798623103.9060411,
     "0945": 1798537551.991075,
     "breaking-20": 1798574520.1353955,
     "1230": 1798547462.0839136,
@@ -796,10 +798,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798449770.7,
-        "feed"
-      ],
       [
         1798450998.3,
         "story"
@@ -1087,6 +1085,10 @@
       [
         1798621933.5,
         "feed"
+      ],
+      [
+        1798623463.5,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1097,7 +1099,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798618579.5,
+      "ts": 1798623103.7,
       "usage": 37,
       "total": 100
     },
@@ -1227,13 +1229,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Otel saunasında korkutan yangın: 1 kişi yaralandı",
-      "s": "Edirne merkezindeki bir otelin saunasında saat 15.30 sıralarında yangın çıktı. Alevlerin büyümesi sonucu bir personel hafif yaralandı ve Trakya Üniversitesi Tıp Fakültesi Hastanesi'ne kaldırıldı. İtfaiye ekipleri yangını kontrol altına alır",
-      "c": "GÜNDEM",
-      "src": "Cumhuriyet"
-    },
     {
       "d": "2026-12-28",
       "t": "Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk",
@@ -1576,6 +1571,13 @@
       "s": "Arap Birliği, bölgedeki kriz ve çatışmalar nedeniyle ramazan ayı boyunca Filistin, Sudan, Yemen, İran ve Körfez bölgesinin yanı sıra Suriye ve Lübnan'ı da kapsayacak bir ateşkes önerdi. Girişim kapsamında 8 Şubat 2027'den itibaren çatışmala",
       "c": "DÜNYA",
       "src": "NTV"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "İddia: iPhone Air 2’nin satış beklentisi düşük",
+      "s": "Apple'ın önündeki bahar aylarında standart iPhone 18 ile birlikte iPhone Air 2 modelini resmen tanıtması bekleniyor. Sızıntı kaynağı Fixed Focus Digital'ın aktardığına göre Apple'ın eylül 2027'ye kadar uzanan sevkiyat planında standart iPho",
+      "c": "TEKNOLOJİ",
+      "src": "CNN Türk"
     }
   ],
   "meta_api_calls": {
@@ -1623,8 +1625,8 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 78,
-      "other": 10
+      "publish": 83,
+      "other": 11
     }
   },
   "original_content": {
@@ -1864,11 +1866,12 @@
       "g:muhalif": 2,
       "s:Dünya": 3,
       "s:Hürriyet": 1,
-      "g:ana akım": 2,
+      "g:ana akım": 3,
       "s:Yeni Şafak": 1,
       "g:hükümete yakın": 1,
       "s:Diken": 1,
-      "s:NTV": 1
+      "s:NTV": 1,
+      "s:CNN Türk": 1
     }
   },
   "video_specials": {
@@ -2860,8 +2863,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 15,
-        "ikinci": 6,
+        "onay": 16,
+        "ikinci": 7,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -2943,6 +2946,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "Arap Birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "story",
+        "baslik": "İddia: iPhone Air 2’nin satış beklentisi düşük"
       }
     ],
     "listeler": [],
