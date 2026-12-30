@@ -466,16 +466,10 @@
     "https://www.aa.com.tr/tr/ekonomi/musiaddan-abye-made-with-europe-cagrisi/4175745",
     "https://shiftdelete.net/huawei-yapay-zeka-cipi-ascend-2027-islem-gucu-plani",
     "https://www.trthaber.com/haber/bilim-teknoloji/tubitaktan-gorunmezlik-pelerini-icin-cagri-golge-projesi-basliyor-968425.html",
-    "https://www.aa.com.tr/tr/gundem/havalimaninda-yolcularin-ucaklara-guvenli-gecisini-binis-koprusu-operatorleri-sagliyor/4175433"
+    "https://www.aa.com.tr/tr/gundem/havalimaninda-yolcularin-ucaklara-guvenli-gecisini-binis-koprusu-operatorleri-sagliyor/4175433",
+    "https://www.trthaber.com/haber/dunya/fransa-hukumeti-ulke-esi-benzeri-gorulmemis-boyuttaki-siber-saldiri-dalgasiyla-karsi-karsiya-968496.html"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Bitcoin'de kritik eşik: Glassnode yükseliş için 51 bin doları işaret etti",
-      "sum": "Kripto para analiz şirketi Glassnode, Bitcoin'de yükselişin kalıcı olması için 51 bin doların üzerinde istikrarlı kapanışlar görülmesi ve piyasaya yeni sermaye girişlerinin hızlanması gerektiğine dikkat çekti. Bitcoin'in 48 bin doların üzer",
-      "d": "2026-12-30"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -610,6 +604,13 @@
       "title": "Havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor",
       "sum": "İstanbul Havalimanı'nda görevli biniş köprüsü operatörleri, uçakların park pozisyonuna yanaşmasının ardından emniyet kontrollerini yaparak yolcuların terminal ile uçak arasındaki geçişini sağlıyor. İGA Yolcu Biniş Köprüsü Müdür Yardımcısı K",
       "d": "2026-12-30"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "TRT Haber",
+      "title": "Fransa hükümeti: Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya",
+      "sum": "Fransa Başbakanı Sebastien Lecornu, ülkesinin eşi benzeri görülmemiş boyut ve yoğunlukta bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Yapay zekanın bu saldırıların sanayileşmesine yol açtığını belirten Lecornu, devletin bil",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -693,21 +694,21 @@
     "2026-12-30": {
       "reels": 9,
       "posts": 7,
-      "stories": 10,
+      "stories": 11,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-30T19:31:02.445894+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "GÜNDEM",
+  "last_source": "TRT Haber",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -788,7 +789,7 @@
     "breaking-16": 1798646526.7526937,
     "1630": 1798648262.4539766,
     "0700": 1798614113.554361,
-    "1700": 1798563723.9522777,
+    "1700": 1798650148.5515134,
     "1745": 1798566362.022778,
     "0815": 1798618579.6556888,
     "breaking-18": 1798567314.680806,
@@ -814,14 +815,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798476091.9,
-        "feed"
-      ],
-      [
-        1798477823.1,
-        "story"
-      ],
       [
         1798480535.0,
         "feed"
@@ -1105,6 +1098,10 @@
       [
         1798648708.4,
         "feed"
+      ],
+      [
+        1798650744.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1245,13 +1242,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Asgari ücret zammı sonrası 81 ilde denetim: 2 milyondan fazla ürün incelendi",
-      "s": "Ticaret Bakanlığı, 2027 yılı asgari ücret artışını fırsata çevirmek isteyenlere karşı denetimlerini sıkılaştırdı. Yılbaşı ve yaklaşan Ramazan ayı öncesinde 81 ilde bir haftada 11 bin 289 işletme denetlenirken, 2 milyondan fazla ürün incelen",
-      "c": "EKONOMİ",
-      "src": "Dünya"
-    },
     {
       "d": "2026-12-29",
       "t": "İstanbul'da yılbaşı tedbirleri açıklandı: 8 ilçeye ağır tonajlı araç yasağı",
@@ -1594,6 +1584,13 @@
       "s": "İstanbul Havalimanı'nda görevli biniş köprüsü operatörleri, uçakların park pozisyonuna yanaşmasının ardından emniyet kontrollerini yaparak yolcuların terminal ile uçak arasındaki geçişini sağlıyor. İGA Yolcu Biniş Köprüsü Müdür Yardımcısı K",
       "c": "GÜNDEM",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Fransa hükümeti: Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya",
+      "s": "Fransa Başbakanı Sebastien Lecornu, ülkesinin eşi benzeri görülmemiş boyut ve yoğunlukta bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Yapay zekanın bu saldırıların sanayileşmesine yol açtığını belirten Lecornu, devletin bil",
+      "c": "DÜNYA",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1641,7 +1638,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 161,
+      "publish": 166,
       "other": 17
     }
   },
@@ -1890,8 +1887,8 @@
       "s:CNN Türk": 1,
       "s:Euronews Türkçe": 1,
       "s:Sabah": 2,
-      "s:TRT Haber": 2,
-      "g:kamu": 4,
+      "s:TRT Haber": 3,
+      "g:kamu": 5,
       "s:Anadolu Ajansı": 2,
       "s:ShiftDelete": 1
     }
@@ -2984,8 +2981,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 30,
-        "ikinci": 21,
+        "onay": 31,
+        "ikinci": 22,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -3142,6 +3139,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "Havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "story",
+        "baslik": "Fransa hükümeti: Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya"
       }
     ],
     "listeler": [],
