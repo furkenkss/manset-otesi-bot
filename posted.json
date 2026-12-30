@@ -461,16 +461,10 @@
     "https://www.yenisafak.com/gundem/20-yillik-sir-jasatin-calismasiyla-cozuldu-12-yasindaki-gultenin-babasi-tutuklandi-4887269",
     "https://www.sabah.com.tr/ekonomi/bakan-bayraktar-duyurdu-turkiye-ile-banglades-arasinda-enerji-is-birligi-hidrokarbon-sahalari-masada-7732838",
     "https://www.diken.com.tr/duzcede-gustav-klimt-imzali-tablo-bulundu-iddiasi-iki-gozalti/?utm_source=rss&utm_medium=rss&utm_campaign=duzcede-gustav-klimt-imzali-tablo-bulundu-iddiasi-iki-gozalti",
-    "https://www.trthaber.com/haber/ekonomi/atik-yaglari-bos-araziye-doken-isletmeye-104-milyon-lira-ceza-968455.html"
+    "https://www.trthaber.com/haber/ekonomi/atik-yaglari-bos-araziye-doken-isletmeye-104-milyon-lira-ceza-968455.html",
+    "https://www.sabah.com.tr/dunya/almanyadaki-bina-faciasinda-bilanco-agirlasiyor-olu-sayisi-8e-yukseldi-7732886"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "2027'de tahvil alımları daha aktif kullanılacak",
-      "sum": "Merkez Bankası, hazırladığı 2027 para politikası metniyle finansal risklere daha hızlı tepki verebileceği bir çerçeveye yöneliyor. Bu yıl 594,6 milyar liraya ulaşan tahvil alımları, yeni yılda para politikası aracı olarak daha aktif bir şek",
-      "d": "2026-12-29"
-    },
     {
       "category": "DÜNYA",
       "source": "Cumhuriyet",
@@ -606,6 +600,13 @@
       "title": "Atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza",
       "sum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ekiplerinin Adana'da yaptığı denetimlerde, Büyükşehir Belediyesine ait toplu taşıma araçlarının bakımını yapan bir işletmenin atık suları ve tehlikeli atık motor yağlarını boş araziye döktüğü",
       "d": "2026-12-30"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Sabah",
+      "title": "Almanya’daki bina faciasında bilanço ağırlaşıyor: Ölü sayısı 8’e yükseldi",
+      "sum": "Almanya'nın Leverkusen kentinde 28 Aralık'ta çöken 4 katlı binanın enkazında yapılan arama çalışmalarında 4 ceset daha bulundu. İtfaiye ekibi şefi Thomas Kresse, yaklaşık 50 saat süren çalışmalar sonucunda toplam 8 kişinin hayatını kaybetti",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -689,21 +690,21 @@
     "2026-12-30": {
       "reels": 7,
       "posts": 6,
-      "stories": 8,
+      "stories": 9,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-30T16:46:03.984228+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "GÜNDEM",
+  "last_source": "Sabah",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -778,7 +779,7 @@
     "0530": 1798608664.0941584,
     "1330": 1798637504.4056747,
     "1345": 1798638363.9931128,
-    "1415": 1798553782.7316287,
+    "1415": 1798640184.9544916,
     "1500": 1798556473.23921,
     "1545": 1798559192.1287043,
     "breaking-16": 1798560114.3169575,
@@ -810,10 +811,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798467950.8,
-        "story"
-      ],
       [
         1798470517.2,
         "feed"
@@ -1097,6 +1094,10 @@
       [
         1798638922.8,
         "feed"
+      ],
+      [
+        1798640837.1,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1241,13 +1242,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Borsa İstanbul'da standart altının kilogram fiyatı 6 milyon 20 bin liraya geriledi",
-      "s": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda standart altının kilogram fiyatı, önceki kapanışa göre yüzde 0,5 azalarak 6 milyon 20 bin lira oldu. Gün içinde en düşük 6 milyon lira, en yüksek 6 milyon 35 bin lira görüldü.",
-      "c": "EKONOMİ",
-      "src": "TRT Haber"
-    },
     {
       "d": "2026-12-28",
       "t": "Nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor",
@@ -1590,6 +1584,13 @@
       "s": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ekiplerinin Adana'da yaptığı denetimlerde, Büyükşehir Belediyesine ait toplu taşıma araçlarının bakımını yapan bir işletmenin atık suları ve tehlikeli atık motor yağlarını boş araziye döktüğü",
       "c": "GÜNDEM",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Almanya’daki bina faciasında bilanço ağırlaşıyor: Ölü sayısı 8’e yükseldi",
+      "s": "Almanya'nın Leverkusen kentinde 28 Aralık'ta çöken 4 katlı binanın enkazında yapılan arama çalışmalarında 4 ceset daha bulundu. İtfaiye ekibi şefi Thomas Kresse, yaklaşık 50 saat süren çalışmalar sonucunda toplam 8 kişinin hayatını kaybetti",
+      "c": "DÜNYA",
+      "src": "Sabah"
     }
   ],
   "meta_api_calls": {
@@ -1637,7 +1638,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 133,
+      "publish": 138,
       "other": 15
     }
   },
@@ -1880,12 +1881,12 @@
       "s:Hürriyet": 2,
       "g:ana akım": 5,
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 4,
+      "g:hükümete yakın": 5,
       "s:Diken": 2,
       "s:NTV": 1,
       "s:CNN Türk": 1,
       "s:Euronews Türkçe": 1,
-      "s:Sabah": 1,
+      "s:Sabah": 2,
       "s:TRT Haber": 1,
       "g:kamu": 1
     }
@@ -2901,8 +2902,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 25,
-        "ikinci": 16,
+        "onay": 26,
+        "ikinci": 17,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -3034,6 +3035,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "Atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "story",
+        "baslik": "Almanya’daki bina faciasında bilanço ağırlaşıyor: Ölü sayısı 8’e yükseldi"
       }
     ],
     "listeler": [],
