@@ -467,24 +467,11 @@
     "https://shiftdelete.net/huawei-yapay-zeka-cipi-ascend-2027-islem-gucu-plani",
     "https://www.trthaber.com/haber/bilim-teknoloji/tubitaktan-gorunmezlik-pelerini-icin-cagri-golge-projesi-basliyor-968425.html",
     "https://www.aa.com.tr/tr/gundem/havalimaninda-yolcularin-ucaklara-guvenli-gecisini-binis-koprusu-operatorleri-sagliyor/4175433",
-    "https://www.trthaber.com/haber/dunya/fransa-hukumeti-ulke-esi-benzeri-gorulmemis-boyuttaki-siber-saldiri-dalgasiyla-karsi-karsiya-968496.html"
+    "https://www.trthaber.com/haber/dunya/fransa-hukumeti-ulke-esi-benzeri-gorulmemis-boyuttaki-siber-saldiri-dalgasiyla-karsi-karsiya-968496.html",
+    "https://www.cnnturk.com/ekonomi/memur-emeklilerine-seyyanen-zam-geliyor-mu-refah-payi-teklifi-mecliste-2027-memur-ve-emekli-zammi-refah-payi-tufe-ve-aylik-artis-3515891",
+    "https://www.trthaber.com/haber/ekonomi/gelir-ve-kurum-gecici-vergisinde-e-beyan-donemi-basliyor-968469.html"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "Savunma sanayisinde dev anlaşma: ASELSAN 274 milyon dolarlık imzayı attı",
-      "sum": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274 milyon 390 bin dolar değerinde yeni bir sözleşme imzalandı. Anlaşma kapsamında farklı tiplerde güdümlü mühimmatların tedariki gerçekleştirilecek.",
-      "d": "2026-12-30"
-    },
-    {
-      "category": "GÜNDEM",
-      "source": "Diken",
-      "title": "İddia: Motorine indirim bekleniyor: Güncel akaryakıt fiyatları",
-      "title_orig": "Motorine indirim bekleniyor: Güncel akaryakıt fiyatları",
-      "sum": "Motorine bu gece yarısı 3 lira 26 kuruş indirim beklenmesi bekleniyor. Hazine ve Maliye Bakanlığı'nın yıl başında otomatik zamlanan akaryakıt özel tüketim vergisini artırmamayı planladığı bildirildi. Brent petrol fiyatı ise 88,22 dolar sevi",
-      "d": "2026-12-30"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -611,6 +598,22 @@
       "title": "Fransa hükümeti: Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya",
       "sum": "Fransa Başbakanı Sebastien Lecornu, ülkesinin eşi benzeri görülmemiş boyut ve yoğunlukta bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Yapay zekanın bu saldırıların sanayileşmesine yol açtığını belirten Lecornu, devletin bil",
       "d": "2026-12-30"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "CNN Türk",
+      "title": "Demokrat Parti Milletvekili Haydar Altıntaş memur emeklilerine seyyanen zam verilmesi için kanun teklifi sundu",
+      "sum": "Emekliye her ay enflasyon zammı, memur emeklisi ek zam ve seyyanen zam teklifi araştırmaları hız kazandı. Meclis'e sunulan düzenlemede TÜFE artışlarının maaşlara aylık olarak yansıtılması, yıllık ekonomik büyümenin en az yarısı kadar refah ",
+      "d": "2026-12-30",
+      "seri": true
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "TRT Haber",
+      "title": "Gelir ve kurum geçici vergisinde eBeyan dönemi başlıyor",
+      "sum": "Gelir İdaresi Başkanlığı, gelir ve kurum geçici vergi beyannamelerinin Ekim-Aralık 2026 vergilendirme döneminden başlamak üzere 1 Ocak'tan itibaren Türkiye genelinde e-Beyan uygulaması üzerinden alınacağını açıkladı. Mükellefler bu dönem ve",
+      "d": "2026-12-30",
+      "seri": true
     }
   ],
   "daily_counts": {
@@ -692,13 +695,13 @@
       "breaking": 4
     },
     "2026-12-30": {
-      "reels": 9,
+      "reels": 10,
       "posts": 7,
       "stories": 11,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-30T19:31:02.445894+03:00",
+  "last_post_iso": "2026-12-30T20:45:54.331981+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
   "last_source": "TRT Haber",
   "last_category": "DÜNYA",
@@ -790,7 +793,7 @@
     "1630": 1798648262.4539766,
     "0700": 1798614113.554361,
     "1700": 1798650148.5515134,
-    "1745": 1798566362.022778,
+    "1745": 1798652754.683829,
     "0815": 1798618579.6556888,
     "breaking-18": 1798567314.680806,
     "0830": 1798619465.3026414,
@@ -1102,6 +1105,10 @@
       [
         1798650744.4,
         "story"
+      ],
+      [
+        1798653184.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1112,7 +1119,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798647983.1,
+      "ts": 1798652754.3,
       "usage": 36,
       "total": 100
     },
@@ -1213,6 +1220,10 @@
       [
         1798648708.4,
         "havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor"
+      ],
+      [
+        1798653184.8,
+        "1. hizmet üretici fiyatları kasım 2026'da yıllık yüzde 35,11 arttı. ulaştırma ve depolama hizmetleri yüzde 43,95 ile yıllık fiyat artışının en yüksek olduğu sek"
       ]
     ],
     "recent_variants": {
@@ -1242,20 +1253,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "İstanbul'da yılbaşı tedbirleri açıklandı: 8 ilçeye ağır tonajlı araç yasağı",
-      "s": "İstanbul Valiliği yılbaşı tedbirleri çerçevesinde sekiz ilçeye ağır tonajlı araçların ve iş makinelerinin girişini 28 saatliğine yasakladı. Kent genelinde toplam 52 bin 239 güvenlik personeli görev yapacak. Ayrıca eğlence mekanları, oteller",
-      "c": "GÜNDEM",
-      "src": "Euronews Türkçe"
-    },
-    {
-      "d": "2026-12-29",
-      "t": "İddia: Arjantin'de Çin'de üretilen elektrikli araçların ithalatını 10 yıl yasaklayacak yasa tasarısı sunuldu",
-      "s": "Arjantin Temsilciler Meclisi'ne sunulan yeni yasa tasarısı, Çin'de üretilen tüm elektrikli, hibrit ve şarj edilebilir hibrit araçların ithalatına 10 yıl süreyle yasak getirmeyi öngörüyor. Düzenleme kabul edilirse, yayımından 30 gün sonra yü",
-      "c": "EKONOMİ",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-29",
       "t": "İBB Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılması davasında ikinci duruşma görüldü",
@@ -1591,6 +1588,20 @@
       "s": "Fransa Başbakanı Sebastien Lecornu, ülkesinin eşi benzeri görülmemiş boyut ve yoğunlukta bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Yapay zekanın bu saldırıların sanayileşmesine yol açtığını belirten Lecornu, devletin bil",
       "c": "DÜNYA",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Demokrat Parti Milletvekili Haydar Altıntaş memur emeklilerine seyyanen zam verilmesi için kanun teklifi sundu",
+      "s": "Emekliye her ay enflasyon zammı, memur emeklisi ek zam ve seyyanen zam teklifi araştırmaları hız kazandı. Meclis'e sunulan düzenlemede TÜFE artışlarının maaşlara aylık olarak yansıtılması, yıllık ekonomik büyümenin en az yarısı kadar refah",
+      "c": "EKONOMİ",
+      "src": "CNN Türk"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Gelir ve kurum geçici vergisinde eBeyan dönemi başlıyor",
+      "s": "Gelir İdaresi Başkanlığı, gelir ve kurum geçici vergi beyannamelerinin Ekim-Aralık 2026 vergilendirme döneminden başlamak üzere 1 Ocak'tan itibaren Türkiye genelinde e-Beyan uygulaması üzerinden alınacağını açıkladı. Mükellefler bu dönem ve",
+      "c": "EKONOMİ",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1638,8 +1649,8 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 166,
-      "other": 17
+      "publish": 171,
+      "other": 18
     }
   },
   "original_content": {
@@ -2981,8 +2992,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 31,
-        "ikinci": 22,
+        "onay": 32,
+        "ikinci": 23,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -3144,6 +3155,11 @@
         "gun": "2026-12-30",
         "grup": "story",
         "baslik": "Fransa hükümeti: Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "1. Hizmet üretici fiyatları Kasım 2026'da yıllık yüzde 35,11 arttı. Ulaştırma ve depolama hizmetleri yüzde 43,95 ile yıllık fiyat artışının "
       }
     ],
     "listeler": [],
@@ -3151,14 +3167,11 @@
   },
   "gunluk_seri": {
     "tries": {
-      "2026-12-30": 1
+      "2026-12-30": 2
     },
-    "no": 8,
-    "last": "2026-12-29",
+    "no": 9,
+    "last": "2026-12-30",
     "recent": [
-      "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
-      "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
-      "Süt sektörü yeni yılda toparlanma bekliyor",
       "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı",
       "İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek",
       "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
@@ -3170,7 +3183,10 @@
       "Dolar 51,65 TL, son bir haftada yüzde 0,45 arttı",
       "Asgari ücret zammı sonrası 81 ilde denetim: 2 milyondan fazla ürün incelendi",
       "Akaryakıtta ÖTV artışı uygulanmayacak",
-      "Tunç, kırmızı et sektöründe fiyatların kontrolsüz şekilde artmasının piyasa dengesini bozabileceğini belirtti"
+      "Tunç, kırmızı et sektöründe fiyatların kontrolsüz şekilde artmasının piyasa dengesini bozabileceğini belirtti",
+      "TÜİK Kasım 2026 H-ÜFE'yi açıkladı: Hizmet fiyatları yıllık yüzde 35,11 arttı",
+      "Demokrat Parti Milletvekili Haydar Altıntaş memur emeklilerine seyyanen zam verilmesi için kanun teklifi sundu",
+      "Gelir ve kurum geçici vergisinde eBeyan dönemi başlıyor"
     ]
   },
   "facebook_reels": {
@@ -3278,10 +3294,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798476105.9,
-        "ok"
-      ],
       [
         1798480554.7,
         "ok"
@@ -3408,6 +3420,10 @@
       ],
       [
         1798648724.5,
+        "ok"
+      ],
+      [
+        1798653191.2,
         "ok"
       ]
     ],
