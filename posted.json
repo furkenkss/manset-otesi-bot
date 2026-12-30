@@ -437,16 +437,10 @@
     "https://www.milliyet.com.tr/gundem/kilicdaroglundan-ozele-yanit-bizim-tohumumuz-cumhuriyettir-7833745",
     "https://www.milliyet.com.tr/gundem/kilicdaroglundan-ozele-yanit-bizim-tohumumuz-cumhuriyettir-7833745",
     "https://www.dunya.com/saglik/hasta-haklari-yonetmeligi-degisti-hastanelerde-yeni-donem-basliyor-haberi-852611",
-    "https://www.dunya.com/ekonomi/yurt-disindan-telefon-ve-bilgisayar-getirecekler-dikkat-2027-bandrol-ucretleri-belli-oldu-haberi-852616"
+    "https://www.dunya.com/ekonomi/yurt-disindan-telefon-ve-bilgisayar-getirecekler-dikkat-2027-bandrol-ucretleri-belli-oldu-haberi-852616",
+    "https://www.hurriyet.com.tr/gundem/hakkaride-yamactan-kopan-kaya-kamyonete-isabet-etti-5-kisi-yaralandi-43431387"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "TRT Haber",
-      "title": "Akaryakıtta ÖTV artışı uygulanmayacak",
-      "sum": "Hazine ve Maliye Bakanlığı, ocak ayı başında otomatik olarak güncellenmesi gereken akaryakıt ÖTV artışını uygulamayacak. Bu adımla enflasyonla mücadele sürecine destek olunması amaçlanıyor. Benzin, motorin ve LPG'den alınan maktu ÖTV tutarl",
-      "d": "2026-12-29"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "ShiftDelete",
@@ -583,6 +577,13 @@
       "title_orig": "Yurt dışından telefon ve bilgisayar getirecekler dikkat! 2027 bandrol ücretleri belli oldu",
       "sum": "Yurt dışından ticari amaç dışında getirilecek televizyon, radyo ve video gibi görsel veya işitsel yayın alabilen cihazlar için 2027 yılında alınacak maktu ücretler belli oldu. Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı'na göre, mevcut ",
       "d": "2026-12-30"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "Hakkari’de yamaçtan kopan kaya kamyonete isabet etti: 5 kişi yaralandı",
+      "sum": "Hakkari-Yüksekova kara yolu Gündoğdu Mağarası yakınlarında yamaçtan kopan kaya parçasının seyir halindeki kamyonetin üzerine düşmesi sonucu 5 kişi yaralandı. Sürücü Ziya Kahraman ile araçta bulunan Arzu Kahraman, Rüveyda Kahraman, Ayten Atl",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -664,25 +665,25 @@
       "breaking": 4
     },
     "2026-12-30": {
-      "reels": 1,
+      "reels": 2,
       "posts": 2,
       "stories": 3,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-30T08:31:03.642812+03:00",
+  "last_post_iso": "2026-12-30T10:01:53.107621+03:00",
   "last_breaking_iso": "2026-12-30T09:02:14.558421+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "world_ambient",
+  "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -760,7 +761,7 @@
     "1545": 1798559192.1287043,
     "breaking-16": 1798560114.3169575,
     "1630": 1798561863.7461262,
-    "0700": 1798527703.4741604,
+    "0700": 1798614113.554361,
     "1700": 1798563723.9522777,
     "1745": 1798566362.022778,
     "0815": 1798532186.6150603,
@@ -787,14 +788,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798441625.5,
-        "story"
-      ],
-      [
-        1798441736.4,
-        "feed"
-      ],
       [
         1798442249.0,
         "feed"
@@ -1090,6 +1083,10 @@
       [
         1798612189.5,
         "story"
+      ],
+      [
+        1798614722.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1100,7 +1097,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798608663.7,
+      "ts": 1798614113.1,
       "usage": 38,
       "total": 100
     },
@@ -1122,14 +1119,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798525927.1,
-        "pi̇yasalar açiliş özeti̇"
-      ],
-      [
-        1798528070.5,
-        "asgari ücret zammı sonrası 81 ilde denetim: 2 milyondan fazla ürün incelendi"
-      ],
       [
         1798530349.4,
         "i̇stanbul'da yılbaşı tedbirleri açıklandı: 8 ilçeye ağır tonajlı araç yasağı"
@@ -1209,16 +1198,20 @@
       [
         1798612083.3,
         "pi̇yasalar açiliş özeti̇ • 09:27"
+      ],
+      [
+        1798614722.0,
+        "hakkari’de yamaçtan kopan kaya kamyonete isabet etti: 5 kişi yaralandı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1238,13 +1231,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, 2027 yılı emekli zammı tahminlerini açıkladı",
-      "s": "Çalışma Ekonomisi Uzmanı Prof. Dr. Aziz Çelik, ocak ayında yapılacak 2027 emekli zammına ilişkin tahminlerini paylaştı. Çelik, SSK ve Bağ-Kur emeklileri için zam oranının yüzde 10,5, memur emeklileri için ise yüzde 8,5 ile 9 arasında olacağ",
-      "c": "EKONOMİ",
-      "src": "Cumhuriyet"
-    },
     {
       "d": "2026-12-28",
       "t": "Ege Denizi - [173.73 km] Datça (Muğla): 4,6 büyüklüğünde deprem",
@@ -1587,6 +1573,13 @@
       "s": "Yurt dışından ticari amaç dışında getirilecek televizyon, radyo ve video gibi görsel veya işitsel yayın alabilen cihazlar için 2027 yılında alınacak maktu ücretler belli oldu. Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı'na göre, mevcut",
       "c": "EKONOMİ",
       "src": "Dünya"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Hakkari’de yamaçtan kopan kaya kamyonete isabet etti: 5 kişi yaralandı",
+      "s": "Hakkari-Yüksekova kara yolu Gündoğdu Mağarası yakınlarında yamaçtan kopan kaya parçasının seyir halindeki kamyonetin üzerine düşmesi sonucu 5 kişi yaralandı. Sürücü Ziya Kahraman ile araçta bulunan Arzu Kahraman, Rüveyda Kahraman, Ayten Atl",
+      "c": "GÜNDEM",
+      "src": "Hürriyet"
     }
   ],
   "meta_api_calls": {
@@ -1634,8 +1627,8 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 48,
-      "other": 8
+      "publish": 53,
+      "other": 9
     }
   },
   "original_content": {
@@ -1873,7 +1866,9 @@
       "g:ekonomi": 3,
       "s:Cumhuriyet": 1,
       "g:muhalif": 1,
-      "s:Dünya": 2
+      "s:Dünya": 2,
+      "s:Hürriyet": 1,
+      "g:ana akım": 1
     }
   },
   "video_specials": {
@@ -2854,7 +2849,7 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 9
+        "onay": 10
       }
     },
     "yayinlar": [
@@ -2902,6 +2897,11 @@
         "gun": "2026-12-30",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "Hakkari’de yamaçtan kopan kaya kamyonete isabet etti: 5 kişi yaralandı"
       }
     ],
     "listeler": [],
@@ -2968,11 +2968,6 @@
     "last": "2026-12-24"
   },
   "hikaye_ayna": [
-    [
-      "17940670260413930",
-      "18002468496057342",
-      1798441625.5
-    ],
     [
       "18085179665401761",
       "17954163987360105",
@@ -3051,10 +3046,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798441739.2,
-        "ok"
-      ],
       [
         1798442264.2,
         "ok"
@@ -3173,6 +3164,10 @@
       ],
       [
         1798612192.2,
+        "ok"
+      ],
+      [
+        1798614750.6,
         "ok"
       ]
     ],
