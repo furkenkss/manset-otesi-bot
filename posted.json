@@ -453,17 +453,14 @@
     "https://www.yenisafak.com/gundem/kayikta-olu-bulunmustu-6-kisi-gozaltina-alindi-4887236",
     "https://www.cumhuriyet.com.tr/turkiye/ibb-yoneticisi-erhan-karaal-in-kacirilmasi-davasinda-9-sanik-tahliye-edildi-2569254",
     "https://www.hurriyet.com.tr/gundem/5-yasindaki-cocuk-influenza-enfeksiyonu-sonrasi-hayatini-kaybetti-43431930",
-    "https://www.cumhuriyet.com.tr/ekonomi/tuik-kasim-2026-h-ufe-yi-acikladi-hizmet-fiyatlari-yillik-yuzde-35-11-artti-2569204"
+    "https://www.cumhuriyet.com.tr/ekonomi/tuik-kasim-2026-h-ufe-yi-acikladi-hizmet-fiyatlari-yillik-yuzde-35-11-artti-2569204",
+    "https://www.sozcu.com.tr/chp-ile-yeni-parti-arasindaki-bozuk-tohum-polemigi-buyuyor-p394950",
+    "https://www.sozcu.com.tr/chp-ile-yeni-parti-arasindaki-bozuk-tohum-polemigi-buyuyor-p394950",
+    "https://www.sozcu.com.tr/chp-ile-yeni-parti-arasindaki-bozuk-tohum-polemigi-buyuyor-p394950",
+    "https://www.sozcu.com.tr/chp-ile-yeni-parti-arasindaki-bozuk-tohum-polemigi-buyuyor-p394950",
+    "https://www.yenisafak.com/gundem/20-yillik-sir-jasatin-calismasiyla-cozuldu-12-yasindaki-gultenin-babasi-tutuklandi-4887269"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Sabah",
-      "title": "İran’dan çarpıcı ABD değerlendirmesi. “Küba'ya İran savaşının çıkmazından kurtulmak için saldırdı”",
-      "title_orig": "İran’dan çarpıcı ABD değerlendirmesi! “Küba'ya İran savaşının çıkmazından kurtulmak için saldırdı”",
-      "sum": "İran Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Muhsin Rızai, \"ABD, kaybettiği itibarını yeniden tesis etmek amacıyla Küba'ya saldırdı ancak bu girişim, ülkenin uluslararası alandaki itibarını daha da zedelemekten başka bir sonuç doğurm",
-      "d": "2026-12-29"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "Webrazzi",
@@ -599,6 +596,13 @@
       "title": "TÜİK Kasım 2026 H-ÜFE'yi açıkladı: Hizmet fiyatları yıllık yüzde 35,11 arttı",
       "sum": "Türkiye İstatistik Kurumu, Kasım 2026 dönemine ilişkin Hizmet Üretici Fiyat Endeksi verilerini açıkladı. Buna göre hizmet üretici fiyatları kasımda bir önceki aya göre yüzde 0,18 azaldı, yıllık bazda ise yüzde 35,11 arttı. Hizmet sektörleri",
       "d": "2026-12-30"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "20 yıllık sır JASAT'ın çalışmasıyla çözüldü: 12 yaşındaki Gülten'in babası tutuklandı",
+      "sum": "Edirne'nin İpsala ilçesinde 2006 yılında kaybolduktan 52 gün sonra cesedi bulunan 12 yaşındaki Gülten Kavaklar'ın cinayeti, Jandarma Suç Araştırma Timi ekiplerinin çalışmasıyla 20 yıl sonra aydınlatıldı. Gözaltına alınan ve ifadesindeki çel",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -680,25 +684,25 @@
       "breaking": 4
     },
     "2026-12-30": {
-      "reels": 5,
+      "reels": 6,
       "posts": 5,
       "stories": 7,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-30T14:15:51.857024+03:00",
+  "last_post_iso": "2026-12-30T15:31:06.941282+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "EKONOMİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
+  "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -786,7 +790,7 @@
     "0930": 1798623103.9060411,
     "0945": 1798623947.926965,
     "breaking-20": 1798574520.1353955,
-    "1230": 1798547462.0839136,
+    "1230": 1798633866.9501634,
     "breaking-22": 1798495423.173602,
     "1530": 1798558307.4494102,
     "breaking-06": 1798610534.5677874,
@@ -1090,6 +1094,10 @@
       [
         1798631677.3,
         "story"
+      ],
+      [
+        1798634464.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1122,14 +1130,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798543669.7,
-        "ps plus'tan ocak 2027'de 6 oyun kaldırılıyor"
-      ],
-      [
-        1798547889.8,
-        "bddk açıkladı: bankacılık sektörünün kârı 963 milyar tl oldu"
-      ],
       [
         1798551550.0,
         "cumhurbaşkanı erdoğan: türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık"
@@ -1205,16 +1205,20 @@
       [
         1798629875.5,
         "5 yaşındaki çocuk influenza enfeksiyonu sonrası hayatını kaybetti"
+      ],
+      [
+        1798634464.1,
+        "20 yıllık sır jasat'ın çalışmasıyla çözüldü: 12 yaşındaki gülten'in babası tutuklandı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1234,13 +1238,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Dışişleri Bakanlığı'ndan ABD'nin Küba'ya saldırısına ilişkin açıklama",
-      "s": "Dışişleri Bakanlığı, ABD'nin Küba'ya saldırısının ardından yazılı bir açıklama yaparak gelişmeleri yakından takip ettiklerini duyurdu. Açıklamada \"Türkiye, bölgesel istikrarın korunmasına ve Küba halkının huzur ve esenliğine önem atfetmekte",
-      "c": "GÜNDEM",
-      "src": "Cumhuriyet"
-    },
     {
       "d": "2026-12-28",
       "t": "Yeni nesil benzin satışa çıktı: Araçlarda altı ay boyunca denenecek",
@@ -1583,6 +1580,13 @@
       "s": "Türkiye İstatistik Kurumu, Kasım 2026 dönemine ilişkin Hizmet Üretici Fiyat Endeksi verilerini açıkladı. Buna göre hizmet üretici fiyatları kasımda bir önceki aya göre yüzde 0,18 azaldı, yıllık bazda ise yüzde 35,11 arttı. Hizmet sektörleri",
       "c": "EKONOMİ",
       "src": "Cumhuriyet"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "20 yıllık sır JASAT'ın çalışmasıyla çözüldü: 12 yaşındaki Gülten'in babası tutuklandı",
+      "s": "Edirne'nin İpsala ilçesinde 2006 yılında kaybolduktan 52 gün sonra cesedi bulunan 12 yaşındaki Gülten Kavaklar'ın cinayeti, Jandarma Suç Araştırma Timi ekiplerinin çalışmasıyla 20 yıl sonra aydınlatıldı. Gözaltına alınan ve ifadesindeki çel",
+      "c": "GÜNDEM",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1630,7 +1634,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 111,
+      "publish": 118,
       "other": 13
     }
   },
@@ -1872,8 +1876,8 @@
       "s:Dünya": 3,
       "s:Hürriyet": 2,
       "g:ana akım": 5,
-      "s:Yeni Şafak": 2,
-      "g:hükümete yakın": 2,
+      "s:Yeni Şafak": 3,
+      "g:hükümete yakın": 3,
       "s:Diken": 1,
       "s:NTV": 1,
       "s:CNN Türk": 1,
@@ -2869,8 +2873,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 21,
-        "ikinci": 12,
+        "onay": 22,
+        "ikinci": 13,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -2982,6 +2986,11 @@
         "gun": "2026-12-30",
         "grup": "story",
         "baslik": "TÜİK Kasım 2026 H-ÜFE'yi açıkladı: Hizmet fiyatları yıllık yüzde 35,11 arttı"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "20 yıllık sır JASAT'ın çalışmasıyla çözüldü: 12 yaşındaki Gülten'in babası tutuklandı"
       }
     ],
     "listeler": [],
@@ -3016,10 +3025,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798543717.2,
-        "2600138127120605"
-      ],
-      [
         1798619936.1,
         "3805767699580236"
       ],
@@ -3038,6 +3043,10 @@
       [
         1798629911.3,
         "1515609178307044"
+      ],
+      [
+        1798634505.4,
+        "2238453940089847"
       ]
     ]
   },
@@ -3242,6 +3251,10 @@
       ],
       [
         1798629118.0,
+        "ok"
+      ],
+      [
+        1798634513.6,
         "ok"
       ]
     ],
