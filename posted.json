@@ -465,16 +465,10 @@
     "https://www.sabah.com.tr/dunya/almanyadaki-bina-faciasinda-bilanco-agirlasiyor-olu-sayisi-8e-yukseldi-7732886",
     "https://www.aa.com.tr/tr/ekonomi/musiaddan-abye-made-with-europe-cagrisi/4175745",
     "https://shiftdelete.net/huawei-yapay-zeka-cipi-ascend-2027-islem-gucu-plani",
-    "https://www.trthaber.com/haber/bilim-teknoloji/tubitaktan-gorunmezlik-pelerini-icin-cagri-golge-projesi-basliyor-968425.html"
+    "https://www.trthaber.com/haber/bilim-teknoloji/tubitaktan-gorunmezlik-pelerini-icin-cagri-golge-projesi-basliyor-968425.html",
+    "https://www.aa.com.tr/tr/gundem/havalimaninda-yolcularin-ucaklara-guvenli-gecisini-binis-koprusu-operatorleri-sagliyor/4175433"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Hürriyet",
-      "title": "Hakkari’de yamaçtan kopan kaya kamyonete isabet etti: 5 kişi yaralandı",
-      "sum": "Hakkari-Yüksekova kara yolu Gündoğdu Mağarası yakınlarında yamaçtan kopan kaya parçasının seyir halindeki kamyonetin üzerine düşmesi sonucu 5 kişi yaralandı. Sürücü Ziya Kahraman ile araçta bulunan Arzu Kahraman, Rüveyda Kahraman, Ayten Atl",
-      "d": "2026-12-30"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -609,6 +603,13 @@
       "title": "TÜBİTAKtan Görünmezlik Pelerini için çağrı: GÖLGE Projesi başlıyor",
       "sum": "TÜBİTAK Savunma ve Güvenlik Teknolojileri Araştırma Destek Grubu (SAVTAG), askerlerin termal kameralarla görüntülenmesini engellemek veya görüntüleme sistemini yanıltmak amacıyla Görünmezlik Yeteneği (GÖLGE) Projesi için çağrı açtı. Pelerin",
       "d": "2026-12-30"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor",
+      "sum": "İstanbul Havalimanı'nda görevli biniş köprüsü operatörleri, uçakların park pozisyonuna yanaşmasının ardından emniyet kontrollerini yaparak yolcuların terminal ile uçak arasındaki geçişini sağlıyor. İGA Yolcu Biniş Köprüsü Müdür Yardımcısı K",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -690,22 +691,22 @@
       "breaking": 4
     },
     "2026-12-30": {
-      "reels": 8,
+      "reels": 9,
       "posts": 7,
       "stories": 10,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-30T18:31:40.211517+03:00",
+  "last_post_iso": "2026-12-30T19:31:02.445894+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "TRT Haber",
+  "last_source": "Anadolu Ajansı",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "DÜNYA",
     "EKONOMİ",
     "TEKNOLOJİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
@@ -785,7 +786,7 @@
     "1500": 1798642898.039763,
     "1545": 1798645594.2606893,
     "breaking-16": 1798646526.7526937,
-    "1630": 1798561863.7461262,
+    "1630": 1798648262.4539766,
     "0700": 1798614113.554361,
     "1700": 1798563723.9522777,
     "1745": 1798566362.022778,
@@ -1100,6 +1101,10 @@
       [
         1798646211.4,
         "story"
+      ],
+      [
+        1798648708.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1132,10 +1137,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798562292.3,
-        "1. ticaret bakanlığı 2027 asgari ücret sonrası 81 ilde denetim başlattı. bakanlık, asgari ücret artışını fırsata çevirerek haksız fiyat artışı yapan işletmeleri"
-      ],
       [
         1798566835.9,
         "i̇ran’dan çarpıcı abd değerlendirmesi. “küba'ya i̇ran savaşının çıkmazından kurtulmak için saldırdı”"
@@ -1211,16 +1212,20 @@
       [
         1798645295.4,
         "huawei yapay zeka çiplerine 2027'de yükleniyor"
+      ],
+      [
+        1798648708.4,
+        "havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1240,13 +1245,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "ABD, Küba'daki askeri üssü F-35 uçaklarıyla vurdu ve Küba yönetimi diplomatik ilişkileri kesti",
-      "s": "ABD, pazartesi günü dört F-35 savaş uçağıyla Küba'daki bir tersane ve askeri üssü hedef aldı. Saldırı sonrası Küba Devlet Başkanı Miguel Diaz-Canel, \"Kimse burada teslim olmuyor!\" diyerek ABD ile diplomatik ilişkilerin kesildiğini duyurdu.",
-      "c": "GÜNDEM",
-      "src": "Sözcü"
-    },
     {
       "d": "2026-12-29",
       "t": "Asgari ücret zammı sonrası 81 ilde denetim: 2 milyondan fazla ürün incelendi",
@@ -1589,6 +1587,13 @@
       "s": "TÜBİTAK Savunma ve Güvenlik Teknolojileri Araştırma Destek Grubu (SAVTAG), askerlerin termal kameralarla görüntülenmesini engellemek veya görüntüleme sistemini yanıltmak amacıyla Görünmezlik Yeteneği (GÖLGE) Projesi için çağrı açtı. Pelerin",
       "c": "GÜNDEM",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor",
+      "s": "İstanbul Havalimanı'nda görevli biniş köprüsü operatörleri, uçakların park pozisyonuna yanaşmasının ardından emniyet kontrollerini yaparak yolcuların terminal ile uçak arasındaki geçişini sağlıyor. İGA Yolcu Biniş Köprüsü Müdür Yardımcısı K",
+      "c": "GÜNDEM",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1636,7 +1641,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 156,
+      "publish": 161,
       "other": 17
     }
   },
@@ -1886,8 +1891,8 @@
       "s:Euronews Türkçe": 1,
       "s:Sabah": 2,
       "s:TRT Haber": 2,
-      "g:kamu": 3,
-      "s:Anadolu Ajansı": 1,
+      "g:kamu": 4,
+      "s:Anadolu Ajansı": 2,
       "s:ShiftDelete": 1
     }
   },
@@ -2798,6 +2803,26 @@
       "author": "ListosParaRodar",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-30T16:38:35Z",
+      "context": "Havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor",
+      "provider": "pixabay",
+      "id": "15164",
+      "page_url": "https://pixabay.com/videos/id-15164/",
+      "author": "BestEdmontonMall",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-30T16:38:35Z",
+      "context": "Havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor",
+      "provider": "pixabay",
+      "id": "3593",
+      "page_url": "https://pixabay.com/videos/id-3593/",
+      "author": "Life-Of-Vids",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2887,7 +2912,9 @@
     "pixabay:59267",
     "pixabay:47220",
     "pixabay:47221",
-    "pixabay:197208"
+    "pixabay:197208",
+    "pixabay:15164",
+    "pixabay:3593"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2957,8 +2984,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 29,
-        "ikinci": 20,
+        "onay": 30,
+        "ikinci": 21,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -3110,6 +3137,11 @@
         "gun": "2026-12-30",
         "grup": "story",
         "baslik": "TÜBİTAKtan Görünmezlik Pelerini için çağrı: GÖLGE Projesi başlıyor"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "Havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor"
       }
     ],
     "listeler": [],
@@ -3117,7 +3149,7 @@
   },
   "gunluk_seri": {
     "tries": {
-      "2026-12-29": 1
+      "2026-12-30": 1
     },
     "no": 8,
     "last": "2026-12-29",
@@ -3245,10 +3277,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798472677.0,
-        "ok"
-      ],
-      [
         1798476105.9,
         "ok"
       ],
@@ -3374,6 +3402,10 @@
       ],
       [
         1798643578.9,
+        "ok"
+      ],
+      [
+        1798648724.5,
         "ok"
       ]
     ],
