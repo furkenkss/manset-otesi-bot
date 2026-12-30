@@ -476,16 +476,10 @@
     "https://www.aa.com.tr/tr/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti/4176191",
     "https://www.hurriyet.com.tr/gundem/istanbul-icin-ulasimda-yilbasi-karari-metro-kesintisiz-toplu-ulasim-ucretsiz-43432462",
     "https://tr.euronews.com/2026/12/30/abd-turkiyenin-s-400-kararini-memnuniyetle-karsiliyoruz",
-    "https://tr.euronews.com/2026/12/30/rio-de-janeiroda-yilbasi-oncesi-asiri-sicaklar-elektrik-kesintilerine-yol-acti"
+    "https://tr.euronews.com/2026/12/30/rio-de-janeiroda-yilbasi-oncesi-asiri-sicaklar-elektrik-kesintilerine-yol-acti",
+    "https://www.bloomberght.com/thy-den-airbus-siparislerinde-degisiklik-3799285"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Euronews Türkçe",
-      "title": "TDK açıkladı: 2026 yılının kelimesi 'gerçeklik' seçildi",
-      "sum": "TDK ve Ankara Üniversitesi iş birliğiyle düzenlenen halk oylamasında “erdem”, “güven”, “merhamet” ve “umut” kelimelerini geride bırakan “gerçeklik”, 2026 yılının kelimesi seçildi.",
-      "d": "2026-12-30"
-    },
     {
       "category": "GÜNDEM",
       "source": "Cumhuriyet",
@@ -621,6 +615,13 @@
       "title": "Rio de Janeiro'da yılbaşı öncesi aşırı sıcaklar elektrik kesintilerine yol açtı",
       "sum": "Brezilya'nın Rio de Janeiro kentinde, aşırı sıcaklar ve şebekedeki aşırı yüklenme nedeniyle Leme ve Copacabana dahil bazı mahallelerde saatler süren elektrik kesintileri yaşandı. Hava sıcaklığının 40 derece civarında seyrettiği kentte, yılb",
       "d": "2026-12-30"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Bloomberg HT",
+      "title": "THY'den Airbus siparişlerinde değişiklik",
+      "sum": "Türk Hava Yolları, Airbus'a verdiği 25 adet A350-900 tipi uçak siparişini A350-1000 modeline dönüştürme ve 10 adet A350F tipi uçak için kesin sipariş verme kararı aldı. Şirket ayrıca beş adet A350F tipi uçağın satın alma hakkını kesin sipar",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -706,19 +707,25 @@
       "posts": 7,
       "stories": 13,
       "breaking": 4
+    },
+    "2026-12-31": {
+      "reels": 0,
+      "posts": 0,
+      "stories": 1,
+      "breaking": 0
     }
   },
   "last_post_iso": "2026-12-30T23:46:25.321725+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Euronews Türkçe",
-  "last_category": "DÜNYA",
+  "last_source": "Bloomberg HT",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -769,9 +776,10 @@
     "2026-12-30": [
       "top5_morning",
       "markets_open"
-    ]
+    ],
+    "2026-12-31": []
   },
-  "token_check_date": "2026-12-30",
+  "token_check_date": "2026-12-31",
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
@@ -781,7 +789,7 @@
     "1930": 1798659140.564572,
     "2010": 1798661517.0166104,
     "2045": 1798663585.3298347,
-    "2105": 1798578373.9483511,
+    "2105": 1798664771.8385377,
     "breaking-04": 1798603315.6931903,
     "0620": 1798611684.0557694,
     "1045": 1798627581.638505,
@@ -1116,6 +1124,10 @@
       [
         1798664300.9,
         "feed"
+      ],
+      [
+        1798665038.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1126,7 +1138,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798660832.6,
+      "ts": 1798664771.4,
       "usage": 37,
       "total": 100
     },
@@ -1260,13 +1272,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Kadıköy'de şantiyede hareketli dakikalar: Ağaç konteynerlerin üzerine düştü, 1 işçi yaralandı",
-      "s": "İstanbul Kadıköy'deki bir şantiyede henüz belirlenemeyen bir nedenle devrilen ağaç, işçilerin kaldığı konteynerlerin üzerine düştü. Olayda yaralanan bir işçi, sağlık ekiplerinin ilk müdahalesinin ardından hastaneye kaldırıldı. İhbar üzerine",
-      "c": "GÜNDEM",
-      "src": "Cumhuriyet"
-    },
     {
       "d": "2026-12-29",
       "t": "Türkiye'nin en yaşlı zeytin ağacı 1665 yaşında",
@@ -1609,6 +1614,13 @@
       "s": "Brezilya'nın Rio de Janeiro kentinde, aşırı sıcaklar ve şebekedeki aşırı yüklenme nedeniyle Leme ve Copacabana dahil bazı mahallelerde saatler süren elektrik kesintileri yaşandı. Hava sıcaklığının 40 derece civarında seyrettiği kentte, yılb",
       "c": "DÜNYA",
       "src": "Euronews Türkçe"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "THY'den Airbus siparişlerinde değişiklik",
+      "s": "Türk Hava Yolları, Airbus'a verdiği 25 adet A350-900 tipi uçak siparişini A350-1000 modeline dönüştürme ve 10 adet A350F tipi uçak için kesin sipariş verme kararı aldı. Şirket ayrıca beş adet A350F tipi uçağın satın alma hakkını kesin sipar",
+      "c": "GÜNDEM",
+      "src": "Bloomberg HT"
     }
   ],
   "meta_api_calls": {
@@ -1658,6 +1670,10 @@
     "2026-12-30": {
       "publish": 196,
       "other": 24
+    },
+    "2026-12-31": {
+      "publish": 3,
+      "other": 2
     }
   },
   "original_content": {
@@ -1844,29 +1860,8 @@
       "followers_delta": 76
     }
   },
-  "channel_summary_sent": "2026-12-29",
+  "channel_summary_sent": "2026-12-30",
   "source_mix": {
-    "2026-12-28": {
-      "s:NTV": 3,
-      "g:ana akım": 5,
-      "s:Sözcü": 2,
-      "g:muhalif": 6,
-      "s:Dünya": 3,
-      "g:ekonomi": 5,
-      "s:Sabah": 2,
-      "g:hükümete yakın": 6,
-      "s:Yeni Şafak": 4,
-      "s:Bloomberg HT": 1,
-      "s:Anadolu Ajansı": 3,
-      "g:kamu": 6,
-      "s:TRT Haber": 3,
-      "s:Cumhuriyet": 3,
-      "s:Hürriyet": 1,
-      "s:Diken": 1,
-      "s:Euronews Türkçe": 1,
-      "s:Ekonomim": 1,
-      "s:DonanımHaber": 1
-    },
     "2026-12-29": {
       "s:Hürriyet": 2,
       "g:ana akım": 6,
@@ -1909,6 +1904,10 @@
       "g:kamu": 6,
       "s:Anadolu Ajansı": 3,
       "s:ShiftDelete": 1
+    },
+    "2026-12-31": {
+      "s:Bloomberg HT": 1,
+      "g:ekonomi": 1
     }
   },
   "video_specials": {
@@ -3018,193 +3017,16 @@
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
         }
+      },
+      "2026-12-31": {
+        "onay": 1
       }
     },
     "yayinlar": [
       {
-        "gun": "2026-12-30",
+        "gun": "2026-12-31",
         "grup": "story",
-        "baslik": "2027'de tahvil alımları daha aktif kullanılacak"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "30.12.2026"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "Hasta Hakları Yönetmeliği değişti: Hastanelerde yeni dönem başlıyor"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": "Yurt dışından telefon ve bilgisayar getirecekler dikkat 2027 bandrol ücretleri belli oldu"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "PİYASALAR AÇILIŞ ÖZETİ • 09:27"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "Hakkari’de yamaçtan kopan kaya kamyonete isabet etti: 5 kişi yaralandı"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "Bitcoin'de kritik eşik: Glassnode yükseliş için 51 bin doları işaret etti"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": "Savunma sanayisinde dev anlaşma: ASELSAN 274 milyon dolarlık imzayı attı"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": "İddia: Motorine indirim bekleniyor: Güncel akaryakıt fiyatları"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "Borsa İstanbul’da yılbaşı nedeniyle takas tarihleri değişti"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "Arap Birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": "İddia: iPhone Air 2’nin satış beklentisi düşük"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "16 yaşındaki Erzurumlu lise öğrencisi ayda 10 bin dolar kazanıyor: 175 ülkeye sattı"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": "TDK açıkladı: 2026 yılının kelimesi 'gerçeklik' seçildi"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "İBB yöneticisi Erhan Karaal’ın kaçırılması davasında 9 sanık tahliye edildi"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "5 yaşındaki çocuk influenza enfeksiyonu sonrası hayatını kaybetti"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": "TÜİK Kasım 2026 H-ÜFE'yi açıkladı: Hizmet fiyatları yıllık yüzde 35,11 arttı"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "20 yıllık sır JASAT'ın çalışmasıyla çözüldü: 12 yaşındaki Gülten'in babası tutuklandı"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": "Türkiye ile Bangladeş arasında enerji iş birliği: Hidrokarbon sahaları masada"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "Düzce'de Gustav Klimt imzalı tablo bulundu iddiası: İki gözaltı"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "Atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": "Almanya’daki bina faciasında bilanço ağırlaşıyor: Ölü sayısı 8’e yükseldi"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "MÜSİAD'dan AB'ye \"Made with Europe\" çağrısı"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "Huawei yapay zeka çiplerine 2027'de yükleniyor"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": "TÜBİTAKtan Görünmezlik Pelerini için çağrı: GÖLGE Projesi başlıyor"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "Havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": "Fransa hükümeti: Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "1. Hizmet üretici fiyatları Kasım 2026'da yıllık yüzde 35,11 arttı. Ulaştırma ve depolama hizmetleri yüzde 43,95 ile yıllık fiyat artışının "
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "Kar tatili, 31 Aralık Perşembe: Kars"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": "İddia: Aydın Ünal, AK Parti'nin 2027 ve sonrasında yeniden siyasetin merkezinde olacağını ve kabine değişikliğinin sürpriz olmayacağını söyl"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "story",
-        "baslik": "İstanbul için ulaşımda yılbaşı kararı... Metro kesintisiz, toplu ulaşım ücretsiz"
-      },
-      {
-        "gun": "2026-12-30",
-        "grup": "akis",
-        "baslik": "Rio de Janeiro'da yılbaşı öncesi aşırı sıcaklar elektrik kesintilerine yol açtı"
+        "baslik": "THY'den Airbus siparişlerinde değişiklik"
       }
     ],
     "listeler": [],
