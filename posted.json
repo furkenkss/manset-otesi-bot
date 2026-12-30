@@ -460,16 +460,10 @@
     "https://www.sozcu.com.tr/chp-ile-yeni-parti-arasindaki-bozuk-tohum-polemigi-buyuyor-p394950",
     "https://www.yenisafak.com/gundem/20-yillik-sir-jasatin-calismasiyla-cozuldu-12-yasindaki-gultenin-babasi-tutuklandi-4887269",
     "https://www.sabah.com.tr/ekonomi/bakan-bayraktar-duyurdu-turkiye-ile-banglades-arasinda-enerji-is-birligi-hidrokarbon-sahalari-masada-7732838",
-    "https://www.diken.com.tr/duzcede-gustav-klimt-imzali-tablo-bulundu-iddiasi-iki-gozalti/?utm_source=rss&utm_medium=rss&utm_campaign=duzcede-gustav-klimt-imzali-tablo-bulundu-iddiasi-iki-gozalti"
+    "https://www.diken.com.tr/duzcede-gustav-klimt-imzali-tablo-bulundu-iddiasi-iki-gozalti/?utm_source=rss&utm_medium=rss&utm_campaign=duzcede-gustav-klimt-imzali-tablo-bulundu-iddiasi-iki-gozalti",
+    "https://www.trthaber.com/haber/ekonomi/atik-yaglari-bos-araziye-doken-isletmeye-104-milyon-lira-ceza-968455.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "CNN Türk",
-      "title": "Dualı ve dini yeni yıl mesajları 2027: Manevi ve huzur dolu yeni yıl dilekleri - Dualı, ayetli ve hadisli hayırlı seneler mesajları",
-      "sum": "Vatandaşlar 2027 yılına girerken sevdikleriyle paylaşabilecekleri dualı, ayetli ve dini yeni yıl mesajlarını araştırıyor. Haber içerisinde sosyal medyada gönderilebilecek manevi dileklerin yanı sıra, yeni yıla girerken okunabilecek ayet ve ",
-      "d": "2026-12-29"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -605,6 +599,13 @@
       "title": "Düzce'de Gustav Klimt imzalı tablo bulundu iddiası: İki gözaltı",
       "sum": "Düzce'de düzenlenen tarihi eser kaçakçılığı operasyonunda, ressam Gustav Klimt imzalı olduğu düşünülen ve \"Meryem Ana\" tasviri bulunan bir tablo ele geçirildi. Tablonun değerinin 60 milyon avro (yaklaşık 3,3 milyar lira) olduğu öne sürüldü.",
       "d": "2026-12-30"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "TRT Haber",
+      "title": "Atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza",
+      "sum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ekiplerinin Adana'da yaptığı denetimlerde, Büyükşehir Belediyesine ait toplu taşıma araçlarının bakımını yapan bir işletmenin atık suları ve tehlikeli atık motor yağlarını boş araziye döktüğü",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -686,22 +687,22 @@
       "breaking": 4
     },
     "2026-12-30": {
-      "reels": 6,
+      "reels": 7,
       "posts": 6,
       "stories": 8,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-30T16:31:44.396127+03:00",
+  "last_post_iso": "2026-12-30T16:46:03.984228+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Diken",
+  "last_source": "TRT Haber",
   "last_category": "GÜNDEM",
   "recent_categories": [
     "GÜNDEM",
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
@@ -776,7 +777,7 @@
     "1300": 1798635748.6695564,
     "0530": 1798608664.0941584,
     "1330": 1798637504.4056747,
-    "1345": 1798551955.9751172,
+    "1345": 1798638363.9931128,
     "1415": 1798553782.7316287,
     "1500": 1798556473.23921,
     "1545": 1798559192.1287043,
@@ -1096,6 +1097,10 @@
       [
         1798638027.3,
         "feed"
+      ],
+      [
+        1798638922.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1207,16 +1212,20 @@
       [
         1798638027.3,
         "düzce'de gustav klimt imzalı tablo bulundu iddiası: i̇ki gözaltı"
+      ],
+      [
+        1798638922.8,
+        "atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1236,13 +1245,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "THY'den KKTC seferlerinde avantajlı bilet kampanyası",
-      "s": "Kampanyadan yararlanmak isteyen yolcuların biletlerini yarın saat 23.59'a kadar THY'nin internet sitesi veya mobil uygulaması üzerinden satın almaları gerekiyor. İndirimli biletler 8 Şubat ile 30 Nisan 2027 tarihleri arasındaki uçuşlarda ge",
-      "c": "GÜNDEM",
-      "src": "Anadolu Ajansı"
-    },
     {
       "d": "2026-12-28",
       "t": "Borsa İstanbul'da standart altının kilogram fiyatı 6 milyon 20 bin liraya geriledi",
@@ -1585,6 +1587,13 @@
       "s": "Düzce'de düzenlenen tarihi eser kaçakçılığı operasyonunda, ressam Gustav Klimt imzalı olduğu düşünülen ve \"Meryem Ana\" tasviri bulunan bir tablo ele geçirildi. Tablonun değerinin 60 milyon avro (yaklaşık 3,3 milyar lira) olduğu öne sürüldü.",
       "c": "GÜNDEM",
       "src": "Diken"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza",
+      "s": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ekiplerinin Adana'da yaptığı denetimlerde, Büyükşehir Belediyesine ait toplu taşıma araçlarının bakımını yapan bir işletmenin atık suları ve tehlikeli atık motor yağlarını boş araziye döktüğü",
+      "c": "GÜNDEM",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1632,7 +1641,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 128,
+      "publish": 133,
       "other": 14
     }
   },
@@ -1880,7 +1889,9 @@
       "s:NTV": 1,
       "s:CNN Türk": 1,
       "s:Euronews Türkçe": 1,
-      "s:Sabah": 1
+      "s:Sabah": 1,
+      "s:TRT Haber": 1,
+      "g:kamu": 1
     }
   },
   "video_specials": {
@@ -2720,6 +2731,26 @@
       "author": "Amorn_mimi",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-30T13:55:35Z",
+      "context": "Atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza",
+      "provider": "pixabay",
+      "id": "177403",
+      "page_url": "https://pixabay.com/videos/id-177403/",
+      "author": "blackmarketmusic",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-30T13:55:35Z",
+      "context": "Atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza",
+      "provider": "pixabay",
+      "id": "177415",
+      "page_url": "https://pixabay.com/videos/id-177415/",
+      "author": "blackmarketmusic",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2802,7 +2833,9 @@
     "pixabay:198893",
     "pixabay:142528",
     "pixabay:174003",
-    "pixabay:130213"
+    "pixabay:130213",
+    "pixabay:177403",
+    "pixabay:177415"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2872,8 +2905,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 24,
-        "ikinci": 15,
+        "onay": 25,
+        "ikinci": 16,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -3000,6 +3033,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "Düzce'de Gustav Klimt imzalı tablo bulundu iddiası: İki gözaltı"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "Atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza"
       }
     ],
     "listeler": [],
@@ -3264,6 +3302,10 @@
       ],
       [
         1798638044.6,
+        "ok"
+      ],
+      [
+        1798638944.6,
         "ok"
       ]
     ],
