@@ -24,6 +24,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import acil_tarama
+import kar_tatili
 
 ROOT = Path(__file__).resolve().parent
 TR_TZ = timezone(timedelta(hours=3))
@@ -274,7 +275,7 @@ def recent_bot_dispatches(repo: str, token: str, now_ts: float) -> list[float]:
     r.raise_for_status()
     out = []
     for run in r.json().get("workflow_runs", []):
-        if (run.get("triggering_actor") or {}).get("login") != BOT_ACTOR or run.get("display_title") == acil_tarama.TITLE_BREAKING:
+        if (run.get("triggering_actor") or {}).get("login") != BOT_ACTOR or run.get("display_title") in (acil_tarama.TITLE_BREAKING, kar_tatili.TITLE):
             continue
         ts = datetime.fromisoformat(run["created_at"].replace("Z", "+00:00")).timestamp()
         if now_ts - ts < 6 * 3600:
@@ -303,6 +304,12 @@ def scan(dry: bool = False) -> int:
         posted = {}
     items = fetch_items(rss_sources())
     print(f"{len(items)} başlık okundu.")
+    try:  # kar tatili (kar_tatili.py): kendi turunu başlatır; hata ekonomi taramasını ve işi düşürmez
+        kar_tatili.scan(items, posted, dry)
+    except Exception as exc:  # noqa: BLE001
+        print(f"::warning::Kar tatili taraması atlandı: {str(exc)[:200]}")
+    # kar tatili açıklaması genel "son dakika" turunu ayrıca başlatmasın
+    other = [i for i in items if not kar_tatili.parse(i)]
     if dry:  # deneme: konuyla ilgili taze başlıklar ve nasıl sınıflandıkları (gözle kontrol)
         for i in items:
             tl = tr_lower(i["title"])
@@ -314,7 +321,7 @@ def scan(dry: bool = False) -> int:
     hits = find_hits(items, now_ts, net_now)
     if not hits:
         print("Kesinleşmiş büyük ekonomi haberi yok.")
-        acil_tarama.scan_news("haber", items, posted, dry)
+        acil_tarama.scan_news("haber", other, posted, dry)
         return 0
     order = {t: i for i, t in enumerate(TOPICS)}
     hits.sort(key=lambda h: order[h["topic"]])
@@ -324,7 +331,7 @@ def scan(dry: bool = False) -> int:
     todo = [h for h in hits if not already_done(posted, h["topic"], h["key"], now_tr)]
     if not todo:
         print("Bulunanlar zaten paylaşılmış.")
-        acil_tarama.scan_news("haber", items, posted, dry)
+        acil_tarama.scan_news("haber", other, posted, dry)
         return 0
     h = todo[0]  # bir taramada tek tetik; diğeri sonraki taramada
     inputs = ({"mode": "asgari_ucret", "asgari_net": fmt_amount(h["amount"])} if h["topic"] == "asgari"

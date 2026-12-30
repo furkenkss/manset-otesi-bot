@@ -39,6 +39,7 @@ jobs:
           sparse-checkout: |
             econ_flash.py
             acil_tarama.py
+            kar_tatili.py
             category_desks.py
             bot.py
             asgari_ucret.py

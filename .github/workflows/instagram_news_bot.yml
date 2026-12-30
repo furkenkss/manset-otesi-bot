@@ -67,6 +67,7 @@ on:
           - zam_hesabi  # yalnız dry_run ile: "Sana ne kadar?" zam hesabı Reels denemesi (oranlar örnek)
           - son_basvuru  # yalnız dry_run ile: "Son başvuru tarihleri" Reels denemesi
           - asgari_ucret  # asgari_net boşsa toplantı, doluysa sonuç Reels'i
+          - kar_tatili  # kar tatili tarayıcısı tetikler (kar_tatili.py); il/gün yoksa hiçbir şey yapmaz
           - econ_flash  # ekonomi son dakika tarayıcısı tetikler (econ_flash_scan.yml); flash_topic ister
       asgari_net:
         description: 'Yalnız asgari_ucret: resmi açıklanan NET tutar (ör. 33.500,50); boşsa toplantı Reels''i'

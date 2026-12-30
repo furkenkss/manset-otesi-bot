@@ -1804,6 +1804,9 @@ def fetch_candidate_news(posted_urls: set):
                 lower_title = title.lower()
                 if has_keyword(lower_title, SKIP_KEYWORDS) or QUESTION_CLICKBAIT_RE.search(title) or is_small_quake(title, summary):
                     continue
+                # kar tatili açıklaması yalnız kendi videosuyla çıkar (kar_tatili.py): ikinci kez paylaşılmaz
+                if kar_tatili.blocks_normal_flow(title, summary, fixed[idx], account_guard._bound["data"] or {}):
+                    continue
                 if len(title) < 20:
                     continue
 
@@ -3397,7 +3400,10 @@ def _latest_media() -> list:
 
 def _acil_gate(caption: str) -> bool:
     """Acil/normal şerit uyumu (acil.py). False: aynı içerik diğer şeritten az önce çıktı."""
-    return DRY_RUN or acil.before_publish(caption, son_denetim.current_article, _latest_media, _is_duplicate_event_24h)
+    article = son_denetim.current_article
+    if article and article.get("tekrar_muaf"):  # kar tatili: tekrar kilidi il+gün; güncelleme videosu "aynı olay" sayılmasın
+        article = None
+    return DRY_RUN or acil.before_publish(caption, article, _latest_media, _is_duplicate_event_24h)
 
 
 def _final_gate(kind: str, caption: str = "", urls: list | None = None, default: Path | None = None,
@@ -4230,6 +4236,7 @@ import data_reels
 import asgari_ucret
 import econ_flash
 import gunluk_seri
+import kar_tatili
 import sahne_reels
 import yarin
 import yeni_yil
@@ -4498,6 +4505,52 @@ def run_econ_flash(now_tr: datetime, data: dict, date_str: str) -> bool:
         econ_flash.prune_state(data, now_tr)
         save_posted(data)
     write_step_summary("SON DAKİKA - EKONOMİ", art["title"], key)
+    return True
+
+
+def run_kar_tatili(now_tr: datetime, data: dict) -> bool:
+    """Kar tatili Reels'i (kar_tatili.py): tarayıcı tetikler. Yeni doğrulanmış il yoksa hiçbir şey yapmaz. Günlük Reels
+    sayacına yazılmaz (kendi sınırı var); hesap koruma tempo kuralları acil şeritte de uygulanır."""
+    todo = kar_tatili.pending(kar_tatili.fetch_items(), data, now_tr)
+    if not todo:
+        print("Kar tatili: paylaşılacak yeni, doğrulanmış açıklama yok.")
+        return False
+    why = "" if DRY_RUN else kar_tatili.limit_reason(data, todo, now_tr)
+    if why:
+        print(f"Kar tatili: {why}.")
+        return False
+    if not DRY_RUN:
+        if not account_guard_gate("reel", now_tr)[0]:
+            return False
+        ok, wait, why = account_guard.check_turn("reel", now_tr)
+        if not ok or wait > GUARD_MAX_WAIT_SEC:
+            print(f"Hesap koruma: kar tatili bu turda atlanıyor. {why}")
+            return False
+        time.sleep(wait)
+    update = bool((data.get(kar_tatili.STATE_KEY) or {}).get("ilan", {}).keys() & {t["gun"] for t in todo})
+    content = kar_tatili.content(todo, update)
+    kar_tatili.note_try(data, todo)
+    save_posted(data)
+    res = video_reels.render_data_reel(
+        sahne_reels.render_reel, OUTPUT_REEL, data=data, profile="news", synth_wav_fn=_video_synth_wav,
+        duration=sahne_reels.duration_of(content, kar_tatili.PAGE_SEC), content=content,
+        brand=dict(NEWS_VIDEO_BRAND, accent=CATEGORY_ACCENT_COLORS["GÜNDEM"]))
+    if not res:
+        return False
+    follow_outro.set_next_reason(content["outro"])
+    caption = video_reels.append_credit(sanitize_and_validate_caption(content["caption"]), res.get("credit", ""))
+    son_denetim.begin()
+    son_denetim.current_article = content["article"]
+    if not publish_reel(push_reel_to_github(), caption):
+        if son_denetim.turn_skipped():  # denetime ulaşılamadı: deneme hakkından düşülmez
+            kar_tatili.undo_try(data, todo)
+            save_posted(data)
+        print("Kar tatili Reels'i yayınlanamadı; sonraki taramada yeniden denenecek.")
+        return False
+    video_reels.record_licenses(data, res.get("records", []), "kar tatili")
+    kar_tatili.mark_done(data, content["iller"], now_tr)
+    save_posted(data)
+    write_step_summary("REEL - KAR TATİLİ", content["article"]["title"], "kar_tatili")
     return True
 
 
@@ -4884,6 +4937,15 @@ def main():
         if not run_asgari_ucret(now_tr, data):
             print("::error::Asgari ücret Reels'i yayınlanmadı.")
             sys.exit(1)
+        return
+    if FORCE_MODE == "kar_tatili":  # kar tatili tarayıcısı tetikler; hata işi düşürmez (hata e-postası gitmesin)
+        atexit.register(lambda: account_guard.log_api_summary(persist=not DRY_RUN))
+        try:
+            run_kar_tatili(now_tr, data)
+        except SystemExit as exc:
+            print(f"::warning::Kar tatili turu yayın adımında durdu (kod {exc.code}).")
+        except Exception as exc:  # noqa: BLE001
+            print(f"::warning::Kar tatili turu tamamlanamadı: {str(exc)[:200]}")
         return
     if FORCE_MODE == "econ_flash":  # ekonomi son dakika tarayıcısı tetikler (econ_flash_scan.yml)
         atexit.register(lambda: account_guard.log_api_summary(persist=not DRY_RUN))
