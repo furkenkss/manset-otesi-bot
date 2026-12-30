@@ -472,16 +472,10 @@
     "https://www.trthaber.com/haber/ekonomi/gelir-ve-kurum-gecici-vergisinde-e-beyan-donemi-basliyor-968469.html",
     "https://www.yenisafak.com/video/gundem/eskipazar-belediye-baskani-serkan-civadan-sosyal-medya-tepkilerine-yanit-yanlis-yaptigim-bir-sey-yok-4887327",
     "https://www.cumhuriyet.com.tr/turkiye/bahceli-den-ahmet-turk-e-taziye-mesaji-2569416",
-    "https://www.yenisafak.com/video/gundem/cumhurbaskani-erdoganin-yeni-siyaset-merkezi-plani-kabinede-degisim-kapida-4887330"
+    "https://www.yenisafak.com/video/gundem/cumhurbaskani-erdoganin-yeni-siyaset-merkezi-plani-kabinede-degisim-kapida-4887330",
+    "https://www.aa.com.tr/tr/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti/4176191"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "NTV",
-      "title": "Arap Birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi",
-      "sum": "Arap Birliği, bölgedeki kriz ve çatışmalar nedeniyle ramazan ayı boyunca Filistin, Sudan, Yemen, İran ve Körfez bölgesinin yanı sıra Suriye ve Lübnan'ı da kapsayacak bir ateşkes önerdi. Girişim kapsamında 8 Şubat 2027'den itibaren çatışmala",
-      "d": "2026-12-30"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "CNN Türk",
@@ -618,6 +612,13 @@
       "title_orig": "Cumhurbaşkanı Erdoğan'ın yeni 'siyaset merkezi' planı: Kabinede değişim kapıda",
       "sum": "Yeni Şafak yazarı Aydın Ünal, AK Parti'nin 2027 ve sonrasında yeniden siyasetin merkezinde yer alacağını ve olası bir kabine değişikliğinin sürpriz olmayacağını belirtti. Cumhurbaşkanı Erdoğan'ın MYK toplantısında partinin Külliye ve hüküme",
       "d": "2026-12-30"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti",
+      "sum": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), gayrimenkul değerleme ve kredi işlemlerindeki parasal sınırları güncelledi. 1 Ocak 2027'den itibaren geçerli olacak düzenlemeyle, gayrimenkuller için iki değerleme raporu zorunluluğu 10 milyo",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -699,23 +700,23 @@
       "breaking": 4
     },
     "2026-12-30": {
-      "reels": 10,
+      "reels": 11,
       "posts": 7,
       "stories": 12,
       "breaking": 4
     }
   },
-  "last_post_iso": "2026-12-30T20:45:54.331981+03:00",
+  "last_post_iso": "2026-12-30T22:02:27.899613+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "GÜNDEM",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -774,7 +775,7 @@
   ],
   "daily_report_sent": "2026-12-29",
   "run_slots": {
-    "1900": 1798570912.4534326,
+    "1900": 1798657347.9063294,
     "1930": 1798572710.957435,
     "2010": 1798575087.462282,
     "2045": 1798577178.938188,
@@ -822,10 +823,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798484933.2,
-        "feed"
-      ],
       [
         1798486717.6,
         "story"
@@ -1113,6 +1110,10 @@
       [
         1798655240.2,
         "story"
+      ],
+      [
+        1798658084.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1145,10 +1146,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798571656.5,
-        "emeklinin ocak zammı için formül netleşti: maaşlara kuruşu kuruşuna zam hesabı yapıldı"
-      ],
       [
         1798577848.7,
         "türk telekom, london lions'ı deplasmanda mağlup etti"
@@ -1228,16 +1225,20 @@
       [
         1798654502.2,
         "kar tatili, 31 aralık perşembe: kars"
+      ],
+      [
+        1798658084.9,
+        "bddk, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1257,13 +1258,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "ASO Başkanı Seyit Ardıç sanayicilerin finansman ve üretim maliyeti sorunlarına karşı acil önlem çağrısı yaptı",
-      "s": "Ankara Sanayi Odası Başkanı Seyit Ardıç, sanayicilerin yüksek finansman maliyetleri, daralan talep ve artan üretim giderleri nedeniyle zorlandığını belirtti. Ardıç, üretim kapasitesi, istihdam ve ihracat pazarlarındaki kayıpların önlenmesi",
-      "c": "EKONOMİ",
-      "src": "Dünya"
-    },
     {
       "d": "2026-12-29",
       "t": "İddia: iPhone 20 Pro’nun kavisli ön cam paneline yeni bakış",
@@ -1606,6 +1600,13 @@
       "s": "Yeni Şafak yazarı Aydın Ünal, AK Parti'nin 2027 ve sonrasında yeniden siyasetin merkezinde yer alacağını ve olası bir kabine değişikliğinin sürpriz olmayacağını belirtti. Cumhurbaşkanı Erdoğan'ın MYK toplantısında partinin Külliye ve hüküme",
       "c": "GÜNDEM",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti",
+      "s": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), gayrimenkul değerleme ve kredi işlemlerindeki parasal sınırları güncelledi. 1 Ocak 2027'den itibaren geçerli olacak düzenlemeyle, gayrimenkuller için iki değerleme raporu zorunluluğu 10 milyo",
+      "c": "EKONOMİ",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1653,7 +1654,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 181,
+      "publish": 186,
       "other": 23
     }
   },
@@ -1903,8 +1904,8 @@
       "s:Euronews Türkçe": 1,
       "s:Sabah": 2,
       "s:TRT Haber": 3,
-      "g:kamu": 5,
-      "s:Anadolu Ajansı": 2,
+      "g:kamu": 6,
+      "s:Anadolu Ajansı": 3,
       "s:ShiftDelete": 1
     }
   },
@@ -1929,7 +1930,9 @@
     "2026-12-29": [
       "day_list"
     ],
-    "2026-12-30": []
+    "2026-12-30": [
+      "day_list"
+    ]
   },
   "video_quakes_done": [
     "afad:738308",
@@ -2835,6 +2838,16 @@
       "author": "Life-Of-Vids",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-30T19:14:52Z",
+      "context": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti",
+      "provider": "coverr",
+      "id": "3fJfi4ShuV",
+      "page_url": "https://coverr.co/videos/calculating-expenses-with-smartphone",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
     }
   ],
   "video_clips_used": [
@@ -2926,7 +2939,8 @@
     "pixabay:47221",
     "pixabay:197208",
     "pixabay:15164",
-    "pixabay:3593"
+    "pixabay:3593",
+    "coverr:3fJfi4ShuV"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -2996,8 +3010,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 34,
-        "ikinci": 26,
+        "onay": 35,
+        "ikinci": 27,
         "engel": 4,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -3174,6 +3188,11 @@
         "gun": "2026-12-30",
         "grup": "story",
         "baslik": "İddia: Aydın Ünal, AK Parti'nin 2027 ve sonrasında yeniden siyasetin merkezinde olacağını ve kabine değişikliğinin sürpriz olmayacağını söyl"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "akis",
+        "baslik": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti"
       }
     ],
     "listeler": [],
