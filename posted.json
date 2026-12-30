@@ -458,16 +458,10 @@
     "https://www.sozcu.com.tr/chp-ile-yeni-parti-arasindaki-bozuk-tohum-polemigi-buyuyor-p394950",
     "https://www.sozcu.com.tr/chp-ile-yeni-parti-arasindaki-bozuk-tohum-polemigi-buyuyor-p394950",
     "https://www.sozcu.com.tr/chp-ile-yeni-parti-arasindaki-bozuk-tohum-polemigi-buyuyor-p394950",
-    "https://www.yenisafak.com/gundem/20-yillik-sir-jasatin-calismasiyla-cozuldu-12-yasindaki-gultenin-babasi-tutuklandi-4887269"
+    "https://www.yenisafak.com/gundem/20-yillik-sir-jasatin-calismasiyla-cozuldu-12-yasindaki-gultenin-babasi-tutuklandi-4887269",
+    "https://www.sabah.com.tr/ekonomi/bakan-bayraktar-duyurdu-turkiye-ile-banglades-arasinda-enerji-is-birligi-hidrokarbon-sahalari-masada-7732838"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "Webrazzi",
-      "title": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı",
-      "sum": "Anthropic, yapay zeka asistanı Claude'un masaüstü uygulamasına önceden haber vermeden eklediği ve kullanıcı cihazlarını tarayan Umber Finch adlı gizli modülü, geliştiricilerin tepkileri üzerine kaldırdı. Bağımsız araştırmacılar uygulamanın ",
-      "d": "2026-12-29"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -603,6 +597,13 @@
       "title": "20 yıllık sır JASAT'ın çalışmasıyla çözüldü: 12 yaşındaki Gülten'in babası tutuklandı",
       "sum": "Edirne'nin İpsala ilçesinde 2006 yılında kaybolduktan 52 gün sonra cesedi bulunan 12 yaşındaki Gülten Kavaklar'ın cinayeti, Jandarma Suç Araştırma Timi ekiplerinin çalışmasıyla 20 yıl sonra aydınlatıldı. Gözaltına alınan ve ifadesindeki çel",
       "d": "2026-12-30"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Sabah",
+      "title": "Türkiye ile Bangladeş arasında enerji iş birliği: Hidrokarbon sahaları masada",
+      "sum": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, \"Bangladeş Elektrik, Enerji ve Mineral Kaynaklar Bakanı Sayın Iqbal Hassan Mahmood ile video konferans yöntemiyle bir görüşme gerçekleştirdik. Görüşmemizde ülkelerimiz arasında enerji se",
+      "d": "2026-12-30"
     }
   ],
   "daily_counts": {
@@ -686,21 +687,21 @@
     "2026-12-30": {
       "reels": 6,
       "posts": 5,
-      "stories": 7,
+      "stories": 8,
       "breaking": 4
     }
   },
   "last_post_iso": "2026-12-30T15:31:06.941282+03:00",
   "last_breaking_iso": "2026-12-30T12:02:01.755816+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Sabah",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -771,7 +772,7 @@
     "1115": 1798629351.8666353,
     "1145": 1798631183.3988373,
     "0437": 1798605471.19318,
-    "1300": 1798549327.1551032,
+    "1300": 1798635748.6695564,
     "0530": 1798608664.0941584,
     "1330": 1798551138.627789,
     "1345": 1798551955.9751172,
@@ -807,10 +808,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798461837.8,
-        "feed"
-      ],
       [
         1798463528.9,
         "story"
@@ -1098,6 +1095,10 @@
       [
         1798634464.1,
         "feed"
+      ],
+      [
+        1798636131.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1238,13 +1239,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-28",
-      "t": "Yeni nesil benzin satışa çıktı: Araçlarda altı ay boyunca denenecek",
-      "s": "Nijerya hükümeti, akaryakıt tüketimini çeşitlendirmek ve petrol bağımlılığını azaltmak amacıyla başkent Abuja ile Lagos'ta belirlenen dört istasyonda E10 adı verilen yeni benzini satışa sundu. Yüzde 90 benzin ve yüzde 10 etanolden oluşan bu",
-      "c": "EKONOMİ",
-      "src": "Sözcü"
-    },
     {
       "d": "2026-12-28",
       "t": "Sakarya sahilinde İHA bulundu: Sırrı Ankara’da çözülecek",
@@ -1587,6 +1581,13 @@
       "s": "Edirne'nin İpsala ilçesinde 2006 yılında kaybolduktan 52 gün sonra cesedi bulunan 12 yaşındaki Gülten Kavaklar'ın cinayeti, Jandarma Suç Araştırma Timi ekiplerinin çalışmasıyla 20 yıl sonra aydınlatıldı. Gözaltına alınan ve ifadesindeki çel",
       "c": "GÜNDEM",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-30",
+      "t": "Türkiye ile Bangladeş arasında enerji iş birliği: Hidrokarbon sahaları masada",
+      "s": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, \"Bangladeş Elektrik, Enerji ve Mineral Kaynaklar Bakanı Sayın Iqbal Hassan Mahmood ile video konferans yöntemiyle bir görüşme gerçekleştirdik. Görüşmemizde ülkelerimiz arasında enerji se",
+      "c": "EKONOMİ",
+      "src": "Sabah"
     }
   ],
   "meta_api_calls": {
@@ -1634,7 +1635,7 @@
       "other": 21
     },
     "2026-12-30": {
-      "publish": 118,
+      "publish": 123,
       "other": 14
     }
   },
@@ -1877,11 +1878,12 @@
       "s:Hürriyet": 2,
       "g:ana akım": 5,
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 3,
+      "g:hükümete yakın": 4,
       "s:Diken": 1,
       "s:NTV": 1,
       "s:CNN Türk": 1,
-      "s:Euronews Türkçe": 1
+      "s:Euronews Türkçe": 1,
+      "s:Sabah": 1
     }
   },
   "video_specials": {
@@ -2873,8 +2875,8 @@
         "ikinci": 28
       },
       "2026-12-30": {
-        "onay": 22,
-        "ikinci": 13,
+        "onay": 23,
+        "ikinci": 14,
         "engel": 3,
         "yeniden": {
           "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-": 1
@@ -2991,6 +2993,11 @@
         "gun": "2026-12-30",
         "grup": "akis",
         "baslik": "20 yıllık sır JASAT'ın çalışmasıyla çözüldü: 12 yaşındaki Gülten'in babası tutuklandı"
+      },
+      {
+        "gun": "2026-12-30",
+        "grup": "story",
+        "baslik": "Türkiye ile Bangladeş arasında enerji iş birliği: Hidrokarbon sahaları masada"
       }
     ],
     "listeler": [],
