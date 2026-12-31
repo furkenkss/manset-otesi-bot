@@ -732,14 +732,14 @@
       "breaking": 4
     },
     "2026-12-31": {
-      "reels": 8,
+      "reels": 9,
       "posts": 7,
       "stories": 11,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-31T19:31:03.336334+03:00",
+  "last_post_iso": "2026-12-31T20:45:52.856851+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
   "last_source": "Anadolu Ajansı",
   "last_category": "EKONOMİ",
@@ -837,7 +837,7 @@
     "1630": 1798734663.343586,
     "0700": 1798700474.7250285,
     "1700": 1798736562.7540977,
-    "1745": 1798652754.683829,
+    "1745": 1798739153.356843,
     "0815": 1798705073.6646056,
     "breaking-18": 1798653720.419706,
     "0830": 1798705866.5842483,
@@ -1162,6 +1162,10 @@
       [
         1798737704.6,
         "feed"
+      ],
+      [
+        1798739442.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1172,8 +1176,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798735175.8,
-      "usage": 38,
+      "ts": 1798739152.9,
+      "usage": 39,
       "total": 100
     },
     "feed_pauses": [
@@ -1281,16 +1285,20 @@
       [
         1798737704.6,
         "pi̇yasalar kapaniş özeti̇"
+      ],
+      [
+        1798739442.6,
+        "yarın ne var? 1 ocak cuma"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1710,8 +1718,8 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 161,
-      "other": 18
+      "publish": 166,
+      "other": 19
     }
   },
   "original_content": {
@@ -3149,8 +3157,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 33,
-        "ikinci": 20,
+        "onay": 34,
+        "ikinci": 21,
         "engel": 1
       }
     },
@@ -3319,6 +3327,11 @@
         "gun": "2026-12-31",
         "grup": "akis",
         "baslik": "PİYASALAR KAPANIŞ ÖZETİ"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "Yarın ne var? 1 Ocak Cuma"
       }
     ],
     "listeler": [],
@@ -3380,9 +3393,9 @@
   },
   "yarin": {
     "tries": {
-      "2026-12-24": 1
+      "2026-12-31": 1
     },
-    "last": "2026-12-24"
+    "last": "2026-12-31"
   },
   "hikaye_ayna": [
     [
@@ -3604,6 +3617,10 @@
       ],
       [
         1798737710.9,
+        "ok"
+      ],
+      [
+        1798739447.8,
         "ok"
       ]
     ],
