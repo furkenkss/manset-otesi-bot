@@ -487,16 +487,10 @@
     "https://www.trthaber.com/haber/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede-968577.html",
     "https://www.trthaber.com/haber/dunya/trump-savas-ve-olum-gibi-olaylar-uzerine-bahis-oynanmasini-yasaklayan-yasayi-imzaladi-968573.html",
     "https://www.yenisafak.com/gundem/maskeyle-kapisina-kadar-geldi-seni-her-yerde-takip-ediyoruz-notuyla-durbun-birakti-4887458",
-    "https://www.dunya.com/ekonomik-veriler/ihracat-artti-ithalat-hizlandi-dis-ticaret-aciginda-yuzde-301lik-artis-haberi-852730"
+    "https://www.dunya.com/ekonomik-veriler/ihracat-artti-ithalat-hizlandi-dis-ticaret-aciginda-yuzde-301lik-artis-haberi-852730",
+    "https://www.cnnturk.com/teknoloji/galaxy-watch-ultra2nin-dalis-bilgisayari-ozellikleri-hala-beklemede-3517770"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Anadolu Ajansı",
-      "title": "MÜSİAD'dan AB'ye \"Made with Europe\" çağrısı",
-      "sum": "MÜSİAD, Avrupa Birliği'nin üretim zincirinde Türkiye'nin dışarıda bırakılmaması gerektiğini belirterek \"Made with Europe\" çağrısı yaptı. AB'nin imalat sanayisinin payını 2035'e kadar en az yüzde 20'ye çıkarma hedefini desteklediklerini akta",
-      "d": "2026-12-30"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "ShiftDelete",
@@ -633,6 +627,13 @@
       "title": "İhracat arttı, ithalat hızlandı: Dış ticaret açığında yüzde 30,1’lik artış",
       "sum": "TÜİK verilerine göre kasım ayında ihracat yıllık bazda yüzde 9,1 artarak 24 milyar 565 milyon dolara, ithalat ise yüzde 14,6 artarak 34 milyar 986 milyon dolara yükseldi. Dış ticaret açığı yüzde 30,1 artışla 10 milyar 421 milyon dolar oldu.",
       "d": "2026-12-31"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "CNN Türk",
+      "title": "Galaxy Watch Ultra2’nin dalış bilgisayarı özellikleri hâlâ beklemede",
+      "sum": "Samsung Galaxy Watch Ultra2 için duyurulan Mares dalış uygulaması özellikleri, aradan geçen zamana rağmen henüz kullanıma sunulmadı. Sadece bu akıllı saate özel olacak ve 2028 sonuna kadar başka modellerde desteklenmeyecek uygulama, aboneli",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -721,23 +722,23 @@
     },
     "2026-12-31": {
       "reels": 3,
-      "posts": 3,
+      "posts": 4,
       "stories": 5,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-31T11:31:06.576036+03:00",
+  "last_post_iso": "2026-12-31T12:01:56.518516+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "CNN Türk",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -842,21 +843,13 @@
     "breaking-14": 1798639318.3657033,
     "1715": 1798651021.888278,
     "0730": 1798702406.4819393,
-    "0900": 1798621321.765828,
+    "0900": 1798707716.5239882,
     "1840": 1798656095.7417328,
     "breaking-21": 1798581497.1460752,
     "breaking-11": 1798630087.165866
   },
   "account_guard": {
     "log": [
-      [
-        1798533741.2,
-        "feed"
-      ],
-      [
-        1798535413.3,
-        "feed"
-      ],
       [
         1798537100.1,
         "story"
@@ -1164,6 +1157,10 @@
       [
         1798706457.3,
         "feed"
+      ],
+      [
+        1798708476.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1196,10 +1193,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798621933.5,
-        "arap birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi"
-      ],
       [
         1798624503.8,
         "16 yaşındaki erzurumlu lise öğrencisi ayda 10 bin dolar kazanıyor: 175 ülkeye sattı"
@@ -1287,16 +1280,20 @@
       [
         1798706457.3,
         "i̇hracat arttı, ithalat hızlandı: dış ticaret açığında yüzde 30,1’lik artış"
+      ],
+      [
+        1798708476.7,
+        "galaxy watch ultra2’nin dalış bilgisayarı özellikleri hâlâ beklemede"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1316,13 +1313,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Ticaret Bakanı Ömer Bolat, AB'nin Made in EU politikası için sektör temsilcileriyle görüştü",
-      "s": "Görüşmede Türkiye'nin haklarının korunması için atılacak adımlar değerlendirildi.",
-      "c": "EKONOMİ",
-      "src": "Ekonomim"
-    },
     {
       "d": "2026-12-29",
       "t": "Konya'da 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı",
@@ -1665,6 +1655,13 @@
       "s": "TÜİK verilerine göre kasım ayında ihracat yıllık bazda yüzde 9,1 artarak 24 milyar 565 milyon dolara, ithalat ise yüzde 14,6 artarak 34 milyar 986 milyon dolara yükseldi. Dış ticaret açığı yüzde 30,1 artışla 10 milyar 421 milyon dolar oldu.",
       "c": "EKONOMİ",
       "src": "Dünya"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "Galaxy Watch Ultra2’nin dalış bilgisayarı özellikleri hâlâ beklemede",
+      "s": "Samsung Galaxy Watch Ultra2 için duyurulan Mares dalış uygulaması özellikleri, aradan geçen zamana rağmen henüz kullanıma sunulmadı. Sadece bu akıllı saate özel olacak ve 2028 sonuna kadar başka modellerde desteklenmeyecek uygulama, aboneli",
+      "c": "TEKNOLOJİ",
+      "src": "CNN Türk"
     }
   ],
   "meta_api_calls": {
@@ -1716,7 +1713,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 91,
+      "publish": 99,
       "other": 11
     }
   },
@@ -1962,7 +1959,9 @@
       "s:Sabah": 1,
       "s:Diken": 1,
       "g:muhalif": 1,
-      "s:Dünya": 1
+      "s:Dünya": 1,
+      "s:CNN Türk": 1,
+      "g:ana akım": 1
     }
   },
   "video_specials": {
@@ -2942,6 +2941,26 @@
       "author": "mariancroitoru",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-31T09:14:44Z",
+      "context": "Galaxy Watch Ultra2’nin dalış bilgisayarı özellikleri hâlâ beklemede",
+      "provider": "pixabay",
+      "id": "160396",
+      "page_url": "https://pixabay.com/videos/id-160396/",
+      "author": "BluBonRelaXon",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-31T09:14:44Z",
+      "context": "Galaxy Watch Ultra2’nin dalış bilgisayarı özellikleri hâlâ beklemede",
+      "provider": "pixabay",
+      "id": "130239",
+      "page_url": "https://pixabay.com/videos/id-130239/",
+      "author": "RizqiPandu",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -3038,7 +3057,9 @@
     "pixabay:329307",
     "pixabay:198890",
     "pixabay:216314",
-    "pixabay:59269"
+    "pixabay:59269",
+    "pixabay:160396",
+    "pixabay:130239"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3116,8 +3137,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 18,
-        "ikinci": 4
+        "onay": 19,
+        "ikinci": 5
       }
     },
     "yayinlar": [
@@ -3210,6 +3231,11 @@
         "gun": "2026-12-31",
         "grup": "akis",
         "baslik": "İhracat arttı, ithalat hızlandı: Dış ticaret açığında yüzde 30,1’lik artış"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "Galaxy Watch Ultra2’nin dalış bilgisayarı özellikleri hâlâ beklemede"
       }
     ],
     "listeler": [],
@@ -3244,10 +3270,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798621972.7,
-        "4159213560875849"
-      ],
-      [
         1798624539.2,
         "2787657445013043"
       ],
@@ -3270,6 +3292,10 @@
       [
         1798706499.1,
         "1522901829801149"
+      ],
+      [
+        1798708516.1,
+        "2686823808397596"
       ]
     ]
   },
@@ -3368,14 +3394,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798533801.7,
-        "ok"
-      ],
-      [
-        1798535460.1,
-        "ok"
-      ],
       [
         1798538163.1,
         "ok"
