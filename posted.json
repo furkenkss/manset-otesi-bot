@@ -716,8 +716,8 @@
     },
     "2026-12-31": {
       "reels": 2,
-      "posts": 2,
-      "stories": 3,
+      "posts": 3,
+      "stories": 4,
       "breaking": 3,
       "originals": 1
     }
@@ -786,7 +786,8 @@
     ],
     "2026-12-31": [
       "top5_morning",
-      "original_am"
+      "original_am",
+      "markets_open"
     ]
   },
   "token_check_date": "2026-12-31",
@@ -835,7 +836,7 @@
     "breaking-12": 1798632123.6870768,
     "breaking-14": 1798639318.3657033,
     "1715": 1798651021.888278,
-    "0730": 1798615899.7083452,
+    "0730": 1798702406.4819393,
     "0900": 1798621321.765828,
     "1840": 1798656095.7417328,
     "breaking-21": 1798581497.1460752,
@@ -843,10 +844,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798528070.5,
-        "feed"
-      ],
       [
         1798530349.4,
         "feed"
@@ -1154,6 +1151,14 @@
       [
         1798700844.8,
         "feed"
+      ],
+      [
+        1798702801.4,
+        "feed"
+      ],
+      [
+        1798702882.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1186,10 +1191,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798614722.0,
-        "hakkari’de yamaçtan kopan kaya kamyonete isabet etti: 5 kişi yaralandı"
-      ],
       [
         1798616406.9,
         "bitcoin'de kritik eşik: glassnode yükseliş için 51 bin doları işaret etti"
@@ -1277,6 +1278,10 @@
       [
         1798700844.8,
         "borsa i̇stanbul'da bist 100 endeksi güne yüzde 0,15 yükselişle 11.534,27 puandan başladı"
+      ],
+      [
+        1798702801.4,
+        "pi̇yasalar açiliş özeti̇"
       ]
     ],
     "recent_variants": {
@@ -1706,7 +1711,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 61,
+      "publish": 69,
       "other": 10
     }
   },
@@ -3083,7 +3088,7 @@
         }
       },
       "2026-12-31": {
-        "onay": 12
+        "onay": 14
       }
     },
     "yayinlar": [
@@ -3146,6 +3151,16 @@
         "gun": "2026-12-31",
         "grup": "akis",
         "baslik": "Borsa İstanbul'da BIST 100 endeksi güne yüzde 0,15 yükselişle 11.534,27 puandan başladı"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "PİYASALAR AÇILIŞ ÖZETİ"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "story",
+        "baslik": ""
       }
     ],
     "listeler": [],
@@ -3251,6 +3266,11 @@
       "18398067088226735",
       "18248292682316556",
       1798698390.7
+    ],
+    [
+      "18064154045805998",
+      "17981927769175940",
+      1798702882.7
     ]
   ],
   "piyasa_deneme": [
@@ -3283,6 +3303,11 @@
       "d": "2026-12-30",
       "slot": "markets_open",
       "id": "True"
+    },
+    {
+      "d": "2026-12-31",
+      "slot": "markets_open",
+      "id": "True"
     }
   ],
   "x_paylasim": {
@@ -3290,10 +3315,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798528103.0,
-        "ok"
-      ],
       [
         1798530375.2,
         "ok"
@@ -3432,6 +3453,10 @@
       ],
       [
         1798700861.7,
+        "ok"
+      ],
+      [
+        1798702885.4,
         "ok"
       ]
     ],
