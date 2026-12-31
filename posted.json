@@ -482,16 +482,12 @@
     "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-saldirilarini-surdurdu-968527.html",
     "https://www.yenisafak.com/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-4887408",
     "https://www.sabah.com.tr/ekonomi/yatirimciya-vergi-avantaji-0-stopaj-uzatildi-7733327",
-    "https://www.diken.com.tr/borsa-gune-nasil-basladi-31-aralik-2026/?utm_source=rss&utm_medium=rss&utm_campaign=borsa-gune-nasil-basladi-31-aralik-2026"
+    "https://www.diken.com.tr/borsa-gune-nasil-basladi-31-aralik-2026/?utm_source=rss&utm_medium=rss&utm_campaign=borsa-gune-nasil-basladi-31-aralik-2026",
+    "https://www.aa.com.tr/tr/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede/4176535",
+    "https://www.trthaber.com/haber/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede-968577.html",
+    "https://www.trthaber.com/haber/dunya/trump-savas-ve-olum-gibi-olaylar-uzerine-bahis-oynanmasini-yasaklayan-yasayi-imzaladi-968573.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Diken",
-      "title": "Düzce'de Gustav Klimt imzalı tablo bulundu iddiası: İki gözaltı",
-      "sum": "Düzce'de düzenlenen tarihi eser kaçakçılığı operasyonunda, ressam Gustav Klimt imzalı olduğu düşünülen ve \"Meryem Ana\" tasviri bulunan bir tablo ele geçirildi. Tablonun değerinin 60 milyon avro (yaklaşık 3,3 milyar lira) olduğu öne sürüldü.",
-      "d": "2026-12-30"
-    },
     {
       "category": "GÜNDEM",
       "source": "TRT Haber",
@@ -628,6 +624,13 @@
       "title_orig": "Borsa güne nasıl başladı? – 31 Aralık 2026",
       "sum": "Borsa İstanbul'da BIST 100 endeksi, 31 Aralık 2026 tarihinde güne yüzde 0,15 yükselişle 11.534,27 puandan başladı. Endeks, açılışta önceki kapanışa göre 17,42 puan artış gösterdi. Analistler teknik açıdan 11.600 ve 11.700 puanın direnç, 11.",
       "d": "2026-12-31"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "TRT Haber",
+      "title": "Trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı",
+      "sum": "ABD Başkanı Donald Trump, savaş, ölüm ve benzeri olaylar üzerine tahmine dayalı bahis oynanmasını yasaklayan yasayı imzaladı. Demokrat Senatör Adam Schiff'in sunduğu yasa tasarısı 19 Kasım'da Senato'da, 21 Aralık'ta da Temsilciler Meclisi'n",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -718,21 +721,21 @@
       "reels": 2,
       "posts": 3,
       "stories": 4,
-      "breaking": 3,
+      "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-31T10:01:14.307356+03:00",
-  "last_breaking_iso": "2026-12-31T09:02:02.542351+03:00",
-  "last_source": "Diken",
-  "last_category": "GÜNDEM",
+  "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
+  "last_source": "TRT Haber",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -831,7 +834,7 @@
     "breaking-22": 1798668113.4929106,
     "1530": 1798644700.2177749,
     "breaking-06": 1798696922.5520842,
-    "breaking-08": 1798617712.38743,
+    "breaking-08": 1798704122.54217,
     "breaking-10": 1798624918.489627,
     "breaking-12": 1798632123.6870768,
     "breaking-14": 1798639318.3657033,
@@ -844,14 +847,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798530349.4,
-        "feed"
-      ],
-      [
-        1798531567.1,
-        "story"
-      ],
       [
         1798531704.4,
         "feed"
@@ -1159,6 +1154,14 @@
       [
         1798702882.7,
         "story"
+      ],
+      [
+        1798704339.0,
+        "story"
+      ],
+      [
+        1798704450.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1169,8 +1172,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798700474.3,
-      "usage": 39,
+      "ts": 1798704122.2,
+      "usage": 40,
       "total": 100
     },
     "feed_pauses": [
@@ -1191,10 +1194,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798616406.9,
-        "bitcoin'de kritik eşik: glassnode yükseliş için 51 bin doları işaret etti"
-      ],
       [
         1798619891.8,
         "borsa i̇stanbul’da yılbaşı nedeniyle takas tarihleri değişti"
@@ -1282,6 +1281,10 @@
       [
         1798702801.4,
         "pi̇yasalar açiliş özeti̇"
+      ],
+      [
+        1798704450.6,
+        "trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı"
       ]
     ],
     "recent_variants": {
@@ -1311,13 +1314,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "TIR dorsesinin altında yakalanmıştı: YouTuber Arif Kocabıyık tahliye edildi",
-      "s": "TIR dorsesinin altında gizlenerek yurt dışına çıkış yasağına rağmen Bulgaristan'a geçmek isterken yakalanıp tutuklanan sosyal medya ünlüsü Arif Kocabıyık hakkında tahliye kararı verildi. Karar, Antalya'da görülen davada açıklandı.",
-      "c": "GÜNDEM",
-      "src": "Ekonomim"
-    },
     {
       "d": "2026-12-29",
       "t": "Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık",
@@ -1660,6 +1656,13 @@
       "s": "Borsa İstanbul'da BIST 100 endeksi, 31 Aralık 2026 tarihinde güne yüzde 0,15 yükselişle 11.534,27 puandan başladı. Endeks, açılışta önceki kapanışa göre 17,42 puan artış gösterdi. Analistler teknik açıdan 11.600 ve 11.700 puanın direnç, 11.",
       "c": "GÜNDEM",
       "src": "Diken"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "Trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı",
+      "s": "ABD Başkanı Donald Trump, savaş, ölüm ve benzeri olaylar üzerine tahmine dayalı bahis oynanmasını yasaklayan yasayı imzaladı. Demokrat Senatör Adam Schiff'in sunduğu yasa tasarısı 19 Kasım'da Senato'da, 21 Aralık'ta da Temsilciler Meclisi'n",
+      "c": "DÜNYA",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1711,8 +1714,8 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 69,
-      "other": 10
+      "publish": 81,
+      "other": 11
     }
   },
   "original_content": {
@@ -1950,8 +1953,8 @@
       "s:Bloomberg HT": 1,
       "g:ekonomi": 1,
       "s:Anadolu Ajansı": 1,
-      "g:kamu": 2,
-      "s:TRT Haber": 1,
+      "g:kamu": 3,
+      "s:TRT Haber": 2,
       "s:Yeni Şafak": 1,
       "g:hükümete yakın": 2,
       "s:Sabah": 1,
@@ -3088,7 +3091,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 14
+        "onay": 16,
+        "ikinci": 2
       }
     },
     "yayinlar": [
@@ -3161,6 +3165,16 @@
         "gun": "2026-12-31",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "story",
+        "baslik": "Trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "Trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı"
       }
     ],
     "listeler": [],
@@ -3217,6 +3231,10 @@
       [
         1798634505.4,
         "2238453940089847"
+      ],
+      [
+        1798704482.8,
+        "2376110786485991"
       ]
     ]
   },
@@ -3227,11 +3245,6 @@
     "last": "2026-12-24"
   },
   "hikaye_ayna": [
-    [
-      "17909361540606958",
-      "18123167035790769",
-      1798531567.1
-    ],
     [
       "18131681614918201",
       "18094720196271680",
@@ -3271,6 +3284,11 @@
       "18064154045805998",
       "17981927769175940",
       1798702882.7
+    ],
+    [
+      "18046267151850739",
+      "18663938272060404",
+      1798704339.0
     ]
   ],
   "piyasa_deneme": [
@@ -3315,10 +3333,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798530375.2,
-        "ok"
-      ],
       [
         1798531729.4,
         "ok"
