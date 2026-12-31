@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.dw.com/tr/ab-den-tiktok-a-bağımlılık-yaratma-gerekçesiyle-rekor-ceza/a-80258206?maca=tur-rss-tur-all-1495-rdf",
-    "https://www.milliyet.com.tr/dunya/israilde-netanyahu-yanlilari-cesitli-kentlerde-filistinlilere-saldirdi-7723996",
     "https://www.cnnturk.com/dunya/putinden-natoya-sert-mesaj-askeri-birlikler-konuslandiracagiz-3508626",
     "https://www.aa.com.tr/tr/dunya/japonya-merkez-bankasi-politika-faizini-31-yilin-en-yuksek-seviyesine-cikardi/4163308",
     "https://www.yenisafak.com/gundem/adina-kredi-karti-cikardilar-ssk-primlerini-odeyip-dolandirdilar-4883867",
@@ -499,16 +497,11 @@
     "https://shiftdelete.net/galaxy-s27-fiyatlari-yuzde-10-zam-1000-dolar",
     "https://tr.euronews.com/2026/12/31/polonyadaki-magarada-500-bin-yillik-insan-izleri-bulundu-neandertallerden-bile-eskiler",
     "https://www.hurriyet.com.tr/gundem/bakan-kacirdan-2027-mesaji-milli-teknoloji-hamlemizi-daha-ileriye-tasiyacagiz-43433607",
-    "https://www.bloomberght.com/tmo-ocak-ta-3-5-milyon-ton-hububati-satisa-acacak-3799395"
+    "https://www.bloomberght.com/tmo-ocak-ta-3-5-milyon-ton-hububati-satisa-acacak-3799395",
+    "https://www.ekonomim.com/foto-galeri/ekonomi/altin-dolar-euro-borsa-ne-kadar-kazandirdi-bu-hafta-en-cok-kazandiran-yatirim-araci-belli-oldu-galeri-940992",
+    "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabarda-gunluk-petrol-uretimi-86-bin-600-varil-ile-rekor-kirdi/4177315"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Bloomberg HT",
-      "title": "THY'den Airbus siparişlerinde değişiklik",
-      "sum": "Türk Hava Yolları, Airbus'a verdiği 25 adet A350-900 tipi uçak siparişini A350-1000 modeline dönüştürme ve 10 adet A350F tipi uçak için kesin sipariş verme kararı aldı. Şirket ayrıca beş adet A350F tipi uçağın satın alma hakkını kesin sipar",
-      "d": "2026-12-30"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -645,6 +638,13 @@
       "sum": "Toprak Mahsulleri Ofisi (TMO), hububat arz güvenliğini sağlamak ve fiyat istikrarını korumak amacıyla Ocak ayında yaklaşık 3,5 milyon ton hububatı satışa açacak ve mevcut satış fiyatlarında artışa gitmeyecek. Ocak ayı itibarıyla No.1 kalite",
       "d": "2026-12-31",
       "seri": true
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
+      "sum": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'daki günlük petrol üretiminin 86 bin 600 varile ulaşarak rekor kırdığını açıkladı.",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -734,22 +734,22 @@
     "2026-12-31": {
       "reels": 8,
       "posts": 6,
-      "stories": 10,
+      "stories": 11,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-31T19:31:03.336334+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "TEKNOLOJİ",
     "İLGİNÇ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -835,7 +835,7 @@
     "breaking-16": 1798732912.1210828,
     "1630": 1798734663.343586,
     "0700": 1798700474.7250285,
-    "1700": 1798650148.5515134,
+    "1700": 1798736562.7540977,
     "1745": 1798652754.683829,
     "0815": 1798705073.6646056,
     "breaking-18": 1798653720.419706,
@@ -861,10 +861,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798562292.3,
-        "feed"
-      ],
       [
         1798564373.8,
         "story"
@@ -1160,6 +1156,10 @@
       [
         1798735002.0,
         "feed"
+      ],
+      [
+        1798737034.3,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1308,13 +1308,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Hasta Hakları Yönetmeliği değişti: Hastanelerde yeni dönem başlıyor",
-      "s": "Hasta Hakları Yönetmeliği'ndeki değişiklik Resmi Gazete'de yayımlanarak yürürlüğe girdi. Buna göre tüm kamu, özel ve üniversite hastanelerinde Hasta ve Çalışan Hakları İletişim Birimleri oluşturulacak. Hastalar ve sağlık çalışanları şikayet",
-      "c": "GÜNDEM",
-      "src": "Dünya"
-    },
     {
       "d": "2026-12-30",
       "t": "Yurt dışından telefon ve bilgisayar getirecekler dikkat 2027 bandrol ücretleri belli oldu",
@@ -1657,6 +1650,13 @@
       "s": "Toprak Mahsulleri Ofisi (TMO), hububat arz güvenliğini sağlamak ve fiyat istikrarını korumak amacıyla Ocak ayında yaklaşık 3,5 milyon ton hububatı satışa açacak ve mevcut satış fiyatlarında artışa gitmeyecek. Ocak ayı itibarıyla No.1 kalite",
       "c": "EKONOMİ",
       "src": "Bloomberg HT"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
+      "s": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'daki günlük petrol üretiminin 86 bin 600 varile ulaşarak rekor kırdığını açıkladı.",
+      "c": "EKONOMİ",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1708,7 +1708,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 153,
+      "publish": 156,
       "other": 18
     }
   },
@@ -1946,8 +1946,8 @@
     "2026-12-31": {
       "s:Bloomberg HT": 1,
       "g:ekonomi": 4,
-      "s:Anadolu Ajansı": 2,
-      "g:kamu": 4,
+      "s:Anadolu Ajansı": 3,
+      "g:kamu": 5,
       "s:TRT Haber": 2,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 5,
@@ -3147,8 +3147,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 31,
-        "ikinci": 18,
+        "onay": 32,
+        "ikinci": 19,
         "engel": 1
       }
     },
@@ -3307,6 +3307,11 @@
         "gun": "2026-12-31",
         "grup": "akis",
         "baslik": "1. Tarımda 130 milyon liraya kadar sıfır faizli kredi imkanı sunuldu. Ziraat Bankası ve Tarım Kredi Kooperatifleri aracılığıyla Hazine deste"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "story",
+        "baslik": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı"
       }
     ],
     "listeler": [],
