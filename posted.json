@@ -493,17 +493,10 @@
     "https://www.ekonomim.com/ekonomi/tarimda-yuzde-0-faizle-130-milyon-liraya-kadar-kredi-imkani-haberi-940932",
     "https://www.yenisafak.com/video/gundem/erzurumdaki-otobus-faciasindan-yeni-goruntuler-kaza-oncesi-akaryakit-istasyonunda-mola-vermisler-4887501",
     "https://www.sabah.com.tr/ekonomi/cay-ureticileri-dikkat-2027-yili-yas-cay-sezonu-hazirliklari-basladi-7733564",
-    "https://www.diken.com.tr/galeri-unutmayalim-biraz-da-gulumseyelim-diye-diken-editorleri-yilin-enlerini-secti/?utm_source=rss&utm_medium=rss&utm_campaign=galeri-unutmayalim-biraz-da-gulumseyelim-diye-diken-editorleri-yilin-enlerini-secti"
+    "https://www.diken.com.tr/galeri-unutmayalim-biraz-da-gulumseyelim-diye-diken-editorleri-yilin-enlerini-secti/?utm_source=rss&utm_medium=rss&utm_campaign=galeri-unutmayalim-biraz-da-gulumseyelim-diye-diken-editorleri-yilin-enlerini-secti",
+    "https://www.aa.com.tr/tr/dunya/singapur-saglik-bakanina-gore-ulkedeki-siber-saldirilarin-ana-noktasi-saglik-sektoru/4176990"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "TRT Haber",
-      "title": "Gelir ve kurum geçici vergisinde eBeyan dönemi başlıyor",
-      "sum": "Gelir İdaresi Başkanlığı, gelir ve kurum geçici vergi beyannamelerinin Ekim-Aralık 2026 vergilendirme döneminden başlamak üzere 1 Ocak'tan itibaren Türkiye genelinde e-Beyan uygulaması üzerinden alınacağını açıkladı. Mükellefler bu dönem ve",
-      "d": "2026-12-30",
-      "seri": true
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -638,6 +631,13 @@
       "title": "Unutmayalım, biraz da gülümseyelim diye: Diken editörleri yılın 'en'lerini seçti",
       "sum": "Diken editörleri yılın enlerini seçti ve yılın adamı Deniz Göktaş oldu. Deniz Göktaş, Ölü Deniz gösterisindeki şakaları nedeniyle cumhurbaşkanına hakaret ve halkı kin ve düşmanlığa tahrik suçlamalarıyla 88 gün tutuklu kaldı. Tahliye kararı ",
       "d": "2026-12-31"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Anadolu Ajansı",
+      "title": "Singapur Sağlık Bakanına göre ülkedeki siber saldırıların \"ana noktası\" sağlık sektörü",
+      "sum": "Singapur Sağlık Bakanı Ong, ülkede son zamanlarda siber saldırıların katlanarak arttığını ve sağlık sektörünün saldırıların ana noktası konumunda bulunduğunu belirtti. Ong, temel işletim ve veri depolama sistemlerinin saldırılardan etkilenm",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -725,26 +725,26 @@
       "breaking": 4
     },
     "2026-12-31": {
-      "reels": 5,
+      "reels": 6,
       "posts": 5,
       "stories": 8,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-31T14:17:23.834132+03:00",
+  "last_post_iso": "2026-12-31T15:31:04.352252+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "Diken",
-  "last_category": "GÜNDEM",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
-  "last_music_style": "morning_bright",
+  "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -837,7 +837,7 @@
     "0930": 1798709505.2345953,
     "0945": 1798710367.3436046,
     "breaking-20": 1798660924.2801034,
-    "1230": 1798633866.9501634,
+    "1230": 1798720264.362336,
     "breaking-22": 1798668113.4929106,
     "1530": 1798644700.2177749,
     "breaking-06": 1798696922.5520842,
@@ -854,10 +854,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798547889.8,
-        "feed"
-      ],
       [
         1798549710.1,
         "story"
@@ -1161,6 +1157,10 @@
       [
         1798718001.5,
         "story"
+      ],
+      [
+        1798720889.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1193,10 +1193,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798634464.1,
-        "20 yıllık sır jasat'ın çalışmasıyla çözüldü: 12 yaşındaki gülten'in babası tutuklandı"
-      ],
       [
         1798638027.3,
         "düzce'de gustav klimt imzalı tablo bulundu iddiası: i̇ki gözaltı"
@@ -1284,16 +1280,20 @@
       [
         1798716615.8,
         "2027 yılı yaş çay sezonu hazırlıkları başladı"
+      ],
+      [
+        1798720889.5,
+        "singapur sağlık bakanına göre ülkedeki siber saldırıların \"ana noktası\" sağlık sektörü"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1313,13 +1313,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı",
-      "s": "Anthropic, yapay zeka asistanı Claude'un masaüstü uygulamasına önceden haber vermeden eklediği ve kullanıcı cihazlarını tarayan Umber Finch adlı gizli modülü, geliştiricilerin tepkileri üzerine kaldırdı. Bağımsız araştırmacılar uygulamanın",
-      "c": "TEKNOLOJİ",
-      "src": "Webrazzi"
-    },
     {
       "d": "2026-12-29",
       "t": "Emeklinin ocak zammı için formül netleşti: Maaşlara kuruşu kuruşuna zam hesabı yapıldı",
@@ -1662,6 +1655,13 @@
       "s": "Diken editörleri yılın enlerini seçti ve yılın adamı Deniz Göktaş oldu. Deniz Göktaş, Ölü Deniz gösterisindeki şakaları nedeniyle cumhurbaşkanına hakaret ve halkı kin ve düşmanlığa tahrik suçlamalarıyla 88 gün tutuklu kaldı. Tahliye kararı",
       "c": "GÜNDEM",
       "src": "Diken"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "Singapur Sağlık Bakanına göre ülkedeki siber saldırıların \"ana noktası\" sağlık sektörü",
+      "s": "Singapur Sağlık Bakanı Ong, ülkede son zamanlarda siber saldırıların katlanarak arttığını ve sağlık sektörünün saldırıların ana noktası konumunda bulunduğunu belirtti. Ong, temel işletim ve veri depolama sistemlerinin saldırılardan etkilenm",
+      "c": "DÜNYA",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1713,7 +1713,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 126,
+      "publish": 131,
       "other": 14
     }
   },
@@ -1951,8 +1951,8 @@
     "2026-12-31": {
       "s:Bloomberg HT": 1,
       "g:ekonomi": 4,
-      "s:Anadolu Ajansı": 1,
-      "g:kamu": 3,
+      "s:Anadolu Ajansı": 2,
+      "g:kamu": 4,
       "s:TRT Haber": 2,
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 5,
@@ -3138,8 +3138,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 25,
-        "ikinci": 11
+        "onay": 26,
+        "ikinci": 12
       }
     },
     "yayinlar": [
@@ -3267,6 +3267,11 @@
         "gun": "2026-12-31",
         "grup": "story",
         "baslik": "Unutmayalım, biraz da gülümseyelim diye: Diken editörleri yılın 'en'lerini seçti"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "Singapur Sağlık Bakanına göre ülkedeki siber saldırıların \"ana noktası\" sağlık sektörü"
       }
     ],
     "listeler": [],
@@ -3323,6 +3328,10 @@
       [
         1798716658.4,
         "1702638191598187"
+      ],
+      [
+        1798720932.1,
+        "1202882255533988"
       ]
     ]
   },
@@ -3421,10 +3430,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798547911.5,
-        "ok"
-      ],
       [
         1798551564.9,
         "ok"
@@ -3551,6 +3556,10 @@
       ],
       [
         1798716667.2,
+        "ok"
+      ],
+      [
+        1798720939.3,
         "ok"
       ]
     ],
