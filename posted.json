@@ -481,16 +481,10 @@
     "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307",
     "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-saldirilarini-surdurdu-968527.html",
     "https://www.yenisafak.com/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-4887408",
-    "https://www.sabah.com.tr/ekonomi/yatirimciya-vergi-avantaji-0-stopaj-uzatildi-7733327"
+    "https://www.sabah.com.tr/ekonomi/yatirimciya-vergi-avantaji-0-stopaj-uzatildi-7733327",
+    "https://www.diken.com.tr/borsa-gune-nasil-basladi-31-aralik-2026/?utm_source=rss&utm_medium=rss&utm_campaign=borsa-gune-nasil-basladi-31-aralik-2026"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Sabah",
-      "title": "Türkiye ile Bangladeş arasında enerji iş birliği: Hidrokarbon sahaları masada",
-      "sum": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, \"Bangladeş Elektrik, Enerji ve Mineral Kaynaklar Bakanı Sayın Iqbal Hassan Mahmood ile video konferans yöntemiyle bir görüşme gerçekleştirdik. Görüşmemizde ülkelerimiz arasında enerji se",
-      "d": "2026-12-30"
-    },
     {
       "category": "GÜNDEM",
       "source": "Diken",
@@ -626,6 +620,14 @@
       "title": "Yatırımcıya vergi avantajı: %0 stopaj uzatıldı",
       "sum": "Devlet tahvili ve kira sertifikalarında yatırımcılara sağlanan yüzde 0 oranındaki stopaj avantajı 31 Aralık 2027 tarihine kadar uzatıldı. Resmi Gazete'de yayımlanan karar, 1 Ocak 2027 tarihinden itibaren edinilen devlet tahvili, Hazine bono",
       "d": "2026-12-31"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Diken",
+      "title": "Borsa İstanbul'da BIST 100 endeksi güne yüzde 0,15 yükselişle 11.534,27 puandan başladı",
+      "title_orig": "Borsa güne nasıl başladı? – 31 Aralık 2026",
+      "sum": "Borsa İstanbul'da BIST 100 endeksi, 31 Aralık 2026 tarihinde güne yüzde 0,15 yükselişle 11.534,27 puandan başladı. Endeks, açılışta önceki kapanışa göre 17,42 puan artış gösterdi. Analistler teknik açıdan 11.600 ve 11.700 puanın direnç, 11.",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -713,26 +715,26 @@
       "breaking": 4
     },
     "2026-12-31": {
-      "reels": 1,
+      "reels": 2,
       "posts": 2,
       "stories": 3,
       "breaking": 3,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-31T08:30:57.901469+03:00",
+  "last_post_iso": "2026-12-31T10:01:14.307356+03:00",
   "last_breaking_iso": "2026-12-31T09:02:02.542351+03:00",
-  "last_source": "Sabah",
-  "last_category": "EKONOMİ",
+  "last_source": "Diken",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "morning_bright",
+  "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -814,7 +816,7 @@
     "1545": 1798645594.2606893,
     "breaking-16": 1798646526.7526937,
     "1630": 1798648262.4539766,
-    "0700": 1798614113.554361,
+    "0700": 1798700474.7250285,
     "1700": 1798650148.5515134,
     "1745": 1798652754.683829,
     "0815": 1798618579.6556888,
@@ -841,14 +843,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798525927.1,
-        "feed"
-      ],
-      [
-        1798526027.5,
-        "story"
-      ],
       [
         1798528070.5,
         "feed"
@@ -1156,6 +1150,10 @@
       [
         1798698390.7,
         "story"
+      ],
+      [
+        1798700844.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1166,7 +1164,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798695057.9,
+      "ts": 1798700474.3,
       "usage": 39,
       "total": 100
     },
@@ -1188,10 +1186,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798612083.3,
-        "pi̇yasalar açiliş özeti̇ • 09:27"
-      ],
       [
         1798614722.0,
         "hakkari’de yamaçtan kopan kaya kamyonete isabet etti: 5 kişi yaralandı"
@@ -1279,16 +1273,20 @@
       [
         1798698275.4,
         "telefon gece şarjda kalırsa pil bozulur mu?"
+      ],
+      [
+        1798700844.8,
+        "borsa i̇stanbul'da bist 100 endeksi güne yüzde 0,15 yükselişle 11.534,27 puandan başladı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1308,13 +1306,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "BDDK açıkladı: Bankacılık sektörünün kârı 963 milyar TL oldu",
-      "s": "Bankacılık Düzenleme ve Denetleme Kurumu verilerine göre, Türkiye'deki bankacılık sektörünün toplam net kârı ocak-kasım döneminde geçen yılın aynı dönemine göre yüzde 14,3 artarak 963 milyar TL'ye yükseldi. Sektörün toplam kredi hacmi 29,7",
-      "c": "EKONOMİ",
-      "src": "Sabah"
-    },
     {
       "d": "2026-12-29",
       "t": "TIR dorsesinin altında yakalanmıştı: YouTuber Arif Kocabıyık tahliye edildi",
@@ -1657,6 +1648,13 @@
       "s": "Devlet tahvili ve kira sertifikalarında yatırımcılara sağlanan yüzde 0 oranındaki stopaj avantajı 31 Aralık 2027 tarihine kadar uzatıldı. Resmi Gazete'de yayımlanan karar, 1 Ocak 2027 tarihinden itibaren edinilen devlet tahvili, Hazine bono",
       "c": "EKONOMİ",
       "src": "Sabah"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "Borsa İstanbul'da BIST 100 endeksi güne yüzde 0,15 yükselişle 11.534,27 puandan başladı",
+      "s": "Borsa İstanbul'da BIST 100 endeksi, 31 Aralık 2026 tarihinde güne yüzde 0,15 yükselişle 11.534,27 puandan başladı. Endeks, açılışta önceki kapanışa göre 17,42 puan artış gösterdi. Analistler teknik açıdan 11.600 ve 11.700 puanın direnç, 11.",
+      "c": "GÜNDEM",
+      "src": "Diken"
     }
   ],
   "meta_api_calls": {
@@ -1708,8 +1706,8 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 56,
-      "other": 9
+      "publish": 61,
+      "other": 10
     }
   },
   "original_content": {
@@ -1951,7 +1949,9 @@
       "s:TRT Haber": 1,
       "s:Yeni Şafak": 1,
       "g:hükümete yakın": 2,
-      "s:Sabah": 1
+      "s:Sabah": 1,
+      "s:Diken": 1,
+      "g:muhalif": 1
     }
   },
   "video_specials": {
@@ -3083,7 +3083,7 @@
         }
       },
       "2026-12-31": {
-        "onay": 11
+        "onay": 12
       }
     },
     "yayinlar": [
@@ -3141,6 +3141,11 @@
         "gun": "2026-12-31",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "Borsa İstanbul'da BIST 100 endeksi güne yüzde 0,15 yükselişle 11.534,27 puandan başladı"
       }
     ],
     "listeler": [],
@@ -3207,11 +3212,6 @@
     "last": "2026-12-24"
   },
   "hikaye_ayna": [
-    [
-      "18141589987635124",
-      "18589833376075072",
-      1798526027.5
-    ],
     [
       "17909361540606958",
       "18123167035790769",
@@ -3290,10 +3290,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798526030.7,
-        "ok"
-      ],
       [
         1798528103.0,
         "ok"
@@ -3432,6 +3428,10 @@
       ],
       [
         1798698396.1,
+        "ok"
+      ],
+      [
+        1798700861.7,
         "ok"
       ]
     ],
