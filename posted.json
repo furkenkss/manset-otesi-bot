@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.sozcu.com.tr/ulkenin-dogal-altini-artik-ucuza-gitmeyecek-uretimin-yuzde-43-unu-tek-basina-karsiliyor-p390742",
     "https://www.sabah.com.tr/ekonomi/bakanliktan-yeni-yil-oncesi-siki-denetim-marketlere-asgari-ucret-uyarisi-haksiz-fiyat-artislarina-gecit-yok-7724680",
     "https://www.milliyet.com.tr/dunya/son-dakika-disisleri-bakani-hakan-fidan-almanyada-r4-disisleri-bakanlari-toplantisina-ev-sahipligi-yapti-7724451",
     "https://www.dunya.com/ekonomi/yabanci-bankalarin-2027-euro-ve-dolar-tahminleri-aciklandi-haberi-851499",
@@ -499,16 +498,10 @@
     "https://www.cnnturk.com/turkiye/istanbulda-yilbasi-gecesi-kesintisiz-ulasim-9-metro-hatti-sabaha-kadar-acik-3518078",
     "https://shiftdelete.net/yeni-hat-vergisi-2027",
     "https://www.ekonomim.com/ekonomi/emekli-zamminda-tarih-netlesti-kademeli-emeklilik-icin-karar-aciklandi-haberi-941000",
-    "https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-940998"
+    "https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-940998",
+    "https://shiftdelete.net/yurt-disi-cikis-harci-2027"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Sabah",
-      "title": "Yatırımcıya vergi avantajı: %0 stopaj uzatıldı",
-      "sum": "Devlet tahvili ve kira sertifikalarında yatırımcılara sağlanan yüzde 0 oranındaki stopaj avantajı 31 Aralık 2027 tarihine kadar uzatıldı. Resmi Gazete'de yayımlanan karar, 1 Ocak 2027 tarihinden itibaren edinilen devlet tahvili, Hazine bono",
-      "d": "2026-12-31"
-    },
     {
       "category": "GÜNDEM",
       "source": "Diken",
@@ -646,6 +639,13 @@
       "title": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
       "sum": "Bankacılık Düzenleme ve Denetleme Kurulu, Kapital Faktoring AŞ'nin faaliyet iznini şirketin kendi talebi doğrultusunda iptal etti.",
       "d": "2026-12-31"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "ShiftDelete",
+      "title": "Yurt dışı çıkış harcı 2027'de 1.590 TL oldu",
+      "sum": "Yurt dışına çıkış harcı yeni yılda 1.250 TL'den 1.590 TL'ye yükseliyor. Bu dönemde 10 yıllık pasaport harcı 17.142,50 TL, telefonlar için IMEI kayıt ücreti ise 69.358 TL oldu.",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -733,26 +733,26 @@
       "breaking": 4
     },
     "2026-12-31": {
-      "reels": 10,
+      "reels": 11,
       "posts": 7,
       "stories": 13,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-31T22:01:45.948601+03:00",
+  "last_post_iso": "2026-12-31T23:46:33.463373+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "ShiftDelete",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "İLGİNÇ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "economy_clean",
+  "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -818,7 +818,7 @@
     "1900": 1798743707.4150696,
     "1930": 1798745503.9730792,
     "2010": 1798747886.3155463,
-    "2045": 1798663585.3298347,
+    "2045": 1798749993.4764585,
     "2105": 1798664771.8385377,
     "breaking-04": 1798689716.8608727,
     "0620": 1798698082.2382054,
@@ -864,10 +864,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798577848.7,
-        "feed"
-      ],
       [
         1798578830.1,
         "story"
@@ -1163,6 +1159,10 @@
       [
         1798746096.6,
         "story"
+      ],
+      [
+        1798750679.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1195,10 +1195,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798658084.9,
-        "bddk, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti"
-      ],
       [
         1798664300.9,
         "rio de janeiro'da yılbaşı öncesi aşırı sıcaklar elektrik kesintilerine yol açtı"
@@ -1282,16 +1278,20 @@
       [
         1798744387.2,
         "yeni hat vergisi 2027'de 890 tl oldu"
+      ],
+      [
+        1798750679.6,
+        "yurt dışı çıkış harcı 2027'de 1.590 tl oldu"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1311,13 +1311,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Savunma sanayisinde dev anlaşma: ASELSAN 274 milyon dolarlık imzayı attı",
-      "s": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274 milyon 390 bin dolar değerinde yeni bir sözleşme imzalandı. Anlaşma kapsamında farklı tiplerde güdümlü mühimmatların tedariki gerçekleştirilecek.",
-      "c": "EKONOMİ",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-30",
       "t": "İddia: Motorine indirim bekleniyor: Güncel akaryakıt fiyatları",
@@ -1660,6 +1653,13 @@
       "s": "Bankacılık Düzenleme ve Denetleme Kurulu, Kapital Faktoring AŞ'nin faaliyet iznini şirketin kendi talebi doğrultusunda iptal etti.",
       "c": "EKONOMİ",
       "src": "Ekonomim"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "Yurt dışı çıkış harcı 2027'de 1.590 TL oldu",
+      "s": "Yurt dışına çıkış harcı yeni yılda 1.250 TL'den 1.590 TL'ye yükseliyor. Bu dönemde 10 yıllık pasaport harcı 17.142,50 TL, telefonlar için IMEI kayıt ücreti ise 69.358 TL oldu.",
+      "c": "GÜNDEM",
+      "src": "ShiftDelete"
     }
   ],
   "meta_api_calls": {
@@ -1711,7 +1711,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 178,
+      "publish": 183,
       "other": 21
     }
   },
@@ -1962,7 +1962,7 @@
       "g:ana akım": 5,
       "s:Ekonomim": 2,
       "s:Hürriyet": 2,
-      "s:ShiftDelete": 2,
+      "s:ShiftDelete": 3,
       "s:Euronews Türkçe": 1
     }
   },
@@ -3163,8 +3163,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 37,
-        "ikinci": 25,
+        "onay": 38,
+        "ikinci": 26,
         "engel": 5
       }
     },
@@ -3353,6 +3353,11 @@
         "gun": "2026-12-31",
         "grup": "story",
         "baslik": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "Yurt dışı çıkış harcı 2027'de 1.590 TL oldu"
       }
     ],
     "listeler": [],
