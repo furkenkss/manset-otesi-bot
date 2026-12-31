@@ -490,16 +490,10 @@
     "https://www.dunya.com/ekonomik-veriler/ihracat-artti-ithalat-hizlandi-dis-ticaret-aciginda-yuzde-301lik-artis-haberi-852730",
     "https://www.cnnturk.com/teknoloji/galaxy-watch-ultra2nin-dalis-bilgisayari-ozellikleri-hala-beklemede-3517770",
     "https://www.dunya.com/gundem/msb-s400lerin-gonderildigi-ulke-aciklanmayacak-haberi-852743",
-    "https://www.ekonomim.com/ekonomi/tarimda-yuzde-0-faizle-130-milyon-liraya-kadar-kredi-imkani-haberi-940932"
+    "https://www.ekonomim.com/ekonomi/tarimda-yuzde-0-faizle-130-milyon-liraya-kadar-kredi-imkani-haberi-940932",
+    "https://www.yenisafak.com/video/gundem/erzurumdaki-otobus-faciasindan-yeni-goruntuler-kaza-oncesi-akaryakit-istasyonunda-mola-vermisler-4887501"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor",
-      "sum": "İstanbul Havalimanı'nda görevli biniş köprüsü operatörleri, uçakların park pozisyonuna yanaşmasının ardından emniyet kontrollerini yaparak yolcuların terminal ile uçak arasındaki geçişini sağlıyor. İGA Yolcu Biniş Köprüsü Müdür Yardımcısı K",
-      "d": "2026-12-30"
-    },
     {
       "category": "DÜNYA",
       "source": "TRT Haber",
@@ -636,6 +630,13 @@
       "title": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı",
       "sum": "Ziraat Bankası ve Tarım Kredi Kooperatifleri aracılığıyla tarımsal üretime yönelik Hazine destekli yatırım ve işletme kredisi verilmesine ilişkin Cumhurbaşkanı Kararı yayımlandı. Bu kapsamda tarımda yüzde 0 faizle 130 milyon liraya kadar kr",
       "d": "2026-12-31"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Erzurum’daki otobüs faciasından yeni görüntüler: Kaza öncesi akaryakıt istasyonunda mola vermişler",
+      "sum": "Erzurum'un Tortum ilçesinde yoğun kar yağışı ve buzlanma nedeniyle kontrolden çıkarak uçuruma yuvarlanan tur otobüsü kazasında 23 kişi hayatını kaybetti, 25 kişi yaralandı. Yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden otobüsün kaza ",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -724,25 +725,25 @@
     },
     "2026-12-31": {
       "reels": 4,
-      "posts": 4,
+      "posts": 5,
       "stories": 7,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-31T12:46:07.333577+03:00",
+  "last_post_iso": "2026-12-31T14:02:00.339979+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "tech_synth",
+  "last_music_style": "world_ambient",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -812,7 +813,7 @@
     "breaking-04": 1798689716.8608727,
     "0620": 1798698082.2382054,
     "1045": 1798713981.3300314,
-    "1100": 1798628523.8896341,
+    "1100": 1798714920.351151,
     "1115": 1798629351.8666353,
     "1145": 1798631183.3988373,
     "0437": 1798691871.386272,
@@ -852,14 +853,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798541881.4,
-        "story"
-      ],
-      [
-        1798542575.4,
-        "feed"
-      ],
       [
         1798543669.7,
         "feed"
@@ -1163,6 +1156,10 @@
       [
         1798714332.0,
         "story"
+      ],
+      [
+        1798715445.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1195,10 +1192,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798624503.8,
-        "16 yaşındaki erzurumlu lise öğrencisi ayda 10 bin dolar kazanıyor: 175 ülkeye sattı"
-      ],
       [
         1798629070.5,
         "i̇bb yöneticisi erhan karaal’ın kaçırılması davasında 9 sanık tahliye edildi"
@@ -1290,6 +1283,10 @@
       [
         1798710750.2,
         "1 ocak 2027'de neler değişiyor?"
+      ],
+      [
+        1798715445.5,
+        "erzurum’daki otobüs faciasından yeni görüntüler: kaza öncesi akaryakıt istasyonunda mola vermişler"
       ]
     ],
     "recent_variants": {
@@ -1319,13 +1316,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Tunç, kırmızı et sektöründe fiyatların kontrolsüz şekilde artmasının piyasa dengesini bozabileceğini belirtti",
-      "s": "Kırmızı et sektöründe üretim döngüsünün uzun ve girdi maliyetlerinin yüksek olduğunu belirten Tunç, fiyatlarla ilgili açıklamaların üretim kararlarını doğrudan etkilediğini söyledi. Üreticinin emeğinin karşılığını almasının önemli olduğunu",
-      "c": "GÜNDEM",
-      "src": "Anadolu Ajansı"
-    },
     {
       "d": "2026-12-29",
       "t": "Eisenkot'a ev yok: Netanyahu geçici konuta tadilat bahanesiyle 'el koydu'",
@@ -1668,6 +1658,13 @@
       "s": "Ziraat Bankası ve Tarım Kredi Kooperatifleri aracılığıyla tarımsal üretime yönelik Hazine destekli yatırım ve işletme kredisi verilmesine ilişkin Cumhurbaşkanı Kararı yayımlandı. Bu kapsamda tarımda yüzde 0 faizle 130 milyon liraya kadar kr",
       "c": "EKONOMİ",
       "src": "Ekonomim"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "Erzurum’daki otobüs faciasından yeni görüntüler: Kaza öncesi akaryakıt istasyonunda mola vermişler",
+      "s": "Erzurum'un Tortum ilçesinde yoğun kar yağışı ve buzlanma nedeniyle kontrolden çıkarak uçuruma yuvarlanan tur otobüsü kazasında 23 kişi hayatını kaybetti, 25 kişi yaralandı. Yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden otobüsün kaza",
+      "c": "GÜNDEM",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1719,7 +1716,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 110,
+      "publish": 115,
       "other": 13
     }
   },
@@ -1960,8 +1957,8 @@
       "s:Anadolu Ajansı": 1,
       "g:kamu": 3,
       "s:TRT Haber": 2,
-      "s:Yeni Şafak": 2,
-      "g:hükümete yakın": 3,
+      "s:Yeni Şafak": 3,
+      "g:hükümete yakın": 4,
       "s:Sabah": 1,
       "s:Diken": 1,
       "g:muhalif": 1,
@@ -3144,8 +3141,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 22,
-        "ikinci": 8
+        "onay": 23,
+        "ikinci": 9
       }
     },
     "yayinlar": [
@@ -3258,6 +3255,11 @@
         "gun": "2026-12-31",
         "grup": "story",
         "baslik": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "Erzurum’daki otobüs faciasından yeni görüntüler: Kaza öncesi akaryakıt istasyonunda mola vermişler"
       }
     ],
     "listeler": [],
@@ -3292,10 +3294,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798624539.2,
-        "2787657445013043"
-      ],
-      [
         1798629111.3,
         "1697635655488196"
       ],
@@ -3318,6 +3316,10 @@
       [
         1798708516.1,
         "2686823808397596"
+      ],
+      [
+        1798715472.0,
+        "2419633511916150"
       ]
     ]
   },
@@ -3416,14 +3418,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798538163.1,
-        "ok"
-      ],
-      [
-        1798542628.0,
-        "ok"
-      ],
       [
         1798543724.0,
         "ok"
@@ -3550,6 +3544,10 @@
       ],
       [
         1798710757.5,
+        "ok"
+      ],
+      [
+        1798715477.8,
         "ok"
       ]
     ],
