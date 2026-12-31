@@ -2,6 +2,7 @@
 
 furkan 25.12.2026 "aç": kart hiç çıkmamıştı, eski veri işlevi kartın aradığı anahtarları döndürmüyordu.
 """
+import time
 from datetime import datetime
 
 URL = "https://finans.truncgil.com/v4/today.json"
@@ -10,7 +11,9 @@ ITEMS = (("USD", "Dolar", 2, "TL"), ("EUR", "Euro", 2, "TL"), ("GRA", "Gram alt�
 
 
 def fetch(requests_mod=None) -> dict:
-    for _ in range(3):  # 28.12.2026: yanıt yarım geldi, kapanış kartı kaçtı
+    # 28.12.2026: yanıt yarım geldi; 30.12: beklemesiz 3 deneme de aynı anlık kesintiye denk geldi
+    for wait in (0, 20, 60):
+        time.sleep(wait)
         try:
             if requests_mod is None:
                 import requests as requests_mod  # noqa: PLC0415
