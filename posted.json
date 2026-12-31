@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.yenisafak.com/gundem/adina-kredi-karti-cikardilar-ssk-primlerini-odeyip-dolandirdilar-4883867",
-    "https://www.dunya.com/gundem/avrupanin-en-yogun-10-havalimani-aciklandi-zirve-turkiyenin-haberi-851452",
     "https://www.sozcu.com.tr/ulkenin-dogal-altini-artik-ucuza-gitmeyecek-uretimin-yuzde-43-unu-tek-basina-karsiliyor-p390742",
     "https://www.sabah.com.tr/ekonomi/bakanliktan-yeni-yil-oncesi-siki-denetim-marketlere-asgari-ucret-uyarisi-haksiz-fiyat-artislarina-gecit-yok-7724680",
     "https://www.milliyet.com.tr/dunya/son-dakika-disisleri-bakani-hakan-fidan-almanyada-r4-disisleri-bakanlari-toplantisina-ev-sahipligi-yapti-7724451",
@@ -499,16 +497,11 @@
     "https://www.ekonomim.com/foto-galeri/ekonomi/altin-dolar-euro-borsa-ne-kadar-kazandirdi-bu-hafta-en-cok-kazandiran-yatirim-araci-belli-oldu-galeri-940992",
     "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabarda-gunluk-petrol-uretimi-86-bin-600-varil-ile-rekor-kirdi/4177315",
     "https://www.cnnturk.com/turkiye/istanbulda-yilbasi-gecesi-kesintisiz-ulasim-9-metro-hatti-sabaha-kadar-acik-3518078",
-    "https://shiftdelete.net/yeni-hat-vergisi-2027"
+    "https://shiftdelete.net/yeni-hat-vergisi-2027",
+    "https://www.ekonomim.com/ekonomi/emekli-zamminda-tarih-netlesti-kademeli-emeklilik-icin-karar-aciklandi-haberi-941000",
+    "https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-940998"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
-      "sum": "Adalet Bakanı Akın Gürlek, toplam 1000 hakim ve savcı yardımcısı alımı yapılacağını duyurdu. Alınacak personelin 800'ü adli yargı hakim ve savcı yardımcısı, 100'ü avukatlık mesleğinden adli yargı hakim ve savcı yardımcısı, 100'ü ise idari y",
-      "d": "2026-12-31"
-    },
     {
       "category": "EKONOMİ",
       "source": "Sabah",
@@ -646,6 +639,13 @@
       "title": "Yeni hat vergisi 2027'de 890 TL oldu",
       "sum": "Yeni hat açtırırken bir kez ödenen özel iletişim vergisi 700 TL'den 890 TL'ye çıktı. Tahmin edilen 894,81 TL'lik tutar, yuvarlama kuralı nedeniyle bu seviyede kalmadı.",
       "d": "2026-12-31"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
+      "sum": "Bankacılık Düzenleme ve Denetleme Kurulu, Kapital Faktoring AŞ'nin faaliyet iznini şirketin kendi talebi doğrultusunda iptal etti.",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -735,21 +735,21 @@
     "2026-12-31": {
       "reels": 10,
       "posts": 7,
-      "stories": 12,
+      "stories": 13,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-31T22:01:45.948601+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "ShiftDelete",
+  "last_source": "Ekonomim",
   "last_category": "EKONOMİ",
   "recent_categories": [
-    "TEKNOLOJİ",
     "İLGİNÇ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
+    "EKONOMİ",
     "EKONOMİ"
   ],
   "last_music_style": "economy_clean",
@@ -816,7 +816,7 @@
   "daily_report_sent": "2026-12-30",
   "run_slots": {
     "1900": 1798743707.4150696,
-    "1930": 1798659140.564572,
+    "1930": 1798745503.9730792,
     "2010": 1798661517.0166104,
     "2045": 1798663585.3298347,
     "2105": 1798664771.8385377,
@@ -864,14 +864,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798571656.5,
-        "feed"
-      ],
-      [
-        1798573049.5,
-        "story"
-      ],
       [
         1798577848.7,
         "feed"
@@ -1167,6 +1159,10 @@
       [
         1798744387.2,
         "feed"
+      ],
+      [
+        1798746096.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1315,13 +1311,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Bitcoin'de kritik eşik: Glassnode yükseliş için 51 bin doları işaret etti",
-      "s": "Kripto para analiz şirketi Glassnode, Bitcoin'de yükselişin kalıcı olması için 51 bin doların üzerinde istikrarlı kapanışlar görülmesi ve piyasaya yeni sermaye girişlerinin hızlanması gerektiğine dikkat çekti. Bitcoin'in 48 bin doların üzer",
-      "c": "EKONOMİ",
-      "src": "Ekonomim"
-    },
     {
       "d": "2026-12-30",
       "t": "Savunma sanayisinde dev anlaşma: ASELSAN 274 milyon dolarlık imzayı attı",
@@ -1664,6 +1653,13 @@
       "s": "Yeni hat açtırırken bir kez ödenen özel iletişim vergisi 700 TL'den 890 TL'ye çıktı. Tahmin edilen 894,81 TL'lik tutar, yuvarlama kuralı nedeniyle bu seviyede kalmadı.",
       "c": "EKONOMİ",
       "src": "ShiftDelete"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
+      "s": "Bankacılık Düzenleme ve Denetleme Kurulu, Kapital Faktoring AŞ'nin faaliyet iznini şirketin kendi talebi doğrultusunda iptal etti.",
+      "c": "EKONOMİ",
+      "src": "Ekonomim"
     }
   ],
   "meta_api_calls": {
@@ -1715,7 +1711,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 175,
+      "publish": 178,
       "other": 20
     }
   },
@@ -1952,7 +1948,7 @@
     },
     "2026-12-31": {
       "s:Bloomberg HT": 1,
-      "g:ekonomi": 4,
+      "g:ekonomi": 5,
       "s:Anadolu Ajansı": 3,
       "g:kamu": 5,
       "s:TRT Haber": 2,
@@ -1964,7 +1960,7 @@
       "s:Dünya": 2,
       "s:CNN Türk": 2,
       "g:ana akım": 5,
-      "s:Ekonomim": 1,
+      "s:Ekonomim": 2,
       "s:Hürriyet": 2,
       "s:ShiftDelete": 2,
       "s:Euronews Türkçe": 1
@@ -3167,9 +3163,9 @@
         }
       },
       "2026-12-31": {
-        "onay": 36,
-        "ikinci": 23,
-        "engel": 1
+        "onay": 37,
+        "ikinci": 25,
+        "engel": 2
       }
     },
     "yayinlar": [
@@ -3352,6 +3348,11 @@
         "gun": "2026-12-31",
         "grup": "akis",
         "baslik": "Yeni hat vergisi 2027'de 890 TL oldu"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "story",
+        "baslik": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti"
       }
     ],
     "listeler": [],
