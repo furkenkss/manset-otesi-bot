@@ -492,17 +492,10 @@
     "https://www.dunya.com/gundem/msb-s400lerin-gonderildigi-ulke-aciklanmayacak-haberi-852743",
     "https://www.ekonomim.com/ekonomi/tarimda-yuzde-0-faizle-130-milyon-liraya-kadar-kredi-imkani-haberi-940932",
     "https://www.yenisafak.com/video/gundem/erzurumdaki-otobus-faciasindan-yeni-goruntuler-kaza-oncesi-akaryakit-istasyonunda-mola-vermisler-4887501",
-    "https://www.sabah.com.tr/ekonomi/cay-ureticileri-dikkat-2027-yili-yas-cay-sezonu-hazirliklari-basladi-7733564"
+    "https://www.sabah.com.tr/ekonomi/cay-ureticileri-dikkat-2027-yili-yas-cay-sezonu-hazirliklari-basladi-7733564",
+    "https://www.diken.com.tr/galeri-unutmayalim-biraz-da-gulumseyelim-diye-diken-editorleri-yilin-enlerini-secti/?utm_source=rss&utm_medium=rss&utm_campaign=galeri-unutmayalim-biraz-da-gulumseyelim-diye-diken-editorleri-yilin-enlerini-secti"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "CNN Türk",
-      "title": "Demokrat Parti Milletvekili Haydar Altıntaş memur emeklilerine seyyanen zam verilmesi için kanun teklifi sundu",
-      "sum": "Emekliye her ay enflasyon zammı, memur emeklisi ek zam ve seyyanen zam teklifi araştırmaları hız kazandı. Meclis'e sunulan düzenlemede TÜFE artışlarının maaşlara aylık olarak yansıtılması, yıllık ekonomik büyümenin en az yarısı kadar refah ",
-      "d": "2026-12-30",
-      "seri": true
-    },
     {
       "category": "EKONOMİ",
       "source": "TRT Haber",
@@ -638,6 +631,13 @@
       "title": "2027 yılı yaş çay sezonu hazırlıkları başladı",
       "sum": "Çay İşletmeleri Genel Müdürlüğü, 2027 yılı yaş çay sezonu için fabrikalardaki hazırlık çalışmalarına başladı. ÇAYKUR Genel Müdürü Yusuf Ziya Alim, üretim kapasitesi ve kaliteyi artırmak amacıyla yürütülen çalışmaları yerinde inceledi. Alim,",
       "d": "2026-12-31"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Diken",
+      "title": "Unutmayalım, biraz da gülümseyelim diye: Diken editörleri yılın 'en'lerini seçti",
+      "sum": "Diken editörleri yılın enlerini seçti ve yılın adamı Deniz Göktaş oldu. Deniz Göktaş, Ölü Deniz gösterisindeki şakaları nedeniyle cumhurbaşkanına hakaret ve halkı kin ve düşmanlığa tahrik suçlamalarıyla 88 gün tutuklu kaldı. Tahliye kararı ",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -727,22 +727,22 @@
     "2026-12-31": {
       "reels": 5,
       "posts": 5,
-      "stories": 7,
+      "stories": 8,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-31T14:17:23.834132+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "Sabah",
-  "last_category": "EKONOMİ",
+  "last_source": "Diken",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -816,7 +816,7 @@
     "1045": 1798713981.3300314,
     "1100": 1798714920.351151,
     "1115": 1798715843.8452833,
-    "1145": 1798631183.3988373,
+    "1145": 1798717578.5505636,
     "0437": 1798691871.386272,
     "1300": 1798635748.6695564,
     "0530": 1798695058.3196692,
@@ -1161,6 +1161,10 @@
       [
         1798716615.8,
         "feed"
+      ],
+      [
+        1798718001.5,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1313,13 +1317,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "İran’dan çarpıcı ABD değerlendirmesi. “Küba'ya İran savaşının çıkmazından kurtulmak için saldırdı”",
-      "s": "İran Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Muhsin Rızai, \"ABD, kaybettiği itibarını yeniden tesis etmek amacıyla Küba'ya saldırdı ancak bu girişim, ülkenin uluslararası alandaki itibarını daha da zedelemekten başka bir sonuç doğurm",
-      "c": "DÜNYA",
-      "src": "Sabah"
-    },
     {
       "d": "2026-12-29",
       "t": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı",
@@ -1662,6 +1659,13 @@
       "s": "Çay İşletmeleri Genel Müdürlüğü, 2027 yılı yaş çay sezonu için fabrikalardaki hazırlık çalışmalarına başladı. ÇAYKUR Genel Müdürü Yusuf Ziya Alim, üretim kapasitesi ve kaliteyi artırmak amacıyla yürütülen çalışmaları yerinde inceledi. Alim,",
       "c": "EKONOMİ",
       "src": "Sabah"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "Unutmayalım, biraz da gülümseyelim diye: Diken editörleri yılın 'en'lerini seçti",
+      "s": "Diken editörleri yılın enlerini seçti ve yılın adamı Deniz Göktaş oldu. Deniz Göktaş, Ölü Deniz gösterisindeki şakaları nedeniyle cumhurbaşkanına hakaret ve halkı kin ve düşmanlığa tahrik suçlamalarıyla 88 gün tutuklu kaldı. Tahliye kararı",
+      "c": "GÜNDEM",
+      "src": "Diken"
     }
   ],
   "meta_api_calls": {
@@ -1713,7 +1717,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 120,
+      "publish": 126,
       "other": 13
     }
   },
@@ -1957,8 +1961,8 @@
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 5,
       "s:Sabah": 2,
-      "s:Diken": 1,
-      "g:muhalif": 1,
+      "s:Diken": 2,
+      "g:muhalif": 2,
       "s:Dünya": 2,
       "s:CNN Türk": 1,
       "g:ana akım": 1,
@@ -3138,8 +3142,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 24,
-        "ikinci": 10
+        "onay": 25,
+        "ikinci": 11
       }
     },
     "yayinlar": [
@@ -3262,6 +3266,11 @@
         "gun": "2026-12-31",
         "grup": "akis",
         "baslik": "2027 yılı yaş çay sezonu hazırlıkları başladı"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "story",
+        "baslik": "Unutmayalım, biraz da gülümseyelim diye: Diken editörleri yılın 'en'lerini seçti"
       }
     ],
     "listeler": [],
