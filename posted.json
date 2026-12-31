@@ -498,7 +498,8 @@
     "https://www.milliyet.com.tr/dunya/live-son-dakika-dunya-2026da-neler-yasadi-iste-yilin-ozeti-7725804",
     "https://www.hurriyet.com.tr/gundem/sultangazide-korkutan-yangin-mahsur-kalan-anne-ve-cocugunu-cevredekiler-kurtardi-43433366",
     "https://shiftdelete.net/galaxy-s27-fiyatlari-yuzde-10-zam-1000-dolar",
-    "https://tr.euronews.com/2026/12/31/polonyadaki-magarada-500-bin-yillik-insan-izleri-bulundu-neandertallerden-bile-eskiler"
+    "https://tr.euronews.com/2026/12/31/polonyadaki-magarada-500-bin-yillik-insan-izleri-bulundu-neandertallerden-bile-eskiler",
+    "https://www.hurriyet.com.tr/gundem/bakan-kacirdan-2027-mesaji-milli-teknoloji-hamlemizi-daha-ileriye-tasiyacagiz-43433607"
   ],
   "today_items": [
     {
@@ -636,6 +637,13 @@
       "title": "Polonya'daki mağarada 500 bin yıllık insan izleri bulundu: Neandertallerden bile eskiler",
       "sum": "Polonya'da Łódź Voyvodalığı'na bağlı Draby köyündeki bir mağara sisteminde, 400 bin ila 500 bin yıl öncesine uzanan insan etkinliğinin izleri ve taş aletler keşfedildi. Wrocław Üniversitesi'nden Profesör Andrzej Wiśniewski liderliğindeki ar",
       "d": "2026-12-31"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "Bakan Kacır'dan 2027 mesajı: Milli Teknoloji Hamlemizi daha ileriye taşıyacağız",
+      "sum": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, sosyal medya hesabından bir açıklama yaptı. Kacır, 2026 yılında sanayi yatırımlarını hızlandırdıklarını, KOBİ'lerin ve girişimcilerin yanında olduklarını belirtti.",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -725,22 +733,22 @@
     "2026-12-31": {
       "reels": 7,
       "posts": 6,
-      "stories": 9,
+      "stories": 10,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-31T16:45:47.923251+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "Euronews Türkçe",
-  "last_category": "İLGİNÇ",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "TEKNOLOJİ",
-    "İLGİNÇ"
+    "İLGİNÇ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -822,7 +830,7 @@
     "1345": 1798724747.9333835,
     "1415": 1798726607.623036,
     "1500": 1798729276.4757645,
-    "1545": 1798645594.2606893,
+    "1545": 1798731986.3550885,
     "breaking-16": 1798646526.7526937,
     "1630": 1798648262.4539766,
     "0700": 1798700474.7250285,
@@ -852,10 +860,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798558580.3,
-        "feed"
-      ],
       [
         1798559739.7,
         "story"
@@ -1150,6 +1154,10 @@
       ],
       [
         1798726965.5,
+        "story"
+      ],
+      [
+        1798732463.8,
         "story"
       ]
     ],
@@ -1645,6 +1653,13 @@
       "s": "Polonya'da Łódź Voyvodalığı'na bağlı Draby köyündeki bir mağara sisteminde, 400 bin ila 500 bin yıl öncesine uzanan insan etkinliğinin izleri ve taş aletler keşfedildi. Wrocław Üniversitesi'nden Profesör Andrzej Wiśniewski liderliğindeki ar",
       "c": "İLGİNÇ",
       "src": "Euronews Türkçe"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "Bakan Kacır'dan 2027 mesajı: Milli Teknoloji Hamlemizi daha ileriye taşıyacağız",
+      "s": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, sosyal medya hesabından bir açıklama yaptı. Kacır, 2026 yılında sanayi yatırımlarını hızlandırdıklarını, KOBİ'lerin ve girişimcilerin yanında olduklarını belirtti.",
+      "c": "GÜNDEM",
+      "src": "Hürriyet"
     }
   ],
   "meta_api_calls": {
@@ -1696,7 +1711,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 144,
+      "publish": 147,
       "other": 17
     }
   },
@@ -1944,9 +1959,9 @@
       "g:muhalif": 2,
       "s:Dünya": 2,
       "s:CNN Türk": 1,
-      "g:ana akım": 3,
+      "g:ana akım": 4,
       "s:Ekonomim": 1,
-      "s:Hürriyet": 1,
+      "s:Hürriyet": 2,
       "s:ShiftDelete": 1,
       "s:Euronews Türkçe": 1
     }
@@ -3135,8 +3150,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 29,
-        "ikinci": 16,
+        "onay": 30,
+        "ikinci": 17,
         "engel": 1
       }
     },
@@ -3285,6 +3300,11 @@
         "gun": "2026-12-31",
         "grup": "story",
         "baslik": "Polonya'daki mağarada 500 bin yıllık insan izleri bulundu: Neandertallerden bile eskiler"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "story",
+        "baslik": "Bakan Kacır'dan 2027 mesajı: Milli Teknoloji Hamlemizi daha ileriye taşıyacağız"
       }
     ],
     "listeler": [],
