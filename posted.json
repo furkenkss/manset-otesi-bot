@@ -485,16 +485,10 @@
     "https://www.diken.com.tr/borsa-gune-nasil-basladi-31-aralik-2026/?utm_source=rss&utm_medium=rss&utm_campaign=borsa-gune-nasil-basladi-31-aralik-2026",
     "https://www.aa.com.tr/tr/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede/4176535",
     "https://www.trthaber.com/haber/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede-968577.html",
-    "https://www.trthaber.com/haber/dunya/trump-savas-ve-olum-gibi-olaylar-uzerine-bahis-oynanmasini-yasaklayan-yasayi-imzaladi-968573.html"
+    "https://www.trthaber.com/haber/dunya/trump-savas-ve-olum-gibi-olaylar-uzerine-bahis-oynanmasini-yasaklayan-yasayi-imzaladi-968573.html",
+    "https://www.yenisafak.com/gundem/maskeyle-kapisina-kadar-geldi-seni-her-yerde-takip-ediyoruz-notuyla-durbun-birakti-4887458"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "TRT Haber",
-      "title": "Atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza",
-      "sum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ekiplerinin Adana'da yaptığı denetimlerde, Büyükşehir Belediyesine ait toplu taşıma araçlarının bakımını yapan bir işletmenin atık suları ve tehlikeli atık motor yağlarını boş araziye döktüğü",
-      "d": "2026-12-30"
-    },
     {
       "category": "DÜNYA",
       "source": "Sabah",
@@ -631,6 +625,13 @@
       "title": "Trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı",
       "sum": "ABD Başkanı Donald Trump, savaş, ölüm ve benzeri olaylar üzerine tahmine dayalı bahis oynanmasını yasaklayan yasayı imzaladı. Demokrat Senatör Adam Schiff'in sunduğu yasa tasarısı 19 Kasım'da Senato'da, 21 Aralık'ta da Temsilciler Meclisi'n",
       "d": "2026-12-31"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Maskeyle kapısına kadar geldi: ’Seni her yerde takip ediyoruz’ notuyla dürbün bıraktı",
+      "sum": "Antalya'nın Manavgat ilçesinde Z.E. isimli vatandaşın evinin kapısına dürbün ve tehdit içerikli notlar bırakan Mahsun E., jandarma ekiplerinin 36 saatlik kamera incelemesi sonucu yakalandı. Şüphelinin bıraktığı notta, \"Daltonlar her yerde, ",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -720,22 +721,22 @@
     "2026-12-31": {
       "reels": 2,
       "posts": 3,
-      "stories": 4,
+      "stories": 5,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-31T10:01:14.307356+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "DÜNYA",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -823,7 +824,7 @@
     "0700": 1798700474.7250285,
     "1700": 1798650148.5515134,
     "1745": 1798652754.683829,
-    "0815": 1798618579.6556888,
+    "0815": 1798705073.6646056,
     "breaking-18": 1798653720.419706,
     "0830": 1798619465.3026414,
     "1815": 1798654583.650839,
@@ -847,14 +848,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798531704.4,
-        "feed"
-      ],
-      [
-        1798532674.8,
-        "story"
-      ],
       [
         1798533741.2,
         "feed"
@@ -1162,6 +1155,10 @@
       [
         1798704450.6,
         "feed"
+      ],
+      [
+        1798705678.3,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1314,13 +1311,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık",
-      "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde düzenlenen 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde konuştu. Türkiye'ye nitelikli ve vizyon sahibi bir nesil kazandırdıklarını belirten Erdoğan, savunmada",
-      "c": "GÜNDEM",
-      "src": "TRT Haber"
-    },
     {
       "d": "2026-12-29",
       "t": "Danıştay’dan Şahap Kavcıoğlu ve dört BDDK yöneticisi hakkında soruşturma iznine onay",
@@ -1663,6 +1653,13 @@
       "s": "ABD Başkanı Donald Trump, savaş, ölüm ve benzeri olaylar üzerine tahmine dayalı bahis oynanmasını yasaklayan yasayı imzaladı. Demokrat Senatör Adam Schiff'in sunduğu yasa tasarısı 19 Kasım'da Senato'da, 21 Aralık'ta da Temsilciler Meclisi'n",
       "c": "DÜNYA",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "Maskeyle kapısına kadar geldi: ’Seni her yerde takip ediyoruz’ notuyla dürbün bıraktı",
+      "s": "Antalya'nın Manavgat ilçesinde Z.E. isimli vatandaşın evinin kapısına dürbün ve tehdit içerikli notlar bırakan Mahsun E., jandarma ekiplerinin 36 saatlik kamera incelemesi sonucu yakalandı. Şüphelinin bıraktığı notta, \"Daltonlar her yerde,",
+      "c": "GÜNDEM",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1714,7 +1711,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 81,
+      "publish": 84,
       "other": 11
     }
   },
@@ -1955,8 +1952,8 @@
       "s:Anadolu Ajansı": 1,
       "g:kamu": 3,
       "s:TRT Haber": 2,
-      "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 2,
+      "s:Yeni Şafak": 2,
+      "g:hükümete yakın": 3,
       "s:Sabah": 1,
       "s:Diken": 1,
       "g:muhalif": 1
@@ -3091,8 +3088,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 16,
-        "ikinci": 2
+        "onay": 17,
+        "ikinci": 3
       }
     },
     "yayinlar": [
@@ -3175,6 +3172,11 @@
         "gun": "2026-12-31",
         "grup": "akis",
         "baslik": "Trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "story",
+        "baslik": "Maskeyle kapısına kadar geldi: ’Seni her yerde takip ediyoruz’ notuyla dürbün bıraktı"
       }
     ],
     "listeler": [],
