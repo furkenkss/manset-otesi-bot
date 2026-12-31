@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.sabah.com.tr/ekonomi/bakanliktan-yeni-yil-oncesi-siki-denetim-marketlere-asgari-ucret-uyarisi-haksiz-fiyat-artislarina-gecit-yok-7724680",
     "https://www.milliyet.com.tr/dunya/son-dakika-disisleri-bakani-hakan-fidan-almanyada-r4-disisleri-bakanlari-toplantisina-ev-sahipligi-yapti-7724451",
     "https://www.dunya.com/ekonomi/yabanci-bankalarin-2027-euro-ve-dolar-tahminleri-aciklandi-haberi-851499",
     "https://www.milliyet.com.tr/dunya/son-dakika-sahildeki-kaya-oyugunda-bulundu-300-yillik-sir-cozuldu-daha-once-boylesini-gormedik-7724507",
@@ -499,17 +498,10 @@
     "https://shiftdelete.net/yeni-hat-vergisi-2027",
     "https://www.ekonomim.com/ekonomi/emekli-zamminda-tarih-netlesti-kademeli-emeklilik-icin-karar-aciklandi-haberi-941000",
     "https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-940998",
-    "https://shiftdelete.net/yurt-disi-cikis-harci-2027"
+    "https://shiftdelete.net/yurt-disi-cikis-harci-2027",
+    "https://www.ntv.com.tr/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-1758190"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Diken",
-      "title": "Borsa İstanbul'da BIST 100 endeksi güne yüzde 0,15 yükselişle 11.534,27 puandan başladı",
-      "title_orig": "Borsa güne nasıl başladı? – 31 Aralık 2026",
-      "sum": "Borsa İstanbul'da BIST 100 endeksi, 31 Aralık 2026 tarihinde güne yüzde 0,15 yükselişle 11.534,27 puandan başladı. Endeks, açılışta önceki kapanışa göre 17,42 puan artış gösterdi. Analistler teknik açıdan 11.600 ve 11.700 puanın direnç, 11.",
-      "d": "2026-12-31"
-    },
     {
       "category": "DÜNYA",
       "source": "TRT Haber",
@@ -646,15 +638,16 @@
       "title": "Yurt dışı çıkış harcı 2027'de 1.590 TL oldu",
       "sum": "Yurt dışına çıkış harcı yeni yılda 1.250 TL'den 1.590 TL'ye yükseliyor. Bu dönemde 10 yıllık pasaport harcı 17.142,50 TL, telefonlar için IMEI kayıt ücreti ise 69.358 TL oldu.",
       "d": "2026-12-31"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "NTV",
+      "title": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
+      "sum": "ABD'nin Virginia eyaletinde, kamu kurumlarını hedef alan artan siber tehditler ve saldırılar nedeniyle olağanüstü hal ilan edildi. Vali Abigail Spanberger, bu durumun kaynakların hızla seferber edilmesini ve savunmanın güçlendirilmesini sağ",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
-    "2026-12-18": {
-      "reels": 12,
-      "posts": 3,
-      "stories": 9,
-      "breaking": 2
-    },
     "2026-12-19": {
       "reels": 13,
       "posts": 2,
@@ -738,26 +731,31 @@
       "stories": 13,
       "breaking": 4,
       "originals": 1
+    },
+    "2027-01-01": {
+      "reels": 0,
+      "posts": 0,
+      "stories": 1,
+      "breaking": 1
     }
   },
   "last_post_iso": "2026-12-31T23:46:33.463373+03:00",
-  "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "ShiftDelete",
-  "last_category": "GÜNDEM",
+  "last_breaking_iso": "2027-01-01T00:06:09.694388+03:00",
+  "last_source": "NTV",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
-    "2026-12-18": [],
     "2026-12-19": [],
     "2026-12-20": [
       "original_am",
@@ -807,9 +805,10 @@
       "original_am",
       "markets_open",
       "markets_close"
-    ]
+    ],
+    "2027-01-01": []
   },
-  "token_check_date": "2026-12-31",
+  "token_check_date": "2027-01-01",
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
@@ -819,7 +818,7 @@
     "1930": 1798745503.9730792,
     "2010": 1798747886.3155463,
     "2045": 1798749993.4764585,
-    "2105": 1798664771.8385377,
+    "2105": 1798751170.319153,
     "breaking-04": 1798689716.8608727,
     "0620": 1798698082.2382054,
     "1045": 1798713981.3300314,
@@ -864,10 +863,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798578830.1,
-        "story"
-      ],
       [
         1798581636.4,
         "story"
@@ -1163,6 +1158,10 @@
       [
         1798750679.6,
         "feed"
+      ],
+      [
+        1798751903.9,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1173,7 +1172,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798747325.2,
+      "ts": 1798751170.0,
       "usage": 38,
       "total": 100
     },
@@ -1311,13 +1310,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "İddia: Motorine indirim bekleniyor: Güncel akaryakıt fiyatları",
-      "s": "Motorine bu gece yarısı 3 lira 26 kuruş indirim beklenmesi bekleniyor. Hazine ve Maliye Bakanlığı'nın yıl başında otomatik zamlanan akaryakıt özel tüketim vergisini artırmamayı planladığı bildirildi. Brent petrol fiyatı ise 88,22 dolar sevi",
-      "c": "GÜNDEM",
-      "src": "Diken"
-    },
     {
       "d": "2026-12-30",
       "t": "Borsa İstanbul’da yılbaşı nedeniyle takas tarihleri değişti",
@@ -1660,6 +1652,13 @@
       "s": "Yurt dışına çıkış harcı yeni yılda 1.250 TL'den 1.590 TL'ye yükseliyor. Bu dönemde 10 yıllık pasaport harcı 17.142,50 TL, telefonlar için IMEI kayıt ücreti ise 69.358 TL oldu.",
       "c": "GÜNDEM",
       "src": "ShiftDelete"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
+      "s": "ABD'nin Virginia eyaletinde, kamu kurumlarını hedef alan artan siber tehditler ve saldırılar nedeniyle olağanüstü hal ilan edildi. Vali Abigail Spanberger, bu durumun kaynakların hızla seferber edilmesini ve savunmanın güçlendirilmesini sağ",
+      "c": "DÜNYA",
+      "src": "NTV"
     }
   ],
   "meta_api_calls": {
@@ -1713,6 +1712,10 @@
     "2026-12-31": {
       "publish": 183,
       "other": 21
+    },
+    "2027-01-01": {
+      "publish": 5,
+      "other": 2
     }
   },
   "original_content": {
@@ -1901,31 +1904,8 @@
       "followers_delta": 76
     }
   },
-  "channel_summary_sent": "2026-12-30",
+  "channel_summary_sent": "2026-12-31",
   "source_mix": {
-    "2026-12-29": {
-      "s:Hürriyet": 2,
-      "g:ana akım": 6,
-      "s:Dünya": 3,
-      "g:ekonomi": 5,
-      "s:Sözcü": 1,
-      "g:muhalif": 5,
-      "s:Euronews Türkçe": 1,
-      "s:Milliyet": 1,
-      "s:Yeni Şafak": 4,
-      "g:hükümete yakın": 6,
-      "s:CNN Türk": 2,
-      "s:Cumhuriyet": 2,
-      "s:Diken": 1,
-      "s:TRT Haber": 3,
-      "g:kamu": 5,
-      "s:ShiftDelete": 1,
-      "s:Sabah": 2,
-      "s:Ekonomim": 2,
-      "s:Medyascope": 1,
-      "s:Anadolu Ajansı": 2,
-      "s:Webrazzi": 1
-    },
     "2026-12-30": {
       "s:Ekonomim": 2,
       "g:ekonomi": 5,
@@ -1964,6 +1944,10 @@
       "s:Hürriyet": 2,
       "s:ShiftDelete": 3,
       "s:Euronews Türkçe": 1
+    },
+    "2027-01-01": {
+      "s:NTV": 1,
+      "g:ana akım": 1
     }
   },
   "video_specials": {
@@ -3166,198 +3150,16 @@
         "onay": 38,
         "ikinci": 26,
         "engel": 5
+      },
+      "2027-01-01": {
+        "onay": 1
       }
     },
     "yayinlar": [
       {
-        "gun": "2026-12-31",
+        "gun": "2027-01-01",
         "grup": "story",
-        "baslik": "THY'den Airbus siparişlerinde değişiklik"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik saldırılarını sürdürdü"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik saldırılarını sürdürdü"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "31.12.2026"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": "Yatırımcıya vergi avantajı: %0 stopaj uzatıldı"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "Telefon gece şarjda kalırsa pil bozulur mu?"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "Borsa İstanbul'da BIST 100 endeksi güne yüzde 0,15 yükselişle 11.534,27 puandan başladı"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "PİYASALAR AÇILIŞ ÖZETİ"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": "Trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "Trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": "Maskeyle kapısına kadar geldi: ’Seni her yerde takip ediyoruz’ notuyla dürbün bıraktı"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "İhracat arttı, ithalat hızlandı: Dış ticaret açığında yüzde 30,1’lik artış"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "Galaxy Watch Ultra2’nin dalış bilgisayarı özellikleri hâlâ beklemede"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": "MSB: S400'lerin gönderildiği ülke açıklanmayacak"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "1 Ocak 2027'de neler değişiyor?"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "Erzurum’daki otobüs faciasından yeni görüntüler: Kaza öncesi akaryakıt istasyonunda mola vermişler"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "2027 yılı yaş çay sezonu hazırlıkları başladı"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": "Unutmayalım, biraz da gülümseyelim diye: Diken editörleri yılın 'en'lerini seçti"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "Singapur Sağlık Bakanına göre ülkedeki siber saldırıların \"ana noktası\" sağlık sektörü"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "Sultangazi’de korkutan yangın: Mahsur kalan anne ve çocuğunu çevredekiler kurtardı"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "İddia: Samsung Galaxy S27 serisi dört telefondan oluşacak ve kârlılığa odaklanılacak"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": "Polonya'daki mağarada 500 bin yıllık insan izleri bulundu: Neandertallerden bile eskiler"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": "Bakan Kacır'dan 2027 mesajı: Milli Teknoloji Hamlemizi daha ileriye taşıyacağız"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "1. Tarımda 130 milyon liraya kadar sıfır faizli kredi imkanı sunuldu. Ziraat Bankası ve Tarım Kredi Kooperatifleri aracılığıyla Hazine deste"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "PİYASALAR KAPANIŞ ÖZETİ"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "Yarın ne var? 1 Ocak Cuma"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": "İstanbul'da yılbaşı gecesi kesintisiz ulaşım 9 metro hattı sabaha kadar açık"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "Yeni hat vergisi 2027'de 890 TL oldu"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "story",
-        "baslik": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti"
-      },
-      {
-        "gun": "2026-12-31",
-        "grup": "akis",
-        "baslik": "Yurt dışı çıkış harcı 2027'de 1.590 TL oldu"
+        "baslik": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi"
       }
     ],
     "listeler": [],
