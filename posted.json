@@ -733,7 +733,7 @@
     },
     "2026-12-31": {
       "reels": 8,
-      "posts": 6,
+      "posts": 7,
       "stories": 11,
       "breaking": 4,
       "originals": 1
@@ -804,7 +804,8 @@
     "2026-12-31": [
       "top5_morning",
       "original_am",
-      "markets_open"
+      "markets_open",
+      "markets_close"
     ]
   },
   "token_check_date": "2026-12-31",
@@ -852,7 +853,7 @@
     "breaking-10": 1798711315.2676396,
     "breaking-12": 1798718516.7080142,
     "breaking-14": 1798725714.5055337,
-    "1715": 1798651021.888278,
+    "1715": 1798737379.577221,
     "0730": 1798702406.4819393,
     "0900": 1798707716.5239882,
     "1840": 1798656095.7417328,
@@ -861,10 +862,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798564373.8,
-        "story"
-      ],
       [
         1798566835.9,
         "feed"
@@ -1160,6 +1157,10 @@
       [
         1798737034.3,
         "story"
+      ],
+      [
+        1798737704.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1192,10 +1193,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798648708.4,
-        "havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor"
-      ],
       [
         1798653184.8,
         "1. hizmet üretici fiyatları kasım 2026'da yıllık yüzde 35,11 arttı. ulaştırma ve depolama hizmetleri yüzde 43,95 ile yıllık fiyat artışının en yüksek olduğu sek"
@@ -1279,6 +1276,10 @@
       [
         1798735002.0,
         "1. tarımda 130 milyon liraya kadar sıfır faizli kredi imkanı sunuldu. ziraat bankası ve tarım kredi kooperatifleri aracılığıyla hazine destekli kredi verilecek."
+      ],
+      [
+        1798737704.6,
+        "pi̇yasalar kapaniş özeti̇"
       ]
     ],
     "recent_variants": {
@@ -1708,7 +1709,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 156,
+      "publish": 161,
       "other": 18
     }
   },
@@ -3147,8 +3148,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 32,
-        "ikinci": 19,
+        "onay": 33,
+        "ikinci": 20,
         "engel": 1
       }
     },
@@ -3312,6 +3313,11 @@
         "gun": "2026-12-31",
         "grup": "story",
         "baslik": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "PİYASALAR KAPANIŞ ÖZETİ"
       }
     ],
     "listeler": [],
@@ -3459,6 +3465,11 @@
       "d": "2026-12-31",
       "slot": "markets_open",
       "id": "True"
+    },
+    {
+      "d": "2026-12-31",
+      "slot": "markets_close",
+      "id": "True"
     }
   ],
   "x_paylasim": {
@@ -3466,10 +3477,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798562299.7,
-        "ok"
-      ],
       [
         1798566850.4,
         "ok"
@@ -3592,6 +3599,10 @@
       ],
       [
         1798735009.4,
+        "ok"
+      ],
+      [
+        1798737710.9,
         "ok"
       ]
     ],
