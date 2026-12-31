@@ -1559,6 +1559,7 @@ def load_posted() -> dict:
             for key, field in (("today_items", "title"), ("weekly_pool", "t")):  # özetlere de girmesin
                 if key in data:
                     data[key] = [x for x in data[key] if not is_small_quake(str(x.get(field, "")))
+                                 and not isimsiz.is_not_news(x.get(field), x.get("sum") or x.get("s"))
                                  and not selection_balance.is_sports({"title": x.get(field), "summary": x.get("sum") or x.get("s")})]
             return data
         except Exception:
@@ -1835,6 +1836,8 @@ def fetch_candidate_news(posted_urls: set):
                     continue  # ürün tanıtımı/reklam/inceleme teknoloji akışına girmez
                 if selection_balance.is_sports({"title": title, "summary": summary, "link": link}):
                     continue  # haber hesabı spor paylaşmaz
+                if isimsiz.is_not_news(title, summary, link):
+                    continue  # başka yayının seçkisi, yıl dökümü, köşe
                 if not verify_market_claim(title, market):
                     continue
 
