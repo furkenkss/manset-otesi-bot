@@ -1,14 +1,14 @@
 {
-  "_not": "Yalnız RESMEN açıklanmış (Resmî Gazete ya da yetkili kurum) kalemler. Beklenti/tahmin EKLENMEZ. MTV ve harç oranı Cumhurbaşkanı kararıyla belli olunca, gelir vergisi dilimleri tebliğ yayımlanınca eklenir (31.12 sabahı kontrol).",
+  "_not": "Yalnız RESMEN açıklanmış (Resmî Gazete ya da yetkili kurum) kalemler. Beklenti/tahmin EKLENMEZ. 31.12 sabahı kontrolü: MTV/harç kararı ve gelir vergisi dilimleri henüz yayımlanmamıştı, o yüzden yok. Motorin ÖTV'si 16.12 kararıyla 16,0166 TL'ye çıktığı için eski 13,90 TL kalemi kaldırıldı.",
   "items": [
     {"kicker": "ASGARİ ÜCRET", "big": "36.521,10 TL", "head": "Net asgari ücret 2027'de bu olacak",
      "rows": [["Brüt", "42.966 TL"], ["Artış", "%30,08"], ["2026 net", "28.075,50 TL"]],
      "kaynak": "Asgari Ücret Tespit Komisyonu açıklaması, 22.12.2026"},
-    {"kicker": "CEZA VE HARÇLAR", "big": "%27,83", "head": "2027 yeniden değerleme oranı açıklandı",
-     "rows": [["Trafik cezaları", "%27,83 artar"], ["MTV ve harçlar", "Karar bekleniyor"]],
+    {"kicker": "TRAFİK CEZALARI", "big": "%27,83", "head": "2027'de trafik cezaları bu oranda artıyor",
+     "rows": [["Yeniden değerleme oranı", "%27,83"], ["Yürürlük", "1 Ocak 2027"]],
      "kaynak": "Vergi Usul Kanunu Genel Tebliği, Resmî Gazete, Kasım 2026"},
-    {"kicker": "MOTORİN", "big": "13,90 TL", "head": "Motorinde litre başına ÖTV bu tutara çıkıyor",
-     "rows": [["Aralık 2026", "12 TL"], ["1 Ocak'tan itibaren", "13,90 TL"]],
-     "kaynak": "Cumhurbaşkanı Kararı, Resmî Gazete, Ağustos 2026"}
+    {"kicker": "AKARYAKIT", "big": "6 AY", "head": "Akaryakıtta otomatik ÖTV artışı 2027'nin ilk yarısında yok",
+     "rows": [["Benzin, motorin, LPG", "Ocak-Haziran"], ["Karar yürürlüğü", "4 Ocak 2027"]],
+     "kaynak": "Cumhurbaşkanı Kararı, Resmî Gazete, 31.12.2026"}
   ]
 }
