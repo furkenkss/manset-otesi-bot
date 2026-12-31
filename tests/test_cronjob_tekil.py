@@ -57,3 +57,11 @@ assert job["url"].endswith("/actions/workflows/econ_flash_scan.yml/dispatches")
 assert json.loads(job["extendedData"]["body"]) == {"ref": "main", "inputs": {"dry_run": "false"}}
 assert cs.build_scan_job("o/x", "tok", Path("/olmayan/klasor")) == {}  # spor reposunda tarama yok
 print("OK  tarama işi")
+
+# tek seferlik hata mail üretmez: slot işi 2, 5 dakikalık tarama 6 art arda hatada bildirir
+slot = {"cron": "3 13 * * *", "minute": 3, "hours": [13], "mode": "post", "slot": "1303"}
+job, = cs.build_jobs([slot], "o/r", "x.yml", "t").values()
+scan, = cs.build_scan_job("o/r", "t", Path(__file__).resolve().parent.parent / ".github/workflows").values()
+assert job["notification"]["onFailureCount"] == 2 and scan["notification"]["onFailureCount"] == 6
+assert job["notification"]["onFailure"] and scan["notification"]["onDisable"]
+print("OK  hata bildirimi eşiği")
