@@ -491,16 +491,10 @@
     "https://www.cnnturk.com/teknoloji/galaxy-watch-ultra2nin-dalis-bilgisayari-ozellikleri-hala-beklemede-3517770",
     "https://www.dunya.com/gundem/msb-s400lerin-gonderildigi-ulke-aciklanmayacak-haberi-852743",
     "https://www.ekonomim.com/ekonomi/tarimda-yuzde-0-faizle-130-milyon-liraya-kadar-kredi-imkani-haberi-940932",
-    "https://www.yenisafak.com/video/gundem/erzurumdaki-otobus-faciasindan-yeni-goruntuler-kaza-oncesi-akaryakit-istasyonunda-mola-vermisler-4887501"
+    "https://www.yenisafak.com/video/gundem/erzurumdaki-otobus-faciasindan-yeni-goruntuler-kaza-oncesi-akaryakit-istasyonunda-mola-vermisler-4887501",
+    "https://www.sabah.com.tr/ekonomi/cay-ureticileri-dikkat-2027-yili-yas-cay-sezonu-hazirliklari-basladi-7733564"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "TRT Haber",
-      "title": "Fransa hükümeti: Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya",
-      "sum": "Fransa Başbakanı Sebastien Lecornu, ülkesinin eşi benzeri görülmemiş boyut ve yoğunlukta bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Yapay zekanın bu saldırıların sanayileşmesine yol açtığını belirten Lecornu, devletin bil",
-      "d": "2026-12-30"
-    },
     {
       "category": "EKONOMİ",
       "source": "CNN Türk",
@@ -637,6 +631,13 @@
       "title": "Erzurum’daki otobüs faciasından yeni görüntüler: Kaza öncesi akaryakıt istasyonunda mola vermişler",
       "sum": "Erzurum'un Tortum ilçesinde yoğun kar yağışı ve buzlanma nedeniyle kontrolden çıkarak uçuruma yuvarlanan tur otobüsü kazasında 23 kişi hayatını kaybetti, 25 kişi yaralandı. Yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden otobüsün kaza ",
       "d": "2026-12-31"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Sabah",
+      "title": "2027 yılı yaş çay sezonu hazırlıkları başladı",
+      "sum": "Çay İşletmeleri Genel Müdürlüğü, 2027 yılı yaş çay sezonu için fabrikalardaki hazırlık çalışmalarına başladı. ÇAYKUR Genel Müdürü Yusuf Ziya Alim, üretim kapasitesi ve kaliteyi artırmak amacıyla yürütülen çalışmaları yerinde inceledi. Alim,",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -724,26 +725,26 @@
       "breaking": 4
     },
     "2026-12-31": {
-      "reels": 4,
+      "reels": 5,
       "posts": 5,
       "stories": 7,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-31T14:02:00.339979+03:00",
+  "last_post_iso": "2026-12-31T14:17:23.834132+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Sabah",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "world_ambient",
+  "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -814,7 +815,7 @@
     "0620": 1798698082.2382054,
     "1045": 1798713981.3300314,
     "1100": 1798714920.351151,
-    "1115": 1798629351.8666353,
+    "1115": 1798715843.8452833,
     "1145": 1798631183.3988373,
     "0437": 1798691871.386272,
     "1300": 1798635748.6695564,
@@ -853,10 +854,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798543669.7,
-        "feed"
-      ],
       [
         1798545353.7,
         "story"
@@ -1160,6 +1157,10 @@
       [
         1798715445.5,
         "feed"
+      ],
+      [
+        1798716615.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1192,14 +1193,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798629070.5,
-        "i̇bb yöneticisi erhan karaal’ın kaçırılması davasında 9 sanık tahliye edildi"
-      ],
-      [
-        1798629875.5,
-        "5 yaşındaki çocuk influenza enfeksiyonu sonrası hayatını kaybetti"
-      ],
       [
         1798634464.1,
         "20 yıllık sır jasat'ın çalışmasıyla çözüldü: 12 yaşındaki gülten'in babası tutuklandı"
@@ -1287,16 +1280,20 @@
       [
         1798715445.5,
         "erzurum’daki otobüs faciasından yeni görüntüler: kaza öncesi akaryakıt istasyonunda mola vermişler"
+      ],
+      [
+        1798716615.8,
+        "2027 yılı yaş çay sezonu hazırlıkları başladı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1316,13 +1313,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Eisenkot'a ev yok: Netanyahu geçici konuta tadilat bahanesiyle 'el koydu'",
-      "s": "Eski İsrail Başbakanı Binyamin Netanyahu, başbakanlık koltuğunu kaybetmesine rağmen özel konutundaki tadilatın bitmediği gerekçesiyle halefi Gadi Eisenkot için ayrılan geçici devlet konutundan ayrılmayı reddetti. Haaretz gazetesine konuşan",
-      "c": "DÜNYA",
-      "src": "Cumhuriyet"
-    },
     {
       "d": "2026-12-29",
       "t": "İran’dan çarpıcı ABD değerlendirmesi. “Küba'ya İran savaşının çıkmazından kurtulmak için saldırdı”",
@@ -1665,6 +1655,13 @@
       "s": "Erzurum'un Tortum ilçesinde yoğun kar yağışı ve buzlanma nedeniyle kontrolden çıkarak uçuruma yuvarlanan tur otobüsü kazasında 23 kişi hayatını kaybetti, 25 kişi yaralandı. Yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden otobüsün kaza",
       "c": "GÜNDEM",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "2027 yılı yaş çay sezonu hazırlıkları başladı",
+      "s": "Çay İşletmeleri Genel Müdürlüğü, 2027 yılı yaş çay sezonu için fabrikalardaki hazırlık çalışmalarına başladı. ÇAYKUR Genel Müdürü Yusuf Ziya Alim, üretim kapasitesi ve kaliteyi artırmak amacıyla yürütülen çalışmaları yerinde inceledi. Alim,",
+      "c": "EKONOMİ",
+      "src": "Sabah"
     }
   ],
   "meta_api_calls": {
@@ -1716,7 +1713,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 115,
+      "publish": 120,
       "other": 13
     }
   },
@@ -1958,8 +1955,8 @@
       "g:kamu": 3,
       "s:TRT Haber": 2,
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 4,
-      "s:Sabah": 1,
+      "g:hükümete yakın": 5,
+      "s:Sabah": 2,
       "s:Diken": 1,
       "g:muhalif": 1,
       "s:Dünya": 2,
@@ -3141,8 +3138,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 23,
-        "ikinci": 9
+        "onay": 24,
+        "ikinci": 10
       }
     },
     "yayinlar": [
@@ -3260,6 +3257,11 @@
         "gun": "2026-12-31",
         "grup": "akis",
         "baslik": "Erzurum’daki otobüs faciasından yeni görüntüler: Kaza öncesi akaryakıt istasyonunda mola vermişler"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "2027 yılı yaş çay sezonu hazırlıkları başladı"
       }
     ],
     "listeler": [],
@@ -3294,14 +3296,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798629111.3,
-        "1697635655488196"
-      ],
-      [
-        1798629911.3,
-        "1515609178307044"
-      ],
-      [
         1798634505.4,
         "2238453940089847"
       ],
@@ -3320,6 +3314,10 @@
       [
         1798715472.0,
         "2419633511916150"
+      ],
+      [
+        1798716658.4,
+        "1702638191598187"
       ]
     ]
   },
@@ -3418,10 +3416,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798543724.0,
-        "ok"
-      ],
       [
         1798547911.5,
         "ok"
@@ -3548,6 +3542,10 @@
       ],
       [
         1798715477.8,
+        "ok"
+      ],
+      [
+        1798716667.2,
         "ok"
       ]
     ],
