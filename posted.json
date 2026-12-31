@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.trthaber.com/haber/ekonomi/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme-967000.html",
     "https://www.dw.com/tr/ab-den-tiktok-a-bağımlılık-yaratma-gerekçesiyle-rekor-ceza/a-80258206?maca=tur-rss-tur-all-1495-rdf",
     "https://www.milliyet.com.tr/dunya/israilde-netanyahu-yanlilari-cesitli-kentlerde-filistinlilere-saldirdi-7723996",
     "https://www.cnnturk.com/dunya/putinden-natoya-sert-mesaj-askeri-birlikler-konuslandiracagiz-3508626",
@@ -499,16 +498,10 @@
     "https://www.hurriyet.com.tr/gundem/sultangazide-korkutan-yangin-mahsur-kalan-anne-ve-cocugunu-cevredekiler-kurtardi-43433366",
     "https://shiftdelete.net/galaxy-s27-fiyatlari-yuzde-10-zam-1000-dolar",
     "https://tr.euronews.com/2026/12/31/polonyadaki-magarada-500-bin-yillik-insan-izleri-bulundu-neandertallerden-bile-eskiler",
-    "https://www.hurriyet.com.tr/gundem/bakan-kacirdan-2027-mesaji-milli-teknoloji-hamlemizi-daha-ileriye-tasiyacagiz-43433607"
+    "https://www.hurriyet.com.tr/gundem/bakan-kacirdan-2027-mesaji-milli-teknoloji-hamlemizi-daha-ileriye-tasiyacagiz-43433607",
+    "https://www.bloomberght.com/tmo-ocak-ta-3-5-milyon-ton-hububati-satisa-acacak-3799395"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Euronews Türkçe",
-      "title": "Rio de Janeiro'da yılbaşı öncesi aşırı sıcaklar elektrik kesintilerine yol açtı",
-      "sum": "Brezilya'nın Rio de Janeiro kentinde, aşırı sıcaklar ve şebekedeki aşırı yüklenme nedeniyle Leme ve Copacabana dahil bazı mahallelerde saatler süren elektrik kesintileri yaşandı. Hava sıcaklığının 40 derece civarında seyrettiği kentte, yılb",
-      "d": "2026-12-30"
-    },
     {
       "category": "GÜNDEM",
       "source": "Bloomberg HT",
@@ -644,6 +637,14 @@
       "title": "Bakan Kacır'dan 2027 mesajı: Milli Teknoloji Hamlemizi daha ileriye taşıyacağız",
       "sum": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, sosyal medya hesabından bir açıklama yaptı. Kacır, 2026 yılında sanayi yatırımlarını hızlandırdıklarını, KOBİ'lerin ve girişimcilerin yanında olduklarını belirtti.",
       "d": "2026-12-31"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Bloomberg HT",
+      "title": "TMO, Ocak'ta 3,5 milyon ton hububatı satışa açacak",
+      "sum": "Toprak Mahsulleri Ofisi (TMO), hububat arz güvenliğini sağlamak ve fiyat istikrarını korumak amacıyla Ocak ayında yaklaşık 3,5 milyon ton hububatı satışa açacak ve mevcut satış fiyatlarında artışa gitmeyecek. Ocak ayı itibarıyla No.1 kalite",
+      "d": "2026-12-31",
+      "seri": true
     }
   ],
   "daily_counts": {
@@ -731,14 +732,14 @@
       "breaking": 4
     },
     "2026-12-31": {
-      "reels": 7,
+      "reels": 8,
       "posts": 6,
       "stories": 10,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-31T16:45:47.923251+03:00",
+  "last_post_iso": "2026-12-31T19:31:03.336334+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
   "last_source": "Hürriyet",
   "last_category": "GÜNDEM",
@@ -832,7 +833,7 @@
     "1500": 1798729276.4757645,
     "1545": 1798731986.3550885,
     "breaking-16": 1798732912.1210828,
-    "1630": 1798648262.4539766,
+    "1630": 1798734663.343586,
     "0700": 1798700474.7250285,
     "1700": 1798650148.5515134,
     "1745": 1798652754.683829,
@@ -1155,6 +1156,10 @@
       [
         1798732463.8,
         "story"
+      ],
+      [
+        1798735002.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1187,14 +1192,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798643556.0,
-        "müsi̇ad'dan ab'ye \"made with europe\" çağrısı"
-      ],
-      [
-        1798645295.4,
-        "huawei yapay zeka çiplerine 2027'de yükleniyor"
-      ],
       [
         1798648708.4,
         "havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor"
@@ -1278,6 +1275,10 @@
       [
         1798725508.3,
         "i̇ddia: samsung galaxy s27 serisi dört telefondan oluşacak ve kârlılığa odaklanılacak"
+      ],
+      [
+        1798735002.0,
+        "1. tarımda 130 milyon liraya kadar sıfır faizli kredi imkanı sunuldu. ziraat bankası ve tarım kredi kooperatifleri aracılığıyla hazine destekli kredi verilecek."
       ]
     ],
     "recent_variants": {
@@ -1307,13 +1308,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı",
-      "s": "ABD'nin Arizona eyaletindeki üssün pistinde iki F-16 savaş uçağı çarpıştı. Maddi hasarın meydana geldiği kazada her iki pilot uçaklardan başarıyla çıktı ve sağlık kontrolünden geçirildi. Kazanın nedenine ilişkin henüz bir açıklama yapılmadı",
-      "c": "DÜNYA",
-      "src": "Cumhuriyet"
-    },
     {
       "d": "2026-12-30",
       "t": "Hasta Hakları Yönetmeliği değişti: Hastanelerde yeni dönem başlıyor",
@@ -1656,6 +1650,13 @@
       "s": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, sosyal medya hesabından bir açıklama yaptı. Kacır, 2026 yılında sanayi yatırımlarını hızlandırdıklarını, KOBİ'lerin ve girişimcilerin yanında olduklarını belirtti.",
       "c": "GÜNDEM",
       "src": "Hürriyet"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "TMO, Ocak'ta 3,5 milyon ton hububatı satışa açacak",
+      "s": "Toprak Mahsulleri Ofisi (TMO), hububat arz güvenliğini sağlamak ve fiyat istikrarını korumak amacıyla Ocak ayında yaklaşık 3,5 milyon ton hububatı satışa açacak ve mevcut satış fiyatlarında artışa gitmeyecek. Ocak ayı itibarıyla No.1 kalite",
+      "c": "EKONOMİ",
+      "src": "Bloomberg HT"
     }
   ],
   "meta_api_calls": {
@@ -1707,7 +1708,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 147,
+      "publish": 153,
       "other": 17
     }
   },
@@ -3146,8 +3147,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 30,
-        "ikinci": 17,
+        "onay": 31,
+        "ikinci": 18,
         "engel": 1
       }
     },
@@ -3301,6 +3302,11 @@
         "gun": "2026-12-31",
         "grup": "story",
         "baslik": "Bakan Kacır'dan 2027 mesajı: Milli Teknoloji Hamlemizi daha ileriye taşıyacağız"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "1. Tarımda 130 milyon liraya kadar sıfır faizli kredi imkanı sunuldu. Ziraat Bankası ve Tarım Kredi Kooperatifleri aracılığıyla Hazine deste"
       }
     ],
     "listeler": [],
@@ -3308,14 +3314,11 @@
   },
   "gunluk_seri": {
     "tries": {
-      "2026-12-30": 2
+      "2026-12-31": 1
     },
-    "no": 9,
-    "last": "2026-12-30",
+    "no": 10,
+    "last": "2026-12-31",
     "recent": [
-      "Ticaret Bakanı Bolat: Halkbank, esnafımıza 11 ayda 211 bin kredi kullandırdı",
-      "İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek",
-      "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
       "Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak",
       "TOKİ Kahramanmaraş kura sonuçları isim listesi 2026: Dulkadiroğlu, Onikişubat, Elbistan, Pazarcık, Nurhak, Göksun, Afşin konut belirleme kur",
       "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor",
@@ -3327,7 +3330,10 @@
       "Tunç, kırmızı et sektöründe fiyatların kontrolsüz şekilde artmasının piyasa dengesini bozabileceğini belirtti",
       "TÜİK Kasım 2026 H-ÜFE'yi açıkladı: Hizmet fiyatları yıllık yüzde 35,11 arttı",
       "Demokrat Parti Milletvekili Haydar Altıntaş memur emeklilerine seyyanen zam verilmesi için kanun teklifi sundu",
-      "Gelir ve kurum geçici vergisinde eBeyan dönemi başlıyor"
+      "Gelir ve kurum geçici vergisinde eBeyan dönemi başlıyor",
+      "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı",
+      "TMO, Ocak'ta 3,5 milyon ton hububatı satışa açacak",
+      "İhracat arttı, ithalat hızlandı: Dış ticaret açığında yüzde 30,1’lik artış"
     ]
   },
   "facebook_reels": {
@@ -3456,10 +3462,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798557184.6,
-        "ok"
-      ],
-      [
         1798562299.7,
         "ok"
       ],
@@ -3581,6 +3583,10 @@
       ],
       [
         1798724478.5,
+        "ok"
+      ],
+      [
+        1798735009.4,
         "ok"
       ]
     ],
