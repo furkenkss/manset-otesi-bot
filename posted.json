@@ -478,16 +478,10 @@
     "https://tr.euronews.com/2026/12/30/abd-turkiyenin-s-400-kararini-memnuniyetle-karsiliyoruz",
     "https://tr.euronews.com/2026/12/30/rio-de-janeiroda-yilbasi-oncesi-asiri-sicaklar-elektrik-kesintilerine-yol-acti",
     "https://www.bloomberght.com/thy-den-airbus-siparislerinde-degisiklik-3799285",
-    "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307"
+    "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307",
+    "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-saldirilarini-surdurdu-968527.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Hürriyet",
-      "title": "5 yaşındaki çocuk influenza enfeksiyonu sonrası hayatını kaybetti",
-      "sum": "Afyon'un Bolvadin ilçesinde yaşayan 5 yaşındaki anaokulu öğrencisi Ecrin Nur Alaca, yüksek ateş ve boğaz ağrısı şikayetiyle hastaneye kaldırıldı. Durumu ağırlaşınca sevk edildiği Eskişehir Osmangazi Üniversitesi Tıp Fakültesi Hastanesi'nde ",
-      "d": "2026-12-30"
-    },
     {
       "category": "EKONOMİ",
       "source": "Cumhuriyet",
@@ -623,6 +617,13 @@
       "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı",
       "sum": "ABD'nin arabuluculuğuyla varılan mutabakat kapsamında yılbaşı dolayısıyla ilan edilen geçici ateşkes, Moskova saatiyle 00.01'de başladı ve 2 Ocak 2027 saat 00.01'e kadar sürecek. Ateşkes süresince cephe hattındaki çatışmalar ile ülkenin içl",
       "d": "2026-12-30"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "TRT Haber",
+      "title": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik saldırılarını sürdürdü",
+      "sum": "İsrail ordusu, ateşkese rağmen Lübnan'ın güneyindeki Zıbkin beldesinde boş bir eve hava saldırısı düzenledi. İsrail Ordu Sözcüsü Ella Waweya, saldırının Hizbullah'a ait bir yer altı tünelini hedef aldığını öne sürdü. İsrail ordusu ayrıca ak",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -713,20 +714,20 @@
       "reels": 0,
       "posts": 0,
       "stories": 1,
-      "breaking": 1
+      "breaking": 2
     }
   },
   "last_post_iso": "2026-12-30T23:46:25.321725+03:00",
-  "last_breaking_iso": "2026-12-31T01:01:53.484857+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "GÜNDEM",
+  "last_breaking_iso": "2026-12-31T07:01:56.369203+03:00",
+  "last_source": "TRT Haber",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -784,14 +785,14 @@
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
-  "daily_report_sent": "2026-12-29",
+  "daily_report_sent": "2026-12-30",
   "run_slots": {
     "1900": 1798657347.9063294,
     "1930": 1798659140.564572,
     "2010": 1798661517.0166104,
     "2045": 1798663585.3298347,
     "2105": 1798664771.8385377,
-    "breaking-04": 1798603315.6931903,
+    "breaking-04": 1798689716.8608727,
     "0620": 1798611684.0557694,
     "1045": 1798627581.638505,
     "1100": 1798628523.8896341,
@@ -1133,6 +1134,14 @@
       [
         1798668434.2,
         "feed"
+      ],
+      [
+        1798689881.9,
+        "story"
+      ],
+      [
+        1798689979.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1143,7 +1152,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798682529.8,
+      "ts": 1798689716.4,
       "usage": 37,
       "total": 100
     },
@@ -1248,6 +1257,10 @@
       [
         1798668434.2,
         "rusya ile ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı"
+      ],
+      [
+        1798689979.4,
+        "i̇şgalci i̇srail ordusu ateşkese rağmen lübnan'ın güneyine yönelik saldırılarını sürdürdü"
       ]
     ],
     "recent_variants": {
@@ -1260,12 +1273,12 @@
         "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
-        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
-        "Günün özeti için @manset.otesi'yi takip et."
+        "Günün özeti için @manset.otesi'yi takip et.",
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1277,13 +1290,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Akaryakıtta ÖTV artışı uygulanmayacak",
-      "s": "Hazine ve Maliye Bakanlığı, ocak ayı başında otomatik olarak güncellenmesi gereken akaryakıt ÖTV artışını uygulamayacak. Bu adımla enflasyonla mücadele sürecine destek olunması amaçlanıyor. Benzin, motorin ve LPG'den alınan maktu ÖTV tutarl",
-      "c": "GÜNDEM",
-      "src": "TRT Haber"
-    },
     {
       "d": "2026-12-29",
       "t": "PS Plus'tan Ocak 2027'de 6 oyun kaldırılıyor",
@@ -1626,6 +1632,13 @@
       "s": "ABD'nin arabuluculuğuyla varılan mutabakat kapsamında yılbaşı dolayısıyla ilan edilen geçici ateşkes, Moskova saatiyle 00.01'de başladı ve 2 Ocak 2027 saat 00.01'e kadar sürecek. Ateşkes süresince cephe hattındaki çatışmalar ile ülkenin içl",
       "c": "GÜNDEM",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik saldırılarını sürdürdü",
+      "s": "İsrail ordusu, ateşkese rağmen Lübnan'ın güneyindeki Zıbkin beldesinde boş bir eve hava saldırısı düzenledi. İsrail Ordu Sözcüsü Ella Waweya, saldırının Hizbullah'a ait bir yer altı tünelini hedef aldığını öne sürdü. İsrail ordusu ayrıca ak",
+      "c": "DÜNYA",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1677,8 +1690,8 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 15,
-      "other": 6
+      "publish": 24,
+      "other": 7
     }
   },
   "original_content": {
@@ -1914,7 +1927,8 @@
       "s:Bloomberg HT": 1,
       "g:ekonomi": 1,
       "s:Anadolu Ajansı": 1,
-      "g:kamu": 1
+      "g:kamu": 2,
+      "s:TRT Haber": 1
     }
   },
   "video_specials": {
@@ -3026,7 +3040,7 @@
         }
       },
       "2026-12-31": {
-        "onay": 3
+        "onay": 5
       }
     },
     "yayinlar": [
@@ -3044,6 +3058,16 @@
         "gun": "2026-12-31",
         "grup": "akis",
         "baslik": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "story",
+        "baslik": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik saldırılarını sürdürdü"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik saldırılarını sürdürdü"
       }
     ],
     "listeler": [],
@@ -3144,6 +3168,11 @@
       "18127234867939752",
       "18163370224478899",
       1798668306.6
+    ],
+    [
+      "18043856960904541",
+      "18183819256451265",
+      1798689881.9
     ]
   ],
   "piyasa_deneme": [
@@ -3313,6 +3342,10 @@
       ],
       [
         1798668438.7,
+        "ok"
+      ],
+      [
+        1798689982.7,
         "ok"
       ]
     ],
