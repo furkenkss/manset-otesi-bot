@@ -486,16 +486,10 @@
     "https://www.aa.com.tr/tr/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede/4176535",
     "https://www.trthaber.com/haber/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede-968577.html",
     "https://www.trthaber.com/haber/dunya/trump-savas-ve-olum-gibi-olaylar-uzerine-bahis-oynanmasini-yasaklayan-yasayi-imzaladi-968573.html",
-    "https://www.yenisafak.com/gundem/maskeyle-kapisina-kadar-geldi-seni-her-yerde-takip-ediyoruz-notuyla-durbun-birakti-4887458"
+    "https://www.yenisafak.com/gundem/maskeyle-kapisina-kadar-geldi-seni-her-yerde-takip-ediyoruz-notuyla-durbun-birakti-4887458",
+    "https://www.dunya.com/ekonomik-veriler/ihracat-artti-ithalat-hizlandi-dis-ticaret-aciginda-yuzde-301lik-artis-haberi-852730"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Sabah",
-      "title": "Almanya’daki bina faciasında bilanço ağırlaşıyor: Ölü sayısı 8’e yükseldi",
-      "sum": "Almanya'nın Leverkusen kentinde 28 Aralık'ta çöken 4 katlı binanın enkazında yapılan arama çalışmalarında 4 ceset daha bulundu. İtfaiye ekibi şefi Thomas Kresse, yaklaşık 50 saat süren çalışmalar sonucunda toplam 8 kişinin hayatını kaybetti",
-      "d": "2026-12-30"
-    },
     {
       "category": "EKONOMİ",
       "source": "Anadolu Ajansı",
@@ -632,6 +626,13 @@
       "title": "Maskeyle kapısına kadar geldi: ’Seni her yerde takip ediyoruz’ notuyla dürbün bıraktı",
       "sum": "Antalya'nın Manavgat ilçesinde Z.E. isimli vatandaşın evinin kapısına dürbün ve tehdit içerikli notlar bırakan Mahsun E., jandarma ekiplerinin 36 saatlik kamera incelemesi sonucu yakalandı. Şüphelinin bıraktığı notta, \"Daltonlar her yerde, ",
       "d": "2026-12-31"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "İhracat arttı, ithalat hızlandı: Dış ticaret açığında yüzde 30,1’lik artış",
+      "sum": "TÜİK verilerine göre kasım ayında ihracat yıllık bazda yüzde 9,1 artarak 24 milyar 565 milyon dolara, ithalat ise yüzde 14,6 artarak 34 milyar 986 milyon dolara yükseldi. Dış ticaret açığı yüzde 30,1 artışla 10 milyar 421 milyon dolar oldu.",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -719,24 +720,24 @@
       "breaking": 4
     },
     "2026-12-31": {
-      "reels": 2,
+      "reels": 3,
       "posts": 3,
       "stories": 5,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-31T10:01:14.307356+03:00",
+  "last_post_iso": "2026-12-31T11:31:06.576036+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -826,7 +827,7 @@
     "1745": 1798652754.683829,
     "0815": 1798705073.6646056,
     "breaking-18": 1798653720.419706,
-    "0830": 1798619465.3026414,
+    "0830": 1798705866.5842483,
     "1815": 1798654583.650839,
     "0930": 1798623103.9060411,
     "0945": 1798623947.926965,
@@ -1159,6 +1160,10 @@
       [
         1798705678.3,
         "story"
+      ],
+      [
+        1798706457.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1191,10 +1196,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798619891.8,
-        "borsa i̇stanbul’da yılbaşı nedeniyle takas tarihleri değişti"
-      ],
       [
         1798621933.5,
         "arap birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi"
@@ -1282,16 +1283,20 @@
       [
         1798704450.6,
         "trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı"
+      ],
+      [
+        1798706457.3,
+        "i̇hracat arttı, ithalat hızlandı: dış ticaret açığında yüzde 30,1’lik artış"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1311,13 +1316,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Danıştay’dan Şahap Kavcıoğlu ve dört BDDK yöneticisi hakkında soruşturma iznine onay",
-      "s": "Bu kararla birlikte söz konusu isimler hakkındaki soruşturma izni onaylanmış oldu.",
-      "c": "GÜNDEM",
-      "src": "Medyascope"
-    },
     {
       "d": "2026-12-29",
       "t": "Ticaret Bakanı Ömer Bolat, AB'nin Made in EU politikası için sektör temsilcileriyle görüştü",
@@ -1660,6 +1658,13 @@
       "s": "Antalya'nın Manavgat ilçesinde Z.E. isimli vatandaşın evinin kapısına dürbün ve tehdit içerikli notlar bırakan Mahsun E., jandarma ekiplerinin 36 saatlik kamera incelemesi sonucu yakalandı. Şüphelinin bıraktığı notta, \"Daltonlar her yerde,",
       "c": "GÜNDEM",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "İhracat arttı, ithalat hızlandı: Dış ticaret açığında yüzde 30,1’lik artış",
+      "s": "TÜİK verilerine göre kasım ayında ihracat yıllık bazda yüzde 9,1 artarak 24 milyar 565 milyon dolara, ithalat ise yüzde 14,6 artarak 34 milyar 986 milyon dolara yükseldi. Dış ticaret açığı yüzde 30,1 artışla 10 milyar 421 milyon dolar oldu.",
+      "c": "EKONOMİ",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1711,7 +1716,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 84,
+      "publish": 91,
       "other": 11
     }
   },
@@ -1948,7 +1953,7 @@
     },
     "2026-12-31": {
       "s:Bloomberg HT": 1,
-      "g:ekonomi": 1,
+      "g:ekonomi": 2,
       "s:Anadolu Ajansı": 1,
       "g:kamu": 3,
       "s:TRT Haber": 2,
@@ -1956,7 +1961,8 @@
       "g:hükümete yakın": 3,
       "s:Sabah": 1,
       "s:Diken": 1,
-      "g:muhalif": 1
+      "g:muhalif": 1,
+      "s:Dünya": 1
     }
   },
   "video_specials": {
@@ -2916,6 +2922,26 @@
       "author": "Roque_dg",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-31T08:41:05Z",
+      "context": "İhracat arttı, ithalat hızlandı: Dış ticaret açığında yüzde 30,1’lik artış",
+      "provider": "pixabay",
+      "id": "216314",
+      "page_url": "https://pixabay.com/videos/id-216314/",
+      "author": "Radds",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-31T08:41:05Z",
+      "context": "İhracat arttı, ithalat hızlandı: Dış ticaret açığında yüzde 30,1’lik artış",
+      "provider": "pixabay",
+      "id": "59269",
+      "page_url": "https://pixabay.com/videos/id-59269/",
+      "author": "mariancroitoru",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -3010,7 +3036,9 @@
     "pixabay:3593",
     "coverr:3fJfi4ShuV",
     "pixabay:329307",
-    "pixabay:198890"
+    "pixabay:198890",
+    "pixabay:216314",
+    "pixabay:59269"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3088,8 +3116,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 17,
-        "ikinci": 3
+        "onay": 18,
+        "ikinci": 4
       }
     },
     "yayinlar": [
@@ -3177,6 +3205,11 @@
         "gun": "2026-12-31",
         "grup": "story",
         "baslik": "Maskeyle kapısına kadar geldi: ’Seni her yerde takip ediyoruz’ notuyla dürbün bıraktı"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "İhracat arttı, ithalat hızlandı: Dış ticaret açığında yüzde 30,1’lik artış"
       }
     ],
     "listeler": [],
@@ -3211,10 +3244,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798619936.1,
-        "3805767699580236"
-      ],
-      [
         1798621972.7,
         "4159213560875849"
       ],
@@ -3237,6 +3266,10 @@
       [
         1798704482.8,
         "2376110786485991"
+      ],
+      [
+        1798706499.1,
+        "1522901829801149"
       ]
     ]
   },
@@ -3335,10 +3368,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798531729.4,
-        "ok"
-      ],
       [
         1798533801.7,
         "ok"
@@ -3473,6 +3502,10 @@
       ],
       [
         1798702885.4,
+        "ok"
+      ],
+      [
+        1798706506.9,
         "ok"
       ]
     ],
