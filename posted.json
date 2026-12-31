@@ -479,16 +479,10 @@
     "https://tr.euronews.com/2026/12/30/rio-de-janeiroda-yilbasi-oncesi-asiri-sicaklar-elektrik-kesintilerine-yol-acti",
     "https://www.bloomberght.com/thy-den-airbus-siparislerinde-degisiklik-3799285",
     "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307",
-    "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-saldirilarini-surdurdu-968527.html"
+    "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-saldirilarini-surdurdu-968527.html",
+    "https://www.yenisafak.com/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-4887408"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Cumhuriyet",
-      "title": "TÜİK Kasım 2026 H-ÜFE'yi açıkladı: Hizmet fiyatları yıllık yüzde 35,11 arttı",
-      "sum": "Türkiye İstatistik Kurumu, Kasım 2026 dönemine ilişkin Hizmet Üretici Fiyat Endeksi verilerini açıkladı. Buna göre hizmet üretici fiyatları kasımda bir önceki aya göre yüzde 0,18 azaldı, yıllık bazda ise yüzde 35,11 arttı. Hizmet sektörleri",
-      "d": "2026-12-30"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -624,6 +618,13 @@
       "title": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik saldırılarını sürdürdü",
       "sum": "İsrail ordusu, ateşkese rağmen Lübnan'ın güneyindeki Zıbkin beldesinde boş bir eve hava saldırısı düzenledi. İsrail Ordu Sözcüsü Ella Waweya, saldırının Hizbullah'a ait bir yer altı tünelini hedef aldığını öne sürdü. İsrail ordusu ayrıca ak",
       "d": "2026-12-31"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
+      "sum": "Adalet Bakanı Akın Gürlek, toplam 1000 hakim ve savcı yardımcısı alımı yapılacağını duyurdu. Alınacak personelin 800'ü adli yargı hakim ve savcı yardımcısı, 100'ü avukatlık mesleğinden adli yargı hakim ve savcı yardımcısı, 100'ü ise idari y",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -711,23 +712,23 @@
       "breaking": 4
     },
     "2026-12-31": {
-      "reels": 0,
+      "reels": 1,
       "posts": 1,
       "stories": 2,
       "breaking": 2
     }
   },
-  "last_post_iso": "2026-12-30T23:46:25.321725+03:00",
+  "last_post_iso": "2026-12-31T08:30:57.901469+03:00",
   "last_breaking_iso": "2026-12-31T07:01:56.369203+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "DÜNYA",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
   "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
@@ -802,7 +803,7 @@
     "1145": 1798631183.3988373,
     "0437": 1798691871.386272,
     "1300": 1798635748.6695564,
-    "0530": 1798608664.0941584,
+    "0530": 1798695058.3196692,
     "1330": 1798637504.4056747,
     "1345": 1798638363.9931128,
     "1415": 1798640184.9544916,
@@ -837,14 +838,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798519750.9,
-        "feed"
-      ],
-      [
-        1798519835.6,
-        "story"
-      ],
       [
         1798522999.9,
         "feed"
@@ -1152,6 +1145,10 @@
       [
         1798692429.3,
         "story"
+      ],
+      [
+        1798695735.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1162,8 +1159,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798689716.4,
-      "usage": 37,
+      "ts": 1798695057.9,
+      "usage": 39,
       "total": 100
     },
     "feed_pauses": [
@@ -1184,10 +1181,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798609173.6,
-        "hasta hakları yönetmeliği değişti: hastanelerde yeni dönem başlıyor"
-      ],
       [
         1798612083.3,
         "pi̇yasalar açiliş özeti̇ • 09:27"
@@ -1271,16 +1264,20 @@
       [
         1798692311.0,
         "31.12.2026"
+      ],
+      [
+        1798695735.2,
+        "bakan gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1300,13 +1297,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "PS Plus'tan Ocak 2027'de 6 oyun kaldırılıyor",
-      "s": "Resident Evil Village ve Like a Dragon: Infinite Wealth oyunları PS Plus Oyun Kataloğu'ndan ayrılıyor. Ekstra ve Premium abonelerin bu oyunları oynamak için yaklaşık üç haftası bulunuyor.",
-      "c": "TEKNOLOJİ",
-      "src": "ShiftDelete"
-    },
     {
       "d": "2026-12-29",
       "t": "Bakanlık çocukları hedef alan 472 içeriğin kaldırılmasını istedi",
@@ -1649,6 +1639,13 @@
       "s": "İsrail ordusu, ateşkese rağmen Lübnan'ın güneyindeki Zıbkin beldesinde boş bir eve hava saldırısı düzenledi. İsrail Ordu Sözcüsü Ella Waweya, saldırının Hizbullah'a ait bir yer altı tünelini hedef aldığını öne sürdü. İsrail ordusu ayrıca ak",
       "c": "DÜNYA",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
+      "s": "Adalet Bakanı Akın Gürlek, toplam 1000 hakim ve savcı yardımcısı alımı yapılacağını duyurdu. Alınacak personelin 800'ü adli yargı hakim ve savcı yardımcısı, 100'ü avukatlık mesleğinden adli yargı hakim ve savcı yardımcısı, 100'ü ise idari y",
+      "c": "GÜNDEM",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1700,8 +1697,8 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 36,
-      "other": 7
+      "publish": 41,
+      "other": 8
     }
   },
   "original_content": {
@@ -1938,13 +1935,12 @@
       "g:ekonomi": 1,
       "s:Anadolu Ajansı": 1,
       "g:kamu": 2,
-      "s:TRT Haber": 1
+      "s:TRT Haber": 1,
+      "s:Yeni Şafak": 1,
+      "g:hükümete yakın": 1
     }
   },
   "video_specials": {
-    "2026-12-24": [
-      "quake_daily"
-    ],
     "2026-12-25": [
       "day_list"
     ],
@@ -1964,7 +1960,8 @@
     ],
     "2026-12-30": [
       "day_list"
-    ]
+    ],
+    "2026-12-31": []
   },
   "video_quakes_done": [
     "afad:738308",
@@ -2880,6 +2877,26 @@
       "author": "",
       "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2026-12-31T05:42:25Z",
+      "context": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
+      "provider": "pixabay",
+      "id": "329307",
+      "page_url": "https://pixabay.com/videos/id-329307/",
+      "author": "u_8gsy6544ad",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-31T05:42:25Z",
+      "context": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
+      "provider": "pixabay",
+      "id": "198890",
+      "page_url": "https://pixabay.com/videos/id-198890/",
+      "author": "Roque_dg",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -2972,7 +2989,9 @@
     "pixabay:197208",
     "pixabay:15164",
     "pixabay:3593",
-    "coverr:3fJfi4ShuV"
+    "coverr:3fJfi4ShuV",
+    "pixabay:329307",
+    "pixabay:198890"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3050,7 +3069,7 @@
         }
       },
       "2026-12-31": {
-        "onay": 7
+        "onay": 8
       }
     },
     "yayinlar": [
@@ -3088,6 +3107,11 @@
         "gun": "2026-12-31",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak"
       }
     ],
     "listeler": [],
@@ -3154,11 +3178,6 @@
     "last": "2026-12-24"
   },
   "hikaye_ayna": [
-    [
-      "18505370434106389",
-      "18064781510560739",
-      1798519835.6
-    ],
     [
       "18141589987635124",
       "18589833376075072",
@@ -3237,10 +3256,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798519840.4,
-        "ok"
-      ],
       [
         1798526030.7,
         "ok"
@@ -3375,6 +3390,10 @@
       ],
       [
         1798692433.6,
+        "ok"
+      ],
+      [
+        1798695753.9,
         "ok"
       ]
     ],
