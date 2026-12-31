@@ -722,14 +722,14 @@
       "breaking": 4
     },
     "2026-12-31": {
-      "reels": 3,
+      "reels": 4,
       "posts": 4,
       "stories": 6,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-31T12:01:56.518516+03:00",
+  "last_post_iso": "2026-12-31T12:46:07.333577+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
   "last_source": "Dünya",
   "last_category": "GÜNDEM",
@@ -832,7 +832,7 @@
     "0830": 1798705866.5842483,
     "1815": 1798654583.650839,
     "0930": 1798709505.2345953,
-    "0945": 1798623947.926965,
+    "0945": 1798710367.3436046,
     "breaking-20": 1798660924.2801034,
     "1230": 1798633866.9501634,
     "breaking-22": 1798668113.4929106,
@@ -1162,6 +1162,10 @@
       [
         1798709960.3,
         "story"
+      ],
+      [
+        1798710750.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1285,16 +1289,20 @@
       [
         1798708476.7,
         "galaxy watch ultra2’nin dalış bilgisayarı özellikleri hâlâ beklemede"
+      ],
+      [
+        1798710750.2,
+        "1 ocak 2027'de neler değişiyor?"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1714,7 +1722,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 102,
+      "publish": 107,
       "other": 12
     }
   },
@@ -3138,8 +3146,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 20,
-        "ikinci": 6
+        "onay": 21,
+        "ikinci": 7
       }
     },
     "yayinlar": [
@@ -3242,6 +3250,11 @@
         "gun": "2026-12-31",
         "grup": "story",
         "baslik": "MSB: S400'lerin gönderildiği ülke açıklanmayacak"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "1 Ocak 2027'de neler değişiyor?"
       }
     ],
     "listeler": [],
@@ -3531,6 +3544,10 @@
       [
         1798706506.9,
         "ok"
+      ],
+      [
+        1798710757.5,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
@@ -3570,5 +3587,9 @@
       "2026-12-30": 1
     },
     "son": 1798654402.310809
+  },
+  "yeni_yil": {
+    "tries": 1,
+    "done": "2026-12-31T12:46:07.333577+03:00"
   }
 }
