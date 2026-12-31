@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.cnnturk.com/dunya/putinden-natoya-sert-mesaj-askeri-birlikler-konuslandiracagiz-3508626",
     "https://www.aa.com.tr/tr/dunya/japonya-merkez-bankasi-politika-faizini-31-yilin-en-yuksek-seviyesine-cikardi/4163308",
     "https://www.yenisafak.com/gundem/adina-kredi-karti-cikardilar-ssk-primlerini-odeyip-dolandirdilar-4883867",
     "https://www.dunya.com/gundem/avrupanin-en-yogun-10-havalimani-aciklandi-zirve-turkiyenin-haberi-851452",
@@ -499,16 +498,10 @@
     "https://www.hurriyet.com.tr/gundem/bakan-kacirdan-2027-mesaji-milli-teknoloji-hamlemizi-daha-ileriye-tasiyacagiz-43433607",
     "https://www.bloomberght.com/tmo-ocak-ta-3-5-milyon-ton-hububati-satisa-acacak-3799395",
     "https://www.ekonomim.com/foto-galeri/ekonomi/altin-dolar-euro-borsa-ne-kadar-kazandirdi-bu-hafta-en-cok-kazandiran-yatirim-araci-belli-oldu-galeri-940992",
-    "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabarda-gunluk-petrol-uretimi-86-bin-600-varil-ile-rekor-kirdi/4177315"
+    "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabarda-gunluk-petrol-uretimi-86-bin-600-varil-ile-rekor-kirdi/4177315",
+    "https://www.cnnturk.com/turkiye/istanbulda-yilbasi-gecesi-kesintisiz-ulasim-9-metro-hatti-sabaha-kadar-acik-3518078"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı",
-      "sum": "ABD'nin arabuluculuğuyla varılan mutabakat kapsamında yılbaşı dolayısıyla ilan edilen geçici ateşkes, Moskova saatiyle 00.01'de başladı ve 2 Ocak 2027 saat 00.01'e kadar sürecek. Ateşkes süresince cephe hattındaki çatışmalar ile ülkenin içl",
-      "d": "2026-12-30"
-    },
     {
       "category": "DÜNYA",
       "source": "TRT Haber",
@@ -645,6 +638,14 @@
       "title": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
       "sum": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'daki günlük petrol üretiminin 86 bin 600 varile ulaşarak rekor kırdığını açıkladı.",
       "d": "2026-12-31"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "CNN Türk",
+      "title": "İstanbul'da yılbaşı gecesi kesintisiz ulaşım 9 metro hattı sabaha kadar açık",
+      "title_orig": "İstanbul'da yılbaşı gecesi kesintisiz ulaşım! 9 metro hattı sabaha kadar açık",
+      "sum": "Metro İstanbul, yılbaşı gecesi 9 metro hattında seferlerin sabaha kadar kesintisiz devam edeceğini duyurdu. 31 Aralık'yı 1 Ocak'a bağlayan gece M1A Yenikapı-Atatürk Havalimanı, M1B Yenikapı-Kirazlı, M2 Yenikapı-Hacıosman, M3 Bakırköy-Kayaşe",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -734,22 +735,22 @@
     "2026-12-31": {
       "reels": 9,
       "posts": 7,
-      "stories": 11,
+      "stories": 12,
       "breaking": 4,
       "originals": 1
     }
   },
   "last_post_iso": "2026-12-31T20:45:52.856851+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "EKONOMİ",
+  "last_source": "CNN Türk",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "TEKNOLOJİ",
     "İLGİNÇ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -841,7 +842,7 @@
     "0815": 1798705073.6646056,
     "breaking-18": 1798740114.9449763,
     "0830": 1798705866.5842483,
-    "1815": 1798654583.650839,
+    "1815": 1798740983.5913594,
     "0930": 1798709505.2345953,
     "0945": 1798710367.3436046,
     "breaking-20": 1798660924.2801034,
@@ -1162,6 +1163,10 @@
       [
         1798739442.6,
         "feed"
+      ],
+      [
+        1798741334.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1314,13 +1319,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Yurt dışından telefon ve bilgisayar getirecekler dikkat 2027 bandrol ücretleri belli oldu",
-      "s": "Yurt dışından ticari amaç dışında getirilecek televizyon, radyo ve video gibi görsel veya işitsel yayın alabilen cihazlar için 2027 yılında alınacak maktu ücretler belli oldu. Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı'na göre, mevcut",
-      "c": "EKONOMİ",
-      "src": "Dünya"
-    },
     {
       "d": "2026-12-30",
       "t": "Hakkari’de yamaçtan kopan kaya kamyonete isabet etti: 5 kişi yaralandı",
@@ -1663,6 +1661,13 @@
       "s": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'daki günlük petrol üretiminin 86 bin 600 varile ulaşarak rekor kırdığını açıkladı.",
       "c": "EKONOMİ",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "İstanbul'da yılbaşı gecesi kesintisiz ulaşım 9 metro hattı sabaha kadar açık",
+      "s": "Metro İstanbul, yılbaşı gecesi 9 metro hattında seferlerin sabaha kadar kesintisiz devam edeceğini duyurdu. 31 Aralık'yı 1 Ocak'a bağlayan gece M1A Yenikapı-Atatürk Havalimanı, M1B Yenikapı-Kirazlı, M2 Yenikapı-Hacıosman, M3 Bakırköy-Kayaşe",
+      "c": "GÜNDEM",
+      "src": "CNN Türk"
     }
   ],
   "meta_api_calls": {
@@ -1714,7 +1719,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 166,
+      "publish": 169,
       "other": 19
     }
   },
@@ -1961,8 +1966,8 @@
       "s:Diken": 2,
       "g:muhalif": 2,
       "s:Dünya": 2,
-      "s:CNN Türk": 1,
-      "g:ana akım": 4,
+      "s:CNN Türk": 2,
+      "g:ana akım": 5,
       "s:Ekonomim": 1,
       "s:Hürriyet": 2,
       "s:ShiftDelete": 1,
@@ -3153,8 +3158,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 34,
-        "ikinci": 21,
+        "onay": 35,
+        "ikinci": 22,
         "engel": 1
       }
     },
@@ -3328,6 +3333,11 @@
         "gun": "2026-12-31",
         "grup": "akis",
         "baslik": "Yarın ne var? 1 Ocak Cuma"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "story",
+        "baslik": "İstanbul'da yılbaşı gecesi kesintisiz ulaşım 9 metro hattı sabaha kadar açık"
       }
     ],
     "listeler": [],
