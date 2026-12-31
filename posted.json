@@ -496,16 +496,10 @@
     "https://www.diken.com.tr/galeri-unutmayalim-biraz-da-gulumseyelim-diye-diken-editorleri-yilin-enlerini-secti/?utm_source=rss&utm_medium=rss&utm_campaign=galeri-unutmayalim-biraz-da-gulumseyelim-diye-diken-editorleri-yilin-enlerini-secti",
     "https://www.aa.com.tr/tr/dunya/singapur-saglik-bakanina-gore-ulkedeki-siber-saldirilarin-ana-noktasi-saglik-sektoru/4176990",
     "https://www.milliyet.com.tr/dunya/live-son-dakika-dunya-2026da-neler-yasadi-iste-yilin-ozeti-7725804",
-    "https://www.hurriyet.com.tr/gundem/sultangazide-korkutan-yangin-mahsur-kalan-anne-ve-cocugunu-cevredekiler-kurtardi-43433366"
+    "https://www.hurriyet.com.tr/gundem/sultangazide-korkutan-yangin-mahsur-kalan-anne-ve-cocugunu-cevredekiler-kurtardi-43433366",
+    "https://shiftdelete.net/galaxy-s27-fiyatlari-yuzde-10-zam-1000-dolar"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Anadolu Ajansı",
-      "title": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti",
-      "sum": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), gayrimenkul değerleme ve kredi işlemlerindeki parasal sınırları güncelledi. 1 Ocak 2027'den itibaren geçerli olacak düzenlemeyle, gayrimenkuller için iki değerleme raporu zorunluluğu 10 milyo",
-      "d": "2026-12-30"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -640,6 +634,14 @@
       "title_orig": "Sultangazi’de korkutan yangın! Mahsur kalan anne ve çocuğunu çevredekiler kurtardı",
       "sum": "İstanbul Sultangazi'de üç katlı bir binanın birinci katında henüz belirlenemeyen bir nedenle yangın çıktı. Binada mahsur kalan anne ve çocuğu, çevredekilerin binaya merdiven dayamasıyla dışarı çıkarıldı. İhbar üzerine olay yerine sevk edile",
       "d": "2026-12-31"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "ShiftDelete",
+      "title": "İddia: Samsung Galaxy S27 serisi dört telefondan oluşacak ve kârlılığa odaklanılacak",
+      "title_orig": "Galaxy S27 fiyatları yüzde 10 zamlanabilir",
+      "sum": "Samsung'un yeni Galaxy S27 serisinde satış adedinden çok kârlılığa odaklandığı konuşuluyor. Yeni Pro modeliyle birlikte seri dört telefondan oluşacak.",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -727,24 +729,24 @@
       "breaking": 4
     },
     "2026-12-31": {
-      "reels": 6,
+      "reels": 7,
       "posts": 6,
       "stories": 8,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-31T16:32:12.181324+03:00",
+  "last_post_iso": "2026-12-31T16:45:47.923251+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "ShiftDelete",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
@@ -823,7 +825,7 @@
     "1300": 1798635748.6695564,
     "0530": 1798695058.3196692,
     "1330": 1798723932.188245,
-    "1345": 1798638363.9931128,
+    "1345": 1798724747.9333835,
     "1415": 1798640184.9544916,
     "1500": 1798642898.039763,
     "1545": 1798645594.2606893,
@@ -856,10 +858,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798552619.6,
-        "feed"
-      ],
       [
         1798554115.5,
         "story"
@@ -1159,6 +1157,10 @@
       [
         1798724464.6,
         "feed"
+      ],
+      [
+        1798725508.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1191,10 +1193,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798638922.8,
-        "atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza"
-      ],
       [
         1798643556.0,
         "müsi̇ad'dan ab'ye \"made with europe\" çağrısı"
@@ -1282,16 +1280,20 @@
       [
         1798724464.6,
         "sultangazi’de korkutan yangın: mahsur kalan anne ve çocuğunu çevredekiler kurtardı"
+      ],
+      [
+        1798725508.3,
+        "i̇ddia: samsung galaxy s27 serisi dört telefondan oluşacak ve kârlılığa odaklanılacak"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1311,13 +1313,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Dualı ve dini yeni yıl mesajları 2027: Manevi ve huzur dolu yeni yıl dilekleri - Dualı, ayetli ve hadisli hayırlı seneler mesajları",
-      "s": "Vatandaşlar 2027 yılına girerken sevdikleriyle paylaşabilecekleri dualı, ayetli ve dini yeni yıl mesajlarını araştırıyor. Haber içerisinde sosyal medyada gönderilebilecek manevi dileklerin yanı sıra, yeni yıla girerken okunabilecek ayet ve",
-      "c": "GÜNDEM",
-      "src": "CNN Türk"
-    },
     {
       "d": "2026-12-30",
       "t": "2027'de tahvil alımları daha aktif kullanılacak",
@@ -1660,6 +1655,13 @@
       "s": "İstanbul Sultangazi'de üç katlı bir binanın birinci katında henüz belirlenemeyen bir nedenle yangın çıktı. Binada mahsur kalan anne ve çocuğu, çevredekilerin binaya merdiven dayamasıyla dışarı çıkarıldı. İhbar üzerine olay yerine sevk edile",
       "c": "GÜNDEM",
       "src": "Hürriyet"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "İddia: Samsung Galaxy S27 serisi dört telefondan oluşacak ve kârlılığa odaklanılacak",
+      "s": "Samsung'un yeni Galaxy S27 serisinde satış adedinden çok kârlılığa odaklandığı konuşuluyor. Yeni Pro modeliyle birlikte seri dört telefondan oluşacak.",
+      "c": "TEKNOLOJİ",
+      "src": "ShiftDelete"
     }
   ],
   "meta_api_calls": {
@@ -1711,7 +1713,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 136,
+      "publish": 141,
       "other": 15
     }
   },
@@ -1961,7 +1963,8 @@
       "s:CNN Türk": 1,
       "g:ana akım": 2,
       "s:Ekonomim": 1,
-      "s:Hürriyet": 1
+      "s:Hürriyet": 1,
+      "s:ShiftDelete": 1
     }
   },
   "video_specials": {
@@ -2961,6 +2964,16 @@
       "author": "RizqiPandu",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2026-12-31T13:58:42Z",
+      "context": "İddia: Samsung Galaxy S27 serisi dört telefondan oluşacak ve kârlılığa odaklanılacak",
+      "provider": "pixabay",
+      "id": "47222",
+      "page_url": "https://pixabay.com/videos/id-47222/",
+      "author": "nanoslavic",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -3059,7 +3072,8 @@
     "pixabay:216314",
     "pixabay:59269",
     "pixabay:160396",
-    "pixabay:130239"
+    "pixabay:130239",
+    "pixabay:47222"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3137,8 +3151,8 @@
         }
       },
       "2026-12-31": {
-        "onay": 27,
-        "ikinci": 14,
+        "onay": 28,
+        "ikinci": 15,
         "engel": 1
       }
     },
@@ -3277,6 +3291,11 @@
         "gun": "2026-12-31",
         "grup": "akis",
         "baslik": "Sultangazi’de korkutan yangın: Mahsur kalan anne ve çocuğunu çevredekiler kurtardı"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "İddia: Samsung Galaxy S27 serisi dört telefondan oluşacak ve kârlılığa odaklanılacak"
       }
     ],
     "listeler": [],
@@ -3431,10 +3450,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798552639.1,
-        "ok"
-      ],
       [
         1798557184.6,
         "ok"
