@@ -714,9 +714,10 @@
     },
     "2026-12-31": {
       "reels": 1,
-      "posts": 1,
-      "stories": 2,
-      "breaking": 3
+      "posts": 2,
+      "stories": 3,
+      "breaking": 3,
+      "originals": 1
     }
   },
   "last_post_iso": "2026-12-31T08:30:57.901469+03:00",
@@ -782,7 +783,8 @@
       "markets_open"
     ],
     "2026-12-31": [
-      "top5_morning"
+      "top5_morning",
+      "original_am"
     ]
   },
   "token_check_date": "2026-12-31",
@@ -797,7 +799,7 @@
     "2045": 1798663585.3298347,
     "2105": 1798664771.8385377,
     "breaking-04": 1798689716.8608727,
-    "0620": 1798611684.0557694,
+    "0620": 1798698082.2382054,
     "1045": 1798627581.638505,
     "1100": 1798628523.8896341,
     "1115": 1798629351.8666353,
@@ -839,10 +841,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798524339.6,
-        "story"
-      ],
       [
         1798525927.1,
         "feed"
@@ -1150,6 +1148,14 @@
       [
         1798697026.7,
         "story"
+      ],
+      [
+        1798698275.4,
+        "feed"
+      ],
+      [
+        1798698390.7,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1269,6 +1275,10 @@
       [
         1798695735.2,
         "bakan gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak"
+      ],
+      [
+        1798698275.4,
+        "telefon gece şarjda kalırsa pil bozulur mu?"
       ]
     ],
     "recent_variants": {
@@ -1698,8 +1708,8 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 44,
-      "other": 8
+      "publish": 56,
+      "other": 9
     }
   },
   "original_content": {
@@ -1709,13 +1719,15 @@
       "tek-yapay-zeka",
       "pk-butce-yapma",
       "dun-bm-veto",
-      "gun-deprem-cantasi"
+      "gun-deprem-cantasi",
+      "dy-sarj-pil"
     ],
-    "last_series": "GÜNDEM REHBERİ",
-    "last_category": "GÜNDEM",
+    "last_series": "DOĞRU MU YANLIŞ MI?",
+    "last_category": "TEKNOLOJİ",
     "republished": [
       "eko-enflasyon"
-    ]
+    ],
+    "last_card": "2026-12-31"
   },
   "weekly_quiz": {
     "2026-W51": {
@@ -3071,7 +3083,7 @@
         }
       },
       "2026-12-31": {
-        "onay": 9
+        "onay": 11
       }
     },
     "yayinlar": [
@@ -3119,6 +3131,16 @@
         "gun": "2026-12-31",
         "grup": "story",
         "baslik": "Yatırımcıya vergi avantajı: %0 stopaj uzatıldı"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "Telefon gece şarjda kalırsa pil bozulur mu?"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "story",
+        "baslik": ""
       }
     ],
     "listeler": [],
@@ -3224,6 +3246,11 @@
       "18117361952259690",
       "17891480688505043",
       1798692429.3
+    ],
+    [
+      "18398067088226735",
+      "18248292682316556",
+      1798698390.7
     ]
   ],
   "piyasa_deneme": [
@@ -3401,6 +3428,10 @@
       ],
       [
         1798695753.9,
+        "ok"
+      ],
+      [
+        1798698396.1,
         "ok"
       ]
     ],
