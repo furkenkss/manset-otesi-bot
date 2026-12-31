@@ -292,6 +292,10 @@ def refine_news_category(category: str, title: str, summary: str = "") -> str:
     # Dünya akışına düşen yurt içi haberi (29.12.2026: "İstanbul'da yılbaşı tedbirleri" DÜNYA etiketiyle engellendi)
     if category == "DÜNYA" and local_focus.is_domestic(title, summary):
         return "GÜNDEM"
+    if category in ("GÜNDEM", "DÜNYA") and re.search(r"bist ?100|borsa istanbul", _tr_lower(title)):
+        return "EKONOMİ"  # 31.12.2026: BIST açılışı GÜNDEM etiketiyle çıktı
+    if category == "GÜNDEM" and local_focus.is_world({"title": title}):
+        return "DÜNYA"  # 31.12.2026: Rusya-Ukrayna ateşkesi GÜNDEM etiketiyle çıktı
     if category not in ("EKONOMİ", "TEKNOLOJİ"):
         return category
     tl = _tr_lower(title)
@@ -471,6 +475,9 @@ def put_reel_follow_line(caption: str, seed: str = "") -> str:
     if not caption or "takip et" in caption[:300].lower():
         return caption
     first, sep, rest = caption.partition("\n\n")
+    if re.match(r"1[.)]\s", first):  # numaralı listede takip satırı maddelerin arasına girmesin
+        body, _, tail = caption.rpartition("\n\n")
+        return f"{body}\n\n{reel_follow_line(seed or first)}\n\n{tail}" if body else caption
     return f"{first}\n\n{reel_follow_line(seed or first)}" + (f"\n\n{rest}" if sep else "")
 
 BREAKING_KEYWORDS = [
@@ -4003,7 +4010,13 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
     slot = "markets_open" if 9 <= now_tr.hour <= 12 else ("markets_close" if 17 <= now_tr.hour <= 21 else "")
     if mode == "post" and slot:
         if slot not in done:
-            rows = piyasa.rows(piyasa.fetch(), now_tr)
+            market = piyasa.fetch()
+            rows = piyasa.rows(market, now_tr)
+            if (not market and slot == "markets_close" and now_tr.hour < 20 and now_tr.weekday() < 5 and not SKIP_JITTER
+                    and data["daily_counts"][today_key].get("posts", 0) == MAX_DAILY_POSTS - 1):
+                # Günün son gönderi hakkı habere giderse 20:15 turu limite takılır, kart hiç denenmez (30.12.2026)
+                print("Piyasa verisi alınamadı; günün son gönderi hakkı 20:15 turundaki kapanış kartına bırakıldı.")
+                return True
             if rows:
                 head = "PİYASALAR AÇILIŞ ÖZETİ" if slot == "markets_open" else "PİYASALAR KAPANIŞ ÖZETİ"
                 build_house_card_image("EKONOMİ ÖZETİ", head, now_tr.strftime("Saat %H:%M itibarıyla"), rows, date_str, POST_IMAGE, is_story=False, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"])

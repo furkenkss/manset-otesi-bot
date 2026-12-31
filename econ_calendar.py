@@ -192,7 +192,7 @@ def build_caption(now: datetime, events: list[dict]) -> str:
         dt = date.fromisoformat(ev["date"])
         t = f" • {ev['time_tsi']} TSİ" if ev.get("time_tsi") else ""
         lines.append(f"{dt.day} {MONTHS[dt.month - 1]} {DAYS[dt.weekday()]}{t}: {EVENT_TYPES[ev['type']]['title']}")
-    lines += ["", "Kaydet, hafta boyunca lazım olacak.", "Takvim için @manset.otesi'yi takip et.", "",
+    lines += ["", "Kaydet, hafta boyunca lazım olacak.", "Takvim için @manset.otesi'ni takip et.", "",
               "#ekonomi #faiz #merkezbankası #piyasalar #haftalıktakvim"]
     return "\n".join(lines)
 
