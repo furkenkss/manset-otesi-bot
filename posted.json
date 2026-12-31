@@ -494,17 +494,11 @@
     "https://www.yenisafak.com/video/gundem/erzurumdaki-otobus-faciasindan-yeni-goruntuler-kaza-oncesi-akaryakit-istasyonunda-mola-vermisler-4887501",
     "https://www.sabah.com.tr/ekonomi/cay-ureticileri-dikkat-2027-yili-yas-cay-sezonu-hazirliklari-basladi-7733564",
     "https://www.diken.com.tr/galeri-unutmayalim-biraz-da-gulumseyelim-diye-diken-editorleri-yilin-enlerini-secti/?utm_source=rss&utm_medium=rss&utm_campaign=galeri-unutmayalim-biraz-da-gulumseyelim-diye-diken-editorleri-yilin-enlerini-secti",
-    "https://www.aa.com.tr/tr/dunya/singapur-saglik-bakanina-gore-ulkedeki-siber-saldirilarin-ana-noktasi-saglik-sektoru/4176990"
+    "https://www.aa.com.tr/tr/dunya/singapur-saglik-bakanina-gore-ulkedeki-siber-saldirilarin-ana-noktasi-saglik-sektoru/4176990",
+    "https://www.milliyet.com.tr/dunya/live-son-dakika-dunya-2026da-neler-yasadi-iste-yilin-ozeti-7725804",
+    "https://www.hurriyet.com.tr/gundem/sultangazide-korkutan-yangin-mahsur-kalan-anne-ve-cocugunu-cevredekiler-kurtardi-43433366"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "İddia: Aydın Ünal, AK Parti'nin 2027 ve sonrasında yeniden siyasetin merkezinde olacağını ve kabine değişikliğinin sürpriz olmayacağını söyledi",
-      "title_orig": "Cumhurbaşkanı Erdoğan'ın yeni 'siyaset merkezi' planı: Kabinede değişim kapıda",
-      "sum": "Yeni Şafak yazarı Aydın Ünal, AK Parti'nin 2027 ve sonrasında yeniden siyasetin merkezinde yer alacağını ve olası bir kabine değişikliğinin sürpriz olmayacağını belirtti. Cumhurbaşkanı Erdoğan'ın MYK toplantısında partinin Külliye ve hüküme",
-      "d": "2026-12-30"
-    },
     {
       "category": "EKONOMİ",
       "source": "Anadolu Ajansı",
@@ -638,6 +632,14 @@
       "title": "Singapur Sağlık Bakanına göre ülkedeki siber saldırıların \"ana noktası\" sağlık sektörü",
       "sum": "Singapur Sağlık Bakanı Ong, ülkede son zamanlarda siber saldırıların katlanarak arttığını ve sağlık sektörünün saldırıların ana noktası konumunda bulunduğunu belirtti. Ong, temel işletim ve veri depolama sistemlerinin saldırılardan etkilenm",
       "d": "2026-12-31"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "Sultangazi’de korkutan yangın: Mahsur kalan anne ve çocuğunu çevredekiler kurtardı",
+      "title_orig": "Sultangazi’de korkutan yangın! Mahsur kalan anne ve çocuğunu çevredekiler kurtardı",
+      "sum": "İstanbul Sultangazi'de üç katlı bir binanın birinci katında henüz belirlenemeyen bir nedenle yangın çıktı. Binada mahsur kalan anne ve çocuğu, çevredekilerin binaya merdiven dayamasıyla dışarı çıkarıldı. İhbar üzerine olay yerine sevk edile",
+      "d": "2026-12-31"
     }
   ],
   "daily_counts": {
@@ -726,25 +728,25 @@
     },
     "2026-12-31": {
       "reels": 6,
-      "posts": 5,
+      "posts": 6,
       "stories": 8,
       "breaking": 4,
       "originals": 1
     }
   },
-  "last_post_iso": "2026-12-31T15:31:04.352252+03:00",
+  "last_post_iso": "2026-12-31T16:32:12.181324+03:00",
   "last_breaking_iso": "2026-12-31T11:02:02.169335+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "DÜNYA",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
-  "last_music_style": "tech_synth",
+  "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -820,7 +822,7 @@
     "0437": 1798691871.386272,
     "1300": 1798635748.6695564,
     "0530": 1798695058.3196692,
-    "1330": 1798637504.4056747,
+    "1330": 1798723932.188245,
     "1345": 1798638363.9931128,
     "1415": 1798640184.9544916,
     "1500": 1798642898.039763,
@@ -854,14 +856,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798549710.1,
-        "story"
-      ],
-      [
-        1798551550.0,
-        "feed"
-      ],
       [
         1798552619.6,
         "feed"
@@ -1161,6 +1155,10 @@
       [
         1798720889.5,
         "feed"
+      ],
+      [
+        1798724464.6,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1193,10 +1191,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798638027.3,
-        "düzce'de gustav klimt imzalı tablo bulundu iddiası: i̇ki gözaltı"
-      ],
       [
         1798638922.8,
         "atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza"
@@ -1284,6 +1278,10 @@
       [
         1798720889.5,
         "singapur sağlık bakanına göre ülkedeki siber saldırıların \"ana noktası\" sağlık sektörü"
+      ],
+      [
+        1798724464.6,
+        "sultangazi’de korkutan yangın: mahsur kalan anne ve çocuğunu çevredekiler kurtardı"
       ]
     ],
     "recent_variants": {
@@ -1313,13 +1311,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-29",
-      "t": "Emeklinin ocak zammı için formül netleşti: Maaşlara kuruşu kuruşuna zam hesabı yapıldı",
-      "s": "Memur, memur emeklisi, SSK ve Bağ-Kur emeklilerinin ocak ayında alacağı maaş zammı, 4 Ocak'ta açıklanacak aralık ayı enflasyon verisiyle kesinleşecek. Yapılan hesaplamalara göre SSK ve Bağ-Kur emeklileri için yüzde 10,36 ile yüzde 11,12, me",
-      "c": "EKONOMİ",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-29",
       "t": "Dualı ve dini yeni yıl mesajları 2027: Manevi ve huzur dolu yeni yıl dilekleri - Dualı, ayetli ve hadisli hayırlı seneler mesajları",
@@ -1662,6 +1653,13 @@
       "s": "Singapur Sağlık Bakanı Ong, ülkede son zamanlarda siber saldırıların katlanarak arttığını ve sağlık sektörünün saldırıların ana noktası konumunda bulunduğunu belirtti. Ong, temel işletim ve veri depolama sistemlerinin saldırılardan etkilenm",
       "c": "DÜNYA",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2026-12-31",
+      "t": "Sultangazi’de korkutan yangın: Mahsur kalan anne ve çocuğunu çevredekiler kurtardı",
+      "s": "İstanbul Sultangazi'de üç katlı bir binanın birinci katında henüz belirlenemeyen bir nedenle yangın çıktı. Binada mahsur kalan anne ve çocuğu, çevredekilerin binaya merdiven dayamasıyla dışarı çıkarıldı. İhbar üzerine olay yerine sevk edile",
+      "c": "GÜNDEM",
+      "src": "Hürriyet"
     }
   ],
   "meta_api_calls": {
@@ -1713,7 +1711,7 @@
       "other": 24
     },
     "2026-12-31": {
-      "publish": 131,
+      "publish": 136,
       "other": 15
     }
   },
@@ -1961,8 +1959,9 @@
       "g:muhalif": 2,
       "s:Dünya": 2,
       "s:CNN Türk": 1,
-      "g:ana akım": 1,
-      "s:Ekonomim": 1
+      "g:ana akım": 2,
+      "s:Ekonomim": 1,
+      "s:Hürriyet": 1
     }
   },
   "video_specials": {
@@ -3138,8 +3137,9 @@
         }
       },
       "2026-12-31": {
-        "onay": 26,
-        "ikinci": 12
+        "onay": 27,
+        "ikinci": 14,
+        "engel": 1
       }
     },
     "yayinlar": [
@@ -3272,6 +3272,11 @@
         "gun": "2026-12-31",
         "grup": "akis",
         "baslik": "Singapur Sağlık Bakanına göre ülkedeki siber saldırıların \"ana noktası\" sağlık sektörü"
+      },
+      {
+        "gun": "2026-12-31",
+        "grup": "akis",
+        "baslik": "Sultangazi’de korkutan yangın: Mahsur kalan anne ve çocuğunu çevredekiler kurtardı"
       }
     ],
     "listeler": [],
@@ -3305,10 +3310,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798634505.4,
-        "2238453940089847"
-      ],
       [
         1798704482.8,
         "2376110786485991"
@@ -3430,10 +3431,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798551564.9,
-        "ok"
-      ],
       [
         1798552639.1,
         "ok"
@@ -3560,6 +3557,10 @@
       ],
       [
         1798720939.3,
+        "ok"
+      ],
+      [
+        1798724478.5,
         "ok"
       ]
     ],
