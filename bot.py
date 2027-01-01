@@ -75,7 +75,6 @@ from category_desks import desk_review, is_small_quake
 from neutral_headline import apply_neutral_title
 import isimsiz
 import ozet_satiri
-import piyasa
 import account_guard
 import deneme_reels
 import kapak
@@ -3950,14 +3949,13 @@ def build_house_card_image(badge: str, title: str, subtitle: str, rows: list[str
 
 
 def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: str) -> bool:
-    """Özgün @manset.otesi kartları: Sabah Brifingi, Piyasalar Açılış/Kapanış, Günün Özeti (Kaynak satırı yok)."""
+    """Özgün @manset.otesi kartları: Günün Manşetleri, ekonomi takvimi (Kaynak satırı yok)."""
     today_key = now_tr.strftime("%Y-%m-%d")
     done = data.setdefault("special_days", {}).setdefault(today_key, [])
 
     # 1. Sabah "Günün 5 Manşeti" carousel'ı (07-11 TSİ penceresi; kapak + 5 haber kartı) + Story ayna.
     #    Eski statik "Sabah Brifingi" Story'si (her gün aynı genel metin) kaldırıldı.
-    markets_pending = 9 <= now_tr.hour <= 12 and "markets_open" not in done
-    if mode == "post" and 7 <= now_tr.hour <= 10 and "top5_morning" not in done and not markets_pending:
+    if mode == "post" and 7 <= now_tr.hour <= 10 and "top5_morning" not in done:
         cands = [c for c in fetch_candidate_news(set()) if verify_news_relevance(c)]
         picked = []
         isimsiz.reset_state()
@@ -4021,40 +4019,7 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
             write_step_summary("CAROUSEL - GÜNÜN MANŞETLERİ", f"{len(picked)} manşet", "Kapak + haber kartları")
             return True
 
-    # 2. Piyasalar Açılış (10 TSİ) & Kapanış (18 TSİ)
-    # Zaman penceresi: açılış 09-12, kapanış 17-21 (GitHub gecikmelerine dayanıklı)
-    slot = "markets_open" if 9 <= now_tr.hour <= 12 else ("markets_close" if 17 <= now_tr.hour <= 21 else "")
-    if mode == "post" and slot:
-        if slot not in done:
-            market = piyasa.fetch()
-            rows = piyasa.rows(market, now_tr)
-            if (not market and slot == "markets_close" and now_tr.hour < 20 and now_tr.weekday() < 5 and not SKIP_JITTER
-                    and data["daily_counts"][today_key].get("posts", 0) == MAX_DAILY_POSTS - 1):
-                # Günün son gönderi hakkı habere giderse 20:15 turu limite takılır, kart hiç denenmez (30.12.2026)
-                print("Piyasa verisi alınamadı; günün son gönderi hakkı 20:15 turundaki kapanış kartına bırakıldı.")
-                return True
-            if rows:
-                head = "PİYASALAR AÇILIŞ ÖZETİ" if slot == "markets_open" else "PİYASALAR KAPANIŞ ÖZETİ"
-                build_house_card_image("EKONOMİ ÖZETİ", head, now_tr.strftime("Saat %H:%M itibarıyla"), rows, date_str, POST_IMAGE, is_story=False, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"])
-                cap = sanitize_and_validate_caption(f"[{head}]\n\n" + "\n".join(rows)
-                                                    + "\n\nYatırım tavsiyesi değildir.\n\n@manset.otesi\n#ekonomi #piyasalar #döviz #altın #bist100")
-                _mk_ok = publish_feed_post(upload_to_imgbb(POST_IMAGE), cap)
-                if not _mk_ok and (_publish_halted() or _feed_paused()):
-                    # Bu turda başka yayın doğrulandı + soğuma: kart çıkmadı, slot "yapıldı" işaretlenmez
-                    return True
-                if slot == "markets_open" and data["daily_counts"][today_key].get("stories", 0) < MAX_DAILY_STORIES:
-                    build_house_card_image("PİYASALAR", head, "Yeni post yayında!" if _mk_ok else "Güncel rakamlar", rows, date_str, STORY_IMAGE, is_story=True, accent=CATEGORY_ACCENT_COLORS["EKONOMİ"])
-                    publish_story(upload_to_imgbb(STORY_IMAGE))
-                    data["daily_counts"][today_key]["stories"] = data["daily_counts"][today_key].get("stories", 0) + 1
-                done.append(slot)
-                if _mk_ok:  # 1 haftalık deneme (25.12.2026): 1.01'de normal haberle karşılaştırılacak
-                    data.setdefault("piyasa_deneme", []).append({"d": today_key, "slot": slot, "id": str(_mk_ok)})
-                data["daily_counts"][today_key]["posts"] = data["daily_counts"][today_key].get("posts", 0) + 1
-                save_posted(data)
-                write_step_summary("POST - PİYASALAR", head, f"{len(rows)} veri")
-                return True
-
-    # 3. Pazartesi ekonomi takvimi carousel'ı (haftada bir; o hafta <2 olay varsa devreye girmez, normal Post sürer).
+    # 2. Pazartesi ekonomi takvimi carousel'ı (haftada bir; o hafta <2 olay varsa devreye girmez, normal Post sürer).
     #    Mevcut Post slotunun haberi yerine geçer: Post sayacı normal artar, yayın sayısı değişmez.
     if mode == "post":
         try:
@@ -4074,7 +4039,7 @@ def try_house_special_card(mode: str, now_tr: datetime, data: dict, date_str: st
 
 
 
-DAILY_EXPECTED_SPECIALS = ("top5_morning", "markets_open", "markets_close")
+DAILY_EXPECTED_SPECIALS = ("top5_morning",)
 
 
 def maybe_send_daily_report(data: dict, now_tr: datetime) -> None:
@@ -4090,9 +4055,7 @@ def maybe_send_daily_report(data: dict, now_tr: datetime) -> None:
         data["daily_report_sent"] = y_key
         return
     done = (data.get("special_days") or {}).get(y_key, [])
-    y = now_tr - timedelta(days=1)
-    closed = y.weekday() >= 5 or (y.month, y.day) == (1, 1)  # piyasa kapalıyken kart zaten çıkmaz (piyasa.py)
-    missed = [s for s in DAILY_EXPECTED_SPECIALS if s not in done and not (closed and s.startswith("markets_"))]
+    missed = [s for s in DAILY_EXPECTED_SPECIALS if s not in done]
     lines = [
         f"Tarih: {y_key}",
         f"Reels: {counts.get('reels', 0)} • Post: {counts.get('posts', 0)} • Story: {counts.get('stories', 0)} • Son dakika: {counts.get('breaking', 0)}",
