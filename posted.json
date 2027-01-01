@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.hurriyet.com.tr/gundem/istanbulda-sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-43420232",
     "https://www.dunya.com/ekonomi/iraktan-abdli-petrol-devlerine-cazip-teklif-hedef-gunluk-10-milyon-varil-haberi-851579",
     "https://www.hurriyet.com.tr/gundem/icisleri-bakanligindan-deprem-bolgesinde-tamamlanan-yollara-iliskin-paylasim-vatandaslarimizin-guvenli-yuvalarina-erisimini-sagliyoruz-43420269",
     "https://www.hurriyet.com.tr/dunya/nato-yetkilisinden-uye-ulkelerdeki-sirketlere-savas-uyarisi-hazirlikli-olun-43420276",
@@ -499,17 +498,10 @@
     "https://www.diken.com.tr/bir-oksa-bin-mirlasin/?utm_source=rss&utm_medium=rss&utm_campaign=bir-oksa-bin-mirlasin",
     "https://www.sozcu.com.tr/yeni-yila-karanlikta-girdiler-avrupa-nin-gobeginde-52-bin-ev-elektriksiz-kaldi-p395509",
     "https://www.trthaber.com/haber/turkiye/ilkokul-ogrencilerinin-kaan-sevinci-968794.html",
-    "https://www.aa.com.tr/tr/dunya/abd-ordusu-irana-karsi-abluka-dahil-gorevlerde-20den-fazla-gemisinin-oldugunu-acikladi/4178152"
+    "https://www.aa.com.tr/tr/dunya/abd-ordusu-irana-karsi-abluka-dahil-gorevlerde-20den-fazla-gemisinin-oldugunu-acikladi/4178152",
+    "https://www.sabah.com.tr/gundem/2027/01/01/canli-turkiye-gazze-icin-tek-yurek-merhametin-kalbi-istanbulda-atiyor"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "İddia: Motorinde 1,80 TL indirim yapılırken otogaz fiyatlarında 4 TL indirim bekleniyor",
-      "title_orig": "Akaryakıt fiyatlarında çifte indirim: Tam 4 TL birden düşecek",
-      "sum": "1 Ocak 2027 itibarıyla motorin litre fiyatında 1,80 TL'lik indirim yapıldı. İndirim oranları ve güncel tarifeler şehirlere ve dağıtım şirketlerine göre küçük değişiklikler gösterebiliyor.",
-      "d": "2027-01-01"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sözcü",
@@ -647,6 +639,13 @@
       "title": "ABD ordusu, İran'a karşı abluka dahil görevlerde 20'den fazla gemisinin olduğunu açıkladı",
       "sum": "CENTCOM'un ABD merkezli X şirketinin sosyal medya platformundaki hesabından yapılan paylaşımda, Orta Doğu'daki askeri yığınağa ilişkin detaylara yer verildi. Paylaşımda, \"USS Theodore Roosevelt\" uçak gemisi ve \"USS Donald Cook\" güdümlü füze",
       "d": "2027-01-01"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sabah",
+      "title": "Merhametin kalbi İstanbul'da attı",
+      "sum": "Türkiye Gençlik Vakfı öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında Filistin'deki katliamın durdurulması amacıyla Galata Köprüsü'nde yürüyüş düzenlendi. Sabah namazı için Ayasofya, Sultanahmet, Fatih, Süleymaniye ve",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -737,21 +736,21 @@
     "2027-01-01": {
       "reels": 8,
       "posts": 7,
-      "stories": 8,
+      "stories": 9,
       "breaking": 4
     }
   },
   "last_post_iso": "2027-01-01T18:31:38.687624+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "DÜNYA",
+  "last_source": "Sabah",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -836,7 +835,7 @@
     "1345": 1798811150.9887397,
     "1415": 1798812969.1429844,
     "1500": 1798815757.8865974,
-    "1545": 1798731986.3550885,
+    "1545": 1798818399.3277416,
     "breaking-16": 1798732912.1210828,
     "1630": 1798734663.343586,
     "0700": 1798786878.4601078,
@@ -1160,6 +1159,10 @@
       [
         1798818206.7,
         "feed"
+      ],
+      [
+        1798818906.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1304,13 +1307,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "İstanbul için ulaşımda yılbaşı kararı... Metro kesintisiz, toplu ulaşım ücretsiz",
-      "s": "İstanbul'da yılbaşı gecesi 9 metro hattında seferler sabaha kadar kesintisiz yapılacak. T1 ve T5 tramvay hatlarının bazı istasyonlarında saat 23.59'dan sonra sefer yapılamayacak, T3 hattında ise ulaşım elektrikli otobüslerle sağlanacak. Ayr",
-      "c": "GÜNDEM",
-      "src": "Hürriyet"
-    },
     {
       "d": "2026-12-30",
       "t": "Rio de Janeiro'da yılbaşı öncesi aşırı sıcaklar elektrik kesintilerine yol açtı",
@@ -1653,6 +1649,13 @@
       "s": "CENTCOM'un ABD merkezli X şirketinin sosyal medya platformundaki hesabından yapılan paylaşımda, Orta Doğu'daki askeri yığınağa ilişkin detaylara yer verildi. Paylaşımda, \"USS Theodore Roosevelt\" uçak gemisi ve \"USS Donald Cook\" güdümlü füze",
       "c": "DÜNYA",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Merhametin kalbi İstanbul'da attı",
+      "s": "Türkiye Gençlik Vakfı öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında Filistin'deki katliamın durdurulması amacıyla Galata Köprüsü'nde yürüyüş düzenlendi. Sabah namazı için Ayasofya, Sultanahmet, Fatih, Süleymaniye ve",
+      "c": "GÜNDEM",
+      "src": "Sabah"
     }
   ],
   "meta_api_calls": {
@@ -1708,7 +1711,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 130,
+      "publish": 136,
       "other": 18
     }
   },
@@ -1943,7 +1946,7 @@
       "s:NTV": 1,
       "g:ana akım": 5,
       "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 3,
+      "g:hükümete yakın": 4,
       "s:CNN Türk": 2,
       "s:Sözcü": 3,
       "g:muhalif": 5,
@@ -1957,7 +1960,8 @@
       "s:Dünya": 3,
       "s:Anadolu Ajansı": 2,
       "s:Medyascope": 1,
-      "s:Diken": 1
+      "s:Diken": 1,
+      "s:Sabah": 1
     }
   },
   "video_specials": {
@@ -3292,8 +3296,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 27,
-        "ikinci": 22,
+        "onay": 28,
+        "ikinci": 23,
         "engel": 2
       }
     },
@@ -3432,6 +3436,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "ABD ordusu, İran'a karşı abluka dahil görevlerde 20'den fazla gemisinin olduğunu açıkladı"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "story",
+        "baslik": "Merhametin kalbi İstanbul'da attı"
       }
     ],
     "listeler": [],
