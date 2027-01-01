@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.yenisafak.com/video/gundem/bakan-bolattan-made-in-europe-aciklamasi-avrupada-250-bin-istihdam-kaybolabilir-4884033",
     "https://www.milliyet.com.tr/dunya/zelenskiyden-uclu-muzakere-ve-ateskes-aciklamasi-yeni-tur-tatilden-sonra-olabilir-7724622",
     "https://www.cnnturk.com/turkiye/19-aralik-hava-durumu-yarin-havalar-nasil-olacak-istanbulda-yagmur-var-mi-meteorolojiden-son-dakika-ruzgar-uyarisi-3509120",
     "https://www.yenisafak.com/video/teknoloji/bugattinin-18-milyon-tllik-televizyonu-sosyal-medyada-gundem-oldu-gorenler-hem-tasarimina-hem-fiyatina-sasirdi-4883991",
@@ -499,7 +498,8 @@
     "https://www.ekonomim.com/ekonomi/evini-satan-ve-kiraya-verenler-dikkat-2027de-vergi-istisnalari-degisti-haberi-941037",
     "https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html",
     "https://shiftdelete.net/2027-mtv-tutarlari-belli-oldu",
-    "https://www.cnnturk.com/turkiye/hem-ehliyetsiz-hem-alkollu-3-kez-yakalandi-3519654"
+    "https://www.cnnturk.com/turkiye/hem-ehliyetsiz-hem-alkollu-3-kez-yakalandi-3519654",
+    "https://www.bloomberght.com/istanbul-enflasyonu-aylik-yuzde-1-73-artti-3799419"
   ],
   "today_items": [
     {
@@ -3551,5 +3551,8 @@
   "tatil_takvimi": {
     "tries": 1,
     "done": "2027-01-01T10:01:17.825584+03:00"
+  },
+  "econ_flash": {
+    "enflasyon-2027-01": "2027-01-01T12:43:05.818248+03:00"
   }
 }
