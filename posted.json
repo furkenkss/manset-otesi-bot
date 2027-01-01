@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.cumhuriyet.com.tr/turkiye/basin-ilan-kurumu-yonetmeligi-degisti-yapay-zeka-yasagi-gazetecilere-yeni-calisma-ve-ikamet-sartlari-2566318",
     "https://www.dunya.com/ekonomi/tusiaddan-abye-made-in-eu-uyarisi-diger-is-birligi-alanlarina-da-olumsuz-yansiyabilir-haberi-851567",
     "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu/4164647",
     "https://www.cnnturk.com/ekonomi/asgari-ucret-2027-son-dakika-asgari-ucret-ne-zaman-aciklanacak-2027-asgari-ucret-zammi-ne-kadar-olacak-asgari-ucret-tespit-komisyonu-3509283",
@@ -499,16 +498,10 @@
     "https://www.ntv.com.tr/dunya/galeri-ateskese-ragmen-saldirilar-devam-etti-gazzede-bir-gunde-15-kisi-oldu-eisenkot-tehdit-etti-1758214",
     "https://tr.euronews.com/video/2027/01/01/rusya-ve-ukrayna-yilbasi-ateskesinde-700-savas-esirini-takas-etti",
     "https://www.milliyet.com.tr/gundem/izmirde-ele-gecirilen-canli-herkesi-sasirtti-7837528",
-    "https://www.yenisafak.com/ekonomi/memur-ve-emeklinin-gozu-aralik-ayi-enflasyonunda-4887716"
+    "https://www.yenisafak.com/ekonomi/memur-ve-emeklinin-gozu-aralik-ayi-enflasyonunda-4887716",
+    "https://www.dunya.com/ekonomi/gebze-darica-metrosu-ne-zaman-acilacak-baskan-buyukakin-hedeflenen-tarihi-acikladi-haberi-852851"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Hürriyet",
-      "title": "Bakan Kacır'dan 2027 mesajı: Milli Teknoloji Hamlemizi daha ileriye taşıyacağız",
-      "sum": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, sosyal medya hesabından bir açıklama yaptı. Kacır, 2026 yılında sanayi yatırımlarını hızlandırdıklarını, KOBİ'lerin ve girişimcilerin yanında olduklarını belirtti.",
-      "d": "2026-12-31"
-    },
     {
       "category": "EKONOMİ",
       "source": "Bloomberg HT",
@@ -647,6 +640,14 @@
       "title_orig": "Memur ve emeklinin gözü aralık ayı enflasyonunda",
       "sum": "Devlet memurları, sözleşmeliler ve memur emeklileri, maaş artışını belirleyecek olan aralık ayı enflasyon verilerini bekliyor. Temmuz-kasım döneminde tüketici fiyatlarında yüzde 9,49 artış gerçekleşti ve 5 aylık dönemde maaşlara yapılan yüz",
       "d": "2027-01-01"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Dünya",
+      "title": "Gebze-Darıca Metro Hattı bahar aylarında hizmete açılacak",
+      "title_orig": "Gebze-Darıca metrosu ne zaman açılacak? Başkan Büyükakın hedeflenen tarihi açıkladı",
+      "sum": "Kocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın, Gebze-Darıca Metro Hattı'nın bahar aylarında Cumhurbaşkanı Recep Tayyip Erdoğan'ın katılımıyla açılmasının hedeflendiğini duyurdu. Hattın devreye girmesiyle yaklaşık 50-55 bin aracın traf",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -735,23 +736,23 @@
       "originals": 1
     },
     "2027-01-01": {
-      "reels": 4,
+      "reels": 5,
       "posts": 5,
       "stories": 5,
       "breaking": 3
     }
   },
-  "last_post_iso": "2027-01-01T14:01:54.464048+03:00",
+  "last_post_iso": "2027-01-01T14:15:46.609617+03:00",
   "last_breaking_iso": "2027-01-01T13:01:52.133718+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "Dünya",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -827,7 +828,7 @@
     "0620": 1798784471.14481,
     "1045": 1798800406.048427,
     "1100": 1798801314.4752953,
-    "1115": 1798715843.8452833,
+    "1115": 1798802146.616154,
     "1145": 1798717578.5505636,
     "0437": 1798778267.2912679,
     "1300": 1798748599.1765015,
@@ -866,10 +867,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798629875.5,
-        "feed"
-      ],
       [
         1798631677.3,
         "story"
@@ -1157,6 +1154,10 @@
       [
         1798801873.1,
         "feed"
+      ],
+      [
+        1798802758.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1264,16 +1265,20 @@
       [
         1798801873.1,
         "aralık 2026 enflasyon rakamları 4 ocak pazartesi günü saat 10.00'da açıklanacak"
+      ],
+      [
+        1798802758.8,
+        "gebze-darıca metro hattı bahar aylarında hizmete açılacak"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1293,13 +1298,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Almanya’daki bina faciasında bilanço ağırlaşıyor: Ölü sayısı 8’e yükseldi",
-      "s": "Almanya'nın Leverkusen kentinde 28 Aralık'ta çöken 4 katlı binanın enkazında yapılan arama çalışmalarında 4 ceset daha bulundu. İtfaiye ekibi şefi Thomas Kresse, yaklaşık 50 saat süren çalışmalar sonucunda toplam 8 kişinin hayatını kaybetti",
-      "c": "DÜNYA",
-      "src": "Sabah"
-    },
     {
       "d": "2026-12-30",
       "t": "MÜSİAD'dan AB'ye \"Made with Europe\" çağrısı",
@@ -1642,6 +1640,13 @@
       "s": "Devlet memurları, sözleşmeliler ve memur emeklileri, maaş artışını belirleyecek olan aralık ayı enflasyon verilerini bekliyor. Temmuz-kasım döneminde tüketici fiyatlarında yüzde 9,49 artış gerçekleşti ve 5 aylık dönemde maaşlara yapılan yüz",
       "c": "EKONOMİ",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Gebze-Darıca Metro Hattı bahar aylarında hizmete açılacak",
+      "s": "Kocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın, Gebze-Darıca Metro Hattı'nın bahar aylarında Cumhurbaşkanı Recep Tayyip Erdoğan'ın katılımıyla açılmasının hedeflendiğini duyurdu. Hattın devreye girmesiyle yaklaşık 50-55 bin aracın traf",
+      "c": "GÜNDEM",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1697,7 +1702,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 85,
+      "publish": 89,
       "other": 14
     }
   },
@@ -1937,12 +1942,13 @@
       "s:Sözcü": 1,
       "g:muhalif": 1,
       "s:Ekonomim": 2,
-      "g:ekonomi": 2,
+      "g:ekonomi": 3,
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:ShiftDelete": 1,
       "s:Euronews Türkçe": 1,
-      "s:Milliyet": 1
+      "s:Milliyet": 1,
+      "s:Dünya": 1
     }
   },
   "video_specials": {
@@ -3012,6 +3018,16 @@
       "author": "",
       "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2027-01-01T11:26:07Z",
+      "context": "Gebze-Darıca Metro Hattı bahar aylarında hizmete açılacak",
+      "provider": "pixabay",
+      "id": "94424",
+      "page_url": "https://pixabay.com/videos/id-94424/",
+      "author": "useche360",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -3117,7 +3133,8 @@
     "coverr:pouHLJdJQQ",
     "pixabay:133699",
     "pixabay:159674",
-    "coverr:XcKoyQ1sUc"
+    "coverr:XcKoyQ1sUc",
+    "pixabay:94424"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3200,8 +3217,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 17,
-        "ikinci": 10
+        "onay": 18,
+        "ikinci": 11
       }
     },
     "yayinlar": [
@@ -3289,6 +3306,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "Aralık 2026 enflasyon rakamları 4 Ocak Pazartesi günü saat 10.00'da açıklanacak"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "Gebze-Darıca Metro Hattı bahar aylarında hizmete açılacak"
       }
     ],
     "listeler": [],
@@ -3349,6 +3371,10 @@
       [
         1798801922.9,
         "1175715481830909"
+      ],
+      [
+        1798802803.2,
+        "1759766415752460"
       ]
     ]
   },
