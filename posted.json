@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.bloomberght.com/fransa-nin-kamu-borcu-rekor-kirdi-3798296",
     "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husiler-suudi-arabistanin-cazan-bolgesindeki-elektrik-dagitim-istasyonunu-hedef-aldi/4164199",
     "https://www.sozcu.com.tr/ekonomist-ozel-den-altin-ve-dolar-uyarisi-iki-kritik-senaryoya-dikkat-cekti-p390873",
     "https://www.yenisafak.com/video/gundem/bakan-bolattan-made-in-europe-aciklamasi-avrupada-250-bin-istihdam-kaybolabilir-4884033",
@@ -499,16 +498,10 @@
     "https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-941034",
     "https://www.cnnturk.com/dunya/trumptan-soguk-savas-doneminden-kalma-yasaya-imza-kuba-vurgusu-dikkat-cekti-3519489",
     "https://www.sozcu.com.tr/yapay-zeka-saldiriya-gecti-5-eyalette-acil-durum-ilan-edildi-p395376",
-    "https://www.ekonomim.com/ekonomi/evini-satan-ve-kiraya-verenler-dikkat-2027de-vergi-istisnalari-degisti-haberi-941037"
+    "https://www.ekonomim.com/ekonomi/evini-satan-ve-kiraya-verenler-dikkat-2027de-vergi-istisnalari-degisti-haberi-941037",
+    "https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı",
-      "sum": "Ziraat Bankası ve Tarım Kredi Kooperatifleri aracılığıyla tarımsal üretime yönelik Hazine destekli yatırım ve işletme kredisi verilmesine ilişkin Cumhurbaşkanı Kararı yayımlandı. Bu kapsamda tarımda yüzde 0 faizle 130 milyon liraya kadar kr",
-      "d": "2026-12-31"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -646,6 +639,13 @@
       "title": "Evini satan ve kiraya verenler dikkat: 2027'de vergi istisnaları değişti",
       "sum": "Resmi Gazete'de yayımlanan yeni tebliğle ev sahipleri ve gayrimenkul yatırımcılarını ilgilendiren 2027 yılı vergi istisnaları artırıldı. Buna göre konut kira gelirlerinde istisna tutarı 74 bin liraya, gayrimenkul satışlarından elde edilen d",
       "d": "2027-01-01"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "TRT Haber",
+      "title": "Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti",
+      "sum": "Tarım ve Orman Bakanlığı'nın düzenlemesiyle gıda etiketlerinde ve menülerde yeni kurallar yürürlüğe girdi. Ambalajlarda tüketiciyi yanıltıcı ifadeler yasaklanırken, aynı ilde üç veya daha fazla şubesi olan işletmelerin menülerinde içerik ve",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -734,23 +734,23 @@
       "originals": 1
     },
     "2027-01-01": {
-      "reels": 2,
+      "reels": 3,
       "posts": 3,
       "stories": 3,
       "breaking": 2
     }
   },
-  "last_post_iso": "2027-01-01T10:31:33.350180+03:00",
+  "last_post_iso": "2027-01-01T11:31:04.598382+03:00",
   "last_breaking_iso": "2027-01-01T11:01:48.541332+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_source": "TRT Haber",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -843,7 +843,7 @@
     "1745": 1798739153.356843,
     "0815": 1798791375.561463,
     "breaking-18": 1798740114.9449763,
-    "0830": 1798705866.5842483,
+    "0830": 1798792264.610889,
     "1815": 1798740983.5913594,
     "0930": 1798709505.2345953,
     "0945": 1798710367.3436046,
@@ -865,14 +865,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798619135.0,
-        "story"
-      ],
-      [
-        1798619891.8,
-        "feed"
-      ],
       [
         1798621933.5,
         "feed"
@@ -1152,6 +1144,10 @@
       [
         1798791906.6,
         "story"
+      ],
+      [
+        1798792983.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1184,14 +1180,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798704450.6,
-        "trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı"
-      ],
-      [
-        1798706457.3,
-        "i̇hracat arttı, ithalat hızlandı: dış ticaret açığında yüzde 30,1’lik artış"
-      ],
       [
         1798708476.7,
         "galaxy watch ultra2’nin dalış bilgisayarı özellikleri hâlâ beklemede"
@@ -1259,16 +1247,20 @@
       [
         1798789355.2,
         "i̇ddia: motorinde 1,80 tl indirim yapılırken otogaz fiyatlarında 4 tl indirim bekleniyor"
+      ],
+      [
+        1798792983.0,
+        "gıdada yeni dönem başladı: etiketten menüye birçok kural değişti"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1288,13 +1280,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "İBB yöneticisi Erhan Karaal’ın kaçırılması davasında 9 sanık tahliye edildi",
-      "s": "İstanbul Büyükşehir Belediyesi Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılmasına ilişkin davada ara karar açıklandı. Anadolu 14’üncü Ağır Ceza Mahkemesi'nde görülen üçüncü duruşmada, tutuklu 9 sanığın tahliyesine karar verili",
-      "c": "GÜNDEM",
-      "src": "Cumhuriyet"
-    },
     {
       "d": "2026-12-30",
       "t": "5 yaşındaki çocuk influenza enfeksiyonu sonrası hayatını kaybetti",
@@ -1637,6 +1622,13 @@
       "s": "Resmi Gazete'de yayımlanan yeni tebliğle ev sahipleri ve gayrimenkul yatırımcılarını ilgilendiren 2027 yılı vergi istisnaları artırıldı. Buna göre konut kira gelirlerinde istisna tutarı 74 bin liraya, gayrimenkul satışlarından elde edilen d",
       "c": "EKONOMİ",
       "src": "Ekonomim"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti",
+      "s": "Tarım ve Orman Bakanlığı'nın düzenlemesiyle gıda etiketlerinde ve menülerde yeni kurallar yürürlüğe girdi. Ambalajlarda tüketiciyi yanıltıcı ifadeler yasaklanırken, aynı ilde üç veya daha fazla şubesi olan işletmelerin menülerinde içerik ve",
+      "c": "GÜNDEM",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1692,7 +1684,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 45,
+      "publish": 51,
       "other": 10
     }
   },
@@ -1932,7 +1924,9 @@
       "s:Sözcü": 1,
       "g:muhalif": 1,
       "s:Ekonomim": 1,
-      "g:ekonomi": 1
+      "g:ekonomi": 1,
+      "s:TRT Haber": 1,
+      "g:kamu": 1
     }
   },
   "video_specials": {
@@ -2952,6 +2946,26 @@
       "author": "NickyPe",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-01T08:43:14Z",
+      "context": "Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti",
+      "provider": "pixabay",
+      "id": "2339",
+      "page_url": "https://pixabay.com/videos/id-2339/",
+      "author": "Life-Of-Vids",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-01T08:43:14Z",
+      "context": "Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti",
+      "provider": "coverr",
+      "id": "pouHLJdJQQ",
+      "page_url": "https://coverr.co/videos/woman-reading-a-menu-pouhljdjqq",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
     }
   ],
   "video_clips_used": [
@@ -3052,7 +3066,9 @@
     "pixabay:160396",
     "pixabay:130239",
     "pixabay:47222",
-    "pixabay:138315"
+    "pixabay:138315",
+    "pixabay:2339",
+    "coverr:pouHLJdJQQ"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3135,8 +3151,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 9,
-        "ikinci": 2
+        "onay": 10,
+        "ikinci": 3
       }
     },
     "yayinlar": [
@@ -3184,6 +3200,11 @@
         "gun": "2027-01-01",
         "grup": "story",
         "baslik": "Evini satan ve kiraya verenler dikkat: 2027'de vergi istisnaları değişti"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti"
       }
     ],
     "listeler": [],
@@ -3218,14 +3239,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798704482.8,
-        "2376110786485991"
-      ],
-      [
-        1798706499.1,
-        "1522901829801149"
-      ],
-      [
         1798708516.1,
         "2686823808397596"
       ],
@@ -3240,6 +3253,10 @@
       [
         1798720932.1,
         "1202882255533988"
+      ],
+      [
+        1798793027.4,
+        "1230082946629615"
       ]
     ]
   },
@@ -3333,10 +3350,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798619943.7,
-        "ok"
-      ],
       [
         1798621979.8,
         "ok"
@@ -3455,6 +3468,10 @@
       ],
       [
         1798789368.3,
+        "ok"
+      ],
+      [
+        1798793035.4,
         "ok"
       ]
     ],
