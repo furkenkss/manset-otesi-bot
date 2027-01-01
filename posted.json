@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.yenisafak.com/video/gundem/vanda-57lik-deprem-sonrasi-vatandaslar-kendini-disari-atti-o-anlar-kamerada-4884277",
     "https://www.bloomberght.com/yapay-zeka-sirketi-ajanlarini-anlamakta-zorlaniyor-3798322",
     "https://www.ekonomim.com/dunya/natodan-dev-sirketlere-savas-uyarisi-savas-hazirliklarina-baslayin-haberi-938666",
     "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistanin-hava-saldirisinda-3-kisi-yasamini-yitirdi-967265.html",
@@ -499,16 +498,10 @@
     "https://shiftdelete.net/galaxy-s27-pro-ultra-maketleri-kamera-adasi-s-pen",
     "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163",
     "https://www.cumhuriyet.com.tr/bilim-teknoloji/yapay-zeka-otomobil-kullanabildi-2569925",
-    "https://www.dunya.com/gundem/belediyelerde-kpss-iddialari-gundem-oldu-bakan-ciftci-inceleme-talimati-verdi-haberi-852879"
+    "https://www.dunya.com/gundem/belediyelerde-kpss-iddialari-gundem-oldu-bakan-ciftci-inceleme-talimati-verdi-haberi-852879",
+    "https://www.yenisafak.com/galeri/ekonomi/amasyada-425-toki-konutu-icin-geri-sayim-calismalarda-son-asama-4887779"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Euronews Türkçe",
-      "title": "Rusya ve Ukrayna, yılbaşı ateşkesinde 700 savaş esirini takas etti",
-      "sum": "Rusya ile Ukrayna, ABD aracılığındaki Yeni Yıl ateşkesi kapsamında 700 tutsağı karşılıklı olarak serbest bıraktı. Serbest kalan askerler ülkelerine dönüyor.",
-      "d": "2027-01-01"
-    },
     {
       "category": "GÜNDEM",
       "source": "Milliyet",
@@ -648,6 +641,13 @@
       "title": "Belediyelerde KPSS iddiaları gündem oldu: Bakan Çiftçi inceleme talimatı verdi",
       "sum": "İçişleri Bakanlığı, bazı belediyelerde memur alımı sırasında yüksek KPSS puanına sahip adayların başvurularının reddedildiği iddiaları üzerine inceleme başlattı. Bakan Mustafa Çiftçi, başvuruların reddedilme gerekçelerinin tek tek incelenme",
       "d": "2027-01-01"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "Yüzde 88'i tamamlandı: 425 konutun büyük bölümü bitti, gözler teslim tarihine çevrildi",
+      "sum": "Amasya'nın İpekköy Mahallesi'nde Toplu Konut İdaresi Başkanlığı tarafından yapılan 425 konutluk projede çalışmaların yüzde 88'i tamamlandı. 297'si 2+1 ve 128'i 3+1 daireden oluşan projenin altyapı ve çevre düzenlemesinin tamamlanmasının ard",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -738,21 +738,21 @@
     "2027-01-01": {
       "reels": 11,
       "posts": 7,
-      "stories": 11,
+      "stories": 12,
       "breaking": 4
     }
   },
   "last_post_iso": "2027-01-01T22:01:46.780469+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "Dünya",
-  "last_category": "GÜNDEM",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "TEKNOLOJİ",
     "EKONOMİ",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -820,7 +820,7 @@
   "daily_report_sent": "2026-12-31",
   "run_slots": {
     "1900": 1798830106.7911358,
-    "1930": 1798745503.9730792,
+    "1930": 1798831900.3162267,
     "2010": 1798747886.3155463,
     "2045": 1798749993.4764585,
     "2105": 1798751170.319153,
@@ -866,14 +866,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798658084.9,
-        "feed"
-      ],
-      [
-        1798659464.3,
-        "story"
-      ],
       [
         1798664300.9,
         "feed"
@@ -1161,6 +1153,10 @@
       [
         1798830656.5,
         "feed"
+      ],
+      [
+        1798832607.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1305,13 +1301,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "Borsa İstanbul'da BIST 100 endeksi güne yüzde 0,15 yükselişle 11.534,27 puandan başladı",
-      "s": "Borsa İstanbul'da BIST 100 endeksi, 31 Aralık 2026 tarihinde güne yüzde 0,15 yükselişle 11.534,27 puandan başladı. Endeks, açılışta önceki kapanışa göre 17,42 puan artış gösterdi. Analistler teknik açıdan 11.600 ve 11.700 puanın direnç, 11.",
-      "c": "GÜNDEM",
-      "src": "Diken"
-    },
     {
       "d": "2026-12-31",
       "t": "Trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı",
@@ -1654,6 +1643,13 @@
       "s": "İçişleri Bakanlığı, bazı belediyelerde memur alımı sırasında yüksek KPSS puanına sahip adayların başvurularının reddedildiği iddiaları üzerine inceleme başlattı. Bakan Mustafa Çiftçi, başvuruların reddedilme gerekçelerinin tek tek incelenme",
       "c": "GÜNDEM",
       "src": "Dünya"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Yüzde 88'i tamamlandı: 425 konutun büyük bölümü bitti, gözler teslim tarihine çevrildi",
+      "s": "Amasya'nın İpekköy Mahallesi'nde Toplu Konut İdaresi Başkanlığı tarafından yapılan 425 konutluk projede çalışmaların yüzde 88'i tamamlandı. 297'si 2+1 ve 128'i 3+1 daireden oluşan projenin altyapı ve çevre düzenlemesinin tamamlanmasının ard",
+      "c": "EKONOMİ",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1709,7 +1705,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 158,
+      "publish": 165,
       "other": 21
     }
   },
@@ -1943,8 +1939,8 @@
     "2027-01-01": {
       "s:NTV": 1,
       "g:ana akım": 5,
-      "s:Yeni Şafak": 3,
-      "g:hükümete yakın": 4,
+      "s:Yeni Şafak": 4,
+      "g:hükümete yakın": 5,
       "s:CNN Türk": 2,
       "s:Sözcü": 3,
       "g:muhalif": 6,
@@ -3319,8 +3315,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 33,
-        "ikinci": 29,
+        "onay": 34,
+        "ikinci": 30,
         "engel": 3
       }
     },
@@ -3489,6 +3485,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "Belediyelerde KPSS iddiaları gündem oldu: Bakan Çiftçi inceleme talimatı verdi"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "story",
+        "baslik": "Yüzde 88'i tamamlandı: 425 konutun büyük bölümü bitti, gözler teslim tarihine çevrildi"
       }
     ],
     "listeler": [],
