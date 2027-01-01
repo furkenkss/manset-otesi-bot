@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.ekonomim.com/gundem/milli-savunma-bakani-gulerden-s-400-aciklamasi-haberi-938480",
     "https://www.yenisafak.com/gundem/bakan-ciftciden-kayyum-goc-ve-terorle-mucadele-aciklamalari-yeni-iadeler-olabilir-4883990",
     "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html",
     "https://www.hurriyet.com.tr/gundem/tekirdagda-yasa-disi-bahis-operasyonunda-9-zanli-tutuklandi-43419193",
@@ -499,16 +498,10 @@
     "https://www.dunya.com/ekonomi/emekliye-ek-zamda-kritik-tarih-belli-oldu-teklif-meclise-geliyor-haberi-852815",
     "https://www.yenisafak.com/video/gundem/sarayburnu-fatihleri-yeni-yili-denizde-karsiladi-baris-ve-kardeslik-mesaji-verdiler-4887666",
     "https://www.ekonomim.com/finans/haberler/ceyrek-gram-ve-yarim-altin-fiyatlari-bugun-ne-kadar-1-ocak-2027-guncel-altin-satis-fiyatlari-haberi-941023",
-    "https://www.cnnturk.com/video/turkiye/bakan-bak-gazze-yuruyusunde-cnn-turke-konustu-zalimin-karsisindayiz-3519372"
+    "https://www.cnnturk.com/video/turkiye/bakan-bak-gazze-yuruyusunde-cnn-turke-konustu-zalimin-karsisindayiz-3519372",
+    "https://www.yenisafak.com/ekonomi/akaryakit-fiyatlarinda-cifte-indirim-tam-4-tl-birden-dusecek-4887686"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Dünya",
-      "title": "İhracat arttı, ithalat hızlandı: Dış ticaret açığında yüzde 30,1’lik artış",
-      "sum": "TÜİK verilerine göre kasım ayında ihracat yıllık bazda yüzde 9,1 artarak 24 milyar 565 milyon dolara, ithalat ise yüzde 14,6 artarak 34 milyar 986 milyon dolara yükseldi. Dış ticaret açığı yüzde 30,1 artışla 10 milyar 421 milyon dolar oldu.",
-      "d": "2026-12-31"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "CNN Türk",
@@ -645,6 +638,14 @@
       "title": "Bakan Bak, Gazze yürüyüşünde CNN TÜRK'e konuştu: Zalimin karşısındayız",
       "sum": "Gençlik ve Spor Bakanı Osman Aşkın Bak, Galata Köprüsü'nde düzenlenen Gazze yürüyüşünde CNN TÜRK'e konuştu. \"Soykırıma karşı dik durmak önemli. Biz millet olarak tarihin doğru tarafında durduk. Zalimin karşısındayız\" dedi.",
       "d": "2027-01-01"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "İddia: Motorinde 1,80 TL indirim yapılırken otogaz fiyatlarında 4 TL indirim bekleniyor",
+      "title_orig": "Akaryakıt fiyatlarında çifte indirim: Tam 4 TL birden düşecek",
+      "sum": "1 Ocak 2027 itibarıyla motorin litre fiyatında 1,80 TL'lik indirim yapıldı. İndirim oranları ve güncel tarifeler şehirlere ve dağıtım şirketlerine göre küçük değişiklikler gösterebiliyor.",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -734,24 +735,24 @@
     },
     "2027-01-01": {
       "reels": 2,
-      "posts": 2,
+      "posts": 3,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2027-01-01T10:01:17.825584+03:00",
+  "last_post_iso": "2027-01-01T10:31:33.350180+03:00",
   "last_breaking_iso": "2027-01-01T00:06:09.694388+03:00",
-  "last_source": "CNN Türk",
-  "last_category": "GÜNDEM",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "breaking_pulse",
+  "last_music_style": "night_news",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -856,7 +857,7 @@
     "breaking-12": 1798718516.7080142,
     "breaking-14": 1798725714.5055337,
     "1715": 1798737379.577221,
-    "0730": 1798702406.4819393,
+    "0730": 1798788693.3575568,
     "0900": 1798707716.5239882,
     "1840": 1798742477.5788407,
     "breaking-11": 1798630087.165866,
@@ -864,14 +865,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798614722.0,
-        "feed"
-      ],
-      [
-        1798616406.9,
-        "feed"
-      ],
       [
         1798618107.7,
         "story"
@@ -1151,6 +1144,10 @@
       [
         1798787349.0,
         "feed"
+      ],
+      [
+        1798789355.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1183,10 +1180,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798702801.4,
-        "pi̇yasalar açiliş özeti̇"
-      ],
       [
         1798704450.6,
         "trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı"
@@ -1258,16 +1251,20 @@
       [
         1798787349.0,
         "2027 resmi tatil takvimi. i̇zin planı için kaydet."
+      ],
+      [
+        1798789355.2,
+        "i̇ddia: motorinde 1,80 tl indirim yapılırken otogaz fiyatlarında 4 tl indirim bekleniyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1287,13 +1284,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "İddia: iPhone Air 2’nin satış beklentisi düşük",
-      "s": "Apple'ın önündeki bahar aylarında standart iPhone 18 ile birlikte iPhone Air 2 modelini resmen tanıtması bekleniyor. Sızıntı kaynağı Fixed Focus Digital'ın aktardığına göre Apple'ın eylül 2027'ye kadar uzanan sevkiyat planında standart iPho",
-      "c": "TEKNOLOJİ",
-      "src": "CNN Türk"
-    },
     {
       "d": "2026-12-30",
       "t": "16 yaşındaki Erzurumlu lise öğrencisi ayda 10 bin dolar kazanıyor: 175 ülkeye sattı",
@@ -1636,6 +1626,13 @@
       "s": "Gençlik ve Spor Bakanı Osman Aşkın Bak, Galata Köprüsü'nde düzenlenen Gazze yürüyüşünde CNN TÜRK'e konuştu. \"Soykırıma karşı dik durmak önemli. Biz millet olarak tarihin doğru tarafında durduk. Zalimin karşısındayız\" dedi.",
       "c": "GÜNDEM",
       "src": "CNN Türk"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "İddia: Motorinde 1,80 TL indirim yapılırken otogaz fiyatlarında 4 TL indirim bekleniyor",
+      "s": "1 Ocak 2027 itibarıyla motorin litre fiyatında 1,80 TL'lik indirim yapıldı. İndirim oranları ve güncel tarifeler şehirlere ve dağıtım şirketlerine göre küçük değişiklikler gösterebiliyor.",
+      "c": "EKONOMİ",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1691,7 +1688,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 32,
+      "publish": 37,
       "other": 9
     }
   },
@@ -1925,8 +1922,8 @@
     "2027-01-01": {
       "s:NTV": 1,
       "g:ana akım": 2,
-      "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1,
+      "s:Yeni Şafak": 2,
+      "g:hükümete yakın": 2,
       "s:CNN Türk": 1
     }
   },
@@ -3130,7 +3127,7 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 6
+        "onay": 7
       }
     },
     "yayinlar": [
@@ -3163,6 +3160,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "2027 resmi tatil takvimi. İzin planı için kaydet."
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "İddia: Motorinde 1,80 TL indirim yapılırken otogaz fiyatlarında 4 TL indirim bekleniyor"
       }
     ],
     "listeler": [],
@@ -3313,14 +3315,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798614750.6,
-        "ok"
-      ],
-      [
-        1798616422.5,
-        "ok"
-      ],
-      [
         1798619943.7,
         "ok"
       ],
@@ -3438,6 +3432,10 @@
       ],
       [
         1798787355.9,
+        "ok"
+      ],
+      [
+        1798789368.3,
         "ok"
       ]
     ],
