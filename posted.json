@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.yenisafak.com/dunya/turkiyenin-de-yer-aldigi-r4e4-ulkelerinden-ortak-bildiri-israil-ve-husilere-uyari-4884007",
     "https://www.bloomberght.com/fransa-nin-kamu-borcu-rekor-kirdi-3798296",
     "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husiler-suudi-arabistanin-cazan-bolgesindeki-elektrik-dagitim-istasyonunu-hedef-aldi/4164199",
     "https://www.sozcu.com.tr/ekonomist-ozel-den-altin-ve-dolar-uyarisi-iki-kritik-senaryoya-dikkat-cekti-p390873",
@@ -499,16 +498,10 @@
     "https://www.ntv.com.tr/dunya/galeri-ateskese-ragmen-saldirilar-devam-etti-gazzede-sadece-bu-hafta-11-kisi-oldu-eisenkot-tehdit-etti-1758214",
     "https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-941034",
     "https://www.cnnturk.com/dunya/trumptan-soguk-savas-doneminden-kalma-yasaya-imza-kuba-vurgusu-dikkat-cekti-3519489",
-    "https://www.sozcu.com.tr/yapay-zeka-saldiriya-gecti-5-eyalette-acil-durum-ilan-edildi-p395376"
+    "https://www.sozcu.com.tr/yapay-zeka-saldiriya-gecti-5-eyalette-acil-durum-ilan-edildi-p395376",
+    "https://www.ekonomim.com/ekonomi/evini-satan-ve-kiraya-verenler-dikkat-2027de-vergi-istisnalari-degisti-haberi-941037"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Dünya",
-      "title": "MSB: S400'lerin gönderildiği ülke açıklanmayacak",
-      "sum": "Milli Savunma Bakanlığı, Türkiye'deki S-400 hava ve füze savunma sistemlerinin gönderildiğini ancak güvenlik hassasiyetleri nedeniyle hangi ülkeye devredildiğinin açıklanmayacağını bildirdi. Bakanlık, yaptırımların kaldırılması ve F-35 teda",
-      "d": "2026-12-31"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -646,6 +639,13 @@
       "title": "Yapay zeka saldırıya geçti: 5 eyalette acil durum ilan edildi",
       "sum": "ABD'de aralık ayında artan yapay zeka destekli siber saldırılar nedeniyle Maryland, Missouri, Kansas, Wyoming ve son olarak Virginia eyaletlerinde acil durum ilan edildi. Virginia Valisi Abigail Spanberger, eyalet kurumlarını hedef alan sal",
       "d": "2027-01-01"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Evini satan ve kiraya verenler dikkat: 2027'de vergi istisnaları değişti",
+      "sum": "Resmi Gazete'de yayımlanan yeni tebliğle ev sahipleri ve gayrimenkul yatırımcılarını ilgilendiren 2027 yılı vergi istisnaları artırıldı. Buna göre konut kira gelirlerinde istisna tutarı 74 bin liraya, gayrimenkul satışlarından elde edilen d",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -736,21 +736,21 @@
     "2027-01-01": {
       "reels": 2,
       "posts": 3,
-      "stories": 2,
+      "stories": 3,
       "breaking": 2
     }
   },
   "last_post_iso": "2027-01-01T10:31:33.350180+03:00",
   "last_breaking_iso": "2027-01-01T11:01:48.541332+03:00",
-  "last_source": "Sözcü",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -841,7 +841,7 @@
     "0700": 1798786878.4601078,
     "1700": 1798736562.7540977,
     "1745": 1798739153.356843,
-    "0815": 1798705073.6646056,
+    "0815": 1798791375.561463,
     "breaking-18": 1798740114.9449763,
     "0830": 1798705866.5842483,
     "1815": 1798740983.5913594,
@@ -865,10 +865,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798618107.7,
-        "story"
-      ],
       [
         1798619135.0,
         "story"
@@ -1152,6 +1148,10 @@
       [
         1798790697.4,
         "story"
+      ],
+      [
+        1798791906.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1288,13 +1288,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "TDK açıkladı: 2026 yılının kelimesi 'gerçeklik' seçildi",
-      "s": "TDK ve Ankara Üniversitesi iş birliğiyle düzenlenen halk oylamasında “erdem”, “güven”, “merhamet” ve “umut” kelimelerini geride bırakan “gerçeklik”, 2026 yılının kelimesi seçildi.",
-      "c": "DÜNYA",
-      "src": "Euronews Türkçe"
-    },
     {
       "d": "2026-12-30",
       "t": "İBB yöneticisi Erhan Karaal’ın kaçırılması davasında 9 sanık tahliye edildi",
@@ -1637,6 +1630,13 @@
       "s": "ABD'de aralık ayında artan yapay zeka destekli siber saldırılar nedeniyle Maryland, Missouri, Kansas, Wyoming ve son olarak Virginia eyaletlerinde acil durum ilan edildi. Virginia Valisi Abigail Spanberger, eyalet kurumlarını hedef alan sal",
       "c": "GÜNDEM",
       "src": "Sözcü"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Evini satan ve kiraya verenler dikkat: 2027'de vergi istisnaları değişti",
+      "s": "Resmi Gazete'de yayımlanan yeni tebliğle ev sahipleri ve gayrimenkul yatırımcılarını ilgilendiren 2027 yılı vergi istisnaları artırıldı. Buna göre konut kira gelirlerinde istisna tutarı 74 bin liraya, gayrimenkul satışlarından elde edilen d",
+      "c": "EKONOMİ",
+      "src": "Ekonomim"
     }
   ],
   "meta_api_calls": {
@@ -1692,7 +1692,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 42,
+      "publish": 45,
       "other": 10
     }
   },
@@ -1930,7 +1930,9 @@
       "g:hükümete yakın": 2,
       "s:CNN Türk": 1,
       "s:Sözcü": 1,
-      "g:muhalif": 1
+      "g:muhalif": 1,
+      "s:Ekonomim": 1,
+      "g:ekonomi": 1
     }
   },
   "video_specials": {
@@ -3133,8 +3135,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 8,
-        "ikinci": 1
+        "onay": 9,
+        "ikinci": 2
       }
     },
     "yayinlar": [
@@ -3177,6 +3179,11 @@
         "gun": "2027-01-01",
         "grup": "story",
         "baslik": "Yapay zeka saldırıya geçti: 5 eyalette acil durum ilan edildi"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "story",
+        "baslik": "Evini satan ve kiraya verenler dikkat: 2027'de vergi istisnaları değişti"
       }
     ],
     "listeler": [],
