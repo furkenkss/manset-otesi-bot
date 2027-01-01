@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.trthaber.com/haber/dunya/ingiltere-disisleri-bakani-iranla-savasin-2027nin-basinda-sona-ermesi-gerekiyor-967103.html",
-    "https://www.yenisafak.com/gundem/piyasa-degeri-115-milyon-lira-kacak-kozmetik-urun-ele-gecirildi-4883985",
     "https://www.ekonomim.com/sirketler/fitch-vestelin-kredi-notunu-yukseltti-haberi-938476",
     "https://medyascope.tv/2026/12/18/tayfun-kahraman-hakkindaki-aym-kararlarina-ragmen-savcilik-infazin-devamini-istedi/",
     "https://www.ekonomim.com/gundem/milli-savunma-bakani-gulerden-s-400-aciklamasi-haberi-938480",
@@ -499,16 +497,11 @@
     "https://www.ntv.com.tr/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-1758190",
     "https://www.ntv.com.tr/dunya/trump-73-yillik-soguk-savas-yasasini-geri-getirdi-1758199",
     "https://www.trthaber.com/haber/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi-968715.html",
-    "https://www.aa.com.tr/tr/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi/4177622"
+    "https://www.aa.com.tr/tr/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi/4177622",
+    "https://www.dunya.com/ekonomi/emekliye-ek-zamda-kritik-tarih-belli-oldu-teklif-meclise-geliyor-haberi-852815",
+    "https://www.yenisafak.com/video/gundem/sarayburnu-fatihleri-yeni-yili-denizde-karsiladi-baris-ve-kardeslik-mesaji-verdiler-4887666"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "TRT Haber",
-      "title": "Trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı",
-      "sum": "ABD Başkanı Donald Trump, savaş, ölüm ve benzeri olaylar üzerine tahmine dayalı bahis oynanmasını yasaklayan yasayı imzaladı. Demokrat Senatör Adam Schiff'in sunduğu yasa tasarısı 19 Kasım'da Senato'da, 21 Aralık'ta da Temsilciler Meclisi'n",
-      "d": "2026-12-31"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -645,6 +638,13 @@
       "title": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
       "sum": "ABD'nin Virginia eyaletinde, kamu kurumlarını hedef alan artan siber tehditler ve saldırılar nedeniyle olağanüstü hal ilan edildi. Vali Abigail Spanberger, bu durumun kaynakların hızla seferber edilmesini ve savunmanın güçlendirilmesini sağ",
       "d": "2026-12-31"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "Sarayburnu Fatihleri yeni yılı denizde karşıladı: Barış ve kardeşlik mesajı verdiler",
+      "sum": "İstanbul'da Sarayburnu Fatihleri olarak bilinen grup, soğuk havaya rağmen 2027 yılını Sarayburnu Sahili'nde denize girerek karşıladı. Yaşları 50 ile 60 arasında değişen yüzücüler, yeni yılın ilk dakikalarında dünyada barış ve kardeşlik çağr",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -733,25 +733,25 @@
       "originals": 1
     },
     "2027-01-01": {
-      "reels": 0,
+      "reels": 1,
       "posts": 1,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2026-12-31T23:46:33.463373+03:00",
+  "last_post_iso": "2027-01-01T08:31:03.570585+03:00",
   "last_breaking_iso": "2027-01-01T00:06:09.694388+03:00",
-  "last_source": "NTV",
-  "last_category": "DÜNYA",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
-  "last_music_style": "breaking_pulse",
+  "last_music_style": "morning_bright",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -829,7 +829,7 @@
     "1145": 1798717578.5505636,
     "0437": 1798778267.2912679,
     "1300": 1798748599.1765015,
-    "0530": 1798695058.3196692,
+    "0530": 1798781464.2144215,
     "1330": 1798723932.188245,
     "1345": 1798724747.9333835,
     "1415": 1798726607.623036,
@@ -864,10 +864,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798609173.6,
-        "feed"
-      ],
       [
         1798610722.9,
         "story"
@@ -1155,6 +1151,10 @@
       [
         1798778981.2,
         "story"
+      ],
+      [
+        1798782235.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1165,8 +1165,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798776112.4,
-      "usage": 36,
+      "ts": 1798781463.6,
+      "usage": 34,
       "total": 100
     },
     "feed_pauses": [
@@ -1187,10 +1187,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798695735.2,
-        "bakan gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak"
-      ],
       [
         1798698275.4,
         "telefon gece şarjda kalırsa pil bozulur mu?"
@@ -1262,16 +1258,20 @@
       [
         1798778832.8,
         "01.01.2027"
+      ],
+      [
+        1798782235.5,
+        "sarayburnu fatihleri yeni yılı denizde karşıladı: barış ve kardeşlik mesajı verdiler"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1291,13 +1291,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Borsa İstanbul’da yılbaşı nedeniyle takas tarihleri değişti",
-      "s": "Borsa İstanbul'da yılbaşı tatili dolayısıyla 1 Ocak'ta işlem yapılmayacak. Pay piyasalarında bugün gerçekleştirilen işlemlerin takası 4 Ocak Pazartesi, yarınki işlemlerin takası ise 5 Ocak Salı günü gerçekleştirilecek.",
-      "c": "EKONOMİ",
-      "src": "Dünya"
-    },
     {
       "d": "2026-12-30",
       "t": "Arap Birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi",
@@ -1640,6 +1633,13 @@
       "s": "ABD'nin Virginia eyaletinde, kamu kurumlarını hedef alan artan siber tehditler ve saldırılar nedeniyle olağanüstü hal ilan edildi. Vali Abigail Spanberger, bu durumun kaynakların hızla seferber edilmesini ve savunmanın güçlendirilmesini sağ",
       "c": "DÜNYA",
       "src": "NTV"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Sarayburnu Fatihleri yeni yılı denizde karşıladı: Barış ve kardeşlik mesajı verdiler",
+      "s": "İstanbul'da Sarayburnu Fatihleri olarak bilinen grup, soğuk havaya rağmen 2027 yılını Sarayburnu Sahili'nde denize girerek karşıladı. Yaşları 50 ile 60 arasında değişen yüzücüler, yeni yılın ilk dakikalarında dünyada barış ve kardeşlik çağr",
+      "c": "GÜNDEM",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1695,8 +1695,8 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 17,
-      "other": 7
+      "publish": 22,
+      "other": 8
     }
   },
   "original_content": {
@@ -1928,13 +1928,12 @@
     },
     "2027-01-01": {
       "s:NTV": 1,
-      "g:ana akım": 1
+      "g:ana akım": 1,
+      "s:Yeni Şafak": 1,
+      "g:hükümete yakın": 1
     }
   },
   "video_specials": {
-    "2026-12-25": [
-      "day_list"
-    ],
     "2026-12-26": [
       "day_list"
     ],
@@ -1954,7 +1953,8 @@
     ],
     "2026-12-31": [
       "day_list"
-    ]
+    ],
+    "2027-01-01": []
   },
   "video_quakes_done": [
     "afad:738308",
@@ -3133,7 +3133,7 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 3
+        "onay": 4
       }
     },
     "yayinlar": [
@@ -3151,6 +3151,11 @@
         "gun": "2027-01-01",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "Sarayburnu Fatihleri yeni yılı denizde karşıladı: Barış ve kardeşlik mesajı verdiler"
       }
     ],
     "listeler": [],
@@ -3306,10 +3311,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798609190.7,
-        "ok"
-      ],
-      [
         1798612192.2,
         "ok"
       ],
@@ -3428,27 +3429,31 @@
       [
         1798778986.0,
         "ok"
+      ],
+      [
+        1798782254.5,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
     "channel": "6b2f8ef301be4a856c055062",
     "handle": "mansetotesitr",
     "analiz": {
-      "date": "2026-12-31",
-      "notes": "1. Metne doğrudan haberin öznesi ve en kritik verisiyle başlayın; giriş cümlesi okurun arama niyetini (Resmi Gazete, güncel fiyat, resmi duyuru) ilk saniyede karşılamalıdır.\n\n2. Cümleleri kısa tutun; tek bir tweet içinde sadece tek bir ana gelişmeye odaklanın, yan bilgileri veya teknik detayları ikinci cümleye saklayın.\n\n3. Okurun günlük yaşamına doğrudan dokunan \"cebini, ulaşımını ve çalışma hayatını\" etkileyen somut verileri (fiyat, karar, uyarı) ön plana çıkarın; soyut analizlerden kaçının.\n\n4. Bilgiyi yalın bir dille aktarın; \"oldu, açıklandı, belirlendi\" gibi net fiiller kullanın, yorum veya süslü ifadelerden arındırılmış bir raporlama dili benimseyin.",
+      "date": "2027-01-01",
+      "notes": "1. Metne doğrudan haberin öznesi veya okurun cebine/hayatına dokunan en somut sonuçla başlayın; giriş cümlesini dolaylı anlatımlardan arındırın.\n\n2. Cümleleri tek bir ana fikre odaklayın ve 280 karakter sınırını zorlamadan, okurun tek bakışta anlayabileceği netlikte (maksimum 2 cümle) tutun.\n\n3. Okurun günlük yaşamını doğrudan etkileyen (fiyat, vergi, kredi, yasal düzenleme) verileri, \"ne değişti?\" sorusunun cevabını en başa koyarak öne çıkarın.\n\n4. Okurun bugün en çok aradığı konu başlıkları ile haberin içeriği arasında doğrudan bir bağ kurun; teknik detaydan ziyade, bilginin okur için taşıdığı \"faydayı\" vurgulayın.",
       "trends": [
-        "2027 altın tahminleri (200+)",
-        "resmi gazete bugün (500+)",
-        "talisca (200+)",
-        "tv8 (200+)",
-        "resmi gazete (2000+)",
-        "florian thauvin (200+)",
-        "euroleague puan durumu (2000+)",
-        "new year's eve (1000+)",
-        "premier lig (5000+)",
-        "إيبسويتش تاون ضد تشيلسي (100+)"
+        "engelli araç yeni düzenleme resmi gazete (2000+)",
+        "hisse (100+)",
+        "habertürk (200+)",
+        "petrol (200+)",
+        "thunder - heat (100+)",
+        "namaz vakitleri (5000+)",
+        "izmir namaz (100+)",
+        "galata köprüsü (2000+)",
+        "müge anlı (1000+)",
+        "kandilli (5000+)"
       ],
-      "measured": 14
+      "measured": 19
     }
   },
   "son_basvuru": {
