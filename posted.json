@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.cnnturk.com/dunya/fransada-sular-durulmuyor-sari-yelekliler-yeniden-sokaklarda-370-gozalti-3509354",
     "https://www.sozcu.com.tr/abd-li-meclis-uyesinden-cok-konusulacak-iddia-israil-lobisi-30-milyon-dolar-harcadi-p392066",
     "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html",
     "https://www.yenisafak.com/video/gundem/vanda-57lik-deprem-sonrasi-vatandaslar-kendini-disari-atti-o-anlar-kamerada-4884277",
@@ -499,16 +498,10 @@
     "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-benzine-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-ocak-2027-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569723",
     "https://www.cumhuriyet.com.tr/ekonomi/kredi-karti-kullanan-milyonlari-ilgilendiriyor-yeni-faiz-dilimleri-yururluge-girdi-2569818",
     "https://www.donanimhaber.com/iphone-18-in-render-videosu-ortaya-cikti-kamera-tasarimi-degisiy--214923",
-    "https://shiftdelete.net/galaxy-s27-pro-ultra-maketleri-kamera-adasi-s-pen"
+    "https://shiftdelete.net/galaxy-s27-pro-ultra-maketleri-kamera-adasi-s-pen",
+    "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "ShiftDelete",
-      "title": "2027 MTV tutarları belli oldu",
-      "sum": "Vergi yeniden değerleme oranı olan yüzde 27,83 kadar arttı. Elektrikli otomobillerde tutarın yüzde 25'i uygulanıyor, ilk taksit ocak ayında ödenecek.",
-      "d": "2027-01-01"
-    },
     {
       "category": "GÜNDEM",
       "source": "CNN Türk",
@@ -649,6 +642,13 @@
       "title_orig": "Galaxy S27 Pro ve Ultra maketleri ortaya çıktı",
       "sum": "Beyaz renkli Galaxy S27 Ultra ve siyah renkli Galaxy S27 Pro maketleri ortaya çıktı. Maketler, Samsung'un yeni tasarım çizgisini ve arka yüzü boydan boya kaplayan kamera adasını gösteriyor.",
       "d": "2027-01-01"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Anadolu Ajansı",
+      "title": "Tarım ve Orman Bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama",
+      "sum": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliğinin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye yol açmasının beklenmediğini bildirdi.",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -737,23 +737,23 @@
       "originals": 1
     },
     "2027-01-01": {
-      "reels": 9,
+      "reels": 10,
       "posts": 7,
       "stories": 10,
       "breaking": 4
     }
   },
-  "last_post_iso": "2027-01-01T19:31:04.661469+03:00",
+  "last_post_iso": "2027-01-01T20:46:21.162047+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "ShiftDelete",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Anadolu Ajansı",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "DÜNYA",
     "GÜNDEM",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "EKONOMİ"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -843,7 +843,7 @@
     "1630": 1798821064.6740866,
     "0700": 1798786878.4601078,
     "1700": 1798822919.1066284,
-    "1745": 1798739153.356843,
+    "1745": 1798825581.1683779,
     "0815": 1798791375.561463,
     "breaking-18": 1798740114.9449763,
     "0830": 1798792264.610889,
@@ -867,10 +867,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798653184.8,
-        "feed"
-      ],
       [
         1798654502.2,
         "feed"
@@ -1162,6 +1158,10 @@
       [
         1798823477.0,
         "story"
+      ],
+      [
+        1798826208.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1194,14 +1194,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798737704.6,
-        "pi̇yasalar kapaniş özeti̇"
-      ],
-      [
-        1798739442.6,
-        "yarın ne var? 1 ocak cuma"
-      ],
       [
         1798744387.2,
         "yeni hat vergisi 2027'de 890 tl oldu"
@@ -1277,16 +1269,20 @@
       [
         1798821636.2,
         "1. 2027 yılı günlük yemek bedeli vergi istisnası 418 tl oldu. yol istisnası ise 200 tl'ye yükseltildi."
+      ],
+      [
+        1798826208.7,
+        "tarım ve orman bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1306,13 +1302,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik saldırılarını sürdürdü",
-      "s": "İsrail ordusu, ateşkese rağmen Lübnan'ın güneyindeki Zıbkin beldesinde boş bir eve hava saldırısı düzenledi. İsrail Ordu Sözcüsü Ella Waweya, saldırının Hizbullah'a ait bir yer altı tünelini hedef aldığını öne sürdü. İsrail ordusu ayrıca ak",
-      "c": "DÜNYA",
-      "src": "TRT Haber"
-    },
     {
       "d": "2026-12-31",
       "t": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
@@ -1655,6 +1644,13 @@
       "s": "Beyaz renkli Galaxy S27 Ultra ve siyah renkli Galaxy S27 Pro maketleri ortaya çıktı. Maketler, Samsung'un yeni tasarım çizgisini ve arka yüzü boydan boya kaplayan kamera adasını gösteriyor.",
       "c": "TEKNOLOJİ",
       "src": "ShiftDelete"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Tarım ve Orman Bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama",
+      "s": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliğinin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye yol açmasının beklenmediğini bildirdi.",
+      "c": "EKONOMİ",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1710,7 +1706,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 146,
+      "publish": 150,
       "other": 20
     }
   },
@@ -1952,12 +1948,12 @@
       "s:Ekonomim": 2,
       "g:ekonomi": 5,
       "s:TRT Haber": 2,
-      "g:kamu": 4,
+      "g:kamu": 5,
       "s:ShiftDelete": 2,
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
       "s:Dünya": 3,
-      "s:Anadolu Ajansı": 2,
+      "s:Anadolu Ajansı": 3,
       "s:Medyascope": 1,
       "s:Diken": 1,
       "s:Sabah": 1
@@ -3100,6 +3096,26 @@
       "author": "cskkkk",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-01T17:56:55Z",
+      "context": "Tarım ve Orman Bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama",
+      "provider": "pixabay",
+      "id": "190144",
+      "page_url": "https://pixabay.com/videos/id-190144/",
+      "author": "Danganhfoto",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-01T17:56:55Z",
+      "context": "Tarım ve Orman Bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama",
+      "provider": "pixabay",
+      "id": "66635",
+      "page_url": "https://pixabay.com/videos/id-66635/",
+      "author": "Engin_Akyurt",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -3212,7 +3228,9 @@
     "pixabay:72025",
     "pixabay:14419",
     "pixabay:156360",
-    "pixabay:143565"
+    "pixabay:143565",
+    "pixabay:190144",
+    "pixabay:66635"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3295,8 +3313,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 30,
-        "ikinci": 26,
+        "onay": 31,
+        "ikinci": 27,
         "engel": 3
       }
     },
@@ -3450,6 +3468,11 @@
         "gun": "2027-01-01",
         "grup": "story",
         "baslik": "İddia: Galaxy S27 Pro ve Ultra maketleri ortaya çıktı"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "Tarım ve Orman Bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama"
       }
     ],
     "listeler": [],
@@ -3605,10 +3628,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798653191.2,
-        "ok"
-      ],
-      [
         1798668438.7,
         "ok"
       ],
@@ -3730,6 +3749,10 @@
       ],
       [
         1798818209.5,
+        "ok"
+      ],
+      [
+        1798826224.1,
         "ok"
       ]
     ],
