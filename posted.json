@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.dunya.com/ekonomi/iraktan-abdli-petrol-devlerine-cazip-teklif-hedef-gunluk-10-milyon-varil-haberi-851579",
-    "https://www.hurriyet.com.tr/gundem/icisleri-bakanligindan-deprem-bolgesinde-tamamlanan-yollara-iliskin-paylasim-vatandaslarimizin-guvenli-yuvalarina-erisimini-sagliyoruz-43420269",
     "https://www.hurriyet.com.tr/dunya/nato-yetkilisinden-uye-ulkelerdeki-sirketlere-savas-uyarisi-hazirlikli-olun-43420276",
     "https://www.diken.com.tr/israil-bati-seriada-bir-haftada-230u-askin-filistinliyi-gozaltina-aldi/?utm_source=rss&utm_medium=rss&utm_campaign=israil-bati-seriada-bir-haftada-230u-askin-filistinliyi-gozaltina-aldi",
     "https://www.cnnturk.com/dunya/fransada-sular-durulmuyor-sari-yelekliler-yeniden-sokaklarda-370-gozalti-3509354",
@@ -499,23 +497,11 @@
     "https://www.sozcu.com.tr/yeni-yila-karanlikta-girdiler-avrupa-nin-gobeginde-52-bin-ev-elektriksiz-kaldi-p395509",
     "https://www.trthaber.com/haber/turkiye/ilkokul-ogrencilerinin-kaan-sevinci-968794.html",
     "https://www.aa.com.tr/tr/dunya/abd-ordusu-irana-karsi-abluka-dahil-gorevlerde-20den-fazla-gemisinin-oldugunu-acikladi/4178152",
-    "https://www.sabah.com.tr/gundem/2027/01/01/canli-turkiye-gazze-icin-tek-yurek-merhametin-kalbi-istanbulda-atiyor"
+    "https://www.sabah.com.tr/gundem/2027/01/01/canli-turkiye-gazze-icin-tek-yurek-merhametin-kalbi-istanbulda-atiyor",
+    "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-benzine-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-ocak-2027-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569723",
+    "https://www.cumhuriyet.com.tr/ekonomi/kredi-karti-kullanan-milyonlari-ilgilendiriyor-yeni-faiz-dilimleri-yururluge-girdi-2569818"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sözcü",
-      "title": "Yapay zeka saldırıya geçti: 5 eyalette acil durum ilan edildi",
-      "sum": "ABD'de aralık ayında artan yapay zeka destekli siber saldırılar nedeniyle Maryland, Missouri, Kansas, Wyoming ve son olarak Virginia eyaletlerinde acil durum ilan edildi. Virginia Valisi Abigail Spanberger, eyalet kurumlarını hedef alan sal",
-      "d": "2027-01-01"
-    },
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Evini satan ve kiraya verenler dikkat: 2027'de vergi istisnaları değişti",
-      "sum": "Resmi Gazete'de yayımlanan yeni tebliğle ev sahipleri ve gayrimenkul yatırımcılarını ilgilendiren 2027 yılı vergi istisnaları artırıldı. Buna göre konut kira gelirlerinde istisna tutarı 74 bin liraya, gayrimenkul satışlarından elde edilen d",
-      "d": "2027-01-01"
-    },
     {
       "category": "GÜNDEM",
       "source": "TRT Haber",
@@ -646,6 +632,22 @@
       "title": "Merhametin kalbi İstanbul'da attı",
       "sum": "Türkiye Gençlik Vakfı öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında Filistin'deki katliamın durdurulması amacıyla Galata Köprüsü'nde yürüyüş düzenlendi. Sabah namazı için Ayasofya, Sultanahmet, Fatih, Süleymaniye ve",
       "d": "2027-01-01"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Cumhuriyet",
+      "title": "Motorine 1 lira 60 kuruş indirim, benzine 10 kuruş zam yapıldı",
+      "sum": "Motorinin litre fiyatına 1 lira 60 kuruş indirim yapılırken benzine 10 kuruş zam geldi. LPG fiyatlarında ise değişiklik yaşanmadı. 1 Ocak 2027 Cuma günü itibarıyla İstanbul, Ankara ve İzmir'deki güncel akaryakıt litre fiyatları belirlendi.",
+      "d": "2027-01-01",
+      "seri": true
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Cumhuriyet",
+      "title": "Kredi kartı faiz dilimleri ile EFT, FAST ve havale ücretleri değişti ve borç yapılandırma süresi açıklandı",
+      "sum": "1 Ocak 2027 itibarıyla kredi kartı azami faiz oranlarının belirlenmesindeki dönem borcu sınırları değiştirildi; 30 bin liralık alt sınır 40 bin liraya, 180 bin liralık üst sınır ise 200 bin liraya yükseltildi. EFT, FAST ve havale işlemlerin",
+      "d": "2027-01-01",
+      "seri": true
     }
   ],
   "daily_counts": {
@@ -734,13 +736,13 @@
       "originals": 1
     },
     "2027-01-01": {
-      "reels": 8,
+      "reels": 9,
       "posts": 7,
       "stories": 9,
       "breaking": 4
     }
   },
-  "last_post_iso": "2027-01-01T18:31:38.687624+03:00",
+  "last_post_iso": "2027-01-01T19:31:04.661469+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
   "last_source": "Sabah",
   "last_category": "GÜNDEM",
@@ -837,7 +839,7 @@
     "1500": 1798815757.8865974,
     "1545": 1798818399.3277416,
     "breaking-16": 1798819334.5561597,
-    "1630": 1798734663.343586,
+    "1630": 1798821064.6740866,
     "0700": 1798786878.4601078,
     "1700": 1798736562.7540977,
     "1745": 1798739153.356843,
@@ -864,10 +866,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798648708.4,
-        "feed"
-      ],
       [
         1798650744.4,
         "story"
@@ -1159,6 +1157,10 @@
       [
         1798818906.6,
         "story"
+      ],
+      [
+        1798821636.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1191,10 +1193,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798735002.0,
-        "1. tarımda 130 milyon liraya kadar sıfır faizli kredi imkanı sunuldu. ziraat bankası ve tarım kredi kooperatifleri aracılığıyla hazine destekli kredi verilecek."
-      ],
       [
         1798737704.6,
         "pi̇yasalar kapaniş özeti̇"
@@ -1274,6 +1272,10 @@
       [
         1798818206.7,
         "abd ordusu, i̇ran'a karşı abluka dahil görevlerde 20'den fazla gemisinin olduğunu açıkladı"
+      ],
+      [
+        1798821636.2,
+        "1. 2027 yılı günlük yemek bedeli vergi istisnası 418 tl oldu. yol istisnası ise 200 tl'ye yükseltildi."
       ]
     ],
     "recent_variants": {
@@ -1303,20 +1305,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Rio de Janeiro'da yılbaşı öncesi aşırı sıcaklar elektrik kesintilerine yol açtı",
-      "s": "Brezilya'nın Rio de Janeiro kentinde, aşırı sıcaklar ve şebekedeki aşırı yüklenme nedeniyle Leme ve Copacabana dahil bazı mahallelerde saatler süren elektrik kesintileri yaşandı. Hava sıcaklığının 40 derece civarında seyrettiği kentte, yılb",
-      "c": "DÜNYA",
-      "src": "Euronews Türkçe"
-    },
-    {
-      "d": "2026-12-31",
-      "t": "THY'den Airbus siparişlerinde değişiklik",
-      "s": "Türk Hava Yolları, Airbus'a verdiği 25 adet A350-900 tipi uçak siparişini A350-1000 modeline dönüştürme ve 10 adet A350F tipi uçak için kesin sipariş verme kararı aldı. Şirket ayrıca beş adet A350F tipi uçağın satın alma hakkını kesin sipar",
-      "c": "GÜNDEM",
-      "src": "Bloomberg HT"
-    },
     {
       "d": "2026-12-31",
       "t": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı",
@@ -1652,6 +1640,20 @@
       "s": "Türkiye Gençlik Vakfı öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında Filistin'deki katliamın durdurulması amacıyla Galata Köprüsü'nde yürüyüş düzenlendi. Sabah namazı için Ayasofya, Sultanahmet, Fatih, Süleymaniye ve",
       "c": "GÜNDEM",
       "src": "Sabah"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Motorine 1 lira 60 kuruş indirim, benzine 10 kuruş zam yapıldı",
+      "s": "Motorinin litre fiyatına 1 lira 60 kuruş indirim yapılırken benzine 10 kuruş zam geldi. LPG fiyatlarında ise değişiklik yaşanmadı. 1 Ocak 2027 Cuma günü itibarıyla İstanbul, Ankara ve İzmir'deki güncel akaryakıt litre fiyatları belirlendi.",
+      "c": "EKONOMİ",
+      "src": "Cumhuriyet"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Kredi kartı faiz dilimleri ile EFT, FAST ve havale ücretleri değişti ve borç yapılandırma süresi açıklandı",
+      "s": "1 Ocak 2027 itibarıyla kredi kartı azami faiz oranlarının belirlenmesindeki dönem borcu sınırları değiştirildi; 30 bin liralık alt sınır 40 bin liraya, 180 bin liralık üst sınır ise 200 bin liraya yükseltildi. EFT, FAST ve havale işlemlerin",
+      "c": "EKONOMİ",
+      "src": "Cumhuriyet"
     }
   ],
   "meta_api_calls": {
@@ -1707,7 +1709,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 136,
+      "publish": 143,
       "other": 18
     }
   },
@@ -3292,8 +3294,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 28,
-        "ikinci": 23,
+        "onay": 29,
+        "ikinci": 24,
         "engel": 2
       }
     },
@@ -3437,6 +3439,11 @@
         "gun": "2027-01-01",
         "grup": "story",
         "baslik": "Merhametin kalbi İstanbul'da attı"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "1. 2027 yılı günlük yemek bedeli vergi istisnası 418 TL oldu. Yol istisnası ise 200 TL'ye yükseltildi."
       }
     ],
     "listeler": [],
@@ -3444,14 +3451,11 @@
   },
   "gunluk_seri": {
     "tries": {
-      "2026-12-31": 1
+      "2027-01-01": 1
     },
-    "no": 10,
-    "last": "2026-12-31",
+    "no": 11,
+    "last": "2027-01-01",
     "recent": [
-      "Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak",
-      "TOKİ Kahramanmaraş kura sonuçları isim listesi 2026: Dulkadiroğlu, Onikişubat, Elbistan, Pazarcık, Nurhak, Göksun, Afşin konut belirleme kur",
-      "Yılbaşına günler kala kokina fiyatları arttı: Demeti cep yakıyor",
       "Yeni nesil benzin satışa çıktı: Araçlarda altı ay boyunca denenecek",
       "THY'den KKTC seferlerinde avantajlı bilet kampanyası",
       "Dolar 51,65 TL, son bir haftada yüzde 0,45 arttı",
@@ -3463,7 +3467,10 @@
       "Gelir ve kurum geçici vergisinde eBeyan dönemi başlıyor",
       "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı",
       "TMO, Ocak'ta 3,5 milyon ton hububatı satışa açacak",
-      "İhracat arttı, ithalat hızlandı: Dış ticaret açığında yüzde 30,1’lik artış"
+      "İhracat arttı, ithalat hızlandı: Dış ticaret açığında yüzde 30,1’lik artış",
+      "Yemek ücretinde 2027 tarifesi açıklandı: Günlük tutar 418 TL oldu",
+      "Motorine 1 lira 60 kuruş indirim, benzine 10 kuruş zam yapıldı",
+      "Kredi kartı faiz dilimleri ile EFT, FAST ve havale ücretleri değişti ve borç yapılandırma süresi açıklandı"
     ]
   },
   "facebook_reels": {
@@ -3591,10 +3598,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798648724.5,
-        "ok"
-      ],
       [
         1798653191.2,
         "ok"
