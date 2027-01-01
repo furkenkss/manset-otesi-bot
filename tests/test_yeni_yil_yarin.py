@@ -3,6 +3,8 @@ import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+import os
+os.environ["YARIN_REELS"] = "1"  # akışta kapalı; kod yolu yine denenir
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import yarin  # noqa: E402
 import yeni_yil  # noqa: E402
