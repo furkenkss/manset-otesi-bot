@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husiler-suudi-arabistanin-cazan-bolgesindeki-elektrik-dagitim-istasyonunu-hedef-aldi/4164199",
     "https://www.sozcu.com.tr/ekonomist-ozel-den-altin-ve-dolar-uyarisi-iki-kritik-senaryoya-dikkat-cekti-p390873",
     "https://www.yenisafak.com/video/gundem/bakan-bolattan-made-in-europe-aciklamasi-avrupada-250-bin-istihdam-kaybolabilir-4884033",
     "https://www.milliyet.com.tr/dunya/zelenskiyden-uclu-muzakere-ve-ateskes-aciklamasi-yeni-tur-tatilden-sonra-olabilir-7724622",
@@ -499,16 +498,10 @@
     "https://www.cnnturk.com/dunya/trumptan-soguk-savas-doneminden-kalma-yasaya-imza-kuba-vurgusu-dikkat-cekti-3519489",
     "https://www.sozcu.com.tr/yapay-zeka-saldiriya-gecti-5-eyalette-acil-durum-ilan-edildi-p395376",
     "https://www.ekonomim.com/ekonomi/evini-satan-ve-kiraya-verenler-dikkat-2027de-vergi-istisnalari-degisti-haberi-941037",
-    "https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html"
+    "https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html",
+    "https://shiftdelete.net/2027-mtv-tutarlari-belli-oldu"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Erzurum’daki otobüs faciasından yeni görüntüler: Kaza öncesi akaryakıt istasyonunda mola vermişler",
-      "sum": "Erzurum'un Tortum ilçesinde yoğun kar yağışı ve buzlanma nedeniyle kontrolden çıkarak uçuruma yuvarlanan tur otobüsü kazasında 23 kişi hayatını kaybetti, 25 kişi yaralandı. Yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden otobüsün kaza ",
-      "d": "2026-12-31"
-    },
     {
       "category": "EKONOMİ",
       "source": "Sabah",
@@ -646,6 +639,13 @@
       "title": "Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti",
       "sum": "Tarım ve Orman Bakanlığı'nın düzenlemesiyle gıda etiketlerinde ve menülerde yeni kurallar yürürlüğe girdi. Ambalajlarda tüketiciyi yanıltıcı ifadeler yasaklanırken, aynı ilde üç veya daha fazla şubesi olan işletmelerin menülerinde içerik ve",
       "d": "2027-01-01"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "ShiftDelete",
+      "title": "2027 MTV tutarları belli oldu",
+      "sum": "Vergi yeniden değerleme oranı olan yüzde 27,83 kadar arttı. Elektrikli otomobillerde tutarın yüzde 25'i uygulanıyor, ilk taksit ocak ayında ödenecek.",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -735,22 +735,22 @@
     },
     "2027-01-01": {
       "reels": 3,
-      "posts": 3,
+      "posts": 4,
       "stories": 3,
       "breaking": 2
     }
   },
-  "last_post_iso": "2027-01-01T11:31:04.598382+03:00",
+  "last_post_iso": "2027-01-01T12:02:00.198439+03:00",
   "last_breaking_iso": "2027-01-01T11:01:48.541332+03:00",
-  "last_source": "TRT Haber",
-  "last_category": "GÜNDEM",
+  "last_source": "ShiftDelete",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
     "GÜNDEM",
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -858,17 +858,13 @@
     "breaking-14": 1798725714.5055337,
     "1715": 1798737379.577221,
     "0730": 1798788693.3575568,
-    "0900": 1798707716.5239882,
+    "0900": 1798794120.4838428,
     "1840": 1798742477.5788407,
     "breaking-11": 1798630087.165866,
     "breaking-17": 1798738689.7423742
   },
   "account_guard": {
     "log": [
-      [
-        1798621933.5,
-        "feed"
-      ],
       [
         1798623463.5,
         "story"
@@ -1148,6 +1144,10 @@
       [
         1798792983.0,
         "feed"
+      ],
+      [
+        1798794836.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1158,8 +1158,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798790508.6,
-      "usage": 31,
+      "ts": 1798794120.2,
+      "usage": 30,
       "total": 100
     },
     "feed_pauses": [
@@ -1251,16 +1251,20 @@
       [
         1798792983.0,
         "gıdada yeni dönem başladı: etiketten menüye birçok kural değişti"
+      ],
+      [
+        1798794836.4,
+        "2027 mtv tutarları belli oldu"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1280,13 +1284,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "5 yaşındaki çocuk influenza enfeksiyonu sonrası hayatını kaybetti",
-      "s": "Afyon'un Bolvadin ilçesinde yaşayan 5 yaşındaki anaokulu öğrencisi Ecrin Nur Alaca, yüksek ateş ve boğaz ağrısı şikayetiyle hastaneye kaldırıldı. Durumu ağırlaşınca sevk edildiği Eskişehir Osmangazi Üniversitesi Tıp Fakültesi Hastanesi'nde",
-      "c": "GÜNDEM",
-      "src": "Hürriyet"
-    },
     {
       "d": "2026-12-30",
       "t": "TÜİK Kasım 2026 H-ÜFE'yi açıkladı: Hizmet fiyatları yıllık yüzde 35,11 arttı",
@@ -1629,6 +1626,13 @@
       "s": "Tarım ve Orman Bakanlığı'nın düzenlemesiyle gıda etiketlerinde ve menülerde yeni kurallar yürürlüğe girdi. Ambalajlarda tüketiciyi yanıltıcı ifadeler yasaklanırken, aynı ilde üç veya daha fazla şubesi olan işletmelerin menülerinde içerik ve",
       "c": "GÜNDEM",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "2027 MTV tutarları belli oldu",
+      "s": "Vergi yeniden değerleme oranı olan yüzde 27,83 kadar arttı. Elektrikli otomobillerde tutarın yüzde 25'i uygulanıyor, ilk taksit ocak ayında ödenecek.",
+      "c": "TEKNOLOJİ",
+      "src": "ShiftDelete"
     }
   ],
   "meta_api_calls": {
@@ -1684,8 +1688,8 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 51,
-      "other": 10
+      "publish": 58,
+      "other": 11
     }
   },
   "original_content": {
@@ -1926,7 +1930,8 @@
       "s:Ekonomim": 1,
       "g:ekonomi": 1,
       "s:TRT Haber": 1,
-      "g:kamu": 1
+      "g:kamu": 1,
+      "s:ShiftDelete": 1
     }
   },
   "video_specials": {
@@ -2966,6 +2971,16 @@
       "author": "",
       "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2027-01-01T09:14:05Z",
+      "context": "2027 MTV tutarları belli oldu",
+      "provider": "pixabay",
+      "id": "133699",
+      "page_url": "https://pixabay.com/videos/id-133699/",
+      "author": "blackmarketmusic",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -3068,7 +3083,8 @@
     "pixabay:47222",
     "pixabay:138315",
     "pixabay:2339",
-    "coverr:pouHLJdJQQ"
+    "coverr:pouHLJdJQQ",
+    "pixabay:133699"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3151,8 +3167,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 10,
-        "ikinci": 3
+        "onay": 11,
+        "ikinci": 4
       }
     },
     "yayinlar": [
@@ -3205,6 +3221,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "2027 MTV tutarları belli oldu"
       }
     ],
     "listeler": [],
@@ -3257,6 +3278,10 @@
       [
         1798793027.4,
         "1230082946629615"
+      ],
+      [
+        1798794876.9,
+        "1530372952517558"
       ]
     ]
   },
@@ -3350,10 +3375,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798621979.8,
-        "ok"
-      ],
       [
         1798624546.5,
         "ok"
@@ -3472,6 +3493,10 @@
       ],
       [
         1798793035.4,
+        "ok"
+      ],
+      [
+        1798794884.6,
         "ok"
       ]
     ],
