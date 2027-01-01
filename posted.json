@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.ekonomim.com/dunya/japonyada-74luk-deprem-8-buyuklugunde-deprem-olasiligini-10la-carpti-haberi-938627",
     "https://www.yenisafak.com/gundem/seccade-yakma-goruntulerini-paylasmisti-alcakca-saldiriya-mahkemeden-30-saatlik-egitim-karari-4884208",
     "https://www.milliyet.com.tr/dunya/trumpin-eisenkot-plani-israil-basini-yazdi-masada-iran-var-7725100",
     "https://www.hurriyet.com.tr/gundem/istanbulda-sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-43420232",
@@ -499,16 +498,10 @@
     "https://www.dunya.com/gundem/canakkalede-firtina-engeli-yarin-yapilacak-8-feribot-seferi-iptal-edildi-haberi-852857",
     "https://medyascope.tv/2027/01/01/yemek-ucretinde-2027-tarifesi-aciklandi-gunluk-tutar-418-tl-oldu/",
     "https://www.dunya.com/ekonomi/mehmet-simsek-siraladi-iste-ekonomide-2027nin-yol-haritasi-haberi-852859",
-    "https://www.diken.com.tr/bir-oksa-bin-mirlasin/?utm_source=rss&utm_medium=rss&utm_campaign=bir-oksa-bin-mirlasin"
+    "https://www.diken.com.tr/bir-oksa-bin-mirlasin/?utm_source=rss&utm_medium=rss&utm_campaign=bir-oksa-bin-mirlasin",
+    "https://www.sozcu.com.tr/yeni-yila-karanlikta-girdiler-avrupa-nin-gobeginde-52-bin-ev-elektriksiz-kaldi-p395509"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Sarayburnu Fatihleri yeni yılı denizde karşıladı: Barış ve kardeşlik mesajı verdiler",
-      "sum": "İstanbul'da Sarayburnu Fatihleri olarak bilinen grup, soğuk havaya rağmen 2027 yılını Sarayburnu Sahili'nde denize girerek karşıladı. Yaşları 50 ile 60 arasında değişen yüzücüler, yeni yılın ilk dakikalarında dünyada barış ve kardeşlik çağr",
-      "d": "2027-01-01"
-    },
     {
       "category": "GÜNDEM",
       "source": "CNN Türk",
@@ -647,6 +640,13 @@
       "title": "Bir okşa, bin mırlasın",
       "sum": "Britanya'daki Sussex Üniversitesi'nden matematikçiler Konstantin Blyuss ve Yuliya Kyrychko, kedilerin okşama bittikten sonra neden bir süre daha mırlamaya devam ettiğini açıklayan bir matematiksel model öne sürdü. Physical Review E dergisin",
       "d": "2027-01-01"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Sözcü",
+      "title": "Yeni yıla karanlıkta girdiler: Avrupa'nın göbeğinde 52 Bin ev elektriksiz kaldı",
+      "sum": "Fransa'da etkili olan Eric Fırtınası nedeniyle 52 bin haneye elektrik verilemedi. İki vilayette kırmızı, 66 vilayette turuncu alarm verilirken, ülke genelinde tren seferlerinde kısıtlamaya gidildi. İçişleri Bakanı Laurent Nunez, fırtına ned",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -735,23 +735,23 @@
       "originals": 1
     },
     "2027-01-01": {
-      "reels": 7,
+      "reels": 8,
       "posts": 6,
       "stories": 8,
       "breaking": 4
     }
   },
-  "last_post_iso": "2027-01-01T16:45:50.976180+03:00",
+  "last_post_iso": "2027-01-01T18:02:37.874062+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "Diken",
-  "last_category": "GÜNDEM",
+  "last_source": "Sözcü",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -835,7 +835,7 @@
     "1330": 1798810297.5676894,
     "1345": 1798811150.9887397,
     "1415": 1798812969.1429844,
-    "1500": 1798729276.4757645,
+    "1500": 1798815757.8865974,
     "1545": 1798731986.3550885,
     "breaking-16": 1798732912.1210828,
     "1630": 1798734663.343586,
@@ -865,14 +865,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798640837.1,
-        "story"
-      ],
-      [
-        1798643556.0,
-        "feed"
-      ],
       [
         1798645295.4,
         "feed"
@@ -1164,6 +1156,10 @@
       [
         1798813417.9,
         "story"
+      ],
+      [
+        1798816468.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1196,10 +1192,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798725508.3,
-        "i̇ddia: samsung galaxy s27 serisi dört telefondan oluşacak ve kârlılığa odaklanılacak"
-      ],
       [
         1798735002.0,
         "1. tarımda 130 milyon liraya kadar sıfır faizli kredi imkanı sunuldu. ziraat bankası ve tarım kredi kooperatifleri aracılığıyla hazine destekli kredi verilecek."
@@ -1275,16 +1267,20 @@
       [
         1798811724.9,
         "mehmet şimşek sıraladı: i̇şte ekonomide 2027'nin yol haritası"
+      ],
+      [
+        1798816468.3,
+        "yeni yıla karanlıkta girdiler: avrupa'nın göbeğinde 52 bin ev elektriksiz kaldı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1304,13 +1300,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "İddia: Aydın Ünal, AK Parti'nin 2027 ve sonrasında yeniden siyasetin merkezinde olacağını ve kabine değişikliğinin sürpriz olmayacağını söyledi",
-      "s": "Yeni Şafak yazarı Aydın Ünal, AK Parti'nin 2027 ve sonrasında yeniden siyasetin merkezinde yer alacağını ve olası bir kabine değişikliğinin sürpriz olmayacağını belirtti. Cumhurbaşkanı Erdoğan'ın MYK toplantısında partinin Külliye ve hüküme",
-      "c": "GÜNDEM",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-30",
       "t": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti",
@@ -1653,6 +1642,13 @@
       "s": "Britanya'daki Sussex Üniversitesi'nden matematikçiler Konstantin Blyuss ve Yuliya Kyrychko, kedilerin okşama bittikten sonra neden bir süre daha mırlamaya devam ettiğini açıklayan bir matematiksel model öne sürdü. Physical Review E dergisin",
       "c": "GÜNDEM",
       "src": "Diken"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Yeni yıla karanlıkta girdiler: Avrupa'nın göbeğinde 52 Bin ev elektriksiz kaldı",
+      "s": "Fransa'da etkili olan Eric Fırtınası nedeniyle 52 bin haneye elektrik verilemedi. İki vilayette kırmızı, 66 vilayette turuncu alarm verilirken, ülke genelinde tren seferlerinde kısıtlamaya gidildi. İçişleri Bakanı Laurent Nunez, fırtına ned",
+      "c": "DÜNYA",
+      "src": "Sözcü"
     }
   ],
   "meta_api_calls": {
@@ -1708,7 +1704,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 121,
+      "publish": 126,
       "other": 17
     }
   },
@@ -1945,8 +1941,8 @@
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 3,
       "s:CNN Türk": 2,
-      "s:Sözcü": 2,
-      "g:muhalif": 4,
+      "s:Sözcü": 3,
+      "g:muhalif": 5,
       "s:Ekonomim": 2,
       "g:ekonomi": 5,
       "s:TRT Haber": 2,
@@ -3077,6 +3073,26 @@
       "author": "AlekseiyPovar",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-01T15:14:37Z",
+      "context": "Yeni yıla karanlıkta girdiler: Avrupa'nın göbeğinde 52 Bin ev elektriksiz kaldı",
+      "provider": "pixabay",
+      "id": "156360",
+      "page_url": "https://pixabay.com/videos/id-156360/",
+      "author": "u_ie2tmgu325",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-01T15:14:37Z",
+      "context": "Yeni yıla karanlıkta girdiler: Avrupa'nın göbeğinde 52 Bin ev elektriksiz kaldı",
+      "provider": "pixabay",
+      "id": "143565",
+      "page_url": "https://pixabay.com/videos/id-143565/",
+      "author": "cskkkk",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -3187,7 +3203,9 @@
     "pixabay:139035",
     "pixabay:139024",
     "pixabay:72025",
-    "pixabay:14419"
+    "pixabay:14419",
+    "pixabay:156360",
+    "pixabay:143565"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3270,8 +3288,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 25,
-        "ikinci": 19,
+        "onay": 26,
+        "ikinci": 20,
         "engel": 1
       }
     },
@@ -3400,6 +3418,11 @@
         "gun": "2027-01-01",
         "grup": "story",
         "baslik": "Bir okşa, bin mırlasın"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "Yeni yıla karanlıkta girdiler: Avrupa'nın göbeğinde 52 Bin ev elektriksiz kaldı"
       }
     ],
     "listeler": [],
@@ -3555,14 +3578,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798638944.6,
-        "ok"
-      ],
-      [
-        1798643578.9,
-        "ok"
-      ],
-      [
         1798648724.5,
         "ok"
       ],
@@ -3684,6 +3699,10 @@
       ],
       [
         1798811741.3,
+        "ok"
+      ],
+      [
+        1798816486.2,
         "ok"
       ]
     ],
