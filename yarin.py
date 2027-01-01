@@ -5,6 +5,7 @@ Haber akışından tahmin yapılmaz. Gösterilecek en az 2 satır yoksa (ve büy
 """
 from __future__ import annotations
 
+import os
 import json
 from datetime import date, datetime, timedelta
 from pathlib import Path
@@ -22,6 +23,9 @@ BAGKUR = {25: "9, 7, 5", 26: "3, 1", 27: "8, 6, 4", 28: "2, 0"}
 
 
 def due(data: dict, now_tr: datetime) -> bool:
+    # 1.01.2027: ilk 3 sn'de geçen %88-91, en çok 120 izlenme; sıra habere kalır
+    if os.environ.get("YARIN_REELS") != "1":
+        return False
     st = data.get(STATE_KEY) or {}
     day = now_tr.strftime("%Y-%m-%d")
     return now_tr.hour in HOURS and st.get("last") != day and int((st.get("tries") or {}).get(day, 0)) < MAX_TRIES

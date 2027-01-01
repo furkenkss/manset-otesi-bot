@@ -1,6 +1,7 @@
 """26.12.2026 günlük denetimi (ağ yok): ikinci okuma tarihi, savaş haberi simgesi, küçük yabancı deprem, seri etiketi."""
 import importlib
 import os
+os.environ["GUNLUK_SERI"] = "1"  # akışta kapalı; kod yolu yine denenir
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))

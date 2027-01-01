@@ -3496,11 +3496,14 @@ def _tema_url(url: str, caption: str = "", default: Path | None = None) -> str:
     if not local or not tema.current(text):
         return url
     twin = post_reels.dikey(local)
+    sahne = hf_kart.scene(twin or local)  # çerçeve kartı yeniden yazar; sahne kaybolursa video kancasız ve sabit kalır
     if not tema.image(local, text) and not tema.done(local):
         return url
     if twin:
         tema.image(twin, text)
         post_reels.dikey_kaydet(local, twin)
+    if sahne:
+        hf_kart.register(twin or local, {**sahne, "theme": text})  # videoya çerçeveyi hf_kart.reel ekler
     try:
         return upload_to_imgbb(Path(local))
     except Exception as exc:  # tema yayını düşürmez
