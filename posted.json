@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.milliyet.com.tr/dunya/zelenskiyden-uclu-muzakere-ve-ateskes-aciklamasi-yeni-tur-tatilden-sonra-olabilir-7724622",
     "https://www.cnnturk.com/turkiye/19-aralik-hava-durumu-yarin-havalar-nasil-olacak-istanbulda-yagmur-var-mi-meteorolojiden-son-dakika-ruzgar-uyarisi-3509120",
     "https://www.yenisafak.com/video/teknoloji/bugattinin-18-milyon-tllik-televizyonu-sosyal-medyada-gundem-oldu-gorenler-hem-tasarimina-hem-fiyatina-sasirdi-4883991",
     "https://medyascope.tv/2026/12/19/haftanin-lgbti-gundemi-13-yargi-paketi-iddiasi-tutsak-aktivistlerden-dayanisma-cagrisi-avrupa-yesiller-partisinden-yaptirim-talebi/",
@@ -499,16 +498,10 @@
     "https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html",
     "https://shiftdelete.net/2027-mtv-tutarlari-belli-oldu",
     "https://www.cnnturk.com/turkiye/hem-ehliyetsiz-hem-alkollu-3-kez-yakalandi-3519654",
-    "https://www.bloomberght.com/istanbul-enflasyonu-aylik-yuzde-1-73-artti-3799419"
+    "https://www.bloomberght.com/istanbul-enflasyonu-aylik-yuzde-1-73-artti-3799419",
+    "https://www.ekonomim.com/ekonomi/ar-ge-amacli-ithalata-gumruk-kolayligi-haberi-941048"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "Anadolu Ajansı",
-      "title": "Singapur Sağlık Bakanına göre ülkedeki siber saldırıların \"ana noktası\" sağlık sektörü",
-      "sum": "Singapur Sağlık Bakanı Ong, ülkede son zamanlarda siber saldırıların katlanarak arttığını ve sağlık sektörünün saldırıların ana noktası konumunda bulunduğunu belirtti. Ong, temel işletim ve veri depolama sistemlerinin saldırılardan etkilenm",
-      "d": "2026-12-31"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -647,6 +640,13 @@
       "title_orig": "Hem ehliyetsiz hem alkollü! 3. kez yakalandı",
       "sum": "Aksaray'da polisin dur ihtarına uymayarak minibüsüyle kaçan ehliyetsiz ve 1,00 promil alkollü sürücü Yusuf T., kovalamaca sonucu yakalandı. Yaya olarak kaçmaya çalışırken el frenini çekmeyi unuttuğu minibüsü park halindeki bir otomobile çar",
       "d": "2027-01-01"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Ekonomim",
+      "title": "Ar-Ge amaçlı ithalata gümrük kolaylığı",
+      "sum": "Ticaret Bakanlığı, araştırma ve geliştirme faaliyetlerinde kullanılacak eşyanın posta ve hızlı kargo yoluyla ithalatına gümrük kolaylığı getirildiğini açıkladı.",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -735,23 +735,23 @@
       "originals": 1
     },
     "2027-01-01": {
-      "reels": 3,
+      "reels": 4,
       "posts": 4,
       "stories": 4,
       "breaking": 2
     }
   },
-  "last_post_iso": "2027-01-01T12:02:00.198439+03:00",
+  "last_post_iso": "2027-01-01T12:46:04.024848+03:00",
   "last_breaking_iso": "2027-01-01T11:01:48.541332+03:00",
-  "last_source": "CNN Türk",
-  "last_category": "GÜNDEM",
+  "last_source": "Ekonomim",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "TEKNOLOJİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -847,7 +847,7 @@
     "0830": 1798792264.610889,
     "1815": 1798740983.5913594,
     "0930": 1798795894.0148025,
-    "0945": 1798710367.3436046,
+    "0945": 1798796764.037884,
     "breaking-20": 1798747325.3848276,
     "1230": 1798720264.362336,
     "breaking-22": 1798754516.3503861,
@@ -866,10 +866,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798624503.8,
-        "feed"
-      ],
       [
         1798628224.9,
         "story"
@@ -1149,6 +1145,10 @@
       [
         1798796478.5,
         "story"
+      ],
+      [
+        1798797535.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1181,14 +1181,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798708476.7,
-        "galaxy watch ultra2’nin dalış bilgisayarı özellikleri hâlâ beklemede"
-      ],
-      [
-        1798710750.2,
-        "1 ocak 2027'de neler değişiyor?"
-      ],
       [
         1798715445.5,
         "erzurum’daki otobüs faciasından yeni görüntüler: kaza öncesi akaryakıt istasyonunda mola vermişler"
@@ -1256,16 +1248,20 @@
       [
         1798794836.4,
         "2027 mtv tutarları belli oldu"
+      ],
+      [
+        1798797535.5,
+        "ar-ge amaçlı ithalata gümrük kolaylığı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1285,13 +1281,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "20 yıllık sır JASAT'ın çalışmasıyla çözüldü: 12 yaşındaki Gülten'in babası tutuklandı",
-      "s": "Edirne'nin İpsala ilçesinde 2006 yılında kaybolduktan 52 gün sonra cesedi bulunan 12 yaşındaki Gülten Kavaklar'ın cinayeti, Jandarma Suç Araştırma Timi ekiplerinin çalışmasıyla 20 yıl sonra aydınlatıldı. Gözaltına alınan ve ifadesindeki çel",
-      "c": "GÜNDEM",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-30",
       "t": "Türkiye ile Bangladeş arasında enerji iş birliği: Hidrokarbon sahaları masada",
@@ -1634,6 +1623,13 @@
       "s": "Aksaray'da polisin dur ihtarına uymayarak minibüsüyle kaçan ehliyetsiz ve 1,00 promil alkollü sürücü Yusuf T., kovalamaca sonucu yakalandı. Yaya olarak kaçmaya çalışırken el frenini çekmeyi unuttuğu minibüsü park halindeki bir otomobile çar",
       "c": "GÜNDEM",
       "src": "CNN Türk"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Ar-Ge amaçlı ithalata gümrük kolaylığı",
+      "s": "Ticaret Bakanlığı, araştırma ve geliştirme faaliyetlerinde kullanılacak eşyanın posta ve hızlı kargo yoluyla ithalatına gümrük kolaylığı getirildiğini açıkladı.",
+      "c": "EKONOMİ",
+      "src": "Ekonomim"
     }
   ],
   "meta_api_calls": {
@@ -1689,8 +1685,8 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 61,
-      "other": 11
+      "publish": 66,
+      "other": 13
     }
   },
   "original_content": {
@@ -1928,8 +1924,8 @@
       "s:CNN Türk": 2,
       "s:Sözcü": 1,
       "g:muhalif": 1,
-      "s:Ekonomim": 1,
-      "g:ekonomi": 1,
+      "s:Ekonomim": 2,
+      "g:ekonomi": 2,
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:ShiftDelete": 1
@@ -2982,6 +2978,16 @@
       "author": "blackmarketmusic",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-01T09:59:04Z",
+      "context": "Ar-Ge amaçlı ithalata gümrük kolaylığı",
+      "provider": "pixabay",
+      "id": "159674",
+      "page_url": "https://pixabay.com/videos/id-159674/",
+      "author": "CreativeCommonsCentral",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -3085,7 +3091,8 @@
     "pixabay:138315",
     "pixabay:2339",
     "coverr:pouHLJdJQQ",
-    "pixabay:133699"
+    "pixabay:133699",
+    "pixabay:159674"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3168,8 +3175,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 12,
-        "ikinci": 5
+        "onay": 13,
+        "ikinci": 6
       }
     },
     "yayinlar": [
@@ -3232,6 +3239,11 @@
         "gun": "2027-01-01",
         "grup": "story",
         "baslik": "Hem ehliyetsiz hem alkollü 3. kez yakalandı"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "Ar-Ge amaçlı ithalata gümrük kolaylığı"
       }
     ],
     "listeler": [],
@@ -3266,10 +3278,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798708516.1,
-        "2686823808397596"
-      ],
-      [
         1798715472.0,
         "2419633511916150"
       ],
@@ -3288,6 +3296,10 @@
       [
         1798794876.9,
         "1530372952517558"
+      ],
+      [
+        1798797578.4,
+        "2104607690387037"
       ]
     ]
   },
@@ -3381,10 +3393,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798624546.5,
-        "ok"
-      ],
       [
         1798629118.0,
         "ok"
@@ -3503,6 +3511,10 @@
       ],
       [
         1798794884.6,
+        "ok"
+      ],
+      [
+        1798797586.6,
         "ok"
       ]
     ],
