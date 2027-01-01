@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.cnnturk.com/turkiye/19-aralik-hava-durumu-yarin-havalar-nasil-olacak-istanbulda-yagmur-var-mi-meteorolojiden-son-dakika-ruzgar-uyarisi-3509120",
-    "https://www.yenisafak.com/video/teknoloji/bugattinin-18-milyon-tllik-televizyonu-sosyal-medyada-gundem-oldu-gorenler-hem-tasarimina-hem-fiyatina-sasirdi-4883991",
     "https://medyascope.tv/2026/12/19/haftanin-lgbti-gundemi-13-yargi-paketi-iddiasi-tutsak-aktivistlerden-dayanisma-cagrisi-avrupa-yesiller-partisinden-yaptirim-talebi/",
     "https://www.dunya.com/foto-galeri/ekonomi/ev-almak-mi-kirada-oturup-parayi-degerlendirmek-mi-2023ten-bugune-12-milyon-liralik-fark-olustu-galeri-851566",
     "https://www.cumhuriyet.com.tr/turkiye/basin-ilan-kurumu-yonetmeligi-degisti-yapay-zeka-yasagi-gazetecilere-yeni-calisma-ve-ikamet-sartlari-2566318",
@@ -499,17 +497,11 @@
     "https://shiftdelete.net/2027-mtv-tutarlari-belli-oldu",
     "https://www.cnnturk.com/turkiye/hem-ehliyetsiz-hem-alkollu-3-kez-yakalandi-3519654",
     "https://www.bloomberght.com/istanbul-enflasyonu-aylik-yuzde-1-73-artti-3799419",
-    "https://www.ekonomim.com/ekonomi/ar-ge-amacli-ithalata-gumruk-kolayligi-haberi-941048"
+    "https://www.ekonomim.com/ekonomi/ar-ge-amacli-ithalata-gumruk-kolayligi-haberi-941048",
+    "https://www.ntv.com.tr/dunya/galeri-ateskese-ragmen-saldirilar-devam-etti-gazzede-bir-gunde-15-kisi-oldu-eisenkot-tehdit-etti-1758214",
+    "https://tr.euronews.com/video/2027/01/01/rusya-ve-ukrayna-yilbasi-ateskesinde-700-savas-esirini-takas-etti"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Hürriyet",
-      "title": "Sultangazi’de korkutan yangın: Mahsur kalan anne ve çocuğunu çevredekiler kurtardı",
-      "title_orig": "Sultangazi’de korkutan yangın! Mahsur kalan anne ve çocuğunu çevredekiler kurtardı",
-      "sum": "İstanbul Sultangazi'de üç katlı bir binanın birinci katında henüz belirlenemeyen bir nedenle yangın çıktı. Binada mahsur kalan anne ve çocuğu, çevredekilerin binaya merdiven dayamasıyla dışarı çıkarıldı. İhbar üzerine olay yerine sevk edile",
-      "d": "2026-12-31"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "ShiftDelete",
@@ -647,6 +639,13 @@
       "title": "Ar-Ge amaçlı ithalata gümrük kolaylığı",
       "sum": "Ticaret Bakanlığı, araştırma ve geliştirme faaliyetlerinde kullanılacak eşyanın posta ve hızlı kargo yoluyla ithalatına gümrük kolaylığı getirildiğini açıkladı.",
       "d": "2027-01-01"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Euronews Türkçe",
+      "title": "Rusya ve Ukrayna, yılbaşı ateşkesinde 700 savaş esirini takas etti",
+      "sum": "Rusya ile Ukrayna, ABD aracılığındaki Yeni Yıl ateşkesi kapsamında 700 tutsağı karşılıklı olarak serbest bıraktı. Serbest kalan askerler ülkelerine dönüyor.",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -738,20 +737,20 @@
       "reels": 4,
       "posts": 4,
       "stories": 4,
-      "breaking": 2
+      "breaking": 3
     }
   },
   "last_post_iso": "2027-01-01T12:46:04.024848+03:00",
-  "last_breaking_iso": "2027-01-01T11:01:48.541332+03:00",
-  "last_source": "Ekonomim",
-  "last_category": "EKONOMİ",
+  "last_breaking_iso": "2027-01-01T13:01:52.133718+03:00",
+  "last_source": "Euronews Türkçe",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "DÜNYA"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -854,7 +853,7 @@
     "1530": 1798731119.7176075,
     "breaking-06": 1798783334.1109784,
     "breaking-08": 1798790509.205856,
-    "breaking-10": 1798711315.2676396,
+    "breaking-10": 1798797712.144193,
     "breaking-12": 1798718516.7080142,
     "breaking-14": 1798725714.5055337,
     "1715": 1798737379.577221,
@@ -1149,6 +1148,14 @@
       [
         1798797535.5,
         "feed"
+      ],
+      [
+        1798798377.5,
+        "story"
+      ],
+      [
+        1798798483.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1252,6 +1259,10 @@
       [
         1798797535.5,
         "ar-ge amaçlı ithalata gümrük kolaylığı"
+      ],
+      [
+        1798798483.1,
+        "rusya ve ukrayna, yılbaşı ateşkesinde 700 savaş esirini takas etti"
       ]
     ],
     "recent_variants": {
@@ -1264,12 +1275,12 @@
         "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
-        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
-        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et."
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'ni takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1281,13 +1292,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Türkiye ile Bangladeş arasında enerji iş birliği: Hidrokarbon sahaları masada",
-      "s": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, \"Bangladeş Elektrik, Enerji ve Mineral Kaynaklar Bakanı Sayın Iqbal Hassan Mahmood ile video konferans yöntemiyle bir görüşme gerçekleştirdik. Görüşmemizde ülkelerimiz arasında enerji se",
-      "c": "EKONOMİ",
-      "src": "Sabah"
-    },
     {
       "d": "2026-12-30",
       "t": "Düzce'de Gustav Klimt imzalı tablo bulundu iddiası: İki gözaltı",
@@ -1630,6 +1634,13 @@
       "s": "Ticaret Bakanlığı, araştırma ve geliştirme faaliyetlerinde kullanılacak eşyanın posta ve hızlı kargo yoluyla ithalatına gümrük kolaylığı getirildiğini açıkladı.",
       "c": "EKONOMİ",
       "src": "Ekonomim"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Rusya ve Ukrayna, yılbaşı ateşkesinde 700 savaş esirini takas etti",
+      "s": "Rusya ile Ukrayna, ABD aracılığındaki Yeni Yıl ateşkesi kapsamında 700 tutsağı karşılıklı olarak serbest bıraktı. Serbest kalan askerler ülkelerine dönüyor.",
+      "c": "DÜNYA",
+      "src": "Euronews Türkçe"
     }
   ],
   "meta_api_calls": {
@@ -1685,7 +1696,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 66,
+      "publish": 74,
       "other": 13
     }
   },
@@ -1918,7 +1929,7 @@
     },
     "2027-01-01": {
       "s:NTV": 1,
-      "g:ana akım": 3,
+      "g:ana akım": 4,
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
       "s:CNN Türk": 2,
@@ -1928,7 +1939,8 @@
       "g:ekonomi": 2,
       "s:TRT Haber": 1,
       "g:kamu": 1,
-      "s:ShiftDelete": 1
+      "s:ShiftDelete": 1,
+      "s:Euronews Türkçe": 1
     }
   },
   "video_specials": {
@@ -3175,8 +3187,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 13,
-        "ikinci": 6
+        "onay": 15,
+        "ikinci": 8
       }
     },
     "yayinlar": [
@@ -3244,6 +3256,16 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "Ar-Ge amaçlı ithalata gümrük kolaylığı"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "story",
+        "baslik": "Rusya ve Ukrayna, yılbaşı ateşkesinde 700 savaş esirini takas etti"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "Rusya ve Ukrayna, yılbaşı ateşkesinde 700 savaş esirini takas etti"
       }
     ],
     "listeler": [],
@@ -3300,6 +3322,10 @@
       [
         1798797578.4,
         "2104607690387037"
+      ],
+      [
+        1798798516.6,
+        "2449854542532401"
       ]
     ]
   },
@@ -3344,6 +3370,11 @@
       "18351962281257883",
       "18145199086554371",
       1798778981.2
+    ],
+    [
+      "18121329353325745",
+      "18019486865760465",
+      1798798377.5
     ]
   ],
   "piyasa_deneme": [
@@ -3515,6 +3546,10 @@
       ],
       [
         1798797586.6,
+        "ok"
+      ],
+      [
+        1798798519.0,
         "ok"
       ]
     ],
