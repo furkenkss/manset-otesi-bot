@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.dunya.com/foto-galeri/ekonomi/ev-almak-mi-kirada-oturup-parayi-degerlendirmek-mi-2023ten-bugune-12-milyon-liralik-fark-olustu-galeri-851566",
     "https://www.cumhuriyet.com.tr/turkiye/basin-ilan-kurumu-yonetmeligi-degisti-yapay-zeka-yasagi-gazetecilere-yeni-calisma-ve-ikamet-sartlari-2566318",
     "https://www.dunya.com/ekonomi/tusiaddan-abye-made-in-eu-uyarisi-diger-is-birligi-alanlarina-da-olumsuz-yansiyabilir-haberi-851567",
     "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu/4164647",
@@ -499,16 +498,10 @@
     "https://www.ekonomim.com/ekonomi/ar-ge-amacli-ithalata-gumruk-kolayligi-haberi-941048",
     "https://www.ntv.com.tr/dunya/galeri-ateskese-ragmen-saldirilar-devam-etti-gazzede-bir-gunde-15-kisi-oldu-eisenkot-tehdit-etti-1758214",
     "https://tr.euronews.com/video/2027/01/01/rusya-ve-ukrayna-yilbasi-ateskesinde-700-savas-esirini-takas-etti",
-    "https://www.milliyet.com.tr/gundem/izmirde-ele-gecirilen-canli-herkesi-sasirtti-7837528"
+    "https://www.milliyet.com.tr/gundem/izmirde-ele-gecirilen-canli-herkesi-sasirtti-7837528",
+    "https://www.yenisafak.com/ekonomi/memur-ve-emeklinin-gozu-aralik-ayi-enflasyonunda-4887716"
   ],
   "today_items": [
-    {
-      "category": "İLGİNÇ",
-      "source": "Euronews Türkçe",
-      "title": "Polonya'daki mağarada 500 bin yıllık insan izleri bulundu: Neandertallerden bile eskiler",
-      "sum": "Polonya'da Łódź Voyvodalığı'na bağlı Draby köyündeki bir mağara sisteminde, 400 bin ila 500 bin yıl öncesine uzanan insan etkinliğinin izleri ve taş aletler keşfedildi. Wrocław Üniversitesi'nden Profesör Andrzej Wiśniewski liderliğindeki ar",
-      "d": "2026-12-31"
-    },
     {
       "category": "GÜNDEM",
       "source": "Hürriyet",
@@ -646,6 +639,14 @@
       "title_orig": "İzmir'de ele geçirilen canlı herkesi şaşırttı!",
       "sum": "İzmir'in Bornova ilçesinde polisin düzenlediği operasyonda, uluslararası sözleşmeyle koruma altında bulunan bir parmak maymun ele geçirildi. Olayla ilgili bir şüpheli hakkında Kaçakçılıkla Mücadele Kanunu'na muhalefet suçundan adli işlem ba",
       "d": "2027-01-01"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "Aralık 2026 enflasyon rakamları 4 Ocak Pazartesi günü saat 10.00'da açıklanacak",
+      "title_orig": "Memur ve emeklinin gözü aralık ayı enflasyonunda",
+      "sum": "Devlet memurları, sözleşmeliler ve memur emeklileri, maaş artışını belirleyecek olan aralık ayı enflasyon verilerini bekliyor. Temmuz-kasım döneminde tüketici fiyatlarında yüzde 9,49 artış gerçekleşti ve 5 aylık dönemde maaşlara yapılan yüz",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -735,22 +736,22 @@
     },
     "2027-01-01": {
       "reels": 4,
-      "posts": 4,
+      "posts": 5,
       "stories": 5,
       "breaking": 3
     }
   },
-  "last_post_iso": "2027-01-01T12:46:04.024848+03:00",
+  "last_post_iso": "2027-01-01T14:01:54.464048+03:00",
   "last_breaking_iso": "2027-01-01T13:01:52.133718+03:00",
-  "last_source": "Milliyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -825,7 +826,7 @@
     "breaking-04": 1798776113.146947,
     "0620": 1798784471.14481,
     "1045": 1798800406.048427,
-    "1100": 1798714920.351151,
+    "1100": 1798801314.4752953,
     "1115": 1798715843.8452833,
     "1145": 1798717578.5505636,
     "0437": 1798778267.2912679,
@@ -865,14 +866,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798628224.9,
-        "story"
-      ],
-      [
-        1798629070.5,
-        "feed"
-      ],
       [
         1798629875.5,
         "feed"
@@ -1160,6 +1153,10 @@
       [
         1798800829.3,
         "story"
+      ],
+      [
+        1798801873.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1192,10 +1189,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798715445.5,
-        "erzurum’daki otobüs faciasından yeni görüntüler: kaza öncesi akaryakıt istasyonunda mola vermişler"
-      ],
       [
         1798716615.8,
         "2027 yılı yaş çay sezonu hazırlıkları başladı"
@@ -1267,16 +1260,20 @@
       [
         1798798483.1,
         "rusya ve ukrayna, yılbaşı ateşkesinde 700 savaş esirini takas etti"
+      ],
+      [
+        1798801873.1,
+        "aralık 2026 enflasyon rakamları 4 ocak pazartesi günü saat 10.00'da açıklanacak"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1296,13 +1293,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza",
-      "s": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ekiplerinin Adana'da yaptığı denetimlerde, Büyükşehir Belediyesine ait toplu taşıma araçlarının bakımını yapan bir işletmenin atık suları ve tehlikeli atık motor yağlarını boş araziye döktüğü",
-      "c": "GÜNDEM",
-      "src": "TRT Haber"
-    },
     {
       "d": "2026-12-30",
       "t": "Almanya’daki bina faciasında bilanço ağırlaşıyor: Ölü sayısı 8’e yükseldi",
@@ -1645,6 +1635,13 @@
       "s": "İzmir'in Bornova ilçesinde polisin düzenlediği operasyonda, uluslararası sözleşmeyle koruma altında bulunan bir parmak maymun ele geçirildi. Olayla ilgili bir şüpheli hakkında Kaçakçılıkla Mücadele Kanunu'na muhalefet suçundan adli işlem ba",
       "c": "GÜNDEM",
       "src": "Milliyet"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Aralık 2026 enflasyon rakamları 4 Ocak Pazartesi günü saat 10.00'da açıklanacak",
+      "s": "Devlet memurları, sözleşmeliler ve memur emeklileri, maaş artışını belirleyecek olan aralık ayı enflasyon verilerini bekliyor. Temmuz-kasım döneminde tüketici fiyatlarında yüzde 9,49 artış gerçekleşti ve 5 aylık dönemde maaşlara yapılan yüz",
+      "c": "EKONOMİ",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1700,7 +1697,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 77,
+      "publish": 85,
       "other": 14
     }
   },
@@ -1934,8 +1931,8 @@
     "2027-01-01": {
       "s:NTV": 1,
       "g:ana akım": 5,
-      "s:Yeni Şafak": 2,
-      "g:hükümete yakın": 2,
+      "s:Yeni Şafak": 3,
+      "g:hükümete yakın": 3,
       "s:CNN Türk": 2,
       "s:Sözcü": 1,
       "g:muhalif": 1,
@@ -3005,6 +3002,16 @@
       "author": "CreativeCommonsCentral",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-01T11:11:26Z",
+      "context": "Aralık 2026 enflasyon rakamları 4 Ocak Pazartesi günü saat 10.00'da açıklanacak",
+      "provider": "coverr",
+      "id": "XcKoyQ1sUc",
+      "page_url": "https://coverr.co/videos/woman-putting-coins-in-a-jar-xckoyq1suc",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
     }
   ],
   "video_clips_used": [
@@ -3109,7 +3116,8 @@
     "pixabay:2339",
     "coverr:pouHLJdJQQ",
     "pixabay:133699",
-    "pixabay:159674"
+    "pixabay:159674",
+    "coverr:XcKoyQ1sUc"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3192,8 +3200,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 16,
-        "ikinci": 9
+        "onay": 17,
+        "ikinci": 10
       }
     },
     "yayinlar": [
@@ -3276,6 +3284,11 @@
         "gun": "2027-01-01",
         "grup": "story",
         "baslik": "İzmir'de düzenlenen operasyonda koruma altındaki parmak maymun ele geçirildi"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "Aralık 2026 enflasyon rakamları 4 Ocak Pazartesi günü saat 10.00'da açıklanacak"
       }
     ],
     "listeler": [],
@@ -3310,10 +3323,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798715472.0,
-        "2419633511916150"
-      ],
-      [
         1798716658.4,
         "1702638191598187"
       ],
@@ -3336,6 +3345,10 @@
       [
         1798798516.6,
         "2449854542532401"
+      ],
+      [
+        1798801922.9,
+        "1175715481830909"
       ]
     ]
   },
@@ -3434,10 +3447,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798629118.0,
-        "ok"
-      ],
       [
         1798634513.6,
         "ok"
@@ -3560,6 +3569,10 @@
       ],
       [
         1798798519.0,
+        "ok"
+      ],
+      [
+        1798801931.4,
         "ok"
       ]
     ],
