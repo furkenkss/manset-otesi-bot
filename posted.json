@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.yenisafak.com/gundem/seccade-yakma-goruntulerini-paylasmisti-alcakca-saldiriya-mahkemeden-30-saatlik-egitim-karari-4884208",
-    "https://www.milliyet.com.tr/dunya/trumpin-eisenkot-plani-israil-basini-yazdi-masada-iran-var-7725100",
     "https://www.hurriyet.com.tr/gundem/istanbulda-sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-43420232",
     "https://www.dunya.com/ekonomi/iraktan-abdli-petrol-devlerine-cazip-teklif-hedef-gunluk-10-milyon-varil-haberi-851579",
     "https://www.hurriyet.com.tr/gundem/icisleri-bakanligindan-deprem-bolgesinde-tamamlanan-yollara-iliskin-paylasim-vatandaslarimizin-guvenli-yuvalarina-erisimini-sagliyoruz-43420269",
@@ -499,16 +497,11 @@
     "https://medyascope.tv/2027/01/01/yemek-ucretinde-2027-tarifesi-aciklandi-gunluk-tutar-418-tl-oldu/",
     "https://www.dunya.com/ekonomi/mehmet-simsek-siraladi-iste-ekonomide-2027nin-yol-haritasi-haberi-852859",
     "https://www.diken.com.tr/bir-oksa-bin-mirlasin/?utm_source=rss&utm_medium=rss&utm_campaign=bir-oksa-bin-mirlasin",
-    "https://www.sozcu.com.tr/yeni-yila-karanlikta-girdiler-avrupa-nin-gobeginde-52-bin-ev-elektriksiz-kaldi-p395509"
+    "https://www.sozcu.com.tr/yeni-yila-karanlikta-girdiler-avrupa-nin-gobeginde-52-bin-ev-elektriksiz-kaldi-p395509",
+    "https://www.trthaber.com/haber/turkiye/ilkokul-ogrencilerinin-kaan-sevinci-968794.html",
+    "https://www.aa.com.tr/tr/dunya/abd-ordusu-irana-karsi-abluka-dahil-gorevlerde-20den-fazla-gemisinin-oldugunu-acikladi/4178152"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "CNN Türk",
-      "title": "Bakan Bak, Gazze yürüyüşünde CNN TÜRK'e konuştu: Zalimin karşısındayız",
-      "sum": "Gençlik ve Spor Bakanı Osman Aşkın Bak, Galata Köprüsü'nde düzenlenen Gazze yürüyüşünde CNN TÜRK'e konuştu. \"Soykırıma karşı dik durmak önemli. Biz millet olarak tarihin doğru tarafında durduk. Zalimin karşısındayız\" dedi.",
-      "d": "2027-01-01"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -647,6 +640,13 @@
       "title": "Yeni yıla karanlıkta girdiler: Avrupa'nın göbeğinde 52 Bin ev elektriksiz kaldı",
       "sum": "Fransa'da etkili olan Eric Fırtınası nedeniyle 52 bin haneye elektrik verilemedi. İki vilayette kırmızı, 66 vilayette turuncu alarm verilirken, ülke genelinde tren seferlerinde kısıtlamaya gidildi. İçişleri Bakanı Laurent Nunez, fırtına ned",
       "d": "2027-01-01"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Anadolu Ajansı",
+      "title": "ABD ordusu, İran'a karşı abluka dahil görevlerde 20'den fazla gemisinin olduğunu açıkladı",
+      "sum": "CENTCOM'un ABD merkezli X şirketinin sosyal medya platformundaki hesabından yapılan paylaşımda, Orta Doğu'daki askeri yığınağa ilişkin detaylara yer verildi. Paylaşımda, \"USS Theodore Roosevelt\" uçak gemisi ve \"USS Donald Cook\" güdümlü füze",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -736,21 +736,21 @@
     },
     "2027-01-01": {
       "reels": 8,
-      "posts": 6,
+      "posts": 7,
       "stories": 8,
       "breaking": 4
     }
   },
-  "last_post_iso": "2027-01-01T18:02:37.874062+03:00",
+  "last_post_iso": "2027-01-01T18:31:38.687624+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "Sözcü",
+  "last_source": "Anadolu Ajansı",
   "last_category": "DÜNYA",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
+    "DÜNYA",
     "DÜNYA"
   ],
   "last_music_style": "tech_synth",
@@ -851,7 +851,7 @@
     "breaking-20": 1798747325.3848276,
     "1230": 1798806697.1744328,
     "breaking-22": 1798754516.3503861,
-    "1530": 1798731119.7176075,
+    "1530": 1798817500.8076704,
     "breaking-06": 1798783334.1109784,
     "breaking-08": 1798790509.205856,
     "breaking-10": 1798797712.144193,
@@ -865,10 +865,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798645295.4,
-        "feed"
-      ],
       [
         1798646211.4,
         "story"
@@ -1160,6 +1156,10 @@
       [
         1798816468.3,
         "feed"
+      ],
+      [
+        1798818206.7,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1170,8 +1170,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798812968.7,
-      "usage": 34,
+      "ts": 1798817498.7,
+      "usage": 35,
       "total": 100
     },
     "feed_pauses": [
@@ -1271,24 +1271,28 @@
       [
         1798816468.3,
         "yeni yıla karanlıkta girdiler: avrupa'nın göbeğinde 52 bin ev elektriksiz kaldı"
+      ],
+      [
+        1798818206.7,
+        "abd ordusu, i̇ran'a karşı abluka dahil görevlerde 20'den fazla gemisinin olduğunu açıkladı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
-        "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
-        "Gündemi sade ve hızlı takip etmek için @manset.otesi'ni takip et."
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'ni takip et.",
+        "Önemli gelişmeleri kaçırmamak için @manset.otesi'ni takip et, gönderiyi kaydet."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1300,13 +1304,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti",
-      "s": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), gayrimenkul değerleme ve kredi işlemlerindeki parasal sınırları güncelledi. 1 Ocak 2027'den itibaren geçerli olacak düzenlemeyle, gayrimenkuller için iki değerleme raporu zorunluluğu 10 milyo",
-      "c": "EKONOMİ",
-      "src": "Anadolu Ajansı"
-    },
     {
       "d": "2026-12-30",
       "t": "İstanbul için ulaşımda yılbaşı kararı... Metro kesintisiz, toplu ulaşım ücretsiz",
@@ -1649,6 +1646,13 @@
       "s": "Fransa'da etkili olan Eric Fırtınası nedeniyle 52 bin haneye elektrik verilemedi. İki vilayette kırmızı, 66 vilayette turuncu alarm verilirken, ülke genelinde tren seferlerinde kısıtlamaya gidildi. İçişleri Bakanı Laurent Nunez, fırtına ned",
       "c": "DÜNYA",
       "src": "Sözcü"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "ABD ordusu, İran'a karşı abluka dahil görevlerde 20'den fazla gemisinin olduğunu açıkladı",
+      "s": "CENTCOM'un ABD merkezli X şirketinin sosyal medya platformundaki hesabından yapılan paylaşımda, Orta Doğu'daki askeri yığınağa ilişkin detaylara yer verildi. Paylaşımda, \"USS Theodore Roosevelt\" uçak gemisi ve \"USS Donald Cook\" güdümlü füze",
+      "c": "DÜNYA",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1704,8 +1708,8 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 126,
-      "other": 17
+      "publish": 130,
+      "other": 18
     }
   },
   "original_content": {
@@ -1946,12 +1950,12 @@
       "s:Ekonomim": 2,
       "g:ekonomi": 5,
       "s:TRT Haber": 2,
-      "g:kamu": 3,
+      "g:kamu": 4,
       "s:ShiftDelete": 1,
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
       "s:Dünya": 3,
-      "s:Anadolu Ajansı": 1,
+      "s:Anadolu Ajansı": 2,
       "s:Medyascope": 1,
       "s:Diken": 1
     }
@@ -3288,9 +3292,9 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 26,
-        "ikinci": 20,
-        "engel": 1
+        "onay": 27,
+        "ikinci": 22,
+        "engel": 2
       }
     },
     "yayinlar": [
@@ -3423,6 +3427,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "Yeni yıla karanlıkta girdiler: Avrupa'nın göbeğinde 52 Bin ev elektriksiz kaldı"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "ABD ordusu, İran'a karşı abluka dahil görevlerde 20'den fazla gemisinin olduğunu açıkladı"
       }
     ],
     "listeler": [],
@@ -3703,6 +3712,10 @@
       ],
       [
         1798816486.2,
+        "ok"
+      ],
+      [
+        1798818209.5,
         "ok"
       ]
     ],
