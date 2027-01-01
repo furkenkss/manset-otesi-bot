@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.ekonomim.com/sirketler/fitch-vestelin-kredi-notunu-yukseltti-haberi-938476",
-    "https://medyascope.tv/2026/12/18/tayfun-kahraman-hakkindaki-aym-kararlarina-ragmen-savcilik-infazin-devamini-istedi/",
     "https://www.ekonomim.com/gundem/milli-savunma-bakani-gulerden-s-400-aciklamasi-haberi-938480",
     "https://www.yenisafak.com/gundem/bakan-ciftciden-kayyum-goc-ve-terorle-mucadele-aciklamalari-yeni-iadeler-olabilir-4883990",
     "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html",
@@ -499,16 +497,11 @@
     "https://www.trthaber.com/haber/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi-968715.html",
     "https://www.aa.com.tr/tr/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi/4177622",
     "https://www.dunya.com/ekonomi/emekliye-ek-zamda-kritik-tarih-belli-oldu-teklif-meclise-geliyor-haberi-852815",
-    "https://www.yenisafak.com/video/gundem/sarayburnu-fatihleri-yeni-yili-denizde-karsiladi-baris-ve-kardeslik-mesaji-verdiler-4887666"
+    "https://www.yenisafak.com/video/gundem/sarayburnu-fatihleri-yeni-yili-denizde-karsiladi-baris-ve-kardeslik-mesaji-verdiler-4887666",
+    "https://www.ekonomim.com/finans/haberler/ceyrek-gram-ve-yarim-altin-fiyatlari-bugun-ne-kadar-1-ocak-2027-guncel-altin-satis-fiyatlari-haberi-941023",
+    "https://www.cnnturk.com/video/turkiye/bakan-bak-gazze-yuruyusunde-cnn-turke-konustu-zalimin-karsisindayiz-3519372"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Yeni Şafak",
-      "title": "Maskeyle kapısına kadar geldi: ’Seni her yerde takip ediyoruz’ notuyla dürbün bıraktı",
-      "sum": "Antalya'nın Manavgat ilçesinde Z.E. isimli vatandaşın evinin kapısına dürbün ve tehdit içerikli notlar bırakan Mahsun E., jandarma ekiplerinin 36 saatlik kamera incelemesi sonucu yakalandı. Şüphelinin bıraktığı notta, \"Daltonlar her yerde, ",
-      "d": "2026-12-31"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -645,6 +638,13 @@
       "title": "Sarayburnu Fatihleri yeni yılı denizde karşıladı: Barış ve kardeşlik mesajı verdiler",
       "sum": "İstanbul'da Sarayburnu Fatihleri olarak bilinen grup, soğuk havaya rağmen 2027 yılını Sarayburnu Sahili'nde denize girerek karşıladı. Yaşları 50 ile 60 arasında değişen yüzücüler, yeni yılın ilk dakikalarında dünyada barış ve kardeşlik çağr",
       "d": "2027-01-01"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "CNN Türk",
+      "title": "Bakan Bak, Gazze yürüyüşünde CNN TÜRK'e konuştu: Zalimin karşısındayız",
+      "sum": "Gençlik ve Spor Bakanı Osman Aşkın Bak, Galata Köprüsü'nde düzenlenen Gazze yürüyüşünde CNN TÜRK'e konuştu. \"Soykırıma karşı dik durmak önemli. Biz millet olarak tarihin doğru tarafında durduk. Zalimin karşısındayız\" dedi.",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -734,24 +734,24 @@
     },
     "2027-01-01": {
       "reels": 1,
-      "posts": 1,
+      "posts": 2,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2027-01-01T08:31:03.570585+03:00",
+  "last_post_iso": "2027-01-01T09:21:11.131989+03:00",
   "last_breaking_iso": "2027-01-01T00:06:09.694388+03:00",
-  "last_source": "Yeni Şafak",
+  "last_source": "CNN Türk",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
+    "GÜNDEM",
     "GÜNDEM"
   ],
-  "last_music_style": "morning_bright",
+  "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -822,7 +822,7 @@
     "2045": 1798749993.4764585,
     "2105": 1798751170.319153,
     "breaking-04": 1798776113.146947,
-    "0620": 1798698082.2382054,
+    "0620": 1798784471.14481,
     "1045": 1798713981.3300314,
     "1100": 1798714920.351151,
     "1115": 1798715843.8452833,
@@ -864,18 +864,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798610722.9,
-        "story"
-      ],
-      [
-        1798612083.3,
-        "feed"
-      ],
-      [
-        1798612189.5,
-        "story"
-      ],
       [
         1798614722.0,
         "feed"
@@ -1155,6 +1143,10 @@
       [
         1798782235.5,
         "feed"
+      ],
+      [
+        1798785109.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1187,10 +1179,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798698275.4,
-        "telefon gece şarjda kalırsa pil bozulur mu?"
-      ],
       [
         1798700844.8,
         "borsa i̇stanbul'da bist 100 endeksi güne yüzde 0,15 yükselişle 11.534,27 puandan başladı"
@@ -1262,16 +1250,20 @@
       [
         1798782235.5,
         "sarayburnu fatihleri yeni yılı denizde karşıladı: barış ve kardeşlik mesajı verdiler"
+      ],
+      [
+        1798785109.4,
+        "bakan bak, gazze yürüyüşünde cnn türk'e konuştu: zalimin karşısındayız"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1291,13 +1283,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Arap Birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi",
-      "s": "Arap Birliği, bölgedeki kriz ve çatışmalar nedeniyle ramazan ayı boyunca Filistin, Sudan, Yemen, İran ve Körfez bölgesinin yanı sıra Suriye ve Lübnan'ı da kapsayacak bir ateşkes önerdi. Girişim kapsamında 8 Şubat 2027'den itibaren çatışmala",
-      "c": "DÜNYA",
-      "src": "NTV"
-    },
     {
       "d": "2026-12-30",
       "t": "İddia: iPhone Air 2’nin satış beklentisi düşük",
@@ -1640,6 +1625,13 @@
       "s": "İstanbul'da Sarayburnu Fatihleri olarak bilinen grup, soğuk havaya rağmen 2027 yılını Sarayburnu Sahili'nde denize girerek karşıladı. Yaşları 50 ile 60 arasında değişen yüzücüler, yeni yılın ilk dakikalarında dünyada barış ve kardeşlik çağr",
       "c": "GÜNDEM",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Bakan Bak, Gazze yürüyüşünde CNN TÜRK'e konuştu: Zalimin karşısındayız",
+      "s": "Gençlik ve Spor Bakanı Osman Aşkın Bak, Galata Köprüsü'nde düzenlenen Gazze yürüyüşünde CNN TÜRK'e konuştu. \"Soykırıma karşı dik durmak önemli. Biz millet olarak tarihin doğru tarafında durduk. Zalimin karşısındayız\" dedi.",
+      "c": "GÜNDEM",
+      "src": "CNN Türk"
     }
   ],
   "meta_api_calls": {
@@ -1695,7 +1687,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 22,
+      "publish": 27,
       "other": 8
     }
   },
@@ -1928,9 +1920,10 @@
     },
     "2027-01-01": {
       "s:NTV": 1,
-      "g:ana akım": 1,
+      "g:ana akım": 2,
       "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1
+      "g:hükümete yakın": 1,
+      "s:CNN Türk": 1
     }
   },
   "video_specials": {
@@ -3133,7 +3126,7 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 4
+        "onay": 5
       }
     },
     "yayinlar": [
@@ -3156,6 +3149,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "Sarayburnu Fatihleri yeni yılı denizde karşıladı: Barış ve kardeşlik mesajı verdiler"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "Bakan Bak, Gazze yürüyüşünde CNN TÜRK'e konuştu: Zalimin karşısındayız"
       }
     ],
     "listeler": [],
@@ -3222,11 +3220,6 @@
     "last": "2026-12-31"
   },
   "hikaye_ayna": [
-    [
-      "17878756677694481",
-      "18142662964710792",
-      1798612189.5
-    ],
     [
       "18127234867939752",
       "18163370224478899",
@@ -3310,10 +3303,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798612192.2,
-        "ok"
-      ],
       [
         1798614750.6,
         "ok"
@@ -3432,6 +3421,10 @@
       ],
       [
         1798782254.5,
+        "ok"
+      ],
+      [
+        1798785122.3,
         "ok"
       ]
     ],
