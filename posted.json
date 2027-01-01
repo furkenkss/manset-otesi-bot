@@ -733,13 +733,13 @@
       "originals": 1
     },
     "2027-01-01": {
-      "reels": 1,
+      "reels": 2,
       "posts": 2,
       "stories": 2,
       "breaking": 1
     }
   },
-  "last_post_iso": "2027-01-01T09:21:11.131989+03:00",
+  "last_post_iso": "2027-01-01T10:01:17.825584+03:00",
   "last_breaking_iso": "2027-01-01T00:06:09.694388+03:00",
   "last_source": "CNN Türk",
   "last_category": "GÜNDEM",
@@ -837,7 +837,7 @@
     "1545": 1798731986.3550885,
     "breaking-16": 1798732912.1210828,
     "1630": 1798734663.343586,
-    "0700": 1798700474.7250285,
+    "0700": 1798786878.4601078,
     "1700": 1798736562.7540977,
     "1745": 1798739153.356843,
     "0815": 1798705073.6646056,
@@ -1147,6 +1147,10 @@
       [
         1798785109.4,
         "feed"
+      ],
+      [
+        1798787349.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1157,8 +1161,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798781463.6,
-      "usage": 34,
+      "ts": 1798786877.8,
+      "usage": 32,
       "total": 100
     },
     "feed_pauses": [
@@ -1179,10 +1183,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798700844.8,
-        "borsa i̇stanbul'da bist 100 endeksi güne yüzde 0,15 yükselişle 11.534,27 puandan başladı"
-      ],
       [
         1798702801.4,
         "pi̇yasalar açiliş özeti̇"
@@ -1254,16 +1254,20 @@
       [
         1798785109.4,
         "bakan bak, gazze yürüyüşünde cnn türk'e konuştu: zalimin karşısındayız"
+      ],
+      [
+        1798787349.0,
+        "2027 resmi tatil takvimi. i̇zin planı için kaydet."
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
@@ -1687,8 +1691,8 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 27,
-      "other": 8
+      "publish": 32,
+      "other": 9
     }
   },
   "original_content": {
@@ -3126,7 +3130,7 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 5
+        "onay": 6
       }
     },
     "yayinlar": [
@@ -3154,6 +3158,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "Bakan Bak, Gazze yürüyüşünde CNN TÜRK'e konuştu: Zalimin karşısındayız"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "2027 resmi tatil takvimi. İzin planı için kaydet."
       }
     ],
     "listeler": [],
@@ -3426,6 +3435,10 @@
       [
         1798785122.3,
         "ok"
+      ],
+      [
+        1798787355.9,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
@@ -3469,5 +3482,9 @@
   "yeni_yil": {
     "tries": 1,
     "done": "2026-12-31T12:46:07.333577+03:00"
+  },
+  "tatil_takvimi": {
+    "tries": 1,
+    "done": "2027-01-01T10:01:17.825584+03:00"
   }
 }
