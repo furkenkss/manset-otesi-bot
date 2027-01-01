@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.bloomberght.com/yapay-zeka-sirketi-ajanlarini-anlamakta-zorlaniyor-3798322",
-    "https://www.ekonomim.com/dunya/natodan-dev-sirketlere-savas-uyarisi-savas-hazirliklarina-baslayin-haberi-938666",
     "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistanin-hava-saldirisinda-3-kisi-yasamini-yitirdi-967265.html",
     "https://www.milliyet.com.tr/teknoloji/anthropicin-claudea-getirdigi-yeni-kisitlama-teknoloji-dunyasinda-tepki-cekti-7726232",
     "https://www.yenisafak.com/ekonomi/vanda-depremden-etkilenenler-icin-10-milyon-tl-kaynak-aktarildi-4884616",
@@ -499,17 +497,11 @@
     "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163",
     "https://www.cumhuriyet.com.tr/bilim-teknoloji/yapay-zeka-otomobil-kullanabildi-2569925",
     "https://www.dunya.com/gundem/belediyelerde-kpss-iddialari-gundem-oldu-bakan-ciftci-inceleme-talimati-verdi-haberi-852879",
-    "https://www.yenisafak.com/galeri/ekonomi/amasyada-425-toki-konutu-icin-geri-sayim-calismalarda-son-asama-4887779"
+    "https://www.yenisafak.com/galeri/ekonomi/amasyada-425-toki-konutu-icin-geri-sayim-calismalarda-son-asama-4887779",
+    "https://www.ekonomim.com/gundem/ev-hapsindeki-fatma-betul-sayan-kaya-avmde-geziyor-iddiasina-bassavciliktan-aciklama-haberi-941122",
+    "https://www.bloomberght.com/bloomberg-businessweek-turkiye-nin-163-sayisi-cikti-3799425"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Milliyet",
-      "title": "İzmir'de düzenlenen operasyonda koruma altındaki parmak maymun ele geçirildi",
-      "title_orig": "İzmir'de ele geçirilen canlı herkesi şaşırttı!",
-      "sum": "İzmir'in Bornova ilçesinde polisin düzenlediği operasyonda, uluslararası sözleşmeyle koruma altında bulunan bir parmak maymun ele geçirildi. Olayla ilgili bir şüpheli hakkında Kaçakçılıkla Mücadele Kanunu'na muhalefet suçundan adli işlem ba",
-      "d": "2027-01-01"
-    },
     {
       "category": "EKONOMİ",
       "source": "Yeni Şafak",
@@ -648,6 +640,13 @@
       "title": "Yüzde 88'i tamamlandı: 425 konutun büyük bölümü bitti, gözler teslim tarihine çevrildi",
       "sum": "Amasya'nın İpekköy Mahallesi'nde Toplu Konut İdaresi Başkanlığı tarafından yapılan 425 konutluk projede çalışmaların yüzde 88'i tamamlandı. 297'si 2+1 ve 128'i 3+1 daireden oluşan projenin altyapı ve çevre düzenlemesinin tamamlanmasının ard",
       "d": "2027-01-01"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Bloomberg HT",
+      "title": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı",
+      "sum": "Bloomberg Businessweek Türkiye'nin 163. sayısı \"Almanak 2026\" kapağıyla yayında...",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -736,23 +735,23 @@
       "originals": 1
     },
     "2027-01-01": {
-      "reels": 11,
+      "reels": 12,
       "posts": 7,
       "stories": 12,
       "breaking": 4
     }
   },
-  "last_post_iso": "2027-01-01T22:01:46.780469+03:00",
+  "last_post_iso": "2027-01-01T23:46:39.741419+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "Bloomberg HT",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "TEKNOLOJİ",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -822,7 +821,7 @@
     "1900": 1798830106.7911358,
     "1930": 1798831900.3162267,
     "2010": 1798834287.0290208,
-    "2045": 1798749993.4764585,
+    "2045": 1798836399.7500443,
     "2105": 1798751170.319153,
     "breaking-04": 1798776113.146947,
     "0620": 1798784471.14481,
@@ -866,10 +865,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798664300.9,
-        "feed"
-      ],
       [
         1798665038.6,
         "story"
@@ -1157,6 +1152,10 @@
       [
         1798832607.8,
         "story"
+      ],
+      [
+        1798837180.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1189,14 +1188,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798744387.2,
-        "yeni hat vergisi 2027'de 890 tl oldu"
-      ],
-      [
-        1798750679.6,
-        "yurt dışı çıkış harcı 2027'de 1.590 tl oldu"
-      ],
       [
         1798778832.8,
         "01.01.2027"
@@ -1272,16 +1263,20 @@
       [
         1798830656.5,
         "belediyelerde kpss iddiaları gündem oldu: bakan çiftçi inceleme talimatı verdi"
+      ],
+      [
+        1798837180.1,
+        "bloomberg businessweek türkiye'nin 163. sayısı çıktı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1301,13 +1296,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "Trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı",
-      "s": "ABD Başkanı Donald Trump, savaş, ölüm ve benzeri olaylar üzerine tahmine dayalı bahis oynanmasını yasaklayan yasayı imzaladı. Demokrat Senatör Adam Schiff'in sunduğu yasa tasarısı 19 Kasım'da Senato'da, 21 Aralık'ta da Temsilciler Meclisi'n",
-      "c": "DÜNYA",
-      "src": "TRT Haber"
-    },
     {
       "d": "2026-12-31",
       "t": "Maskeyle kapısına kadar geldi: ’Seni her yerde takip ediyoruz’ notuyla dürbün bıraktı",
@@ -1650,6 +1638,13 @@
       "s": "Amasya'nın İpekköy Mahallesi'nde Toplu Konut İdaresi Başkanlığı tarafından yapılan 425 konutluk projede çalışmaların yüzde 88'i tamamlandı. 297'si 2+1 ve 128'i 3+1 daireden oluşan projenin altyapı ve çevre düzenlemesinin tamamlanmasının ard",
       "c": "EKONOMİ",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı",
+      "s": "Bloomberg Businessweek Türkiye'nin 163. sayısı \"Almanak 2026\" kapağıyla yayında...",
+      "c": "GÜNDEM",
+      "src": "Bloomberg HT"
     }
   ],
   "meta_api_calls": {
@@ -1705,7 +1700,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 165,
+      "publish": 171,
       "other": 22
     }
   },
@@ -1945,7 +1940,7 @@
       "s:Sözcü": 3,
       "g:muhalif": 6,
       "s:Ekonomim": 2,
-      "g:ekonomi": 6,
+      "g:ekonomi": 7,
       "s:TRT Haber": 2,
       "g:kamu": 5,
       "s:ShiftDelete": 2,
@@ -1956,7 +1951,8 @@
       "s:Medyascope": 1,
       "s:Diken": 1,
       "s:Sabah": 1,
-      "s:Cumhuriyet": 1
+      "s:Cumhuriyet": 1,
+      "s:Bloomberg HT": 1
     }
   },
   "video_specials": {
@@ -3118,6 +3114,16 @@
       "author": "Engin_Akyurt",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-01T20:59:49Z",
+      "context": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı",
+      "provider": "pixabay",
+      "id": "34594",
+      "page_url": "https://pixabay.com/videos/id-34594/",
+      "author": "Erkut2",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -3232,7 +3238,8 @@
     "pixabay:156360",
     "pixabay:143565",
     "pixabay:190144",
-    "pixabay:66635"
+    "pixabay:66635",
+    "pixabay:34594"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3315,7 +3322,7 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 34,
+        "onay": 35,
         "ikinci": 30,
         "engel": 3
       }
@@ -3490,6 +3497,11 @@
         "gun": "2027-01-01",
         "grup": "story",
         "baslik": "Yüzde 88'i tamamlandı: 425 konutun büyük bölümü bitti, gözler teslim tarihine çevrildi"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı"
       }
     ],
     "listeler": [],
