@@ -1749,10 +1749,19 @@ LOW_INTEREST_KEYWORDS = [
 ]
 
 
+# Yaşanan olay haberleri (afet, hava, kaza) yaklaşık 3 videodan 1'inde test kitlesini aşıyor, para haberleri 20'de 1
+# (1.01.2027 ölçümü): yalnız sıralamada öne geçer
+EVENT_RE = re.compile(r"\b(?:deprem|sağanak|kar yağışı|fırtına|selde|sel felaketi|yangın|heyelan|çığ|okullar\w* tatil|"
+                      r"kazada|kazası|facia|çarpış|patlama|devril|göçük)", re.IGNORECASE)
+
+
 def score_article(article: dict, now_ts: float) -> int:
     score = CATEGORY_PRIORITY_BONUS.get(article.get("category", ""), 0)
     score += local_focus.score_adjust(article)   # yerel haber +, dış haber - (kategoriden bağımsız, başlık/özet)
     text = f"{article['title']} {article['summary']}".lower()
+
+    if EVENT_RE.search(text):
+        score += 20
 
     rank = article.get("rank", 5)
     score += max(0, 35 - rank * 6)
@@ -3599,13 +3608,14 @@ def publish_carousel_post(image_urls: list[str], caption: str, review_image: Pat
     except Exception as _cbe:
         print(f"Yönetim Kurulu (Carousel) yedek geçiş: {_cbe}")
     image_urls = [_tema_url(u, caption) for u in image_urls]
-    if _feed_paused():
-        # Akış duraklatılmış: carousel atlanmaz, slaytlar sırayla gösterilen Reels olarak çıkar
-        _reels = _kart_reels("carousel", image_urls[:10], account_guard.finalize_caption(caption))
-        if _reels is None:
-            print("Akış duraklatıldı ve slayt videosu üretilemedi; carousel atlanıyor.")
-            _skip_feed_turn()
+    # Carousel erişimi ~3, Reels ~110 (1.01.2027): slaytlar her zaman video olarak çıkar
+    _reels = _kart_reels("carousel", image_urls[:10], account_guard.finalize_caption(caption))
+    if _reels is not None:
         return "reels" if _reels else ""
+    if _feed_paused():
+        print("Akış duraklatıldı ve slayt videosu üretilemedi; carousel atlanıyor.")
+        _skip_feed_turn()
+        return ""
     caption = account_guard.finalize_caption(caption)
     caption = _final_gate("carousel", caption, image_urls[:10], review_image)
     if caption is None:
