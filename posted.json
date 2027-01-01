@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://www.milliyet.com.tr/dunya/son-dakika-disisleri-bakani-hakan-fidan-almanyada-r4-disisleri-bakanlari-toplantisina-ev-sahipligi-yapti-7724451",
-    "https://www.dunya.com/ekonomi/yabanci-bankalarin-2027-euro-ve-dolar-tahminleri-aciklandi-haberi-851499",
-    "https://www.milliyet.com.tr/dunya/son-dakika-sahildeki-kaya-oyugunda-bulundu-300-yillik-sir-cozuldu-daha-once-boylesini-gormedik-7724507",
     "https://www.trthaber.com/haber/dunya/ingiltere-disisleri-bakani-iranla-savasin-2027nin-basinda-sona-ermesi-gerekiyor-967103.html",
     "https://www.yenisafak.com/gundem/piyasa-degeri-115-milyon-lira-kacak-kozmetik-urun-ele-gecirildi-4883985",
     "https://www.ekonomim.com/sirketler/fitch-vestelin-kredi-notunu-yukseltti-haberi-938476",
@@ -499,7 +496,10 @@
     "https://www.ekonomim.com/ekonomi/emekli-zamminda-tarih-netlesti-kademeli-emeklilik-icin-karar-aciklandi-haberi-941000",
     "https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-940998",
     "https://shiftdelete.net/yurt-disi-cikis-harci-2027",
-    "https://www.ntv.com.tr/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-1758190"
+    "https://www.ntv.com.tr/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-1758190",
+    "https://www.ntv.com.tr/dunya/trump-73-yillik-soguk-savas-yasasini-geri-getirdi-1758199",
+    "https://www.trthaber.com/haber/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi-968715.html",
+    "https://www.aa.com.tr/tr/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi/4177622"
   ],
   "today_items": [
     {
@@ -812,14 +812,14 @@
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
-  "daily_report_sent": "2026-12-30",
+  "daily_report_sent": "2026-12-31",
   "run_slots": {
     "1900": 1798743707.4150696,
     "1930": 1798745503.9730792,
     "2010": 1798747886.3155463,
     "2045": 1798749993.4764585,
     "2105": 1798751170.319153,
-    "breaking-04": 1798689716.8608727,
+    "breaking-04": 1798776113.146947,
     "0620": 1798698082.2382054,
     "1045": 1798713981.3300314,
     "1100": 1798714920.351151,
@@ -862,10 +862,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798581780.6,
-        "feed"
-      ],
       [
         1798605757.1,
         "feed"
@@ -1167,7 +1163,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798768916.0,
+      "ts": 1798776112.4,
       "usage": 36,
       "total": 100
     },
@@ -1710,7 +1706,7 @@
     },
     "2027-01-01": {
       "publish": 5,
-      "other": 6
+      "other": 7
     }
   },
   "original_content": {
