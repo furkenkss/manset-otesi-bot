@@ -19,12 +19,12 @@ on:
     - cron: '45 17 * * *'  # 20:45 TSI
     - cron: '0 19 * * *'   # 22:00 TSI
     - cron: '45 20 * * *'  # 23:45 TSI
-    # POST & ÖZGÜN KARTLAR (7/gün: Piyasalar Açılış/Kapanış + Haber Postları)
-    - cron: '30 7 * * *'   # 10:30 TSI Piyasalar Açılış (+ Story ayna)
+    # POST & ÖZGÜN KARTLAR (7/gün: Özel Kartlar + Haber Postları)
+    - cron: '30 7 * * *'   # 10:30 TSI Haber Postu
     - cron: '0 9 * * *'    # 12:00 TSI Haber Post
     - cron: '0 11 * * *'   # 14:00 TSI Haber Post
     - cron: '30 13 * * *'  # 16:30 TSI Haber Post
-    - cron: '30 15 * * *'  # 18:30 TSI Piyasalar Kapanış
+    - cron: '30 15 * * *'  # 18:30 TSI Haber Postu
     - cron: '15 17 * * *'  # 20:15 TSI Haber Post
     - cron: '10 20 * * *'  # 23:10 TSI Haber Post
     # ÖZGÜN BİLGİ CAROUSEL'I (2/gün, telifsiz, original_content.py) — mevcut paylaşımlara EK
