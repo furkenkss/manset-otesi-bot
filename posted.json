@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistanin-hava-saldirisinda-3-kisi-yasamini-yitirdi-967265.html",
-    "https://www.milliyet.com.tr/teknoloji/anthropicin-claudea-getirdigi-yeni-kisitlama-teknoloji-dunyasinda-tepki-cekti-7726232",
     "https://www.yenisafak.com/ekonomi/vanda-depremden-etkilenenler-icin-10-milyon-tl-kaynak-aktarildi-4884616",
     "https://www.ntv.com.tr/yasam/galeri-2-bin-400-yillik-antik-kentte-tarihi-mezarlar-cople-doldu-1756537",
     "https://www.hurriyet.com.tr/gundem/eski-aym-baskani-ozkayadan-cumhurbaskani-erdogana-veda-ziyareti-43421969",
@@ -499,17 +497,11 @@
     "https://www.dunya.com/gundem/belediyelerde-kpss-iddialari-gundem-oldu-bakan-ciftci-inceleme-talimati-verdi-haberi-852879",
     "https://www.yenisafak.com/galeri/ekonomi/amasyada-425-toki-konutu-icin-geri-sayim-calismalarda-son-asama-4887779",
     "https://www.ekonomim.com/gundem/ev-hapsindeki-fatma-betul-sayan-kaya-avmde-geziyor-iddiasina-bassavciliktan-aciklama-haberi-941122",
-    "https://www.bloomberght.com/bloomberg-businessweek-turkiye-nin-163-sayisi-cikti-3799425"
+    "https://www.bloomberght.com/bloomberg-businessweek-turkiye-nin-163-sayisi-cikti-3799425",
+    "https://www.dunya.com/ekonomi/yeni-yil-zamlarla-geldi-trafik-cezalari-mtv-ve-kopru-ucretleri-artti-haberi-852886",
+    "https://www.dunya.com/sektorler/turizm/yil-basinda-uc-gunluk-tatil-paketlerine-talep-patlamasi-peri-bacalarindan-kayak-pistlerine-rezervasyon-yarisi-haberi-852884"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Yeni Şafak",
-      "title": "Aralık 2026 enflasyon rakamları 4 Ocak Pazartesi günü saat 10.00'da açıklanacak",
-      "title_orig": "Memur ve emeklinin gözü aralık ayı enflasyonunda",
-      "sum": "Devlet memurları, sözleşmeliler ve memur emeklileri, maaş artışını belirleyecek olan aralık ayı enflasyon verilerini bekliyor. Temmuz-kasım döneminde tüketici fiyatlarında yüzde 9,49 artış gerçekleşti ve 5 aylık dönemde maaşlara yapılan yüz",
-      "d": "2027-01-01"
-    },
     {
       "category": "GÜNDEM",
       "source": "Dünya",
@@ -647,15 +639,16 @@
       "title": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı",
       "sum": "Bloomberg Businessweek Türkiye'nin 163. sayısı \"Almanak 2026\" kapağıyla yayında...",
       "d": "2027-01-01"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı",
+      "sum": "Yılbaşı tatilinin cuma gününe denk gelmesiyle üç gecelik paketlere talep patlaması yaşandı. Tatilciler rotayı Antalya, Kıbrıs, Kapadokya ve Kars'a çevirirken sanatçılı otel programları ile kayak merkezleri yoğun ilgi gördü. Üç gecelik lüks ",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
-    "2026-12-19": {
-      "reels": 13,
-      "posts": 2,
-      "stories": 11,
-      "breaking": 0
-    },
     "2026-12-20": {
       "reels": 2,
       "posts": 1,
@@ -739,26 +732,31 @@
       "posts": 7,
       "stories": 12,
       "breaking": 4
+    },
+    "2027-01-02": {
+      "reels": 0,
+      "posts": 0,
+      "stories": 1,
+      "breaking": 0
     }
   },
   "last_post_iso": "2027-01-01T23:46:39.741419+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "Bloomberg HT",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "TEKNOLOJİ",
     "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
   "special_days": {
-    "2026-12-19": [],
     "2026-12-20": [
       "original_am",
       "original_pm"
@@ -810,7 +808,8 @@
     ],
     "2027-01-01": [
       "top5_morning"
-    ]
+    ],
+    "2027-01-02": []
   },
   "token_check_date": "2027-01-02",
   "daily_summary_posted_dates": [
@@ -822,7 +821,7 @@
     "1930": 1798831900.3162267,
     "2010": 1798834287.0290208,
     "2045": 1798836399.7500443,
-    "2105": 1798751170.319153,
+    "2105": 1798837561.3967547,
     "breaking-04": 1798776113.146947,
     "0620": 1798784471.14481,
     "1045": 1798800406.048427,
@@ -865,10 +864,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798665038.6,
-        "story"
-      ],
       [
         1798668306.6,
         "story"
@@ -1156,6 +1151,10 @@
       [
         1798837180.1,
         "feed"
+      ],
+      [
+        1798838049.5,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1166,7 +1165,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798833718.7,
+      "ts": 1798837560.7,
       "usage": 35,
       "total": 100
     },
@@ -1296,13 +1295,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "Maskeyle kapısına kadar geldi: ’Seni her yerde takip ediyoruz’ notuyla dürbün bıraktı",
-      "s": "Antalya'nın Manavgat ilçesinde Z.E. isimli vatandaşın evinin kapısına dürbün ve tehdit içerikli notlar bırakan Mahsun E., jandarma ekiplerinin 36 saatlik kamera incelemesi sonucu yakalandı. Şüphelinin bıraktığı notta, \"Daltonlar her yerde,",
-      "c": "GÜNDEM",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-31",
       "t": "İhracat arttı, ithalat hızlandı: Dış ticaret açığında yüzde 30,1’lik artış",
@@ -1645,6 +1637,13 @@
       "s": "Bloomberg Businessweek Türkiye'nin 163. sayısı \"Almanak 2026\" kapağıyla yayında...",
       "c": "GÜNDEM",
       "src": "Bloomberg HT"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı",
+      "s": "Yılbaşı tatilinin cuma gününe denk gelmesiyle üç gecelik paketlere talep patlaması yaşandı. Tatilciler rotayı Antalya, Kıbrıs, Kapadokya ve Kars'a çevirirken sanatçılı otel programları ile kayak merkezleri yoğun ilgi gördü. Üç gecelik lüks",
+      "c": "EKONOMİ",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1704,8 +1703,8 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 0,
-      "other": 1
+      "publish": 6,
+      "other": 2
     }
   },
   "original_content": {
@@ -1896,26 +1895,6 @@
   },
   "channel_summary_sent": "2027-01-01",
   "source_mix": {
-    "2026-12-30": {
-      "s:Ekonomim": 2,
-      "g:ekonomi": 5,
-      "s:Cumhuriyet": 3,
-      "g:muhalif": 5,
-      "s:Dünya": 3,
-      "s:Hürriyet": 3,
-      "g:ana akım": 7,
-      "s:Yeni Şafak": 4,
-      "g:hükümete yakın": 6,
-      "s:Diken": 2,
-      "s:NTV": 1,
-      "s:CNN Türk": 1,
-      "s:Euronews Türkçe": 2,
-      "s:Sabah": 2,
-      "s:TRT Haber": 3,
-      "g:kamu": 6,
-      "s:Anadolu Ajansı": 3,
-      "s:ShiftDelete": 1
-    },
     "2026-12-31": {
       "s:Bloomberg HT": 1,
       "g:ekonomi": 5,
@@ -1957,6 +1936,10 @@
       "s:Sabah": 1,
       "s:Cumhuriyet": 1,
       "s:Bloomberg HT": 1
+    },
+    "2027-01-02": {
+      "s:Dünya": 1,
+      "g:ekonomi": 1
     }
   },
   "video_specials": {
@@ -3329,183 +3312,16 @@
         "onay": 35,
         "ikinci": 30,
         "engel": 3
+      },
+      "2027-01-02": {
+        "onay": 1
       }
     },
     "yayinlar": [
       {
-        "gun": "2027-01-01",
+        "gun": "2027-01-02",
         "grup": "story",
-        "baslik": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "01.01.2027"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "story",
-        "baslik": ""
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "Sarayburnu Fatihleri yeni yılı denizde karşıladı: Barış ve kardeşlik mesajı verdiler"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "Bakan Bak, Gazze yürüyüşünde CNN TÜRK'e konuştu: Zalimin karşısındayız"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "2027 resmi tatil takvimi. İzin planı için kaydet."
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "İddia: Motorinde 1,80 TL indirim yapılırken otogaz fiyatlarında 4 TL indirim bekleniyor"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "story",
-        "baslik": "Yapay zeka saldırıya geçti: 5 eyalette acil durum ilan edildi"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "story",
-        "baslik": "Evini satan ve kiraya verenler dikkat: 2027'de vergi istisnaları değişti"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "2027 MTV tutarları belli oldu"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "story",
-        "baslik": "Hem ehliyetsiz hem alkollü 3. kez yakalandı"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "Ar-Ge amaçlı ithalata gümrük kolaylığı"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "story",
-        "baslik": "Rusya ve Ukrayna, yılbaşı ateşkesinde 700 savaş esirini takas etti"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "Rusya ve Ukrayna, yılbaşı ateşkesinde 700 savaş esirini takas etti"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "story",
-        "baslik": "İzmir'de düzenlenen operasyonda koruma altındaki parmak maymun ele geçirildi"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "Aralık 2026 enflasyon rakamları 4 Ocak Pazartesi günü saat 10.00'da açıklanacak"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "Gebze-Darıca Metro Hattı bahar aylarında hizmete açılacak"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "story",
-        "baslik": "Geçen yıl 21 tünel ve 161 köprü tamamlandı"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "story",
-        "baslik": "Karar imzalandı: Bir nesil 'sigara' nedir bilmeyecek"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "Elektrik santrallerine kasımda 1,09 milyar liralık destek"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "story",
-        "baslik": "Çanakkale'de fırtına engeli: Yarın yapılacak 8 feribot seferi iptal edildi"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "Yemek ücretinde 2027 tarifesi açıklandı: Günlük tutar 418 TL oldu"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "story",
-        "baslik": "Bir okşa, bin mırlasın"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "Yeni yıla karanlıkta girdiler: Avrupa'nın göbeğinde 52 Bin ev elektriksiz kaldı"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "ABD ordusu, İran'a karşı abluka dahil görevlerde 20'den fazla gemisinin olduğunu açıkladı"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "story",
-        "baslik": "Merhametin kalbi İstanbul'da attı"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "1. 2027 yılı günlük yemek bedeli vergi istisnası 418 TL oldu. Yol istisnası ise 200 TL'ye yükseltildi."
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "story",
-        "baslik": "İddia: Galaxy S27 Pro ve Ultra maketleri ortaya çıktı"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "Tarım ve Orman Bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "story",
-        "baslik": "Yapay zeka otomobil kullanabildi"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "Belediyelerde KPSS iddiaları gündem oldu: Bakan Çiftçi inceleme talimatı verdi"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "story",
-        "baslik": "Yüzde 88'i tamamlandı: 425 konutun büyük bölümü bitti, gözler teslim tarihine çevrildi"
-      },
-      {
-        "gun": "2027-01-01",
-        "grup": "akis",
-        "baslik": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı"
+        "baslik": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı"
       }
     ],
     "listeler": [],
