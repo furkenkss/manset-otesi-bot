@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.yenisafak.com/ekonomi/vanda-depremden-etkilenenler-icin-10-milyon-tl-kaynak-aktarildi-4884616",
     "https://www.ntv.com.tr/yasam/galeri-2-bin-400-yillik-antik-kentte-tarihi-mezarlar-cople-doldu-1756537",
     "https://www.hurriyet.com.tr/gundem/eski-aym-baskani-ozkayadan-cumhurbaskani-erdogana-veda-ziyareti-43421969",
     "https://www.yenisafak.com/galeri/ekonomi/icisleri-bakanligi-personel-alimi-sonuclari-sorgulama-ekrani-1170-sozlesmeli-personel-alimi-sonuclari-aciklandi-4882524",
@@ -499,17 +498,10 @@
     "https://www.ekonomim.com/gundem/ev-hapsindeki-fatma-betul-sayan-kaya-avmde-geziyor-iddiasina-bassavciliktan-aciklama-haberi-941122",
     "https://www.bloomberght.com/bloomberg-businessweek-turkiye-nin-163-sayisi-cikti-3799425",
     "https://www.dunya.com/ekonomi/yeni-yil-zamlarla-geldi-trafik-cezalari-mtv-ve-kopru-ucretleri-artti-haberi-852886",
-    "https://www.dunya.com/sektorler/turizm/yil-basinda-uc-gunluk-tatil-paketlerine-talep-patlamasi-peri-bacalarindan-kayak-pistlerine-rezervasyon-yarisi-haberi-852884"
+    "https://www.dunya.com/sektorler/turizm/yil-basinda-uc-gunluk-tatil-paketlerine-talep-patlamasi-peri-bacalarindan-kayak-pistlerine-rezervasyon-yarisi-haberi-852884",
+    "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-sona-erdi-968820.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Dünya",
-      "title": "Gebze-Darıca Metro Hattı bahar aylarında hizmete açılacak",
-      "title_orig": "Gebze-Darıca metrosu ne zaman açılacak? Başkan Büyükakın hedeflenen tarihi açıkladı",
-      "sum": "Kocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın, Gebze-Darıca Metro Hattı'nın bahar aylarında Cumhurbaşkanı Recep Tayyip Erdoğan'ın katılımıyla açılmasının hedeflendiğini duyurdu. Hattın devreye girmesiyle yaklaşık 50-55 bin aracın traf",
-      "d": "2027-01-01"
-    },
     {
       "category": "GÜNDEM",
       "source": "Anadolu Ajansı",
@@ -646,6 +638,13 @@
       "title": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı",
       "sum": "Yılbaşı tatilinin cuma gününe denk gelmesiyle üç gecelik paketlere talep patlaması yaşandı. Tatilciler rotayı Antalya, Kıbrıs, Kapadokya ve Kars'a çevirirken sanatçılı otel programları ile kayak merkezleri yoğun ilgi gördü. Üç gecelik lüks ",
       "d": "2027-01-01"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "TRT Haber",
+      "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi",
+      "sum": "ABD'nin arabuluculuğuyla 31 Aralık'ta yürürlüğe giren yılbaşı geçici ateşkesinin süresi doldu. Taraflar ateşkes süresince birbirlerini ihlalle suçladı. Rusya Savunma Bakanlığı, Ukrayna ordusunun ateşkesi 4 bin 7 kez ihlal ettiğini bildirdi.",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -737,20 +736,20 @@
       "reels": 0,
       "posts": 0,
       "stories": 1,
-      "breaking": 0
+      "breaking": 1
     }
   },
   "last_post_iso": "2027-01-01T23:46:39.741419+03:00",
-  "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_breaking_iso": "2027-01-02T00:55:10.846011+03:00",
+  "last_source": "TRT Haber",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "EKONOMİ",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "DÜNYA"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -860,7 +859,8 @@
     "0730": 1798788693.3575568,
     "0900": 1798794120.4838428,
     "1840": 1798828939.974197,
-    "breaking-17": 1798738689.7423742
+    "breaking-17": 1798738689.7423742,
+    "breaking-21": 1798840510.8584507
   },
   "account_guard": {
     "log": [
@@ -1155,6 +1155,14 @@
       [
         1798838049.5,
         "story"
+      ],
+      [
+        1798840737.3,
+        "story"
+      ],
+      [
+        1798840844.8,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1266,6 +1274,10 @@
       [
         1798837180.1,
         "bloomberg businessweek türkiye'nin 163. sayısı çıktı"
+      ],
+      [
+        1798840844.8,
+        "rusya ile ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi"
       ]
     ],
     "recent_variants": {
@@ -1278,12 +1290,12 @@
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
-        "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'ni takip et.",
-        "Önemli gelişmeleri kaçırmamak için @manset.otesi'ni takip et, gönderiyi kaydet."
+        "Önemli gelişmeleri kaçırmamak için @manset.otesi'ni takip et, gönderiyi kaydet.",
+        "Günün özeti için @manset.otesi'ni takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1295,13 +1307,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "İhracat arttı, ithalat hızlandı: Dış ticaret açığında yüzde 30,1’lik artış",
-      "s": "TÜİK verilerine göre kasım ayında ihracat yıllık bazda yüzde 9,1 artarak 24 milyar 565 milyon dolara, ithalat ise yüzde 14,6 artarak 34 milyar 986 milyon dolara yükseldi. Dış ticaret açığı yüzde 30,1 artışla 10 milyar 421 milyon dolar oldu.",
-      "c": "EKONOMİ",
-      "src": "Dünya"
-    },
     {
       "d": "2026-12-31",
       "t": "Galaxy Watch Ultra2’nin dalış bilgisayarı özellikleri hâlâ beklemede",
@@ -1644,6 +1649,13 @@
       "s": "Yılbaşı tatilinin cuma gününe denk gelmesiyle üç gecelik paketlere talep patlaması yaşandı. Tatilciler rotayı Antalya, Kıbrıs, Kapadokya ve Kars'a çevirirken sanatçılı otel programları ile kayak merkezleri yoğun ilgi gördü. Üç gecelik lüks",
       "c": "EKONOMİ",
       "src": "Dünya"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi",
+      "s": "ABD'nin arabuluculuğuyla 31 Aralık'ta yürürlüğe giren yılbaşı geçici ateşkesinin süresi doldu. Taraflar ateşkes süresince birbirlerini ihlalle suçladı. Rusya Savunma Bakanlığı, Ukrayna ordusunun ateşkesi 4 bin 7 kez ihlal ettiğini bildirdi.",
+      "c": "DÜNYA",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1703,7 +1715,7 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 6,
+      "publish": 16,
       "other": 2
     }
   },
@@ -1939,7 +1951,9 @@
     },
     "2027-01-02": {
       "s:Dünya": 1,
-      "g:ekonomi": 1
+      "g:ekonomi": 1,
+      "s:TRT Haber": 1,
+      "g:kamu": 1
     }
   },
   "video_specials": {
@@ -3314,7 +3328,7 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 1
+        "onay": 3
       }
     },
     "yayinlar": [
@@ -3322,6 +3336,16 @@
         "gun": "2027-01-02",
         "grup": "story",
         "baslik": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "story",
+        "baslik": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "akis",
+        "baslik": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi"
       }
     ],
     "listeler": [],
@@ -3427,6 +3451,11 @@
       "18121329353325745",
       "18019486865760465",
       1798798377.5
+    ],
+    [
+      "18095558675252291",
+      "18131897147018385",
+      1798840737.3
     ]
   ],
   "piyasa_deneme": [
@@ -3603,27 +3632,31 @@
       [
         1798826224.1,
         "ok"
+      ],
+      [
+        1798840851.0,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
     "channel": "6b2f8ef301be4a856c055062",
     "handle": "mansetotesitr",
     "analiz": {
-      "date": "2027-01-01",
-      "notes": "1. Metne doğrudan haberin öznesi veya okurun cebine/hayatına dokunan en somut sonuçla başlayın; giriş cümlesini dolaylı anlatımlardan arındırın.\n\n2. Cümleleri tek bir ana fikre odaklayın ve 280 karakter sınırını zorlamadan, okurun tek bakışta anlayabileceği netlikte (maksimum 2 cümle) tutun.\n\n3. Okurun günlük yaşamını doğrudan etkileyen (fiyat, vergi, kredi, yasal düzenleme) verileri, \"ne değişti?\" sorusunun cevabını en başa koyarak öne çıkarın.\n\n4. Okurun bugün en çok aradığı konu başlıkları ile haberin içeriği arasında doğrudan bir bağ kurun; teknik detaydan ziyade, bilginin okur için taşıdığı \"faydayı\" vurgulayın.",
+      "date": "2027-01-02",
+      "notes": "1. İlk cümle, okurun günlük hayatına veya cebine doğrudan dokunan somut gelişmeyi (karar, fiyat, oran) içeren net bir yargı cümlesiyle başlamalıdır.\n\n2. Metinler 280 karakter sınırını zorlamayacak şekilde, gereksiz bağlaçlardan arındırılmış, en fazla iki kısa paragraf veya madde imi kullanılarak yazılmalıdır.\n\n3. Haber, \"ne oldu\" sorusuna yanıt veren temel veriyi merkeze almalı; yorum, tahmin veya sübjektif sıfatlardan kaçınarak sadece resmi kaynaklardan gelen kesin bilgiyi aktarmalıdır.\n\n4. Okurun bugün en çok ilgilendiği \"ekonomik değişimler ve yaşam maliyeti\" odaklı konular, teknik detaylardan ziyade vatandaşın alım gücüne etkisini vurgulayan bir dille sunulmalıdır.",
       "trends": [
-        "engelli araç yeni düzenleme resmi gazete (2000+)",
-        "hisse (100+)",
-        "habertürk (200+)",
-        "petrol (200+)",
-        "thunder - heat (100+)",
-        "namaz vakitleri (5000+)",
-        "izmir namaz (100+)",
-        "galata köprüsü (2000+)",
-        "müge anlı (1000+)",
-        "kandilli (5000+)"
+        "eşref tek izle 1. bölüm izle (200+)",
+        "amir rrahmani (2000+)",
+        "fernando muslera (200+)",
+        "2 ocak (200+)",
+        "ليدز ضد إيفرتون (100+)",
+        "2027 kidem tazminat tavan (200+)",
+        "emine erdoğan (1000+)",
+        "melek angun (100+)",
+        "leeds united (2000+)",
+        "göcek tüneli (2000+)"
       ],
-      "measured": 19
+      "measured": 13
     }
   },
   "son_basvuru": {
