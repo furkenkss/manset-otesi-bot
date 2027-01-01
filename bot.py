@@ -4254,6 +4254,7 @@ import econ_flash
 import gunluk_seri
 import kar_tatili
 import sahne_reels
+import tatil_takvimi
 import yarin
 import yeni_yil
 import zam_hesabi
@@ -4634,6 +4635,21 @@ def try_new_year_reel(now_tr: datetime, data: dict, demo: bool = False) -> bool:
     return True
 
 
+def try_holiday_reel(now_tr: datetime, data: dict, demo: bool = False) -> bool:
+    """"2027 tatil takvimi" (tatil_takvimi.py): bir Reels turunun yerine, bir kez."""
+    if not demo and not tatil_takvimi.due(data, now_tr):
+        return False
+    content = tatil_takvimi.content()
+    tatil_takvimi.note_try(data)
+    if not _publish_scene_reel(content, now_tr, data, ACCENT_RED, "tatil takvimi"):
+        save_posted(data)
+        return False
+    tatil_takvimi.mark_done(data, now_tr)
+    save_posted(data)
+    write_step_summary("REEL - 2027 TATİL TAKVİMİ", "Resmi tatiller ve bayramlar", "tatil_takvimi")
+    return True
+
+
 def try_tomorrow_reel(now_tr: datetime, data: dict, demo: bool = False) -> bool:
     """"Yarın ne var?" (yarin.py): akşam bir Reels turunun yerine. Kesin takvimde yeterli olay yoksa False."""
     if not demo and not yarin.due(data, now_tr):
@@ -4719,7 +4735,7 @@ def try_video_special_reel(now_tr: datetime, data: dict, date_str: str) -> bool:
         vs.pop(k, None)
     done = vs.setdefault(day, [])
     series_due = gunluk_seri.due(data, now_tr, "news")
-    if try_new_year_reel(now_tr, data) or try_raise_reel(now_tr, data) or try_deadline_reel(now_tr, data):
+    if try_new_year_reel(now_tr, data) or try_holiday_reel(now_tr, data) or try_raise_reel(now_tr, data) or try_deadline_reel(now_tr, data):
         return True
     if len(done) >= MAX_DAILY_VIDEO_SPECIALS:
         # seri ve "yarın ne var" günlük özel video sınırına takılmaz
@@ -4938,7 +4954,7 @@ def main():
             print("::error::video_deneme modu yalnız deneme modunda (dry_run) çalışır.")
         return
     demos = {"yilbasi": try_new_year_reel, "yarin": try_tomorrow_reel, "zam_hesabi": try_raise_reel,
-             "son_basvuru": try_deadline_reel}
+             "son_basvuru": try_deadline_reel, "tatil_takvimi": try_holiday_reel}
     if FORCE_MODE in demos:  # yalnız deneme modu
         if not DRY_RUN:
             print(f"::error::{FORCE_MODE} modu yalnız deneme modunda (dry_run) çalışır.")

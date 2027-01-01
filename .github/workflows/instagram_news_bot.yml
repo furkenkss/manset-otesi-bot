@@ -66,6 +66,7 @@ on:
           - yarin  # yalnız dry_run ile: "Yarın ne var?" Reels denemesi
           - zam_hesabi  # yalnız dry_run ile: "Sana ne kadar?" zam hesabı Reels denemesi (oranlar örnek)
           - son_basvuru  # yalnız dry_run ile: "Son başvuru tarihleri" Reels denemesi
+          - tatil_takvimi  # yalnız dry_run ile: 2027 tatil takvimi Reels denemesi
           - asgari_ucret  # asgari_net boşsa toplantı, doluysa sonuç Reels'i
           - kar_tatili  # kar tatili tarayıcısı tetikler (kar_tatili.py); il/gün yoksa hiçbir şey yapmaz
           - econ_flash  # ekonomi son dakika tarayıcısı tetikler (econ_flash_scan.yml); flash_topic ister
