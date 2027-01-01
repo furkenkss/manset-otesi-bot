@@ -123,7 +123,7 @@ def main():
 
     reset()
     bot.publish_carousel_post(URLS, cap())
-    check(any(d.get("media_type") == "CAROUSEL" for d in sent), "akış açıkken carousel aynen kalır")
+    check([d.get("media_type") for d in sent if d.get("media_type")] == ["REELS"], "akış açıkken de carousel video olur")
 
     real = post_reels.render
     post_reels.render = lambda *a, **k: (_ for _ in ()).throw(RuntimeError("ffmpeg yok"))
@@ -145,7 +145,7 @@ def main():
     reset(paused=True)
     check(post_reels.kaydir("Kaydır", "İzle") == "İzle", "duraklatmada kart metni 'kaydır' demez")
     reset()
-    check(post_reels.kaydir("Kaydır", "İzle") == "Kaydır", "akış açıkken metin aynı")
+    check(post_reels.kaydir("Kaydır", "İzle") == "İzle", "carousel hep video: kaydır yazmaz")
     print("TÜM TESTLER GEÇTİ")
 
 
