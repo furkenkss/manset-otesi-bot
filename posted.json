@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.cnnturk.com/ekonomi/asgari-ucret-2027-son-dakika-asgari-ucret-ne-zaman-aciklanacak-2027-asgari-ucret-zammi-ne-kadar-olacak-asgari-ucret-tespit-komisyonu-3509283",
     "https://www.milliyet.com.tr/dunya/rusyada-askeri-hastanede-yangin-7-asker-hayatini-kaybetti-7725081",
     "https://www.dunya.com/ekonomi/170-yillik-perakende-devi-iflasin-esiginde-yuzlerce-calisanin-gelecegi-belirsiz-haberi-851574",
     "https://www.diken.com.tr/abdden-israile-7-milyar-dolarlik-silah-satisi-iste-bildiklerimiz/?utm_source=rss&utm_medium=rss&utm_campaign=abdden-israile-7-milyar-dolarlik-silah-satisi-iste-bildiklerimiz",
@@ -499,17 +498,10 @@
     "https://www.yenisafak.com/ekonomi/memur-ve-emeklinin-gozu-aralik-ayi-enflasyonunda-4887716",
     "https://www.dunya.com/ekonomi/gebze-darica-metrosu-ne-zaman-acilacak-baskan-buyukakin-hedeflenen-tarihi-acikladi-haberi-852851",
     "https://www.aa.com.tr/tr/ekonomi/gecen-yil-21-tunel-ve-161-kopru-tamamlandi/4177972",
-    "https://www.sozcu.com.tr/karar-imzalandi-bir-nesil-sigara-nedir-bilmeyecek-p395466"
+    "https://www.sozcu.com.tr/karar-imzalandi-bir-nesil-sigara-nedir-bilmeyecek-p395466",
+    "https://www.trthaber.com/haber/ekonomi/elektrik-santrallerine-kasimda-109-milyar-liralik-destek-968784.html"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "CNN Türk",
-      "title": "İstanbul'da yılbaşı gecesi kesintisiz ulaşım 9 metro hattı sabaha kadar açık",
-      "title_orig": "İstanbul'da yılbaşı gecesi kesintisiz ulaşım! 9 metro hattı sabaha kadar açık",
-      "sum": "Metro İstanbul, yılbaşı gecesi 9 metro hattında seferlerin sabaha kadar kesintisiz devam edeceğini duyurdu. 31 Aralık'yı 1 Ocak'a bağlayan gece M1A Yenikapı-Atatürk Havalimanı, M1B Yenikapı-Kirazlı, M2 Yenikapı-Hacıosman, M3 Bakırköy-Kayaşe",
-      "d": "2026-12-31"
-    },
     {
       "category": "EKONOMİ",
       "source": "ShiftDelete",
@@ -647,6 +639,13 @@
       "title": "Karar imzalandı: Bir nesil 'sigara' nedir bilmeyecek",
       "sum": "İngiltere'de sigarasız nesil yaratmayı amaçlayan yeni düzenleme yürürlüğe girdi. Bu kapsamda 1 Ocak 2009 ve sonrasında doğan herkese, 18 yaşını doldurmuş olsalar dahi tütün ve tütün ürünleri satışı yasaklandı. Sağlık Bakanı Robbie Butler ka",
       "d": "2027-01-01"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "TRT Haber",
+      "title": "Elektrik santrallerine kasımda 1,09 milyar liralık destek",
+      "sum": "Türkiye Elektrik İletim AŞ, kasım ayı için 14 doğal gaz yakıtlı elektrik üretim santraline toplam 1 milyar 87 milyon 800 bin lira kapasite ödemesi yapacak. Kapasite mekanizması çerçevesinde belirlenen bu ödemeler kapsamında her bir santrile",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -735,23 +734,23 @@
       "originals": 1
     },
     "2027-01-01": {
-      "reels": 5,
+      "reels": 6,
       "posts": 5,
       "stories": 6,
       "breaking": 4
     }
   },
-  "last_post_iso": "2027-01-01T14:15:46.609617+03:00",
+  "last_post_iso": "2027-01-01T15:31:37.166053+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "Sözcü",
-  "last_category": "GÜNDEM",
+  "last_source": "TRT Haber",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -849,7 +848,7 @@
     "0930": 1798795894.0148025,
     "0945": 1798796764.037884,
     "breaking-20": 1798747325.3848276,
-    "1230": 1798720264.362336,
+    "1230": 1798806697.1744328,
     "breaking-22": 1798754516.3503861,
     "1530": 1798731119.7176075,
     "breaking-06": 1798783334.1109784,
@@ -865,10 +864,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798634464.1,
-        "feed"
-      ],
       [
         1798636131.7,
         "story"
@@ -1160,6 +1155,10 @@
       [
         1798805060.0,
         "story"
+      ],
+      [
+        1798807440.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1192,14 +1191,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798716615.8,
-        "2027 yılı yaş çay sezonu hazırlıkları başladı"
-      ],
-      [
-        1798720889.5,
-        "singapur sağlık bakanına göre ülkedeki siber saldırıların \"ana noktası\" sağlık sektörü"
-      ],
       [
         1798724464.6,
         "sultangazi’de korkutan yangın: mahsur kalan anne ve çocuğunu çevredekiler kurtardı"
@@ -1271,16 +1262,20 @@
       [
         1798802758.8,
         "gebze-darıca metro hattı bahar aylarında hizmete açılacak"
+      ],
+      [
+        1798807440.4,
+        "elektrik santrallerine kasımda 1,09 milyar liralık destek"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1300,13 +1295,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "TÜBİTAKtan Görünmezlik Pelerini için çağrı: GÖLGE Projesi başlıyor",
-      "s": "TÜBİTAK Savunma ve Güvenlik Teknolojileri Araştırma Destek Grubu (SAVTAG), askerlerin termal kameralarla görüntülenmesini engellemek veya görüntüleme sistemini yanıltmak amacıyla Görünmezlik Yeteneği (GÖLGE) Projesi için çağrı açtı. Pelerin",
-      "c": "GÜNDEM",
-      "src": "TRT Haber"
-    },
     {
       "d": "2026-12-30",
       "t": "Havalimanında yolcuların uçaklara güvenli geçişini biniş köprüsü operatörleri sağlıyor",
@@ -1649,6 +1637,13 @@
       "s": "İngiltere'de sigarasız nesil yaratmayı amaçlayan yeni düzenleme yürürlüğe girdi. Bu kapsamda 1 Ocak 2009 ve sonrasında doğan herkese, 18 yaşını doldurmuş olsalar dahi tütün ve tütün ürünleri satışı yasaklandı. Sağlık Bakanı Robbie Butler ka",
       "c": "GÜNDEM",
       "src": "Sözcü"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Elektrik santrallerine kasımda 1,09 milyar liralık destek",
+      "s": "Türkiye Elektrik İletim AŞ, kasım ayı için 14 doğal gaz yakıtlı elektrik üretim santraline toplam 1 milyar 87 milyon 800 bin lira kapasite ödemesi yapacak. Kapasite mekanizması çerçevesinde belirlenen bu ödemeler kapsamında her bir santrile",
+      "c": "EKONOMİ",
+      "src": "TRT Haber"
     }
   ],
   "meta_api_calls": {
@@ -1704,7 +1699,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 95,
+      "publish": 102,
       "other": 15
     }
   },
@@ -1945,8 +1940,8 @@
       "g:muhalif": 2,
       "s:Ekonomim": 2,
       "g:ekonomi": 3,
-      "s:TRT Haber": 1,
-      "g:kamu": 2,
+      "s:TRT Haber": 2,
+      "g:kamu": 3,
       "s:ShiftDelete": 1,
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
@@ -3031,6 +3026,26 @@
       "author": "useche360",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-01T12:44:10Z",
+      "context": "Elektrik santrallerine kasımda 1,09 milyar liralık destek",
+      "provider": "pixabay",
+      "id": "139035",
+      "page_url": "https://pixabay.com/videos/id-139035/",
+      "author": "blackmarketmusic",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-01T12:44:10Z",
+      "context": "Elektrik santrallerine kasımda 1,09 milyar liralık destek",
+      "provider": "pixabay",
+      "id": "139024",
+      "page_url": "https://pixabay.com/videos/id-139024/",
+      "author": "blackmarketmusic",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -3137,7 +3152,9 @@
     "pixabay:133699",
     "pixabay:159674",
     "coverr:XcKoyQ1sUc",
-    "pixabay:94424"
+    "pixabay:94424",
+    "pixabay:139035",
+    "pixabay:139024"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3220,8 +3237,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 20,
-        "ikinci": 13
+        "onay": 21,
+        "ikinci": 14
       }
     },
     "yayinlar": [
@@ -3324,6 +3341,11 @@
         "gun": "2027-01-01",
         "grup": "story",
         "baslik": "Karar imzalandı: Bir nesil 'sigara' nedir bilmeyecek"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "Elektrik santrallerine kasımda 1,09 milyar liralık destek"
       }
     ],
     "listeler": [],
@@ -3357,14 +3379,6 @@
     "token_fp": "8fd78c68b99a",
     "notified_at": 0,
     "log": [
-      [
-        1798716658.4,
-        "1702638191598187"
-      ],
-      [
-        1798720932.1,
-        "1202882255533988"
-      ],
       [
         1798793027.4,
         "1230082946629615"
@@ -3487,10 +3501,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798634513.6,
-        "ok"
-      ],
-      [
         1798638044.6,
         "ok"
       ],
@@ -3612,6 +3622,10 @@
       ],
       [
         1798801931.4,
+        "ok"
+      ],
+      [
+        1798807459.4,
         "ok"
       ]
     ],
