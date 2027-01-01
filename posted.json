@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.sozcu.com.tr/ekonomist-ozel-den-altin-ve-dolar-uyarisi-iki-kritik-senaryoya-dikkat-cekti-p390873",
     "https://www.yenisafak.com/video/gundem/bakan-bolattan-made-in-europe-aciklamasi-avrupada-250-bin-istihdam-kaybolabilir-4884033",
     "https://www.milliyet.com.tr/dunya/zelenskiyden-uclu-muzakere-ve-ateskes-aciklamasi-yeni-tur-tatilden-sonra-olabilir-7724622",
     "https://www.cnnturk.com/turkiye/19-aralik-hava-durumu-yarin-havalar-nasil-olacak-istanbulda-yagmur-var-mi-meteorolojiden-son-dakika-ruzgar-uyarisi-3509120",
@@ -499,16 +498,10 @@
     "https://www.sozcu.com.tr/yapay-zeka-saldiriya-gecti-5-eyalette-acil-durum-ilan-edildi-p395376",
     "https://www.ekonomim.com/ekonomi/evini-satan-ve-kiraya-verenler-dikkat-2027de-vergi-istisnalari-degisti-haberi-941037",
     "https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html",
-    "https://shiftdelete.net/2027-mtv-tutarlari-belli-oldu"
+    "https://shiftdelete.net/2027-mtv-tutarlari-belli-oldu",
+    "https://www.cnnturk.com/turkiye/hem-ehliyetsiz-hem-alkollu-3-kez-yakalandi-3519654"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Sabah",
-      "title": "2027 yılı yaş çay sezonu hazırlıkları başladı",
-      "sum": "Çay İşletmeleri Genel Müdürlüğü, 2027 yılı yaş çay sezonu için fabrikalardaki hazırlık çalışmalarına başladı. ÇAYKUR Genel Müdürü Yusuf Ziya Alim, üretim kapasitesi ve kaliteyi artırmak amacıyla yürütülen çalışmaları yerinde inceledi. Alim,",
-      "d": "2026-12-31"
-    },
     {
       "category": "DÜNYA",
       "source": "Anadolu Ajansı",
@@ -646,6 +639,14 @@
       "title": "2027 MTV tutarları belli oldu",
       "sum": "Vergi yeniden değerleme oranı olan yüzde 27,83 kadar arttı. Elektrikli otomobillerde tutarın yüzde 25'i uygulanıyor, ilk taksit ocak ayında ödenecek.",
       "d": "2027-01-01"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "CNN Türk",
+      "title": "Hem ehliyetsiz hem alkollü 3. kez yakalandı",
+      "title_orig": "Hem ehliyetsiz hem alkollü! 3. kez yakalandı",
+      "sum": "Aksaray'da polisin dur ihtarına uymayarak minibüsüyle kaçan ehliyetsiz ve 1,00 promil alkollü sürücü Yusuf T., kovalamaca sonucu yakalandı. Yaya olarak kaçmaya çalışırken el frenini çekmeyi unuttuğu minibüsü park halindeki bir otomobile çar",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -736,21 +737,21 @@
     "2027-01-01": {
       "reels": 3,
       "posts": 4,
-      "stories": 3,
+      "stories": 4,
       "breaking": 2
     }
   },
   "last_post_iso": "2027-01-01T12:02:00.198439+03:00",
   "last_breaking_iso": "2027-01-01T11:01:48.541332+03:00",
-  "last_source": "ShiftDelete",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "CNN Türk",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -845,7 +846,7 @@
     "breaking-18": 1798740114.9449763,
     "0830": 1798792264.610889,
     "1815": 1798740983.5913594,
-    "0930": 1798709505.2345953,
+    "0930": 1798795894.0148025,
     "0945": 1798710367.3436046,
     "breaking-20": 1798747325.3848276,
     "1230": 1798720264.362336,
@@ -865,10 +866,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798623463.5,
-        "story"
-      ],
       [
         1798624503.8,
         "feed"
@@ -1148,6 +1145,10 @@
       [
         1798794836.4,
         "feed"
+      ],
+      [
+        1798796478.5,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1284,13 +1285,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "TÜİK Kasım 2026 H-ÜFE'yi açıkladı: Hizmet fiyatları yıllık yüzde 35,11 arttı",
-      "s": "Türkiye İstatistik Kurumu, Kasım 2026 dönemine ilişkin Hizmet Üretici Fiyat Endeksi verilerini açıkladı. Buna göre hizmet üretici fiyatları kasımda bir önceki aya göre yüzde 0,18 azaldı, yıllık bazda ise yüzde 35,11 arttı. Hizmet sektörleri",
-      "c": "EKONOMİ",
-      "src": "Cumhuriyet"
-    },
     {
       "d": "2026-12-30",
       "t": "20 yıllık sır JASAT'ın çalışmasıyla çözüldü: 12 yaşındaki Gülten'in babası tutuklandı",
@@ -1633,6 +1627,13 @@
       "s": "Vergi yeniden değerleme oranı olan yüzde 27,83 kadar arttı. Elektrikli otomobillerde tutarın yüzde 25'i uygulanıyor, ilk taksit ocak ayında ödenecek.",
       "c": "TEKNOLOJİ",
       "src": "ShiftDelete"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Hem ehliyetsiz hem alkollü 3. kez yakalandı",
+      "s": "Aksaray'da polisin dur ihtarına uymayarak minibüsüyle kaçan ehliyetsiz ve 1,00 promil alkollü sürücü Yusuf T., kovalamaca sonucu yakalandı. Yaya olarak kaçmaya çalışırken el frenini çekmeyi unuttuğu minibüsü park halindeki bir otomobile çar",
+      "c": "GÜNDEM",
+      "src": "CNN Türk"
     }
   ],
   "meta_api_calls": {
@@ -1688,7 +1689,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 58,
+      "publish": 61,
       "other": 11
     }
   },
@@ -1921,10 +1922,10 @@
     },
     "2027-01-01": {
       "s:NTV": 1,
-      "g:ana akım": 2,
+      "g:ana akım": 3,
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
-      "s:CNN Türk": 1,
+      "s:CNN Türk": 2,
       "s:Sözcü": 1,
       "g:muhalif": 1,
       "s:Ekonomim": 1,
@@ -3167,8 +3168,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 11,
-        "ikinci": 4
+        "onay": 12,
+        "ikinci": 5
       }
     },
     "yayinlar": [
@@ -3226,6 +3227,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "2027 MTV tutarları belli oldu"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "story",
+        "baslik": "Hem ehliyetsiz hem alkollü 3. kez yakalandı"
       }
     ],
     "listeler": [],
