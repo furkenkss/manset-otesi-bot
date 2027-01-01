@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://medyascope.tv/2026/12/19/haftanin-lgbti-gundemi-13-yargi-paketi-iddiasi-tutsak-aktivistlerden-dayanisma-cagrisi-avrupa-yesiller-partisinden-yaptirim-talebi/",
     "https://www.dunya.com/foto-galeri/ekonomi/ev-almak-mi-kirada-oturup-parayi-degerlendirmek-mi-2023ten-bugune-12-milyon-liralik-fark-olustu-galeri-851566",
     "https://www.cumhuriyet.com.tr/turkiye/basin-ilan-kurumu-yonetmeligi-degisti-yapay-zeka-yasagi-gazetecilere-yeni-calisma-ve-ikamet-sartlari-2566318",
     "https://www.dunya.com/ekonomi/tusiaddan-abye-made-in-eu-uyarisi-diger-is-birligi-alanlarina-da-olumsuz-yansiyabilir-haberi-851567",
@@ -499,17 +498,10 @@
     "https://www.bloomberght.com/istanbul-enflasyonu-aylik-yuzde-1-73-artti-3799419",
     "https://www.ekonomim.com/ekonomi/ar-ge-amacli-ithalata-gumruk-kolayligi-haberi-941048",
     "https://www.ntv.com.tr/dunya/galeri-ateskese-ragmen-saldirilar-devam-etti-gazzede-bir-gunde-15-kisi-oldu-eisenkot-tehdit-etti-1758214",
-    "https://tr.euronews.com/video/2027/01/01/rusya-ve-ukrayna-yilbasi-ateskesinde-700-savas-esirini-takas-etti"
+    "https://tr.euronews.com/video/2027/01/01/rusya-ve-ukrayna-yilbasi-ateskesinde-700-savas-esirini-takas-etti",
+    "https://www.milliyet.com.tr/gundem/izmirde-ele-gecirilen-canli-herkesi-sasirtti-7837528"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "ShiftDelete",
-      "title": "İddia: Samsung Galaxy S27 serisi dört telefondan oluşacak ve kârlılığa odaklanılacak",
-      "title_orig": "Galaxy S27 fiyatları yüzde 10 zamlanabilir",
-      "sum": "Samsung'un yeni Galaxy S27 serisinde satış adedinden çok kârlılığa odaklandığı konuşuluyor. Yeni Pro modeliyle birlikte seri dört telefondan oluşacak.",
-      "d": "2026-12-31"
-    },
     {
       "category": "İLGİNÇ",
       "source": "Euronews Türkçe",
@@ -646,6 +638,14 @@
       "title": "Rusya ve Ukrayna, yılbaşı ateşkesinde 700 savaş esirini takas etti",
       "sum": "Rusya ile Ukrayna, ABD aracılığındaki Yeni Yıl ateşkesi kapsamında 700 tutsağı karşılıklı olarak serbest bıraktı. Serbest kalan askerler ülkelerine dönüyor.",
       "d": "2027-01-01"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Milliyet",
+      "title": "İzmir'de düzenlenen operasyonda koruma altındaki parmak maymun ele geçirildi",
+      "title_orig": "İzmir'de ele geçirilen canlı herkesi şaşırttı!",
+      "sum": "İzmir'in Bornova ilçesinde polisin düzenlediği operasyonda, uluslararası sözleşmeyle koruma altında bulunan bir parmak maymun ele geçirildi. Olayla ilgili bir şüpheli hakkında Kaçakçılıkla Mücadele Kanunu'na muhalefet suçundan adli işlem ba",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -736,21 +736,21 @@
     "2027-01-01": {
       "reels": 4,
       "posts": 4,
-      "stories": 4,
+      "stories": 5,
       "breaking": 3
     }
   },
   "last_post_iso": "2027-01-01T12:46:04.024848+03:00",
   "last_breaking_iso": "2027-01-01T13:01:52.133718+03:00",
-  "last_source": "Euronews Türkçe",
-  "last_category": "DÜNYA",
+  "last_source": "Milliyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -824,7 +824,7 @@
     "2105": 1798751170.319153,
     "breaking-04": 1798776113.146947,
     "0620": 1798784471.14481,
-    "1045": 1798713981.3300314,
+    "1045": 1798800406.048427,
     "1100": 1798714920.351151,
     "1115": 1798715843.8452833,
     "1145": 1798717578.5505636,
@@ -1156,6 +1156,10 @@
       [
         1798798483.1,
         "feed"
+      ],
+      [
+        1798800829.3,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1166,8 +1170,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798794120.2,
-      "usage": 30,
+      "ts": 1798800405.8,
+      "usage": 32,
       "total": 100
     },
     "feed_pauses": [
@@ -1292,13 +1296,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Düzce'de Gustav Klimt imzalı tablo bulundu iddiası: İki gözaltı",
-      "s": "Düzce'de düzenlenen tarihi eser kaçakçılığı operasyonunda, ressam Gustav Klimt imzalı olduğu düşünülen ve \"Meryem Ana\" tasviri bulunan bir tablo ele geçirildi. Tablonun değerinin 60 milyon avro (yaklaşık 3,3 milyar lira) olduğu öne sürüldü.",
-      "c": "GÜNDEM",
-      "src": "Diken"
-    },
     {
       "d": "2026-12-30",
       "t": "Atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza",
@@ -1641,6 +1638,13 @@
       "s": "Rusya ile Ukrayna, ABD aracılığındaki Yeni Yıl ateşkesi kapsamında 700 tutsağı karşılıklı olarak serbest bıraktı. Serbest kalan askerler ülkelerine dönüyor.",
       "c": "DÜNYA",
       "src": "Euronews Türkçe"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "İzmir'de düzenlenen operasyonda koruma altındaki parmak maymun ele geçirildi",
+      "s": "İzmir'in Bornova ilçesinde polisin düzenlediği operasyonda, uluslararası sözleşmeyle koruma altında bulunan bir parmak maymun ele geçirildi. Olayla ilgili bir şüpheli hakkında Kaçakçılıkla Mücadele Kanunu'na muhalefet suçundan adli işlem ba",
+      "c": "GÜNDEM",
+      "src": "Milliyet"
     }
   ],
   "meta_api_calls": {
@@ -1696,8 +1700,8 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 74,
-      "other": 13
+      "publish": 77,
+      "other": 14
     }
   },
   "original_content": {
@@ -1929,7 +1933,7 @@
     },
     "2027-01-01": {
       "s:NTV": 1,
-      "g:ana akım": 4,
+      "g:ana akım": 5,
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
       "s:CNN Türk": 2,
@@ -1940,7 +1944,8 @@
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:ShiftDelete": 1,
-      "s:Euronews Türkçe": 1
+      "s:Euronews Türkçe": 1,
+      "s:Milliyet": 1
     }
   },
   "video_specials": {
@@ -3187,8 +3192,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 15,
-        "ikinci": 8
+        "onay": 16,
+        "ikinci": 9
       }
     },
     "yayinlar": [
@@ -3266,6 +3271,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "Rusya ve Ukrayna, yılbaşı ateşkesinde 700 savaş esirini takas etti"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "story",
+        "baslik": "İzmir'de düzenlenen operasyonda koruma altındaki parmak maymun ele geçirildi"
       }
     ],
     "listeler": [],
