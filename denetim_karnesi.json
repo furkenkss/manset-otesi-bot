@@ -1,18 +1,10 @@
 {
  "gemini": {
-  "gun": "2026-12-31",
-  "toplam": 10,
+  "gun": "2027-01-01",
+  "toplam": 6,
   "guclu": 2
  },
  "bakilan": {
-  "18115754012337899": {
-   "gun": "2026-12-27",
-   "sorun": []
-  },
-  "18120004571040391": {
-   "gun": "2026-12-27",
-   "sorun": []
-  },
   "18187089037434098": {
    "gun": "2026-12-28",
    "sorun": []
@@ -100,6 +92,24 @@
   "18137775715794419": {
    "gun": "2026-12-31",
    "sorun": []
+  },
+  "18196215460414058": {
+   "gun": "2027-01-01",
+   "sorun": []
+  },
+  "18115356727900961": {
+   "gun": "2027-01-01",
+   "sorun": [
+    "celiski"
+   ]
+  },
+  "18123311161814550": {
+   "gun": "2027-01-01",
+   "sorun": []
+  },
+  "18111939623628234": {
+   "gun": "2027-01-01",
+   "sorun": []
   }
  },
  "gunler": {
@@ -154,6 +164,13 @@
    "denetlenen": 4,
    "kacan": 0,
    "turler": {}
+  },
+  "2027-01-01": {
+   "denetlenen": 4,
+   "kacan": 1,
+   "turler": {
+    "celiski": 1
+   }
   }
  },
  "dersler": [
@@ -201,6 +218,11 @@
    "gun": "2026-12-26",
    "tur": "bozuk",
    "ne": "Görseldeki Resmi Gazete görselinde '28 Nisan 2021' tarihi okunuyor, güncel haberle çelişkili bir arşiv görseli kullanılmış."
+  },
+  {
+   "gun": "2027-01-01",
+   "tur": "celiski",
+   "ne": "Görseldeki 15 Temmuz'un Perşembe olduğu bilgisi, açıklamadaki 15 Temmuz'un Perşembe olduğu bilgisiyle uyumlu ancak 2027 takviminde 15 Temmuz Perşembe değil, Perşembe gününe denk gelmiyor."
   }
  ],
  "rapor_gunu": "2027-01-01"
