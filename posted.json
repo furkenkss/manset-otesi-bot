@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.milliyet.com.tr/dunya/son-dakika-irandan-abdye-uyari-cocuklarinizin-hayati-tehlikeye-girer-7725058",
     "https://www.ekonomim.com/dunya/japonyada-74luk-deprem-8-buyuklugunde-deprem-olasiligini-10la-carpti-haberi-938627",
     "https://www.yenisafak.com/gundem/seccade-yakma-goruntulerini-paylasmisti-alcakca-saldiriya-mahkemeden-30-saatlik-egitim-karari-4884208",
     "https://www.milliyet.com.tr/dunya/trumpin-eisenkot-plani-israil-basini-yazdi-masada-iran-var-7725100",
@@ -499,16 +498,10 @@
     "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-saat-vererek-uyardi-izmir-in-23-ilcesi-icin-kuvvetli-yagis-alarmi-2569844",
     "https://www.dunya.com/gundem/canakkalede-firtina-engeli-yarin-yapilacak-8-feribot-seferi-iptal-edildi-haberi-852857",
     "https://medyascope.tv/2027/01/01/yemek-ucretinde-2027-tarifesi-aciklandi-gunluk-tutar-418-tl-oldu/",
-    "https://www.dunya.com/ekonomi/mehmet-simsek-siraladi-iste-ekonomide-2027nin-yol-haritasi-haberi-852859"
+    "https://www.dunya.com/ekonomi/mehmet-simsek-siraladi-iste-ekonomide-2027nin-yol-haritasi-haberi-852859",
+    "https://www.diken.com.tr/bir-oksa-bin-mirlasin/?utm_source=rss&utm_medium=rss&utm_campaign=bir-oksa-bin-mirlasin"
   ],
   "today_items": [
-    {
-      "category": "DÜNYA",
-      "source": "NTV",
-      "title": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
-      "sum": "ABD'nin Virginia eyaletinde, kamu kurumlarını hedef alan artan siber tehditler ve saldırılar nedeniyle olağanüstü hal ilan edildi. Vali Abigail Spanberger, bu durumun kaynakların hızla seferber edilmesini ve savunmanın güçlendirilmesini sağ",
-      "d": "2026-12-31"
-    },
     {
       "category": "GÜNDEM",
       "source": "Yeni Şafak",
@@ -647,6 +640,13 @@
       "title": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası",
       "sum": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında emeklilerin alım gücünün artırılmasını, sosyal konut projelerinin hızlandırılmasını ve genç istihdamının desteklenmesini öncelik olarak belirlediklerini açıkladı. Şimşek, yeni yılda ekonom",
       "d": "2027-01-01"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Diken",
+      "title": "Bir okşa, bin mırlasın",
+      "sum": "Britanya'daki Sussex Üniversitesi'nden matematikçiler Konstantin Blyuss ve Yuliya Kyrychko, kedilerin okşama bittikten sonra neden bir süre daha mırlamaya devam ettiğini açıklayan bir matematiksel model öne sürdü. Physical Review E dergisin",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -737,21 +737,21 @@
     "2027-01-01": {
       "reels": 7,
       "posts": 6,
-      "stories": 7,
+      "stories": 8,
       "breaking": 4
     }
   },
   "last_post_iso": "2027-01-01T16:45:50.976180+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Diken",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -834,7 +834,7 @@
     "0530": 1798781464.2144215,
     "1330": 1798810297.5676894,
     "1345": 1798811150.9887397,
-    "1415": 1798726607.623036,
+    "1415": 1798812969.1429844,
     "1500": 1798729276.4757645,
     "1545": 1798731986.3550885,
     "breaking-16": 1798732912.1210828,
@@ -1160,6 +1160,10 @@
       [
         1798811724.9,
         "feed"
+      ],
+      [
+        1798813417.9,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1170,7 +1174,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798809027.8,
+      "ts": 1798812968.7,
       "usage": 34,
       "total": 100
     },
@@ -1300,13 +1304,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Gelir ve kurum geçici vergisinde eBeyan dönemi başlıyor",
-      "s": "Gelir İdaresi Başkanlığı, gelir ve kurum geçici vergi beyannamelerinin Ekim-Aralık 2026 vergilendirme döneminden başlamak üzere 1 Ocak'tan itibaren Türkiye genelinde e-Beyan uygulaması üzerinden alınacağını açıkladı. Mükellefler bu dönem ve",
-      "c": "EKONOMİ",
-      "src": "TRT Haber"
-    },
     {
       "d": "2026-12-30",
       "t": "İddia: Aydın Ünal, AK Parti'nin 2027 ve sonrasında yeniden siyasetin merkezinde olacağını ve kabine değişikliğinin sürpriz olmayacağını söyledi",
@@ -1649,6 +1646,13 @@
       "s": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında emeklilerin alım gücünün artırılmasını, sosyal konut projelerinin hızlandırılmasını ve genç istihdamının desteklenmesini öncelik olarak belirlediklerini açıkladı. Şimşek, yeni yılda ekonom",
       "c": "EKONOMİ",
       "src": "Dünya"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Bir okşa, bin mırlasın",
+      "s": "Britanya'daki Sussex Üniversitesi'nden matematikçiler Konstantin Blyuss ve Yuliya Kyrychko, kedilerin okşama bittikten sonra neden bir süre daha mırlamaya devam ettiğini açıklayan bir matematiksel model öne sürdü. Physical Review E dergisin",
+      "c": "GÜNDEM",
+      "src": "Diken"
     }
   ],
   "meta_api_calls": {
@@ -1704,8 +1708,8 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 118,
-      "other": 16
+      "publish": 121,
+      "other": 17
     }
   },
   "original_content": {
@@ -1942,7 +1946,7 @@
       "g:hükümete yakın": 3,
       "s:CNN Türk": 2,
       "s:Sözcü": 2,
-      "g:muhalif": 3,
+      "g:muhalif": 4,
       "s:Ekonomim": 2,
       "g:ekonomi": 5,
       "s:TRT Haber": 2,
@@ -1952,7 +1956,8 @@
       "s:Milliyet": 1,
       "s:Dünya": 3,
       "s:Anadolu Ajansı": 1,
-      "s:Medyascope": 1
+      "s:Medyascope": 1,
+      "s:Diken": 1
     }
   },
   "video_specials": {
@@ -3265,8 +3270,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 24,
-        "ikinci": 18,
+        "onay": 25,
+        "ikinci": 19,
         "engel": 1
       }
     },
@@ -3390,6 +3395,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "story",
+        "baslik": "Bir okşa, bin mırlasın"
       }
     ],
     "listeler": [],
