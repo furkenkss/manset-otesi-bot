@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu/4164647",
     "https://www.cnnturk.com/ekonomi/asgari-ucret-2027-son-dakika-asgari-ucret-ne-zaman-aciklanacak-2027-asgari-ucret-zammi-ne-kadar-olacak-asgari-ucret-tespit-komisyonu-3509283",
     "https://www.milliyet.com.tr/dunya/rusyada-askeri-hastanede-yangin-7-asker-hayatini-kaybetti-7725081",
     "https://www.dunya.com/ekonomi/170-yillik-perakende-devi-iflasin-esiginde-yuzlerce-calisanin-gelecegi-belirsiz-haberi-851574",
@@ -499,16 +498,10 @@
     "https://www.milliyet.com.tr/gundem/izmirde-ele-gecirilen-canli-herkesi-sasirtti-7837528",
     "https://www.yenisafak.com/ekonomi/memur-ve-emeklinin-gozu-aralik-ayi-enflasyonunda-4887716",
     "https://www.dunya.com/ekonomi/gebze-darica-metrosu-ne-zaman-acilacak-baskan-buyukakin-hedeflenen-tarihi-acikladi-haberi-852851",
-    "https://www.aa.com.tr/tr/ekonomi/gecen-yil-21-tunel-ve-161-kopru-tamamlandi/4177972"
+    "https://www.aa.com.tr/tr/ekonomi/gecen-yil-21-tunel-ve-161-kopru-tamamlandi/4177972",
+    "https://www.sozcu.com.tr/karar-imzalandi-bir-nesil-sigara-nedir-bilmeyecek-p395466"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Anadolu Ajansı",
-      "title": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
-      "sum": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'daki günlük petrol üretiminin 86 bin 600 varile ulaşarak rekor kırdığını açıkladı.",
-      "d": "2026-12-31"
-    },
     {
       "category": "GÜNDEM",
       "source": "CNN Türk",
@@ -647,6 +640,13 @@
       "title": "Geçen yıl 21 tünel ve 161 köprü tamamlandı",
       "sum": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026 yılında toplam 62,8 kilometre uzunluğunda 21 tünel ile 28,7 kilometre uzunluğunda 161 köprünün yapımının tamamlandığını bildirdi. Yıl içinde Çorum'da Kırkdilim Tünelleri, Konya-Antalya g",
       "d": "2027-01-01"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sözcü",
+      "title": "Karar imzalandı: Bir nesil 'sigara' nedir bilmeyecek",
+      "sum": "İngiltere'de sigarasız nesil yaratmayı amaçlayan yeni düzenleme yürürlüğe girdi. Bu kapsamda 1 Ocak 2009 ve sonrasında doğan herkese, 18 yaşını doldurmuş olsalar dahi tütün ve tütün ürünleri satışı yasaklandı. Sağlık Bakanı Robbie Butler ka",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -738,18 +738,18 @@
       "reels": 5,
       "posts": 5,
       "stories": 6,
-      "breaking": 3
+      "breaking": 4
     }
   },
   "last_post_iso": "2027-01-01T14:15:46.609617+03:00",
-  "last_breaking_iso": "2027-01-01T13:01:52.133718+03:00",
-  "last_source": "Anadolu Ajansı",
+  "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
+  "last_source": "Sözcü",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM"
   ],
@@ -855,7 +855,7 @@
     "breaking-06": 1798783334.1109784,
     "breaking-08": 1798790509.205856,
     "breaking-10": 1798797712.144193,
-    "breaking-12": 1798718516.7080142,
+    "breaking-12": 1798804917.3079138,
     "breaking-14": 1798725714.5055337,
     "1715": 1798737379.577221,
     "0730": 1798788693.3575568,
@@ -865,10 +865,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798631677.3,
-        "story"
-      ],
       [
         1798634464.1,
         "feed"
@@ -1160,6 +1156,10 @@
       [
         1798804355.2,
         "story"
+      ],
+      [
+        1798805060.0,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1170,7 +1170,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798800405.8,
+      "ts": 1798804916.8,
       "usage": 32,
       "total": 100
     },
@@ -1300,13 +1300,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Huawei yapay zeka çiplerine 2027'de yükleniyor",
-      "s": "Ascend 950 tabanlı Atlas 950 sistemleri internet şirketlerine geniş ölçekte hizmet vermeye başladı. DeepSeek ve Moonshot AI da yapay zeka modellerini Huawei çiplerine taşıyor.",
-      "c": "TEKNOLOJİ",
-      "src": "ShiftDelete"
-    },
     {
       "d": "2026-12-30",
       "t": "TÜBİTAKtan Görünmezlik Pelerini için çağrı: GÖLGE Projesi başlıyor",
@@ -1649,6 +1642,13 @@
       "s": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026 yılında toplam 62,8 kilometre uzunluğunda 21 tünel ile 28,7 kilometre uzunluğunda 161 köprünün yapımının tamamlandığını bildirdi. Yıl içinde Çorum'da Kırkdilim Tünelleri, Konya-Antalya g",
       "c": "GÜNDEM",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Karar imzalandı: Bir nesil 'sigara' nedir bilmeyecek",
+      "s": "İngiltere'de sigarasız nesil yaratmayı amaçlayan yeni düzenleme yürürlüğe girdi. Bu kapsamda 1 Ocak 2009 ve sonrasında doğan herkese, 18 yaşını doldurmuş olsalar dahi tütün ve tütün ürünleri satışı yasaklandı. Sağlık Bakanı Robbie Butler ka",
+      "c": "GÜNDEM",
+      "src": "Sözcü"
     }
   ],
   "meta_api_calls": {
@@ -1704,8 +1704,8 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 92,
-      "other": 14
+      "publish": 95,
+      "other": 15
     }
   },
   "original_content": {
@@ -1941,8 +1941,8 @@
       "s:Yeni Şafak": 3,
       "g:hükümete yakın": 3,
       "s:CNN Türk": 2,
-      "s:Sözcü": 1,
-      "g:muhalif": 1,
+      "s:Sözcü": 2,
+      "g:muhalif": 2,
       "s:Ekonomim": 2,
       "g:ekonomi": 3,
       "s:TRT Haber": 1,
@@ -3220,8 +3220,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 19,
-        "ikinci": 12
+        "onay": 20,
+        "ikinci": 13
       }
     },
     "yayinlar": [
@@ -3319,6 +3319,11 @@
         "gun": "2027-01-01",
         "grup": "story",
         "baslik": "Geçen yıl 21 tünel ve 161 köprü tamamlandı"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "story",
+        "baslik": "Karar imzalandı: Bir nesil 'sigara' nedir bilmeyecek"
       }
     ],
     "listeler": [],
