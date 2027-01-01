@@ -1193,6 +1193,8 @@ def split_turkish_sentences(text: str) -> list[str]:
     """Türkçe sıra sayıları (16.) ve kısaltmaları (Prof., A.Ş.) bölmeden tam cümlelere ayırır."""
     protected = re.sub(r"\b(\d+)\.", r"\1__DOT__", text)
     protected = TR_ABBR_RE.sub(lambda m: m.group(0)[:-1] + "__DOT__", protected)
+    # Ad baş harfi cümle sonu değildir (31.12.2026: "Mahsun E. Yakalanarak tutuklandı")
+    protected = re.sub(r"\b([A-ZÇĞİÖŞÜ])\.(?=\s)", r"\1__DOT__", protected)
     parts = re.split(r"(?<=[.!?])\s+", protected)
     # Tırnak içindeki cümleler ayrılmaz (29.12.2026: açıklama 'Eksiklerimizi biliyoruz ..." ifadelerini' diye,
     # sözü söyleyen ve açılış tırnağı olmadan başladı). Kapanmayan tırnaklı kuyruk atılır.
