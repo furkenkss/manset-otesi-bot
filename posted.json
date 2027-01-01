@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.ekonomim.com/gundem/ureme-hucreleri-ticareti-operasyonu-4-tutuklama-haberi-938619",
     "https://www.milliyet.com.tr/dunya/son-dakika-irandan-abdye-uyari-cocuklarinizin-hayati-tehlikeye-girer-7725058",
     "https://www.ekonomim.com/dunya/japonyada-74luk-deprem-8-buyuklugunde-deprem-olasiligini-10la-carpti-haberi-938627",
     "https://www.yenisafak.com/gundem/seccade-yakma-goruntulerini-paylasmisti-alcakca-saldiriya-mahkemeden-30-saatlik-egitim-karari-4884208",
@@ -499,16 +498,10 @@
     "https://www.trthaber.com/haber/ekonomi/elektrik-santrallerine-kasimda-109-milyar-liralik-destek-968784.html",
     "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-saat-vererek-uyardi-izmir-in-23-ilcesi-icin-kuvvetli-yagis-alarmi-2569844",
     "https://www.dunya.com/gundem/canakkalede-firtina-engeli-yarin-yapilacak-8-feribot-seferi-iptal-edildi-haberi-852857",
-    "https://medyascope.tv/2027/01/01/yemek-ucretinde-2027-tarifesi-aciklandi-gunluk-tutar-418-tl-oldu/"
+    "https://medyascope.tv/2027/01/01/yemek-ucretinde-2027-tarifesi-aciklandi-gunluk-tutar-418-tl-oldu/",
+    "https://www.dunya.com/ekonomi/mehmet-simsek-siraladi-iste-ekonomide-2027nin-yol-haritasi-haberi-852859"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "ShiftDelete",
-      "title": "Yurt dışı çıkış harcı 2027'de 1.590 TL oldu",
-      "sum": "Yurt dışına çıkış harcı yeni yılda 1.250 TL'den 1.590 TL'ye yükseliyor. Bu dönemde 10 yıllık pasaport harcı 17.142,50 TL, telefonlar için IMEI kayıt ücreti ise 69.358 TL oldu.",
-      "d": "2026-12-31"
-    },
     {
       "category": "DÜNYA",
       "source": "NTV",
@@ -647,6 +640,13 @@
       "title": "Yemek ücretinde 2027 tarifesi açıklandı: Günlük tutar 418 TL oldu",
       "sum": "2027 yılı için günlük yemek bedeli vergi istisnası KDV dahil 418 TL'ye, yol istisnası ise 200 TL'ye yükseltildi.",
       "d": "2027-01-01"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası",
+      "sum": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında emeklilerin alım gücünün artırılmasını, sosyal konut projelerinin hızlandırılmasını ve genç istihdamının desteklenmesini öncelik olarak belirlediklerini açıkladı. Şimşek, yeni yılda ekonom",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -735,25 +735,25 @@
       "originals": 1
     },
     "2027-01-01": {
-      "reels": 6,
+      "reels": 7,
       "posts": 6,
       "stories": 7,
       "breaking": 4
     }
   },
-  "last_post_iso": "2027-01-01T16:31:37.555348+03:00",
+  "last_post_iso": "2027-01-01T16:45:50.976180+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "Medyascope",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "night_news",
+  "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -833,7 +833,7 @@
     "1300": 1798808508.4411473,
     "0530": 1798781464.2144215,
     "1330": 1798810297.5676894,
-    "1345": 1798724747.9333835,
+    "1345": 1798811150.9887397,
     "1415": 1798726607.623036,
     "1500": 1798729276.4757645,
     "1545": 1798731986.3550885,
@@ -865,14 +865,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798638027.3,
-        "feed"
-      ],
-      [
-        1798638922.8,
-        "feed"
-      ],
       [
         1798640837.1,
         "story"
@@ -1164,6 +1156,10 @@
       [
         1798810678.2,
         "feed"
+      ],
+      [
+        1798811724.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1196,10 +1192,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798724464.6,
-        "sultangazi’de korkutan yangın: mahsur kalan anne ve çocuğunu çevredekiler kurtardı"
-      ],
       [
         1798725508.3,
         "i̇ddia: samsung galaxy s27 serisi dört telefondan oluşacak ve kârlılığa odaklanılacak"
@@ -1275,16 +1267,20 @@
       [
         1798810678.2,
         "yemek ücretinde 2027 tarifesi açıklandı: günlük tutar 418 tl oldu"
+      ],
+      [
+        1798811724.9,
+        "mehmet şimşek sıraladı: i̇şte ekonomide 2027'nin yol haritası"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1304,13 +1300,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Demokrat Parti Milletvekili Haydar Altıntaş memur emeklilerine seyyanen zam verilmesi için kanun teklifi sundu",
-      "s": "Emekliye her ay enflasyon zammı, memur emeklisi ek zam ve seyyanen zam teklifi araştırmaları hız kazandı. Meclis'e sunulan düzenlemede TÜFE artışlarının maaşlara aylık olarak yansıtılması, yıllık ekonomik büyümenin en az yarısı kadar refah",
-      "c": "EKONOMİ",
-      "src": "CNN Türk"
-    },
     {
       "d": "2026-12-30",
       "t": "Gelir ve kurum geçici vergisinde eBeyan dönemi başlıyor",
@@ -1653,6 +1642,13 @@
       "s": "2027 yılı için günlük yemek bedeli vergi istisnası KDV dahil 418 TL'ye, yol istisnası ise 200 TL'ye yükseltildi.",
       "c": "GÜNDEM",
       "src": "Medyascope"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası",
+      "s": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılında emeklilerin alım gücünün artırılmasını, sosyal konut projelerinin hızlandırılmasını ve genç istihdamının desteklenmesini öncelik olarak belirlediklerini açıkladı. Şimşek, yeni yılda ekonom",
+      "c": "EKONOMİ",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1708,7 +1704,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 110,
+      "publish": 118,
       "other": 16
     }
   },
@@ -1948,13 +1944,13 @@
       "s:Sözcü": 2,
       "g:muhalif": 3,
       "s:Ekonomim": 2,
-      "g:ekonomi": 4,
+      "g:ekonomi": 5,
       "s:TRT Haber": 2,
       "g:kamu": 3,
       "s:ShiftDelete": 1,
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
-      "s:Dünya": 2,
+      "s:Dünya": 3,
       "s:Anadolu Ajansı": 1,
       "s:Medyascope": 1
     }
@@ -3269,8 +3265,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 23,
-        "ikinci": 17,
+        "onay": 24,
+        "ikinci": 18,
         "engel": 1
       }
     },
@@ -3389,6 +3385,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "Yemek ücretinde 2027 tarifesi açıklandı: Günlük tutar 418 TL oldu"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "Mehmet Şimşek sıraladı: İşte ekonomide 2027'nin yol haritası"
       }
     ],
     "listeler": [],
@@ -3544,10 +3545,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798638044.6,
-        "ok"
-      ],
-      [
         1798638944.6,
         "ok"
       ],
@@ -3673,6 +3670,10 @@
       ],
       [
         1798810697.9,
+        "ok"
+      ],
+      [
+        1798811741.3,
         "ok"
       ]
     ],
