@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.hurriyet.com.tr/dunya/nato-yetkilisinden-uye-ulkelerdeki-sirketlere-savas-uyarisi-hazirlikli-olun-43420276",
-    "https://www.diken.com.tr/israil-bati-seriada-bir-haftada-230u-askin-filistinliyi-gozaltina-aldi/?utm_source=rss&utm_medium=rss&utm_campaign=israil-bati-seriada-bir-haftada-230u-askin-filistinliyi-gozaltina-aldi",
     "https://www.cnnturk.com/dunya/fransada-sular-durulmuyor-sari-yelekliler-yeniden-sokaklarda-370-gozalti-3509354",
     "https://www.sozcu.com.tr/abd-li-meclis-uyesinden-cok-konusulacak-iddia-israil-lobisi-30-milyon-dolar-harcadi-p392066",
     "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html",
@@ -499,16 +497,11 @@
     "https://www.aa.com.tr/tr/dunya/abd-ordusu-irana-karsi-abluka-dahil-gorevlerde-20den-fazla-gemisinin-oldugunu-acikladi/4178152",
     "https://www.sabah.com.tr/gundem/2027/01/01/canli-turkiye-gazze-icin-tek-yurek-merhametin-kalbi-istanbulda-atiyor",
     "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-benzine-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-ocak-2027-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569723",
-    "https://www.cumhuriyet.com.tr/ekonomi/kredi-karti-kullanan-milyonlari-ilgilendiriyor-yeni-faiz-dilimleri-yururluge-girdi-2569818"
+    "https://www.cumhuriyet.com.tr/ekonomi/kredi-karti-kullanan-milyonlari-ilgilendiriyor-yeni-faiz-dilimleri-yururluge-girdi-2569818",
+    "https://www.donanimhaber.com/iphone-18-in-render-videosu-ortaya-cikti-kamera-tasarimi-degisiy--214923",
+    "https://shiftdelete.net/galaxy-s27-pro-ultra-maketleri-kamera-adasi-s-pen"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "TRT Haber",
-      "title": "Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti",
-      "sum": "Tarım ve Orman Bakanlığı'nın düzenlemesiyle gıda etiketlerinde ve menülerde yeni kurallar yürürlüğe girdi. Ambalajlarda tüketiciyi yanıltıcı ifadeler yasaklanırken, aynı ilde üç veya daha fazla şubesi olan işletmelerin menülerinde içerik ve",
-      "d": "2027-01-01"
-    },
     {
       "category": "TEKNOLOJİ",
       "source": "ShiftDelete",
@@ -648,6 +641,14 @@
       "sum": "1 Ocak 2027 itibarıyla kredi kartı azami faiz oranlarının belirlenmesindeki dönem borcu sınırları değiştirildi; 30 bin liralık alt sınır 40 bin liraya, 180 bin liralık üst sınır ise 200 bin liraya yükseltildi. EFT, FAST ve havale işlemlerin",
       "d": "2027-01-01",
       "seri": true
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "ShiftDelete",
+      "title": "İddia: Galaxy S27 Pro ve Ultra maketleri ortaya çıktı",
+      "title_orig": "Galaxy S27 Pro ve Ultra maketleri ortaya çıktı",
+      "sum": "Beyaz renkli Galaxy S27 Ultra ve siyah renkli Galaxy S27 Pro maketleri ortaya çıktı. Maketler, Samsung'un yeni tasarım çizgisini ve arka yüzü boydan boya kaplayan kamera adasını gösteriyor.",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -738,21 +739,21 @@
     "2027-01-01": {
       "reels": 9,
       "posts": 7,
-      "stories": 9,
+      "stories": 10,
       "breaking": 4
     }
   },
   "last_post_iso": "2027-01-01T19:31:04.661469+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "Sabah",
-  "last_category": "GÜNDEM",
+  "last_source": "ShiftDelete",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -841,7 +842,7 @@
     "breaking-16": 1798819334.5561597,
     "1630": 1798821064.6740866,
     "0700": 1798786878.4601078,
-    "1700": 1798736562.7540977,
+    "1700": 1798822919.1066284,
     "1745": 1798739153.356843,
     "0815": 1798791375.561463,
     "breaking-18": 1798740114.9449763,
@@ -1161,6 +1162,10 @@
       [
         1798821636.2,
         "feed"
+      ],
+      [
+        1798823477.0,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1305,13 +1310,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı",
-      "s": "ABD'nin arabuluculuğuyla varılan mutabakat kapsamında yılbaşı dolayısıyla ilan edilen geçici ateşkes, Moskova saatiyle 00.01'de başladı ve 2 Ocak 2027 saat 00.01'e kadar sürecek. Ateşkes süresince cephe hattındaki çatışmalar ile ülkenin içl",
-      "c": "GÜNDEM",
-      "src": "Anadolu Ajansı"
-    },
     {
       "d": "2026-12-31",
       "t": "İşgalci İsrail ordusu ateşkese rağmen Lübnan'ın güneyine yönelik saldırılarını sürdürdü",
@@ -1654,6 +1652,13 @@
       "s": "1 Ocak 2027 itibarıyla kredi kartı azami faiz oranlarının belirlenmesindeki dönem borcu sınırları değiştirildi; 30 bin liralık alt sınır 40 bin liraya, 180 bin liralık üst sınır ise 200 bin liraya yükseltildi. EFT, FAST ve havale işlemlerin",
       "c": "EKONOMİ",
       "src": "Cumhuriyet"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "İddia: Galaxy S27 Pro ve Ultra maketleri ortaya çıktı",
+      "s": "Beyaz renkli Galaxy S27 Ultra ve siyah renkli Galaxy S27 Pro maketleri ortaya çıktı. Maketler, Samsung'un yeni tasarım çizgisini ve arka yüzü boydan boya kaplayan kamera adasını gösteriyor.",
+      "c": "TEKNOLOJİ",
+      "src": "ShiftDelete"
     }
   ],
   "meta_api_calls": {
@@ -1709,7 +1714,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 143,
+      "publish": 146,
       "other": 19
     }
   },
@@ -1952,7 +1957,7 @@
       "g:ekonomi": 5,
       "s:TRT Haber": 2,
       "g:kamu": 4,
-      "s:ShiftDelete": 1,
+      "s:ShiftDelete": 2,
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
       "s:Dünya": 3,
@@ -3294,9 +3299,9 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 29,
-        "ikinci": 24,
-        "engel": 2
+        "onay": 30,
+        "ikinci": 26,
+        "engel": 3
       }
     },
     "yayinlar": [
@@ -3444,6 +3449,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "1. 2027 yılı günlük yemek bedeli vergi istisnası 418 TL oldu. Yol istisnası ise 200 TL'ye yükseltildi."
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "story",
+        "baslik": "İddia: Galaxy S27 Pro ve Ultra maketleri ortaya çıktı"
       }
     ],
     "listeler": [],
