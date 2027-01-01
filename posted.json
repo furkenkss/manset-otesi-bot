@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html",
     "https://www.yenisafak.com/video/gundem/vanda-57lik-deprem-sonrasi-vatandaslar-kendini-disari-atti-o-anlar-kamerada-4884277",
     "https://www.bloomberght.com/yapay-zeka-sirketi-ajanlarini-anlamakta-zorlaniyor-3798322",
     "https://www.ekonomim.com/dunya/natodan-dev-sirketlere-savas-uyarisi-savas-hazirliklarina-baslayin-haberi-938666",
@@ -499,16 +498,10 @@
     "https://www.donanimhaber.com/iphone-18-in-render-videosu-ortaya-cikti-kamera-tasarimi-degisiy--214923",
     "https://shiftdelete.net/galaxy-s27-pro-ultra-maketleri-kamera-adasi-s-pen",
     "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163",
-    "https://www.cumhuriyet.com.tr/bilim-teknoloji/yapay-zeka-otomobil-kullanabildi-2569925"
+    "https://www.cumhuriyet.com.tr/bilim-teknoloji/yapay-zeka-otomobil-kullanabildi-2569925",
+    "https://www.dunya.com/gundem/belediyelerde-kpss-iddialari-gundem-oldu-bakan-ciftci-inceleme-talimati-verdi-haberi-852879"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "Ar-Ge amaçlı ithalata gümrük kolaylığı",
-      "sum": "Ticaret Bakanlığı, araştırma ve geliştirme faaliyetlerinde kullanılacak eşyanın posta ve hızlı kargo yoluyla ithalatına gümrük kolaylığı getirildiğini açıkladı.",
-      "d": "2027-01-01"
-    },
     {
       "category": "DÜNYA",
       "source": "Euronews Türkçe",
@@ -648,6 +641,13 @@
       "title": "Yapay zeka otomobil kullanabildi",
       "sum": "Yapay zeka girişimi Axiom Math'ten araştırmacılar, özel sürüş eğitimi verilmeyen yapay zeka modellerinin trafiksiz alanda otomobil kullanabildiğini test etti. Toyota Corolla ile yapılan testlerin ilk kısmında OpenAI'ın GPT-6 Astra modeli pa",
       "d": "2027-01-01"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Dünya",
+      "title": "Belediyelerde KPSS iddiaları gündem oldu: Bakan Çiftçi inceleme talimatı verdi",
+      "sum": "İçişleri Bakanlığı, bazı belediyelerde memur alımı sırasında yüksek KPSS puanına sahip adayların başvurularının reddedildiği iddiaları üzerine inceleme başlattı. Bakan Mustafa Çiftçi, başvuruların reddedilme gerekçelerinin tek tek incelenme",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -736,25 +736,25 @@
       "originals": 1
     },
     "2027-01-01": {
-      "reels": 10,
+      "reels": 11,
       "posts": 7,
       "stories": 11,
       "breaking": 4
     }
   },
-  "last_post_iso": "2027-01-01T20:46:21.162047+03:00",
+  "last_post_iso": "2027-01-01T22:01:46.780469+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "TEKNOLOJİ",
+  "last_source": "Dünya",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "DÜNYA",
     "GÜNDEM",
     "TEKNOLOJİ",
     "EKONOMİ",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "tech_synth",
+  "last_music_style": "night_news",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -819,7 +819,7 @@
   ],
   "daily_report_sent": "2026-12-31",
   "run_slots": {
-    "1900": 1798743707.4150696,
+    "1900": 1798830106.7911358,
     "1930": 1798745503.9730792,
     "2010": 1798747886.3155463,
     "2045": 1798749993.4764585,
@@ -1157,6 +1157,10 @@
       [
         1798827680.3,
         "story"
+      ],
+      [
+        1798830656.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1268,16 +1272,20 @@
       [
         1798826208.7,
         "tarım ve orman bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama"
+      ],
+      [
+        1798830656.5,
+        "belediyelerde kpss iddiaları gündem oldu: bakan çiftçi inceleme talimatı verdi"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
@@ -1297,13 +1305,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "Yatırımcıya vergi avantajı: %0 stopaj uzatıldı",
-      "s": "Devlet tahvili ve kira sertifikalarında yatırımcılara sağlanan yüzde 0 oranındaki stopaj avantajı 31 Aralık 2027 tarihine kadar uzatıldı. Resmi Gazete'de yayımlanan karar, 1 Ocak 2027 tarihinden itibaren edinilen devlet tahvili, Hazine bono",
-      "c": "EKONOMİ",
-      "src": "Sabah"
-    },
     {
       "d": "2026-12-31",
       "t": "Borsa İstanbul'da BIST 100 endeksi güne yüzde 0,15 yükselişle 11.534,27 puandan başladı",
@@ -1646,6 +1647,13 @@
       "s": "Yapay zeka girişimi Axiom Math'ten araştırmacılar, özel sürüş eğitimi verilmeyen yapay zeka modellerinin trafiksiz alanda otomobil kullanabildiğini test etti. Toyota Corolla ile yapılan testlerin ilk kısmında OpenAI'ın GPT-6 Astra modeli pa",
       "c": "TEKNOLOJİ",
       "src": "Cumhuriyet"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Belediyelerde KPSS iddiaları gündem oldu: Bakan Çiftçi inceleme talimatı verdi",
+      "s": "İçişleri Bakanlığı, bazı belediyelerde memur alımı sırasında yüksek KPSS puanına sahip adayların başvurularının reddedildiği iddiaları üzerine inceleme başlattı. Bakan Mustafa Çiftçi, başvuruların reddedilme gerekçelerinin tek tek incelenme",
+      "c": "GÜNDEM",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1701,7 +1709,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 153,
+      "publish": 158,
       "other": 21
     }
   },
@@ -1941,13 +1949,13 @@
       "s:Sözcü": 3,
       "g:muhalif": 6,
       "s:Ekonomim": 2,
-      "g:ekonomi": 5,
+      "g:ekonomi": 6,
       "s:TRT Haber": 2,
       "g:kamu": 5,
       "s:ShiftDelete": 2,
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
-      "s:Dünya": 3,
+      "s:Dünya": 4,
       "s:Anadolu Ajansı": 3,
       "s:Medyascope": 1,
       "s:Diken": 1,
@@ -1976,7 +1984,9 @@
     "2026-12-31": [
       "day_list"
     ],
-    "2027-01-01": []
+    "2027-01-01": [
+      "day_list"
+    ]
   },
   "video_quakes_done": [
     "afad:738308",
@@ -3309,8 +3319,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 32,
-        "ikinci": 28,
+        "onay": 33,
+        "ikinci": 29,
         "engel": 3
       }
     },
@@ -3474,6 +3484,11 @@
         "gun": "2027-01-01",
         "grup": "story",
         "baslik": "Yapay zeka otomobil kullanabildi"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "Belediyelerde KPSS iddiaları gündem oldu: Bakan Çiftçi inceleme talimatı verdi"
       }
     ],
     "listeler": [],
