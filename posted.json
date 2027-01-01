@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.diken.com.tr/abdden-israile-7-milyar-dolarlik-silah-satisi-iste-bildiklerimiz/?utm_source=rss&utm_medium=rss&utm_campaign=abdden-israile-7-milyar-dolarlik-silah-satisi-iste-bildiklerimiz",
     "https://www.ekonomim.com/gundem/ureme-hucreleri-ticareti-operasyonu-4-tutuklama-haberi-938619",
     "https://www.milliyet.com.tr/dunya/son-dakika-irandan-abdye-uyari-cocuklarinizin-hayati-tehlikeye-girer-7725058",
     "https://www.ekonomim.com/dunya/japonyada-74luk-deprem-8-buyuklugunde-deprem-olasiligini-10la-carpti-haberi-938627",
@@ -499,16 +498,10 @@
     "https://www.sozcu.com.tr/karar-imzalandi-bir-nesil-sigara-nedir-bilmeyecek-p395466",
     "https://www.trthaber.com/haber/ekonomi/elektrik-santrallerine-kasimda-109-milyar-liralik-destek-968784.html",
     "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-saat-vererek-uyardi-izmir-in-23-ilcesi-icin-kuvvetli-yagis-alarmi-2569844",
-    "https://www.dunya.com/gundem/canakkalede-firtina-engeli-yarin-yapilacak-8-feribot-seferi-iptal-edildi-haberi-852857"
+    "https://www.dunya.com/gundem/canakkalede-firtina-engeli-yarin-yapilacak-8-feribot-seferi-iptal-edildi-haberi-852857",
+    "https://medyascope.tv/2027/01/01/yemek-ucretinde-2027-tarifesi-aciklandi-gunluk-tutar-418-tl-oldu/"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "Ekonomim",
-      "title": "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti",
-      "sum": "Bankacılık Düzenleme ve Denetleme Kurulu, Kapital Faktoring AŞ'nin faaliyet iznini şirketin kendi talebi doğrultusunda iptal etti.",
-      "d": "2026-12-31"
-    },
     {
       "category": "GÜNDEM",
       "source": "ShiftDelete",
@@ -647,6 +640,13 @@
       "title_orig": "Çanakkale'de fırtına engeli! Yarın yapılacak 8 feribot seferi iptal edildi",
       "sum": "Çanakkale'de etkili olan fırtına nedeniyle deniz ulaşımı aksadı. GESTAŞ, 2 Ocak Cumartesi günü Bozcaada-Geyikli hattında yapılması planlanan karşılıklı 8 feribot seferinin iptal edildiğini duyurdu. Diğer güzergahlarda seferler mevcut tarife",
       "d": "2027-01-01"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Medyascope",
+      "title": "Yemek ücretinde 2027 tarifesi açıklandı: Günlük tutar 418 TL oldu",
+      "sum": "2027 yılı için günlük yemek bedeli vergi istisnası KDV dahil 418 TL'ye, yol istisnası ise 200 TL'ye yükseltildi.",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -736,21 +736,21 @@
     },
     "2027-01-01": {
       "reels": 6,
-      "posts": 5,
+      "posts": 6,
       "stories": 7,
       "breaking": 4
     }
   },
-  "last_post_iso": "2027-01-01T15:31:37.166053+03:00",
+  "last_post_iso": "2027-01-01T16:31:37.555348+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "Dünya",
+  "last_source": "Medyascope",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "GÜNDEM",
     "GÜNDEM",
     "EKONOMİ",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "night_news",
@@ -832,7 +832,7 @@
     "0437": 1798778267.2912679,
     "1300": 1798808508.4411473,
     "0530": 1798781464.2144215,
-    "1330": 1798723932.188245,
+    "1330": 1798810297.5676894,
     "1345": 1798724747.9333835,
     "1415": 1798726607.623036,
     "1500": 1798729276.4757645,
@@ -1160,6 +1160,10 @@
       [
         1798808967.2,
         "story"
+      ],
+      [
+        1798810678.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1267,16 +1271,20 @@
       [
         1798807440.4,
         "elektrik santrallerine kasımda 1,09 milyar liralık destek"
+      ],
+      [
+        1798810678.2,
+        "yemek ücretinde 2027 tarifesi açıklandı: günlük tutar 418 tl oldu"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1296,13 +1304,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "Fransa hükümeti: Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya",
-      "s": "Fransa Başbakanı Sebastien Lecornu, ülkesinin eşi benzeri görülmemiş boyut ve yoğunlukta bir siber saldırı dalgasıyla karşı karşıya olduğunu açıkladı. Yapay zekanın bu saldırıların sanayileşmesine yol açtığını belirten Lecornu, devletin bil",
-      "c": "DÜNYA",
-      "src": "TRT Haber"
-    },
     {
       "d": "2026-12-30",
       "t": "Demokrat Parti Milletvekili Haydar Altıntaş memur emeklilerine seyyanen zam verilmesi için kanun teklifi sundu",
@@ -1645,6 +1646,13 @@
       "s": "Çanakkale'de etkili olan fırtına nedeniyle deniz ulaşımı aksadı. GESTAŞ, 2 Ocak Cumartesi günü Bozcaada-Geyikli hattında yapılması planlanan karşılıklı 8 feribot seferinin iptal edildiğini duyurdu. Diğer güzergahlarda seferler mevcut tarife",
       "c": "GÜNDEM",
       "src": "Dünya"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Yemek ücretinde 2027 tarifesi açıklandı: Günlük tutar 418 TL oldu",
+      "s": "2027 yılı için günlük yemek bedeli vergi istisnası KDV dahil 418 TL'ye, yol istisnası ise 200 TL'ye yükseltildi.",
+      "c": "GÜNDEM",
+      "src": "Medyascope"
     }
   ],
   "meta_api_calls": {
@@ -1700,7 +1708,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 105,
+      "publish": 110,
       "other": 16
     }
   },
@@ -1938,7 +1946,7 @@
       "g:hükümete yakın": 3,
       "s:CNN Türk": 2,
       "s:Sözcü": 2,
-      "g:muhalif": 2,
+      "g:muhalif": 3,
       "s:Ekonomim": 2,
       "g:ekonomi": 4,
       "s:TRT Haber": 2,
@@ -1947,7 +1955,8 @@
       "s:Euronews Türkçe": 1,
       "s:Milliyet": 1,
       "s:Dünya": 2,
-      "s:Anadolu Ajansı": 1
+      "s:Anadolu Ajansı": 1,
+      "s:Medyascope": 1
     }
   },
   "video_specials": {
@@ -3047,6 +3056,26 @@
       "author": "blackmarketmusic",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-01T13:38:09Z",
+      "context": "Yemek ücretinde 2027 tarifesi açıklandı: Günlük tutar 418 TL oldu",
+      "provider": "pixabay",
+      "id": "72025",
+      "page_url": "https://pixabay.com/videos/id-72025/",
+      "author": "Engin_Akyurt",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-01T13:38:09Z",
+      "context": "Yemek ücretinde 2027 tarifesi açıklandı: Günlük tutar 418 TL oldu",
+      "provider": "pixabay",
+      "id": "14419",
+      "page_url": "https://pixabay.com/videos/id-14419/",
+      "author": "AlekseiyPovar",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
     }
   ],
   "video_clips_used": [
@@ -3155,7 +3184,9 @@
     "coverr:XcKoyQ1sUc",
     "pixabay:94424",
     "pixabay:139035",
-    "pixabay:139024"
+    "pixabay:139024",
+    "pixabay:72025",
+    "pixabay:14419"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3238,8 +3269,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 22,
-        "ikinci": 16,
+        "onay": 23,
+        "ikinci": 17,
         "engel": 1
       }
     },
@@ -3353,6 +3384,11 @@
         "gun": "2027-01-01",
         "grup": "story",
         "baslik": "Çanakkale'de fırtına engeli: Yarın yapılacak 8 feribot seferi iptal edildi"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "akis",
+        "baslik": "Yemek ücretinde 2027 tarifesi açıklandı: Günlük tutar 418 TL oldu"
       }
     ],
     "listeler": [],
@@ -3633,6 +3669,10 @@
       ],
       [
         1798807459.4,
+        "ok"
+      ],
+      [
+        1798810697.9,
         "ok"
       ]
     ],
