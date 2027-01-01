@@ -1,9 +1,5 @@
 {
   "urls": [
-    "https://www.yenisafak.com/gundem/bakan-ciftciden-kayyum-goc-ve-terorle-mucadele-aciklamalari-yeni-iadeler-olabilir-4883990",
-    "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html",
-    "https://www.hurriyet.com.tr/gundem/tekirdagda-yasa-disi-bahis-operasyonunda-9-zanli-tutuklandi-43419193",
-    "https://www.bloomberght.com/tcmb-2027-para-politikasi-metni-ni-yayimladi-3798289",
     "https://www.yenisafak.com/dunya/turkiyenin-de-yer-aldigi-r4e4-ulkelerinden-ortak-bildiri-israil-ve-husilere-uyari-4884007",
     "https://www.bloomberght.com/fransa-nin-kamu-borcu-rekor-kirdi-3798296",
     "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husiler-suudi-arabistanin-cazan-bolgesindeki-elektrik-dagitim-istasyonunu-hedef-aldi/4164199",
@@ -499,16 +495,13 @@
     "https://www.yenisafak.com/video/gundem/sarayburnu-fatihleri-yeni-yili-denizde-karsiladi-baris-ve-kardeslik-mesaji-verdiler-4887666",
     "https://www.ekonomim.com/finans/haberler/ceyrek-gram-ve-yarim-altin-fiyatlari-bugun-ne-kadar-1-ocak-2027-guncel-altin-satis-fiyatlari-haberi-941023",
     "https://www.cnnturk.com/video/turkiye/bakan-bak-gazze-yuruyusunde-cnn-turke-konustu-zalimin-karsisindayiz-3519372",
-    "https://www.yenisafak.com/ekonomi/akaryakit-fiyatlarinda-cifte-indirim-tam-4-tl-birden-dusecek-4887686"
+    "https://www.yenisafak.com/ekonomi/akaryakit-fiyatlarinda-cifte-indirim-tam-4-tl-birden-dusecek-4887686",
+    "https://www.ntv.com.tr/dunya/galeri-ateskese-ragmen-saldirilar-devam-etti-gazzede-sadece-bu-hafta-11-kisi-oldu-eisenkot-tehdit-etti-1758214",
+    "https://www.ekonomim.com/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-941034",
+    "https://www.cnnturk.com/dunya/trumptan-soguk-savas-doneminden-kalma-yasaya-imza-kuba-vurgusu-dikkat-cekti-3519489",
+    "https://www.sozcu.com.tr/yapay-zeka-saldiriya-gecti-5-eyalette-acil-durum-ilan-edildi-p395376"
   ],
   "today_items": [
-    {
-      "category": "TEKNOLOJİ",
-      "source": "CNN Türk",
-      "title": "Galaxy Watch Ultra2’nin dalış bilgisayarı özellikleri hâlâ beklemede",
-      "sum": "Samsung Galaxy Watch Ultra2 için duyurulan Mares dalış uygulaması özellikleri, aradan geçen zamana rağmen henüz kullanıma sunulmadı. Sadece bu akıllı saate özel olacak ve 2028 sonuna kadar başka modellerde desteklenmeyecek uygulama, aboneli",
-      "d": "2026-12-31"
-    },
     {
       "category": "GÜNDEM",
       "source": "Dünya",
@@ -646,6 +639,13 @@
       "title_orig": "Akaryakıt fiyatlarında çifte indirim: Tam 4 TL birden düşecek",
       "sum": "1 Ocak 2027 itibarıyla motorin litre fiyatında 1,80 TL'lik indirim yapıldı. İndirim oranları ve güncel tarifeler şehirlere ve dağıtım şirketlerine göre küçük değişiklikler gösterebiliyor.",
       "d": "2027-01-01"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sözcü",
+      "title": "Yapay zeka saldırıya geçti: 5 eyalette acil durum ilan edildi",
+      "sum": "ABD'de aralık ayında artan yapay zeka destekli siber saldırılar nedeniyle Maryland, Missouri, Kansas, Wyoming ve son olarak Virginia eyaletlerinde acil durum ilan edildi. Virginia Valisi Abigail Spanberger, eyalet kurumlarını hedef alan sal",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -737,20 +737,20 @@
       "reels": 2,
       "posts": 3,
       "stories": 2,
-      "breaking": 1
+      "breaking": 2
     }
   },
   "last_post_iso": "2027-01-01T10:31:33.350180+03:00",
-  "last_breaking_iso": "2027-01-01T00:06:09.694388+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_breaking_iso": "2027-01-01T11:01:48.541332+03:00",
+  "last_source": "Sözcü",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -852,7 +852,7 @@
     "breaking-22": 1798754516.3503861,
     "1530": 1798731119.7176075,
     "breaking-06": 1798783334.1109784,
-    "breaking-08": 1798704122.54217,
+    "breaking-08": 1798790509.205856,
     "breaking-10": 1798711315.2676396,
     "breaking-12": 1798718516.7080142,
     "breaking-14": 1798725714.5055337,
@@ -1148,6 +1148,10 @@
       [
         1798789355.2,
         "feed"
+      ],
+      [
+        1798790697.4,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1158,8 +1162,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798786877.8,
-      "usage": 32,
+      "ts": 1798790508.6,
+      "usage": 31,
       "total": 100
     },
     "feed_pauses": [
@@ -1284,13 +1288,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-30",
-      "t": "16 yaşındaki Erzurumlu lise öğrencisi ayda 10 bin dolar kazanıyor: 175 ülkeye sattı",
-      "s": "Erzurum'da yaşayan 16 yaşındaki lise öğrencisi İzzet Kadir Karataş, geliştirdiği oyun ve uygulamaları 6 kıtada 175'ten fazla ülkeye ulaştırarak aylık yaklaşık 10 bin dolar gelir elde ediyor. 10 yaşında çevrim içi yazılım kursu alarak bu ala",
-      "c": "GÜNDEM",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-30",
       "t": "TDK açıkladı: 2026 yılının kelimesi 'gerçeklik' seçildi",
@@ -1633,6 +1630,13 @@
       "s": "1 Ocak 2027 itibarıyla motorin litre fiyatında 1,80 TL'lik indirim yapıldı. İndirim oranları ve güncel tarifeler şehirlere ve dağıtım şirketlerine göre küçük değişiklikler gösterebiliyor.",
       "c": "EKONOMİ",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Yapay zeka saldırıya geçti: 5 eyalette acil durum ilan edildi",
+      "s": "ABD'de aralık ayında artan yapay zeka destekli siber saldırılar nedeniyle Maryland, Missouri, Kansas, Wyoming ve son olarak Virginia eyaletlerinde acil durum ilan edildi. Virginia Valisi Abigail Spanberger, eyalet kurumlarını hedef alan sal",
+      "c": "GÜNDEM",
+      "src": "Sözcü"
     }
   ],
   "meta_api_calls": {
@@ -1688,8 +1692,8 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 37,
-      "other": 9
+      "publish": 42,
+      "other": 10
     }
   },
   "original_content": {
@@ -1924,7 +1928,9 @@
       "g:ana akım": 2,
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
-      "s:CNN Türk": 1
+      "s:CNN Türk": 1,
+      "s:Sözcü": 1,
+      "g:muhalif": 1
     }
   },
   "video_specials": {
@@ -3127,7 +3133,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 7
+        "onay": 8,
+        "ikinci": 1
       }
     },
     "yayinlar": [
@@ -3165,6 +3172,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "İddia: Motorinde 1,80 TL indirim yapılırken otogaz fiyatlarında 4 TL indirim bekleniyor"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "story",
+        "baslik": "Yapay zeka saldırıya geçti: 5 eyalette acil durum ilan edildi"
       }
     ],
     "listeler": [],
