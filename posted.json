@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.sozcu.com.tr/abd-li-meclis-uyesinden-cok-konusulacak-iddia-israil-lobisi-30-milyon-dolar-harcadi-p392066",
     "https://www.trthaber.com/haber/dunya/eli-kanli-netanyahunun-siyasi-enkazinda-protesto-nobeti-967204.html",
     "https://www.yenisafak.com/video/gundem/vanda-57lik-deprem-sonrasi-vatandaslar-kendini-disari-atti-o-anlar-kamerada-4884277",
     "https://www.bloomberght.com/yapay-zeka-sirketi-ajanlarini-anlamakta-zorlaniyor-3798322",
@@ -499,17 +498,10 @@
     "https://www.cumhuriyet.com.tr/ekonomi/kredi-karti-kullanan-milyonlari-ilgilendiriyor-yeni-faiz-dilimleri-yururluge-girdi-2569818",
     "https://www.donanimhaber.com/iphone-18-in-render-videosu-ortaya-cikti-kamera-tasarimi-degisiy--214923",
     "https://shiftdelete.net/galaxy-s27-pro-ultra-maketleri-kamera-adasi-s-pen",
-    "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163"
+    "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163",
+    "https://www.cumhuriyet.com.tr/bilim-teknoloji/yapay-zeka-otomobil-kullanabildi-2569925"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "CNN Türk",
-      "title": "Hem ehliyetsiz hem alkollü 3. kez yakalandı",
-      "title_orig": "Hem ehliyetsiz hem alkollü! 3. kez yakalandı",
-      "sum": "Aksaray'da polisin dur ihtarına uymayarak minibüsüyle kaçan ehliyetsiz ve 1,00 promil alkollü sürücü Yusuf T., kovalamaca sonucu yakalandı. Yaya olarak kaçmaya çalışırken el frenini çekmeyi unuttuğu minibüsü park halindeki bir otomobile çar",
-      "d": "2027-01-01"
-    },
     {
       "category": "EKONOMİ",
       "source": "Ekonomim",
@@ -649,6 +641,13 @@
       "title": "Tarım ve Orman Bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama",
       "sum": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliğinin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye yol açmasının beklenmediğini bildirdi.",
       "d": "2027-01-01"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "Cumhuriyet",
+      "title": "Yapay zeka otomobil kullanabildi",
+      "sum": "Yapay zeka girişimi Axiom Math'ten araştırmacılar, özel sürüş eğitimi verilmeyen yapay zeka modellerinin trafiksiz alanda otomobil kullanabildiğini test etti. Toyota Corolla ile yapılan testlerin ilk kısmında OpenAI'ın GPT-6 Astra modeli pa",
+      "d": "2027-01-01"
     }
   ],
   "daily_counts": {
@@ -739,21 +738,21 @@
     "2027-01-01": {
       "reels": 10,
       "posts": 7,
-      "stories": 10,
+      "stories": 11,
       "breaking": 4
     }
   },
   "last_post_iso": "2027-01-01T20:46:21.162047+03:00",
   "last_breaking_iso": "2027-01-01T15:01:56.796972+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "EKONOMİ",
+  "last_source": "Cumhuriyet",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "DÜNYA",
     "GÜNDEM",
     "TEKNOLOJİ",
-    "EKONOMİ"
+    "EKONOMİ",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
@@ -847,7 +846,7 @@
     "0815": 1798791375.561463,
     "breaking-18": 1798826508.5974157,
     "0830": 1798792264.610889,
-    "1815": 1798740983.5913594,
+    "1815": 1798827399.1845472,
     "0930": 1798795894.0148025,
     "0945": 1798796764.037884,
     "breaking-20": 1798747325.3848276,
@@ -867,10 +866,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798654502.2,
-        "feed"
-      ],
       [
         1798655240.2,
         "story"
@@ -1162,6 +1157,10 @@
       [
         1798826208.7,
         "feed"
+      ],
+      [
+        1798827680.3,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1302,13 +1301,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
-      "s": "Adalet Bakanı Akın Gürlek, toplam 1000 hakim ve savcı yardımcısı alımı yapılacağını duyurdu. Alınacak personelin 800'ü adli yargı hakim ve savcı yardımcısı, 100'ü avukatlık mesleğinden adli yargı hakim ve savcı yardımcısı, 100'ü ise idari y",
-      "c": "GÜNDEM",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-31",
       "t": "Yatırımcıya vergi avantajı: %0 stopaj uzatıldı",
@@ -1651,6 +1643,13 @@
       "s": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliğinin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye yol açmasının beklenmediğini bildirdi.",
       "c": "EKONOMİ",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2027-01-01",
+      "t": "Yapay zeka otomobil kullanabildi",
+      "s": "Yapay zeka girişimi Axiom Math'ten araştırmacılar, özel sürüş eğitimi verilmeyen yapay zeka modellerinin trafiksiz alanda otomobil kullanabildiğini test etti. Toyota Corolla ile yapılan testlerin ilk kısmında OpenAI'ın GPT-6 Astra modeli pa",
+      "c": "TEKNOLOJİ",
+      "src": "Cumhuriyet"
     }
   ],
   "meta_api_calls": {
@@ -1706,7 +1705,7 @@
       "other": 21
     },
     "2027-01-01": {
-      "publish": 150,
+      "publish": 153,
       "other": 20
     }
   },
@@ -1944,7 +1943,7 @@
       "g:hükümete yakın": 4,
       "s:CNN Türk": 2,
       "s:Sözcü": 3,
-      "g:muhalif": 5,
+      "g:muhalif": 6,
       "s:Ekonomim": 2,
       "g:ekonomi": 5,
       "s:TRT Haber": 2,
@@ -1956,7 +1955,8 @@
       "s:Anadolu Ajansı": 3,
       "s:Medyascope": 1,
       "s:Diken": 1,
-      "s:Sabah": 1
+      "s:Sabah": 1,
+      "s:Cumhuriyet": 1
     }
   },
   "video_specials": {
@@ -3313,8 +3313,8 @@
         "engel": 5
       },
       "2027-01-01": {
-        "onay": 31,
-        "ikinci": 27,
+        "onay": 32,
+        "ikinci": 28,
         "engel": 3
       }
     },
@@ -3473,6 +3473,11 @@
         "gun": "2027-01-01",
         "grup": "akis",
         "baslik": "Tarım ve Orman Bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama"
+      },
+      {
+        "gun": "2027-01-01",
+        "grup": "story",
+        "baslik": "Yapay zeka otomobil kullanabildi"
       }
     ],
     "listeler": [],
