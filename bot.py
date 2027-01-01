@@ -2694,6 +2694,7 @@ def build_reel_video(article: dict, date_str: str, backup_articles: list | None 
         "-c:a", "aac", "-b:a", "128k",
         str(MUSIC_M4A),
     ], check=True)
+    video_reels.real_music(MUSIC_M4A, REEL_DURATION_SEC, data, "news")
 
     accent = ACCENT_RED if is_breaking else get_news_accent(article["category"], article=article)
     accent_hex = rgb_to_ffmpeg_hex(accent)
