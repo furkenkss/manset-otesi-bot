@@ -2642,6 +2642,7 @@ def create_reel_overlay_png(category: str, title: str, summary: str, source: str
     serbest_foto.stamp(draw, W - 70, 1676, load_font(20))
     # Sayfa adı yazılmaz: Reels'te Instagram kendi menüsünü ve profil adını bunun üstüne bindiriyor (27.12.2026)
     img.save(out_png, format="PNG")
+    hf_kart.register(out_png, {"intro": dikey_kart.intro(title, panel=False)})  # video üstünde kanca
 
 
 class ReelImageError(RuntimeError):
