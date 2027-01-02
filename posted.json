@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-baskan-erdogandan-kabine-toplantisi-sonrasi-onemli-aciklamalar",
     "https://www.cumhuriyet.com.tr/turkiye/402-internet-sitesine-erisim-engeli-getirildi-2566998",
     "https://www.ekonomim.com/gundem/ak-parti-ile-dem-parti-arasinda-terorsuz-turkiye-gorusmesi-haberi-938915",
     "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-134-ayri-eylem-imamoglu-icin-istenen-ceza-belli-oldu",
@@ -499,17 +498,10 @@
     "https://www.yenisafak.com/galeri/dunya/abd-tum-bombalarin-anasini-ikinci-kez-kullandi-moabin-ozellikleri-ve-savas-tarihindeki-yeri-4887855",
     "https://www.dunya.com/dunya/orta-doguda-savas-yeniden-siddetlendi-abd-ve-israil-irana-saldirdi-haberi-852889",
     "https://www.sabah.com.tr/ekonomi/ithal-edilecek-urunlere-siki-denetim-oyuncaktan-tibbi-cihazaresmi-gazetede-yayimlandi-7734736",
-    "https://www.yenisafak.com/ekonomi/memur-ve-emeklinin-maas-zammi-icin-gozler-4-ocakta-4887831"
+    "https://www.yenisafak.com/ekonomi/memur-ve-emeklinin-maas-zammi-icin-gozler-4-ocakta-4887831",
+    "https://www.cumhuriyet.com.tr/turkiye/ev-genci-baris-ozbay-2027-planini-anlatti-evde-oturmaya-ve-yatmaya-devam-edecegim-2570003"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Dünya",
-      "title": "Çanakkale'de fırtına engeli: Yarın yapılacak 8 feribot seferi iptal edildi",
-      "title_orig": "Çanakkale'de fırtına engeli! Yarın yapılacak 8 feribot seferi iptal edildi",
-      "sum": "Çanakkale'de etkili olan fırtına nedeniyle deniz ulaşımı aksadı. GESTAŞ, 2 Ocak Cumartesi günü Bozcaada-Geyikli hattında yapılması planlanan karşılıklı 8 feribot seferinin iptal edildiğini duyurdu. Diğer güzergahlarda seferler mevcut tarife",
-      "d": "2027-01-01"
-    },
     {
       "category": "GÜNDEM",
       "source": "Medyascope",
@@ -647,6 +639,13 @@
       "title_orig": "Memur ve emeklinin maaş zammı için gözler 4 Ocak'ta",
       "sum": "Memurlar, sözleşmeliler ve emekliler maaş artışına odaklandı. Aralık ayı enflasyonu 4 Ocak'ta duyurulacak.",
       "d": "2027-01-02"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Cumhuriyet",
+      "title": "'Ev genci' Barış Özbay 2027 planını anlattı: 'Evde oturmaya ve yatmaya devam edeceğim'",
+      "sum": "Hatay'da yaşayan ve 6 Şubat depremlerinden sonra üniversite eğitimini bırakan 25 yaşındaki Barış Özbay, 2027 yılından bir beklentisi olmadığını açıkladı. Çalışmak için bir neden bulamadığını belirten Özbay, yeni yılda da vaktini evde uyuyar",
+      "d": "2027-01-02"
     }
   ],
   "daily_counts": {
@@ -735,25 +734,25 @@
       "breaking": 4
     },
     "2027-01-02": {
-      "reels": 1,
+      "reels": 2,
       "posts": 2,
       "stories": 2,
       "breaking": 2
     }
   },
-  "last_post_iso": "2027-01-02T09:21:13.783709+03:00",
+  "last_post_iso": "2027-01-02T10:01:11.809695+03:00",
   "last_breaking_iso": "2027-01-02T07:03:23.594976+03:00",
-  "last_source": "Yeni Şafak",
-  "last_category": "EKONOMİ",
+  "last_source": "Cumhuriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
     "DÜNYA",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
-  "last_music_style": "tech_synth",
+  "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -841,7 +840,7 @@
     "1545": 1798818399.3277416,
     "breaking-16": 1798819334.5561597,
     "1630": 1798821064.6740866,
-    "0700": 1798786878.4601078,
+    "0700": 1798873272.1688683,
     "1700": 1798822919.1066284,
     "1745": 1798825581.1683779,
     "0815": 1798791375.561463,
@@ -868,10 +867,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798700844.8,
-        "feed"
-      ],
       [
         1798702801.4,
         "feed"
@@ -1151,6 +1146,10 @@
       [
         1798871329.1,
         "feed"
+      ],
+      [
+        1798873702.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1161,7 +1160,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798867855.9,
+      "ts": 1798873271.8,
       "usage": 39,
       "total": 100
     },
@@ -1183,10 +1182,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798785109.4,
-        "bakan bak, gazze yürüyüşünde cnn türk'e konuştu: zalimin karşısındayız"
-      ],
       [
         1798787349.0,
         "2027 resmi tatil takvimi. i̇zin planı için kaydet."
@@ -1274,6 +1269,10 @@
       [
         1798871329.1,
         "memur ve emeklinin maaş zammı oranı 4 ocak'ta açıklanacak aralık ayı enflasyonu ile belli olacak"
+      ],
+      [
+        1798873702.1,
+        "'ev genci' barış özbay 2027 planını anlattı: 'evde oturmaya ve yatmaya devam edeceğim'"
       ]
     ],
     "recent_variants": {
@@ -1303,13 +1302,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "Erzurum’daki otobüs faciasından yeni görüntüler: Kaza öncesi akaryakıt istasyonunda mola vermişler",
-      "s": "Erzurum'un Tortum ilçesinde yoğun kar yağışı ve buzlanma nedeniyle kontrolden çıkarak uçuruma yuvarlanan tur otobüsü kazasında 23 kişi hayatını kaybetti, 25 kişi yaralandı. Yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden otobüsün kaza",
-      "c": "GÜNDEM",
-      "src": "Yeni Şafak"
-    },
     {
       "d": "2026-12-31",
       "t": "2027 yılı yaş çay sezonu hazırlıkları başladı",
@@ -1652,6 +1644,13 @@
       "s": "Memurlar, sözleşmeliler ve emekliler maaş artışına odaklandı. Aralık ayı enflasyonu 4 Ocak'ta duyurulacak.",
       "c": "EKONOMİ",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "'Ev genci' Barış Özbay 2027 planını anlattı: 'Evde oturmaya ve yatmaya devam edeceğim'",
+      "s": "Hatay'da yaşayan ve 6 Şubat depremlerinden sonra üniversite eğitimini bırakan 25 yaşındaki Barış Özbay, 2027 yılından bir beklentisi olmadığını açıkladı. Çalışmak için bir neden bulamadığını belirten Özbay, yeni yılda da vaktini evde uyuyar",
+      "c": "GÜNDEM",
+      "src": "Cumhuriyet"
     }
   ],
   "meta_api_calls": {
@@ -1711,8 +1710,8 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 47,
-      "other": 8
+      "publish": 52,
+      "other": 9
     }
   },
   "original_content": {
@@ -1951,11 +1950,12 @@
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:Sözcü": 1,
-      "g:muhalif": 1,
+      "g:muhalif": 2,
       "s:Hürriyet": 1,
       "g:ana akım": 1,
       "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1
+      "g:hükümete yakın": 1,
+      "s:Cumhuriyet": 1
     }
   },
   "video_specials": {
@@ -3348,7 +3348,7 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 9,
+        "onay": 10,
         "duzeltme": 1
       }
     },
@@ -3397,6 +3397,11 @@
         "gun": "2027-01-02",
         "grup": "akis",
         "baslik": "Memur ve emeklinin maaş zammı oranı 4 Ocak'ta açıklanacak Aralık ayı enflasyonu ile belli olacak"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "akis",
+        "baslik": "'Ev genci' Barış Özbay 2027 planını anlattı: 'Evde oturmaya ve yatmaya devam edeceğim'"
       }
     ],
     "listeler": [],
@@ -3547,10 +3552,6 @@
     "notified_at": 1798456375.1,
     "log": [
       [
-        1798700861.7,
-        "ok"
-      ],
-      [
         1798702885.4,
         "ok"
       ],
@@ -3673,6 +3674,10 @@
       [
         1798871343.0,
         "ok"
+      ],
+      [
+        1798873717.7,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
@@ -3724,11 +3729,12 @@
   "econ_flash": {
     "enflasyon-2027-01": "2027-01-01T12:43:05.818248+03:00"
   },
-  "last_music_file": "efc86ebe-f8bf-40bd-8dfa-0e4fb686d8f8",
+  "last_music_file": "0acdc016-3db7-44ab-a5fd-15ccc0dc9fff",
   "music_used": [
     "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d",
     "f5c0a140-eb57-43ae-9b9d-59b90a85e9fb",
     "16b2142c-c279-4533-823e-6f7308763c32",
-    "efc86ebe-f8bf-40bd-8dfa-0e4fb686d8f8"
+    "efc86ebe-f8bf-40bd-8dfa-0e4fb686d8f8",
+    "0acdc016-3db7-44ab-a5fd-15ccc0dc9fff"
   ]
 }
