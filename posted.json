@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-dususle-basladi-haberi-939050",
     "https://www.sabah.com.tr/ekonomi/sanayicinin-enflasyon-beklentisinde-dusus-tcmb-2026-aralik-verilerini-acikladi-7727030",
     "https://www.ekonomim.com/kuresel-ekonomi/ambden-2027-icin-yeni-faiz-artisi-sinyali-enflasyon-riski-devam-ediyor-haberi-939081",
     "https://www.sozcu.com.tr/kademeli-emeklilik-icin-meclis-e-kanun-teklifi-sunuldu-p392686",
@@ -499,7 +498,8 @@
     "https://www.dunya.com/ekonomi/cip-savasinda-yeni-perde-abd-cine-yonelik-kisitlamalari-artirdi-haberi-852913",
     "https://www.yenisafak.com/gundem/msbden-irana-saldirilarda-turk-hava-sahasi-kullanildi-iddialarina-yanit-gorseller-gercegi-yansitmiyor-4887901",
     "https://www.aa.com.tr/tr/gundem/vandaki-depremlerin-ardindan-4-bin-68-haneye-nakdi-yardim-yapildi/4179673",
-    "https://www.milliyet.com.tr/dunya/son-dakika-guney-kibrista-iran-fuzesi-alarmi-sirenler-caldi-siginaklara-kostular-7838093"
+    "https://www.milliyet.com.tr/dunya/son-dakika-guney-kibrista-iran-fuzesi-alarmi-sirenler-caldi-siginaklara-kostular-7838093",
+    "https://www.sabah.com.tr/ekonomi/turkiyeden-deniz-ustu-ruzgar-enerjisinde-tarihi-adim-ilk-yeka-ihalesi-icin-gozler-2027de-7734876"
   ],
   "today_items": [
     {
@@ -692,6 +692,14 @@
       "title_orig": "Güney Kıbrıs'ta İran füzesi alarmı! Sirenler çaldı, sığınaklara koştular",
       "sum": "Güney Kıbrıs Rum Yönetimi İçişleri Bakanlığı, İran'dan fırlatılan füzelerin Doğu Akdeniz'e yönelmesi üzerine Limasol'de sabah saat 07.27'de hava saldırısı alarmı verdi. Vatandaşların cep telefonlarına gönderilen acil durum mesajlarıyla sığı",
       "d": "2027-01-02"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Sabah",
+      "title": "Türkiye'den deniz üstü rüzgar enerjisinde tarihi adım. İlk YEKA ihalesi için gözler 2027'de",
+      "title_orig": "Türkiye'den deniz üstü rüzgar enerjisinde tarihi adım! İlk YEKA ihalesi için gözler 2027'de",
+      "sum": "Türkiye'nin ilk deniz üstü rüzgar enerjisine dayalı Yenilenebilir Enerji Kaynak Alanı ihalesinin 2027'nin ilk çeyreğinde gerçekleştirilmesi planlanıyor. İhale kapsamında 1000 megavatlık kapasite öngörülürken, yatırımcılardan en az yüzde 25 ",
+      "d": "2027-01-02"
     }
   ],
   "daily_counts": {
@@ -780,23 +788,23 @@
       "breaking": 4
     },
     "2027-01-02": {
-      "reels": 4,
+      "reels": 5,
       "posts": 5,
       "stories": 5,
       "breaking": 4
     }
   },
-  "last_post_iso": "2027-01-02T14:01:51.007096+03:00",
+  "last_post_iso": "2027-01-02T14:15:49.229989+03:00",
   "last_breaking_iso": "2027-01-02T13:46:16.425120+03:00",
-  "last_source": "Milliyet",
-  "last_category": "DÜNYA",
+  "last_source": "Sabah",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "DÜNYA",
     "TEKNOLOJİ",
     "DÜNYA",
     "GÜNDEM",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "EKONOMİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -874,7 +882,7 @@
     "0620": 1798870873.8008988,
     "1045": 1798886776.83538,
     "1100": 1798887711.0179098,
-    "1115": 1798802146.616154,
+    "1115": 1798888549.2438922,
     "1145": 1798803974.4731221,
     "0437": 1798864670.1259117,
     "1300": 1798808508.4411473,
@@ -1184,6 +1192,10 @@
       [
         1798888368.9,
         "feed"
+      ],
+      [
+        1798889250.2,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1216,10 +1228,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798802758.8,
-        "gebze-darıca metro hattı bahar aylarında hizmete açılacak"
-      ],
       [
         1798807440.4,
         "elektrik santrallerine kasımda 1,09 milyar liralık destek"
@@ -1299,16 +1307,20 @@
       [
         1798888368.9,
         "güney kıbrıs'ta i̇ran füzesi alarmı. sirenler çaldı, sığınaklara koştular"
+      ],
+      [
+        1798889250.2,
+        "türkiye'den deniz üstü rüzgar enerjisinde tarihi adım. i̇lk yeka ihalesi için gözler 2027'de"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1328,13 +1340,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
-      "s": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'daki günlük petrol üretiminin 86 bin 600 varile ulaşarak rekor kırdığını açıkladı.",
-      "c": "EKONOMİ",
-      "src": "Anadolu Ajansı"
-    },
     {
       "d": "2026-12-31",
       "t": "İstanbul'da yılbaşı gecesi kesintisiz ulaşım 9 metro hattı sabaha kadar açık",
@@ -1677,6 +1682,13 @@
       "s": "Güney Kıbrıs Rum Yönetimi İçişleri Bakanlığı, İran'dan fırlatılan füzelerin Doğu Akdeniz'e yönelmesi üzerine Limasol'de sabah saat 07.27'de hava saldırısı alarmı verdi. Vatandaşların cep telefonlarına gönderilen acil durum mesajlarıyla sığı",
       "c": "DÜNYA",
       "src": "Milliyet"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "Türkiye'den deniz üstü rüzgar enerjisinde tarihi adım. İlk YEKA ihalesi için gözler 2027'de",
+      "s": "Türkiye'nin ilk deniz üstü rüzgar enerjisine dayalı Yenilenebilir Enerji Kaynak Alanı ihalesinin 2027'nin ilk çeyreğinde gerçekleştirilmesi planlanıyor. İhale kapsamında 1000 megavatlık kapasite öngörülürken, yatırımcılardan en az yüzde 25",
+      "c": "EKONOMİ",
+      "src": "Sabah"
     }
   ],
   "meta_api_calls": {
@@ -1736,7 +1748,7 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 97,
+      "publish": 105,
       "other": 12
     }
   },
@@ -1980,11 +1992,12 @@
       "s:Hürriyet": 2,
       "g:ana akım": 4,
       "s:Yeni Şafak": 2,
-      "g:hükümete yakın": 2,
+      "g:hükümete yakın": 3,
       "s:Cumhuriyet": 1,
       "s:CNN Türk": 1,
       "s:Anadolu Ajansı": 1,
-      "s:Milliyet": 1
+      "s:Milliyet": 1,
+      "s:Sabah": 1
     }
   },
   "video_specials": {
@@ -3224,6 +3237,26 @@
       "author": "furbyguy",
       "license": "Creative Commons 0 (kamu malı)",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "at": "2027-01-02T11:27:41Z",
+      "context": "Türkiye'den deniz üstü rüzgar enerjisinde tarihi adım. İlk YEKA ihalesi için gözler 2027'd",
+      "provider": "pixabay",
+      "id": "215988",
+      "page_url": "https://pixabay.com/videos/id-215988/",
+      "author": "19168820",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-02T11:27:41Z",
+      "context": "Türkiye'den deniz üstü rüzgar enerjisinde tarihi adım. İlk YEKA ihalesi için gözler 2027'd",
+      "provider": "openverse",
+      "id": "dece72b9-8005-4004-ab07-597fb927c74e",
+      "page_url": "https://freesound.org/people/code_box/sounds/520853",
+      "author": "code_box",
+      "license": "Creative Commons 0 (kamu malı)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
   ],
   "video_clips_used": [
@@ -3342,7 +3375,8 @@
     "pixabay:34594",
     "pixabay:46282",
     "pixabay:47743",
-    "coverr:h29jXcP3tZ"
+    "coverr:h29jXcP3tZ",
+    "pixabay:215988"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3430,9 +3464,9 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 18,
+        "onay": 19,
         "duzeltme": 1,
-        "ikinci": 8,
+        "ikinci": 9,
         "engel": 1
       }
     },
@@ -3526,6 +3560,11 @@
         "gun": "2027-01-02",
         "grup": "akis",
         "baslik": "Güney Kıbrıs'ta İran füzesi alarmı. Sirenler çaldı, sığınaklara koştular"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "akis",
+        "baslik": "Türkiye'den deniz üstü rüzgar enerjisinde tarihi adım. İlk YEKA ihalesi için gözler 2027'de"
       }
     ],
     "listeler": [],
@@ -3560,10 +3599,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798802803.2,
-        "1759766415752460"
-      ],
-      [
         1798879379.6,
         "1538288568169328"
       ],
@@ -3578,6 +3613,10 @@
       [
         1798888405.6,
         "1069176652890680"
+      ],
+      [
+        1798889296.3,
+        "1501739684687282"
       ]
     ]
   },
@@ -3788,6 +3827,10 @@
       [
         1798888411.6,
         "ok"
+      ],
+      [
+        1798889302.4,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
@@ -3839,7 +3882,7 @@
   "econ_flash": {
     "enflasyon-2027-01": "2027-01-01T12:43:05.818248+03:00"
   },
-  "last_music_file": "40407d2d-f3fa-4823-93f7-979cd8335397",
+  "last_music_file": "dece72b9-8005-4004-ab07-597fb927c74e",
   "music_used": [
     "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d",
     "f5c0a140-eb57-43ae-9b9d-59b90a85e9fb",
@@ -3851,6 +3894,7 @@
     "5320156d-12cf-41c4-b88c-5cec0b016eb0",
     "36285218-258a-43f5-a70a-2213bf4213bc",
     "dee09b48-831e-49aa-b54d-36c1fa1e4f25",
-    "40407d2d-f3fa-4823-93f7-979cd8335397"
+    "40407d2d-f3fa-4823-93f7-979cd8335397",
+    "dece72b9-8005-4004-ab07-597fb927c74e"
   ]
 }
