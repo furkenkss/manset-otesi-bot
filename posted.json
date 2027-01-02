@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.sozcu.com.tr/son-dakika-konya-da-coken-binaya-iliskin-sorusturmada-6-kisi-gozaltina-alindi-p392564",
     "https://www.yenisafak.com/galeri/gundem/kahreden-tesaduf-enkaz-altindaki-aile-kahramanmaras-depreminden-son-anda-kurtularak-konyaya-yerlesti-4884744",
     "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-dususle-basladi-haberi-939050",
     "https://www.sabah.com.tr/ekonomi/sanayicinin-enflasyon-beklentisinde-dusus-tcmb-2026-aralik-verilerini-acikladi-7727030",
@@ -499,7 +498,8 @@
     "https://www.donanimhaber.com/sehirlere-gore-elektrikli-arac-sarj-istasyonu-sayisi--196743",
     "https://www.cnnturk.com/teknoloji/gelecekteki-iphone-modellerinde-basit-bir-kamera-denetimi-yer-alabilir-3520081",
     "https://www.dunya.com/ekonomi/cip-savasinda-yeni-perde-abd-cine-yonelik-kisitlamalari-artirdi-haberi-852913",
-    "https://www.yenisafak.com/gundem/msbden-irana-saldirilarda-turk-hava-sahasi-kullanildi-iddialarina-yanit-gorseller-gercegi-yansitmiyor-4887901"
+    "https://www.yenisafak.com/gundem/msbden-irana-saldirilarda-turk-hava-sahasi-kullanildi-iddialarina-yanit-gorseller-gercegi-yansitmiyor-4887901",
+    "https://www.aa.com.tr/tr/gundem/vandaki-depremlerin-ardindan-4-bin-68-haneye-nakdi-yardim-yapildi/4179673"
   ],
   "today_items": [
     {
@@ -590,13 +590,6 @@
       "d": "2027-01-01"
     },
     {
-      "category": "GÜNDEM",
-      "source": "Bloomberg HT",
-      "title": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı",
-      "sum": "Bloomberg Businessweek Türkiye'nin 163. sayısı \"Almanak 2026\" kapağıyla yayında...",
-      "d": "2027-01-01"
-    },
-    {
       "category": "EKONOMİ",
       "source": "Dünya",
       "title": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı",
@@ -683,6 +676,13 @@
       "source": "Yeni Şafak",
       "title": "MSB'den 'İran'a saldırılarda Türk hava sahası kullanıldı' iddialarına yanıt: Görseller gerçeği yansıtmıyor",
       "sum": "Milli Savunma Bakanlığı kaynakları, ABD ve İsrail'in İran'a yönelik saldırılarında Türk hava sahasının kullanıldığını iddia eden görsellerin gerçeği yansıtmadığını açıkladı. Bakanlık, bölgedeki gelişmelerin yakından takip edildiğini belirtt",
+      "d": "2027-01-02"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Anadolu Ajansı",
+      "title": "Van'daki depremlerin ardından 4 bin 68 haneye nakdi yardım yapıldı",
+      "sum": "Van'daki depremlerin ardından 4 bin 68 haneye toplam 53 milyon 285 bin lira nakdi yardım yapıldı. AFAD, Aile ve Sosyal Hizmetler Bakanlığı ile Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından bölgeye toplam 190 milyon lira kaynak",
       "d": "2027-01-02"
     }
   ],
@@ -774,20 +774,20 @@
     "2027-01-02": {
       "reels": 4,
       "posts": 4,
-      "stories": 4,
-      "breaking": 3
+      "stories": 5,
+      "breaking": 4
     }
   },
   "last_post_iso": "2027-01-02T12:45:43.463324+03:00",
-  "last_breaking_iso": "2027-01-02T12:31:33.888682+03:00",
-  "last_source": "Yeni Şafak",
+  "last_breaking_iso": "2027-01-02T13:46:16.425120+03:00",
+  "last_source": "Anadolu Ajansı",
   "last_category": "GÜNDEM",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "TEKNOLOJİ",
     "DÜNYA",
+    "GÜNDEM",
     "GÜNDEM"
   ],
   "last_music_style": "tech_synth",
@@ -864,7 +864,7 @@
     "2105": 1798837561.3967547,
     "breaking-04": 1798862604.7108202,
     "0620": 1798870873.8008988,
-    "1045": 1798800406.048427,
+    "1045": 1798886776.83538,
     "1100": 1798801314.4752953,
     "1115": 1798802146.616154,
     "1145": 1798803974.4731221,
@@ -905,10 +905,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798714332.0,
-        "story"
-      ],
       [
         1798715445.5,
         "feed"
@@ -1176,6 +1172,10 @@
       [
         1798883700.3,
         "feed"
+      ],
+      [
+        1798887289.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1186,8 +1186,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798882293.9,
-      "usage": 38,
+      "ts": 1798886776.4,
+      "usage": 36,
       "total": 100
     },
     "feed_pauses": [
@@ -1588,13 +1588,6 @@
       "src": "Yeni Şafak"
     },
     {
-      "d": "2027-01-01",
-      "t": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı",
-      "s": "Bloomberg Businessweek Türkiye'nin 163. sayısı \"Almanak 2026\" kapağıyla yayında...",
-      "c": "GÜNDEM",
-      "src": "Bloomberg HT"
-    },
-    {
       "d": "2027-01-02",
       "t": "Yıl başında üç günlük tatil paketlerine talep patlaması: Peri bacalarından kayak pistlerine rezervasyon yarışı",
       "s": "Yılbaşı tatilinin cuma gününe denk gelmesiyle üç gecelik paketlere talep patlaması yaşandı. Tatilciler rotayı Antalya, Kıbrıs, Kapadokya ve Kars'a çevirirken sanatçılı otel programları ile kayak merkezleri yoğun ilgi gördü. Üç gecelik lüks",
@@ -1677,6 +1670,13 @@
       "s": "Milli Savunma Bakanlığı kaynakları, ABD ve İsrail'in İran'a yönelik saldırılarında Türk hava sahasının kullanıldığını iddia eden görsellerin gerçeği yansıtmadığını açıkladı. Bakanlık, bölgedeki gelişmelerin yakından takip edildiğini belirtt",
       "c": "GÜNDEM",
       "src": "Yeni Şafak"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "Van'daki depremlerin ardından 4 bin 68 haneye nakdi yardım yapıldı",
+      "s": "Van'daki depremlerin ardından 4 bin 68 haneye toplam 53 milyon 285 bin lira nakdi yardım yapıldı. AFAD, Aile ve Sosyal Hizmetler Bakanlığı ile Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından bölgeye toplam 190 milyon lira kaynak",
+      "c": "GÜNDEM",
+      "src": "Anadolu Ajansı"
     }
   ],
   "meta_api_calls": {
@@ -1736,8 +1736,8 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 87,
-      "other": 11
+      "publish": 92,
+      "other": 12
     }
   },
   "original_content": {
@@ -1974,7 +1974,7 @@
       "s:Dünya": 3,
       "g:ekonomi": 3,
       "s:TRT Haber": 1,
-      "g:kamu": 1,
+      "g:kamu": 2,
       "s:Sözcü": 2,
       "g:muhalif": 3,
       "s:Hürriyet": 2,
@@ -1982,7 +1982,8 @@
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
       "s:Cumhuriyet": 1,
-      "s:CNN Türk": 1
+      "s:CNN Türk": 1,
+      "s:Anadolu Ajansı": 1
     }
   },
   "video_specials": {
@@ -3428,9 +3429,9 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 16,
+        "onay": 17,
         "duzeltme": 1,
-        "ikinci": 6,
+        "ikinci": 7,
         "engel": 1
       }
     },
@@ -3514,6 +3515,11 @@
         "gun": "2027-01-02",
         "grup": "akis",
         "baslik": "MSB'den 'İran'a saldırılarda Türk hava sahası kullanıldı' iddialarına yanıt: Görseller gerçeği yansıtmıyor"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "story",
+        "baslik": "Van'daki depremlerin ardından 4 bin 68 haneye nakdi yardım yapıldı"
       }
     ],
     "listeler": [],
