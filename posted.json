@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.cumhuriyet.com.tr/turkiye/3-kilo-315-gram-esrar-ele-gecirildi-1-kisi-tutuklandi-2566989",
-    "https://www.dunya.com/ekonomi/the-economist-2026nin-en-iyi-ekonomilerini-siraladi-turkiye-26nci-sirada-kaldi-haberi-851766",
     "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-baskan-erdogandan-kabine-toplantisi-sonrasi-onemli-aciklamalar",
     "https://www.cumhuriyet.com.tr/turkiye/402-internet-sitesine-erisim-engeli-getirildi-2566998",
     "https://www.ekonomim.com/gundem/ak-parti-ile-dem-parti-arasinda-terorsuz-turkiye-gorusmesi-haberi-938915",
@@ -499,16 +497,11 @@
     "https://www.milliyet.com.tr/dunya/live-son-dakika-abd-ve-israilden-irana-saldiri-fuzeler-pes-pese-atesleniyor-tahrandan-misilleme-yagmuru-7837954",
     "https://www.dunya.com/ekonomi/merkez-bankasi-2027-yili-temerrut-faiz-oranini-belirledi-haberi-852895",
     "https://www.yenisafak.com/galeri/dunya/abd-tum-bombalarin-anasini-ikinci-kez-kullandi-moabin-ozellikleri-ve-savas-tarihindeki-yeri-4887855",
-    "https://www.dunya.com/dunya/orta-doguda-savas-yeniden-siddetlendi-abd-ve-israil-irana-saldirdi-haberi-852889"
+    "https://www.dunya.com/dunya/orta-doguda-savas-yeniden-siddetlendi-abd-ve-israil-irana-saldirdi-haberi-852889",
+    "https://www.sabah.com.tr/ekonomi/ithal-edilecek-urunlere-siki-denetim-oyuncaktan-tibbi-cihazaresmi-gazetede-yayimlandi-7734736",
+    "https://www.yenisafak.com/ekonomi/memur-ve-emeklinin-maas-zammi-icin-gozler-4-ocakta-4887831"
   ],
   "today_items": [
-    {
-      "category": "EKONOMİ",
-      "source": "TRT Haber",
-      "title": "Elektrik santrallerine kasımda 1,09 milyar liralık destek",
-      "sum": "Türkiye Elektrik İletim AŞ, kasım ayı için 14 doğal gaz yakıtlı elektrik üretim santraline toplam 1 milyar 87 milyon 800 bin lira kapasite ödemesi yapacak. Kapasite mekanizması çerçevesinde belirlenen bu ödemeler kapsamında her bir santrile",
-      "d": "2027-01-01"
-    },
     {
       "category": "GÜNDEM",
       "source": "Dünya",
@@ -646,6 +639,14 @@
       "title": "Erdoğan’dan Rize ziyaretleri",
       "sum": "Cumhurbaşkanı Tayyip Erdoğan, memleketi Rize'de gerçekleştirdiği ziyaretler kapsamında Rize Valiliği'nde İl Koordinasyon Toplantısı'na başkanlık etti ve Rize Belediyesi'ne ziyarette bulundu. Erdoğan ayrıca Sahil Camisi'nde cuma namazını kıl",
       "d": "2027-01-02"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Yeni Şafak",
+      "title": "Memur ve emeklinin maaş zammı oranı 4 Ocak'ta açıklanacak Aralık ayı enflasyonu ile belli olacak",
+      "title_orig": "Memur ve emeklinin maaş zammı için gözler 4 Ocak'ta",
+      "sum": "Memurlar, sözleşmeliler ve emekliler maaş artışına odaklandı. Aralık ayı enflasyonu 4 Ocak'ta duyurulacak.",
+      "d": "2027-01-02"
     }
   ],
   "daily_counts": {
@@ -735,24 +736,24 @@
     },
     "2027-01-02": {
       "reels": 1,
-      "posts": 1,
+      "posts": 2,
       "stories": 2,
       "breaking": 2
     }
   },
-  "last_post_iso": "2027-01-02T08:30:55.897274+03:00",
+  "last_post_iso": "2027-01-02T09:21:13.783709+03:00",
   "last_breaking_iso": "2027-01-02T07:03:23.594976+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Yeni Şafak",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
     "DÜNYA",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
-  "last_music_style": "economy_clean",
+  "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -825,7 +826,7 @@
     "2045": 1798836399.7500443,
     "2105": 1798837561.3967547,
     "breaking-04": 1798862604.7108202,
-    "0620": 1798784471.14481,
+    "0620": 1798870873.8008988,
     "1045": 1798800406.048427,
     "1100": 1798801314.4752953,
     "1115": 1798802146.616154,
@@ -867,18 +868,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798697026.7,
-        "story"
-      ],
-      [
-        1798698275.4,
-        "feed"
-      ],
-      [
-        1798698390.7,
-        "story"
-      ],
       [
         1798700844.8,
         "feed"
@@ -1158,6 +1147,10 @@
       [
         1798868309.5,
         "feed"
+      ],
+      [
+        1798871329.1,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1190,10 +1183,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798782235.5,
-        "sarayburnu fatihleri yeni yılı denizde karşıladı: barış ve kardeşlik mesajı verdiler"
-      ],
       [
         1798785109.4,
         "bakan bak, gazze yürüyüşünde cnn türk'e konuştu: zalimin karşısındayız"
@@ -1281,16 +1270,20 @@
       [
         1798868309.5,
         "erdoğan’dan rize ziyaretleri"
+      ],
+      [
+        1798871329.1,
+        "memur ve emeklinin maaş zammı oranı 4 ocak'ta açıklanacak aralık ayı enflasyonu ile belli olacak"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1310,13 +1303,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı",
-      "s": "Ziraat Bankası ve Tarım Kredi Kooperatifleri aracılığıyla tarımsal üretime yönelik Hazine destekli yatırım ve işletme kredisi verilmesine ilişkin Cumhurbaşkanı Kararı yayımlandı. Bu kapsamda tarımda yüzde 0 faizle 130 milyon liraya kadar kr",
-      "c": "EKONOMİ",
-      "src": "Ekonomim"
-    },
     {
       "d": "2026-12-31",
       "t": "Erzurum’daki otobüs faciasından yeni görüntüler: Kaza öncesi akaryakıt istasyonunda mola vermişler",
@@ -1659,6 +1645,13 @@
       "s": "Cumhurbaşkanı Tayyip Erdoğan, memleketi Rize'de gerçekleştirdiği ziyaretler kapsamında Rize Valiliği'nde İl Koordinasyon Toplantısı'na başkanlık etti ve Rize Belediyesi'ne ziyarette bulundu. Erdoğan ayrıca Sahil Camisi'nde cuma namazını kıl",
       "c": "GÜNDEM",
       "src": "Hürriyet"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "Memur ve emeklinin maaş zammı oranı 4 Ocak'ta açıklanacak Aralık ayı enflasyonu ile belli olacak",
+      "s": "Memurlar, sözleşmeliler ve emekliler maaş artışına odaklandı. Aralık ayı enflasyonu 4 Ocak'ta duyurulacak.",
+      "c": "EKONOMİ",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1718,7 +1711,7 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 40,
+      "publish": 47,
       "other": 8
     }
   },
@@ -1960,7 +1953,9 @@
       "s:Sözcü": 1,
       "g:muhalif": 1,
       "s:Hürriyet": 1,
-      "g:ana akım": 1
+      "g:ana akım": 1,
+      "s:Yeni Şafak": 1,
+      "g:hükümete yakın": 1
     }
   },
   "video_specials": {
@@ -3353,7 +3348,7 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 8,
+        "onay": 9,
         "duzeltme": 1
       }
     },
@@ -3397,6 +3392,11 @@
         "gun": "2027-01-02",
         "grup": "akis",
         "baslik": "Erdoğan’dan Rize ziyaretleri"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "akis",
+        "baslik": "Memur ve emeklinin maaş zammı oranı 4 Ocak'ta açıklanacak Aralık ayı enflasyonu ile belli olacak"
       }
     ],
     "listeler": [],
@@ -3463,11 +3463,6 @@
     "last": "2026-12-31"
   },
   "hikaye_ayna": [
-    [
-      "18398067088226735",
-      "18248292682316556",
-      1798698390.7
-    ],
     [
       "18064154045805998",
       "17981927769175940",
@@ -3551,14 +3546,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798695753.9,
-        "ok"
-      ],
-      [
-        1798698396.1,
-        "ok"
-      ],
       [
         1798700861.7,
         "ok"
@@ -3682,6 +3669,10 @@
       [
         1798868323.3,
         "ok"
+      ],
+      [
+        1798871343.0,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
@@ -3733,10 +3724,11 @@
   "econ_flash": {
     "enflasyon-2027-01": "2027-01-01T12:43:05.818248+03:00"
   },
-  "last_music_file": "16b2142c-c279-4533-823e-6f7308763c32",
+  "last_music_file": "efc86ebe-f8bf-40bd-8dfa-0e4fb686d8f8",
   "music_used": [
     "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d",
     "f5c0a140-eb57-43ae-9b9d-59b90a85e9fb",
-    "16b2142c-c279-4533-823e-6f7308763c32"
+    "16b2142c-c279-4533-823e-6f7308763c32",
+    "efc86ebe-f8bf-40bd-8dfa-0e4fb686d8f8"
   ]
 }
