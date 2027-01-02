@@ -1927,7 +1927,8 @@ def _extract_scores_for_dedupe(text: str) -> set[str]:
 
 def _is_duplicate_event_24h(title: str, summary: str, today_items: list | None) -> bool:
     """Farklı başlıkla gelse bile aynı skor+takım veya aynı olay özetini 24 saat içinde yakalar."""
-    combined = f"{title or ''} {summary or ''}".strip()
+    # Kayıttaki özet kısadır; sayfadan çekilen uzun metnin tamamı rastgele 3 ortak sözcükle ilgisiz haberi eliyordu (2.01.2027)
+    combined = f"{title or ''} {(summary or '')[:400]}".strip()
     cand_scores = _extract_scores_for_dedupe(combined)
     cand_kws = extract_keywords(combined)
     recent_texts = []
@@ -1944,8 +1945,11 @@ def _is_duplicate_event_24h(title: str, summary: str, today_items: list | None) 
                 prev_kws = extract_keywords(p_combined)
                 if len(cand_kws & prev_kws) >= 1:
                     return True
-    if is_same_topic_within_24h(combined, recent_texts)[0]:
-        return True
+    for text in recent_texts:
+        same, why = is_same_topic_within_24h(combined, [text])
+        if same:
+            print(f"[AYNI KONU] {(title or '')[:60]}  ==  {text[:60]} ({why})")
+            return True
     return False
 
 def pick_verified_article(candidates: list, last_source: str, last_category: str, recent_categories: list | None = None, today_items: list | None = None,
@@ -1963,7 +1967,7 @@ def pick_verified_article(candidates: list, last_source: str, last_category: str
         # Kaynak/grup dengesi: sınıra takılan atlanmaz, sıra sonrakine geçer; hiç kalmazsa gevşetilir
         pool_now = selection_balance.apply_limits(remaining, mix_today)
         # Yerel öncelik: yerel/nötr aday varken dış haber seçilmez; hiç kalmazsa yayın kaçmasın diye dış habere düşülür
-        pool_now = local_focus.prefer_local(pool_now, world_today)
+        pool_now = local_focus.prefer_local(pool_now, world_today, local_focus.count_hot_today(today_items or [], _day))
         chosen = pick_next_article(pool_now, last_source, last_category, recent_categories, tech_today=tech_today, hour=hour,
                                    odd_today=odd_news.count_odd_today(today_items or [], _day))
         remaining.remove(chosen)
@@ -2094,7 +2098,7 @@ def pick_breaking_article(candidates: list, max_age_minutes: int | None = None, 
 
         # Normal son dakika -> yalnızca Story (mutlaka son dakika anahtar kelimesi + 1. kademe teyit)
         # Dış haber yalnız "çok büyük" olaysa son dakika olur (yerel öncelik)
-        if not major_only and has_break_kw and corr >= 2 and trusted >= 1 and not local_focus.is_world(c):
+        if not major_only and has_break_kw and corr >= 2 and trusted >= 1 and (not local_focus.is_world(c) or local_focus.is_hot(c)):
             print(f"SON DAKİKA ({corr} kaynak, {trusted} üst kademe): {c['title']}")
             return c, False
 

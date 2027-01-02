@@ -53,6 +53,24 @@ def test_score_and_pick():
     assert L.prefer_local([w2, l], 0) == [w2, l]
 
 
+def test_iran_savasi_one_alinir():
+    hot = ["ABD ordusu, İran'a karşı abluka dahil görevlerde 20'den fazla gemisinin olduğunu açıkladı",
+           "İran Devrim Muhafızları Ordusu: İsrail Savaş Bakanlığı imha edildi", "İran'dan ABD'ye uyarı",
+           "Trump: İran ile müzakere masasındayız", "Hürmüz Boğazı'nda ABD gemisine saldırı"]
+    for t in hot:
+        assert L.is_hot({"title": t}), t
+    for t in ("Türkiye, 18 eseri İran'a iade ediyor", "İran'da 5,2 büyüklüğünde deprem", "ABD'nin Virginia eyaletinde olağanüstü hal",
+              "İran milli takımı ABD ile oynayacak: Uyarı cezası sınırında 3 futbolcu", "Rusya Ukrayna'ya saldırdı"):
+        assert not L.is_hot({"title": t}), t
+    h, l = art(hot[0], "DÜNYA"), art("Ankara'da belediye otobüs seferlerini artırdı", source="TRT Haber")
+    other = art("Fransa'da Sarı Yelekliler yeniden sokaklarda", "DÜNYA")
+    assert L.prefer_local([h, l, other], 5) == [h, l]
+    assert L.prefer_local([h, l], 5, L.MAX_DAILY_HOT) == [l]  # günlük pay dolunca eski kural
+    now = time.time()
+    assert bot.score_article(h, now) - bot.score_article(other, now) >= 60
+    assert L.count_hot_today([{"title": hot[0], "d": "2027-01-02"}, {"title": hot[1], "d": "2027-01-01"}], "2027-01-02") == 1
+
+
 def test_breaking_world_only_major():
     w = art("Son dakika: Fransa'da hükümet düştü", "DÜNYA")
     bk = getattr(bot, "BREAKING_KEYWORDS", [])

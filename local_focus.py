@@ -18,6 +18,8 @@ import re
 MAX_DAILY_WORLD = 2
 LOCAL_SCORE_BONUS = 20
 WORLD_SCORE_PENALTY = 45
+HOT_SCORE_BONUS = 62  # yerel (20) + GÜNDEM kategorisi (22) + olay haberi (20): kaza haberiyle eşit başlar
+MAX_DAILY_HOT = 4   # öne alınan savaş haberi (is_hot); dolunca olağan dış haber kuralı geçerli
 
 # 81 il (kelime başı, ek serbest: "İstanbul'da", "Konya'nın"). Başka anlamı olan il adları (ağrı, tokat, ordu, batman,
 # van, aydın, uşak, kars, muş) yalnız kesme işaretiyle ya da "-lı/-li" ekiyle il sayılır ("İsrail ordusu" yerel değil).
@@ -118,6 +120,25 @@ def is_world(article: dict) -> bool:
     return classify(article) == "world"
 
 
+# İran ile ABD/İsrail savaşı okurun önem verdiği konudur (furkan 2.01.2027: "bu tip haberler önemli"): yerel habere
+# elenmez. İran'ın başka haberleri (maç, deprem, eser iadesi) buraya girmez.
+_IRAN_RE = re.compile(_B + r"(?:iran|tahran|devrim muhafız|hürmüz)")
+_RIVAL_RE = re.compile(_B + r"(?:abd(?![a-zçğıöşü])|amerika|trump|beyaz saray|pentagon|centcom|israil|netanyahu|tel aviv)")
+_WAR_RE = re.compile(_B + r"(?:savaş|saldır|füze|bomba|vurdu|vuruldu|abluka|ateşkes|misilleme|nükleer|uranyum|müzakere|"
+                     r"tehdit|uyarı|operasyon|hava harekat|askeri|ordu|gemi|donanma|imha|iha\b|siha\b|yaptırım|hürmüz)")
+_NOT_WAR_RE = re.compile(_B + r"(?:maç|futbol|basketbol|voleybol|milli takım|dünya kupası|deprem)")
+
+
+def is_hot(article: dict) -> bool:
+    title = _tr_lower(article.get("title_orig") or article.get("title", ""))
+    text = f"{title} {_tr_lower(article.get('summary') or article.get('sum') or '')[:300]}"
+    return bool(_IRAN_RE.search(title) and _RIVAL_RE.search(text) and _WAR_RE.search(text)) and not _NOT_WAR_RE.search(title)
+
+
+def count_hot_today(today_items: list, today_key: str) -> int:
+    return sum(1 for it in today_items or [] if isinstance(it, dict) and it.get("d", today_key) == today_key and is_hot(it))
+
+
 def _is_odd(article: dict) -> bool:
     # İlginç haber masası (odd_news): çoğu yurtdışından gelir; yerel öncelik cezası/elemesi uygulanmaz
     return (article or {}).get("category") == "İLGİNÇ"
@@ -126,6 +147,8 @@ def _is_odd(article: dict) -> bool:
 def score_adjust(article: dict) -> int:
     if _is_odd(article):
         return 0
+    if is_hot(article):
+        return HOT_SCORE_BONUS
     c = classify(article)
     if c == "local":
         return LOCAL_SCORE_BONUS
@@ -146,10 +169,13 @@ def exempt(article: dict) -> bool:
     return bool(article.get("desk_major_event") or article.get("is_breaking") or article.get("breaking") or _is_odd(article))
 
 
-def prefer_local(pool: list, world_today: int = 0) -> list:
+def prefer_local(pool: list, world_today: int = 0, hot_today: int = 0) -> list:
     """Yerel/nötr aday varsa dış haberleri havuzdan çıkarır (sıra korunur). Hiç kalmazsa havuz aynen döner:
     yayın kaçmasın. Günlük dış haber sınırı dolmuşsa bunu ayrıca loglar."""
-    keep = [c for c in pool if exempt(c) or not is_world(c)]
+    keep = [c for c in pool if exempt(c) or not is_world(c) or (hot_today < MAX_DAILY_HOT and is_hot(c))]
+    hot = [c for c in pool if is_hot(c)]
+    if hot:
+        print(f"[SAVAŞ GÜNDEMİ] {len(hot)} aday, bugün {hot_today}/{MAX_DAILY_HOT} paylaşıldı. İlki: {str(hot[0].get('title'))[:80]}")
     if keep:
         if len(keep) < len(pool):
             print(f"[YEREL ÖNCELİK] {len(pool) - len(keep)} dış haber adayı geri plana alındı (bugün {world_today} dış haber).")
