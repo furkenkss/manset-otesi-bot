@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.ntv.com.tr/yasam/galeri-2-bin-400-yillik-antik-kentte-tarihi-mezarlar-cople-doldu-1756537",
-    "https://www.hurriyet.com.tr/gundem/eski-aym-baskani-ozkayadan-cumhurbaskani-erdogana-veda-ziyareti-43421969",
     "https://www.yenisafak.com/galeri/ekonomi/icisleri-bakanligi-personel-alimi-sonuclari-sorgulama-ekrani-1170-sozlesmeli-personel-alimi-sonuclari-aciklandi-4882524",
     "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html",
     "https://www.ekonomim.com/ekonomi/hakan-guldag-is-dunyasinin-asgari-ucret-beklentisini-acikladi-bu-rakam-erken-secim-isareti-olur-haberi-938904",
@@ -499,16 +497,11 @@
     "https://www.bloomberght.com/bloomberg-businessweek-turkiye-nin-163-sayisi-cikti-3799425",
     "https://www.dunya.com/ekonomi/yeni-yil-zamlarla-geldi-trafik-cezalari-mtv-ve-kopru-ucretleri-artti-haberi-852886",
     "https://www.dunya.com/sektorler/turizm/yil-basinda-uc-gunluk-tatil-paketlerine-talep-patlamasi-peri-bacalarindan-kayak-pistlerine-rezervasyon-yarisi-haberi-852884",
-    "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-sona-erdi-968820.html"
+    "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-sona-erdi-968820.html",
+    "https://www.hurriyet.com.tr/gundem/adalet-bakani-gurlekten-iyi-parti-grup-baskanvekili-comeze-tepki-43434861",
+    "https://www.sozcu.com.tr/iran-devrim-muhafizlari-ordusu-israil-savas-bakanligi-imha-edildi-p395570"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Anadolu Ajansı",
-      "title": "Geçen yıl 21 tünel ve 161 köprü tamamlandı",
-      "sum": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026 yılında toplam 62,8 kilometre uzunluğunda 21 tünel ile 28,7 kilometre uzunluğunda 161 köprünün yapımının tamamlandığını bildirdi. Yıl içinde Çorum'da Kırkdilim Tünelleri, Konya-Antalya g",
-      "d": "2027-01-01"
-    },
     {
       "category": "GÜNDEM",
       "source": "Sözcü",
@@ -645,6 +638,14 @@
       "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi",
       "sum": "ABD'nin arabuluculuğuyla 31 Aralık'ta yürürlüğe giren yılbaşı geçici ateşkesinin süresi doldu. Taraflar ateşkes süresince birbirlerini ihlalle suçladı. Rusya Savunma Bakanlığı, Ukrayna ordusunun ateşkesi 4 bin 7 kez ihlal ettiğini bildirdi.",
       "d": "2027-01-01"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Sözcü",
+      "title": "İddia: İran Devrim Muhafızları Ordusu: İsrail Savaş Bakanlığı imha edildi",
+      "title_orig": "İran Devrim Muhafızları Ordusu: İsrail Savaş Bakanlığı imha edildi",
+      "sum": "İran Devrim Muhafızları Ordusu, \"Fethü'l-Mubin (Apaçık Zafer) Operasyonu\" kapsamında balistik füzeler ve İHA'larla saldırılar düzenlediğini açıkladı. Açıklamada, İsrail Savunma Bakanlığı'nın imha edildiği, İsrail'deki Palmahim Hava Üssü ile",
+      "d": "2027-01-02"
     }
   ],
   "daily_counts": {
@@ -736,19 +737,19 @@
       "reels": 0,
       "posts": 0,
       "stories": 1,
-      "breaking": 1
+      "breaking": 2
     }
   },
   "last_post_iso": "2027-01-01T23:46:39.741419+03:00",
-  "last_breaking_iso": "2027-01-02T00:55:10.846011+03:00",
-  "last_source": "TRT Haber",
+  "last_breaking_iso": "2027-01-02T07:03:23.594976+03:00",
+  "last_source": "Sözcü",
   "last_category": "DÜNYA",
   "recent_categories": [
-    "TEKNOLOJİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
+    "DÜNYA",
     "DÜNYA"
   ],
   "last_music_style": "night_news",
@@ -814,14 +815,14 @@
   "daily_summary_posted_dates": [
     "2026-12-19"
   ],
-  "daily_report_sent": "2026-12-31",
+  "daily_report_sent": "2027-01-01",
   "run_slots": {
     "1900": 1798830106.7911358,
     "1930": 1798831900.3162267,
     "2010": 1798834287.0290208,
     "2045": 1798836399.7500443,
     "2105": 1798837561.3967547,
-    "breaking-04": 1798776113.146947,
+    "breaking-04": 1798862604.7108202,
     "0620": 1798784471.14481,
     "1045": 1798800406.048427,
     "1100": 1798801314.4752953,
@@ -864,22 +865,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798668306.6,
-        "story"
-      ],
-      [
-        1798668434.2,
-        "feed"
-      ],
-      [
-        1798689881.9,
-        "story"
-      ],
-      [
-        1798689979.4,
-        "feed"
-      ],
       [
         1798692311.0,
         "feed"
@@ -1163,6 +1148,14 @@
       [
         1798840844.8,
         "feed"
+      ],
+      [
+        1798862838.2,
+        "story"
+      ],
+      [
+        1798862946.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1173,7 +1166,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798853986.4,
+      "ts": 1798862603.6,
       "usage": 37,
       "total": 100
     },
@@ -1278,6 +1271,10 @@
       [
         1798840844.8,
         "rusya ile ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi"
+      ],
+      [
+        1798862946.0,
+        "i̇ddia: i̇ran devrim muhafızları ordusu: i̇srail savaş bakanlığı imha edildi"
       ]
     ],
     "recent_variants": {
@@ -1290,12 +1287,12 @@
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
-        "Önemli gelişmeleri kaçırmamak için @manset.otesi'yi takip et, gönderiyi kaydet.",
         "Günün özeti için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'yi takip et.",
         "Gündemi sade ve hızlı takip etmek için @manset.otesi'ni takip et.",
         "Önemli gelişmeleri kaçırmamak için @manset.otesi'ni takip et, gönderiyi kaydet.",
-        "Günün özeti için @manset.otesi'ni takip et."
+        "Günün özeti için @manset.otesi'ni takip et.",
+        "Gündemi sade ve hızlı takip etmek için @manset.otesi'ni takip et."
       ]
     },
     "feed_pause_until": 1797968187.9,
@@ -1307,13 +1304,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "Galaxy Watch Ultra2’nin dalış bilgisayarı özellikleri hâlâ beklemede",
-      "s": "Samsung Galaxy Watch Ultra2 için duyurulan Mares dalış uygulaması özellikleri, aradan geçen zamana rağmen henüz kullanıma sunulmadı. Sadece bu akıllı saate özel olacak ve 2028 sonuna kadar başka modellerde desteklenmeyecek uygulama, aboneli",
-      "c": "TEKNOLOJİ",
-      "src": "CNN Türk"
-    },
     {
       "d": "2026-12-31",
       "t": "MSB: S400'lerin gönderildiği ülke açıklanmayacak",
@@ -1656,6 +1646,13 @@
       "s": "ABD'nin arabuluculuğuyla 31 Aralık'ta yürürlüğe giren yılbaşı geçici ateşkesinin süresi doldu. Taraflar ateşkes süresince birbirlerini ihlalle suçladı. Rusya Savunma Bakanlığı, Ukrayna ordusunun ateşkesi 4 bin 7 kez ihlal ettiğini bildirdi.",
       "c": "DÜNYA",
       "src": "TRT Haber"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "İddia: İran Devrim Muhafızları Ordusu: İsrail Savaş Bakanlığı imha edildi",
+      "s": "İran Devrim Muhafızları Ordusu, \"Fethü'l-Mubin (Apaçık Zafer) Operasyonu\" kapsamında balistik füzeler ve İHA'larla saldırılar düzenlediğini açıkladı. Açıklamada, İsrail Savunma Bakanlığı'nın imha edildiği, İsrail'deki Palmahim Hava Üssü ile",
+      "c": "DÜNYA",
+      "src": "Sözcü"
     }
   ],
   "meta_api_calls": {
@@ -1715,8 +1712,8 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 16,
-      "other": 6
+      "publish": 27,
+      "other": 7
     }
   },
   "original_content": {
@@ -1953,7 +1950,9 @@
       "s:Dünya": 1,
       "g:ekonomi": 1,
       "s:TRT Haber": 1,
-      "g:kamu": 1
+      "g:kamu": 1,
+      "s:Sözcü": 1,
+      "g:muhalif": 1
     }
   },
   "video_specials": {
@@ -3125,6 +3124,16 @@
       "author": "Erkut2",
       "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
       "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-02T04:09:06Z",
+      "context": "kart Reels",
+      "provider": "openverse",
+      "id": "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d",
+      "page_url": "https://freesound.org/people/FrankyBoomer/sounds/250781",
+      "author": "FrankyBoomer",
+      "license": "Creative Commons 0 (kamu malı)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
   ],
   "video_clips_used": [
@@ -3328,7 +3337,7 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 3
+        "onay": 5
       }
     },
     "yayinlar": [
@@ -3346,6 +3355,16 @@
         "gun": "2027-01-02",
         "grup": "akis",
         "baslik": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "story",
+        "baslik": "İddia: İran Devrim Muhafızları Ordusu: İsrail Savaş Bakanlığı imha edildi"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "akis",
+        "baslik": "İddia: İran Devrim Muhafızları Ordusu: İsrail Savaş Bakanlığı imha edildi"
       }
     ],
     "listeler": [],
@@ -3413,16 +3432,6 @@
   },
   "hikaye_ayna": [
     [
-      "18127234867939752",
-      "18163370224478899",
-      1798668306.6
-    ],
-    [
-      "18043856960904541",
-      "18183819256451265",
-      1798689881.9
-    ],
-    [
       "18117361952259690",
       "17891480688505043",
       1798692429.3
@@ -3456,6 +3465,11 @@
       "18095558675252291",
       "18131897147018385",
       1798840737.3
+    ],
+    [
+      "18364111207168448",
+      "18153151612589079",
+      1798862838.2
     ]
   ],
   "piyasa_deneme": [
@@ -3505,14 +3519,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798668438.7,
-        "ok"
-      ],
-      [
-        1798689982.7,
-        "ok"
-      ],
       [
         1798692433.6,
         "ok"
@@ -3636,6 +3642,10 @@
       [
         1798840851.0,
         "ok"
+      ],
+      [
+        1798862949.9,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
@@ -3686,5 +3696,9 @@
   },
   "econ_flash": {
     "enflasyon-2027-01": "2027-01-01T12:43:05.818248+03:00"
-  }
+  },
+  "last_music_file": "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d",
+  "music_used": [
+    "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d"
+  ]
 }
