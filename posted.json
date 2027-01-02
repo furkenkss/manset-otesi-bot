@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.dunya.com/ekonomi/saglik-bakanligi-8-bin-939-isci-alacak-haberi-851787",
     "https://www.sozcu.com.tr/son-dakika-konya-da-coken-binaya-iliskin-sorusturmada-6-kisi-gozaltina-alindi-p392564",
     "https://www.yenisafak.com/galeri/gundem/kahreden-tesaduf-enkaz-altindaki-aile-kahramanmaras-depreminden-son-anda-kurtularak-konyaya-yerlesti-4884744",
     "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-dususle-basladi-haberi-939050",
@@ -499,7 +498,8 @@
     "https://www.hurriyet.com.tr/dunya/orta-doguda-yayilan-ates-iran-korfez-ulkelerine-saldiriyor-hssler-devrede-43435009",
     "https://www.donanimhaber.com/sehirlere-gore-elektrikli-arac-sarj-istasyonu-sayisi--196743",
     "https://www.cnnturk.com/teknoloji/gelecekteki-iphone-modellerinde-basit-bir-kamera-denetimi-yer-alabilir-3520081",
-    "https://www.dunya.com/ekonomi/cip-savasinda-yeni-perde-abd-cine-yonelik-kisitlamalari-artirdi-haberi-852913"
+    "https://www.dunya.com/ekonomi/cip-savasinda-yeni-perde-abd-cine-yonelik-kisitlamalari-artirdi-haberi-852913",
+    "https://www.yenisafak.com/gundem/msbden-irana-saldirilarda-turk-hava-sahasi-kullanildi-iddialarina-yanit-gorseller-gercegi-yansitmiyor-4887901"
   ],
   "today_items": [
     {
@@ -677,6 +677,13 @@
       "title": "Çip savaşında yeni perde: ABD, Çin'e yönelik kısıtlamaları artırdı",
       "sum": "ABD, gelişmiş yapay zeka çiplerinin ihracatına yönelik kısıtlamaları genişleterek yürürlüğe koydu. Yeni düzenleme Çin'in yanı sıra Rusya, İran, Kuzey Kore ve Küba'yı hedef alıyor. Ayrıca ihracat kontrolü kurallarını ihlal edenlere verilecek",
       "d": "2027-01-02"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Yeni Şafak",
+      "title": "MSB'den 'İran'a saldırılarda Türk hava sahası kullanıldı' iddialarına yanıt: Görseller gerçeği yansıtmıyor",
+      "sum": "Milli Savunma Bakanlığı kaynakları, ABD ve İsrail'in İran'a yönelik saldırılarında Türk hava sahasının kullanıldığını iddia eden görsellerin gerçeği yansıtmadığını açıkladı. Bakanlık, bölgedeki gelişmelerin yakından takip edildiğini belirtt",
+      "d": "2027-01-02"
     }
   ],
   "daily_counts": {
@@ -765,25 +772,25 @@
       "breaking": 4
     },
     "2027-01-02": {
-      "reels": 3,
+      "reels": 4,
       "posts": 4,
       "stories": 4,
       "breaking": 3
     }
   },
-  "last_post_iso": "2027-01-02T12:01:48.749576+03:00",
+  "last_post_iso": "2027-01-02T12:45:43.463324+03:00",
   "last_breaking_iso": "2027-01-02T12:31:33.888682+03:00",
-  "last_source": "Dünya",
-  "last_category": "DÜNYA",
+  "last_source": "Yeni Şafak",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
     "TEKNOLOJİ",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
-  "last_music_style": "night_news",
+  "last_music_style": "tech_synth",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -879,7 +886,7 @@
     "0830": 1798878673.5501966,
     "1815": 1798827399.1845472,
     "0930": 1798882294.3105905,
-    "0945": 1798796764.037884,
+    "0945": 1798883143.470148,
     "breaking-20": 1798833718.965877,
     "1230": 1798806697.1744328,
     "breaking-22": 1798840947.602756,
@@ -898,10 +905,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798710750.2,
-        "feed"
-      ],
       [
         1798714332.0,
         "story"
@@ -1169,6 +1172,10 @@
       [
         1798882819.6,
         "story"
+      ],
+      [
+        1798883700.3,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1201,10 +1208,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798794836.4,
-        "2027 mtv tutarları belli oldu"
-      ],
       [
         1798797535.5,
         "ar-ge amaçlı ithalata gümrük kolaylığı"
@@ -1292,16 +1295,20 @@
       [
         1798880936.5,
         "i̇ddia: gelecekteki iphone modellerinde basit bir kamera denetimi yer alabilir"
+      ],
+      [
+        1798883700.3,
+        "msb'den 'i̇ran'a saldırılarda türk hava sahası kullanıldı' iddialarına yanıt: görseller gerçeği yansıtmıyor"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1321,13 +1328,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "Bakan Kacır'dan 2027 mesajı: Milli Teknoloji Hamlemizi daha ileriye taşıyacağız",
-      "s": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, sosyal medya hesabından bir açıklama yaptı. Kacır, 2026 yılında sanayi yatırımlarını hızlandırdıklarını, KOBİ'lerin ve girişimcilerin yanında olduklarını belirtti.",
-      "c": "GÜNDEM",
-      "src": "Hürriyet"
-    },
     {
       "d": "2026-12-31",
       "t": "TMO, Ocak'ta 3,5 milyon ton hububatı satışa açacak",
@@ -1670,6 +1670,13 @@
       "s": "ABD, gelişmiş yapay zeka çiplerinin ihracatına yönelik kısıtlamaları genişleterek yürürlüğe koydu. Yeni düzenleme Çin'in yanı sıra Rusya, İran, Kuzey Kore ve Küba'yı hedef alıyor. Ayrıca ihracat kontrolü kurallarını ihlal edenlere verilecek",
       "c": "DÜNYA",
       "src": "Dünya"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "MSB'den 'İran'a saldırılarda Türk hava sahası kullanıldı' iddialarına yanıt: Görseller gerçeği yansıtmıyor",
+      "s": "Milli Savunma Bakanlığı kaynakları, ABD ve İsrail'in İran'a yönelik saldırılarında Türk hava sahasının kullanıldığını iddia eden görsellerin gerçeği yansıtmadığını açıkladı. Bakanlık, bölgedeki gelişmelerin yakından takip edildiğini belirtt",
+      "c": "GÜNDEM",
+      "src": "Yeni Şafak"
     }
   ],
   "meta_api_calls": {
@@ -1729,7 +1736,7 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 82,
+      "publish": 87,
       "other": 11
     }
   },
@@ -1972,8 +1979,8 @@
       "g:muhalif": 3,
       "s:Hürriyet": 2,
       "g:ana akım": 3,
-      "s:Yeni Şafak": 1,
-      "g:hükümete yakın": 1,
+      "s:Yeni Şafak": 2,
+      "g:hükümete yakın": 2,
       "s:Cumhuriyet": 1,
       "s:CNN Türk": 1
     }
@@ -3421,9 +3428,9 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 15,
+        "onay": 16,
         "duzeltme": 1,
-        "ikinci": 5,
+        "ikinci": 6,
         "engel": 1
       }
     },
@@ -3502,6 +3509,11 @@
         "gun": "2027-01-02",
         "grup": "story",
         "baslik": "Çip savaşında yeni perde: ABD, Çin'e yönelik kısıtlamaları artırdı"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "akis",
+        "baslik": "MSB'den 'İran'a saldırılarda Türk hava sahası kullanıldı' iddialarına yanıt: Görseller gerçeği yansıtmıyor"
       }
     ],
     "listeler": [],
@@ -3536,10 +3548,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798794876.9,
-        "1530372952517558"
-      ],
-      [
         1798797578.4,
         "2104607690387037"
       ],
@@ -3562,6 +3570,10 @@
       [
         1798880976.2,
         "1037360842252039"
+      ],
+      [
+        1798883738.2,
+        "2027128001603795"
       ]
     ]
   },
@@ -3645,10 +3657,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798710757.5,
-        "ok"
-      ],
       [
         1798715477.8,
         "ok"
@@ -3772,6 +3780,10 @@
       [
         1798879386.1,
         "ok"
+      ],
+      [
+        1798883745.3,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
@@ -3823,7 +3835,7 @@
   "econ_flash": {
     "enflasyon-2027-01": "2027-01-01T12:43:05.818248+03:00"
   },
-  "last_music_file": "36285218-258a-43f5-a70a-2213bf4213bc",
+  "last_music_file": "dee09b48-831e-49aa-b54d-36c1fa1e4f25",
   "music_used": [
     "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d",
     "f5c0a140-eb57-43ae-9b9d-59b90a85e9fb",
@@ -3833,6 +3845,7 @@
     "5abeb0f3-c114-41b9-b634-9ff821bc9f72",
     "b058d839-17d1-43d3-82f5-b2402556b7a5",
     "5320156d-12cf-41c4-b88c-5cec0b016eb0",
-    "36285218-258a-43f5-a70a-2213bf4213bc"
+    "36285218-258a-43f5-a70a-2213bf4213bc",
+    "dee09b48-831e-49aa-b54d-36c1fa1e4f25"
   ]
 }
