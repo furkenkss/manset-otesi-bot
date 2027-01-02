@@ -8,7 +8,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import bot  # noqa: E402
 
 # Aynı enflasyon haberi 14.11'de ve ertesi sabah 09.28'de çıktı: kayıt yalnız 20 haber (19 saat) tutuyordu
-OLD = {"title": "Aralık 2026 enflasyon rakamları 4 Ocak Pazartesi günü saat 10.00'da açıklanacak", "sum": "Memurlar enflasyon verilerini bekliyor."}
+OLD = {"title": "Aralık 2026 enflasyon rakamları 4 Ocak Pazartesi günü saat 10.00'da açıklanacak", 
+       "sum": "Devlet memurları, sözleşmeliler ve memur emeklileri, maaş artışını belirleyecek olan aralık ayı enflasyon verilerini bekliyor."}
 data = {"urls": [], "today_items": [OLD] + [{"title": f"Haber {i}"} for i in range(27)]}
 os.chdir(tempfile.mkdtemp())  # gerçek posted.json'a yazılmasın
 bot.POSTED_FILE = Path("posted.json").resolve()

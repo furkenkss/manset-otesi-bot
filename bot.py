@@ -88,6 +88,7 @@ import tema
 import dikey_kart
 import caption_label
 import selection_balance
+import ayni_olay
 import local_focus
 import odd_news
 import foto_buyut
@@ -1931,34 +1932,32 @@ def _is_duplicate_event_24h(title: str, summary: str, today_items: list | None) 
     combined = f"{title or ''} {(summary or '')[:400]}".strip()
     cand_scores = _extract_scores_for_dedupe(combined)
     cand_kws = extract_keywords(combined)
-    recent_texts = []
     for it in (today_items or []):
         if not isinstance(it, dict):
             continue
         p_title = str(it.get("title_orig") or it.get("title", ""))   # tekrar kontrolü orijinal başlıkla
         p_sum = str(it.get("summary") or it.get("sum") or "")
         p_combined = f"{p_title} {p_sum}".strip()
-        recent_texts.append(p_combined)
         if cand_scores:
             prev_scores = _extract_scores_for_dedupe(p_combined)
             if cand_scores & prev_scores:
                 prev_kws = extract_keywords(p_combined)
                 if len(cand_kws & prev_kws) >= 1:
                     return True
-    for text in recent_texts:
-        same, why = is_same_topic_within_24h(combined, [text])
-        if same:
-            print(f"[AYNI KONU] {(title or '')[:60]}  ==  {text[:60]} ({why})")
+        why = ayni_olay.same_event(title, summary, p_title, p_sum)
+        if why:
+            print(f"[AYNI KONU] {(title or '')[:60]}  ==  {p_title[:60]} ({why})")
             return True
     return False
 
 def pick_verified_article(candidates: list, last_source: str, last_category: str, recent_categories: list | None = None, today_items: list | None = None,
                           mix_today: dict | None = None, tech_today: int = 0, hour: int | None = None) -> dict | None:
-    posted_kws = [extract_keywords(it.get("title_orig") or it.get("title", "")) for it in (today_items or [])]
+    posted_kws = [(extract_keywords(it.get("title_orig") or it.get("title", "")), local_focus.is_hot(it)) for it in (today_items or [])]
     recent_titles_24h = [str(it.get("title_orig") or it.get("title", "")) for it in (today_items or []) if isinstance(it, dict)]
     remaining = [
         c for c in candidates
-        if not any(len(c.get("kw", set()) & pk) >= 2 for pk in posted_kws if pk)
+        # Savaş haberlerinin başlıkları hep benzer: aralarındaki tekrara ayni_olay gelişmenin türüyle karar verir
+        if not any(len(c.get("kw", set()) & pk) >= 2 and not (hot and local_focus.is_hot(c)) for pk, hot in posted_kws if pk)
         and not _is_duplicate_event_24h(c.get("title", ""), c.get("summary", ""), today_items)
     ]
     _day = datetime.now(TR_TZ).strftime("%Y-%m-%d")
