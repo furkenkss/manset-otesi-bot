@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.cumhuriyet.com.tr/turkiye/15-yillik-sir-perdesinde-yeni-gelisme-canli-yayinda-gozaltina-alinanlar-hakkinda-yeni-gelisme-2566992",
-    "https://www.yenisafak.com/ekonomi/avrupa-ulkesi-hava-savunmasinda-turkiyeyi-tercih-etti-sungura-talip-oldular-4884704",
     "https://www.ntv.com.tr/turkiye/konyada-5-katli-bina-coktu-arama-yapiliyor-1756622",
     "https://www.dunya.com/ekonomi/saglik-bakanligi-8-bin-939-isci-alacak-haberi-851787",
     "https://www.sozcu.com.tr/son-dakika-konya-da-coken-binaya-iliskin-sorusturmada-6-kisi-gozaltina-alindi-p392564",
@@ -499,7 +497,9 @@
     "https://www.sabah.com.tr/dunya/irana-saldirinin-perde-arkasi-trump-ile-eisenkot-haftalardir-savas-plani-yapiyormus-7734768",
     "https://tr.euronews.com/2027/01/02/abd-ve-israil-irani-havadan-vurdu-bolgede-savas-yeniden-basladi",
     "https://www.sozcu.com.tr/turkiye-nin-en-soguk-yeri-belli-oldu-termometreler-eksi-26-8-i-gordu-p395622",
-    "https://www.hurriyet.com.tr/dunya/orta-doguda-yayilan-ates-iran-korfez-ulkelerine-saldiriyor-hssler-devrede-43435009"
+    "https://www.hurriyet.com.tr/dunya/orta-doguda-yayilan-ates-iran-korfez-ulkelerine-saldiriyor-hssler-devrede-43435009",
+    "https://www.donanimhaber.com/sehirlere-gore-elektrikli-arac-sarj-istasyonu-sayisi--196743",
+    "https://www.cnnturk.com/teknoloji/gelecekteki-iphone-modellerinde-basit-bir-kamera-denetimi-yer-alabilir-3520081"
   ],
   "today_items": [
     {
@@ -662,6 +662,14 @@
       "title_orig": "Orta Doğu'da yayılan ateş! İran körfez ülkelerine saldırıyor: HSS'ler devrede",
       "sum": "ABD ve İsrail'in İran'a yönelik saldırılarının ardından Tahran yönetiminin başlattığı misilleme Körfez ülkelerine yayıldı. Suudi Arabistan'ın başkenti Riyad'daki tahliye edilmiş olan ABD Büyükelçiliğine iki füze isabet ederken, Kuveyt ordus",
       "d": "2027-01-02"
+    },
+    {
+      "category": "TEKNOLOJİ",
+      "source": "CNN Türk",
+      "title": "İddia: Gelecekteki iPhone modellerinde basit bir kamera denetimi yer alabilir",
+      "title_orig": "Gelecekteki iPhone modellerinde basit bir kamera denetimi yer alabilir",
+      "sum": "Apple'ın iOS 27.4 beta 1 sürümündeki kodlara göre gelecekteki iPhone modellerinde kapasitif dokunmatik yüzeyi olmayan daha sade bir kamera denetimi düğmesi yer alabilir. Bu yeni tasarımın 2027 başlarında tanıtılması beklenen iPhone 18e mode",
+      "d": "2027-01-02"
     }
   ],
   "daily_counts": {
@@ -751,22 +759,22 @@
     },
     "2027-01-02": {
       "reels": 3,
-      "posts": 3,
+      "posts": 4,
       "stories": 3,
       "breaking": 2
     }
   },
-  "last_post_iso": "2027-01-02T11:31:13.536243+03:00",
+  "last_post_iso": "2027-01-02T12:01:48.749576+03:00",
   "last_breaking_iso": "2027-01-02T07:03:23.594976+03:00",
-  "last_source": "Hürriyet",
-  "last_category": "DÜNYA",
+  "last_source": "CNN Türk",
+  "last_category": "TEKNOLOJİ",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "DÜNYA"
+    "DÜNYA",
+    "TEKNOLOJİ"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -876,7 +884,7 @@
     "breaking-14": 1798812108.4742787,
     "1715": 1798823782.5186949,
     "0730": 1798875099.594722,
-    "0900": 1798794120.4838428,
+    "0900": 1798880508.7608082,
     "1840": 1798828939.974197,
     "breaking-17": 1798738689.7423742,
     "breaking-21": 1798840510.8584507
@@ -1154,6 +1162,10 @@
       [
         1798879356.4,
         "feed"
+      ],
+      [
+        1798880936.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1186,10 +1198,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798792983.0,
-        "gıdada yeni dönem başladı: etiketten menüye birçok kural değişti"
-      ],
       [
         1798794836.4,
         "2027 mtv tutarları belli oldu"
@@ -1277,16 +1285,20 @@
       [
         1798879356.4,
         "orta doğu'da yayılan ateş. i̇ran körfez ülkelerine saldırıyor: hss'ler devrede"
+      ],
+      [
+        1798880936.5,
+        "i̇ddia: gelecekteki iphone modellerinde basit bir kamera denetimi yer alabilir"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1306,13 +1318,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "İddia: Samsung Galaxy S27 serisi dört telefondan oluşacak ve kârlılığa odaklanılacak",
-      "s": "Samsung'un yeni Galaxy S27 serisinde satış adedinden çok kârlılığa odaklandığı konuşuluyor. Yeni Pro modeliyle birlikte seri dört telefondan oluşacak.",
-      "c": "TEKNOLOJİ",
-      "src": "ShiftDelete"
-    },
     {
       "d": "2026-12-31",
       "t": "Polonya'daki mağarada 500 bin yıllık insan izleri bulundu: Neandertallerden bile eskiler",
@@ -1655,6 +1660,13 @@
       "s": "ABD ve İsrail'in İran'a yönelik saldırılarının ardından Tahran yönetiminin başlattığı misilleme Körfez ülkelerine yayıldı. Suudi Arabistan'ın başkenti Riyad'daki tahliye edilmiş olan ABD Büyükelçiliğine iki füze isabet ederken, Kuveyt ordus",
       "c": "DÜNYA",
       "src": "Hürriyet"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "İddia: Gelecekteki iPhone modellerinde basit bir kamera denetimi yer alabilir",
+      "s": "Apple'ın iOS 27.4 beta 1 sürümündeki kodlara göre gelecekteki iPhone modellerinde kapasitif dokunmatik yüzeyi olmayan daha sade bir kamera denetimi düğmesi yer alabilir. Bu yeni tasarımın 2027 başlarında tanıtılması beklenen iPhone 18e mode",
+      "c": "TEKNOLOJİ",
+      "src": "CNN Türk"
     }
   ],
   "meta_api_calls": {
@@ -1714,7 +1726,7 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 71,
+      "publish": 77,
       "other": 10
     }
   },
@@ -1956,10 +1968,11 @@
       "s:Sözcü": 2,
       "g:muhalif": 3,
       "s:Hürriyet": 2,
-      "g:ana akım": 2,
+      "g:ana akım": 3,
       "s:Yeni Şafak": 1,
       "g:hükümete yakın": 1,
-      "s:Cumhuriyet": 1
+      "s:Cumhuriyet": 1,
+      "s:CNN Türk": 1
     }
   },
   "video_specials": {
@@ -3169,6 +3182,36 @@
       "author": "evanjones4",
       "license": "Creative Commons 0 (kamu malı)",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "at": "2027-01-02T09:09:05Z",
+      "context": "İddia: Gelecekteki iPhone modellerinde basit bir kamera denetimi yer alabilir",
+      "provider": "pixabay",
+      "id": "47743",
+      "page_url": "https://pixabay.com/videos/id-47743/",
+      "author": "crew_jak",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-02T09:09:05Z",
+      "context": "İddia: Gelecekteki iPhone modellerinde basit bir kamera denetimi yer alabilir",
+      "provider": "coverr",
+      "id": "h29jXcP3tZ",
+      "page_url": "https://coverr.co/videos/close-up-of-the-new-apple-iphone-12-camera-h29jxcp3tz",
+      "author": "",
+      "license": "Coverr Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://coverr.co/license"
+    },
+    {
+      "at": "2027-01-02T09:09:05Z",
+      "context": "İddia: Gelecekteki iPhone modellerinde basit bir kamera denetimi yer alabilir",
+      "provider": "openverse",
+      "id": "36285218-258a-43f5-a70a-2213bf4213bc",
+      "page_url": "https://freesound.org/people/furbyguy/sounds/345515",
+      "author": "furbyguy",
+      "license": "Creative Commons 0 (kamu malı)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
   ],
   "video_clips_used": [
@@ -3285,7 +3328,9 @@
     "pixabay:190144",
     "pixabay:66635",
     "pixabay:34594",
-    "pixabay:46282"
+    "pixabay:46282",
+    "pixabay:47743",
+    "coverr:h29jXcP3tZ"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3373,9 +3418,10 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 13,
+        "onay": 14,
         "duzeltme": 1,
-        "ikinci": 2
+        "ikinci": 4,
+        "engel": 1
       }
     },
     "yayinlar": [
@@ -3443,6 +3489,11 @@
         "gun": "2027-01-02",
         "grup": "akis",
         "baslik": "Orta Doğu'da yayılan ateş. İran körfez ülkelerine saldırıyor: HSS'ler devrede"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "akis",
+        "baslik": "İddia: Gelecekteki iPhone modellerinde basit bir kamera denetimi yer alabilir"
       }
     ],
     "listeler": [],
@@ -3477,10 +3528,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798793027.4,
-        "1230082946629615"
-      ],
-      [
         1798794876.9,
         "1530372952517558"
       ],
@@ -3503,6 +3550,10 @@
       [
         1798879379.6,
         "1538288568169328"
+      ],
+      [
+        1798880976.2,
+        "1037360842252039"
       ]
     ]
   },
@@ -3764,7 +3815,7 @@
   "econ_flash": {
     "enflasyon-2027-01": "2027-01-01T12:43:05.818248+03:00"
   },
-  "last_music_file": "b058d839-17d1-43d3-82f5-b2402556b7a5",
+  "last_music_file": "36285218-258a-43f5-a70a-2213bf4213bc",
   "music_used": [
     "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d",
     "f5c0a140-eb57-43ae-9b9d-59b90a85e9fb",
@@ -3772,6 +3823,8 @@
     "efc86ebe-f8bf-40bd-8dfa-0e4fb686d8f8",
     "0acdc016-3db7-44ab-a5fd-15ccc0dc9fff",
     "5abeb0f3-c114-41b9-b634-9ff821bc9f72",
-    "b058d839-17d1-43d3-82f5-b2402556b7a5"
+    "b058d839-17d1-43d3-82f5-b2402556b7a5",
+    "5320156d-12cf-41c4-b88c-5cec0b016eb0",
+    "36285218-258a-43f5-a70a-2213bf4213bc"
   ]
 }
