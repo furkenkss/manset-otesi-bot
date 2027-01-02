@@ -233,14 +233,44 @@ def render_topic(topic: str, accent: tuple, out: Path, size: tuple = (1080, 1350
     img.save(out)
 
 
+def render_war(out: Path, size: tuple = (1080, 1350)) -> None:
+    """İran savaşı haberi: İran vurgulu bölge haritası (2.01.2027: "Hava Yolları" sözü yüzünden yol simgesi çıkmıştı).
+    Veride Körfez'in güneyi ve Afganistan yok; kadraj onları dışarıda bırakır."""
+    W, H = size
+    lon0, lat0 = 31.8, 43.0  # sol üst köşe
+    kx = W / 28.0
+    ky = kx / math.cos(math.radians(33))
+
+    def q(lon, lat):
+        return (lon - lon0) * kx, (lat0 - lat) * ky
+
+    img = Image.new("RGB", size, SEA)
+    d = ImageDraw.Draw(img, "RGBA")
+    red = (144, 22, 29)
+    countries = load_geo()["countries"]
+    for code in sorted(countries, key=lambda c: c == "IRN"):
+        for ring in countries[code]:
+            pts = [q(x, y) for x, y in ring]
+            if len(pts) >= 3:
+                d.polygon(pts, fill=red if code == "IRN" else LAND_TR if code in ("TUR", "ISR") else LAND, outline=BORDER)
+    for name, lon, lat, fs, color in (("İRAN", 53.6, 33.0, 92, WHITE), ("IRAK", 43.4, 33.0, 40, BORDER), ("TÜRKİYE", 38.2, 39.0, 40, BORDER),
+                                      ("SURİYE", 38.6, 35.1, 32, BORDER), ("İSRAİL", 34.0, 30.6, 32, WHITE), ("S. ARABİSTAN", 42.5, 28.0, 38, BORDER)):
+        d.text(q(lon, lat), name, font=_font(fs, True), fill=color, anchor="mm", stroke_width=4, stroke_fill=SEA)
+    img.save(out)
+
+
 def draw_for_article(article: dict, out_img: Path, accent: tuple) -> bool:
     """Fotoğrafsız haber: olay haberinde ili işaretli harita, diğerlerinde konu simgesi tasarımı. Çizilemezse False."""
     try:
         world = article.get("category") == "DÜNYA" or local_focus.is_world(article)
         place = find_province(article) if not world and is_event(article) else None
-        what = place or topic_of(article)
+        war = local_focus.is_hot(article)
+        what = place or ("savaş haritası" if war else topic_of(article))
         for path, size, marker_y in ((CARD, (1080, 1350), 0.225), *VARIANTS.values()):
-            (render if place else render_topic)(what, accent, path, size, marker_y)
+            if war:
+                render_war(path, size)
+            else:
+                (render if place else render_topic)(what, accent, path, size, marker_y)
         with Image.open(CARD) as im:
             im.convert("RGB").save(out_img, format="JPEG", quality=94)
         article[_KEY] = True

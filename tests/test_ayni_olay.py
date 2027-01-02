@@ -38,4 +38,16 @@ c = {"title": K, "summary": "ABD ordusu, İran'daki Fordo tesisinin vurulduğunu
      "kw": bot.extract_keywords(K), "pub_ts": __import__("time").time()}
 bot.enrich_summary_from_url = lambda link, s, title="": s
 assert bot.pick_verified_article([c], "", "", today_items=ALL) is c
+# Fotoğrafsız savaş haberinde "Hava Yolları" sözü yol simgesi çıkarmaz: bölge haritası
+import os  # noqa: E402
+import tempfile  # noqa: E402
+
+import konum_karti  # noqa: E402
+
+os.chdir(tempfile.mkdtemp())
+drawn = []
+konum_karti.render_topic = lambda what, *a: drawn.append(what)
+war = {"title": "İran körfez ülkelerine saldırıyor: HSS'ler devrede", "category": "DÜNYA",
+       "summary": "ABD ve İsrail'in saldırılarının ardından Suudi Arabistan Hava Yolları uçuşları askıya aldı."}
+assert konum_karti.draw_for_article(war, Path("k.jpg"), (129, 140, 248)) and not drawn
 print("ayni_olay: tamam")
