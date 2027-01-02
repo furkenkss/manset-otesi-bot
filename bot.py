@@ -1963,7 +1963,7 @@ def pick_verified_article(candidates: list, last_source: str, last_category: str
         # Kaynak/grup dengesi: sınıra takılan atlanmaz, sıra sonrakine geçer; hiç kalmazsa gevşetilir
         pool_now = selection_balance.apply_limits(remaining, mix_today)
         # Yerel öncelik: yerel/nötr aday varken dış haber seçilmez; hiç kalmazsa yayın kaçmasın diye dış habere düşülür
-        pool_now = local_focus.prefer_local(pool_now, world_today)
+        pool_now = local_focus.prefer_local(pool_now, world_today, local_focus.count_hot_today(today_items or [], _day))
         chosen = pick_next_article(pool_now, last_source, last_category, recent_categories, tech_today=tech_today, hour=hour,
                                    odd_today=odd_news.count_odd_today(today_items or [], _day))
         remaining.remove(chosen)
@@ -2094,7 +2094,7 @@ def pick_breaking_article(candidates: list, max_age_minutes: int | None = None, 
 
         # Normal son dakika -> yalnızca Story (mutlaka son dakika anahtar kelimesi + 1. kademe teyit)
         # Dış haber yalnız "çok büyük" olaysa son dakika olur (yerel öncelik)
-        if not major_only and has_break_kw and corr >= 2 and trusted >= 1 and not local_focus.is_world(c):
+        if not major_only and has_break_kw and corr >= 2 and trusted >= 1 and (not local_focus.is_world(c) or local_focus.is_hot(c)):
             print(f"SON DAKİKA ({corr} kaynak, {trusted} üst kademe): {c['title']}")
             return c, False
 
