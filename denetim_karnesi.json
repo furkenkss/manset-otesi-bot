@@ -1,30 +1,10 @@
 {
  "gemini": {
-  "gun": "2027-01-01",
-  "toplam": 10,
+  "gun": "2027-01-02",
+  "toplam": 6,
   "guclu": 2
  },
  "bakilan": {
-  "18187089037434098": {
-   "gun": "2026-12-28",
-   "sorun": []
-  },
-  "17940670260413930": {
-   "gun": "2026-12-28",
-   "sorun": []
-  },
-  "18031902542867578": {
-   "gun": "2026-12-28",
-   "sorun": []
-  },
-  "18458547715120858": {
-   "gun": "2026-12-28",
-   "sorun": []
-  },
-  "17901830085414904": {
-   "gun": "2026-12-28",
-   "sorun": []
-  },
   "17909361540606958": {
    "gun": "2026-12-29",
    "sorun": []
@@ -43,10 +23,6 @@
   },
   "18109196732646782": {
    "gun": "2026-12-29",
-   "sorun": []
-  },
-  "18076435283554382": {
-   "gun": "2026-12-28",
    "sorun": []
   },
   "18123995747128125": {
@@ -118,6 +94,26 @@
   "18141842551825027": {
    "gun": "2026-12-31",
    "sorun": []
+  },
+  "18132340639968931": {
+   "gun": "2027-01-02",
+   "sorun": [
+    "ilgisiz_gorsel"
+   ]
+  },
+  "18151098442582010": {
+   "gun": "2027-01-02",
+   "sorun": [
+    "yarim_baslik"
+   ]
+  },
+  "18110615129550599": {
+   "gun": "2027-01-02",
+   "sorun": []
+  },
+  "18028255403971137": {
+   "gun": "2027-01-02",
+   "sorun": []
   }
  },
  "gunler": {
@@ -179,6 +175,14 @@
    "turler": {
     "celiski": 1
    }
+  },
+  "2027-01-02": {
+   "denetlenen": 4,
+   "kacan": 2,
+   "turler": {
+    "ilgisiz_gorsel": 1,
+    "yarim_baslik": 1
+   }
   }
  },
  "dersler": [
@@ -231,6 +235,16 @@
    "gun": "2027-01-01",
    "tur": "celiski",
    "ne": "Görseldeki 15 Temmuz'un Perşembe olduğu bilgisi, açıklamadaki 15 Temmuz'un Perşembe olduğu bilgisiyle uyumlu ancak 2027 takviminde 15 Temmuz Perşembe değil, Perşembe gününe denk gelmiyor."
+  },
+  {
+   "gun": "2027-01-02",
+   "tur": "ilgisiz_gorsel",
+   "ne": "Görselde konuyla ilgisi olmayan, ne olduğu belirsiz bir ofis/mimari animasyon görüntüsü kullanılmış."
+  },
+  {
+   "gun": "2027-01-02",
+   "tur": "yarim_baslik",
+   "ne": "Başlık 'BARIŞ ÖZBAY 2027 PLANI' şeklinde bir tamlama olarak kalmış, yüklemi yok."
   }
  ],
  "rapor_gunu": "2027-01-02"
