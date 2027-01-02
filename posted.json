@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.milliyet.com.tr/gundem/cekmekoyde-korku-dolu-anlar-seyir-halindeki-otomobilde-yangin-7726600",
     "https://www.cumhuriyet.com.tr/turkiye/15-yillik-sir-perdesinde-yeni-gelisme-canli-yayinda-gozaltina-alinanlar-hakkinda-yeni-gelisme-2566992",
     "https://www.yenisafak.com/ekonomi/avrupa-ulkesi-hava-savunmasinda-turkiyeyi-tercih-etti-sungura-talip-oldular-4884704",
     "https://www.ntv.com.tr/turkiye/konyada-5-katli-bina-coktu-arama-yapiliyor-1756622",
@@ -499,7 +498,8 @@
     "https://www.trthaber.com/haber/ekonomi/ithalatta-2027-yili-denetim-kapsami-genisletildi-968888.html",
     "https://www.sabah.com.tr/dunya/irana-saldirinin-perde-arkasi-trump-ile-eisenkot-haftalardir-savas-plani-yapiyormus-7734768",
     "https://tr.euronews.com/2027/01/02/abd-ve-israil-irani-havadan-vurdu-bolgede-savas-yeniden-basladi",
-    "https://www.sozcu.com.tr/turkiye-nin-en-soguk-yeri-belli-oldu-termometreler-eksi-26-8-i-gordu-p395622"
+    "https://www.sozcu.com.tr/turkiye-nin-en-soguk-yeri-belli-oldu-termometreler-eksi-26-8-i-gordu-p395622",
+    "https://www.hurriyet.com.tr/dunya/orta-doguda-yayilan-ates-iran-korfez-ulkelerine-saldiriyor-hssler-devrede-43435009"
   ],
   "today_items": [
     {
@@ -654,6 +654,14 @@
       "title": "Türkiye'nin en soğuk yeri belli oldu: Termometreler eksi 26,8'i gördü",
       "sum": "Meteoroloji verilerine göre Türkiye'nin en düşük sıcaklığı sıfırın altında 26,8 dereceyle kaydedildi. Ardahan'ın Göle ilçesi en soğuk yer olurken, Erzurum'un Aziziye ilçesi eksi 25,3 derece, Kars Harakani Havalimanı bölgesi eksi 25,2 derece",
       "d": "2027-01-02"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Hürriyet",
+      "title": "Orta Doğu'da yayılan ateş. İran körfez ülkelerine saldırıyor: HSS'ler devrede",
+      "title_orig": "Orta Doğu'da yayılan ateş! İran körfez ülkelerine saldırıyor: HSS'ler devrede",
+      "sum": "ABD ve İsrail'in İran'a yönelik saldırılarının ardından Tahran yönetiminin başlattığı misilleme Körfez ülkelerine yayıldı. Suudi Arabistan'ın başkenti Riyad'daki tahliye edilmiş olan ABD Büyükelçiliğine iki füze isabet ederken, Kuveyt ordus",
+      "d": "2027-01-02"
     }
   ],
   "daily_counts": {
@@ -742,25 +750,25 @@
       "breaking": 4
     },
     "2027-01-02": {
-      "reels": 2,
+      "reels": 3,
       "posts": 3,
       "stories": 3,
       "breaking": 2
     }
   },
-  "last_post_iso": "2027-01-02T10:31:39.583994+03:00",
+  "last_post_iso": "2027-01-02T11:31:13.536243+03:00",
   "last_breaking_iso": "2027-01-02T07:03:23.594976+03:00",
-  "last_source": "Sözcü",
-  "last_category": "GÜNDEM",
+  "last_source": "Hürriyet",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
-  "last_music_style": "breaking_pulse",
+  "last_music_style": "night_news",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -853,7 +861,7 @@
     "1745": 1798825581.1683779,
     "0815": 1798877771.7004395,
     "breaking-18": 1798826508.5974157,
-    "0830": 1798792264.610889,
+    "0830": 1798878673.5501966,
     "1815": 1798827399.1845472,
     "0930": 1798795894.0148025,
     "0945": 1798796764.037884,
@@ -875,14 +883,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798705678.3,
-        "story"
-      ],
-      [
-        1798706457.3,
-        "feed"
-      ],
       [
         1798708476.7,
         "feed"
@@ -1150,6 +1150,10 @@
       [
         1798878440.9,
         "story"
+      ],
+      [
+        1798879356.4,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1182,10 +1186,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798789355.2,
-        "i̇ddia: motorinde 1,80 tl indirim yapılırken otogaz fiyatlarında 4 tl indirim bekleniyor"
-      ],
       [
         1798792983.0,
         "gıdada yeni dönem başladı: etiketten menüye birçok kural değişti"
@@ -1273,16 +1273,20 @@
       [
         1798875728.0,
         "stanford üniversitesi'ni bırakan steve ballmer, bill gates'in teklifini kabul ederek microsoft'a katıldı"
+      ],
+      [
+        1798879356.4,
+        "orta doğu'da yayılan ateş. i̇ran körfez ülkelerine saldırıyor: hss'ler devrede"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1302,13 +1306,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "Sultangazi’de korkutan yangın: Mahsur kalan anne ve çocuğunu çevredekiler kurtardı",
-      "s": "İstanbul Sultangazi'de üç katlı bir binanın birinci katında henüz belirlenemeyen bir nedenle yangın çıktı. Binada mahsur kalan anne ve çocuğu, çevredekilerin binaya merdiven dayamasıyla dışarı çıkarıldı. İhbar üzerine olay yerine sevk edile",
-      "c": "GÜNDEM",
-      "src": "Hürriyet"
-    },
     {
       "d": "2026-12-31",
       "t": "İddia: Samsung Galaxy S27 serisi dört telefondan oluşacak ve kârlılığa odaklanılacak",
@@ -1651,6 +1648,13 @@
       "s": "Meteoroloji verilerine göre Türkiye'nin en düşük sıcaklığı sıfırın altında 26,8 dereceyle kaydedildi. Ardahan'ın Göle ilçesi en soğuk yer olurken, Erzurum'un Aziziye ilçesi eksi 25,3 derece, Kars Harakani Havalimanı bölgesi eksi 25,2 derece",
       "c": "GÜNDEM",
       "src": "Sözcü"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "Orta Doğu'da yayılan ateş. İran körfez ülkelerine saldırıyor: HSS'ler devrede",
+      "s": "ABD ve İsrail'in İran'a yönelik saldırılarının ardından Tahran yönetiminin başlattığı misilleme Körfez ülkelerine yayıldı. Suudi Arabistan'ın başkenti Riyad'daki tahliye edilmiş olan ABD Büyükelçiliğine iki füze isabet ederken, Kuveyt ordus",
+      "c": "DÜNYA",
+      "src": "Hürriyet"
     }
   ],
   "meta_api_calls": {
@@ -1710,7 +1714,7 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 65,
+      "publish": 71,
       "other": 10
     }
   },
@@ -1951,8 +1955,8 @@
       "g:kamu": 1,
       "s:Sözcü": 2,
       "g:muhalif": 3,
-      "s:Hürriyet": 1,
-      "g:ana akım": 1,
+      "s:Hürriyet": 2,
+      "g:ana akım": 2,
       "s:Yeni Şafak": 1,
       "g:hükümete yakın": 1,
       "s:Cumhuriyet": 1
@@ -3369,9 +3373,9 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 12,
+        "onay": 13,
         "duzeltme": 1,
-        "ikinci": 1
+        "ikinci": 2
       }
     },
     "yayinlar": [
@@ -3434,6 +3438,11 @@
         "gun": "2027-01-02",
         "grup": "story",
         "baslik": "Türkiye'nin en soğuk yeri belli oldu: Termometreler eksi 26,8'i gördü"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "akis",
+        "baslik": "Orta Doğu'da yayılan ateş. İran körfez ülkelerine saldırıyor: HSS'ler devrede"
       }
     ],
     "listeler": [],
@@ -3490,6 +3499,10 @@
       [
         1798802803.2,
         "1759766415752460"
+      ],
+      [
+        1798879379.6,
+        "1538288568169328"
       ]
     ]
   },
@@ -3573,10 +3586,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798706506.9,
-        "ok"
-      ],
       [
         1798710757.5,
         "ok"
@@ -3700,6 +3709,10 @@
       [
         1798875744.8,
         "ok"
+      ],
+      [
+        1798879386.1,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
@@ -3751,13 +3764,14 @@
   "econ_flash": {
     "enflasyon-2027-01": "2027-01-01T12:43:05.818248+03:00"
   },
-  "last_music_file": "5abeb0f3-c114-41b9-b634-9ff821bc9f72",
+  "last_music_file": "b058d839-17d1-43d3-82f5-b2402556b7a5",
   "music_used": [
     "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d",
     "f5c0a140-eb57-43ae-9b9d-59b90a85e9fb",
     "16b2142c-c279-4533-823e-6f7308763c32",
     "efc86ebe-f8bf-40bd-8dfa-0e4fb686d8f8",
     "0acdc016-3db7-44ab-a5fd-15ccc0dc9fff",
-    "5abeb0f3-c114-41b9-b634-9ff821bc9f72"
+    "5abeb0f3-c114-41b9-b634-9ff821bc9f72",
+    "b058d839-17d1-43d3-82f5-b2402556b7a5"
   ]
 }
