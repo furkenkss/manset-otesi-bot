@@ -293,7 +293,7 @@ def refine_news_category(category: str, title: str, summary: str = "") -> str:
         return "GÜNDEM"
     if category in ("GÜNDEM", "DÜNYA") and re.search(r"bist ?100|borsa istanbul", _tr_lower(title)):
         return "EKONOMİ"  # 31.12.2026: BIST açılışı GÜNDEM etiketiyle çıktı
-    if category == "GÜNDEM" and local_focus.is_world({"title": title}):
+    if category == "GÜNDEM" and local_focus.is_world({"title": title, "summary": summary}):
         return "DÜNYA"  # 31.12.2026: Rusya-Ukrayna ateşkesi GÜNDEM etiketiyle çıktı
     if category not in ("EKONOMİ", "TEKNOLOJİ"):
         return category
@@ -310,6 +310,8 @@ def refine_news_category(category: str, title: str, summary: str = "") -> str:
             if not (_FOREIGN_RE.search(tl) or _EVENT_RE.search(tl)) and len(set(_ECON_RE.findall(_tr_lower(summary)))) >= 2:
                 return category
         return "DÜNYA" if _FOREIGN_RE.search(tl) else "GÜNDEM"
+    if re.search(r"\b(?:mtv|vergi)", tl):
+        return "EKONOMİ"  # 1.01.2027: "2027 MTV tutarları" TEKNOLOJİ etiketiyle çıktı
     if selection_balance.has_tech_signal(title, summary):
         return category
     if _ECON_STRICT_RE.search(tl) or _ECON_RE.search(tl):
@@ -1483,7 +1485,7 @@ def fit_clean_summary(text: str, max_chars: int = 240, wrap_width: int = 42, max
         return ""
     cleaned = re.sub(r"\s+", " ", CAPTION_BOILERPLATE_RE.sub("", strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(text))))).strip()
     if cleaned.endswith(("...", "…")):
-        m = re.match(r"^(.*[.!?])\s+[^.!?]+(?:\.{3}|…)$", cleaned)
+        m = re.match(r"^(.*(?<!\d)[.!?])\s+[^.!?]+(?:\.{3}|…)$", cleaned)
         if m:
             cleaned = m.group(1).strip()
 
@@ -1517,7 +1519,7 @@ def fit_clean_summary(text: str, max_chars: int = 240, wrap_width: int = 42, max
     return ""
     cleaned = re.sub(r"\s+", " ", strip_agency_boilerplate(strip_ui_junk(deep_unescape_html(text)))).strip()
     if cleaned.endswith(("...", "…")):
-        m = re.match(r"^(.*[.!?])\s+[^.!?]+(?:\.{3}|…)$", cleaned)
+        m = re.match(r"^(.*(?<!\d)[.!?])\s+[^.!?]+(?:\.{3}|…)$", cleaned)
         if m:
             cleaned = m.group(1).strip()
 
@@ -1586,7 +1588,7 @@ def save_posted(data: dict):
     insights_weekly.stamp_items(data, datetime.now(TR_TZ))  # today_items gün damgası (yayın kanalı özeti için)
     son_basvuru.harvest(data, datetime.now(TR_TZ))
     data["urls"] = data["urls"][-500:]
-    data["today_items"] = data["today_items"][-20:]
+    data["today_items"] = data["today_items"][-30:]  # 20 kayıt 19 saate yetiyordu, aynı haber ertesi sabah yeniden çıktı (2.01.2027)
     try:
         import weekly_quiz
         weekly_quiz.harvest(data)
