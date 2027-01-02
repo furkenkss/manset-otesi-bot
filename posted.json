@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.ekonomim.com/gundem/ak-parti-ile-dem-parti-arasinda-terorsuz-turkiye-gorusmesi-haberi-938915",
-    "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-134-ayri-eylem-imamoglu-icin-istenen-ceza-belli-oldu",
-    "https://www.dunya.com/gundem/ibb-yolsuzluk-davasinda-mutalaa-verildi-haberi-851781",
-    "https://www.hurriyet.com.tr/gundem/karadenizdeki-notamin-ardindan-roketsandan-dikkat-ceken-paylasim-43422192",
-    "https://www.sabah.com.tr/ekonomi/33-saatlik-kis-yolculugu-basladi-turistik-dogu-ekspresi-yeniden-raylarda-iste-2026-2027-bilet-ve-guzergah-takvimi-7726538",
     "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-ekrem-imamoglu-icin-istenen-ceza-belli-oldu",
     "https://www.milliyet.com.tr/gundem/cekmekoyde-korku-dolu-anlar-seyir-halindeki-otomobilde-yangin-7726600",
     "https://www.cumhuriyet.com.tr/turkiye/15-yillik-sir-perdesinde-yeni-gelisme-canli-yayinda-gozaltina-alinanlar-hakkinda-yeni-gelisme-2566992",
@@ -499,7 +494,12 @@
     "https://www.sabah.com.tr/ekonomi/ithal-edilecek-urunlere-siki-denetim-oyuncaktan-tibbi-cihazaresmi-gazetede-yayimlandi-7734736",
     "https://www.yenisafak.com/ekonomi/memur-ve-emeklinin-maas-zammi-icin-gozler-4-ocakta-4887831",
     "https://www.cumhuriyet.com.tr/turkiye/ev-genci-baris-ozbay-2027-planini-anlatti-evde-oturmaya-ve-yatmaya-devam-edecegim-2570003",
-    "https://www.dunya.com/ekonomi/universiteyi-birakti-bill-gatesin-teklifini-kabul-etti-150-milyar-dolarlik-servetin-hikayesi-haberi-852903"
+    "https://www.dunya.com/ekonomi/universiteyi-birakti-bill-gatesin-teklifini-kabul-etti-150-milyar-dolarlik-servetin-hikayesi-haberi-852903",
+    "https://www.cnnturk.com/turkiye/adalet-bakani-gurlekten-iyi-parti-grup-baskanvekili-comeze-tepki-3520043",
+    "https://www.milliyet.com.tr/dunya/live-son-dakika-irandan-pes-pese-misillemeler-abd-buyukelciligine-saldiri-sicak-goruntu-7837954",
+    "https://www.trthaber.com/haber/ekonomi/ithalatta-2027-yili-denetim-kapsami-genisletildi-968888.html",
+    "https://www.sabah.com.tr/dunya/irana-saldirinin-perde-arkasi-trump-ile-eisenkot-haftalardir-savas-plani-yapiyormus-7734768",
+    "https://tr.euronews.com/2027/01/02/abd-ve-israil-irani-havadan-vurdu-bolgede-savas-yeniden-basladi"
   ],
   "today_items": [
     {
@@ -855,7 +855,7 @@
     "breaking-22": 1798840947.602756,
     "1530": 1798817500.8076704,
     "breaking-06": 1798869715.0066724,
-    "breaking-08": 1798790509.205856,
+    "breaking-08": 1798876936.7854023,
     "breaking-10": 1798797712.144193,
     "breaking-12": 1798804917.3079138,
     "breaking-14": 1798812108.4742787,
@@ -1157,7 +1157,7 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798873271.8,
+      "ts": 1798876935.9,
       "usage": 39,
       "total": 100
     },
@@ -1708,7 +1708,7 @@
     },
     "2027-01-02": {
       "publish": 57,
-      "other": 9
+      "other": 10
     }
   },
   "original_content": {
