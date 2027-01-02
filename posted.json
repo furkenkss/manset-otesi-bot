@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-ekrem-imamoglu-icin-istenen-ceza-belli-oldu",
     "https://www.milliyet.com.tr/gundem/cekmekoyde-korku-dolu-anlar-seyir-halindeki-otomobilde-yangin-7726600",
     "https://www.cumhuriyet.com.tr/turkiye/15-yillik-sir-perdesinde-yeni-gelisme-canli-yayinda-gozaltina-alinanlar-hakkinda-yeni-gelisme-2566992",
     "https://www.yenisafak.com/ekonomi/avrupa-ulkesi-hava-savunmasinda-turkiyeyi-tercih-etti-sungura-talip-oldular-4884704",
@@ -499,7 +498,8 @@
     "https://www.milliyet.com.tr/dunya/live-son-dakika-irandan-pes-pese-misillemeler-abd-buyukelciligine-saldiri-sicak-goruntu-7837954",
     "https://www.trthaber.com/haber/ekonomi/ithalatta-2027-yili-denetim-kapsami-genisletildi-968888.html",
     "https://www.sabah.com.tr/dunya/irana-saldirinin-perde-arkasi-trump-ile-eisenkot-haftalardir-savas-plani-yapiyormus-7734768",
-    "https://tr.euronews.com/2027/01/02/abd-ve-israil-irani-havadan-vurdu-bolgede-savas-yeniden-basladi"
+    "https://tr.euronews.com/2027/01/02/abd-ve-israil-irani-havadan-vurdu-bolgede-savas-yeniden-basladi",
+    "https://www.sozcu.com.tr/turkiye-nin-en-soguk-yeri-belli-oldu-termometreler-eksi-26-8-i-gordu-p395622"
   ],
   "today_items": [
     {
@@ -647,6 +647,13 @@
       "title_orig": "Üniversiteyi bıraktı, Bill Gates'in teklifini kabul etti: 150 milyar dolarlık servetin hikâyesi",
       "sum": "1980'de Stanford Üniversitesi'ndeki eğitimini yarıda bırakan Steve Ballmer, Bill Gates'in iş teklifini kabul ederek Microsoft'un 30'uncu çalışanı oldu. Yıllık 50 bin dolar maaşla işe başlayan Ballmer'ın Microsoft hisselerinin bugünkü değeri",
       "d": "2027-01-02"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Sözcü",
+      "title": "Türkiye'nin en soğuk yeri belli oldu: Termometreler eksi 26,8'i gördü",
+      "sum": "Meteoroloji verilerine göre Türkiye'nin en düşük sıcaklığı sıfırın altında 26,8 dereceyle kaydedildi. Ardahan'ın Göle ilçesi en soğuk yer olurken, Erzurum'un Aziziye ilçesi eksi 25,3 derece, Kars Harakani Havalimanı bölgesi eksi 25,2 derece",
+      "d": "2027-01-02"
     }
   ],
   "daily_counts": {
@@ -737,21 +744,21 @@
     "2027-01-02": {
       "reels": 2,
       "posts": 3,
-      "stories": 2,
+      "stories": 3,
       "breaking": 2
     }
   },
   "last_post_iso": "2027-01-02T10:31:39.583994+03:00",
   "last_breaking_iso": "2027-01-02T07:03:23.594976+03:00",
-  "last_source": "Dünya",
-  "last_category": "EKONOMİ",
+  "last_source": "Sözcü",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "DÜNYA",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
-    "EKONOMİ"
+    "EKONOMİ",
+    "GÜNDEM"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
@@ -844,7 +851,7 @@
     "0700": 1798873272.1688683,
     "1700": 1798822919.1066284,
     "1745": 1798825581.1683779,
-    "0815": 1798791375.561463,
+    "0815": 1798877771.7004395,
     "breaking-18": 1798826508.5974157,
     "0830": 1798792264.610889,
     "1815": 1798827399.1845472,
@@ -868,14 +875,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798704339.0,
-        "story"
-      ],
-      [
-        1798704450.6,
-        "feed"
-      ],
       [
         1798705678.3,
         "story"
@@ -1147,6 +1146,10 @@
       [
         1798875728.0,
         "feed"
+      ],
+      [
+        1798878440.9,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1299,13 +1302,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "Singapur Sağlık Bakanına göre ülkedeki siber saldırıların \"ana noktası\" sağlık sektörü",
-      "s": "Singapur Sağlık Bakanı Ong, ülkede son zamanlarda siber saldırıların katlanarak arttığını ve sağlık sektörünün saldırıların ana noktası konumunda bulunduğunu belirtti. Ong, temel işletim ve veri depolama sistemlerinin saldırılardan etkilenm",
-      "c": "DÜNYA",
-      "src": "Anadolu Ajansı"
-    },
     {
       "d": "2026-12-31",
       "t": "Sultangazi’de korkutan yangın: Mahsur kalan anne ve çocuğunu çevredekiler kurtardı",
@@ -1648,6 +1644,13 @@
       "s": "1980'de Stanford Üniversitesi'ndeki eğitimini yarıda bırakan Steve Ballmer, Bill Gates'in iş teklifini kabul ederek Microsoft'un 30'uncu çalışanı oldu. Yıllık 50 bin dolar maaşla işe başlayan Ballmer'ın Microsoft hisselerinin bugünkü değeri",
       "c": "EKONOMİ",
       "src": "Dünya"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "Türkiye'nin en soğuk yeri belli oldu: Termometreler eksi 26,8'i gördü",
+      "s": "Meteoroloji verilerine göre Türkiye'nin en düşük sıcaklığı sıfırın altında 26,8 dereceyle kaydedildi. Ardahan'ın Göle ilçesi en soğuk yer olurken, Erzurum'un Aziziye ilçesi eksi 25,3 derece, Kars Harakani Havalimanı bölgesi eksi 25,2 derece",
+      "c": "GÜNDEM",
+      "src": "Sözcü"
     }
   ],
   "meta_api_calls": {
@@ -1707,7 +1710,7 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 57,
+      "publish": 65,
       "other": 10
     }
   },
@@ -1946,8 +1949,8 @@
       "g:ekonomi": 2,
       "s:TRT Haber": 1,
       "g:kamu": 1,
-      "s:Sözcü": 1,
-      "g:muhalif": 2,
+      "s:Sözcü": 2,
+      "g:muhalif": 3,
       "s:Hürriyet": 1,
       "g:ana akım": 1,
       "s:Yeni Şafak": 1,
@@ -3366,8 +3369,9 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 11,
-        "duzeltme": 1
+        "onay": 12,
+        "duzeltme": 1,
+        "ikinci": 1
       }
     },
     "yayinlar": [
@@ -3425,6 +3429,11 @@
         "gun": "2027-01-02",
         "grup": "akis",
         "baslik": "Stanford Üniversitesi'ni bırakan Steve Ballmer, Bill Gates'in teklifini kabul ederek Microsoft'a katıldı"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "story",
+        "baslik": "Türkiye'nin en soğuk yeri belli oldu: Termometreler eksi 26,8'i gördü"
       }
     ],
     "listeler": [],
@@ -3491,11 +3500,6 @@
     "last": "2026-12-31"
   },
   "hikaye_ayna": [
-    [
-      "18046267151850739",
-      "18663938272060404",
-      1798704339.0
-    ],
     [
       "18351962281257883",
       "18145199086554371",
