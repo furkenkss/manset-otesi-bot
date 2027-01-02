@@ -1,9 +1,5 @@
 {
   "urls": [
-    "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html",
-    "https://www.ekonomim.com/ekonomi/hakan-guldag-is-dunyasinin-asgari-ucret-beklentisini-acikladi-bu-rakam-erken-secim-isareti-olur-haberi-938904",
-    "https://www.aa.com.tr/tr/dunya/ateskesi-ihlal-eden-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi/4166312",
-    "https://www.yenisafak.com/galeri/ekonomi/ocak-2027-emekli-zammi-icin-ilk-oranlar-cepte-ssk-bag-kur-ve-memur-emeklisinin-yeni-zam-tablosu-4884664",
     "https://www.cumhuriyet.com.tr/turkiye/3-kilo-315-gram-esrar-ele-gecirildi-1-kisi-tutuklandi-2566989",
     "https://www.dunya.com/ekonomi/the-economist-2026nin-en-iyi-ekonomilerini-siraladi-turkiye-26nci-sirada-kaldi-haberi-851766",
     "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-baskan-erdogandan-kabine-toplantisi-sonrasi-onemli-aciklamalar",
@@ -499,7 +495,11 @@
     "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-sona-erdi-968820.html",
     "https://www.hurriyet.com.tr/gundem/adalet-bakani-gurlekten-iyi-parti-grup-baskanvekili-comeze-tepki-43434861",
     "https://www.sozcu.com.tr/iran-devrim-muhafizlari-ordusu-israil-savas-bakanligi-imha-edildi-p395570",
-    "https://www.hurriyet.com.tr/gundem/erdogandan-rize-ziyaretleri-43434831"
+    "https://www.hurriyet.com.tr/gundem/erdogandan-rize-ziyaretleri-43434831",
+    "https://www.milliyet.com.tr/dunya/live-son-dakika-abd-ve-israilden-irana-saldiri-fuzeler-pes-pese-atesleniyor-tahrandan-misilleme-yagmuru-7837954",
+    "https://www.dunya.com/ekonomi/merkez-bankasi-2027-yili-temerrut-faiz-oranini-belirledi-haberi-852895",
+    "https://www.yenisafak.com/galeri/dunya/abd-tum-bombalarin-anasini-ikinci-kez-kullandi-moabin-ozellikleri-ve-savas-tarihindeki-yeri-4887855",
+    "https://www.dunya.com/dunya/orta-doguda-savas-yeniden-siddetlendi-abd-ve-israil-irana-saldirdi-haberi-852889"
   ],
   "today_items": [
     {
@@ -853,7 +853,7 @@
     "1230": 1798806697.1744328,
     "breaking-22": 1798840947.602756,
     "1530": 1798817500.8076704,
-    "breaking-06": 1798783334.1109784,
+    "breaking-06": 1798869715.0066724,
     "breaking-08": 1798790509.205856,
     "breaking-10": 1798797712.144193,
     "breaking-12": 1798804917.3079138,
@@ -867,10 +867,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798695735.2,
-        "feed"
-      ],
       [
         1798697026.7,
         "story"
