@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.yenisafak.com/galeri/ekonomi/icisleri-bakanligi-personel-alimi-sonuclari-sorgulama-ekrani-1170-sozlesmeli-personel-alimi-sonuclari-aciklandi-4882524",
     "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html",
     "https://www.ekonomim.com/ekonomi/hakan-guldag-is-dunyasinin-asgari-ucret-beklentisini-acikladi-bu-rakam-erken-secim-isareti-olur-haberi-938904",
     "https://www.aa.com.tr/tr/dunya/ateskesi-ihlal-eden-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi/4166312",
@@ -499,16 +498,10 @@
     "https://www.dunya.com/sektorler/turizm/yil-basinda-uc-gunluk-tatil-paketlerine-talep-patlamasi-peri-bacalarindan-kayak-pistlerine-rezervasyon-yarisi-haberi-852884",
     "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-sona-erdi-968820.html",
     "https://www.hurriyet.com.tr/gundem/adalet-bakani-gurlekten-iyi-parti-grup-baskanvekili-comeze-tepki-43434861",
-    "https://www.sozcu.com.tr/iran-devrim-muhafizlari-ordusu-israil-savas-bakanligi-imha-edildi-p395570"
+    "https://www.sozcu.com.tr/iran-devrim-muhafizlari-ordusu-israil-savas-bakanligi-imha-edildi-p395570",
+    "https://www.hurriyet.com.tr/gundem/erdogandan-rize-ziyaretleri-43434831"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Sözcü",
-      "title": "Karar imzalandı: Bir nesil 'sigara' nedir bilmeyecek",
-      "sum": "İngiltere'de sigarasız nesil yaratmayı amaçlayan yeni düzenleme yürürlüğe girdi. Bu kapsamda 1 Ocak 2009 ve sonrasında doğan herkese, 18 yaşını doldurmuş olsalar dahi tütün ve tütün ürünleri satışı yasaklandı. Sağlık Bakanı Robbie Butler ka",
-      "d": "2027-01-01"
-    },
     {
       "category": "EKONOMİ",
       "source": "TRT Haber",
@@ -646,6 +639,13 @@
       "title_orig": "İran Devrim Muhafızları Ordusu: İsrail Savaş Bakanlığı imha edildi",
       "sum": "İran Devrim Muhafızları Ordusu, \"Fethü'l-Mubin (Apaçık Zafer) Operasyonu\" kapsamında balistik füzeler ve İHA'larla saldırılar düzenlediğini açıkladı. Açıklamada, İsrail Savunma Bakanlığı'nın imha edildiği, İsrail'deki Palmahim Hava Üssü ile",
       "d": "2027-01-02"
+    },
+    {
+      "category": "GÜNDEM",
+      "source": "Hürriyet",
+      "title": "Erdoğan’dan Rize ziyaretleri",
+      "sum": "Cumhurbaşkanı Tayyip Erdoğan, memleketi Rize'de gerçekleştirdiği ziyaretler kapsamında Rize Valiliği'nde İl Koordinasyon Toplantısı'na başkanlık etti ve Rize Belediyesi'ne ziyarette bulundu. Erdoğan ayrıca Sahil Camisi'nde cuma namazını kıl",
+      "d": "2027-01-02"
     }
   ],
   "daily_counts": {
@@ -734,25 +734,25 @@
       "breaking": 4
     },
     "2027-01-02": {
-      "reels": 0,
+      "reels": 1,
       "posts": 1,
       "stories": 2,
       "breaking": 2
     }
   },
-  "last_post_iso": "2027-01-01T23:46:39.741419+03:00",
+  "last_post_iso": "2027-01-02T08:30:55.897274+03:00",
   "last_breaking_iso": "2027-01-02T07:03:23.594976+03:00",
-  "last_source": "Sözcü",
-  "last_category": "DÜNYA",
+  "last_source": "Hürriyet",
+  "last_category": "GÜNDEM",
   "recent_categories": [
-    "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "DÜNYA",
-    "DÜNYA"
+    "DÜNYA",
+    "GÜNDEM"
   ],
-  "last_music_style": "night_news",
+  "last_music_style": "economy_clean",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -832,7 +832,7 @@
     "1145": 1798803974.4731221,
     "0437": 1798864670.1259117,
     "1300": 1798808508.4411473,
-    "0530": 1798781464.2144215,
+    "0530": 1798867856.4705777,
     "1330": 1798810297.5676894,
     "1345": 1798811150.9887397,
     "1415": 1798812969.1429844,
@@ -1158,6 +1158,10 @@
       [
         1798865248.8,
         "story"
+      ],
+      [
+        1798868309.5,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1168,8 +1172,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798862603.6,
-      "usage": 37,
+      "ts": 1798867855.9,
+      "usage": 39,
       "total": 100
     },
     "feed_pauses": [
@@ -1190,10 +1194,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798778832.8,
-        "01.01.2027"
-      ],
       [
         1798782235.5,
         "sarayburnu fatihleri yeni yılı denizde karşıladı: barış ve kardeşlik mesajı verdiler"
@@ -1281,16 +1281,20 @@
       [
         1798865103.2,
         "02.01.2027"
+      ],
+      [
+        1798868309.5,
+        "erdoğan’dan rize ziyaretleri"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1310,13 +1314,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "MSB: S400'lerin gönderildiği ülke açıklanmayacak",
-      "s": "Milli Savunma Bakanlığı, Türkiye'deki S-400 hava ve füze savunma sistemlerinin gönderildiğini ancak güvenlik hassasiyetleri nedeniyle hangi ülkeye devredildiğinin açıklanmayacağını bildirdi. Bakanlık, yaptırımların kaldırılması ve F-35 teda",
-      "c": "GÜNDEM",
-      "src": "Dünya"
-    },
     {
       "d": "2026-12-31",
       "t": "Tarımda yüzde 0 faizle 130 milyon liraya kadar kredi imkanı",
@@ -1659,6 +1656,13 @@
       "s": "İran Devrim Muhafızları Ordusu, \"Fethü'l-Mubin (Apaçık Zafer) Operasyonu\" kapsamında balistik füzeler ve İHA'larla saldırılar düzenlediğini açıkladı. Açıklamada, İsrail Savunma Bakanlığı'nın imha edildiği, İsrail'deki Palmahim Hava Üssü ile",
       "c": "DÜNYA",
       "src": "Sözcü"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "Erdoğan’dan Rize ziyaretleri",
+      "s": "Cumhurbaşkanı Tayyip Erdoğan, memleketi Rize'de gerçekleştirdiği ziyaretler kapsamında Rize Valiliği'nde İl Koordinasyon Toplantısı'na başkanlık etti ve Rize Belediyesi'ne ziyarette bulundu. Erdoğan ayrıca Sahil Camisi'nde cuma namazını kıl",
+      "c": "GÜNDEM",
+      "src": "Hürriyet"
     }
   ],
   "meta_api_calls": {
@@ -1718,8 +1722,8 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 35,
-      "other": 7
+      "publish": 40,
+      "other": 8
     }
   },
   "original_content": {
@@ -1958,13 +1962,12 @@
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:Sözcü": 1,
-      "g:muhalif": 1
+      "g:muhalif": 1,
+      "s:Hürriyet": 1,
+      "g:ana akım": 1
     }
   },
   "video_specials": {
-    "2026-12-26": [
-      "day_list"
-    ],
     "2026-12-27": [
       "quake_daily",
       "day_list"
@@ -1984,7 +1987,8 @@
     ],
     "2027-01-01": [
       "day_list"
-    ]
+    ],
+    "2027-01-02": []
   },
   "video_quakes_done": [
     "afad:738308",
@@ -3353,7 +3357,8 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 7
+        "onay": 8,
+        "duzeltme": 1
       }
     },
     "yayinlar": [
@@ -3391,6 +3396,11 @@
         "gun": "2027-01-02",
         "grup": "story",
         "baslik": ""
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "akis",
+        "baslik": "Erdoğan’dan Rize ziyaretleri"
       }
     ],
     "listeler": [],
@@ -3672,6 +3682,10 @@
       [
         1798865255.0,
         "ok"
+      ],
+      [
+        1798868323.3,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
@@ -3723,9 +3737,10 @@
   "econ_flash": {
     "enflasyon-2027-01": "2027-01-01T12:43:05.818248+03:00"
   },
-  "last_music_file": "f5c0a140-eb57-43ae-9b9d-59b90a85e9fb",
+  "last_music_file": "16b2142c-c279-4533-823e-6f7308763c32",
   "music_used": [
     "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d",
-    "f5c0a140-eb57-43ae-9b9d-59b90a85e9fb"
+    "f5c0a140-eb57-43ae-9b9d-59b90a85e9fb",
+    "16b2142c-c279-4533-823e-6f7308763c32"
   ]
 }
