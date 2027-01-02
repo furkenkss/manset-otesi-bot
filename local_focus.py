@@ -18,6 +18,7 @@ import re
 MAX_DAILY_WORLD = 2
 LOCAL_SCORE_BONUS = 20
 WORLD_SCORE_PENALTY = 45
+HOT_SCORE_BONUS = 62  # yerel (20) + GÜNDEM kategorisi (22) + olay haberi (20): kaza haberiyle eşit başlar
 MAX_DAILY_HOT = 4   # öne alınan savaş haberi (is_hot); dolunca olağan dış haber kuralı geçerli
 
 # 81 il (kelime başı, ek serbest: "İstanbul'da", "Konya'nın"). Başka anlamı olan il adları (ağrı, tokat, ordu, batman,
@@ -147,7 +148,7 @@ def score_adjust(article: dict) -> int:
     if _is_odd(article):
         return 0
     if is_hot(article):
-        return LOCAL_SCORE_BONUS
+        return HOT_SCORE_BONUS
     c = classify(article)
     if c == "local":
         return LOCAL_SCORE_BONUS
@@ -172,6 +173,9 @@ def prefer_local(pool: list, world_today: int = 0, hot_today: int = 0) -> list:
     """Yerel/nötr aday varsa dış haberleri havuzdan çıkarır (sıra korunur). Hiç kalmazsa havuz aynen döner:
     yayın kaçmasın. Günlük dış haber sınırı dolmuşsa bunu ayrıca loglar."""
     keep = [c for c in pool if exempt(c) or not is_world(c) or (hot_today < MAX_DAILY_HOT and is_hot(c))]
+    hot = [c for c in pool if is_hot(c)]
+    if hot:
+        print(f"[SAVAŞ GÜNDEMİ] {len(hot)} aday, bugün {hot_today}/{MAX_DAILY_HOT} paylaşıldı. İlki: {str(hot[0].get('title'))[:80]}")
     if keep:
         if len(keep) < len(pool):
             print(f"[YEREL ÖNCELİK] {len(pool) - len(keep)} dış haber adayı geri plana alındı (bugün {world_today} dış haber).")

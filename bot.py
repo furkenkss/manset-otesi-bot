@@ -1927,7 +1927,8 @@ def _extract_scores_for_dedupe(text: str) -> set[str]:
 
 def _is_duplicate_event_24h(title: str, summary: str, today_items: list | None) -> bool:
     """Farklı başlıkla gelse bile aynı skor+takım veya aynı olay özetini 24 saat içinde yakalar."""
-    combined = f"{title or ''} {summary or ''}".strip()
+    # Kayıttaki özet kısadır; sayfadan çekilen uzun metnin tamamı rastgele 3 ortak sözcükle ilgisiz haberi eliyordu (2.01.2027)
+    combined = f"{title or ''} {(summary or '')[:400]}".strip()
     cand_scores = _extract_scores_for_dedupe(combined)
     cand_kws = extract_keywords(combined)
     recent_texts = []
@@ -1944,8 +1945,11 @@ def _is_duplicate_event_24h(title: str, summary: str, today_items: list | None) 
                 prev_kws = extract_keywords(p_combined)
                 if len(cand_kws & prev_kws) >= 1:
                     return True
-    if is_same_topic_within_24h(combined, recent_texts)[0]:
-        return True
+    for text in recent_texts:
+        same, why = is_same_topic_within_24h(combined, [text])
+        if same:
+            print(f"[AYNI KONU] {(title or '')[:60]}  ==  {text[:60]} ({why})")
+            return True
     return False
 
 def pick_verified_article(candidates: list, last_source: str, last_category: str, recent_categories: list | None = None, today_items: list | None = None,

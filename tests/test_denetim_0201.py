@@ -16,6 +16,9 @@ bot.save_posted(data)
 assert OLD in data["today_items"], len(data["today_items"])
 assert bot._is_duplicate_event_24h("Memur ve emeklinin maaş zammı oranı 4 Ocak'ta açıklanacak Aralık ayı enflasyonu ile belli olacak",
                                    "Memurlar, sözleşmeliler ve emekliler maaş artışına odaklandı.", data["today_items"])
+# Sayfadan çekilen uzun metnin sonundaki rastgele sözcükler ilgisiz haberi tekrar saydırmaz
+LONG = "BYD 2026'da 4,5 milyon araç sattı. " + "Şirket yeni modellerini tanıttı. " * 14 + "Memurlar enflasyon verilerini ve aralık rakamlarını bekliyor."
+assert not bot._is_duplicate_event_24h("BYD'den tarihi rekor", LONG, [OLD])
 # "Türkiye'nin 163. sayısı..." sıra sayısında kesildi
 assert not bot.fit_clean_summary("Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı ve bu hafta...").endswith("163.")
 assert bot.fit_clean_summary("Derginin yeni sayısı bugün bayilerde. Kapakta ise...") == "Derginin yeni sayısı bugün bayilerde."
