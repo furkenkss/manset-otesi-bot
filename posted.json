@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.ntv.com.tr/turkiye/konyada-5-katli-bina-coktu-arama-yapiliyor-1756622",
     "https://www.dunya.com/ekonomi/saglik-bakanligi-8-bin-939-isci-alacak-haberi-851787",
     "https://www.sozcu.com.tr/son-dakika-konya-da-coken-binaya-iliskin-sorusturmada-6-kisi-gozaltina-alindi-p392564",
     "https://www.yenisafak.com/galeri/gundem/kahreden-tesaduf-enkaz-altindaki-aile-kahramanmaras-depreminden-son-anda-kurtularak-konyaya-yerlesti-4884744",
@@ -499,7 +498,8 @@
     "https://www.sozcu.com.tr/turkiye-nin-en-soguk-yeri-belli-oldu-termometreler-eksi-26-8-i-gordu-p395622",
     "https://www.hurriyet.com.tr/dunya/orta-doguda-yayilan-ates-iran-korfez-ulkelerine-saldiriyor-hssler-devrede-43435009",
     "https://www.donanimhaber.com/sehirlere-gore-elektrikli-arac-sarj-istasyonu-sayisi--196743",
-    "https://www.cnnturk.com/teknoloji/gelecekteki-iphone-modellerinde-basit-bir-kamera-denetimi-yer-alabilir-3520081"
+    "https://www.cnnturk.com/teknoloji/gelecekteki-iphone-modellerinde-basit-bir-kamera-denetimi-yer-alabilir-3520081",
+    "https://www.dunya.com/ekonomi/cip-savasinda-yeni-perde-abd-cine-yonelik-kisitlamalari-artirdi-haberi-852913"
   ],
   "today_items": [
     {
@@ -670,6 +670,13 @@
       "title_orig": "Gelecekteki iPhone modellerinde basit bir kamera denetimi yer alabilir",
       "sum": "Apple'ın iOS 27.4 beta 1 sürümündeki kodlara göre gelecekteki iPhone modellerinde kapasitif dokunmatik yüzeyi olmayan daha sade bir kamera denetimi düğmesi yer alabilir. Bu yeni tasarımın 2027 başlarında tanıtılması beklenen iPhone 18e mode",
       "d": "2027-01-02"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Dünya",
+      "title": "Çip savaşında yeni perde: ABD, Çin'e yönelik kısıtlamaları artırdı",
+      "sum": "ABD, gelişmiş yapay zeka çiplerinin ihracatına yönelik kısıtlamaları genişleterek yürürlüğe koydu. Yeni düzenleme Çin'in yanı sıra Rusya, İran, Kuzey Kore ve Küba'yı hedef alıyor. Ayrıca ihracat kontrolü kurallarını ihlal edenlere verilecek",
+      "d": "2027-01-02"
     }
   ],
   "daily_counts": {
@@ -760,21 +767,21 @@
     "2027-01-02": {
       "reels": 3,
       "posts": 4,
-      "stories": 3,
-      "breaking": 2
+      "stories": 4,
+      "breaking": 3
     }
   },
   "last_post_iso": "2027-01-02T12:01:48.749576+03:00",
-  "last_breaking_iso": "2027-01-02T07:03:23.594976+03:00",
-  "last_source": "CNN Türk",
-  "last_category": "TEKNOLOJİ",
+  "last_breaking_iso": "2027-01-02T12:31:33.888682+03:00",
+  "last_source": "Dünya",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "EKONOMİ",
     "GÜNDEM",
     "EKONOMİ",
     "GÜNDEM",
     "DÜNYA",
-    "TEKNOLOJİ"
+    "TEKNOLOJİ",
+    "DÜNYA"
   ],
   "last_music_style": "night_news",
   "last_motion_style": "pan_right",
@@ -871,7 +878,7 @@
     "breaking-18": 1798826508.5974157,
     "0830": 1798878673.5501966,
     "1815": 1798827399.1845472,
-    "0930": 1798795894.0148025,
+    "0930": 1798882294.3105905,
     "0945": 1798796764.037884,
     "breaking-20": 1798833718.965877,
     "1230": 1798806697.1744328,
@@ -891,14 +898,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798708476.7,
-        "feed"
-      ],
-      [
-        1798709960.3,
-        "story"
-      ],
       [
         1798710750.2,
         "feed"
@@ -1166,6 +1165,10 @@
       [
         1798880936.5,
         "feed"
+      ],
+      [
+        1798882819.6,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1176,8 +1179,8 @@
     "last_limit_hit": 1797946587.5,
     "token_fp": "fcdbabd7b552",
     "quota_cache": {
-      "ts": 1798876935.9,
-      "usage": 39,
+      "ts": 1798882293.9,
+      "usage": 38,
       "total": 100
     },
     "feed_pauses": [
@@ -1318,13 +1321,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "Polonya'daki mağarada 500 bin yıllık insan izleri bulundu: Neandertallerden bile eskiler",
-      "s": "Polonya'da Łódź Voyvodalığı'na bağlı Draby köyündeki bir mağara sisteminde, 400 bin ila 500 bin yıl öncesine uzanan insan etkinliğinin izleri ve taş aletler keşfedildi. Wrocław Üniversitesi'nden Profesör Andrzej Wiśniewski liderliğindeki ar",
-      "c": "İLGİNÇ",
-      "src": "Euronews Türkçe"
-    },
     {
       "d": "2026-12-31",
       "t": "Bakan Kacır'dan 2027 mesajı: Milli Teknoloji Hamlemizi daha ileriye taşıyacağız",
@@ -1667,6 +1663,13 @@
       "s": "Apple'ın iOS 27.4 beta 1 sürümündeki kodlara göre gelecekteki iPhone modellerinde kapasitif dokunmatik yüzeyi olmayan daha sade bir kamera denetimi düğmesi yer alabilir. Bu yeni tasarımın 2027 başlarında tanıtılması beklenen iPhone 18e mode",
       "c": "TEKNOLOJİ",
       "src": "CNN Türk"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "Çip savaşında yeni perde: ABD, Çin'e yönelik kısıtlamaları artırdı",
+      "s": "ABD, gelişmiş yapay zeka çiplerinin ihracatına yönelik kısıtlamaları genişleterek yürürlüğe koydu. Yeni düzenleme Çin'in yanı sıra Rusya, İran, Kuzey Kore ve Küba'yı hedef alıyor. Ayrıca ihracat kontrolü kurallarını ihlal edenlere verilecek",
+      "c": "DÜNYA",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1726,8 +1729,8 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 77,
-      "other": 10
+      "publish": 82,
+      "other": 11
     }
   },
   "original_content": {
@@ -1961,8 +1964,8 @@
       "s:Bloomberg HT": 1
     },
     "2027-01-02": {
-      "s:Dünya": 2,
-      "g:ekonomi": 2,
+      "s:Dünya": 3,
+      "g:ekonomi": 3,
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:Sözcü": 2,
@@ -3418,9 +3421,9 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 14,
+        "onay": 15,
         "duzeltme": 1,
-        "ikinci": 4,
+        "ikinci": 5,
         "engel": 1
       }
     },
@@ -3494,6 +3497,11 @@
         "gun": "2027-01-02",
         "grup": "akis",
         "baslik": "İddia: Gelecekteki iPhone modellerinde basit bir kamera denetimi yer alabilir"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "story",
+        "baslik": "Çip savaşında yeni perde: ABD, Çin'e yönelik kısıtlamaları artırdı"
       }
     ],
     "listeler": [],
