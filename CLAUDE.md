@@ -18,6 +18,7 @@ Pillow/ffmpeg ile kart, Story, Reels üret → medyayı herkese açık URL'ye ko
 - Aynı olay iki kez paylaşılmaz; paylaşım tekrarı kullanıcının en önemli şikâyetidir.
 - Haber hesabı spor paylaşmaz. 4,0 altı deprem hiçbir yerde paylaşılmaz.
 - Yerel haber önceliklidir; İran-ABD/İsrail savaşı istisna, günde en çok 4 öne alınır (furkan 2.01.2027).
+- Piyasalar kartı kaldırıldı (1.01.2027, PR 174: ilgi düşüktü), geri ekleme.
 
 ## Dosyalar
 **Bir dosyaya dokunmadan ya da yeni özellik önermeden önce ayrıntısını oku:** `grep -F '<dosya>' DOSYALAR.md` (kural, geçmiş hata, eşik ve test adı orada).
