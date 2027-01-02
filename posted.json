@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.yenisafak.com/galeri/gundem/kahreden-tesaduf-enkaz-altindaki-aile-kahramanmaras-depreminden-son-anda-kurtularak-konyaya-yerlesti-4884744",
     "https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-dususle-basladi-haberi-939050",
     "https://www.sabah.com.tr/ekonomi/sanayicinin-enflasyon-beklentisinde-dusus-tcmb-2026-aralik-verilerini-acikladi-7727030",
     "https://www.ekonomim.com/kuresel-ekonomi/ambden-2027-icin-yeni-faiz-artisi-sinyali-enflasyon-riski-devam-ediyor-haberi-939081",
@@ -499,7 +498,8 @@
     "https://www.cnnturk.com/teknoloji/gelecekteki-iphone-modellerinde-basit-bir-kamera-denetimi-yer-alabilir-3520081",
     "https://www.dunya.com/ekonomi/cip-savasinda-yeni-perde-abd-cine-yonelik-kisitlamalari-artirdi-haberi-852913",
     "https://www.yenisafak.com/gundem/msbden-irana-saldirilarda-turk-hava-sahasi-kullanildi-iddialarina-yanit-gorseller-gercegi-yansitmiyor-4887901",
-    "https://www.aa.com.tr/tr/gundem/vandaki-depremlerin-ardindan-4-bin-68-haneye-nakdi-yardim-yapildi/4179673"
+    "https://www.aa.com.tr/tr/gundem/vandaki-depremlerin-ardindan-4-bin-68-haneye-nakdi-yardim-yapildi/4179673",
+    "https://www.milliyet.com.tr/dunya/son-dakika-guney-kibrista-iran-fuzesi-alarmi-sirenler-caldi-siginaklara-kostular-7838093"
   ],
   "today_items": [
     {
@@ -684,6 +684,14 @@
       "title": "Van'daki depremlerin ardından 4 bin 68 haneye nakdi yardım yapıldı",
       "sum": "Van'daki depremlerin ardından 4 bin 68 haneye toplam 53 milyon 285 bin lira nakdi yardım yapıldı. AFAD, Aile ve Sosyal Hizmetler Bakanlığı ile Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından bölgeye toplam 190 milyon lira kaynak",
       "d": "2027-01-02"
+    },
+    {
+      "category": "DÜNYA",
+      "source": "Milliyet",
+      "title": "Güney Kıbrıs'ta İran füzesi alarmı. Sirenler çaldı, sığınaklara koştular",
+      "title_orig": "Güney Kıbrıs'ta İran füzesi alarmı! Sirenler çaldı, sığınaklara koştular",
+      "sum": "Güney Kıbrıs Rum Yönetimi İçişleri Bakanlığı, İran'dan fırlatılan füzelerin Doğu Akdeniz'e yönelmesi üzerine Limasol'de sabah saat 07.27'de hava saldırısı alarmı verdi. Vatandaşların cep telefonlarına gönderilen acil durum mesajlarıyla sığı",
+      "d": "2027-01-02"
     }
   ],
   "daily_counts": {
@@ -773,24 +781,24 @@
     },
     "2027-01-02": {
       "reels": 4,
-      "posts": 4,
+      "posts": 5,
       "stories": 5,
       "breaking": 4
     }
   },
-  "last_post_iso": "2027-01-02T12:45:43.463324+03:00",
+  "last_post_iso": "2027-01-02T14:01:51.007096+03:00",
   "last_breaking_iso": "2027-01-02T13:46:16.425120+03:00",
-  "last_source": "Anadolu Ajansı",
-  "last_category": "GÜNDEM",
+  "last_source": "Milliyet",
+  "last_category": "DÜNYA",
   "recent_categories": [
-    "GÜNDEM",
     "DÜNYA",
     "TEKNOLOJİ",
     "DÜNYA",
     "GÜNDEM",
-    "GÜNDEM"
+    "GÜNDEM",
+    "DÜNYA"
   ],
-  "last_music_style": "tech_synth",
+  "last_music_style": "night_news",
   "last_motion_style": "pan_right",
   "recent_topics": [],
   "ai_timestamps": [],
@@ -865,7 +873,7 @@
     "breaking-04": 1798862604.7108202,
     "0620": 1798870873.8008988,
     "1045": 1798886776.83538,
-    "1100": 1798801314.4752953,
+    "1100": 1798887711.0179098,
     "1115": 1798802146.616154,
     "1145": 1798803974.4731221,
     "0437": 1798864670.1259117,
@@ -905,10 +913,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798715445.5,
-        "feed"
-      ],
       [
         1798716615.8,
         "feed"
@@ -1176,6 +1180,10 @@
       [
         1798887289.8,
         "story"
+      ],
+      [
+        1798888368.9,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1208,18 +1216,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798797535.5,
-        "ar-ge amaçlı ithalata gümrük kolaylığı"
-      ],
-      [
-        1798798483.1,
-        "rusya ve ukrayna, yılbaşı ateşkesinde 700 savaş esirini takas etti"
-      ],
-      [
-        1798801873.1,
-        "aralık 2026 enflasyon rakamları 4 ocak pazartesi günü saat 10.00'da açıklanacak"
-      ],
       [
         1798802758.8,
         "gebze-darıca metro hattı bahar aylarında hizmete açılacak"
@@ -1299,16 +1295,20 @@
       [
         1798883700.3,
         "msb'den 'i̇ran'a saldırılarda türk hava sahası kullanıldı' iddialarına yanıt: görseller gerçeği yansıtmıyor"
+      ],
+      [
+        1798888368.9,
+        "güney kıbrıs'ta i̇ran füzesi alarmı. sirenler çaldı, sığınaklara koştular"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
-        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et."
+        "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1328,13 +1328,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "TMO, Ocak'ta 3,5 milyon ton hububatı satışa açacak",
-      "s": "Toprak Mahsulleri Ofisi (TMO), hububat arz güvenliğini sağlamak ve fiyat istikrarını korumak amacıyla Ocak ayında yaklaşık 3,5 milyon ton hububatı satışa açacak ve mevcut satış fiyatlarında artışa gitmeyecek. Ocak ayı itibarıyla No.1 kalite",
-      "c": "EKONOMİ",
-      "src": "Bloomberg HT"
-    },
     {
       "d": "2026-12-31",
       "t": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
@@ -1677,6 +1670,13 @@
       "s": "Van'daki depremlerin ardından 4 bin 68 haneye toplam 53 milyon 285 bin lira nakdi yardım yapıldı. AFAD, Aile ve Sosyal Hizmetler Bakanlığı ile Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından bölgeye toplam 190 milyon lira kaynak",
       "c": "GÜNDEM",
       "src": "Anadolu Ajansı"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "Güney Kıbrıs'ta İran füzesi alarmı. Sirenler çaldı, sığınaklara koştular",
+      "s": "Güney Kıbrıs Rum Yönetimi İçişleri Bakanlığı, İran'dan fırlatılan füzelerin Doğu Akdeniz'e yönelmesi üzerine Limasol'de sabah saat 07.27'de hava saldırısı alarmı verdi. Vatandaşların cep telefonlarına gönderilen acil durum mesajlarıyla sığı",
+      "c": "DÜNYA",
+      "src": "Milliyet"
     }
   ],
   "meta_api_calls": {
@@ -1736,7 +1736,7 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 92,
+      "publish": 97,
       "other": 12
     }
   },
@@ -1978,12 +1978,13 @@
       "s:Sözcü": 2,
       "g:muhalif": 3,
       "s:Hürriyet": 2,
-      "g:ana akım": 3,
+      "g:ana akım": 4,
       "s:Yeni Şafak": 2,
       "g:hükümete yakın": 2,
       "s:Cumhuriyet": 1,
       "s:CNN Türk": 1,
-      "s:Anadolu Ajansı": 1
+      "s:Anadolu Ajansı": 1,
+      "s:Milliyet": 1
     }
   },
   "video_specials": {
@@ -3429,9 +3430,9 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 17,
+        "onay": 18,
         "duzeltme": 1,
-        "ikinci": 7,
+        "ikinci": 8,
         "engel": 1
       }
     },
@@ -3520,6 +3521,11 @@
         "gun": "2027-01-02",
         "grup": "story",
         "baslik": "Van'daki depremlerin ardından 4 bin 68 haneye nakdi yardım yapıldı"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "akis",
+        "baslik": "Güney Kıbrıs'ta İran füzesi alarmı. Sirenler çaldı, sığınaklara koştular"
       }
     ],
     "listeler": [],
@@ -3554,18 +3560,6 @@
     "notified_at": 0,
     "log": [
       [
-        1798797578.4,
-        "2104607690387037"
-      ],
-      [
-        1798798516.6,
-        "2449854542532401"
-      ],
-      [
-        1798801922.9,
-        "1175715481830909"
-      ],
-      [
         1798802803.2,
         "1759766415752460"
       ],
@@ -3580,6 +3574,10 @@
       [
         1798883738.2,
         "2027128001603795"
+      ],
+      [
+        1798888405.6,
+        "1069176652890680"
       ]
     ]
   },
@@ -3663,10 +3661,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798715477.8,
-        "ok"
-      ],
       [
         1798716667.2,
         "ok"
@@ -3790,6 +3784,10 @@
       [
         1798883745.3,
         "ok"
+      ],
+      [
+        1798888411.6,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
@@ -3841,7 +3839,7 @@
   "econ_flash": {
     "enflasyon-2027-01": "2027-01-01T12:43:05.818248+03:00"
   },
-  "last_music_file": "dee09b48-831e-49aa-b54d-36c1fa1e4f25",
+  "last_music_file": "40407d2d-f3fa-4823-93f7-979cd8335397",
   "music_used": [
     "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d",
     "f5c0a140-eb57-43ae-9b9d-59b90a85e9fb",
@@ -3852,6 +3850,7 @@
     "b058d839-17d1-43d3-82f5-b2402556b7a5",
     "5320156d-12cf-41c4-b88c-5cec0b016eb0",
     "36285218-258a-43f5-a70a-2213bf4213bc",
-    "dee09b48-831e-49aa-b54d-36c1fa1e4f25"
+    "dee09b48-831e-49aa-b54d-36c1fa1e4f25",
+    "40407d2d-f3fa-4823-93f7-979cd8335397"
   ]
 }
