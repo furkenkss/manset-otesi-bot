@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://www.cumhuriyet.com.tr/turkiye/402-internet-sitesine-erisim-engeli-getirildi-2566998",
     "https://www.ekonomim.com/gundem/ak-parti-ile-dem-parti-arasinda-terorsuz-turkiye-gorusmesi-haberi-938915",
     "https://www.sabah.com.tr/gundem/2026/12/21/son-dakika-i-ibb-davasinda-flas-gelisme-134-ayri-eylem-imamoglu-icin-istenen-ceza-belli-oldu",
     "https://www.dunya.com/gundem/ibb-yolsuzluk-davasinda-mutalaa-verildi-haberi-851781",
@@ -499,16 +498,10 @@
     "https://www.dunya.com/dunya/orta-doguda-savas-yeniden-siddetlendi-abd-ve-israil-irana-saldirdi-haberi-852889",
     "https://www.sabah.com.tr/ekonomi/ithal-edilecek-urunlere-siki-denetim-oyuncaktan-tibbi-cihazaresmi-gazetede-yayimlandi-7734736",
     "https://www.yenisafak.com/ekonomi/memur-ve-emeklinin-maas-zammi-icin-gozler-4-ocakta-4887831",
-    "https://www.cumhuriyet.com.tr/turkiye/ev-genci-baris-ozbay-2027-planini-anlatti-evde-oturmaya-ve-yatmaya-devam-edecegim-2570003"
+    "https://www.cumhuriyet.com.tr/turkiye/ev-genci-baris-ozbay-2027-planini-anlatti-evde-oturmaya-ve-yatmaya-devam-edecegim-2570003",
+    "https://www.dunya.com/ekonomi/universiteyi-birakti-bill-gatesin-teklifini-kabul-etti-150-milyar-dolarlik-servetin-hikayesi-haberi-852903"
   ],
   "today_items": [
-    {
-      "category": "GÜNDEM",
-      "source": "Medyascope",
-      "title": "Yemek ücretinde 2027 tarifesi açıklandı: Günlük tutar 418 TL oldu",
-      "sum": "2027 yılı için günlük yemek bedeli vergi istisnası KDV dahil 418 TL'ye, yol istisnası ise 200 TL'ye yükseltildi.",
-      "d": "2027-01-01"
-    },
     {
       "category": "EKONOMİ",
       "source": "Dünya",
@@ -646,6 +639,14 @@
       "title": "'Ev genci' Barış Özbay 2027 planını anlattı: 'Evde oturmaya ve yatmaya devam edeceğim'",
       "sum": "Hatay'da yaşayan ve 6 Şubat depremlerinden sonra üniversite eğitimini bırakan 25 yaşındaki Barış Özbay, 2027 yılından bir beklentisi olmadığını açıkladı. Çalışmak için bir neden bulamadığını belirten Özbay, yeni yılda da vaktini evde uyuyar",
       "d": "2027-01-02"
+    },
+    {
+      "category": "EKONOMİ",
+      "source": "Dünya",
+      "title": "Stanford Üniversitesi'ni bırakan Steve Ballmer, Bill Gates'in teklifini kabul ederek Microsoft'a katıldı",
+      "title_orig": "Üniversiteyi bıraktı, Bill Gates'in teklifini kabul etti: 150 milyar dolarlık servetin hikâyesi",
+      "sum": "1980'de Stanford Üniversitesi'ndeki eğitimini yarıda bırakan Steve Ballmer, Bill Gates'in iş teklifini kabul ederek Microsoft'un 30'uncu çalışanı oldu. Yıllık 50 bin dolar maaşla işe başlayan Ballmer'ın Microsoft hisselerinin bugünkü değeri",
+      "d": "2027-01-02"
     }
   ],
   "daily_counts": {
@@ -735,22 +736,22 @@
     },
     "2027-01-02": {
       "reels": 2,
-      "posts": 2,
+      "posts": 3,
       "stories": 2,
       "breaking": 2
     }
   },
-  "last_post_iso": "2027-01-02T10:01:11.809695+03:00",
+  "last_post_iso": "2027-01-02T10:31:39.583994+03:00",
   "last_breaking_iso": "2027-01-02T07:03:23.594976+03:00",
-  "last_source": "Cumhuriyet",
-  "last_category": "GÜNDEM",
+  "last_source": "Dünya",
+  "last_category": "EKONOMİ",
   "recent_categories": [
-    "EKONOMİ",
     "DÜNYA",
     "DÜNYA",
     "GÜNDEM",
     "EKONOMİ",
-    "GÜNDEM"
+    "GÜNDEM",
+    "EKONOMİ"
   ],
   "last_music_style": "breaking_pulse",
   "last_motion_style": "pan_right",
@@ -859,7 +860,7 @@
     "breaking-12": 1798804917.3079138,
     "breaking-14": 1798812108.4742787,
     "1715": 1798823782.5186949,
-    "0730": 1798788693.3575568,
+    "0730": 1798875099.594722,
     "0900": 1798794120.4838428,
     "1840": 1798828939.974197,
     "breaking-17": 1798738689.7423742,
@@ -867,14 +868,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798702801.4,
-        "feed"
-      ],
-      [
-        1798702882.7,
-        "story"
-      ],
       [
         1798704339.0,
         "story"
@@ -1150,6 +1143,10 @@
       [
         1798873702.1,
         "feed"
+      ],
+      [
+        1798875728.0,
+        "feed"
       ]
     ],
     "blocks": [],
@@ -1182,10 +1179,6 @@
       }
     ],
     "first_lines": [
-      [
-        1798787349.0,
-        "2027 resmi tatil takvimi. i̇zin planı için kaydet."
-      ],
       [
         1798789355.2,
         "i̇ddia: motorinde 1,80 tl indirim yapılırken otogaz fiyatlarında 4 tl indirim bekleniyor"
@@ -1273,16 +1266,20 @@
       [
         1798873702.1,
         "'ev genci' barış özbay 2027 planını anlattı: 'evde oturmaya ve yatmaya devam edeceğim'"
+      ],
+      [
+        1798875728.0,
+        "stanford üniversitesi'ni bırakan steve ballmer, bill gates'in teklifini kabul ederek microsoft'a katıldı"
       ]
     ],
     "recent_variants": {
       "reel_follow": [
-        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
         "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
         "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et.",
         "Her gün gündem, ekonomi ve teknoloji haberleri için @manset.otesi'ni takip et.",
-        "Gündemi kaçırmamak için @manset.otesi'ni takip et."
+        "Gündemi kaçırmamak için @manset.otesi'ni takip et.",
+        "Günün önemli haberleri her gün 1 dakikada @manset.otesi'nde: takip et."
       ],
       "follow_cta_news": [
         "Günün özeti için @manset.otesi'yi takip et.",
@@ -1302,13 +1299,6 @@
     }
   },
   "weekly_pool": [
-    {
-      "d": "2026-12-31",
-      "t": "2027 yılı yaş çay sezonu hazırlıkları başladı",
-      "s": "Çay İşletmeleri Genel Müdürlüğü, 2027 yılı yaş çay sezonu için fabrikalardaki hazırlık çalışmalarına başladı. ÇAYKUR Genel Müdürü Yusuf Ziya Alim, üretim kapasitesi ve kaliteyi artırmak amacıyla yürütülen çalışmaları yerinde inceledi. Alim,",
-      "c": "EKONOMİ",
-      "src": "Sabah"
-    },
     {
       "d": "2026-12-31",
       "t": "Singapur Sağlık Bakanına göre ülkedeki siber saldırıların \"ana noktası\" sağlık sektörü",
@@ -1651,6 +1641,13 @@
       "s": "Hatay'da yaşayan ve 6 Şubat depremlerinden sonra üniversite eğitimini bırakan 25 yaşındaki Barış Özbay, 2027 yılından bir beklentisi olmadığını açıkladı. Çalışmak için bir neden bulamadığını belirten Özbay, yeni yılda da vaktini evde uyuyar",
       "c": "GÜNDEM",
       "src": "Cumhuriyet"
+    },
+    {
+      "d": "2027-01-02",
+      "t": "Stanford Üniversitesi'ni bırakan Steve Ballmer, Bill Gates'in teklifini kabul ederek Microsoft'a katıldı",
+      "s": "1980'de Stanford Üniversitesi'ndeki eğitimini yarıda bırakan Steve Ballmer, Bill Gates'in iş teklifini kabul ederek Microsoft'un 30'uncu çalışanı oldu. Yıllık 50 bin dolar maaşla işe başlayan Ballmer'ın Microsoft hisselerinin bugünkü değeri",
+      "c": "EKONOMİ",
+      "src": "Dünya"
     }
   ],
   "meta_api_calls": {
@@ -1710,7 +1707,7 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 52,
+      "publish": 57,
       "other": 9
     }
   },
@@ -1945,8 +1942,8 @@
       "s:Bloomberg HT": 1
     },
     "2027-01-02": {
-      "s:Dünya": 1,
-      "g:ekonomi": 1,
+      "s:Dünya": 2,
+      "g:ekonomi": 2,
       "s:TRT Haber": 1,
       "g:kamu": 1,
       "s:Sözcü": 1,
@@ -3145,6 +3142,26 @@
       "author": "SkibkaMusic",
       "license": "Creative Commons 0 (kamu malı)",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "at": "2027-01-02T07:42:16Z",
+      "context": "Stanford Üniversitesi'ni bırakan Steve Ballmer, Bill Gates'in teklifini kabul ederek Micro",
+      "provider": "pixabay",
+      "id": "46282",
+      "page_url": "https://pixabay.com/videos/id-46282/",
+      "author": "huchideng0769",
+      "license": "Pixabay İçerik Lisansı (ücretsiz, ticari kullanım serbest)",
+      "license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "at": "2027-01-02T07:42:16Z",
+      "context": "Stanford Üniversitesi'ni bırakan Steve Ballmer, Bill Gates'in teklifini kabul ederek Micro",
+      "provider": "openverse",
+      "id": "5abeb0f3-c114-41b9-b634-9ff821bc9f72",
+      "page_url": "https://freesound.org/people/evanjones4/sounds/320089",
+      "author": "evanjones4",
+      "license": "Creative Commons 0 (kamu malı)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
   ],
   "video_clips_used": [
@@ -3260,7 +3277,8 @@
     "pixabay:143565",
     "pixabay:190144",
     "pixabay:66635",
-    "pixabay:34594"
+    "pixabay:34594",
+    "pixabay:46282"
   ],
   "fx_chart_last": "2026-12-22",
   "asgari_ucret": {
@@ -3348,7 +3366,7 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 10,
+        "onay": 11,
         "duzeltme": 1
       }
     },
@@ -3402,6 +3420,11 @@
         "gun": "2027-01-02",
         "grup": "akis",
         "baslik": "'Ev genci' Barış Özbay 2027 planını anlattı: 'Evde oturmaya ve yatmaya devam edeceğim'"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "akis",
+        "baslik": "Stanford Üniversitesi'ni bırakan Steve Ballmer, Bill Gates'in teklifini kabul ederek Microsoft'a katıldı"
       }
     ],
     "listeler": [],
@@ -3468,11 +3491,6 @@
     "last": "2026-12-31"
   },
   "hikaye_ayna": [
-    [
-      "18064154045805998",
-      "17981927769175940",
-      1798702882.7
-    ],
     [
       "18046267151850739",
       "18663938272060404",
@@ -3551,10 +3569,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798702885.4,
-        "ok"
-      ],
       [
         1798706506.9,
         "ok"
@@ -3678,6 +3692,10 @@
       [
         1798873717.7,
         "ok"
+      ],
+      [
+        1798875744.8,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
@@ -3729,12 +3747,13 @@
   "econ_flash": {
     "enflasyon-2027-01": "2027-01-01T12:43:05.818248+03:00"
   },
-  "last_music_file": "0acdc016-3db7-44ab-a5fd-15ccc0dc9fff",
+  "last_music_file": "5abeb0f3-c114-41b9-b634-9ff821bc9f72",
   "music_used": [
     "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d",
     "f5c0a140-eb57-43ae-9b9d-59b90a85e9fb",
     "16b2142c-c279-4533-823e-6f7308763c32",
     "efc86ebe-f8bf-40bd-8dfa-0e4fb686d8f8",
-    "0acdc016-3db7-44ab-a5fd-15ccc0dc9fff"
+    "0acdc016-3db7-44ab-a5fd-15ccc0dc9fff",
+    "5abeb0f3-c114-41b9-b634-9ff821bc9f72"
   ]
 }
