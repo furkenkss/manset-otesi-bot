@@ -735,8 +735,8 @@
     },
     "2027-01-02": {
       "reels": 0,
-      "posts": 0,
-      "stories": 1,
+      "posts": 1,
+      "stories": 2,
       "breaking": 2
     }
   },
@@ -809,7 +809,9 @@
     "2027-01-01": [
       "top5_morning"
     ],
-    "2027-01-02": []
+    "2027-01-02": [
+      "top5_morning"
+    ]
   },
   "token_check_date": "2027-01-02",
   "daily_summary_posted_dates": [
@@ -828,7 +830,7 @@
     "1100": 1798801314.4752953,
     "1115": 1798802146.616154,
     "1145": 1798803974.4731221,
-    "0437": 1798778267.2912679,
+    "0437": 1798864670.1259117,
     "1300": 1798808508.4411473,
     "0530": 1798781464.2144215,
     "1330": 1798810297.5676894,
@@ -865,14 +867,6 @@
   },
   "account_guard": {
     "log": [
-      [
-        1798692311.0,
-        "feed"
-      ],
-      [
-        1798692429.3,
-        "story"
-      ],
       [
         1798695735.2,
         "feed"
@@ -1156,6 +1150,14 @@
       [
         1798862946.0,
         "feed"
+      ],
+      [
+        1798865103.2,
+        "feed"
+      ],
+      [
+        1798865248.8,
+        "story"
       ]
     ],
     "blocks": [],
@@ -1275,6 +1277,10 @@
       [
         1798862946.0,
         "i̇ddia: i̇ran devrim muhafızları ordusu: i̇srail savaş bakanlığı imha edildi"
+      ],
+      [
+        1798865103.2,
+        "02.01.2027"
       ]
     ],
     "recent_variants": {
@@ -1712,7 +1718,7 @@
       "other": 22
     },
     "2027-01-02": {
-      "publish": 27,
+      "publish": 35,
       "other": 7
     }
   },
@@ -3134,6 +3140,16 @@
       "author": "FrankyBoomer",
       "license": "Creative Commons 0 (kamu malı)",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "at": "2027-01-02T04:45:03Z",
+      "context": "kart Reels",
+      "provider": "openverse",
+      "id": "f5c0a140-eb57-43ae-9b9d-59b90a85e9fb",
+      "page_url": "https://freesound.org/people/SkibkaMusic/sounds/478929",
+      "author": "SkibkaMusic",
+      "license": "Creative Commons 0 (kamu malı)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
   ],
   "video_clips_used": [
@@ -3337,7 +3353,7 @@
         "engel": 3
       },
       "2027-01-02": {
-        "onay": 5
+        "onay": 7
       }
     },
     "yayinlar": [
@@ -3365,6 +3381,16 @@
         "gun": "2027-01-02",
         "grup": "akis",
         "baslik": "İddia: İran Devrim Muhafızları Ordusu: İsrail Savaş Bakanlığı imha edildi"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "akis",
+        "baslik": "02.01.2027"
+      },
+      {
+        "gun": "2027-01-02",
+        "grup": "story",
+        "baslik": ""
       }
     ],
     "listeler": [],
@@ -3432,11 +3458,6 @@
   },
   "hikaye_ayna": [
     [
-      "18117361952259690",
-      "17891480688505043",
-      1798692429.3
-    ],
-    [
       "18398067088226735",
       "18248292682316556",
       1798698390.7
@@ -3470,6 +3491,11 @@
       "18364111207168448",
       "18153151612589079",
       1798862838.2
+    ],
+    [
+      "17920468845513997",
+      "18653706925009115",
+      1798865248.8
     ]
   ],
   "piyasa_deneme": [
@@ -3519,10 +3545,6 @@
     "pause_until": 0,
     "notified_at": 1798456375.1,
     "log": [
-      [
-        1798692433.6,
-        "ok"
-      ],
       [
         1798695753.9,
         "ok"
@@ -3646,6 +3668,10 @@
       [
         1798862949.9,
         "ok"
+      ],
+      [
+        1798865255.0,
+        "ok"
       ]
     ],
     "org": "6b2d7a75d217bde0f077f06e",
@@ -3697,8 +3723,9 @@
   "econ_flash": {
     "enflasyon-2027-01": "2027-01-01T12:43:05.818248+03:00"
   },
-  "last_music_file": "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d",
+  "last_music_file": "f5c0a140-eb57-43ae-9b9d-59b90a85e9fb",
   "music_used": [
-    "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d"
+    "88b6be4f-e1d1-45ec-95aa-2f8f540cda7d",
+    "f5c0a140-eb57-43ae-9b9d-59b90a85e9fb"
   ]
 }
